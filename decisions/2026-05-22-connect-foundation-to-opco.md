@@ -36,3 +36,7 @@ Ensures Dr. Jang is in structural legal control, gives investors a clear connect
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

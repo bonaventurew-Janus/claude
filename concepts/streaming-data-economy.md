@@ -5,13 +5,12 @@ slug: streaming-data-economy
 created: 2026-05-05
 updated: 2026-05-05
 confidence: low
-sources: []
+sources: [2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Streaming Data Economy
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-05-singapore-market]] on 2026-05-05._
-_Mention context:_ core thesis: real-time granular data up the capital chain
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

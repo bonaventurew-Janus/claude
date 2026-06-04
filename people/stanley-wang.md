@@ -7,13 +7,12 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # stanleyw@71capital.ae
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-06-pj-meeting]] on 2026-02-06._
-Stanley Wang, 71 Capital / Persige side; primary China counterparty on the Wanda pilot, joined from John's office
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

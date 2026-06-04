@@ -7,13 +7,12 @@ updated: 2026-03-02
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # wissame@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-02-admin-support-meeting]] on 2026-03-02._
-Janus admin-support attendee 'Wissam'; janusd.com email wissame@janusd.com; no surname in transcript
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`

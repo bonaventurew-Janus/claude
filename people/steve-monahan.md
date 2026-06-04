@@ -7,12 +7,11 @@ updated: 2026-05-05
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Steve Monahan
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-05-singapore-market]] on 2026-05-05._
-_Mention context:_ CFO candidate Bonaventure is courting; also courted by central bank and DBS
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

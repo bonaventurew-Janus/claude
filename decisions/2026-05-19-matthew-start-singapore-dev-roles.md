@@ -36,3 +36,7 @@ These are simpler Singapore-side developer roles suitable for Matthew to begin w
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

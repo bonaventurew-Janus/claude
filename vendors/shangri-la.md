@@ -6,13 +6,12 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 confidence: low
-sources: []
+sources: [2026-05-12-marketing--ceo, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Shangri La
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-06-04-singapore-setup-in-a-box]] on 2026-06-04._
-_Mention context:_ key-account target to meet in Singapore next week
+- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

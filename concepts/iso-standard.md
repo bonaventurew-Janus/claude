@@ -5,13 +5,12 @@ slug: iso-standard
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: []
+sources: [2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Iso Standard
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-hr-weekly]] on 2026-05-19._
-_Mention context:_ drives the three-RFQ procurement requirement
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

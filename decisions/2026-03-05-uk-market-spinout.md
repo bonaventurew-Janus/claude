@@ -36,3 +36,7 @@ The UK is described as a sweet-spot market because 75% of commercial buildings s
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

@@ -7,13 +7,12 @@ updated: 2026-05-20
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-06-pj-meeting, 2026-05-20-adia---wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # rosaw@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-20-adia---wanda]] on 2026-05-20._
-Rose, presented the Persegy/Wonder slides; not on roster; likely internal team member, no full name in transcript
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

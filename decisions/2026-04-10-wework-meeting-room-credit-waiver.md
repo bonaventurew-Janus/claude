@@ -36,3 +36,7 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-10-wework-janus-google-meet]] — `people/bonaventure-wong/meetings/2026-04-10-wework-janus-google-meet.md`

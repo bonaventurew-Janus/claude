@@ -36,3 +36,7 @@ The figure is not operating savings (those are ~213M yuan / $46M); the $900M is 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

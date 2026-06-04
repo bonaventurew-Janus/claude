@@ -6,13 +6,12 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-05-18-ai-native---ceo, 2026-05-12-singapore---ceo, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin---online, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-04-27-marketing--ceo, 2026-04-27-it-meeting, 2026-04-27-ai-native---ceo, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm, 2026-04-06-ai-native---ceo, 2026-03-02-admin-support-meeting, 2026-02-06-pj-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-it-meeting, 2026-05-19-iso-discussion, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Slack
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,24 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-19-iso-discussion]] on 2026-05-19._
-_Mention context:_ proposed standardized source for process inputs
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`
+- [[2026-04-20-roundhill-proposal]] — `people/bonaventure-wong/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.md`
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

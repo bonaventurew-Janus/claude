@@ -7,13 +7,12 @@ updated: 2026-05-04
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
 ---
-
 # jdg-cr03@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-04-townhall]] on 2026-05-04._
-DXB WeWork conference-room device; carried the CEO's audio in this transcript, not a separate person
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

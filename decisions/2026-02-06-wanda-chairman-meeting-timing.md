@@ -36,3 +36,7 @@ Stanley advised waiting until Wanda finishes its internal reporting (engineering
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

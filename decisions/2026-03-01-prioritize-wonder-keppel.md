@@ -36,3 +36,7 @@ Wonder is the least resource-intensive to close (just a proposal meeting) and Ke
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`

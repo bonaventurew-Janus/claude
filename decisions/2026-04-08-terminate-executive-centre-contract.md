@@ -36,3 +36,7 @@ With the UAE market paused and operations relocated to Singapore, the company ca
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`

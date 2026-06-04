@@ -6,13 +6,12 @@ created: 2026-02-18
 updated: 2026-02-18
 status: active
 confidence: low
-sources: []
+sources: [2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Cursor Ide
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-02-18-hiring-for-ai-native-office]] on 2026-02-18._
-_Mention context:_ named as required tooling for the hire
+- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

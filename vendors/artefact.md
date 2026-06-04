@@ -6,13 +6,12 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: []
+sources: [2026-04-06-ai-native---ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Artefact
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-06-ai-native---ceo]] on 2026-04-06._
-_Mention context:_ finance AI/ERP layer on Xero flagged for deeper evaluation
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`

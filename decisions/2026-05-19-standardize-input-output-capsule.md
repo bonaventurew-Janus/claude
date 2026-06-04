@@ -36,3 +36,7 @@ The input/source/output is the reusable 'capsule' the skill must protect; activi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`

@@ -7,12 +7,11 @@ updated: 2026-04-21
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-21-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Janus Website
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-21-marketing]] on 2026-04-21._
-_Mention context:_ named as the current primary channel for communicating the brand
+- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`

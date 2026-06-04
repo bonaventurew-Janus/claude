@@ -36,3 +36,7 @@ Asana surfaced organically among teams (Lysander, the sandbox project board), an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`

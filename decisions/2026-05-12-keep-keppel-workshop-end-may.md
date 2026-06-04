@@ -36,3 +36,7 @@ The workshop is already ongoing so it is worth completing; Janus attends as engi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`

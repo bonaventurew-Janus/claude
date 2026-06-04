@@ -36,3 +36,7 @@ Ann could not perform the setup because she lacked permission; granting her the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-finance-ceo]] — `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md`

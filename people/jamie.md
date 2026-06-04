@@ -7,12 +7,11 @@ updated: 2026-04-01
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-01-uk-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Jamie
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-01-uk-market]] on 2026-04-01._
-_Mention context:_ high-priority UK property relationship William wants to cultivate
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

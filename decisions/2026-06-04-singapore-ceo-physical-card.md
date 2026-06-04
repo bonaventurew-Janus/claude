@@ -36,3 +36,7 @@ Mirrors Bonaventure's own setup; the card is used only when in-person payment is
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

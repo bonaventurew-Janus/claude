@@ -7,13 +7,12 @@ updated: 2026-03-27
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-27-tax-advice---janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # Gianmaria A Favaloro
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-27-tax-advice---janus-digital]] on 2026-03-27._
-EY tax advisor (gianmaria.favaloro@ae.ey.com); proposed free-zone health-check approach
+- [[2026-03-27-tax-advice---janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice---janus-digital.md`

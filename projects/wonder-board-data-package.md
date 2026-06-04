@@ -7,12 +7,11 @@ updated: 2026-05-14
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Wonder Board Data Package
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-14-adia]] on 2026-05-14._
-_Mention context:_ the deliverable package being built in this meeting
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`

@@ -6,13 +6,12 @@ created: 2026-03-27
 updated: 2026-03-27
 status: active
 confidence: low
-sources: []
+sources: [2026-04-07-bonaventureahmed, 2026-03-27-tax-advice---janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Dwtc
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-03-27-tax-advice---janus-digital]] on 2026-03-27._
-_Mention context:_ Dubai free zone operating entity with ~30 staff
+- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-03-27-tax-advice---janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice---janus-digital.md`

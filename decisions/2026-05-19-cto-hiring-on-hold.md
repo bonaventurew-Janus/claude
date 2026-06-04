@@ -36,3 +36,7 @@ Bonaventure wants a banking-core CTO focused on data security, and that role onl
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

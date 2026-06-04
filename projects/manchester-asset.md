@@ -7,12 +7,11 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-08-manchester-asset]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Manchester Asset
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-08-manchester-asset]] on 2026-04-08._
-_Mention context:_ the apartment property Janus has been asked to assess
+- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`

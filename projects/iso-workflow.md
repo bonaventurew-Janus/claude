@@ -7,12 +7,11 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Iso Workflow
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] on 2026-05-11._
-_Mention context:_ macro flowchart and translated knowledge base submitted for ISO mapping
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

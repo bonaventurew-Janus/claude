@@ -36,3 +36,7 @@ Joyce raised a valid concern about delivery capacity given limited resources. Fo
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`

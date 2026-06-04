@@ -6,13 +6,12 @@ created: 2026-05-08
 updated: 2026-05-08
 status: active
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo, 2026-05-12-ai-native---ceo, 2026-05-11-townhall, 2026-05-08-iso-implentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Obsidian
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-08-iso-implentation]] on 2026-05-08._
-_Mention context:_ core vault/memory layer, discussed materially
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`

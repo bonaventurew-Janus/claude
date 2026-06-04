@@ -7,12 +7,11 @@ updated: 2026-04-27
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-27-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Jonathan
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-27-it-meeting]] on 2026-04-27._
-_Mention context:_ first employee run through the new offboarding process
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`

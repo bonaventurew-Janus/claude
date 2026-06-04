@@ -36,3 +36,7 @@ The IC section is for investors who don't directly care about operator-level ene
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

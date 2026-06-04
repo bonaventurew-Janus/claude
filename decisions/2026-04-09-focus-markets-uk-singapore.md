@@ -36,3 +36,7 @@ Janus is moving one market at a time to avoid being flooded; UK and Singapore ar
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`

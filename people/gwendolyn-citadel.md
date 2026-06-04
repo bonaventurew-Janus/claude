@@ -7,12 +7,11 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-04-singapore-setup-in-a-box]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Gwendolyn Citadel
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-04-singapore-setup-in-a-box]] on 2026-06-04._
-_Mention context:_ Citadel contact preparing the board resolution for Joyce's signing authority
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

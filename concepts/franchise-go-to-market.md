@@ -5,13 +5,12 @@ slug: franchise-go-to-market
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: []
+sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Franchise Go To Market
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] on 2026-03-05._
-_Mention context:_ core market-entry model: one local entity per market sold to a family office
+- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`

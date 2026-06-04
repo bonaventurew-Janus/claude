@@ -7,13 +7,12 @@ updated: 2026-05-18
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # joycew@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-18-townhall]] on 2026-05-18._
-Janus staff (joycew@janusd.com), Singapore-facing; joins Beijing trip and weekly stand-ups; not on roster
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

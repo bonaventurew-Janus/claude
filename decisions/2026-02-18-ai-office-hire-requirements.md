@@ -36,3 +36,7 @@ A CS graduate will already have substantial coding experience from university, a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

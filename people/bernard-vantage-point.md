@@ -7,12 +7,11 @@ updated: 2026-05-12
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-12-singapore---ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Bernard Vantage Point
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-12-singapore---ceo]] on 2026-05-12._
-_Mention context:_ Joyce's contact at Vantage Point managing a 600M Indonesian family office
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`

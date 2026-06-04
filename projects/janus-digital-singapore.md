@@ -7,12 +7,11 @@ updated: 2026-01-30
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-01-30-janus-digital-singapore---cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Janus Digital Singapore
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-01-30-janus-digital-singapore---cdd]] on 2026-01-30._
-_Mention context:_ subject of the CDD session being conducted
+- [[2026-01-30-janus-digital-singapore---cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore---cdd.md`

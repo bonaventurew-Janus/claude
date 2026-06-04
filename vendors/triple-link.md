@@ -6,13 +6,12 @@ created: 2026-04-13
 updated: 2026-04-13
 status: active
 confidence: low
-sources: []
+sources: [2026-04-13-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Triple Link
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-13-marketing]] on 2026-04-13._
-_Mention context:_ leasing-platform company considered for investment/partnership
+- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`

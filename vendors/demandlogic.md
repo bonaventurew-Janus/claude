@@ -6,13 +6,12 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: []
+sources: [2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Demandlogic
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]] on 2026-03-12._
-_Mention context:_ named as a Tier 2 closest competitor, UK-based
+- [[2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.md`

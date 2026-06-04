@@ -36,3 +36,7 @@ Janus has a finished Keppel POC and an existing Singapore presence with Joyce jo
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`

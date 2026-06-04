@@ -7,13 +7,12 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # stanleyw@71capital.ae
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-22-stanley]] on 2026-05-22._
-Technical co-founder addressed as 'Stanley' / 'Dr. Jang' / 'Dr. J'; email stanleyw@71capital.ae; leads Chengdu core engineering team; speaker label 江江 in transcript
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

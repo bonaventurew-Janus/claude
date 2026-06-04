@@ -5,13 +5,12 @@ slug: consolidated-trial-balance
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: []
+sources: [2026-05-19-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Consolidated Trial Balance
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-finance]] on 2026-05-19._
-_Mention context:_ agreed entity/consolidation accounting structure
+- [[2026-05-19-finance]] — `people/bonaventure-wong/meetings/2026-05-19-finance.md`

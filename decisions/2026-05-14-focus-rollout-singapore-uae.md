@@ -36,3 +36,7 @@ Global control over laptops is 'nice to have, not a must have' given the frictio
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

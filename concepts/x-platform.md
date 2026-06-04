@@ -5,13 +5,12 @@ slug: x-platform
 created: 2026-02-06
 updated: 2026-02-06
 confidence: low
-sources: []
+sources: [2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # X Platform
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-06-pj-meeting]] on 2026-02-06._
-_Mention context:_ core technology described in the explainer
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

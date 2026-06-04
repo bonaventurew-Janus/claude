@@ -5,13 +5,12 @@ slug: vcc-variable-capital-company
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: []
+sources: [2026-03-05-singapore-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Vcc Variable Capital Company
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-05-singapore-meeting]] on 2026-03-05._
-_Mention context:_ structure DRFG is setting up in Singapore
+- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

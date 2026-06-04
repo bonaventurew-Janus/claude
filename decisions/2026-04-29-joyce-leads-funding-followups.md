@@ -36,3 +36,7 @@ Joyce wants to follow up herself to establish that she is officially on board an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`

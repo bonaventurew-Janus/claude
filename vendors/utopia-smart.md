@@ -6,13 +6,12 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: []
+sources: [2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Utopia Smart
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-03-25-rhc-janus]] on 2026-03-25._
-_Mention context:_ sensor system in the proposed Manchester POC building
+- [[2026-03-25-rhc-janus]] — `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md`

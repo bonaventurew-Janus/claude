@@ -7,12 +7,11 @@ updated: 2026-03-05
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Darren
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-05-uk]] on 2026-03-05._
-_Mention context:_ mutual connection through whom the recruiters know Bonaventure
+- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

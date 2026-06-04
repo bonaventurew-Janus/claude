@@ -36,3 +36,7 @@ Singapore is the company's primary market and the new strategic focus. People re
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

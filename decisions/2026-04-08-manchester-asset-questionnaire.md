@@ -36,3 +36,7 @@ The team has an evaluation structure for apartment operating income and cost but
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`

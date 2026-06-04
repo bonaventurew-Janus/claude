@@ -36,3 +36,7 @@ Figma has no textual representation and is token-intensive for Claude to read/wr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`

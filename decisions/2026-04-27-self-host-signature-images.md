@@ -36,3 +36,7 @@ Previously signature images were hot-linked from the Signature Hound site and re
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`

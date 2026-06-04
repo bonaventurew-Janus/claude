@@ -7,12 +7,11 @@ updated: 2026-04-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-ai-native---ceo, 2026-04-06-ai-native---ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Lysander
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-06-ai-native---ceo]] on 2026-04-06._
-_Mention context:_ non-attendee using Claude Code with Minimax and n8n; surfaced API-key governance gap
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`

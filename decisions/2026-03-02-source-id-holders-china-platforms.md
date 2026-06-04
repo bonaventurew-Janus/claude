@@ -36,3 +36,7 @@ Local ID-card-holder quotations were considered too expensive (around 50 each, p
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`

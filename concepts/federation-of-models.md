@@ -5,13 +5,12 @@ slug: federation-of-models
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: []
+sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Federation Of Models
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] on 2026-05-22._
-_Mention context:_ core AI architecture of specialized models with a supervisor
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

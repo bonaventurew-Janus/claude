@@ -7,12 +7,11 @@ updated: 2026-04-09
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Jll Technology Partnership
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-09-jll-ceo]] on 2026-04-09._
-_Mention context:_ core strategic initiative discussed
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`

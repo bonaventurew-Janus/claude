@@ -6,13 +6,12 @@ created: 2026-01-30
 updated: 2026-01-30
 status: active
 confidence: low
-sources: []
+sources: [2026-03-05-singapore-meeting, 2026-01-30-janus-digital-singapore---cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Citadel Corporate Services
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-01-30-janus-digital-singapore---cdd]] on 2026-01-30._
-_Mention context:_ firm conducting the CDD (germaine.goh, gwendolin.lee, daniel.huang @citadelcorppl.com)
+- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-01-30-janus-digital-singapore---cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore---cdd.md`

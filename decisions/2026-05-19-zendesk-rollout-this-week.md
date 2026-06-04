@@ -36,3 +36,7 @@ Zendesk is tested and working; Slack ticket submission and notifications functio
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`

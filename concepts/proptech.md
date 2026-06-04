@@ -5,13 +5,12 @@ slug: proptech
 created: 2026-03-25
 updated: 2026-03-25
 confidence: low
-sources: []
+sources: [2026-03-25-rhc]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Proptech
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-25-rhc]] on 2026-03-25._
-_Mention context:_ market category Janus is selling into
+- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`

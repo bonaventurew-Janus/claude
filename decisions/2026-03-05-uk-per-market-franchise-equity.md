@@ -36,3 +36,7 @@ The structure lets Janus raise capital locally per market and keeps a fixed dilu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

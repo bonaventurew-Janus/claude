@@ -36,3 +36,7 @@ A minimal term sheet lets Guan and Dr. Fu sign off quickly, with the SAFE left t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`

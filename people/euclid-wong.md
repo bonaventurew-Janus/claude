@@ -7,13 +7,12 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-05-18-ai-native---ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-14-adia, 2026-05-12-singapore---ceo, 2026-05-12-finance, 2026-05-12-ai-native---ceo, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-05-04-townhall, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-09-jll-ceo, 2026-04-08-you-approval-is-required-for-payment, 2026-04-08-manchester-asset, 2026-03-02-admin-support-meeting, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-20-adia---wanda, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-it-meeting, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
 ---
-
 # euclidw@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,8 +31,30 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-04-singapore-setup-in-a-box]] on 2026-06-04._
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-08-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-08-you-approval-is-required-for-payment.md`
+- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

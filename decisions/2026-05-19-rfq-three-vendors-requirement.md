@@ -36,3 +36,7 @@ The company is implementing the ISO standard, which requires at least three comp
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

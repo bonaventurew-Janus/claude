@@ -6,13 +6,12 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: []
+sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Mas
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] on 2026-05-22._
-_Mention context:_ regulator that informally endorsed Janus and is top of the regional tree
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

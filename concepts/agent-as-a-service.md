@@ -5,13 +5,12 @@ slug: agent-as-a-service
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: []
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Agent As A Service
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] on 2026-05-19._
-_Mention context:_ AI agents built on OneDA APIs sold to business units
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

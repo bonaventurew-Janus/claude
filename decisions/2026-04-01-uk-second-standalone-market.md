@@ -36,3 +36,7 @@ Singapore is already self-sustained as a standalone infrastructure; replicating 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

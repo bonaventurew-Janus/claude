@@ -36,3 +36,7 @@ Lawyers advised that the marketing executive title does not require degree attes
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`

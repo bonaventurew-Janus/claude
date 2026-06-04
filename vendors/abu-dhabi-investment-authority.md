@@ -6,13 +6,12 @@ created: 2026-02-19
 updated: 2026-02-19
 status: active
 confidence: low
-sources: []
+sources: [2026-05-01-interview---for-the-role-of-associate-investment-manager---a, 2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Abu Dhabi Investment Authority
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-02-19-sweden-call]] on 2026-02-19._
-_Mention context:_ owner of the 500-shopping-mall asset manager; Hamid is CFO
+- [[2026-05-01-interview---for-the-role-of-associate-investment-manager---a]] — `people/bonaventure-wong/meetings/2026-05-01-interview---for-the-role-of-associate-investment-manager---a.md`
+- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

@@ -5,13 +5,12 @@ slug: data-credit-rating
 created: 2026-06-03
 updated: 2026-06-03
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-06-03-nelsons-legal]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Data Credit Rating
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-03-nelsons-legal]] on 2026-06-03._
-_Mention context:_ proposed AAA-style rating for verified/auditable operating data, discussed with MAS
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`

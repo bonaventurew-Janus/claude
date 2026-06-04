@@ -36,3 +36,7 @@ Regional geopolitics in February stalled real-estate clients' investment in the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.md`

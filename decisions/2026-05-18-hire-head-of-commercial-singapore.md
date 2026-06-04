@@ -36,3 +36,7 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

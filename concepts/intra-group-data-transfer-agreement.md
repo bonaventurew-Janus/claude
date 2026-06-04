@@ -5,13 +5,12 @@ slug: intra-group-data-transfer-agreement
 created: 2026-06-04
 updated: 2026-06-04
 confidence: low
-sources: []
+sources: [2026-06-04-singapore-setup-in-a-box]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Intra Group Data Transfer Agreement
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-04-singapore-setup-in-a-box]] on 2026-06-04._
-_Mention context:_ legal document required for cross-border data handling
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

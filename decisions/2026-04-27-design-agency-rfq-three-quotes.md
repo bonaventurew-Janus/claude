@@ -36,3 +36,7 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`

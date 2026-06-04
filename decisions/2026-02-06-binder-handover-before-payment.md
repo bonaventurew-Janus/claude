@@ -36,3 +36,7 @@ Hand-delivering and walking through every document ensures the counterparty full
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

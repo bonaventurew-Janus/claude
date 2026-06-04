@@ -36,3 +36,7 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-27-meeting-to-discuss-assessment-report---simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md`

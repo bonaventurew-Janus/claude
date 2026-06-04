@@ -7,12 +7,11 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-11-simar---bonaventure, 2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Uk Market Entry
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-simar---bonaventure]] on 2026-05-11._
-_Mention context:_ next market after Singapore; Reuben brothers, Livingston, Bickford
+- [[2026-05-11-simar---bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar---bonaventure.md`
+- [[2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle]] — `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.md`

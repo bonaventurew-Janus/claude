@@ -36,3 +36,7 @@ Singapore is the testing ground to learn from the current structure, and the tea
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

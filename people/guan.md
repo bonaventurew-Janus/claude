@@ -7,12 +7,11 @@ updated: 2026-05-05
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-marketing--ceo, 2026-05-12-singapore---ceo, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Guan
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-05-singapore-market]] on 2026-05-05._
-_Mention context:_ prospective investor Joyce is meeting tonight; corresponded with Bonaventure on ROI
+- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

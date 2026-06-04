@@ -5,13 +5,12 @@ slug: outcome-based-revenue-model
 created: 2026-05-18
 updated: 2026-05-18
 confidence: low
-sources: []
+sources: [2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Outcome Based Revenue Model
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-18-townhall]] on 2026-05-18._
-_Mention context:_ core commercial positioning discussed
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

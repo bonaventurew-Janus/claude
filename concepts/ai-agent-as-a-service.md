@@ -5,13 +5,12 @@ slug: ai-agent-as-a-service
 created: 2026-05-20
 updated: 2026-05-20
 confidence: low
-sources: []
+sources: [2026-05-20-adia---wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Ai Agent As A Service
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-20-adia---wanda]] on 2026-05-20._
-_Mention context:_ discussed as a service-economics model to develop
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

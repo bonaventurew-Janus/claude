@@ -6,13 +6,12 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: []
+sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-04-27-it-meeting, 2026-05-19-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Microsoft 365
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-19-it-meeting]] on 2026-05-19._
-_Mention context:_ licensing discussed at length
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`

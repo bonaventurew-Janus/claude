@@ -36,3 +36,7 @@ Training has much fuller existing documentation and an incoming head of training
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`

@@ -36,3 +36,7 @@ WeWork was selected as the office solution; the contract terms still need to be 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

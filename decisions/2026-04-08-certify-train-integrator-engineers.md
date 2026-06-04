@@ -36,3 +36,7 @@ As an AI-native, lean company Janus wants to avoid low-margin, high-labor integr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

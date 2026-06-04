@@ -7,13 +7,12 @@ updated: 2026-02-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # bjornniclas@protonmail.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-19-sweden-call]] on 2026-02-19._
-Bjorn Niclas, Swedish contact based in San Francisco (running an influencer-score startup with partner Vincent); prospective lead for the Janus Sweden market, mentioned in 2026-02-19 Sweden call
+- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

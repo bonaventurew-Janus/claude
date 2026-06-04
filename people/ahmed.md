@@ -7,12 +7,11 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Ahmed
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-06-pj-meeting]] on 2026-02-06._
-_Mention context:_ to be transitioned in ~6 months; Lee Dung to help him understand the work
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

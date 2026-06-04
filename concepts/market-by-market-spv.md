@@ -5,13 +5,12 @@ slug: market-by-market-spv
 created: 2026-04-08
 updated: 2026-04-08
 confidence: low
-sources: []
+sources: [2026-04-08-interview---for-the-role-of-cco---brian-mort-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Market By Market Spv
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] on 2026-04-08._
-_Mention context:_ per-country local-company funding and cap-table strategy
+- [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.md`

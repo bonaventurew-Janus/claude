@@ -6,13 +6,12 @@ created: 2026-01-30
 updated: 2026-01-30
 status: active
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-12-ai-native---ceo, 2026-05-11-townhall, 2026-05-08-iso-implentation, 2026-04-29-joyce-call, 2026-04-27-marketing--ceo, 2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm, 2026-04-06-ai-native---ceo, 2026-02-09-christos---bonaventure, 2026-01-30-janus-digital-singapore---cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Fireflies
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,14 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-01-30-janus-digital-singapore---cdd]] on 2026-01-30._
-_Mention context:_ AI note-taker bot discussed during the call
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.md`
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-02-09-christos---bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos---bonaventure.md`
+- [[2026-01-30-janus-digital-singapore---cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore---cdd.md`

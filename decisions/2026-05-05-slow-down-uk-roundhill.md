@@ -36,3 +36,7 @@ Janus lacks an on-the-ground team and time-zone coverage to support UK clients (
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

@@ -7,12 +7,11 @@ updated: 2026-05-06
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-06-singapore]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Singapore White Paper
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-06-singapore]] on 2026-05-06._
-_Mention context:_ white paper Joyce is to review and sign off
+- [[2026-05-06-singapore]] — `people/bonaventure-wong/meetings/2026-05-06-singapore.md`

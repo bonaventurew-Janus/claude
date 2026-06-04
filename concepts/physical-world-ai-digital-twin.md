@@ -5,13 +5,12 @@ slug: physical-world-ai-digital-twin
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: []
+sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Physical World Ai Digital Twin
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] on 2026-03-05._
-_Mention context:_ the core tech: building digital twin / MRI optimization
+- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`

@@ -7,13 +7,12 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-14-adia, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
 ---
-
 # rosaw@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] on 2026-05-19._
-Rosa Wu, China/Singapore operations lead; primary interlocutor in CEO weekly, not on departments.yaml roster
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

@@ -5,13 +5,12 @@ slug: per-market-franchise-equity
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: []
+sources: [2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Per Market Franchise Equity
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-05-uk]] on 2026-03-05._
-_Mention context:_ core capital structure discussed at length
+- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

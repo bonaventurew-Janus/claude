@@ -6,13 +6,12 @@ created: 2026-02-09
 updated: 2026-02-09
 status: active
 confidence: low
-sources: []
+sources: [2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle, 2026-02-09-christos---bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Sequoia
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-02-09-christos---bonaventure]] on 2026-02-09._
-_Mention context:_ shareholder of the original Chinese entity
+- [[2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle]] — `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.md`
+- [[2026-02-09-christos---bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos---bonaventure.md`

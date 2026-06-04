@@ -36,3 +36,7 @@ The platform name should emerge from the overarching brand strategy. Bonaventure
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`

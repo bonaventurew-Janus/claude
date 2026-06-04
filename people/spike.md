@@ -7,12 +7,11 @@ updated: 2026-05-12
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo, 2026-05-12-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Spike
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-12-finance]] on 2026-05-12._
-_Mention context:_ awaiting visa; cannot be paid locally yet
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

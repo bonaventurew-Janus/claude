@@ -36,3 +36,7 @@ Singapore is seen as the regional lighthouse that will drive the rest of Asia-Pa
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

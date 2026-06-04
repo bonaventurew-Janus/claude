@@ -36,3 +36,7 @@ The 2.01M baseline covers many line items (security, etc.) that cannot be cut 30
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-20-roundhill-proposal]] — `people/bonaventure-wong/meetings/2026-04-20-roundhill-proposal.md`

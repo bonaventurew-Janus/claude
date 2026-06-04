@@ -36,3 +36,7 @@ Bonaventure and Simon found a workable process; standardizing now structures the
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

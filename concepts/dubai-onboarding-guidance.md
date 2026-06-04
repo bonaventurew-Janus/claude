@@ -5,13 +5,12 @@ slug: dubai-onboarding-guidance
 created: 2026-03-02
 updated: 2026-03-02
 confidence: low
-sources: []
+sources: [2026-03-02-admin-support-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Dubai Onboarding Guidance
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-02-admin-support-meeting]] on 2026-03-02._
-_Mention context:_ onboarding guidance video to be amended
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`

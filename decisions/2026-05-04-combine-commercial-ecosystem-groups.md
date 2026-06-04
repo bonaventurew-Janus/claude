@@ -36,3 +36,7 @@ Three groups under one leader was deemed unnecessary; combining business develop
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

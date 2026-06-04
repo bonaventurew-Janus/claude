@@ -7,12 +7,11 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-meetingdiscussion-with-jon-austin---online]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Ahmed Tawazi
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-meetingdiscussion-with-jon-austin---online]] on 2026-05-11._
-_Mention context:_ ex-Apple head of AI/ML research; targeted hire
+- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`

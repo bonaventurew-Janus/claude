@@ -36,3 +36,7 @@ The company needs ISO 9001 (its first management system) to prove itself in new 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

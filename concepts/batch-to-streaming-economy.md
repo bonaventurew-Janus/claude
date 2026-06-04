@@ -5,13 +5,12 @@ slug: batch-to-streaming-economy
 created: 2026-04-30
 updated: 2026-04-30
 confidence: low
-sources: []
+sources: [2026-05-18-marketing--ceo, 2026-04-30-interview---for-the-role-of-cco---alastair]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Batch To Streaming Economy
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-30-interview---for-the-role-of-cco---alastair]] on 2026-04-30._
-_Mention context:_ stated company vision
+- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-04-30-interview---for-the-role-of-cco---alastair]] — `people/bonaventure-wong/meetings/2026-04-30-interview---for-the-role-of-cco---alastair.md`

@@ -36,3 +36,7 @@ Splitting into development versus working-capital buckets lets the team track ex
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

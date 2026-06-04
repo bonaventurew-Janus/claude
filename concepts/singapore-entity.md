@@ -5,13 +5,12 @@ slug: singapore-entity
 created: 2026-04-07
 updated: 2026-04-07
 confidence: low
-sources: []
+sources: [2026-04-07-finance-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Singapore Entity
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-07-finance-ceo]] on 2026-04-07._
-_Mention context:_ discussed as possible recording entity pending tax advice
+- [[2026-04-07-finance-ceo]] — `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md`

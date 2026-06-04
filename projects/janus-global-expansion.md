@@ -7,12 +7,11 @@ updated: 2026-02-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Janus Global Expansion
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-19-sweden-call]] on 2026-02-19._
-_Mention context:_ primary subject of the call: country-by-country rollout model
+- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

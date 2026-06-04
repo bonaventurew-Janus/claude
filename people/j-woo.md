@@ -7,13 +7,12 @@ updated: 2026-01-30
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-05-singapore-meeting, 2026-01-30-janus-digital-singapore---cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # J Woo
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-01-30-janus-digital-singapore---cdd]] on 2026-01-30._
-Invited participant (myjwoo@gmail.com), did not speak in the CDD call on 2026-01-30
+- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-01-30-janus-digital-singapore---cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore---cdd.md`

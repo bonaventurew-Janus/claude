@@ -36,3 +36,7 @@ The Middle East crisis grounded flights and made some candidates go quiet; frami
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

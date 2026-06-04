@@ -36,3 +36,7 @@ After evaluating options across the registry, n8n was selected for automation. N
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`

@@ -6,13 +6,12 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 confidence: low
-sources: []
+sources: [2026-03-05-singapore-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Yakin Global
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-03-05-singapore-meeting]] on 2026-03-05._
-_Mention context:_ J Woo's company name used on office enquiry decks
+- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

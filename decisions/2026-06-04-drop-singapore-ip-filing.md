@@ -36,3 +36,7 @@ There was deemed to be nothing material to protect via IP in Singapore, and tax 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

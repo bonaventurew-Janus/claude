@@ -36,3 +36,7 @@ The candidate could have used AI to produce the 17-page written answers; the liv
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

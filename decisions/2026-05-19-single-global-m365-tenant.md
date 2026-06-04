@@ -36,3 +36,7 @@ A single tenant simplifies administration and the licensing channel (now paid by
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`

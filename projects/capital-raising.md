@@ -7,12 +7,11 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-12-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Capital Raising
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-12-finance]] on 2026-05-12._
-_Mention context:_ Singapore, UK and other market raises discussed
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

@@ -5,13 +5,12 @@ slug: ai-management-system
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: []
+sources: [2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Ai Management System
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-iso-discussion]] on 2026-05-19._
-_Mention context:_ primary subject of the meeting; ISO-style AI management system being built
+- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`

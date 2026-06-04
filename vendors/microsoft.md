@@ -6,13 +6,12 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 confidence: low
-sources: []
+sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-04-09-you-approval-is-required-for-payment]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Microsoft
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-09-you-approval-is-required-for-payment]] on 2026-04-09._
-_Mention context:_ license vendor; bulk order via official Microsoft reseller
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`

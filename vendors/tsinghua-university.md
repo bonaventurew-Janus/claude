@@ -6,13 +6,12 @@ created: 2026-04-07
 updated: 2026-04-07
 status: active
 confidence: low
-sources: []
+sources: [2026-04-07-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Tsinghua University
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-07-bonaventureahmed]] on 2026-04-07._
-_Mention context:_ top AI talent source; company has four Tsinghua PhDs
+- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`

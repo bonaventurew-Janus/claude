@@ -36,3 +36,7 @@ The materials Persegian sent were not up to the standard Janus would hand to ADI
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`

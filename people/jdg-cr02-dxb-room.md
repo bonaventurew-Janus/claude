@@ -7,13 +7,12 @@ updated: 2026-02-17
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # jdg-cr02@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] on 2026-02-17._
-DXB conference room device account; speaker label aggregates people physically in the Dubai room
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

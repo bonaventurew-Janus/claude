@@ -5,13 +5,12 @@ slug: local-currency-payroll
 created: 2026-05-12
 updated: 2026-05-12
 confidence: low
-sources: []
+sources: [2026-05-12-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Local Currency Payroll
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-12-finance]] on 2026-05-12._
-_Mention context:_ policy to cut transfer costs
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

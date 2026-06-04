@@ -36,3 +36,7 @@ The vendor (LWcom) caused friction on the first interaction, so committing annua
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

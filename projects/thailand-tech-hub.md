@@ -7,12 +7,11 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-08-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Thailand Tech Hub
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-08-bonaventureahmed]] on 2026-04-08._
-_Mention context:_ contingency tech hub via nomad visa with UAE nexus
+- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

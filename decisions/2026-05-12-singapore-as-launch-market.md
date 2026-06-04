@@ -36,3 +36,7 @@ Janus should be ahead of every market it enters to create buzz and substance for
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`

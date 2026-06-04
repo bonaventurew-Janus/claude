@@ -36,3 +36,7 @@ Bonaventure argued 'monitor' reads as passive — watching something go wrong ra
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`

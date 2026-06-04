@@ -6,13 +6,12 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo, 2026-05-12-ai-native---ceo, 2026-05-08-iso-implentation, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-it-meeting, 2026-04-27-ai-native---ceo, 2026-04-06-ai-native---ceo, 2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Notion
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,11 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-06-ai-native---ceo]] on 2026-04-06._
-_Mention context:_ operations log of standups and issues
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.md`

@@ -36,3 +36,7 @@ Most technical staff are Asia-based and unwilling to come to UAE due to the war.
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

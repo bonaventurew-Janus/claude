@@ -7,13 +7,12 @@ updated: 2026-03-01
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-20-roundhill-proposal, 2026-04-08-manchester-asset, 2026-03-01-emergency-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # rosaw@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-01-emergency-meeting]] on 2026-03-01._
-janusd.com email rosaw@; listed attendee at 2026-03-01 emergency meeting, no roster match and no speaking context
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-20-roundhill-proposal]] — `people/bonaventure-wong/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`
+- [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`

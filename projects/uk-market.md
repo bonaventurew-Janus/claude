@@ -7,12 +7,11 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-01-uk-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Uk Market
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-01-uk-market]] on 2026-04-01._
-_Mention context:_ primary subject of the meeting
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

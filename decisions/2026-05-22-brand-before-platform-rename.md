@@ -36,3 +36,7 @@ The platform name should come out of the overarching brand strategy rather than 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`

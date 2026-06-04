@@ -5,13 +5,12 @@ slug: ai-for-the-physical-world
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: []
+sources: [2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Ai For The Physical World
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-22-bonaventure-andrew]] on 2026-05-22._
-_Mention context:_ proposed overarching brand positioning
+- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`

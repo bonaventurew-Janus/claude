@@ -7,13 +7,12 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-04-27-it-meeting, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # jdg-cr01@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-06-pj-meeting]] on 2026-02-06._
-Janus Dubai conference-room / shared account (jdg-cr01), not an individual person
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

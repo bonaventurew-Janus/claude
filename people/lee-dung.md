@@ -7,12 +7,11 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-21-interview---for-the-role-of-associate-investment-banker---wa, 2026-04-07-bonaventureahmed, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Lee Dung
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-06-pj-meeting]] on 2026-02-06._
-_Mention context:_ board contact offering AI research recruiting help and connections
+- [[2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]] — `people/bonaventure-wong/meetings/2026-04-21-interview---for-the-role-of-associate-investment-banker---wa.md`
+- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

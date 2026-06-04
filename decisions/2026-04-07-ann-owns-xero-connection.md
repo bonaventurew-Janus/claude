@@ -36,3 +36,7 @@ Bonaventure needed to leave for a Singapore meeting in minutes and Ann now had t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-finance-ceo]] — `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md`

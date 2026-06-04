@@ -7,13 +7,12 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-12-marketing--ceo, 2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # jdg-cr02@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-iso-discussion]] on 2026-05-19._
-Fireflies notetaker bot account, not a human participant; no speaker turns in transcript
+- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`

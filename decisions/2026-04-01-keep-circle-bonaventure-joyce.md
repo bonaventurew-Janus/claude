@@ -36,3 +36,7 @@ It is hard to onboard someone else to the level of understanding required, so th
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

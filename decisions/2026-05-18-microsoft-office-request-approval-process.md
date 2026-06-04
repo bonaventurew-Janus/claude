@@ -36,3 +36,7 @@ Most staff can rely on Google Workspace; only customer-facing teams need Office,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

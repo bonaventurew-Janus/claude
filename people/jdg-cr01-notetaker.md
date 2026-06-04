@@ -7,13 +7,12 @@ updated: 2026-05-18
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-18-ai-native---ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 ---
-
 # jdg-cr01@janusd.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-18-ai-native---ceo]] on 2026-05-18._
-Likely a Fireflies/meeting-room notetaker bot account, not a person; no speech attributed
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`

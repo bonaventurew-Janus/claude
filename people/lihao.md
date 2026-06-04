@@ -7,12 +7,11 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Lihao
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-22-stanley]] on 2026-05-22._
-_Mention context:_ Adia contact who wants to join meetings and sponsor introductions
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

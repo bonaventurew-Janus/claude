@@ -36,3 +36,7 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

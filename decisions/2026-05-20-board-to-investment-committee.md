@@ -36,3 +36,7 @@ The board is more operational, whereas the investment committee is focused on in
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

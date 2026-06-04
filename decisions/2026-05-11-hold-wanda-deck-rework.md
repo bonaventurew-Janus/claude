@@ -36,3 +36,7 @@ Bonaventure was concerned that reworking the very abstract deck would inadverten
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

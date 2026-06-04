@@ -36,3 +36,7 @@ A CRM is a system of record that can be slotted in later as an additional signal
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`

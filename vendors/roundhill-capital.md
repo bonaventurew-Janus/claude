@@ -6,13 +6,12 @@ created: 2026-04-21
 updated: 2026-04-21
 status: active
 confidence: low
-sources: []
+sources: [2026-05-04-townhall, 2026-04-27-marketing--ceo, 2026-04-21-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Roundhill Capital
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-21-marketing]] on 2026-04-21._
-_Mention context:_ subject of the NOI/utility slide deck under revision
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`

@@ -7,13 +7,12 @@ updated: 2026-03-25
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-01-uk-market, 2026-03-25-rhc, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # William Aitken
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-25-rhc-janus]] on 2026-03-25._
-ACRS Capital (waitken@acrscapital.com); introduced Janus to Round Hill, works between Asia and Middle East; 2026-03-25 RHC/Janus meeting
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`
+- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc-janus]] — `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md`

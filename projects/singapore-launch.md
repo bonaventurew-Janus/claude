@@ -7,12 +7,11 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-18-marketing--ceo, 2026-05-18-ai-native---ceo, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Singapore Launch
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-townhall]] on 2026-05-11._
-_Mention context:_ designated first market and main near-term focus
+- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

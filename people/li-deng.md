@@ -7,12 +7,11 @@ updated: 2026-02-09
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-meetingdiscussion-with-jon-austin---online, 2026-02-09-christos---bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Li Deng
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-09-christos---bonaventure]] on 2026-02-09._
-_Mention context:_ board member, former chief AI officer of Microsoft and Citadel, helping build the team
+- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`
+- [[2026-02-09-christos---bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos---bonaventure.md`

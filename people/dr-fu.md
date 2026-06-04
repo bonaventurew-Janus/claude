@@ -7,12 +7,11 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-12-singapore---ceo, 2026-05-06-singapore, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Dr Fu
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-22-stanley]] on 2026-05-22._
-_Mention context:_ Fu family / Christina Ong, investor committing ~USD 2.5M
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-06-singapore]] — `people/bonaventure-wong/meetings/2026-05-06-singapore.md`
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

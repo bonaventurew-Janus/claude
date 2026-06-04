@@ -36,3 +36,7 @@ Translation and bite-sized training modules are the immediate priority ahead of 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

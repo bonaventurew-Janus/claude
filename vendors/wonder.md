@@ -6,13 +6,12 @@ created: 2026-05-14
 updated: 2026-05-14
 status: active
 confidence: low
-sources: []
+sources: [2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Wonder
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-14-adia]] on 2026-05-14._
-_Mention context:_ the operating company / Wonder property that is the immediate POC subject of the package
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`

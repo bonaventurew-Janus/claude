@@ -36,3 +36,7 @@ KPMG advised that Cayman is the right base for an exit/IPO into major stock exch
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`

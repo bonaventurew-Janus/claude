@@ -36,3 +36,7 @@ Amid Middle East conflict, the market (not Janus) is not committed, so capital d
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

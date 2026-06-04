@@ -36,3 +36,7 @@ The programme spans both Singapore and the UK, but it started with the Singapore
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`

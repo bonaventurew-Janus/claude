@@ -6,13 +6,12 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 confidence: low
-sources: []
+sources: [2026-04-01-uk-market, 2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Vatic
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-03-05-uk]] on 2026-03-05._
-_Mention context:_ Bonaventure's other (finance/AI) company, board-linked to Janus
+- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`
+- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

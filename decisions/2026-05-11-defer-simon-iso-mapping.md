@@ -36,3 +36,7 @@ The macro flowchart and translated knowledge base are largely complete, so the n
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

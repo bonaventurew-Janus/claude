@@ -7,12 +7,11 @@ updated: 2026-05-20
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-20-adia---wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Adia Wanda Pitch
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-20-adia---wanda]] on 2026-05-20._
-_Mention context:_ primary subject of the meeting
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

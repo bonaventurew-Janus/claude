@@ -5,13 +5,12 @@ slug: memory-engineering
 created: 2026-05-11
 updated: 2026-05-11
 confidence: low
-sources: []
+sources: [2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Memory Engineering
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-townhall]] on 2026-05-11._
-_Mention context:_ framing for the brain's compounding-memory capability
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

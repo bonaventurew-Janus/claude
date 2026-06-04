@@ -5,13 +5,12 @@ slug: ai-native-operations
 created: 2026-05-11
 updated: 2026-05-11
 confidence: low
-sources: []
+sources: [2026-05-11-simar---bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin---online]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Ai Native Operations
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-meetingdiscussion-with-jon-austin---online]] on 2026-05-11._
-_Mention context:_ building internal business processes around agentic AI
+- [[2026-05-11-simar---bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar---bonaventure.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`

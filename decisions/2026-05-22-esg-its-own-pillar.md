@@ -36,3 +36,7 @@ Andrew argued ESG is important enough in the eyes of institutional buyers and fu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`

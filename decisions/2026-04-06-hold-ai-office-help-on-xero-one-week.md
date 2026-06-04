@@ -36,3 +36,7 @@ Finance is still populating Xero and bringing Airwallex online for outbound paym
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`

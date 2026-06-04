@@ -36,3 +36,7 @@ The vendor had previously messed up the logo, so locking down a correct first sa
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`

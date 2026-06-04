@@ -5,13 +5,12 @@ slug: iso-certification
 created: 2026-03-27
 updated: 2026-03-27
 confidence: low
-sources: []
+sources: [2026-03-27-meeting-to-discuss-assessment-report---simon]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Iso Certification
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-27-meeting-to-discuss-assessment-report---simon]] on 2026-03-27._
-_Mention context:_ core subject — ISO 27001/14001/45001/9001 across multiple entities
+- [[2026-03-27-meeting-to-discuss-assessment-report---simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md`

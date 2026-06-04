@@ -36,3 +36,7 @@ Rosa is fresh, has no bad habits or competing templates, and understood the conc
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`

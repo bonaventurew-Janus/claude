@@ -36,3 +36,7 @@ Janus is where Janus adds value, so it should lead; the Persegy engineering data
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

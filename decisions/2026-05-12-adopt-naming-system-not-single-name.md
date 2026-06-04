@@ -36,3 +36,7 @@ A naming system scales across future market-specific MEOS variants and other off
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`

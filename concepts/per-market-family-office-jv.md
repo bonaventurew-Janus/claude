@@ -5,13 +5,12 @@ slug: per-market-family-office-jv
 created: 2026-04-16
 updated: 2026-04-16
 confidence: low
-sources: []
+sources: [2026-04-16-christos---janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Per Market Family Office Jv
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-16-christos---janus]] on 2026-04-16._
-_Mention context:_ core expansion model: localized entity funded by a local real-estate family office
+- [[2026-04-16-christos---janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos---janus.md`

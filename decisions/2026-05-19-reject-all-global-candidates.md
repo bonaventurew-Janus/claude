@@ -36,3 +36,7 @@ Bonaventure judged the candidate quality insufficient and the company has pivote
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

@@ -7,12 +7,11 @@ updated: 2026-04-27
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-27-marketing--ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Design Agency Rfp
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-27-marketing--ceo]] on 2026-04-27._
-_Mention context:_ brand identity agency RFP/RFQ process reviewed and approved
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`

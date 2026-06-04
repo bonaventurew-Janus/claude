@@ -6,13 +6,12 @@ created: 2026-05-04
 updated: 2026-05-04
 status: active
 confidence: low
-sources: []
+sources: [2026-05-12-singapore---ceo, 2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Orion 5
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-04-townhall]] on 2026-05-04._
-_Mention context:_ ecosystem firm whose founder Joyce will set up a meeting with
+- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

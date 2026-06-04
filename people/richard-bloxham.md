@@ -7,12 +7,11 @@ updated: 2026-04-03
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-09-jll-ceo, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Richard Bloxham
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-03-janus-intro]] on 2026-04-03._
-_Mention context:_ JLL #2 leading technology/ESG investment; Meyer suggested as an introduction
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`

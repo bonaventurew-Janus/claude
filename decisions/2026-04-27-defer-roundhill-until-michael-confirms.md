@@ -36,3 +36,7 @@ Bonaventure and William are engaging for Michael, not Tom's team, and Janus cann
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`

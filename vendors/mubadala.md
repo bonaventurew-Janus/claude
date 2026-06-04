@@ -6,13 +6,12 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: []
+sources: [2026-05-14-adia, 2026-02-06-pj-meeting, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Mubadala
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-22-stanley]] on 2026-05-22._
-_Mention context:_ named alongside Adia as a real-estate introduction target
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`

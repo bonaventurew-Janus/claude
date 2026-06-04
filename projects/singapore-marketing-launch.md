@@ -7,12 +7,11 @@ updated: 2026-05-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-19-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Singapore Marketing Launch
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-19-it-meeting]] on 2026-05-19._
-_Mention context:_ context for the white-paper form request
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`

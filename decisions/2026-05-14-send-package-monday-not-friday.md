@@ -36,3 +36,7 @@ Bonaventure reasoned that things sent on Friday go into the inbox and get forgot
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`

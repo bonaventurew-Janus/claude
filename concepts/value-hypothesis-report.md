@@ -5,13 +5,12 @@ slug: value-hypothesis-report
 created: 2026-03-12
 updated: 2026-03-12
 confidence: low
-sources: []
+sources: [2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Value Hypothesis Report
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]] on 2026-03-12._
-_Mention context:_ proposed sales door-opener asset estimating savings per portfolio
+- [[2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.md`

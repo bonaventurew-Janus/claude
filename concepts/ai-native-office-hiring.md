@@ -5,13 +5,12 @@ slug: ai-native-office-hiring
 created: 2026-02-18
 updated: 2026-02-18
 confidence: low
-sources: []
+sources: [2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Ai Native Office Hiring
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-02-18-hiring-for-ai-native-office]] on 2026-02-18._
-_Mention context:_ primary subject of the meeting
+- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

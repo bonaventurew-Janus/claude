@@ -7,13 +7,12 @@ updated: 2026-03-27
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-27-meeting-to-discuss-assessment-report---simon]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # rnp@guildhall.agency
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-27-meeting-to-discuss-assessment-report---simon]] on 2026-03-27._
-Guildhall Agency contact, no context beyond attendee list; did not speak in transcript
+- [[2026-03-27-meeting-to-discuss-assessment-report---simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md`

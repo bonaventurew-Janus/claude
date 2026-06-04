@@ -12,6 +12,11 @@ topics: []
 related: []
 swept_from: README.md
 swept_at: "2026-06-04T12:49:15Z"
+slug: inbox
+created: 2026-06-04
+captured_by: bonaventure-wong
+audience: department
+
 ---
 
 # inbox/

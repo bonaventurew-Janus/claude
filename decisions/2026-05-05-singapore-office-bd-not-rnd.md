@@ -36,3 +36,7 @@ The tech stack is mature and finished; the value is connectivity, not new develo
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

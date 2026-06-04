@@ -7,13 +7,12 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-08-interview---for-the-role-of-cco---brian-mort-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # brian.mort@btinternet.com
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -32,9 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] on 2026-04-08._
-CCO candidate; ex-Blue Prism, currently at Red Sand (sovereign on-prem agentic appliance); based in Dubai DIFC AI campus
+- [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.md`

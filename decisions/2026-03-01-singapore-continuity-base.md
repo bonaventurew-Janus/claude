@@ -36,3 +36,7 @@ Singapore is already set up (office, bank account opening in progress), there is
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`

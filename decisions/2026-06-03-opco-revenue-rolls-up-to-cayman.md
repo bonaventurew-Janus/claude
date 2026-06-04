@@ -36,3 +36,7 @@ Keeping OpCos in UAE preserves tax efficiency and substance on development since
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`

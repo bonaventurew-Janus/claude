@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-22-bonaventure-andrew]
+sources: [2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,8 @@ Bonaventure does not want Janus pigeonholed as prop tech (which depresses valuat
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`

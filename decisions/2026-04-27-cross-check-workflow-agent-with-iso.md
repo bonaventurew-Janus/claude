@@ -36,3 +36,7 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

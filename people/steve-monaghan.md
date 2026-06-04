@@ -7,12 +7,11 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Steve Monaghan
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-11-townhall]] on 2026-05-11._
-_Mention context:_ Tokyo-based CFO candidate Bonaventure is courting
+- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

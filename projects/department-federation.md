@@ -7,12 +7,11 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-12-ai-native---ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Department Federation
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-05-12-ai-native---ceo]] on 2026-05-12._
-_Mention context:_ mesh-network plan to connect department vaults
+- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`

@@ -36,3 +36,7 @@ Per-department tabs make each function its own department to manage and let lead
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

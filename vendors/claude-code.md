@@ -6,13 +6,12 @@ created: 2026-05-08
 updated: 2026-05-08
 status: active
 confidence: low
-sources: []
+sources: [2026-05-08-iso-implentation, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Claude Code
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-05-08-iso-implentation]] on 2026-05-08._
-_Mention context:_ reads/writes the vault; central to workflow
+- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

@@ -36,3 +36,7 @@ ISO documentation is the premise for everything downstream (tooling choices, spe
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`

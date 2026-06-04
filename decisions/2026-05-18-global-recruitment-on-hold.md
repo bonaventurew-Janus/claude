@@ -36,3 +36,7 @@ Joyce stated this in the morning town hall; the new recruiter is still onboardin
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`

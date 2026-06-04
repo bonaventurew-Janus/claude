@@ -36,3 +36,7 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

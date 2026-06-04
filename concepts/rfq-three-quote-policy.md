@@ -5,13 +5,12 @@ slug: rfq-three-quote-policy
 created: 2026-04-09
 updated: 2026-04-09
 confidence: low
-sources: []
+sources: [2026-04-09-you-approval-is-required-for-payment]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Rfq Three Quote Policy
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-09-you-approval-is-required-for-payment]] on 2026-04-09._
-_Mention context:_ Bonaventure's standard of three RFQs for every purchase
+- [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`

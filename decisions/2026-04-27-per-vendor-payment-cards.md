@@ -36,3 +36,7 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`

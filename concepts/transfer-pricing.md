@@ -5,13 +5,12 @@ slug: transfer-pricing
 created: 2026-03-27
 updated: 2026-03-27
 confidence: low
-sources: []
+sources: [2026-03-27-tax-advice---janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Transfer Pricing
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-03-27-tax-advice---janus-digital]] on 2026-03-27._
-_Mention context:_ EY (Prashant) to advise on arm's-length recharges between entities
+- [[2026-03-27-tax-advice---janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice---janus-digital.md`

@@ -36,3 +36,7 @@ The Middle East effectively stops decision-making from end of June through mid-S
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`

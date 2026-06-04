@@ -6,13 +6,12 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: []
+sources: [2026-04-13-marketing, 2026-04-08-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Reuben Brothers
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-04-08-bonaventureahmed]] on 2026-04-08._
-_Mention context:_ UK family with the largest data centre; prospective investor and client
+- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

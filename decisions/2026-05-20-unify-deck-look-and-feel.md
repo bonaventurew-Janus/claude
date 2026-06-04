@@ -36,3 +36,7 @@ The package should feel like a single Janus-branded deliverable rather than brok
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`

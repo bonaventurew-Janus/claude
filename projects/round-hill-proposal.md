@@ -7,12 +7,11 @@ updated: 2026-04-20
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-20-roundhill-proposal]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Round Hill Proposal
 
 Project stub. Replace this notice with real content as the project develops.
@@ -40,9 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-04-20-roundhill-proposal]] on 2026-04-20._
-_Mention context:_ primary subject of the meeting; the pitch deck being prepared
+- [[2026-04-20-roundhill-proposal]] — `people/bonaventure-wong/meetings/2026-04-20-roundhill-proposal.md`
