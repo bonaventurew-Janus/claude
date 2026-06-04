@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.93
-original_path: "C:\Users\bonav\Downloads\Corporate Tax, IPO, and Restructuring Plan.docx"
+original_path: 'C:\Users\bonav\Downloads\Corporate Tax, IPO, and Restructuring Plan.docx'
 original_size: 4267755
 original_ext: .docx
 category: docs

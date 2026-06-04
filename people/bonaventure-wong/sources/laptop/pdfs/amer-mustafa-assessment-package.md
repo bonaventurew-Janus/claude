@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Amer_Mustafa_Assessment_Package.pdf"
+original_path: 'C:\Users\bonav\Downloads\Amer_Mustafa_Assessment_Package.pdf'
 original_size: 253323
 original_ext: .pdf
 category: pdfs

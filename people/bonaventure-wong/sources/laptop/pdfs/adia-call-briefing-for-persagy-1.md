@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.82
-original_path: "C:\Users\bonav\Downloads\ADIA_Call_Briefing_for_Persagy (1).pdf"
+original_path: 'C:\Users\bonav\Downloads\ADIA_Call_Briefing_for_Persagy (1).pdf'
 original_size: 111065
 original_ext: .pdf
 category: pdfs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\Chandrakumar_Head_of_ISO_Assessment_Package.docx"
+original_path: 'C:\Users\bonav\Downloads\Chandrakumar_Head_of_ISO_Assessment_Package.docx'
 original_size: 24915
 original_ext: .docx
 category: docs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\Brian_Mort_CCO_Assessment_Package.docx"
+original_path: 'C:\Users\bonav\Downloads\Brian_Mort_CCO_Assessment_Package.docx'
 original_size: 36095
 original_ext: .docx
 category: docs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.80
-original_path: "C:\Users\bonav\Downloads\anj-fdka-cyo-1d24a134-d598.docx"
+original_path: 'C:\Users\bonav\Downloads\anj-fdka-cyo-1d24a134-d598.docx'
 original_size: 27804
 original_ext: .docx
 category: docs

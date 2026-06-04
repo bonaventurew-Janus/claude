@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\Chandrakumar_Recruitment_Meeting_Brief.docx.pdf"
+original_path: 'C:\Users\bonav\Downloads\Chandrakumar_Recruitment_Meeting_Brief.docx.pdf'
 original_size: 199292
 original_ext: .pdf
 category: pdfs

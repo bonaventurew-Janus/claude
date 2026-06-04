@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.80
-original_path: "C:\Users\bonav\Downloads\April 2026 Invoice.pdf"
+original_path: 'C:\Users\bonav\Downloads\April 2026 Invoice.pdf'
 original_size: 35301
 original_ext: .pdf
 category: pdfs

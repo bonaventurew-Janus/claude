@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\Based on the latest available data, here is the breakdown of the commercial building stock and its total utility usage in Singapore_.docx"
+original_path: 'C:\Users\bonav\Downloads\Based on the latest available data, here is the breakdown of the commercial building stock and its total utility usage in Singapore_.docx'
 original_size: 8274
 original_ext: .docx
 category: docs

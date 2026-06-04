@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\BIM_Modeler_JD.docx.pdf"
+original_path: 'C:\Users\bonav\Downloads\BIM_Modeler_JD.docx.pdf'
 original_size: 131075
 original_ext: .pdf
 category: pdfs

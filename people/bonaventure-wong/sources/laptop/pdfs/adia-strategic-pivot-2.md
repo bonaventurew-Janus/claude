@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.65
-original_path: "C:\Users\bonav\Downloads\ADIA_Strategic_Pivot.pdf"
+original_path: 'C:\Users\bonav\Downloads\ADIA_Strategic_Pivot.pdf'
 original_size: 6614400
 original_ext: .pdf
 category: pdfs

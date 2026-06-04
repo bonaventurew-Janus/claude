@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.97
-original_path: "C:\Users\bonav\Downloads\2024-11-17 UBO Declaration Report SV DSO.pdf"
+original_path: 'C:\Users\bonav\Downloads\2024-11-17 UBO Declaration Report SV DSO.pdf'
 original_size: 531282
 original_ext: .pdf
 category: pdfs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\CTO_JD_Janus_Digital.docx.pdf"
+original_path: 'C:\Users\bonav\Downloads\CTO_JD_Janus_Digital.docx.pdf'
 original_size: 226015
 original_ext: .pdf
 category: pdfs

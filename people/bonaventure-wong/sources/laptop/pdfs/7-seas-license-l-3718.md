@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.70
-original_path: "C:\Users\bonav\Downloads\7 seas license L-3718.pdf"
+original_path: 'C:\Users\bonav\Downloads\7 seas license L-3718.pdf'
 original_size: 1421279
 original_ext: .pdf
 category: pdfs

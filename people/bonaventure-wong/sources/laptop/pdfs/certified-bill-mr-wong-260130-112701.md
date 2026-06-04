@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\Certified Bill - Mr Wong_260130_112701.pdf"
+original_path: 'C:\Users\bonav\Downloads\Certified Bill - Mr Wong_260130_112701.pdf'
 original_size: 1015946
 original_ext: .pdf
 category: pdfs

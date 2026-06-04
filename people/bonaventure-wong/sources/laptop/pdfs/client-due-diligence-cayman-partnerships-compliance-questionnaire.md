@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Client Due Diligence Cayman-Partnerships Compliance Questionnaire.pdf"
+original_path: 'C:\Users\bonav\Downloads\Client Due Diligence Cayman-Partnerships Compliance Questionnaire.pdf'
 original_size: 220271
 original_ext: .pdf
 category: pdfs

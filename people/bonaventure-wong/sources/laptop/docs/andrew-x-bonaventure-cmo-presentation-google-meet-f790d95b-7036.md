@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\Andrew-x-Bonaventure-CMO-Presentation-Google-Meet-f790d95b-7036.docx"
+original_path: 'C:\Users\bonav\Downloads\Andrew-x-Bonaventure-CMO-Presentation-Google-Meet-f790d95b-7036.docx'
 original_size: 36262
 original_ext: .docx
 category: docs

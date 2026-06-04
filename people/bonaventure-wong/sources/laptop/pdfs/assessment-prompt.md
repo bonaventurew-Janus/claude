@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.60
-original_path: "C:\Users\bonav\Downloads\Assessment prompt.pdf"
+original_path: 'C:\Users\bonav\Downloads\Assessment prompt.pdf'
 original_size: 3107449
 original_ext: .pdf
 category: pdfs

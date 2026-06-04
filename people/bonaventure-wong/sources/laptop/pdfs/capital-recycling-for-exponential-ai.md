@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.80
-original_path: "C:\Users\bonav\Downloads\Capital_Recycling_For_Exponential_AI.pdf"
+original_path: 'C:\Users\bonav\Downloads\Capital_Recycling_For_Exponential_AI.pdf'
 original_size: 8280844
 original_ext: .pdf
 category: pdfs

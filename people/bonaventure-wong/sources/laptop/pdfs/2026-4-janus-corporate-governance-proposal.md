@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.80
-original_path: "C:\Users\bonav\Downloads\2026-4 Janus Corporate Governance Proposal .pdf"
+original_path: 'C:\Users\bonav\Downloads\2026-4 Janus Corporate Governance Proposal .pdf'
 original_size: 73359
 original_ext: .pdf
 category: pdfs

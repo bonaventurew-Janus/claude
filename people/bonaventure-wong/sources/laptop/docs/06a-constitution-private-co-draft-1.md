@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\06a  Constitution Private Co - Draft (1).docx"
+original_path: 'C:\Users\bonav\Downloads\06a  Constitution Private Co - Draft (1).docx'
 original_size: 139653
 original_ext: .docx
 category: docs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\2026-02-10 - COGS - 71 Capital Management.pdf"
+original_path: 'C:\Users\bonav\Downloads\2026-02-10 - COGS - 71 Capital Management.pdf'
 original_size: 417211
 original_ext: .pdf
 category: pdfs

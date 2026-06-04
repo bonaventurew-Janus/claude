@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\Andrew_Soane_Post_Presentation_Update.docx"
+original_path: 'C:\Users\bonav\Downloads\Andrew_Soane_Post_Presentation_Update.docx'
 original_size: 20018
 original_ext: .docx
 category: docs

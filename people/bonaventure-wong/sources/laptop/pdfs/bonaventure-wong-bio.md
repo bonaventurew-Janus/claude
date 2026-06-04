@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\Bonaventure_Wong_Bio.pdf"
+original_path: 'C:\Users\bonav\Downloads\Bonaventure_Wong_Bio.pdf'
 original_size: 142247
 original_ext: .pdf
 category: pdfs

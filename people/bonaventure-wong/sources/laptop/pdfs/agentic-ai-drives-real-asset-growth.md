@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.92
-original_path: "C:\Users\bonav\Downloads\Agentic AI Drives Real Asset Growth.pdf"
+original_path: 'C:\Users\bonav\Downloads\Agentic AI Drives Real Asset Growth.pdf'
 original_size: 418305
 original_ext: .pdf
 category: pdfs

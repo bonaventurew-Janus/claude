@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\06a__Constitution_Private_Co_Janus DIgital.pdf"
+original_path: 'C:\Users\bonav\Downloads\06a__Constitution_Private_Co_Janus DIgital.pdf'
 original_size: 727582
 original_ext: .pdf
 category: pdfs

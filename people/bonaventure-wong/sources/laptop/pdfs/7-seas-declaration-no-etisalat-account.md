@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\7_Seas_Declaration_No_Etisalat_Account.pdf"
+original_path: 'C:\Users\bonav\Downloads\7_Seas_Declaration_No_Etisalat_Account.pdf'
 original_size: 56794
 original_ext: .pdf
 category: pdfs

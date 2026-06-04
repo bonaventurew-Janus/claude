@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.92
-original_path: "C:\Users\bonav\Downloads\2025 SLK Consultancy v4.docx"
+original_path: 'C:\Users\bonav\Downloads\2025 SLK Consultancy v4.docx'
 original_size: 42003
 original_ext: .docx
 category: docs

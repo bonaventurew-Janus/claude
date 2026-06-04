@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.90
-original_path: "C:\Users\bonav\Downloads\71 Capital Mail - Your HARNEYS FIDUCIARY receipt [#1659-5304].pdf"
+original_path: 'C:\Users\bonav\Downloads\71 Capital Mail - Your HARNEYS FIDUCIARY receipt [#1659-5304].pdf'
 original_size: 316155
 original_ext: .pdf
 category: pdfs

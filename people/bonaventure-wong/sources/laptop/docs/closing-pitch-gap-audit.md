@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Closing_Pitch_Gap_Audit.docx"
+original_path: 'C:\Users\bonav\Downloads\Closing_Pitch_Gap_Audit.docx'
 original_size: 20923
 original_ext: .docx
 category: docs

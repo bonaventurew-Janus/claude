@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.88
-original_path: "C:\Users\bonav\Downloads\1Password-invoice-2026-02-05.pdf"
+original_path: 'C:\Users\bonav\Downloads\1Password-invoice-2026-02-05.pdf'
 original_size: 46344
 original_ext: .pdf
 category: pdfs

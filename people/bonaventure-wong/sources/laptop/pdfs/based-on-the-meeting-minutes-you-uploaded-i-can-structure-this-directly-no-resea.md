@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.75
-original_path: "C:\Users\bonav\Downloads\Based on the meeting minutes you uploaded, I can structure this directly — no research needed since all the information is in the document.pdf"
+original_path: 'C:\Users\bonav\Downloads\Based on the meeting minutes you uploaded, I can structure this directly — no research needed since all the information is in the document.pdf'
 original_size: 67267
 original_ext: .pdf
 category: pdfs

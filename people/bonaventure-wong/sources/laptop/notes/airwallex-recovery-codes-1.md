@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.99
-original_path: "C:\Users\bonav\Downloads\airwallex_recovery_codes (1).txt"
+original_path: 'C:\Users\bonav\Downloads\airwallex_recovery_codes (1).txt'
 original_size: 252
 original_ext: .txt
 category: notes

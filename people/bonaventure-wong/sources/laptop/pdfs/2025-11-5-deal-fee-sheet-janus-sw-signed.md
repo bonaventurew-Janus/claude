@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.96
-original_path: "C:\Users\bonav\Downloads\2025-11-5_Deal_Fee_Sheet_Janus_SW_(Signed).pdf"
+original_path: 'C:\Users\bonav\Downloads\2025-11-5_Deal_Fee_Sheet_Janus_SW_(Signed).pdf'
 original_size: 245938
 original_ext: .pdf
 category: pdfs

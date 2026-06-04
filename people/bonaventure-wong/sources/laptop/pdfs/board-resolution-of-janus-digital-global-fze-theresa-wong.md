@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\BOARD RESOLUTION OF JANUS DIGITAL GLOBAL FZE - Theresa Wong.pdf"
+original_path: 'C:\Users\bonav\Downloads\BOARD RESOLUTION OF JANUS DIGITAL GLOBAL FZE - Theresa Wong.pdf'
 original_size: 59400
 original_ext: .pdf
 category: pdfs

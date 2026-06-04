@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.65
-original_path: "C:\Users\bonav\Downloads\ai agnetic valuation.pdf"
+original_path: 'C:\Users\bonav\Downloads\ai agnetic valuation.pdf'
 original_size: 3807058
 original_ext: .pdf
 category: pdfs

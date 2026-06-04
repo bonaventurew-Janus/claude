@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.97
-original_path: "C:\Users\bonav\Downloads\0.5% ESOP Slide as reference 1.pdf"
+original_path: 'C:\Users\bonav\Downloads\0.5% ESOP Slide as reference 1.pdf'
 original_size: 118997
 original_ext: .pdf
 category: pdfs

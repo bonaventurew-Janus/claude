@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\COO Responsibilities for Agentic AI.docx"
+original_path: 'C:\Users\bonav\Downloads\COO Responsibilities for Agentic AI.docx'
 original_size: 6157320
 original_ext: .docx
 category: docs

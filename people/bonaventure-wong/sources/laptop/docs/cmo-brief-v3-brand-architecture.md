@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.92
-original_path: "C:\Users\bonav\Downloads\CMO_Brief_v3_Brand_Architecture.docx"
+original_path: 'C:\Users\bonav\Downloads\CMO_Brief_v3_Brand_Architecture.docx'
 original_size: 35379
 original_ext: .docx
 category: docs

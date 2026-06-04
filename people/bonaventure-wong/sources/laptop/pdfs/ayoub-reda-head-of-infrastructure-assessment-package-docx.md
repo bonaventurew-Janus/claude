@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Ayoub_Reda_Head_of_Infrastructure_Assessment_Package.docx.pdf"
+original_path: 'C:\Users\bonav\Downloads\Ayoub_Reda_Head_of_Infrastructure_Assessment_Package.docx.pdf'
 original_size: 332134
 original_ext: .pdf
 category: pdfs

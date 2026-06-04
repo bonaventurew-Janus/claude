@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.93
-original_path: "C:\Users\bonav\Downloads\2025-12-11 Janus Board Resolutions - CEO Appointment.pdf"
+original_path: 'C:\Users\bonav\Downloads\2025-12-11 Janus Board Resolutions - CEO Appointment.pdf'
 original_size: 53727
 original_ext: .pdf
 category: pdfs

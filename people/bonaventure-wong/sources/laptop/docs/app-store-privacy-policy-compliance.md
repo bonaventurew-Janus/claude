@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\App Store Privacy Policy Compliance.docx"
+original_path: 'C:\Users\bonav\Downloads\App Store Privacy Policy Compliance.docx'
 original_size: 5070028
 original_ext: .docx
 category: docs

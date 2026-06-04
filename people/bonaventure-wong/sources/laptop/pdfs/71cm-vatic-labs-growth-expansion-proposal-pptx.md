@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.82
-original_path: "C:\Users\bonav\Downloads\71CM_Vatic_Labs_Growth_Expansion_Proposal.pptx.pdf"
+original_path: 'C:\Users\bonav\Downloads\71CM_Vatic_Labs_Growth_Expansion_Proposal.pptx.pdf'
 original_size: 640703
 original_ext: .pdf
 category: pdfs

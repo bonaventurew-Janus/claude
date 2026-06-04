@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Asset-Value-Increase-Slide.pptx.pdf"
+original_path: 'C:\Users\bonav\Downloads\Asset-Value-Increase-Slide.pptx.pdf'
 original_size: 110495
 original_ext: .pdf
 category: pdfs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.82
-original_path: "C:\Users\bonav\Downloads\Board-Resolution-for-Amendment-in-Memorandum-and-Articles-of Association.docx"
+original_path: 'C:\Users\bonav\Downloads\Board-Resolution-for-Amendment-in-Memorandum-and-Articles-of Association.docx'
 original_size: 13636
 original_ext: .docx
 category: docs

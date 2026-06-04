@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\01  First Board Resolution (signed).pdf"
+original_path: 'C:\Users\bonav\Downloads\01  First Board Resolution (signed).pdf'
 original_size: 561335
 original_ext: .pdf
 category: pdfs

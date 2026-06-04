@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\2025-12-15_Janus_MSA_Updated Signed.pdf"
+original_path: 'C:\Users\bonav\Downloads\2025-12-15_Janus_MSA_Updated Signed.pdf'
 original_size: 324760
 original_ext: .pdf
 category: pdfs

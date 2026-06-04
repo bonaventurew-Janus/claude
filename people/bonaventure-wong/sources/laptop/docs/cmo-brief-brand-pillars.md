@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.92
-original_path: "C:\Users\bonav\Downloads\CMO_Brief_Brand_Pillars.docx"
+original_path: 'C:\Users\bonav\Downloads\CMO_Brief_Brand_Pillars.docx'
 original_size: 30572
 original_ext: .docx
 category: docs

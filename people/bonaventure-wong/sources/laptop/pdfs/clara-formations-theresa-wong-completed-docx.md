@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\CLARA_FORMATIONS_Theresa_Wong_COMPLETED.docx.pdf"
+original_path: 'C:\Users\bonav\Downloads\CLARA_FORMATIONS_Theresa_Wong_COMPLETED.docx.pdf'
 original_size: 150208
 original_ext: .pdf
 category: pdfs

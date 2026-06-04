@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.92
-original_path: "C:\Users\bonav\Downloads\Ayoub Reda - Cander.docx"
+original_path: 'C:\Users\bonav\Downloads\Ayoub Reda - Cander.docx'
 original_size: 376661
 original_ext: .docx
 category: docs

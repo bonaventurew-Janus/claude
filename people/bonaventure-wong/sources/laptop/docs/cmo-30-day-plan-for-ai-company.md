@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\CMO 30-Day Plan for AI Company.docx"
+original_path: 'C:\Users\bonav\Downloads\CMO 30-Day Plan for AI Company.docx'
 original_size: 3042517
 original_ext: .docx
 category: docs

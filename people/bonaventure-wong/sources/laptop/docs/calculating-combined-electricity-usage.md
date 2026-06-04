@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Calculating Combined Electricity Usage.docx"
+original_path: 'C:\Users\bonav\Downloads\Calculating Combined Electricity Usage.docx'
 original_size: 8388118
 original_ext: .docx
 category: docs

@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Autonomous_Intelligence_for_Real_Assets.pptx"
+original_path: 'C:\Users\bonav\Downloads\Autonomous_Intelligence_for_Real_Assets.pptx'
 original_size: 11422294
 original_ext: .pptx
 category: slides

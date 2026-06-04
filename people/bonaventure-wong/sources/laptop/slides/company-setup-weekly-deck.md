@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.85
-original_path: "C:\Users\bonav\Downloads\Company_Setup_Weekly_Deck.pptx"
+original_path: 'C:\Users\bonav\Downloads\Company_Setup_Weekly_Deck.pptx'
 original_size: 122408
 original_ext: .pptx
 category: slides

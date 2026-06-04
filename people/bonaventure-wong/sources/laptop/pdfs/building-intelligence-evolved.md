@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.60
-original_path: "C:\Users\bonav\Downloads\Building_Intelligence_Evolved.pdf"
+original_path: 'C:\Users\bonav\Downloads\Building_Intelligence_Evolved.pdf'
 original_size: 9233712
 original_ext: .pdf
 category: pdfs

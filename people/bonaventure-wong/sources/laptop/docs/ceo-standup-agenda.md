@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.82
-original_path: "C:\Users\bonav\Downloads\CEO_Standup_Agenda.docx"
+original_path: 'C:\Users\bonav\Downloads\CEO_Standup_Agenda.docx'
 original_size: 75550
 original_ext: .docx
 category: docs

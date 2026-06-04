@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: confidential
 sensitivity_confidence: 0.95
-original_path: "C:\Users\bonav\Downloads\Ann_Greed_FC_Assessment_Package_Updated.docx"
+original_path: 'C:\Users\bonav\Downloads\Ann_Greed_FC_Assessment_Package_Updated.docx'
 original_size: 25960
 original_ext: .docx
 category: docs
