@@ -1,0 +1,34 @@
+# Janus Prime Radiant — Department vault .gitignore
+#
+# This vault is shared across the whole department on GitHub. Anything
+# checked in is visible to every teammate. Anything matched below is kept
+# strictly local.
+
+# Per-person private content. The sensitivity classifier routes any source
+# scored `self` or `confidential` (or `dept` below 0.7 confidence) here.
+people/*/private/
+
+# Items the parser still wants a human to review before they're shareable.
+people/*/.review-queue.md
+
+# Confidential-suffix overrides (belt + braces — anything explicitly named
+# *.confidential.md never gets pushed regardless of folder).
+*.confidential.md
+
+# Local-only skill state (per-clone caches; never relevant to teammates).
+.state/
+.processed/
+
+# Obsidian per-vault config that's machine-specific (workspace layout,
+# recent-files list, etc.). The shared parts of .obsidian/ can be opted in
+# explicitly via `!.obsidian/<file>` lines below.
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
