@@ -10,9 +10,7 @@ sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Johnson Controls
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

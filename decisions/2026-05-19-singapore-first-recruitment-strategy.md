@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pivot to Singapore-first recruitment strategy
 
 ## Decision

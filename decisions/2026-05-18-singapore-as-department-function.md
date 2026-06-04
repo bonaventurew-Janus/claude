@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-05-18-ai-native---ceo]
+sources: [2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Treat the Singapore office as a department-level function
 
 ## Decision
@@ -31,7 +30,7 @@ Bonaventure and Michael agreed the repository should be centralized and departme
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-ai-native---ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+2026-05-18 · meeting [[2026-05-18-ai-native-ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Bonaventure and Michael agreed the repository should be centralized and departme
 
 ## Sources
 
-- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`

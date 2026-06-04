@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore---ceo]
+sources: [2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep the investor term sheet simple
 
 ## Decision
@@ -31,7 +30,7 @@ A minimal term sheet lets Guan and Dr. Fu sign off quickly, with the SAFE left t
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-singapore---ceo]] · decided by [[bonaventure-wong]] · owned by [[joyce-woo]]
+2026-05-12 · meeting [[2026-05-12-singapore-ceo]] · decided by [[bonaventure-wong]] · owned by [[joyce-woo]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ A minimal term sheet lets Guan and Dr. Fu sign off quickly, with the SAFE left t
 
 ## Sources
 
-- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`

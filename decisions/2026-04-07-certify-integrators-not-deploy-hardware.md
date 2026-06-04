@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Certify integrators/engineers instead of deploying own people or hardware
 
 ## Decision

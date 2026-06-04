@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Reframe audience from board to investment committee
 
 ## Decision
@@ -31,7 +30,7 @@ The board is more operational, whereas the investment committee is focused on in
 
 ## When
 
-2026-05-20 · meeting [[2026-05-20-adia---wanda]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-05-20 · meeting [[2026-05-20-adia-wanda]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The board is more operational, whereas the investment committee is focused on in
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

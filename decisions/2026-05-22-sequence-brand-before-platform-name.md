@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Finalize brand messaging before the platform rename
 
 ## Decision

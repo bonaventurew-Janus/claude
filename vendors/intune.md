@@ -10,9 +10,7 @@ sources: [2026-05-14-m365-licenses-invoice-approval-request]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Intune
 
 (Stub - auto-created from references. Pending enrichment.)

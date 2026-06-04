@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Implement ISO process via AI-native and training teams
 
 ## Decision

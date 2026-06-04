@@ -6,7 +6,7 @@ created: 2026-04-27
 updated: 2026-04-27
 status: active
 confidence: low
-sources: [2026-04-27-marketing--ceo]
+sources: [2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`

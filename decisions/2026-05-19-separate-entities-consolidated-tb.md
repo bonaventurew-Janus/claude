@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Structure each market as a separate entity with a consolidated trial balance
 
 ## Decision

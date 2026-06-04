@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Singapore office is BD and training, not R&D
 
 ## Decision

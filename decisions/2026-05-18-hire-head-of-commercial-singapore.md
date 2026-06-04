@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hire head of commercial for Singapore, not a chief commercial officer
 
 ## Decision

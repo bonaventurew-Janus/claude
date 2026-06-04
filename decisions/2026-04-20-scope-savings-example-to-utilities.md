@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Frame the OpEx-savings example around utilities only
 
 ## Decision

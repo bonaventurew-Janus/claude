@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # UK market sells the full Janus model, not just building management
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Send Wonder package now, defer broader ADIA strategy
 
 ## Decision

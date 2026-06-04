@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-18-ai-native---ceo]
+sources: [2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus on department-level knowledge bases before individual ones
 
 ## Decision
@@ -31,7 +30,7 @@ Individual knowledge bases add a layer of complexity that can be solved later; t
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-ai-native---ceo]] · decided by [[michael-bruck]]
+2026-05-18 · meeting [[2026-05-18-ai-native-ceo]] · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Individual knowledge bases add a layer of complexity that can be solved later; t
 
 ## Sources
 
-- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`

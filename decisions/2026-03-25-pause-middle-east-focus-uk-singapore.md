@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pause Middle East market, focus on Singapore and UK
 
 ## Decision

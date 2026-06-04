@@ -5,7 +5,7 @@ slug: global-holding-ipo
 created: 2026-04-16
 updated: 2026-04-16
 confidence: low
-sources: [2026-04-16-christos---janus]
+sources: [2026-04-16-christos-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-16-christos---janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos---janus.md`
+- [[2026-04-16-christos-janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos-janus.md`

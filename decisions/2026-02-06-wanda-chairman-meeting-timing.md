@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Meet Wanda chairman in early March after CNY
 
 ## Decision

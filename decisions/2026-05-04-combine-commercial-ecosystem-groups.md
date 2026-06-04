@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Combine the ecosystem-partner and commercial groups under the CCO
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Localize entities per market rather than holding-company investment
 
 ## Decision

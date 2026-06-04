@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Slow down UK / Round Hill until Singapore is established
 
 ## Decision

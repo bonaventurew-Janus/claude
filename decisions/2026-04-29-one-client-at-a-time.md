@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pursue one anchor Singapore client at a time
 
 ## Decision

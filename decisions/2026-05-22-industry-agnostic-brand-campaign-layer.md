@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep brand industry-agnostic; handle industries as campaigns
 
 ## Decision

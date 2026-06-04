@@ -6,7 +6,7 @@ created: 2026-04-30
 updated: 2026-04-30
 status: active
 confidence: low
-sources: [2026-04-30-interview---for-the-role-of-cco---alastair]
+sources: [2026-04-30-interview-for-the-role-of-cco-alastair]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-30-interview---for-the-role-of-cco---alastair]] — `people/bonaventure-wong/meetings/2026-04-30-interview---for-the-role-of-cco---alastair.md`
+- [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `people/bonaventure-wong/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`

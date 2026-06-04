@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hold global recruitment, focus all hiring on Singapore
 
 ## Decision

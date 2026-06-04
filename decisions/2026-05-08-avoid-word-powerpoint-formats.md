@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Move away from Word/PowerPoint generation toward text formats
 
 ## Decision

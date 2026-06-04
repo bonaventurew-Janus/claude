@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Use a shared Google Drive for the department in the interim
 
 ## Decision

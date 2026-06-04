@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: joyce-woo
-sources: [2026-05-18-marketing--ceo]
+sources: [2026-05-18-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead the message house with data/asset intelligence
 
 ## Decision
@@ -31,7 +30,7 @@ Joyce wants the boardroom-level, real-time data intelligence narrative up front 
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing--ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Joyce wants the boardroom-level, real-time data intelligence narrative up front 
 
 ## Sources
 
-- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`

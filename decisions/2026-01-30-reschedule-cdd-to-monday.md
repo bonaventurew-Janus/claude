@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: germaine-goh
 decided_by: bonaventure-wong
-sources: [2026-01-30-janus-digital-singapore---cdd]
+sources: [2026-01-30-janus-digital-singapore-cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Reschedule CDD session to Monday 12:00pm
 
 ## Decision
@@ -31,7 +30,7 @@ The CDD verification requires the participant's passport, which Bonaventure did 
 
 ## When
 
-2026-01-30 · meeting [[2026-01-30-janus-digital-singapore---cdd]] · decided by [[bonaventure-wong]] · owned by [[germaine-goh]]
+2026-01-30 · meeting [[2026-01-30-janus-digital-singapore-cdd]] · decided by [[bonaventure-wong]] · owned by [[germaine-goh]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The CDD verification requires the participant's passport, which Bonaventure did 
 
 ## Sources
 
-- [[2026-01-30-janus-digital-singapore---cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore---cdd.md`
+- [[2026-01-30-janus-digital-singapore-cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore-cdd.md`

@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore---ceo]
+sources: [2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Deprioritize Keppel, pivot to opening new clients
 
 ## Decision
@@ -31,7 +30,7 @@ Keppel is stalled by an internal ownership/people problem and the ongoing region
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-singapore---ceo]] · decided by [[bonaventure-wong]]
+2026-05-12 · meeting [[2026-05-12-singapore-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Keppel is stalled by an internal ownership/people problem and the ongoing region
 
 ## Sources
 
-- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Use messaging variant A (narrative, partner-facing)
 
 ## Decision

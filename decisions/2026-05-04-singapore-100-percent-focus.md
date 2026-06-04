@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Singapore is the company's 100% focus market; UK deferred
 
 ## Decision

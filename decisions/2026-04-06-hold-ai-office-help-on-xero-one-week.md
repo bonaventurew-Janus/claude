@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-06-ai-native---ceo]
+sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hold AI Office support for Xero/finance setup by one week
 
 ## Decision
@@ -31,7 +30,7 @@ Finance is still populating Xero and bringing Airwallex online for outbound paym
 
 ## When
 
-2026-04-06 · meeting [[2026-04-06-ai-native---ceo]] · decided by [[bonaventure-wong]]
+2026-04-06 · meeting [[2026-04-06-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Finance is still populating Xero and bringing Airwallex online for outbound paym
 
 ## Sources
 
-- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`

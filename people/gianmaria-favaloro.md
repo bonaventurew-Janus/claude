@@ -7,7 +7,7 @@ updated: 2026-03-27
 departments: []
 status: stub
 confidence: low
-sources: [2026-03-27-tax-advice---janus-digital]
+sources: [2026-03-27-tax-advice-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-27-tax-advice---janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice---janus-digital.md`
+- [[2026-03-27-tax-advice-janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md`

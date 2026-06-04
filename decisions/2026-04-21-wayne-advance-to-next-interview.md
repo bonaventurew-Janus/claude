@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]
+sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Advance Wayne to a follow-up interview and assessment
 
 ## Decision
@@ -31,7 +30,7 @@ The CEO was encouraged by Wayne's domain expertise, honesty about what he does/d
 
 ## When
 
-2026-04-21 · meeting [[2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]] · decided by [[bonaventure-wong]]
+2026-04-21 · meeting [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The CEO was encouraged by Wayne's domain expertise, honesty about what he does/d
 
 ## Sources
 
-- [[2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]] — `people/bonaventure-wong/meetings/2026-04-21-interview---for-the-role-of-associate-investment-banker---wa.md`
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `people/bonaventure-wong/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`

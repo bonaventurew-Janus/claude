@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing--ceo]
+sources: [2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Use Singapore as the launch market to create buzz
 
 ## Decision
@@ -31,7 +30,7 @@ Janus should be ahead of every market it enters to create buzz and substance for
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[bonaventure-wong]]
+2026-05-12 · meeting [[2026-05-12-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Janus should be ahead of every market it enters to create buzz and substance for
 
 ## Sources
 
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`

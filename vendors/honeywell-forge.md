@@ -10,9 +10,7 @@ sources: [2026-04-13-marketing]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Honeywell Forge
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

@@ -7,7 +7,7 @@ updated: 2026-05-20
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

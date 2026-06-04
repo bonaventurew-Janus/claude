@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Put CTO hiring on hold until multiple markets are live
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Present the deck live and leave it behind rather than sending ahead
 
 ## Decision

@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-11-simar---bonaventure]
+sources: [2026-05-11-simar-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-11-simar---bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar---bonaventure.md`
+- [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`

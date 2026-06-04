@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Start with Keppel, hold off on Capital Land
 
 ## Decision

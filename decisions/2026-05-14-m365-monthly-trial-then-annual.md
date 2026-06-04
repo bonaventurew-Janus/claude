@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Start M365 on 10 monthly licences before committing annually
 
 ## Decision

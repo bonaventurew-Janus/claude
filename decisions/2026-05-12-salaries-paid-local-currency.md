@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pay staff with local accounts in local currency
 
 ## Decision

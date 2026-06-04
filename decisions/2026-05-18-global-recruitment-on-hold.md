@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
-sources: [2026-05-18-marketing--ceo]
+sources: [2026-05-18-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Hold global recruitment until recruiter onboards
 
 ## Decision
@@ -31,7 +30,7 @@ Joyce stated this in the morning town hall; the new recruiter is still onboardin
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing--ceo]] · decided by [[joyce-woo]]
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[joyce-woo]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Joyce stated this in the morning town hall; the new recruiter is still onboardin
 
 ## Sources
 
-- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`

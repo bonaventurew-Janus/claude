@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # In-person binder handover precedes 400k payment
 
 ## Decision

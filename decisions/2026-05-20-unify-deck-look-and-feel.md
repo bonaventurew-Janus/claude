@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Run all content through one Claude deck skill for consistent styling
 
 ## Decision
@@ -31,7 +30,7 @@ The package should feel like a single Janus-branded deliverable rather than brok
 
 ## When
 
-2026-05-20 · meeting [[2026-05-20-adia---wanda]] · decided by [[andrew-soane]]
+2026-05-20 · meeting [[2026-05-20-adia-wanda]] · decided by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The package should feel like a single Janus-branded deliverable rather than brok
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Roll out Zendesk IT service desk this week
 
 ## Decision

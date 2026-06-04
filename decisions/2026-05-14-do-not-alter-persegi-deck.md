@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Leave Persegi's operator-level deck unchanged
 
 ## Decision

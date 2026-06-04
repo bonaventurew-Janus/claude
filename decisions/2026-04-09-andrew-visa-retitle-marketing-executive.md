@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Re-title Andrew's visa role to Marketing Executive
 
 ## Decision

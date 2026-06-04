@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-04-06-ai-native---ceo]
+sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Adopt n8n for workflow automation and Nemo Claw for enterprise agents
 
 ## Decision
@@ -31,7 +30,7 @@ After evaluating options across the registry, n8n was selected for automation. N
 
 ## When
 
-2026-04-06 · meeting [[2026-04-06-ai-native---ceo]] · decided by [[michael-bruck]]
+2026-04-06 · meeting [[2026-04-06-ai-native-ceo]] · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ After evaluating options across the registry, n8n was selected for automation. N
 
 ## Sources
 
-- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`

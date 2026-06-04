@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Stay on Xero and eliminate manual handling
 
 ## Decision

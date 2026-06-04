@@ -7,7 +7,7 @@ updated: 2026-05-01
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-01-interview---for-the-role-of-associate-investment-manager---a]
+sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-01-interview---for-the-role-of-associate-investment-manager---a]] — `people/bonaventure-wong/meetings/2026-05-01-interview---for-the-role-of-associate-investment-manager---a.md`
+- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `people/bonaventure-wong/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`

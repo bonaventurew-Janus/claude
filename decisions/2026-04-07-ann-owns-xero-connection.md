@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Ann to take over completing the Xero connection
 
 ## Decision

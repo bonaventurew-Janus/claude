@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Certify and train clients'/integrators' engineers rather than deploy own labor
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Fix glass-one logo and do frosting first as template
 
 ## Decision

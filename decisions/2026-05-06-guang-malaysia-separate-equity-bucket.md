@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Malaysia introductions handled as a separate equity bucket, not Singapore P&L
 
 ## Decision

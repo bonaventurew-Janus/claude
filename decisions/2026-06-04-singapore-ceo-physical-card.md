@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Issue a physical Airwallex card to the Singapore CEO
 
 ## Decision

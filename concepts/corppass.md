@@ -8,9 +8,7 @@ sensitivity: dept
 stub: true
 sources: [2026-03-05-singapore-meeting]
 captured_by: bonaventure-wong
-
 ---
-
 # Corppass
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

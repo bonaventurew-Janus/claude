@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Order package Janus-first, Persegy-last
 
 ## Decision
@@ -31,7 +30,7 @@ Janus is where Janus adds value, so it should lead; the Persegy engineering data
 
 ## When
 
-2026-05-20 · meeting [[2026-05-20-adia---wanda]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-05-20 · meeting [[2026-05-20-adia-wanda]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Janus is where Janus adds value, so it should lead; the Persegy engineering data
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

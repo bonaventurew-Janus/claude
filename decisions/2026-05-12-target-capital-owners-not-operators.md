@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing--ceo]
+sources: [2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Position Janus at the capital/board level, not the operator level
 
 ## Decision
@@ -31,7 +30,7 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-05-12 · meeting [[2026-05-12-marketing-ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 
 ## Sources
 
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`

@@ -10,9 +10,7 @@ sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
-
 ---
-
 # Pm Workflow Agent
 
 (Stub - auto-created from references. Pending enrichment.)

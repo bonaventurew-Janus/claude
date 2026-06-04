@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Source ID card holders via Chinese platforms
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Let Simon run AI-native pass before drilling down with Rosa on ISO mapping
 
 ## Decision

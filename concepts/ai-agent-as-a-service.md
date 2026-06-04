@@ -5,7 +5,7 @@ slug: ai-agent-as-a-service
 created: 2026-05-20
 updated: 2026-05-20
 confidence: low
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

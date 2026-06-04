@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Joyce owns the Singapore 'setup in the box'
 
 ## Decision

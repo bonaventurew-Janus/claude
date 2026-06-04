@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Terminate the Executive Centre UAE contract
 
 ## Decision

@@ -10,9 +10,7 @@ sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-04-09-you-appr
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Windows Pro
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

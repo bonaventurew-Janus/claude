@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Matthew to start on Singapore developer roles
 
 ## Decision

@@ -10,9 +10,7 @@ sources: [2026-05-11-townhall]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
-
 ---
-
 # Round Hill Uk Poc
 
 (Stub - auto-created from references. Pending enrichment.)

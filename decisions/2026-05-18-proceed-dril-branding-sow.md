@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: joyce-woo
-sources: [2026-05-18-marketing--ceo]
+sources: [2026-05-18-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Proceed with the Dril branding SOW
 
 ## Decision
@@ -31,7 +30,7 @@ Joyce wants to lock down brand identity before moving ahead and is comfortable w
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing--ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Joyce wants to lock down brand identity before moving ahead and is comfortable w
 
 ## Sources
 
-- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`

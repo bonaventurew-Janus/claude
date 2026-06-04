@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Finalize brand pillars before renaming the platform
 
 ## Decision

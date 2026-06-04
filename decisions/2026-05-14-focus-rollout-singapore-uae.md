@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Focus licensing/device rollout on Singapore and UAE
 
 ## Decision

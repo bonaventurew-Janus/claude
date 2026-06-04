@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-05-20-adia---wanda]
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Frame the $900M figure as capital-valuation uplift
 
 ## Decision
@@ -31,7 +30,7 @@ The figure is not operating savings (those are ~213M yuan / $46M); the $900M is 
 
 ## When
 
-2026-05-20 · meeting [[2026-05-20-adia---wanda]] · decided by [[andrew-soane]]
+2026-05-20 · meeting [[2026-05-20-adia-wanda]] · decided by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The figure is not operating savings (those are ~213M yuan / $46M); the $900M is 
 
 ## Sources
 
-- [[2026-05-20-adia---wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia---wanda.md`
+- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

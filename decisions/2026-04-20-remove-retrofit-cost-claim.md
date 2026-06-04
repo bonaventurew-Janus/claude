@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Remove the avoided-retrofit-cost claim from the deck
 
 ## Decision

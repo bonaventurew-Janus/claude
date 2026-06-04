@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pilot the source-first approach with Rosa instead of Michael/Jihad
 
 ## Decision

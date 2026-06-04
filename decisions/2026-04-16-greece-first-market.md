@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-16-christos---janus]
+sources: [2026-04-16-christos-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Start expansion with Greece via Christos
 
 ## Decision
@@ -31,7 +30,7 @@ Christos knows all the institutional and family-office players in Greece and is 
 
 ## When
 
-2026-04-16 · meeting [[2026-04-16-christos---janus]] · decided by [[bonaventure-wong]]
+2026-04-16 · meeting [[2026-04-16-christos-janus]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Christos knows all the institutional and family-office players in Greece and is 
 
 ## Sources
 
-- [[2026-04-16-christos---janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos---janus.md`
+- [[2026-04-16-christos-janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos-janus.md`

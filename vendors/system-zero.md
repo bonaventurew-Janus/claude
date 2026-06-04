@@ -10,9 +10,7 @@ sources: [2026-05-18-townhall]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # System Zero
 
 (Stub - auto-created from references. Pending enrichment.)

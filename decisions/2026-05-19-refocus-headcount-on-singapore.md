@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Refocus hiring and headcount on Singapore, hold UAE
 
 ## Decision

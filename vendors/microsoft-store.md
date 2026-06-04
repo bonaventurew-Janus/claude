@@ -10,9 +10,7 @@ sources: [2026-04-09-you-approval-is-required-for-payment]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Microsoft Store
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pause UAE local business, emphasize Singapore and UK
 
 ## Decision

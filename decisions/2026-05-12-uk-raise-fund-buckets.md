@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Account UK GBP 5M raise as 1.5M development and 3.5M working capital
 
 ## Decision

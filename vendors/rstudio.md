@@ -10,9 +10,7 @@ sources: [2026-04-29-joyce-call]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Rstudio
 
 (Stub - auto-created from references. Pending enrichment.)

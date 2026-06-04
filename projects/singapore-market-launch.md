@@ -7,7 +7,7 @@ updated: 2026-05-26
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-26-90-day-plan-presentation---jon-austin]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-26-90-day-plan-presentation---jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation---jon-austin.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

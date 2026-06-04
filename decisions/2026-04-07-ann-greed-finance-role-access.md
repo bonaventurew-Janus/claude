@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Grant Ann Greed finance-role access in Xero
 
 ## Decision

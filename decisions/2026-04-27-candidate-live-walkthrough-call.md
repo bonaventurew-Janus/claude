@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Run a live walkthrough call with the Singapore candidate
 
 ## Decision

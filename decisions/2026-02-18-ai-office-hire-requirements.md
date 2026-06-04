@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling
 
 ## Decision

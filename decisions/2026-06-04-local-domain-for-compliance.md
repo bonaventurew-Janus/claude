@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 ---
-
 # Use local Singapore domain only where compliance requires
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Start ISO mapping with one simple sample flow via Simon
 
 ## Decision

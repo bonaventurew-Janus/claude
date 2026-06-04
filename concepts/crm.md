@@ -8,9 +8,7 @@ sensitivity: dept
 stub: true
 sources: [2026-04-21-marketing]
 captured_by: bonaventure-wong
-
 ---
-
 # Crm
 
 (Stub - auto-created from references. Pending enrichment.)

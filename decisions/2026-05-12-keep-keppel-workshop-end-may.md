@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore---ceo]
+sources: [2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Run Keppel workshop end of May
 
 ## Decision
@@ -31,7 +30,7 @@ The workshop is already ongoing so it is worth completing; Janus attends as engi
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-singapore---ceo]] · decided by [[bonaventure-wong]]
+2026-05-12 · meeting [[2026-05-12-singapore-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The workshop is already ongoing so it is worth completing; Janus attends as engi
 
 ## Sources
 
-- [[2026-05-12-singapore---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore---ceo.md`
+- [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`

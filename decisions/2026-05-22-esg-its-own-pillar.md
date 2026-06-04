@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # ESG / sustainability elevated to its own pillar
 
 ## Decision

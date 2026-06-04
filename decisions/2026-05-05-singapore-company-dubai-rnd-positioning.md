@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Position Janus as a Singapore company with Dubai R&D
 
 ## Decision

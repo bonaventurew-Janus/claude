@@ -7,7 +7,7 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-08-interview---for-the-role-of-cco---brian-mort-online]
+sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.md`
+- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

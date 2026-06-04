@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # First AI Native office hire is junior, not senior
 
 ## Decision

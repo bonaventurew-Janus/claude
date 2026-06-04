@@ -7,7 +7,7 @@ updated: 2026-03-05
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-simar---bonaventure, 2026-05-05-singapore-market, 2026-04-16-christos---janus, 2026-03-05-uk]
+sources: [2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-05-05-singapore-market, 2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-simar---bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar---bonaventure.md`
+- [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-04-16-christos-janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos-janus.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
-- [[2026-04-16-christos---janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos---janus.md`
 - [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

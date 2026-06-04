@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Introduce approval process for Microsoft Office licences
 
 ## Decision

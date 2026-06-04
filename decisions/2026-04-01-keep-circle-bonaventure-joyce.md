@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keep the playbook between Bonaventure and Joyce for now
 
 ## Decision

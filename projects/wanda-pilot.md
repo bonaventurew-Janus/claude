@@ -10,9 +10,7 @@ sources: [2026-02-06-pj-meeting]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
-
 ---
-
 # Wanda Pilot
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

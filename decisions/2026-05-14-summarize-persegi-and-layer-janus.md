@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Summarize Persegi material and layer Janus narrative on top
 
 ## Decision

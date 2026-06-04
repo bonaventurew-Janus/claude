@@ -10,9 +10,7 @@ sources: [2026-05-05-singapore-market, 2026-04-27-p-to-j-transition-ceo-weekly-m
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Chatgpt
 
 (Stub - auto-created from references. Pending enrichment.)

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Prioritise English translation and training prep over ISO work
 
 ## Decision

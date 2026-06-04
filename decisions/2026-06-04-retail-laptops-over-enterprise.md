@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Buy retail laptops instead of enterprise hardware for Singapore
 
 ## Decision

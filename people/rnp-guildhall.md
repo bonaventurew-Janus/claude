@@ -7,7 +7,7 @@ updated: 2026-03-27
 departments: []
 status: stub
 confidence: low
-sources: [2026-03-27-meeting-to-discuss-assessment-report---simon]
+sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-27-meeting-to-discuss-assessment-report---simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md`
+- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`

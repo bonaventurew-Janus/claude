@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing--ceo]
+sources: [2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Slow Roundhill/Fairfax expectations until Michael confirms
 
 ## Decision
@@ -31,7 +30,7 @@ Bonaventure and William are engaging for Michael, not Tom's team, and Janus cann
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing--ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Bonaventure and William are engaging for Michael, not Tom's team, and Janus cann
 
 ## Sources
 
-- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`

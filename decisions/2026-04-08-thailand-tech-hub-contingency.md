@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Stand up a Thailand tech hub as contingency if conflict continues
 
 ## Decision

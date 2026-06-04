@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 confidence: low
-sources: [2026-05-11-simar---bonaventure]
+sources: [2026-05-11-simar-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-11-simar---bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar---bonaventure.md`
+- [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`

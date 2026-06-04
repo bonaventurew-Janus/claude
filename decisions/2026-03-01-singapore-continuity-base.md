@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Use Singapore as continuity base if UAE deteriorates
 
 ## Decision

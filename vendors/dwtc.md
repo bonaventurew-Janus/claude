@@ -6,7 +6,7 @@ created: 2026-03-27
 updated: 2026-03-27
 status: active
 confidence: low
-sources: [2026-04-07-bonaventureahmed, 2026-03-27-tax-advice---janus-digital]
+sources: [2026-03-27-tax-advice-janus-digital, 2026-04-07-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-03-27-tax-advice-janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md`
 - [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
-- [[2026-03-27-tax-advice---janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice---janus-digital.md`

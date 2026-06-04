@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: [2026-03-27-meeting-to-discuss-assessment-report---simon]
+sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Extend a job offer to Simon and relocate him to Dubai
 
 ## Decision
@@ -31,7 +30,7 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## When
 
-2026-03-27 · meeting [[2026-03-27-meeting-to-discuss-assessment-report---simon]] · decided by [[bonaventure-wong]] · owned by [[mariam-mahmood]]
+2026-03-27 · meeting [[2026-03-27-meeting-to-discuss-assessment-report-simon]] · decided by [[bonaventure-wong]] · owned by [[mariam-mahmood]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## Sources
 
-- [[2026-03-27-meeting-to-discuss-assessment-report---simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md`
+- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`

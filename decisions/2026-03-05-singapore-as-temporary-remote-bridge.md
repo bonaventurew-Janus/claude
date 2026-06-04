@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Treat Singapore as a temporary remote bridge
 
 ## Decision

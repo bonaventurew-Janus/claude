@@ -10,9 +10,7 @@ sources: [2026-05-08-iso-implentation]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Draw Io
 
 (Stub - auto-created from references. Pending enrichment.)

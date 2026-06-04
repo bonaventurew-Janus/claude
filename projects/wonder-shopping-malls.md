@@ -7,7 +7,7 @@ updated: 2026-02-09
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-02-09-christos---bonaventure]
+sources: [2026-02-09-christos-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-02-09-christos---bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos---bonaventure.md`
+- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`

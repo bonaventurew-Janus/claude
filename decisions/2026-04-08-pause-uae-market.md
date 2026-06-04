@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Pause the UAE market and shift capital allocation to Singapore
 
 ## Decision

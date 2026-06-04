@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: joyce-woo
-sources: [2026-05-18-marketing--ceo]
+sources: [2026-05-18-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Push the Singapore roundtable to early September
 
 ## Decision
@@ -31,7 +30,7 @@ The Middle East effectively stops decision-making from end of June through mid-S
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing--ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[joyce-woo]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The Middle East effectively stops decision-making from end of June through mid-S
 
 ## Sources
 
-- [[2026-05-18-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing--ceo.md`
+- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`

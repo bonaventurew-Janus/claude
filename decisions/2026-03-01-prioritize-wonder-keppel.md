@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Prioritize Wonder and Keppel; deprioritize low-value work
 
 ## Decision

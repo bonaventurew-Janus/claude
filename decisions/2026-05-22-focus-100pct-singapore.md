@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus all hiring and effort on Singapore
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Put white-paper form and website rebuild on hold
 
 ## Decision

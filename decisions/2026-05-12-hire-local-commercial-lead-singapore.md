@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing--ceo]
+sources: [2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hire a local commercial lead in Singapore while continuing global CCO search
 
 ## Decision
@@ -31,7 +30,7 @@ A global CCO has not been found, and each market is its own market needing on-th
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[bonaventure-wong]]
+2026-05-12 · meeting [[2026-05-12-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ A global CCO has not been found, and each market is its own market needing on-th
 
 ## Sources
 
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`

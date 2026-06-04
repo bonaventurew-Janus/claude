@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Onboard each local entity to WeWork before securing office space
 
 ## Decision

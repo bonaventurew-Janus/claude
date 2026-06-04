@@ -10,9 +10,7 @@ sources: [2026-06-04-singapore-setup-in-a-box]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Docusign
 
 (Stub - auto-created from references. Pending enrichment.)

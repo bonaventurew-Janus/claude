@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Standardize source/input/output as the protected 'capsule' skill
 
 ## Decision

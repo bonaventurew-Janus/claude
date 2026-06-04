@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Gate the PM workflow agent on Michael and Simon review
 
 ## Decision

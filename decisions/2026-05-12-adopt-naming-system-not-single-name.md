@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-05-12-marketing--ceo]
+sources: [2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Adopt a product naming system rather than one name for everything
 
 ## Decision
@@ -31,7 +30,7 @@ A naming system scales across future market-specific MEOS variants and other off
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[andrew-soane]]
+2026-05-12 · meeting [[2026-05-12-marketing-ceo]] · decided by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ A naming system scales across future market-specific MEOS variants and other off
 
 ## Sources
 
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`

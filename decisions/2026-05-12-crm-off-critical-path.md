@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-12-ai-native---ceo]
+sources: [2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep CRM off the critical path for marketing rollout
 
 ## Decision
@@ -31,7 +30,7 @@ A CRM is a system of record that can be slotted in later as an additional signal
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-ai-native---ceo]] · decided by [[michael-bruck]]
+2026-05-12 · meeting [[2026-05-12-ai-native-ceo]] · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ A CRM is a system of record that can be slotted in later as an additional signal
 
 ## Sources
 
-- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

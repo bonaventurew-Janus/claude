@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # ISO 9001 process documentation is the company's top priority, starting today
 
 ## Decision

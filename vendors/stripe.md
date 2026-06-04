@@ -10,9 +10,7 @@ sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # Stripe
 
 (Stub - auto-created from references. Pending enrichment.)

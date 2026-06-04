@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Put the AI model at the apex of the brand message house
 
 ## Decision

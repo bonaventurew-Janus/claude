@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Make Singapore the first market focus for marketing
 
 ## Decision

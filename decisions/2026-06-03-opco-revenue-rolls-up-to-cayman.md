@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # OpCos retained in UAE; revenue rolls up to Cayman for exit
 
 ## Decision

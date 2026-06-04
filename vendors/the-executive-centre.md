@@ -10,9 +10,7 @@ sources: [2026-03-05-singapore-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-
 ---
-
 # The Executive Centre
 
 (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)

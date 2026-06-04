@@ -5,7 +5,7 @@ slug: streaming-economy
 created: 2026-04-03
 updated: 2026-04-03
 confidence: low
-sources: [2026-05-01-interview---for-the-role-of-associate-investment-manager---a, 2026-04-03-janus-intro]
+sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-01-interview---for-the-role-of-associate-investment-manager---a]] — `people/bonaventure-wong/meetings/2026-05-01-interview---for-the-role-of-associate-investment-manager---a.md`
+- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `people/bonaventure-wong/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
 - [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`

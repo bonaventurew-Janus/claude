@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-04-06-ai-native---ceo]
+sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Leave Asana outside the AI registry
 
 ## Decision
@@ -31,7 +30,7 @@ Asana surfaced organically among teams (Lysander, the sandbox project board), an
 
 ## When
 
-2026-04-06 · meeting [[2026-04-06-ai-native---ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+2026-04-06 · meeting [[2026-04-06-ai-native-ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Asana surfaced organically among teams (Lysander, the sandbox project board), an
 
 ## Sources
 
-- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`

@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-meetingdiscussion-with-jon-austin---online]
+sources: [2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`

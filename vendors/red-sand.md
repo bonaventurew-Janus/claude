@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: [2026-04-08-interview---for-the-role-of-cco---brian-mort-online]
+sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-08-interview---for-the-role-of-cco---brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.md`
+- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

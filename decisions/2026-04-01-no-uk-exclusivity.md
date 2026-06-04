@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # No exclusivity for any single UK property owner
 
 ## Decision

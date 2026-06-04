@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Structure budget as one tab per department reporting to CEO
 
 ## Decision

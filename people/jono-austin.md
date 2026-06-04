@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-meetingdiscussion-with-jon-austin---online, 2026-05-26-90-day-plan-presentation---jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-meetingdiscussion-with-jon-austin---online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin---online.md`
-- [[2026-05-26-90-day-plan-presentation---jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation---jon-austin.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

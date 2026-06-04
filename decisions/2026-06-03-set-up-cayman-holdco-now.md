@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Set up the Cayman Holdco now rather than later
 
 ## Decision

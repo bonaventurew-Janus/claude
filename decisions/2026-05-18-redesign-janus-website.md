@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-18-ai-native---ceo]
+sources: [2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Redesign the website (HTML to TypeScript/React) rather than just add a landing page
 
 ## Decision
@@ -31,7 +30,7 @@ While building the Singapore landing page in Claude Code, they discovered it cou
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-ai-native---ceo]] · decided by [[michael-bruck]]
+2026-05-18 · meeting [[2026-05-18-ai-native-ceo]] · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ While building the Singapore landing page in Claude Code, they discovered it cou
 
 ## Sources
 
-- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`

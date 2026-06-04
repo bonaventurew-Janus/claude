@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-ai-native---ceo]
+sources: [2026-04-27-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # RFQ process requires minimum three comparable quotes
 
 ## Decision
@@ -31,7 +30,7 @@ ISO 9004 does not permit selecting a vendor on a claimed best price alone; three
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-ai-native---ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ ISO 9004 does not permit selecting a vendor on a claimed best price alone; three
 
 ## Sources
 
-- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`

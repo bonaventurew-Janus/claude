@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing--ceo]
+sources: [2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus on Singapore as the primary market
 
 ## Decision
@@ -31,7 +30,7 @@ Janus has a finished Keppel POC and an existing Singapore presence with Joyce jo
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing--ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Janus has a finished Keppel POC and an existing Singapore presence with Joyce jo
 
 ## Sources
 
-- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`

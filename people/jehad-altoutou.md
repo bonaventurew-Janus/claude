@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-18-townhall, 2026-05-18-ai-native---ceo, 2026-05-12-marketing--ceo, 2026-05-12-finance, 2026-05-12-ai-native---ceo, 2026-05-11-townhall, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-08-clo-discussion, 2026-04-06-ai-native---ceo, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-it-meeting, 2026-05-19-iso-discussion]
+sources: [2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-12-marketing-ceo, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-08-clo-discussion, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-it-meeting, 2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,17 +30,17 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
-- [[2026-05-18-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native---ceo.md`
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
 - [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`
-- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
 - [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
 - [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
 - [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
-- [[2026-04-06-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native---ceo.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`

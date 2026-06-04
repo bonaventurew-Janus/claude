@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # WeWork to waive meeting-room credit overages for two months
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Approve the Microsoft license payment for now
 
 ## Decision

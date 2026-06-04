@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Hold on reworking the Wanda deck pending more information
 
 ## Decision

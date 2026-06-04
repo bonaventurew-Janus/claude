@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-05-12-ai-native---ceo]
+sources: [2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Start next brain rollout with Training, not Marketing
 
 ## Decision
@@ -31,7 +30,7 @@ Training has much fuller existing documentation and an incoming head of training
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-ai-native---ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+2026-05-12 · meeting [[2026-05-12-ai-native-ceo]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Training has much fuller existing documentation and an incoming head of training
 
 ## Sources
 
-- [[2026-05-12-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native---ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

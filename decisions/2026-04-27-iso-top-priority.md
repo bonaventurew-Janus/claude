@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-ai-native---ceo]
+sources: [2026-04-27-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # ISO implementation is current top priority
 
 ## Decision
@@ -31,7 +30,7 @@ ISO documentation is the premise for everything downstream (tooling choices, spe
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-ai-native---ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ ISO documentation is the premise for everything downstream (tooling choices, spe
 
 ## Sources
 
-- [[2026-04-27-ai-native---ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native---ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`

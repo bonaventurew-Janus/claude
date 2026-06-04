@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing--ceo]
+sources: [2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Proceed with two shortlisted agencies but document three quotes
 
 ## Decision
@@ -31,7 +30,7 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing--ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 
 ## Sources
 
-- [[2026-04-27-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing--ceo.md`
+- [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`

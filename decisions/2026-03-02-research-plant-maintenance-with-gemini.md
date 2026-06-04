@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Use Gemini to define plant-maintenance package before re-quoting
 
 ## Decision

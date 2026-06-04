@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Fixed 10% equity per market, no further dilution
 
 ## Decision

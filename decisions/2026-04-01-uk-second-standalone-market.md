@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # UK is the next standalone market after Singapore
 
 ## Decision

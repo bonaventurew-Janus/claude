@@ -8,13 +8,12 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing--ceo]
+sources: [2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Add a Janus summary layer over Persegian's original ADIA materials
 
 ## Decision
@@ -31,7 +30,7 @@ The materials Persegian sent were not up to the standard Janus would hand to ADI
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[bonaventure-wong]]
+2026-05-12 · meeting [[2026-05-12-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +38,4 @@ The materials Persegian sent were not up to the standard Janus would hand to ADI
 
 ## Sources
 
-- [[2026-05-12-marketing--ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing--ceo.md`
+- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
