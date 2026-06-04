@@ -1,0 +1,38 @@
+---
+type: decision
+title: Treat Singapore as a temporary remote bridge
+slug: 2026-03-05-singapore-as-temporary-remote-bridge
+created: 2026-03-05
+updated: 2026-03-05
+departments: [office-of-ceo]
+status: resolved
+owner: bonaventure-wong
+decided_by: bonaventure-wong
+sources: [2026-03-05-singapore-meeting]
+related: []
+audience: department
+captured_by: bonaventure-wong
+confidence: medium
+---
+
+# Treat Singapore as a temporary remote bridge
+
+## Decision
+
+Janus will position Singapore as a temporary remote arrangement, bringing staff back to Dubai once it is safe.
+
+## Why
+
+The Middle East crisis grounded flights and made some candidates go quiet; framing SG as a temporary bridge keeps hiring and operations moving while preserving the intent to consolidate staff back in Dubai when conditions normalize.
+
+## Evidence
+
+> jdg-cr02 DXB Office: putting Singapore as part of remote... it's temporary, but eventually we'll come back when that comes back
+
+## When
+
+2026-03-05 · meeting [[2026-03-05-singapore-meeting]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- (to be populated by the owner)

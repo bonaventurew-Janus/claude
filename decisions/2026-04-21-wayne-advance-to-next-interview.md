@@ -1,0 +1,38 @@
+---
+type: decision
+title: Advance Wayne to a follow-up interview and assessment
+slug: 2026-04-21-wayne-advance-to-next-interview
+created: 2026-04-21
+updated: 2026-04-21
+departments: [office-of-ceo]
+status: resolved
+owner: bonaventure-wong
+decided_by: bonaventure-wong
+sources: [2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]
+related: []
+audience: department
+captured_by: bonaventure-wong
+confidence: high
+---
+
+# Advance Wayne to a follow-up interview and assessment
+
+## Decision
+
+Wayne will proceed to a second call (candidate-led Q&A, possibly with Singapore CEO Joyce Wu) followed by a written technical assignment before any offer.
+
+## Why
+
+The CEO was encouraged by Wayne's domain expertise, honesty about what he does/doesn't know, and curiosity, which fit the need for a finance-background partner alongside the engineering team. The structured process (probing interview, then written assessment, then offer) is the standard hiring funnel the CEO described at the start.
+
+## Evidence
+
+> jdg-cr02 DXB Office: Let's try to schedule another call... and hopefully come through on the other end. Then we make an offer
+
+## When
+
+2026-04-21 · meeting [[2026-04-21-interview---for-the-role-of-associate-investment-banker---wa]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- (to be populated by the owner)

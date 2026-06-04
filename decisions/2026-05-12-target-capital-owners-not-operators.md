@@ -1,0 +1,38 @@
+---
+type: decision
+title: "Position Janus at the capital/board level, not the operator level"
+slug: 2026-05-12-target-capital-owners-not-operators
+created: 2026-05-12
+updated: 2026-05-12
+departments: [office-of-ceo]
+status: resolved
+owner: andrew-soane
+decided_by: bonaventure-wong
+sources: [2026-05-12-marketing--ceo]
+related: []
+audience: department
+captured_by: bonaventure-wong
+confidence: high
+---
+
+# Position Janus at the capital/board level, not the operator level
+
+## Decision
+
+Janus will focus its top-level conversations on capital owners (LPs, GPs, REITs, family offices) about AI in real assets rather than selling to facility/asset operators.
+
+## Why
+
+Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew, or Joyce. An open, strategic conversation about what AI means in their space (anchored by the white paper) plays to Joyce's financial-sector background and generates leads and a network effect, whereas pitching the technology does not.
+
+## Evidence
+
+> Bonaventure Wong: So that was to Joyce. Let's just focus on that because then the conversation is more fluid, more open.
+
+## When
+
+2026-05-12 · meeting [[2026-05-12-marketing--ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+
+## Implications
+
+- (to be populated by the owner)

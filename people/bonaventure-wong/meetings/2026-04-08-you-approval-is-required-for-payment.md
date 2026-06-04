@@ -5,73 +5,53 @@ title: You approval is required for payment
 slug: 2026-04-08-you-approval-is-required-for-payment
 created: 2026-04-08
 captured_by: bonaventure-wong
-fireflies_id: 01KNHJD95H37WN822621HD1716
-fireflies_url: https://meet.google.com/ary-qfqd-dve
-attendees: ["euclidw@janusd.com", "bonaventurew@janusd.com", "andreyt@janusd.com", "jdg-cr02@janusd.com"]
+attendees: [euclid-wong, bonaventure-wong, andrey-timokhov, jdg-cr02]
 duration_min: 20
+fireflies_id: 01KNHJD95H37WN822621HD1716
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
+parsed_at: "2026-06-04T13:46:06Z"
+parser_version: 3
+summary: "The Fireflies transcript for this 20-minute meeting is almost entirely unintelligible — only one speaker (jdg-cr02 DXB Office) was captured, with garbled, fragmentary audio"
+topics: [approval-request, technical-assessment, it-support-hiring]
+decisions: []
+action_items_count: 0
+confidence_overall: low
 ---
 
 # You approval is required for payment
 
 **Date:** 2026-04-08
-**Attendees:** euclidw@janusd.com, bonaventurew@janusd.com, andreyt@janusd.com, jdg-cr02@janusd.com
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[andrey-timokhov]], [[jdg-cr02]]
 **Duration:** 20 min
-**Fireflies:** [original meeting](https://meet.google.com/ary-qfqd-dve)
+**Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716)
 
 ---
 
 ## Summary
 
-(populated by meeting parser)
-
-## Decisions
-
-(populated by meeting parser — list of `[[decision-slug]]` with one-line description)
-
-## Action items
-
-(populated by meeting parser — checkbox list, formatted per task_tracker)
-
-## 🎯 This week
-
-(populated by meeting parser — short-horizon commitments)
-
-## 🏔️ Long horizon
-
-(populated by meeting parser — multi-week / quarter / year directions)
+The Fireflies transcript for this 20-minute meeting is almost entirely unintelligible — only one speaker (jdg-cr02 DXB Office) was captured, with garbled, fragmentary audio. The opening exchange concerns an approval request ('It's my request for approval'). The single semi-coherent fragment references collaboration between AI and a department on developing a standardized in-house technical assessment for IT support specialist candidates. No decisions, owners, dates, or substantive outcomes can be reliably recovered from the transcript.
 
 ## Findings
 
-(populated by meeting parser — substantive observations worth remembering)
-
-## Open questions
-
-(populated by meeting parser — questions raised and left unresolved)
-
-## Blockers
-
-(populated by meeting parser — anything explicitly named as blocking progress)
-
-## Tool mentions
-
-(populated by meeting parser — vendors / tools discussed materially)
+- There is active work between AI and a department on developing a standardized in-house technical assessment for IT support specialist candidates. (stated by @jdg-cr02; confidence: low)
 
 ## Topics
 
-(populated by meeting parser — short tag-style topics)
+- approval-request
+- technical-assessment
+- it-support-hiring
 
 ## Related
 
-(populated by meeting parser — wikilinks to projects / vendors / people / concepts)
+- Person: [[bonaventure-wong]] — meeting organizer; approval requested from him per title and opening exchange
 
 ---
 
 ## Transcript
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
-Fireflies: [original meeting](https://meet.google.com/ary-qfqd-dve)
+Fireflies: [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716)
