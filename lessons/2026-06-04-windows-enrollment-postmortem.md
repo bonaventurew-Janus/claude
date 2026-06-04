@@ -8,7 +8,7 @@ captured_by: bonaventure-wong
 audience: org
 sensitivity: dept
 tags: [janus-brain, enrollment, windows, onboarding, lessons, tooling]
-related: ["[[office-of-ceo]]"]
+related: [office-of-ceo]
 ---
 
 # Janus-brain enrollment on Windows — full post-mortem & fixes
@@ -61,7 +61,7 @@ related: ["[[office-of-ceo]]"]
 ### E. Lint / data-quality (post-ingest)
 12. ⬆️ **docx + pdf twins of the same document** both get extracted (different bytes → content-dedup misses them) → identical slug in `docs/` and `pdfs/` → `slug_unique` errors. **Fix:** dedupe twins (keep `docs/`). **AIO:** dedupe by `(slug, normalized-stem)` across categories at extract time.
 13. ⬆️ **Meeting slugify emits `---`.** Titles with " - " become `name---name`, failing `slug_discipline` (consecutive hyphens). **Fix:** collapse `-+`→`-`. **AIO:** fix the slugify helper used at meeting staging.
-14. ⬆️ **Tool/vendor "mentions" become broken wikilinks.** Meeting digests link `[[claude]]`, `[[n8n]]`, etc., but the applier doesn't create pages for them → dozens of broken links + orphans. **Fix:** auto-create stubs for every referenced-but-missing slug. **AIO:** the applier should create a stub for every `[[link]]` it emits (and re-run after enrichment, since enrichment adds new links → new missing targets — a 2nd stub pass is required).
+14. ⬆️ **Tool/vendor "mentions" become broken wikilinks.** Meeting digests link `[[claude]]`, `[[n8n]]`, etc., but the applier doesn't create pages for them → dozens of broken links + orphans. **Fix:** auto-create stubs for every referenced-but-missing slug. **AIO:** the applier should create a stub for every wikilink it emits (and re-run after enrichment, since enrichment adds new links → new missing targets — a 2nd stub pass is required).
 15. **Owner double-page.** Applier created `people/<owner>.md` *and* `people/<owner>/self.md`, both slug `<owner>` → collision. **Fix:** for the vault owner, `self.md` is canonical; don't emit the top-level mention stub.
 16. **Ingest escalations are orphans by design.** `questions/ingest-*.md` have no inbound links; `README.md` links don't count (linter excludes README as a ref source). **Fix here:** removed transient escalations. **AIO:** either link them from a counted hub or exempt `questions/` from the orphan check.
 
