@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: [2026-02-09-christos-bonaventure, 2026-05-18-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting]
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-christos-bonaventure, 2026-05-18-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

@@ -5,19 +5,21 @@ title: Google Drive
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
-sources: [2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+stub: false
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
 ---
 # Google Drive
 
-(Stub - auto-created from references. Pending enrichment.)
+Google Drive is the cloud file-storage and document service the Janus team uses to hold process documentation and instruction materials. It is one of the systems wired into the team's finalised project-management workflow, where Notion (the procedure database), Asana, and Google Drive instruction links were combined into one connected system intended to seed a reusable PM workflow agent.
+
+In the [[iso-process-mapping]] effort, Google Drive serves as the documentation backbone: each input, action, and output in an ISO-structured process flow is linked to its corresponding Drive folder. This positions Drive alongside [[slack]] (the metadata source for tool evaluation) and the team's cloud infrastructure ([[aws]], [[alibaba-cloud]], [[tencent-cloud]]) as part of the operating tooling supporting the Singapore/China transition work led by [[bonaventure-wong]] and [[rosa-wu]].
 
 ## Sources
 
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

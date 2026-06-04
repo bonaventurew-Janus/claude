@@ -5,7 +5,7 @@ title: Linkedin Sales Navigator
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-05-18-marketing-ceo]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Linkedin Sales Navigator
 
-(Stub - auto-created from references. Pending enrichment.)
+LinkedIn Sales Navigator is a B2B sales-prospecting tool used by Janus's marketing function to identify and target decision-makers. In the [[2026-05-18-marketing-ceo]] meeting it was classified as critical for identifying and targeting C-suite contacts.
+
+The tool was discussed as part of the demand-generation tooling for the [[singapore-launch]] campaign, alongside other vendors such as [[canva]], [[mailchimp]], and [[business-times]]. Its role is to support building target lists of senior contacts for outreach activities like the planned Singapore roundtable.
 
 ## Sources
 

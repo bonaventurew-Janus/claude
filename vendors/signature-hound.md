@@ -5,7 +5,7 @@ title: Signature Hound
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-04-27-it-meeting]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Signature Hound
 
-(Stub - auto-created from references. Pending enrichment.)
+Signature Hound is an external email-signature management service that Janus previously used to host its email-signature images. At the [[2026-04-27-it-meeting]], [[andrey-timokhov]] demoed a replacement built in-house: a Google Apps Script that pulls staff data from [[google-workspace]] into a Google Sheet, generates and previews signatures, and shows each user's current signature, with the images now self-hosted on the genusd.com site.
+
+With the new manager in place, Janus decided to retire Signature Hound and close the old account (decision [[2026-04-27-self-host-signature-images]]). The vendor's role is therefore being wound down rather than expanded.
 
 ## Sources
 

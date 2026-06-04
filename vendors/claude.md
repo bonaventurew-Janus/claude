@@ -5,18 +5,23 @@ title: Claude
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
-sources: [2026-05-20-adia-wanda, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office]
+stub: false
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-20-adia-wanda, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
 ---
 # Claude
 
-(Stub - auto-created from references. Pending enrichment.)
+Claude is Anthropic's AI model and product family, and the core AI vendor underpinning Janus's AI-native operating model. It is used across the [[ai-native-office]] for generating decks and RFQs, reading and writing process specs, CV screening, and coding via Claude Code / Cowork. The AI Office's stack is built on a Google + Anthropic core, with Claude as the primary model running under the hood — accessed via the [[anthropic-api]] and intended to sit behind [[slack]] as a single front-end through the Anthropic SDK.
+
+Claude powers the team's AI-native loop and the internal "[[janus-brain]]" knowledge base: [[michael-bruck]] and [[jehad-altoutou]] built a working knowledge-base prototype in roughly two days using Claude, and a custom Claude "skill" pulls Fireflies standup transcripts to update [[linear]] and [[notion]] in about five minutes. Claude's skill spec (also followed by OpenAI) is treated as a way to describe processes as near-English programming, with ISO process flows potentially turned directly into skills.
+
+Janus deliberately stays model-agnostic, continuously benchmarking Claude against alternatives such as [[openai-codex]] (GPT-5.5) and [[gemini]] for coding and RFQ work. Claude API usage has also surfaced cost-governance issues: unexplained recurring [[anthropic-api]] charges traced to the infrastructure team ([[lysander]]), and rising Claude charges tied to unapproved [[openclaw]] usage attributed to [[michael-bruck]], which prompted the move to per-vendor payment cards.
 
 ## Sources
 
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`
 - [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`
@@ -25,7 +30,6 @@ confidence: 0.5
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
 - [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`

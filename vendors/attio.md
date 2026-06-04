@@ -5,7 +5,7 @@ title: Attio
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-06-04-singapore-setup-in-a-box]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Attio
 
-(Stub - auto-created from references. Pending enrichment.)
+Attio is a CRM platform under evaluation by Janus as the customer-relationship system for the Janus Digital Singapore entity. In the [[2026-06-04-singapore-setup-in-a-box]] meeting, [[bonaventure-wong]] named Attio as a candidate CRM being evaluated alongside [[monday-com]], with [[michael-bruck]] as the decision partner driving CRM selection.
+
+The choice remains open: an action item commits Bonaventure to accelerate the CRM decision with Michael, and CRM selection was flagged as a blocker for downstream marketing and pipeline work (pipeline config, target-account onboarding, reporting dashboards). In the broader vision, the company "brain" is positioned as the core of operations with the CRM as an important bolt-on.
 
 ## Sources
 

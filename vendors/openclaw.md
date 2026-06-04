@@ -5,7 +5,7 @@ title: Openclaw
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-04-27-it-meeting]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Openclaw
 
-(Stub - auto-created from references. Pending enrichment.)
+OpenClaw is a software tool used at Janus that drives usage charges against [[claude]]. As of the April 2026 IT meeting it was not yet an approved vendor, and its rising charges were a concern flagged during a review of subscription spend.
+
+The OpenClaw account is attributed to [[michael-bruck]]. Bonaventure took an action to talk with Michael about the Claude/OpenClaw charges since OpenClaw is not yet approved, and raised an open question about how long the Claude/OpenClaw testing should run given the ongoing cost. The charges were part of the broader decision to move Janus to per-vendor payment cards (coordinated via Finance/[[ann-greed]]) to control subscription spend.
 
 ## Sources
 

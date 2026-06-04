@@ -5,7 +5,7 @@ title: Tencent Cloud
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,7 @@ confidence: 0.5
 ---
 # Tencent Cloud
 
-(Stub - auto-created from references. Pending enrichment.)
+Tencent Cloud is a cloud computing provider. In the [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] it was mentioned as a candidate for a second environment to enable cross-environment testing alongside [[aws]], in the context of building the [[training-environment]] simulated demo setup. Cost comparisons in that discussion favored [[alibaba-cloud]] as the cheapest option versus AWS.
 
 ## Sources
 

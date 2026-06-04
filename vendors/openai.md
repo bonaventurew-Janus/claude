@@ -5,7 +5,7 @@ title: Openai
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-05-11-simar-bonaventure, 2026-02-19-sweden-call]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Openai
 
-(Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+OpenAI is an AI vendor whose models are referenced in Janus strategy discussions as one of the foundation-model options the platform can draw on. In the [[2026-02-19-sweden-call]], OpenAI was named alongside [[claude]] as one of the trained models the Janus platform can use, with the core Janus model hosted in [[aws]] as its protected domain.
+
+In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market AI tool that has struggled to be integrated into daily workflows — a contrast point in Bonaventure's case for an AI-native operating model and an agentic AI engine built around real-time compliance, governance, and financials. OpenAI is mentioned only in passing as an industry reference point; no direct commercial relationship with Janus is described in the sources.
 
 ## Sources
 

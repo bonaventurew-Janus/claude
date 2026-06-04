@@ -5,7 +5,7 @@ title: Azure
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-05-uk]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Azure
 
-(Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+Microsoft Azure is a cloud computing platform. Within Janus it is named as one of the cloud options used when re-platforming the company's physics-based AI model into English for international deployment, cited alongside [[aws]] and [[github]]. The platform was described as being re-built on AWS/Azure under common-law jurisdiction for contracting.
+
+Azure appears as a cloud option for certain markets rather than the primary platform, with AWS named as the target cloud for hosting local-market models (e.g. Singapore). It is referenced in the context of Janus's international, per-market deployment model with local data sovereignty.
 
 ## Sources
 

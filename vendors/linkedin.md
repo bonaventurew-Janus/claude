@@ -5,7 +5,7 @@ title: Linkedin
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-04-townhall, 2026-04-13-marketing, 2026-05-19-hr-weekly]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,11 @@ confidence: 0.5
 ---
 # Linkedin
 
-(Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+LinkedIn is the professional social network Janus Digital uses as a core marketing and recruitment channel. In the March 2026 CMO presentation, [[andrew-soane]] flagged that multiple other companies already operate under the "Janus" / "Janus Digital" name on Google and LinkedIn, creating search-confusion, brand-dilution, and trademark-conflict risk, and set out to build the company LinkedIn page and digital assets as a core channel.
+
+In the April 2026 marketing meeting, LinkedIn was named the primary social channel, with [[andrew-soane]] taking ownership of company social accounts (LinkedIn, TikTok, YouTube, Twitter/X, Instagram) and the website, and [[bonaventure-wong]] reviewing Andrew's draft LinkedIn post. At the May 2026 townhall, Bonaventure noted only four people were registered on LinkedIn as working for Janus Digital and that the company page was still a placeholder, so he asked the whole team to update their LinkedIn employment to Janus Digital to improve visibility and discoverability.
+
+LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recruiter subscription was identified as a needed tool for the new in-house recruiter [[matthew-castro]] to source Singapore roles.
 
 ## Sources
 

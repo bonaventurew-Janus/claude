@@ -5,7 +5,7 @@ title: Cloudflare
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-05-19-it-meeting]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Cloudflare
 
-(Stub - auto-created from references. Pending enrichment.)
+Cloudflare is a web infrastructure and hosting provider. It surfaced in the [[2026-05-19-it-meeting]] as a candidate host for a dynamic rebuild of the Janus website. The current main website is static HTML served as a placeholder, and adding a dynamic white-paper request form would require a more proper dynamic site; Cloudflare was floated as a hosting option alongside [[hostinger]].
+
+[[michael-bruck]] suggested Cloudflare for hosting. As of the meeting the associated website and white-paper form work was put on hold by [[bonaventure-wong]] pending definition of the lead channel and a review of why it should outrank ISO priorities, so no commitment to Cloudflare has been made.
 
 ## Sources
 

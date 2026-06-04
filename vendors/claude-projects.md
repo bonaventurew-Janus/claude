@@ -5,7 +5,7 @@ title: Claude Projects
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-04-09-jll-ceo]
 captured_by: bonaventure-wong
 status: active
@@ -13,7 +13,9 @@ confidence: 0.5
 ---
 # Claude Projects
 
-(Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+Claude Projects is the Claude feature/platform Janus uses to house marketing assets, discussed during the [[2026-04-09-jll-ceo]] onboarding briefing with [[andrew-soane]]. Andrew was directed to build marketing assets on the company Claude account rather than a personal one.
+
+A key limitation surfaced in the meeting: Claude projects cannot be transferred between personal and company accounts, and Claude lacks team/department project sharing. As a workaround, Janus uses a shared marketing@janusd.com mailbox so marketing work lives on the company account from the start. Andrew is also experimenting with [[notebooklm]] as an alternative for housing marketing assets, while [[michael-bruck]]'s team builds reusable marketing skills and templates.
 
 ## Sources
 

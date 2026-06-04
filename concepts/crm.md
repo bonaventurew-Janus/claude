@@ -5,13 +5,15 @@ title: Crm
 created: 2026-06-04
 audience: department
 sensitivity: dept
-stub: true
+stub: false
 sources: [2026-04-21-marketing]
 captured_by: bonaventure-wong
 ---
 # Crm
 
-(Stub - auto-created from references. Pending enrichment.)
+A customer relationship management system that Janus's marketing function intends to spec and adopt to support its sales process. In the 2026-04-21 marketing meeting, [[andrew-soane]] (about a week into the marketing role) agreed to share a CRM requirements long-list / spec with [[bonaventure-wong]], to be used as a sales proxy ahead of demos and the RFP process.
+
+The CRM is treated as a near-term commercial decision: Andrew wants a CRM choice made within 30 days. No specific vendor was selected in the source.
 
 ## Sources
 
