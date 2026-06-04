@@ -1,0 +1,23 @@
+# Janus brain — per-person config for Bonaventure Wong (bonaventure-wong)
+# Lives inside the shared dept vault. Read by apply-meeting-digests.py and
+# the enrichment subagent. Edit freely; one key per line, simple YAML.
+
+person_slug: bonaventure-wong
+person_name: "Bonaventure Wong"
+primary_dept: office-of-ceo
+
+# Task trackers (Fix 2.16 — multi-tracker support, 2026-05-14).
+# task_trackers.default is the new canonical key; task_tracker is kept for
+# backwards compatibility. Add contextual overrides under task_trackers
+# (e.g. ai_registry: linear) — accepted today, routed by v2 of the applier.
+task_trackers.default: none
+task_tracker: none
+
+# Fireflies fetch horizon for /janus-brain Phase 3 (days back from today).
+# 9999 = all-time. Default 180 covers most six-month tenures. Set higher
+# for long-tenure employees; expect ~1 parser-subagent per substantive
+# meeting (token cost scales linearly).
+fireflies_horizon_days: 180
+
+captured_by: bonaventure-wong
+created: 2026-06-04

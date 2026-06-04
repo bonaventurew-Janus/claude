@@ -1,26 +1,26 @@
-# CLAUDE.md — Janus Prime Radiant ({{DEPT_DISPLAY}}) — Schema & Workflows
+# CLAUDE.md — Janus Prime Radiant (Office of CEO) — Schema & Workflows
 
-> **Status:** v1.4 — 2026-06-01. This document is the load-bearing rulebook for the {{DEPT_DISPLAY}} Prime Radiant. It tells you (the LLM) how to file things, what frontmatter to use, how to handle each source type, and when to run maintenance. It is expected to evolve — when rules feel wrong in practice, propose edits to this file rather than silently deviating.
+> **Status:** v1.4 — 2026-06-01. This document is the load-bearing rulebook for the Office of CEO Prime Radiant. It tells you (the LLM) how to file things, what frontmatter to use, how to handle each source type, and when to run maintenance. It is expected to evolve — when rules feel wrong in practice, propose edits to this file rather than silently deviating.
 >
-> *v1.4 changes (2026-06-01):* Promoted from the AI Office's mature v0.13 dept rulebook (~510 lines). Brings every new dept enrollment in line with the four-graph framing, three-layer architecture, per-source ingest rules, attribution discipline, brief shape, and lint cadence the AIO instance evolved over April–May 2026. AIO-specific names genericized via `{{DEPT_DISPLAY}}` / `{{DEPT_SLUG}}` / `{{CURATOR_NAME}}` / `{{CURATOR_SLUG}}` placeholders substituted at bootstrap time.
+> *v1.4 changes (2026-06-01):* Promoted from the AI Office's mature v0.13 dept rulebook (~510 lines). Brings every new dept enrollment in line with the four-graph framing, three-layer architecture, per-source ingest rules, attribution discipline, brief shape, and lint cadence the AIO instance evolved over April–May 2026. AIO-specific names genericized via `Office of CEO` / `office-of-ceo` / `Bonaventure Wong` / `bonaventure-wong` placeholders substituted at bootstrap time.
 
 ---
 
 ## 1. Purpose
 
-This is the **{{DEPT_DISPLAY}}'s institutional knowledge base** — the compounding record of decisions, lessons, vendor intelligence, and strategic synthesis for the Janus {{DEPT_DISPLAY}} department.
+This is the **Office of CEO's institutional knowledge base** — the compounding record of decisions, lessons, vendor intelligence, and strategic synthesis for the Janus Office of CEO department.
 
-**Curation.** {{CURATOR_NAME}} (`{{CURATOR_SLUG}}`) is the primary curator. Other teammates in the department contribute directly or indirectly: skills like `/janus-brain` deposit per-person captures under `people/<slug>/` that surface upward into dept-shared structures, and direct human contribution is expected to grow as conventions stabilise.
+**Curation.** Bonaventure Wong (`bonaventure-wong`) is the primary curator. Other teammates in the department contribute directly or indirectly: skills like `/janus-brain` deposit per-person captures under `people/<slug>/` that surface upward into dept-shared structures, and direct human contribution is expected to grow as conventions stabilise.
 
-**Audience.** {{DEPT_DISPLAY}} operators day-to-day; adjacent departments who reference {{DEPT_DISPLAY}} outputs; selected outward surfaces (Slack threads, Notion shareouts, briefs) when a decision warrants it.
+**Audience.** Office of CEO operators day-to-day; adjacent departments who reference Office of CEO outputs; selected outward surfaces (Slack threads, Notion shareouts, briefs) when a decision warrants it.
 
 It serves three coexisting purposes:
 
-1. **Work reference / lookup** — fast retrieval of vendor details, processes, decisions, and project context for anyone working in or around {{DEPT_DISPLAY}}.
-2. **Domain intelligence** — durable, compounding synthesis of the landscape relevant to {{DEPT_DISPLAY}} (tools, vendors, competitors, signals), complementing whichever system of record holds the structured data.
-3. **Strategic synthesis** — briefs and pulse entries that connect external signals to {{DEPT_DISPLAY}} bets (see §6 brief shape), feeding planning conversations within the department and surfacing outward when the implication warrants it.
+1. **Work reference / lookup** — fast retrieval of vendor details, processes, decisions, and project context for anyone working in or around Office of CEO.
+2. **Domain intelligence** — durable, compounding synthesis of the landscape relevant to Office of CEO (tools, vendors, competitors, signals), complementing whichever system of record holds the structured data.
+3. **Strategic synthesis** — briefs and pulse entries that connect external signals to Office of CEO bets (see §6 brief shape), feeding planning conversations within the department and surfacing outward when the implication warrants it.
 
-Beyond its role as the {{DEPT_DISPLAY}} institutional KB, this vault is one instance of the **Janus Prime Radiant** pattern in a Janus-wide rollout. The AI Office instance is the lead vault; Marketing, HR, Finance, IT/Ops, Office-of-CEO, Engineering, Training, and ISO are queued or live. The program-level effort is tracked in `janus-prime-radiant-build` and points toward a long-term **Janus digital knowledge twin** — federated, leadership-visible institutional memory across departments. Cross-instance linkage is the `entities/departments/` entity type (see §4).
+Beyond its role as the Office of CEO institutional KB, this vault is one instance of the **Janus Prime Radiant** pattern in a Janus-wide rollout. The AI Office instance is the lead vault; Marketing, HR, Finance, IT/Ops, Office-of-CEO, Engineering, Training, and ISO are queued or live. The program-level effort is tracked in `janus-prime-radiant-build` and points toward a long-term **Janus digital knowledge twin** — federated, leadership-visible institutional memory across departments. Cross-instance linkage is the `entities/departments/` entity type (see §4).
 
 The vault is **the synthesis layer**. Linear, Notion, Fireflies, Slack, and Monday remain authoritative for their respective domains. The vault holds the *narrative* and *cross-cutting analysis* across them.
 
@@ -58,7 +58,7 @@ The Prime Radiant pattern decomposes any domain instance into three layers. The 
 
 ### Substrate — GitHub-backed Git repos
 
-Every Prime Radiant instance lives in **its own private GitHub repo** (under `Janus-com` for production departments; under `Janusd-io` for sandbox / AI Office dev work), cloned to **`~/janus/prime-radiant/`** on each contributor's machine as their single Obsidian vault. The naming is `janus-prime-radiant-<dept-slug>` — this one is `janus-prime-radiant-{{DEPT_SLUG}}`. Multiple teammates push to the same dept repo; per-person genuinely private items live in `people/<slug>/private/` which is gitignored and never leaves the laptop.
+Every Prime Radiant instance lives in **its own private GitHub repo** (under `Janus-com` for production departments; under `Janusd-io` for sandbox / AI Office dev work), cloned to **`~/janus/prime-radiant/`** on each contributor's machine as their single Obsidian vault. The naming is `janus-prime-radiant-<dept-slug>` — this one is `janus-prime-radiant-office-of-ceo`. Multiple teammates push to the same dept repo; per-person genuinely private items live in `people/<slug>/private/` which is gitignored and never leaves the laptop.
 
 Why the substrate matters for this rulebook:
 
@@ -73,9 +73,9 @@ The Obsidian Git community plugin handles continuous sync (auto-pull every 5 min
 
 Each department's vault references its authoritative systems of record, but does not duplicate them. The vault holds the *narrative*; the systems below hold the *structured data*.
 
-**{{DEPT_DISPLAY}} systems of record (fill in on enrollment):**
+**Office of CEO systems of record (fill in on enrollment):**
 
-- *(curator: replace this placeholder block with the {{DEPT_DISPLAY}}-specific SoR list — e.g. for Marketing: Notion + HubSpot + Canva; for HR: BambooHR + Notion; for Finance: NetSuite + Airwallex; for AI Office: Linear AIR/AIP + Notion Operations Notebook + Monday Automations + Fireflies + Slack)*
+- *(curator: replace this placeholder block with the Office of CEO-specific SoR list — e.g. for Marketing: Notion + HubSpot + Canva; for HR: BambooHR + Notion; for Finance: NetSuite + Airwallex; for AI Office: Linear AIR/AIP + Notion Operations Notebook + Monday Automations + Fireflies + Slack)*
 - *Example illustrative entries (replace):*
   - **Linear** — issue / project tracker, authoritative for the issues it holds
   - **Notion** — long-form documents, journals, structured page databases
@@ -185,7 +185,7 @@ The following pre-2026-05-22 paths are deprecated. The linter warns on writes he
 |---|---|---|
 | `vendors/` | `<vendor-slug>.md` | `linear.md`, `cursor-ide.md` |
 | `entities/clients/` | `<client-slug>.md` | `acme-corp.md` |
-| `people/` | `<firstname-lastname>.md` for top-level stubs; subtree at `<firstname-lastname>/` | `andrej-karpathy.md`, `{{CURATOR_SLUG}}/` |
+| `people/` | `<firstname-lastname>.md` for top-level stubs; subtree at `<firstname-lastname>/` | `andrej-karpathy.md`, `bonaventure-wong/` |
 | `entities/departments/` | `<dept-slug>.md` (matches `departments:` frontmatter values) | `marketing.md`, `it-ops.md` |
 | `concepts/` | `<concept-slug>.md` | `retrieval-augmented-generation.md` |
 | `processes/` | `<process-slug>.md` | `vendor-onboarding.md` |
@@ -221,12 +221,12 @@ slug: kebab-case-slug-matching-filename
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 audience: department | personal | org | ceo-only   # default: department
-departments: [{{DEPT_SLUG}}, ai-office, it-ops, office-of-ceo, hr, finance, marketing, engineering, training, iso, pm]
+departments: [office-of-ceo, ai-office, it-ops, office-of-ceo, hr, finance, marketing, engineering, training, iso, pm]
 countries: [sg, gb, us]   # ISO 3166-1 alpha-2 codes; expandable as Janus expands
 status: active | resolved | dormant | archived | superseded
-owner: {{CURATOR_SLUG}}   # for project / decision / question; entity slug, not bare first name
-decided_by: {{CURATOR_SLUG}}   # for decision pages — who made the call
-captured_by: {{CURATOR_SLUG}}   # provenance — whose contribution / ingest produced this page
+owner: bonaventure-wong   # for project / decision / question; entity slug, not bare first name
+decided_by: bonaventure-wong   # for decision pages — who made the call
+captured_by: bonaventure-wong   # provenance — whose contribution / ingest produced this page
 confidence: high | medium | low | rumor   # for vendor / pulse / brief
 sensitivity: dept | self | confidential   # for source pages (set by Phase 5 enrichment)
 sources: [karpathy-llm-wiki, 2026-04-22-vendor-eval-cursor]   # source slugs
@@ -267,7 +267,7 @@ The frontmatter fields collectively encode this vault as a **four-graph structur
 
 | Edge type | Frontmatter encoding | Body encoding | Example query it answers |
 |---|---|---|---|
-| **Entity** | `departments`, `owner`, `decided_by`, `captured_by`; `related` when the target is a person / department / vendor / client | `[[person]]` / `[[department]]` / `[[vendor]]` wikilinks | "Every decision {{CURATOR_NAME}} has touched." |
+| **Entity** | `departments`, `owner`, `decided_by`, `captured_by`; `related` when the target is a person / department / vendor / client | `[[person]]` / `[[department]]` / `[[vendor]]` wikilinks | "Every decision Bonaventure Wong has touched." |
 | **Semantic** | `related` when the target is a concept / brief / project | `[[concept]]` wikilinks; `## Adjacent concepts` sections; `## Related` footers | "What do we know about <topic>?" |
 | **Temporal** | `created`, `updated`; date-prefixed slugs for `decision` / `lesson` / `pulse` | Dated body claims ("As of 2026-05-13, …") | "What changed between April and May?" |
 | **Causal** | `sources` (precedent pages); chains of decision / lesson links via `related` | `## Why` / `## Evidence` sections; explicit "supersedes" prose; decision-record templates | "Why did we reject <vendor>?" |
@@ -319,7 +319,7 @@ The Obsidian Git plugin executes pull/commit/push automatically while the vault 
 - Adding `[[wikilinks]]` between existing pages.
 - Creating a new source file in `sources/` or under `people/<slug>/sources/`.
 
-**High-stakes — file a `questions/` page for {{CURATOR_NAME}}'s review before acting:**
+**High-stakes — file a `questions/` page for Bonaventure Wong's review before acting:**
 - Creating a new entity page (vendor, person, client) — name collision risk, duplication risk.
 - Creating a new concept page when a similarly-named one might exist.
 - Merging, renaming, or deleting any existing page.
@@ -370,7 +370,7 @@ The escalation page is named `questions/ingest-YYYY-MM-DD-HHMM-<slug>.md` with t
   - A `decided_by:` / `captured_by:` frontmatter field already populated in a pre-existing source.
   - Internal consistency: the substance of the claim could only have come from a specific named role — and even then, hedge.
 - **When attribution can't be confirmed:**
-  - In the decision / lesson / brief body, attribute to a group ("{{DEPT_DISPLAY}} leadership", "the team", "the participants") or to a meeting ("the 2026-05-18 call") rather than to a named person.
+  - In the decision / lesson / brief body, attribute to a group ("Office of CEO leadership", "the team", "the participants") or to a meeting ("the 2026-05-18 call") rather than to a named person.
   - In frontmatter, leave `decided_by:` blank or set to the meeting slug rather than guess at an individual.
   - Inline, prefer "as raised in the meeting" / "the group concluded" / "[unattributed in transcript]" over a confident `**Name**` echo.
 - **What this does NOT mean:** the vault shouldn't strip attribution wholesale. When the user confirms ("yes, X said that") or a Slack / Notion log records the same point with named provenance, attribution is captured normally — including the entity edge in frontmatter. The rule is about *confidence threshold*, not about avoiding attribution.
@@ -401,7 +401,7 @@ Trigger: someone asks a question against the vault.
 
 1. Read `index.md` first (when present). It is your entry point.
 2. Identify candidate pages by category and slug. Read those pages.
-3. If the question spans the vault, pull all relevant entities/concepts/briefs. Use grep on frontmatter (`grep -l "departments:.*{{DEPT_SLUG}}"`, `grep -l "countries:.*sg"`, etc.) for tag-based slicing.
+3. If the question spans the vault, pull all relevant entities/concepts/briefs. Use grep on frontmatter (`grep -l "departments:.*office-of-ceo"`, `grep -l "countries:.*sg"`, etc.) for tag-based slicing.
 4. Synthesize the answer. Cite vault page slugs where claims come from.
 5. **Offer to file the answer back as a brief or update.** If accepted, write it directly (low-stakes) or escalate (high-stakes) per §5.1.
 6. Append to `log.md`:
@@ -450,15 +450,15 @@ Output a lint report to a single page named `pulse/YYYY-MM-DD-lint.md` (lint rep
 
 ### Briefs are the strategic-aha shape, not the industry-summary shape
 
-A brief is *not* a neutral synthesis of external sources. It's the answer to **"so what — why does this aggregated signal matter to {{DEPT_DISPLAY}}'s bets?"** Industry analysis is the supporting evidence; the strategic implication is the headline.
+A brief is *not* a neutral synthesis of external sources. It's the answer to **"so what — why does this aggregated signal matter to Office of CEO's bets?"** Industry analysis is the supporting evidence; the strategic implication is the headline.
 
 **Required brief structure:**
 
 1. **Title** — name the strategic angle, not the industry topic. Compare:
    - Weak (industry-shape): "The post-RAG agent data stack"
    - Strong (aha-shape): "Post-RAG agent data stack — why compilation-stage knowledge is the LLM Wiki bet"
-2. **Opening paragraph (the lede)** — state the strategic implication for {{DEPT_DISPLAY}} in 2–4 sentences. This is what shows up as the page's "summary" in dashboards and indexes, so it has to land the so-what without supporting paragraphs.
-3. **"Why this matters to {{DEPT_DISPLAY}}" section** — expand the implication. What bet does this signal support, challenge, or motivate? What changes operationally as a result? Cross-link to the relevant project / decision pages.
+2. **Opening paragraph (the lede)** — state the strategic implication for Office of CEO in 2–4 sentences. This is what shows up as the page's "summary" in dashboards and indexes, so it has to land the so-what without supporting paragraphs.
+3. **"Why this matters to Office of CEO" section** — expand the implication. What bet does this signal support, challenge, or motivate? What changes operationally as a result? Cross-link to the relevant project / decision pages.
 4. **Industry analysis** — the synthesis of external sources, framed as evidence backing the implication. Use the standard "what changed", "what to watch for", "open questions" structure.
 5. **Cross-references** — to sibling briefs (a brief rarely stands alone — it usually pairs with another aha), to the projects / decisions it informs, and to the source slugs in `sources:`.
 
@@ -466,7 +466,7 @@ A brief is *not* a neutral synthesis of external sources. It's the answer to **"
 
 The AIO vault's briefs surface ahas behind *AI Office bets* (e.g., the Janus Prime Radiant strategic direction). A Marketing vault's briefs surface ahas behind *brand / positioning / messaging bets*. An HR vault's briefs surface ahas behind *talent / culture bets*. A Finance vault's briefs surface ahas behind *capital / treasury / multi-entity bets*. The shape is the same; only the entity vocabulary and the bets being supported differ.
 
-This is what makes the vault *compounding*: each brief connects external signals to {{DEPT_DISPLAY}}'s specific bets, so the body of briefs over time documents the evolving strategy — not just "what's happening in the world" but "what's happening, and what we're choosing to do about it."
+This is what makes the vault *compounding*: each brief connects external signals to Office of CEO's specific bets, so the body of briefs over time documents the evolving strategy — not just "what's happening in the world" but "what's happening, and what we're choosing to do about it."
 
 A neutral industry summary belongs in `concepts/` or `pulse/` instead. A brief earns the name only if it lands a strategic implication.
 
@@ -474,7 +474,7 @@ A neutral industry summary belongs in `concepts/` or `pulse/` instead. A brief e
 
 ## 7. Privacy
 
-The dept vault is push-shared with the whole {{DEPT_DISPLAY}} department. Anything checked in is visible to every teammate.
+The dept vault is push-shared with the whole Office of CEO department. Anything checked in is visible to every teammate.
 
 Anything classified `self` or `confidential` (or `dept` with sensitivity confidence < 0.7) **must** live in `people/<slug>/private/` (gitignored) — NEVER at the vault root and NEVER in `people/<slug>/sources/` or `people/<slug>/meetings/`. The `/janus-brain` Phase 6 applier routes these automatically based on the enrichment subagent's classification.
 
@@ -491,7 +491,7 @@ The `.review-queue.md` per person captures low-confidence routing decisions for 
 - Per-person CLAUDE.md template — `~/.claude/skills/janus-brain/templates/personal-claude-md.md`
 - Department vocabulary + roster — `~/.claude/skills/janus-brain/config/departments.yaml`
 - Programme owner: Michael Bruck (Head of AI Office)
-- This dept's curator: {{CURATOR_NAME}} (`{{CURATOR_SLUG}}`)
+- This dept's curator: Bonaventure Wong (`bonaventure-wong`)
 
 ---
 

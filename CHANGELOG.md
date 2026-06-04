@@ -7,7 +7,7 @@ Version history for the Janus-com Prime Radiant department template.
 
 Replace the lean v1.3-era CLAUDE.md (~4KB) with a genericized version of the AI Office's mature v0.13 rulebook (~30KB / 505 lines). Every new dept enrollment now inherits the full operating manual: four-graph framing, three-layer architecture, per-source ingest rules (articles / meetings / Linear / Notion / Slack / Monday), attribution discipline for Fireflies transcripts, brief-shape guidance, lint cadence, and the canonical 13-dir layout.
 
-AIO-specific names are replaced with `{{DEPT_DISPLAY}}` / `{{DEPT_SLUG}}` / `{{CURATOR_NAME}}` / `{{CURATOR_SLUG}}` placeholders that `bootstrap-dept-vault.sh` substitutes at enrollment time. The system-of-record map is a fill-on-enrollment placeholder block — each dept records its own SoR list (e.g. Marketing: Notion + HubSpot + Canva; HR: BambooHR + Notion; Finance: NetSuite + Airwallex; AI Office: Linear AIR/AIP + Notion + Monday + Fireflies + Slack).
+AIO-specific names are replaced with `Office of CEO` / `office-of-ceo` / `Bonaventure Wong` / `bonaventure-wong` placeholders that `bootstrap-dept-vault.sh` substitutes at enrollment time. The system-of-record map is a fill-on-enrollment placeholder block — each dept records its own SoR list (e.g. Marketing: Notion + HubSpot + Canva; HR: BambooHR + Notion; Finance: NetSuite + Airwallex; AI Office: Linear AIR/AIP + Notion + Monday + Fireflies + Slack).
 
 `TEMPLATE-VERSION` bumped to `1.4.0`. AIO is the lead vault and is NOT auto-aligned to this generic template (its own CLAUDE.md is strictly richer with AIO-specific content).
 

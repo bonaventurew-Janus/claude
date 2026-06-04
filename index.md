@@ -1,11 +1,11 @@
 ---
 type: index
-title: <Department> Prime Radiant — Index
+title: Office of CEO Prime Radiant — Index
 audience: department
 captured_by: michael-bruck
 ---
 
-# <Department> Prime Radiant — Index
+# Office of CEO Prime Radiant — Index
 
 A catalog of the dept-shared content in this vault. Per-person content lives under `people/<slug>/` and is curated by each teammate.
 
