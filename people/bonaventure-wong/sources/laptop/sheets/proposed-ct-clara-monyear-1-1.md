@@ -6,8 +6,8 @@ slug: proposed-ct-clara-monyear-1-1
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.90
 original_path: "C:\Users\bonav\Downloads\-_Proposed_CT__Clara___MONYEAR___1_ (1).xlsx"
 original_size: 8417
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:07Z"
 language: en
+sensitivity_reason: "Proposed cap table (post-transaction) for Clara Formations engagement, showing shareholder structure with named entities (Hamad Saeed Mohammed Albadi Aldhaheri, H&B Janus Digital Global Holdings Limited, H&B TWO Janus Digital Global Holding"
 ---
 
 # -_Proposed_CT__Clara___MONYEAR___1_ (1)

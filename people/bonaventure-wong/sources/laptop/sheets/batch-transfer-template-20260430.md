@@ -6,8 +6,8 @@ slug: batch-transfer-template-20260430
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.95
 original_path: "C:\Users\bonav\Downloads\Batch transfer template_20260430.xlsx"
 original_size: 23005
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
+sensitivity_reason: "Airwallex payroll batch for Janus Digital Global FZE (Jan-April 2026 backpay) with Ruosa Wu (IBAN AE600260001015968380601, AED 159,677) and Ziyang Liu (IBAN AE400260001015968382901, AED 86,172) — bank transfer with real beneficiary IBANs an"
 ---
 
 # Batch transfer template_20260430

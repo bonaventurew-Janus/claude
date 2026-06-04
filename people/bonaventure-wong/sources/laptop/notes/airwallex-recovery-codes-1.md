@@ -6,8 +6,8 @@ slug: airwallex-recovery-codes-1
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.99
 original_path: "C:\Users\bonav\Downloads\airwallex_recovery_codes (1).txt"
 original_size: 252
 original_ext: .txt
@@ -15,6 +15,7 @@ category: notes
 extracted_with: text-copy
 extracted_at: "2026-06-04T12:52:13Z"
 language: en
+sensitivity_reason: "Literal live Airwallex 2FA account recovery codes — active credentials that grant account access if used."
 ---
 
 # airwallex_recovery_codes (1)

@@ -6,8 +6,8 @@ slug: batch-transfer-template-20260429-2
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.95
 original_path: "C:\Users\bonav\Downloads\Batch transfer template_20260429 (2).xlsx"
 original_size: 22788
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
+sensitivity_reason: "Airwallex payroll batch for Janus Digital Global FZE (April 2026) with Ann Greed IBAN AE410400000333121647001 and salary AED 26,250 — bank transfer with real beneficiary IBAN and salary."
 ---
 
 # Batch transfer template_20260429 (2)

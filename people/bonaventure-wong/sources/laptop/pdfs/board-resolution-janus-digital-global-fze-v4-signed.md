@@ -6,8 +6,8 @@ slug: board-resolution-janus-digital-global-fze-v4-signed
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.90
 original_path: "C:\Users\bonav\Downloads\Board_Resolution_Janus_Digital_Global_FZE_v4_signed.pdf"
 original_size: 99582
 original_ext: .pdf
@@ -15,6 +15,7 @@ category: pdfs
 extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:17Z"
 language: en
+sensitivity_reason: "Signed board resolution of Janus Digital Global FZE — corporate legal document requiring restricted distribution."
 ---
 
 # Board_Resolution_Janus_Digital_Global_FZE_v4_signed

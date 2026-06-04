@@ -6,8 +6,8 @@ slug: batch-transfer-template-20260429-1
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.95
 original_path: "C:\Users\bonav\Downloads\Batch transfer template_20260429 (1).xlsx"
 original_size: 23296
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
+sensitivity_reason: "Airwallex payroll batch transfer for Janus Digital Global FZE (April 2026) containing real employee names, IBAN numbers, and salary amounts (Andrey Timokhov AED 12,500, Mariam Mahmood AED 15,000, Jehad Altoutou AED 10,500, Siamen Tarskikh A"
 ---
 
 # Batch transfer template_20260429 (1)

@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: "C:\Users\bonav\Downloads\Batch transfer template_20260124.xlsx"
 original_size: 24574
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
+sensitivity_reason: "Airwallex batch transfer template file dated 20260124 — body contains only example/placeholder rows (no real beneficiary names or IBAN values), plus country/currency validation tables; no actual transfer data present."
 ---
 
 # Batch transfer template_20260124

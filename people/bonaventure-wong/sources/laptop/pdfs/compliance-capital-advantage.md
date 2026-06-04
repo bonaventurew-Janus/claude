@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.75
 original_path: "C:\Users\bonav\Downloads\Compliance_Capital_Advantage.pdf"
 original_size: 6645724
 original_ext: .pdf
@@ -16,6 +16,7 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:20Z"
 language: unknown
 needs_translation: true
+sensitivity_reason: "PDF titled Compliance Capital Advantage with unknown/unextracted body; title suggests a business/strategic document about compliance as a capital advantage — classified dept pending content review."
 ---
 
 # Compliance_Capital_Advantage

@@ -6,8 +6,8 @@ slug: batch-transfer-template-20260431
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.95
 original_path: "C:\Users\bonav\Downloads\Batch transfer template_20260431.xlsx"
 original_size: 24355
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
+sensitivity_reason: "Airwallex payroll batch for Janus Digital Global FZE (15 May 2026) with 11 real employee IBANs and salary amounts including Ting Wen Wong/Bonaventure AED 82,258, Michael Bruck AED 21,774, Ann Greed AED 25,403, Ruosa Wu, Ziyang Liu, Jehad Al"
 ---
 
 # Batch transfer template_20260431

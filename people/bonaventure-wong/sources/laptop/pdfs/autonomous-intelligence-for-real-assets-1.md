@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.60
 original_path: "C:\Users\bonav\Downloads\Autonomous_Intelligence_for_Real_Assets (1).pdf"
 original_size: 9628495
 original_ext: .pdf
@@ -16,6 +16,7 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:15Z"
 language: unknown
 needs_translation: true
+sensitivity_reason: "Empty body with unknown language flag; title suggests Janus product/pitch deck material — dept by default, pending content review."
 ---
 
 # Autonomous_Intelligence_for_Real_Assets (1)

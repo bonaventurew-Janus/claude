@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.70
 original_path: "C:\Users\bonav\Downloads\7 seas license L-3718.pdf"
 original_size: 1421279
 original_ext: .pdf
@@ -15,11 +15,14 @@ category: pdfs
 extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:11Z"
 language: en
+sensitivity_reason: "Extraction yielded only the text 'place-of-signature' — PDF rendering failure; no sensitive data recoverable from extracted content."
 ---
 
 # 7 seas license L-3718
 
 _Extracted from `Downloads/7 seas license L-3718.pdf` on 2026-06-04._
 
-place-of-signature
-
+place-of-signature
+
+
+

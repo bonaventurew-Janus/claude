@@ -6,8 +6,8 @@ slug: proposed-ct-clara-monyear-1
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity: confidential
+sensitivity_confidence: 0.90
 original_path: "C:\Users\bonav\Downloads\-_Proposed_CT__Clara___MONYEAR___1_.xlsx"
 original_size: 10956
 original_ext: .xlsx
@@ -15,6 +15,7 @@ category: sheets
 extracted_with: sheets
 extracted_at: "2026-06-04T12:52:07Z"
 language: en
+sensitivity_reason: "Earlier version of the proposed cap table for Clara Formations engagement with slightly different share allocation (H&B holds 7,665,000 vs 7,565,000) — same classification as the (1) variant."
 ---
 
 # -_Proposed_CT__Clara___MONYEAR___1_

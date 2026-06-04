@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: "C:\Users\bonav\Downloads\Capital_Recycling_For_Exponential_AI.pdf"
 original_size: 8280844
 original_ext: .pdf
@@ -16,7 +16,9 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:18Z"
 language: unknown
 needs_translation: true
+sensitivity_reason: "Strategic/investment deck (Capital Recycling for Exponential AI, joint 71Capital/Vatic Labs); dept-level strategic work content; body unextracted (image-heavy PDF), treated as dept."
 ---
+> **Related:** [[71cm-vatic-labs-growth-expansion-proposal]]
 
 # Capital_Recycling_For_Exponential_AI
 
