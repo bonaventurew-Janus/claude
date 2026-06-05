@@ -6,3 +6,10 @@
 - sources filed:     0
 - escalations:       6 (see questions/ingest-*.md)
 - validation errors: 0
+
+## [2026-06-05 05:15] ingest | anthropic-singapore-office | article
+- filed source: sources/articles/anthropic-singapore-office.md
+- updated: vendors/gic.md (stub -> populated; Anthropic backing, funding rounds)
+- created: pulse/2026-06-05-anthropic-singapore-office.md
+- escalated: questions/ingest-2026-06-05-0515-new-entity-anthropic-company.md (create company-level vendors/anthropic.md)
+- notes: Business Times clip re Anthropic SG office build-out; relevant to singapore-first-strategy and Anthropic-heavy vendor stack. git push unavailable in this env (no creds); committed locally only.
