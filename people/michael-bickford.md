@@ -7,7 +7,7 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-14-adia, uk-expansion, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-05-06-singapore, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset]
+sources: [2026-05-14-adia, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-05-06-singapore, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
-- [[uk-expansion]] — `people/bonaventure-wong/sources/laptop/notes/uk-expansion.md`
 - [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-04-16-christos-janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos-janus.md`
 - [[2026-05-06-singapore]] — `people/bonaventure-wong/meetings/2026-05-06-singapore.md`

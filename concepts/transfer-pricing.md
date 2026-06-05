@@ -5,7 +5,7 @@ slug: transfer-pricing
 created: 2026-03-27
 updated: 2026-03-27
 confidence: low
-sources: [transfer-pricing, consolidated-trial-balance, 2026-03-27-tax-advice-janus-digital]
+sources: [2026-03-27-tax-advice-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[transfer-pricing]] — `people/bonaventure-wong/sources/laptop/notes/transfer-pricing.md`
-- [[consolidated-trial-balance]] — `people/bonaventure-wong/sources/laptop/notes/consolidated-trial-balance.md`
 - [[2026-03-27-tax-advice-janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md`

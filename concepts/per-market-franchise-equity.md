@@ -5,7 +5,7 @@ slug: per-market-franchise-equity
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: [2026-03-05-uk-per-market-franchise-equity, 2026-03-05-uk]
+sources: [2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-03-05-uk-per-market-franchise-equity]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-05-uk-per-market-franchise-equity.md`
 - [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

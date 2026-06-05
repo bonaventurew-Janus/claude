@@ -5,7 +5,7 @@ slug: physics-based-ai-model
 created: 2026-06-03
 updated: 2026-06-03
 confidence: low
-sources: [physics-based-ai, physics-first-model, 2026-06-03-nelsons-legal]
+sources: [2026-06-03-nelsons-legal]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[physics-based-ai]] — `people/bonaventure-wong/sources/laptop/notes/physics-based-ai.md`
-- [[physics-first-model]] — `people/bonaventure-wong/sources/laptop/notes/physics-first-model.md`
 - [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`

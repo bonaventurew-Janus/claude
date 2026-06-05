@@ -5,7 +5,7 @@ slug: ai-native-organization
 created: 2026-04-29
 updated: 2026-04-29
 confidence: low
-sources: [ai-native-methodology, ai-native-operations, 2026-04-29-joyce-call]
+sources: [2026-04-29-joyce-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[ai-native-methodology]] — `people/bonaventure-wong/sources/laptop/notes/ai-native-methodology.md`
-- [[ai-native-operations]] — `people/bonaventure-wong/sources/laptop/notes/ai-native-operations.md`
 - [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`

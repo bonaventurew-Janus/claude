@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [singapore-bank-account, 2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-meeting]
 captured_by: bonaventure-wong
 ---
 # Corppass
@@ -17,5 +17,4 @@ In the context of Janus's [[singapore-expansion]], CorpPass setup is a prerequis
 
 ## Sources
 
-- [[singapore-bank-account]] — `people/bonaventure-wong/sources/laptop/notes/singapore-bank-account.md`
 - [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

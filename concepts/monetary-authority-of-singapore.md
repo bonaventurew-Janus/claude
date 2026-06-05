@@ -5,7 +5,7 @@ slug: monetary-authority-of-singapore
 created: 2026-05-18
 updated: 2026-05-18
 confidence: low
-sources: [mas-pathfin, mas-uk-programme, 2026-05-18-townhall]
+sources: [2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[mas-pathfin]] — `people/bonaventure-wong/sources/laptop/notes/mas-pathfin.md`
-- [[mas-uk-programme]] — `people/bonaventure-wong/sources/laptop/notes/mas-uk-programme.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

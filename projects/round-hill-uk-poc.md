@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-08-manchester-asset-questionnaire, 2026-05-11-townhall]
+sources: [2026-05-11-townhall]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -19,5 +19,4 @@ The POC is currently gated: Janus has no UK presence, so it cannot proceed until
 
 ## Sources
 
-- [[2026-04-08-manchester-asset-questionnaire]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-08-manchester-asset-questionnaire.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

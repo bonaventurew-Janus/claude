@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-04-01-uk-one-model-not-firewalled, 2026-04-01-no-uk-exclusivity, 2026-03-05-uk-market-spinout, 2026-03-05-uk]
+sources: [2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,7 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-04-01-uk-one-model-not-firewalled]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-01-uk-one-model-not-firewalled.md`
-- [[2026-04-01-no-uk-exclusivity]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-01-no-uk-exclusivity.md`
-- [[2026-03-05-uk-market-spinout]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-05-uk-market-spinout.md`
 - [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`

@@ -5,7 +5,7 @@ slug: account-based-marketing
 created: 2026-03-12
 updated: 2026-03-12
 confidence: low
-sources: [ideal-customer-profile, campaign-in-a-box, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[ideal-customer-profile]] — `people/bonaventure-wong/sources/laptop/notes/ideal-customer-profile.md`
-- [[campaign-in-a-box]] — `people/bonaventure-wong/sources/laptop/notes/campaign-in-a-box.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

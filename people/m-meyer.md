@@ -7,7 +7,7 @@ updated: 2026-04-03
 departments: []
 status: stub
 confidence: low
-sources: [janus, 2026-04-03-janus-intro]
+sources: [2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[janus]] — `people/bonaventure-wong/sources/laptop/notes/janus.md`
 - [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`

@@ -7,7 +7,7 @@ updated: 2026-04-10
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-10-wework-meeting-room-credit-waiver, 2026-04-10-wework-janus-google-meet]
+sources: [2026-04-10-wework-janus-google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-04-10-wework-meeting-room-credit-waiver]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-10-wework-meeting-room-credit-waiver.md`
 - [[2026-04-10-wework-janus-google-meet]] — `people/bonaventure-wong/meetings/2026-04-10-wework-janus-google-meet.md`

@@ -7,7 +7,7 @@ updated: 2026-04-06
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-04-06-n8n-and-nemo-claw-for-automation-and-agents, 2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-ai-native-ceo]
+sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-04-06-n8n-and-nemo-claw-for-automation-and-agents]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-06-n8n-and-nemo-claw-for-automation-and-agents.md`
-- [[2026-04-06-asana-not-ai-tool-excluded-from-registry]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-06-asana-not-ai-tool-excluded-from-registry.md`
 - [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`

@@ -7,7 +7,7 @@ updated: 2026-03-12
 departments: []
 status: stub
 confidence: low
-sources: [ipmvp, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[ipmvp]] — `people/bonaventure-wong/sources/laptop/notes/ipmvp.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

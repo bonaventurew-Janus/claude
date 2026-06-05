@@ -7,7 +7,7 @@ updated: 2026-02-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [franchise-go-to-market, global-entity-expansion, 2026-04-16-greece-first-market, 2026-04-01-uk-second-standalone-market, 2026-02-19-sweden-call]
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,8 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[franchise-go-to-market]] — `people/bonaventure-wong/sources/laptop/notes/franchise-go-to-market.md`
-- [[global-entity-expansion]] — `people/bonaventure-wong/sources/laptop/notes/global-entity-expansion.md`
-- [[2026-04-16-greece-first-market]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-16-greece-first-market.md`
-- [[2026-04-01-uk-second-standalone-market]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-01-uk-second-standalone-market.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

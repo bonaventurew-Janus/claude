@@ -5,7 +5,7 @@ slug: global-holding-ipo
 created: 2026-04-16
 updated: 2026-04-16
 confidence: low
-sources: [ipo-positioning, fund-bucketing, 2026-04-16-christos-janus]
+sources: [2026-04-16-christos-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[ipo-positioning]] — `people/bonaventure-wong/sources/laptop/notes/ipo-positioning.md`
-- [[fund-bucketing]] — `people/bonaventure-wong/sources/laptop/notes/fund-bucketing.md`
 - [[2026-04-16-christos-janus]] — `people/bonaventure-wong/meetings/2026-04-16-christos-janus.md`

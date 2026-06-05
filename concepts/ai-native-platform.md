@@ -5,7 +5,7 @@ slug: ai-native-platform
 created: 2026-05-04
 updated: 2026-05-04
 confidence: low
-sources: [ai-native, ai-as-a-service, 2026-05-04-townhall]
+sources: [2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[ai-native]] — `people/bonaventure-wong/sources/laptop/notes/ai-native.md`
-- [[ai-as-a-service]] — `people/bonaventure-wong/sources/laptop/notes/ai-as-a-service.md`
 - [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`

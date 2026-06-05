@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [singapore-bank-account, corppass, 2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-meeting]
 captured_by: bonaventure-wong
 ---
 # Singapore Bank Account
@@ -17,6 +17,4 @@ Responsibility for clearing the blocker sits with [[gwendolyn]] at [[citadel-cor
 
 ## Sources
 
-- [[singapore-bank-account]] — `people/bonaventure-wong/sources/laptop/notes/singapore-bank-account.md`
-- [[corppass]] — `people/bonaventure-wong/sources/laptop/notes/corppass.md`
 - [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

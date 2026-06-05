@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-06-n8n-and-nemo-claw-for-automation-and-agents, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,6 +21,5 @@ The team intends to build reusable applets/workflows in n8n and is evaluating co
 
 ## Sources
 
-- [[2026-04-06-n8n-and-nemo-claw-for-automation-and-agents]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-06-n8n-and-nemo-claw-for-automation-and-agents.md`
 - [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
