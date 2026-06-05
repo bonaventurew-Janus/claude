@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\ipmvp.md'
 original_size: 1406
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Substantive concept page about an industry verification standard and its role in Janus's commercial model; no personal or sensitive data."
 ---
+> **Related:** [[delta-profit-model]], [[passive-logic]], [[demandlogic]], [[75f]], [[andrew-soane-cmo]]
 
 > **Project context:** Part of [[janus|janus]]
 

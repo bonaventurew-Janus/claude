@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [delta-profit-model, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 captured_by: bonaventure-wong
 ---
 # Ipmvp
@@ -17,4 +17,5 @@ CMO candidate [[andrew-soane-cmo]] recommended building an independently verifia
 
 ## Sources
 
+- [[delta-profit-model]] — `people/bonaventure-wong/sources/laptop/notes/delta-profit-model.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

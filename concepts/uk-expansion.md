@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-11-simar-bonaventure]
+sources: [uk-expansion, 2026-05-11-simar-bonaventure]
 captured_by: bonaventure-wong
 ---
 # Uk Expansion
@@ -17,4 +17,5 @@ Bickford's portfolio surfaced concrete proof-of-concept opportunities, notably a
 
 ## Sources
 
+- [[uk-expansion]] — `people/bonaventure-wong/sources/laptop/notes/uk-expansion.md`
 - [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`

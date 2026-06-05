@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.88
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-07-pause-uae-emphasize-singapore-uk.md'
 original_size: 1377
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Market allocation decision pausing UAE and emphasizing Singapore/UK; work content in shared decisions/ folder."
 ---
+> **Related:** [[singapore-market]], [[uk-market]], [[keppel]]
 
 > **Project context:** Part of [[janus|janus]]
 

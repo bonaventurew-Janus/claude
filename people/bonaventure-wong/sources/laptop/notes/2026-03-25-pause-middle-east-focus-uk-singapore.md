@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.88
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-03-25-pause-middle-east-focus-uk-singapore.md'
 original_size: 1221
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Strategic market pause decision for Middle East; work content in shared decisions/ folder."
 ---
+> **Related:** [[uk-market]], [[singapore-market]], [[keppel]]
 
 > **Project context:** Part of [[janus|janus]]
 

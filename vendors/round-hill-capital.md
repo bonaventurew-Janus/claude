@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-12-singapore-ceo, 2026-03-25-rhc-janus, 2026-05-11-townhall, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset, 2026-03-25-rhc]
+sources: [2026-04-20-deliver-deck-live-not-in-advance, 2026-04-20-remove-retrofit-cost-claim, 2026-04-20-scope-savings-example-to-utilities, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-12-singapore-ceo, 2026-03-25-rhc-janus, 2026-05-11-townhall, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset, 2026-03-25-rhc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-04-20-deliver-deck-live-not-in-advance]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-20-deliver-deck-live-not-in-advance.md`
+- [[2026-04-20-remove-retrofit-cost-claim]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-20-remove-retrofit-cost-claim.md`
+- [[2026-04-20-scope-savings-example-to-utilities]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-20-scope-savings-example-to-utilities.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-03-25-rhc-janus]] — `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md`

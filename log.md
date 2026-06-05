@@ -13,3 +13,11 @@
 - created: pulse/2026-06-05-anthropic-singapore-office.md
 - escalated: questions/ingest-2026-06-05-0515-new-entity-anthropic-company.md (create company-level vendors/anthropic.md)
 - notes: Business Times clip re Anthropic SG office build-out; relevant to singapore-first-strategy and Anthropic-heavy vendor stack. git push unavailable in this env (no creds); committed locally only.
+
+## [2026-06-05 10:28] batch-ingest | janus-brain | 0 items
+- chunks processed:  5
+- pages created:     0
+- pages updated:     0
+- sources filed:     0
+- escalations:       2 (see questions/ingest-*.md)
+- validation errors: 0

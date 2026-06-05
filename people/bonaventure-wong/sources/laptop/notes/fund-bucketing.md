@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\fund-bucketing.md'
 original_size: 689
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for a financial structure concept; dept-visible strategic content."
 ---
+> **Related:** [[capital-raising]], [[global-holding-ipo]]
 
 > **Project context:** Part of [[janus|janus]]
 

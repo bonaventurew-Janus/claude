@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly]
+sources: [2026-03-27-extend-offer-to-simon-tarskih, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-03-27-extend-offer-to-simon-tarskih]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-27-extend-offer-to-simon-tarskih.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
 - [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`

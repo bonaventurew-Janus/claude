@@ -5,7 +5,7 @@ slug: agents-as-a-service
 created: 2026-05-11
 updated: 2026-05-11
 confidence: low
-sources: [2026-05-11-townhall]
+sources: [agentic-ai, ai-agent-as-a-service, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[agentic-ai]] — `people/bonaventure-wong/sources/laptop/notes/agentic-ai.md`
+- [[ai-agent-as-a-service]] — `people/bonaventure-wong/sources/laptop/notes/ai-agent-as-a-service.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

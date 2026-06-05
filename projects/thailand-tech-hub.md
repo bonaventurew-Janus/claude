@@ -7,7 +7,7 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-04-08-bonaventureahmed]
+sources: [2026-04-08-thailand-tech-hub-contingency, 2026-04-08-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-04-08-thailand-tech-hub-contingency]] — `people/bonaventure-wong/sources/laptop/notes/2026-04-08-thailand-tech-hub-contingency.md`
 - [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`

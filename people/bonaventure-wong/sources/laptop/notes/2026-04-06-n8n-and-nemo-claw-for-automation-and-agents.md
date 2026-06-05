@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.88
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-06-n8n-and-nemo-claw-for-automation-and-agents.md'
 original_size: 1284
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "AI tooling selection decision for workflow automation and enterprise agents; work content in shared decisions/ folder."
 ---
+> **Related:** [[n8n]], [[ai-registry]], [[michael-bruck]]
 
 > **Project context:** Part of [[janus|janus]]
 

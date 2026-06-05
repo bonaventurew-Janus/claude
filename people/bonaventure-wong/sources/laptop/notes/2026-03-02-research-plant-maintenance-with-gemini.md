@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.82
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-03-02-research-plant-maintenance-with-gemini.md'
 original_size: 1317
 original_ext: .md
@@ -15,6 +15,7 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Operational procurement decision using Gemini for research; work content in shared decisions/ folder."
 ---
 
 > **Project context:** Part of [[janus|janus]]

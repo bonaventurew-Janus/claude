@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\outcome-based-pricing.md'
 original_size: 2041
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for outcome-based pricing — core Janus commercial model referenced across 8+ meetings, safe for department sharing."
 ---
+> **Related:** [[outcome-based-model]], [[outcome-based-ai]], [[janus]], [[delta-profit-model]]
 
 > **Project context:** Part of [[janus|janus]]
 

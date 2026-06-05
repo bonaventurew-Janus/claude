@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-03-05-singapore-meeting]
+sources: [vcc-variable-capital-company, singapore-entity, singapore-first-strategy, singapore-bank-account, corppass, 2026-03-01-singapore-continuity-base, 2026-03-05-singapore-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,10 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[vcc-variable-capital-company]] — `people/bonaventure-wong/sources/laptop/notes/vcc-variable-capital-company.md`
+- [[singapore-entity]] — `people/bonaventure-wong/sources/laptop/notes/singapore-entity.md`
+- [[singapore-first-strategy]] — `people/bonaventure-wong/sources/laptop/notes/singapore-first-strategy.md`
+- [[singapore-bank-account]] — `people/bonaventure-wong/sources/laptop/notes/singapore-bank-account.md`
+- [[corppass]] — `people/bonaventure-wong/sources/laptop/notes/corppass.md`
+- [[2026-03-01-singapore-continuity-base]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-01-singapore-continuity-base.md`
 - [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`

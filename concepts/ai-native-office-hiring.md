@@ -5,7 +5,7 @@ slug: ai-native-office-hiring
 created: 2026-02-18
 updated: 2026-02-18
 confidence: low
-sources: [2026-02-18-hiring-for-ai-native-office]
+sources: [candidate-evaluation-workflow, ai-native-office, 2026-02-18-ai-office-first-hire-not-senior, 2026-02-18-ai-office-hire-requirements, 2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[candidate-evaluation-workflow]] — `people/bonaventure-wong/sources/laptop/notes/candidate-evaluation-workflow.md`
+- [[ai-native-office]] — `people/bonaventure-wong/sources/laptop/notes/ai-native-office.md`
+- [[2026-02-18-ai-office-first-hire-not-senior]] — `people/bonaventure-wong/sources/laptop/notes/2026-02-18-ai-office-first-hire-not-senior.md`
+- [[2026-02-18-ai-office-hire-requirements]] — `people/bonaventure-wong/sources/laptop/notes/2026-02-18-ai-office-hire-requirements.md`
 - [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

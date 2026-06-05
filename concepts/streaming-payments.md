@@ -5,7 +5,7 @@ slug: streaming-payments
 created: 2026-02-19
 updated: 2026-02-19
 confidence: low
-sources: [2026-02-19-sweden-call]
+sources: [streaming-payments, 2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[streaming-payments]] — `people/bonaventure-wong/sources/laptop/notes/streaming-payments.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

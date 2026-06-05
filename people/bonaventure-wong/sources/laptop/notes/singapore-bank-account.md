@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.82
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\singapore-bank-account.md'
 original_size: 1067
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept page describing Janus corporate banking blocker in Singapore; operational work content, no personal banking credentials."
 ---
+> **Related:** [[singapore-bank-account]], [[corppass]], [[gwendolyn]], [[citadel-corporate-services]], [[j-woo]], [[singapore-expansion]]
 
 > **Project context:** Part of [[janus|janus]]
 

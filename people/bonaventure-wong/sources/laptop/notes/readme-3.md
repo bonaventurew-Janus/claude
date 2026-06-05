@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.95
 original_path: 'C:\Users\bonav\janus\prime-radiant\briefs\README.md'
 original_size: 409
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Canonical README for janus prime-radiant briefs directory — public repo doc by convention."
 ---
+> **Related:** [[janus]]
 
 > **Project context:** Part of [[janus|janus]]
 

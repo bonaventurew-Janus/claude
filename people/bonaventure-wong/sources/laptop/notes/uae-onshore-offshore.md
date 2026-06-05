@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\uae-onshore-offshore.md'
 original_size: 737
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for a UAE entity structure topic; work content, no personal or confidential data."
 ---
+> **Related:** [[janus]], [[adgm]]
 
 > **Project context:** Part of [[janus|janus]]
 

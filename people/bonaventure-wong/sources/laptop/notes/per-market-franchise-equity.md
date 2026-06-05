@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\per-market-franchise-equity.md'
 original_size: 713
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for per-market franchise equity — corporate structure concept, safe for department sharing."
 ---
+> **Related:** [[janus]], [[market-by-market-spv]], [[per-market-equity-buckets]]
 
 > **Project context:** Part of [[janus|janus]]
 

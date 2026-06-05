@@ -5,7 +5,7 @@ slug: candidate-evaluation-workflow
 created: 2026-02-18
 updated: 2026-02-18
 confidence: low
-sources: [2026-02-18-hiring-for-ai-native-office]
+sources: [ai-native-office-hiring, 2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[ai-native-office-hiring]] — `people/bonaventure-wong/sources/laptop/notes/ai-native-office-hiring.md`
 - [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

@@ -1,172 +1,169 @@
 # Wiki Index
 
-_Updated: 2026-06-04_
+_Updated: 2026-06-05_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
 ## Vendors
 
 - [75f](vendors/75f.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [LLM Wiki](vendors/LLM Wiki.md) — (Stub - auto-created from references. Pending enrichment.)
 - [abu-dhabi-investment-authority](vendors/abu-dhabi-investment-authority.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [accor](vendors/accor.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [accor-hotels](vendors/accor-hotels.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [acrs-capital](vendors/acrs-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [adgm](vendors/adgm.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [adia](vendors/adia.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [admin-support](vendors/admin-support.md) — (Stub - referenced by an enriched entity; pending its own enrichment.) [active, 0.5]
 - [aia](vendors/aia.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [airwallex](vendors/airwallex.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [alibaba](vendors/alibaba.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [alibaba-cloud](vendors/alibaba-cloud.md) — (Stub - auto-created from references. Pending enrichment.)
-- [amazon-bedrock](vendors/amazon-bedrock.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [anthropic-api](vendors/anthropic-api.md) — (Stub - auto-created from references. Pending enrichment.)
-- [antigravity](vendors/antigravity.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [alibaba](vendors/alibaba.md) — Alibaba is a Chinese e-commerce and wholesale sourcing platform. In the context of Janus, it was raised as… [active, 0.5]
+- [alibaba-cloud](vendors/alibaba-cloud.md) — Alibaba Cloud is a public cloud infrastructure provider evaluated by Janus as a hosting option for its training… [active, 0.5]
+- [amazon-bedrock](vendors/amazon-bedrock.md) — Amazon Bedrock is AWS's managed service offering access to a catalog of foundation models. In Janus's context it… [active, 0.5]
+- [anthropic-api](vendors/anthropic-api.md) — Anthropic API is the metered API access to Anthropic's models (via the Anthropic console), used at Janus to… [active, 0.5]
+- [antigravity](vendors/antigravity.md) — Antigravity is a Google development environment / IDE that has been configured for the Janus AI Office team.… [active, 0.5]
 - [artefact](vendors/artefact.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [asana](vendors/asana.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [attio](vendors/attio.md) — (Stub - auto-created from references. Pending enrichment.)
+- [attio](vendors/attio.md) — Attio is a CRM platform under evaluation by Janus as the customer-relationship system for the Janus Digital Singapore… [active, 0.5]
 - [avi-spl](vendors/avi-spl.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [aws](vendors/aws.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [azure](vendors/azure.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [bamboohr](vendors/bamboohr.md) — (Stub - auto-created from references. Pending enrichment.)
+- [azure](vendors/azure.md) — Microsoft Azure is a cloud computing platform. Within Janus it is named as one of the cloud options… [active, 0.5]
+- [bamboohr](vendors/bamboohr.md) — BambooHR is an HRIS (HR information system) vendor. In Janus's HR tooling review, it came up as one… [active, 0.5]
 - [blackstone](vendors/blackstone.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [bloomberg](vendors/bloomberg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [blue-prism](vendors/blue-prism.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [blue-prism](vendors/blue-prism.md) — Blue Prism is a robotic process automation (RPA) company. It surfaced in Janus's records as part of the… [active, 0.5]
 - [bosch](vendors/bosch.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [brainbox](vendors/brainbox.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [brookfield](vendors/brookfield.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [business-times](vendors/business-times.md) — (Stub - auto-created from references. Pending enrichment.)
-- [canva](vendors/canva.md) — (Stub - auto-created from references. Pending enrichment.)
+- [business-times](vendors/business-times.md) — Business Times is a Singapore business news outlet identified as a target media channel for Janus's [[singapore-launch]] marketing… [active, 0.5]
+- [canva](vendors/canva.md) — Canva is a graphic design software platform. In the context of the [[singapore-launch]] marketing planning, Andrew Soane identified… [active, 0.5]
 - [capital-land](vendors/capital-land.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [capitaland](vendors/capitaland.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [cary-consulting](vendors/cary-consulting.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [cbre](vendors/cbre.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [centre-point](vendors/centre-point.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [chatgpt](vendors/chatgpt.md) — (Stub - auto-created from references. Pending enrichment.)
+- [chatgpt](vendors/chatgpt.md) — ChatGPT is OpenAI's general-purpose LLM assistant. Within Janus it appears as a lightweight, ad-hoc tool rather than a… [active, 0.5]
 - [citadel](vendors/citadel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [citadel-corporate-services](vendors/citadel-corporate-services.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [claude](vendors/claude.md) — (Stub - auto-created from references. Pending enrichment.)
+- [claude](vendors/claude.md) — Claude is Anthropic's AI model and product family, and the core AI vendor underpinning Janus's AI-native operating model.… [active, 0.5]
 - [claude-code](vendors/claude-code.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [claude-cowork](vendors/claude-cowork.md) — (Stub - auto-created from references. Pending enrichment.)
-- [claude-projects](vendors/claude-projects.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [cloudflare](vendors/cloudflare.md) — (Stub - auto-created from references. Pending enrichment.)
-- [concept](vendors/concept.md) — (Stub - auto-created from references. Pending enrichment.)
+- [claude-cowork](vendors/claude-cowork.md) — Claude Cowork is the primary agent interface the AI Office uses to chat with and operate the [[prime-radiant]]… [active, 0.5]
+- [claude-projects](vendors/claude-projects.md) — Claude Projects is the Claude feature/platform Janus uses to house marketing assets, discussed during the [[2026-04-09-jll-ceo]] onboarding briefing… [active, 0.5]
+- [cloudflare](vendors/cloudflare.md) — Cloudflare is a web infrastructure and hosting provider. It surfaced in the [[2026-05-19-it-meeting]] as a candidate host for… [active, 0.5]
 - [cordell](vendors/cordell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [cpf](vendors/cpf.md) — (Stub - auto-created from references. Pending enrichment.)
+- [cpf](vendors/cpf.md) — CPF (the Central Provident Fund) is Singapore's mandatory statutory contribution scheme for employees, surfaced as an operational item… [active, 0.5]
 - [crystal-lagoons](vendors/crystal-lagoons.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [cursor](vendors/cursor.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [cursor](vendors/cursor.md) — Cursor is an AI-native coding tool. In Janus discussions it appears not as a vendor Janus uses, but… [active, 0.5]
 - [cursor-ide](vendors/cursor-ide.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dbs](vendors/dbs.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [deel](vendors/deel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [demandlogic](vendors/demandlogic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [department](vendors/department.md) — (Stub - auto-created from references. Pending enrichment.)
-- [dify](vendors/dify.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [docusign](vendors/docusign.md) — (Stub - auto-created from references. Pending enrichment.)
-- [draw-io](vendors/draw-io.md) — (Stub - auto-created from references. Pending enrichment.)
+- [dify](vendors/dify.md) — Dify is a development platform for building AI solutions, noted for its drag-and-drop approach to assembling applications. In… [active, 0.5]
+- [docusign](vendors/docusign.md) — Docusign is an electronic signature and agreement-management vendor. In the [[2026-06-04-singapore-setup-in-a-box]] meeting, [[bonaventure-wong]] suggested Docusign as a repository… [active, 0.5]
+- [draw-io](vendors/draw-io.md) — draw.io is a diagramming tool. In the [[2026-05-08-iso-implentation]] working session, [[simon-tarskih]] recommended it as a drawing tool for… [active, 0.5]
 - [drfg](vendors/drfg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dril](vendors/dril.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dwtc](vendors/dwtc.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [eastgate-capital](vendors/eastgate-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [employment-hero](vendors/employment-hero.md) — (Stub - auto-created from references. Pending enrichment.)
+- [employment-hero](vendors/employment-hero.md) — Employment Hero is an HR/payroll vendor. In the [[2026-05-19-hr-weekly]] sync, Bonaventure flagged it as a newer HR vendor… [active, 0.5]
 - [eqt](vendors/eqt.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [eurodns](vendors/eurodns.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [excelion-capital](vendors/excelion-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [executive-centre](vendors/executive-centre.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [ey](vendors/ey.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [facilio](vendors/facilio.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [facilio](vendors/facilio.md) — Facilio is a building/facilities management software vendor that Janus tracks as a competitor. In the [[2026-04-21-marketing]] discussion, Andrew… [active, 0.5]
 - [factset](vendors/factset.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [field-capital](vendors/field-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [figma](vendors/figma.md) — (Stub - auto-created from references. Pending enrichment.)
+- [figma](vendors/figma.md) — Figma is a design and diagramming tool evaluated by Janus as a candidate for authoring process workflows and… [active, 0.5]
 - [fireflies](vendors/fireflies.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [funding-round](vendors/funding-round.md) — (Stub - auto-created from references. Pending enrichment.)
-- [gemini](vendors/gemini.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [gic](vendors/gic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [funding-round](vendors/funding-round.md) — The funding round is Janus's active capital raise, which the team is working to accelerate. In the May… [active, 0.5]
+- [gemini](vendors/gemini.md) — Gemini is Google's AI model/CLI used at Janus as a general-purpose research and summarization engine. It is treated… [active, 0.5]
+- [gic](vendors/gic.md) — GIC is Singapore's sovereign wealth fund, managing the government's foreign reserves. Relevant to Janus as a Singapore institutional… [active, medium]
 - [github](vendors/github.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [global-switch](vendors/global-switch.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [google-analytics](vendors/google-analytics.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [google-drive](vendors/google-drive.md) — (Stub - auto-created from references. Pending enrichment.)
-- [google-shared-drive](vendors/google-shared-drive.md) — (Stub - auto-created from references. Pending enrichment.)
-- [google-sheets](vendors/google-sheets.md) — (Stub - auto-created from references. Pending enrichment.)
-- [google-workspace](vendors/google-workspace.md) — (Stub - auto-created from references. Pending enrichment.)
+- [google-analytics](vendors/google-analytics.md) — Google Analytics is a web analytics platform for measuring website traffic and performance [active, 0.5]
+- [google-drive](vendors/google-drive.md) — Google Drive is the cloud file-storage and document service the Janus team uses to hold process documentation and… [active, 0.5]
+- [google-shared-drive](vendors/google-shared-drive.md) — Google Shared Drive is Google's team file-storage product. At Janus it was initially used to host the shared-folder… [active, 0.5]
+- [google-sheets](vendors/google-sheets.md) — Google Sheets is Google's cloud-based spreadsheet tool. In the [[2026-04-27-ai-native-ceo]] meeting, it was cited as the minimal, free… [active, 0.5]
+- [google-workspace](vendors/google-workspace.md) — Google Workspace is the default productivity and email suite for most Janus staff, providing the company's email accounts,… [active, 0.5]
 - [guildhall](vendors/guildhall.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [guildhall-agency](vendors/guildhall-agency.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [harvey](vendors/harvey.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [harvey](vendors/harvey.md) — Harvey is a legal AI tool. In the [[2026-04-08-clo-discussion]], Bonaventure Wong cited Harvey as a high-multiple AI tooling… [active, 0.5]
 - [honeywell](vendors/honeywell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [honeywell-forge](vendors/honeywell-forge.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [honeywell-forge](vendors/honeywell-forge.md) — Honeywell Forge is an incumbent building-management AI/optimization platform for real estate assets. In the [[2026-04-13-marketing]] go-to-market discussion, Bonaventure… [active, 0.5]
 - [hostinger](vendors/hostinger.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [hotel-101](vendors/hotel-101.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [hubspot](vendors/hubspot.md) — (Stub - auto-created from references. Pending enrichment.)
+- [hubspot](vendors/hubspot.md) — HubSpot is a CRM and marketing platform. Across Janus discussions it appears solely as one of the candidate… [active, 0.5]
 - [ignite-selection](vendors/ignite-selection.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [income-insurance](vendors/income-insurance.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [ingram-micro](vendors/ingram-micro.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [intune](vendors/intune.md) — (Stub - auto-created from references. Pending enrichment.)
+- [intune](vendors/intune.md) — Intune is Microsoft's cloud-based device-management service, part of the [[microsoft-365]] stack. At Janus it is one of the… [active, 0.5]
 - [jll](vendors/jll.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [jll-technology](vendors/jll-technology.md) — (Stub - auto-created from references. Pending enrichment.)
-- [johnson-controls](vendors/johnson-controls.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [jll-technology](vendors/jll-technology.md) — JLL Technology is the technology arm of property manager [[jll]], one of the largest integrated asset-management solution providers.… [active, 0.5]
+- [johnson-controls](vendors/johnson-controls.md) — Johnson Controls is an incumbent building management system (BMS) vendor, named alongside [[honeywell]], [[siemens]] and Schneider in the… [active, 0.5]
 - [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [kpmg](vendors/kpmg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [lano](vendors/lano.md) — (Stub - auto-created from references. Pending enrichment.)
+- [lano](vendors/lano.md) — Lano is an HR/payroll vendor that came up in the 2026-05-19 HR Weekly sync as one of several… [active, 0.5]
 - [linear](vendors/linear.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [linkedin](vendors/linkedin.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [linkedin-sales-navigator](vendors/linkedin-sales-navigator.md) — (Stub - auto-created from references. Pending enrichment.)
-- [llm-wiki](vendors/llm-wiki.md) — (Stub - auto-created from references. Pending enrichment.)
+- [linkedin](vendors/linkedin.md) — LinkedIn is the professional social network Janus Digital uses as a core marketing and recruitment channel. In the… [active, 0.5]
+- [linkedin-sales-navigator](vendors/linkedin-sales-navigator.md) — LinkedIn Sales Navigator is a B2B sales-prospecting tool used by Janus's marketing function to identify and target decision-makers.… [active, 0.5]
 - [logitech](vendors/logitech.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [lwcom](vendors/lwcom.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [mailchimp](vendors/mailchimp.md) — (Stub - auto-created from references. Pending enrichment.)
+- [mailchimp](vendors/mailchimp.md) — Mailchimp is an email marketing platform Janus is evaluating and adopting as the email-sending tool for its [[singapore-launch]]… [active, 0.5]
 - [maple-tree](vendors/maple-tree.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [marp](vendors/marp.md) — (Stub - auto-created from references. Pending enrichment.)
+- [marp](vendors/marp.md) — Marp is a markdown-based tool for creating presentations, allowing slide decks to be authored as plain text rather… [active, 0.5]
 - [mas](vendors/mas.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [mas-singapore](vendors/mas-singapore.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [measurabl](vendors/measurabl.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [meos](vendors/meos.md) — (Stub - auto-created from references. Pending enrichment.)
-- [mermaid](vendors/mermaid.md) — (Stub - auto-created from references. Pending enrichment.)
+- [measurabl](vendors/measurabl.md) — Measurabl is referenced in Janus discussions as a competitor in the building/real-estate sustainability software space. In the [[2026-04-21-marketing]]… [active, 0.5]
+- [meos](vendors/meos.md) — MEOS is the current product name for a Janus offering. In the [[2026-05-12-marketing-ceo]] meeting, Bonaventure and Andrew decided… [active, 0.5]
+- [mermaid](vendors/mermaid.md) — Mermaid is a text-based diagramming language that lets diagrams and charts be described in plain text rather than… [active, 0.5]
 - [microsoft](vendors/microsoft.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [microsoft-365](vendors/microsoft-365.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [microsoft-entra](vendors/microsoft-entra.md) — (Stub - auto-created from references. Pending enrichment.)
-- [microsoft-office](vendors/microsoft-office.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [microsoft-outlook](vendors/microsoft-outlook.md) — (Stub - auto-created from references. Pending enrichment.)
-- [microsoft-store](vendors/microsoft-store.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [microsoft-teams](vendors/microsoft-teams.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [microsoft-entra](vendors/microsoft-entra.md) — Microsoft Entra is Microsoft's cloud-based user and identity management service. At Janus it is paid for as part… [active, 0.5]
+- [microsoft-office](vendors/microsoft-office.md) — Microsoft Office is Microsoft's productivity software suite, procured by Janus as paid licences for new machines. Within Janus… [active, 0.5]
+- [microsoft-outlook](vendors/microsoft-outlook.md) — Microsoft Outlook is the email client bundled with Janus's [[microsoft-365]] licensing. In the 2026-05-14 M365 licensing review, it… [active, 0.5]
+- [microsoft-store](vendors/microsoft-store.md) — The Microsoft Store is Microsoft's direct online channel for purchasing software licenses, considered by the Janus team as… [active, 0.5]
+- [microsoft-teams](vendors/microsoft-teams.md) — Microsoft Teams is a workplace communication and collaboration platform. In the context of Janus, it surfaces only as… [active, 0.5]
+- [minimax](vendors/minimax.md) — (Stub - referenced by an enriched entity; pending its own enrichment.) [active, 0.5]
 - [mission-plus](vendors/mission-plus.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [mochi](vendors/mochi.md) — (Stub - auto-created from references. Pending enrichment.)
-- [monday-com](vendors/monday-com.md) — (Stub - auto-created from references. Pending enrichment.)
+- [mochi](vendors/mochi.md) — "Mochi" was a candidate name proposed for Janus's internal-brain product during the May 12, 2026 marketing/CEO discussion. Bonaventure… [active, 0.5]
+- [monday-com](vendors/monday-com.md) — Monday.com is a SaaS work-management platform that Janus uses in two roles. First, it is one of the… [active, 0.5]
 - [mubadala](vendors/mubadala.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [n8n](vendors/n8n.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [nami](vendors/nami.md) — (Stub - auto-created from references. Pending enrichment.)
-- [nano-claw](vendors/nano-claw.md) — (Stub - auto-created from references. Pending enrichment.)
+- [n8n](vendors/n8n.md) — n8n is the workflow automation platform Janus's AI Office has adopted as its core engine for workflow and… [active, 0.5]
+- [nami](vendors/nami.md) — "Nami" is a proposed product name that [[jehad-altoutou]] put forward as part of Janus's effort to replace the… [active, 0.5]
+- [nano-claw](vendors/nano-claw.md) — Nano Claw is a lightweight, openclaw-style Slack front end being evaluated by the AI Office as a model… [active, 0.5]
 - [nelsons-legal](vendors/nelsons-legal.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [nemo-claw](vendors/nemo-claw.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [notebooklm](vendors/notebooklm.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [nemo-claw](vendors/nemo-claw.md) — Nemo Claw is an NVIDIA-hardened version of OpenClaw, described in source meetings alongside NeMo Guardrails as part of… [active, 0.5]
+- [notebooklm](vendors/notebooklm.md) — NotebookLM is a tool Janus's incoming marketing lead [[andrew-soane]] is experimenting with as a place to house marketing… [active, 0.5]
 - [notion](vendors/notion.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [obsidian](vendors/obsidian.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [obsidian-web-clipper](vendors/obsidian-web-clipper.md) — (Stub - auto-created from references. Pending enrichment.)
+- [obsidian-web-clipper](vendors/obsidian-web-clipper.md) — Obsidian Web Clipper is a browser extension for the [[obsidian]] note-taking app that saves web articles into an… [active, 0.5]
 - [ocbc](vendors/ocbc.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [oneda](vendors/oneda.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [openai](vendors/openai.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [openai](vendors/openai.md) — OpenAI is an AI vendor whose models are referenced in Janus strategy discussions as one of the foundation-model… [active, 0.5]
 - [openai-codex](vendors/openai-codex.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [openclaw](vendors/openclaw.md) — (Stub - auto-created from references. Pending enrichment.)
+- [openclaw](vendors/openclaw.md) — OpenClaw is a software tool used at Janus that drives usage charges against [[claude]]. As of the April… [active, 0.5]
 - [orion-5](vendors/orion-5.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [pacific-alliance-group](vendors/pacific-alliance-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [pag](vendors/pag.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [palantir](vendors/palantir.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [passive-logic](vendors/passive-logic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [pathfin](vendors/pathfin.md) — (Stub - auto-created from references. Pending enrichment.)
+- [pathfin](vendors/pathfin.md) — PathFin is the Monetary Authority of Singapore's (MAS) UK-Singapore initiative for the application of AI in finance. Following… [active, 0.5]
 - [patrimium-mfo](vendors/patrimium-mfo.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [payspace](vendors/payspace.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [pci-dss](vendors/pci-dss.md) — (Stub - auto-created from references. Pending enrichment.)
+- [pci-dss](vendors/pci-dss.md) — PCI DSS (Payment Card Industry Data Security Standard) is an information-security compliance standard. In Janus's context it is… [active, 0.5]
 - [persegi](vendors/persegi.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [persegian](vendors/persegian.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [persegy](vendors/persegy.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [persige](vendors/persige.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [person](vendors/person.md) — (Stub - auto-created from references. Pending enrichment.)
 - [persuke](vendors/persuke.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [pinecone](vendors/pinecone.md) — (Stub - auto-created from references. Pending enrichment.)
-- [pipedrive](vendors/pipedrive.md) — (Stub - auto-created from references. Pending enrichment.)
+- [pinecone](vendors/pinecone.md) — Pinecone is a vendor mentioned in passing during the [[2026-05-08-iso-implentation]] working session as a company that had "pivoted… [active, 0.5]
+- [pipedrive](vendors/pipedrive.md) — Pipedrive is a sales-focused CRM platform. Within Janus it has come up only as one of several candidates… [active, 0.5]
 - [pwc](vendors/pwc.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [qwen](vendors/qwen.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [qwen](vendors/qwen.md) — Qwen is a large language model cited as one of the interchangeable models that Janus's AI platform could… [active, 0.5]
 - [radisson](vendors/radisson.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [raspberry-pi](vendors/raspberry-pi.md) — (Stub - auto-created from references. Pending enrichment.)
+- [raspberry-pi](vendors/raspberry-pi.md) — Raspberry Pi is a low-cost single-board computer commonly used for edge-compute and hobbyist/embedded AI projects [active, 0.5]
 - [red-sand](vendors/red-sand.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [reitas](vendors/reitas.md) — (Stub - auto-created from references. Pending enrichment.)
+- [reitas](vendors/reitas.md) — Reitas is the Real Estate Investment Trust Association of Singapore, an industry body for the Singapore REIT sector [active, 0.5]
 - [reuben-brothers](vendors/reuben-brothers.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [rexel](vendors/rexel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [rich-source](vendors/rich-source.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -176,26 +173,26 @@ _Updated: 2026-06-04_
 - [round-hill](vendors/round-hill.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [round-hill-capital](vendors/round-hill-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [roundhill-capital](vendors/roundhill-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [rstudio](vendors/rstudio.md) — (Stub - auto-created from references. Pending enrichment.)
+- [rstudio](vendors/rstudio.md) — RStudio is an environment for the R programming language. In the Janus context it surfaced through [[joyce-woo]], who… [active, 0.5]
 - [rubin-brothers](vendors/rubin-brothers.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [salesforce](vendors/salesforce.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [savills](vendors/savills.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [schneider](vendors/schneider.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [schneider](vendors/schneider.md) — Schneider is a building-management-system (BMS) and building-infrastructure vendor. In Janus's go-to-market positioning, it is named as one of… [active, 0.5]
 - [sequoia](vendors/sequoia.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [shangri-la](vendors/shangri-la.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [sharepoint](vendors/sharepoint.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [sharepoint](vendors/sharepoint.md) — SharePoint is Microsoft's web-based collaboration and document-management platform. In the Janus context it came up as a candidate… [active, 0.5]
 - [siemens](vendors/siemens.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [signature-hound](vendors/signature-hound.md) — (Stub - auto-created from references. Pending enrichment.)
+- [signature-hound](vendors/signature-hound.md) — Signature Hound is an external email-signature management service that Janus previously used to host its email-signature images. At… [active, 0.5]
 - [slack](vendors/slack.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [soc-2](vendors/soc-2.md) — (Stub - auto-created from references. Pending enrichment.)
-- [stripe](vendors/stripe.md) — (Stub - auto-created from references. Pending enrichment.)
-- [system-zero](vendors/system-zero.md) — (Stub - auto-created from references. Pending enrichment.)
-- [taobao](vendors/taobao.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [soc-2](vendors/soc-2.md) — SOC 2 is a security and compliance attestation standard for service organizations. In the context of Janus, it… [active, 0.5]
+- [stripe](vendors/stripe.md) — Stripe is a payments platform referenced in Janus discussions as an architectural model rather than as a vendor… [active, 0.5]
+- [system-zero](vendors/system-zero.md) — System Zero is the accounting system Janus uses for its finances. It is connected to the [[airwallex]] banking… [active, 0.5]
+- [taobao](vendors/taobao.md) — Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-admin-support-meeting]], it was suggested as a channel for procuring… [active, 0.5]
 - [temasek](vendors/temasek.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [temu](vendors/temu.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [temu](vendors/temu.md) — Temu is a Chinese e-commerce/sourcing platform. In Janus's context it surfaced as one of the cheaper procurement channels… [active, 0.5]
 - [tencent](vendors/tencent.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [tencent-cloud](vendors/tencent-cloud.md) — (Stub - auto-created from references. Pending enrichment.)
-- [the-executive-centre](vendors/the-executive-centre.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [tencent-cloud](vendors/tencent-cloud.md) — Tencent Cloud is a cloud computing provider. In the [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] it was mentioned as a candidate for a… [active, 0.5]
+- [the-executive-centre](vendors/the-executive-centre.md) — The Executive Centre is a serviced/flexible office provider in Singapore evaluated by Janus as a candidate location for… [active, 0.5]
 - [tolaram-group](vendors/tolaram-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [trafalgar](vendors/trafalgar.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [tri-granite](vendors/tri-granite.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -207,22 +204,18 @@ _Updated: 2026-06-04_
 - [utopia-smart-centres](vendors/utopia-smart-centres.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [vatic](vendors/vatic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [vatic-labs](vendors/vatic-labs.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [vendor](vendors/vendor.md) — (Stub - auto-created from references. Pending enrichment.)
 - [wanda](vendors/wanda.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [wanda-group](vendors/wanda-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [wework](vendors/wework.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [whatsapp](vendors/whatsapp.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [white-paper-form](vendors/white-paper-form.md) — (Stub - auto-created from references. Pending enrichment.)
-- [wikilink](vendors/wikilink.md) — (Stub - auto-created from references. Pending enrichment.)
-- [wikilinks](vendors/wikilinks.md) — (Stub - auto-created from references. Pending enrichment.)
-- [windows-pro](vendors/windows-pro.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [windows-pro-rollout](vendors/windows-pro-rollout.md) — (Stub - auto-created from references. Pending enrichment.)
+- [whatsapp](vendors/whatsapp.md) — WhatsApp is a messaging application used by Bonaventure Wong as a working communication tool. In the [[2026-04-16-christos-janus]] call,… [active, 0.5]
+- [white-paper-form](vendors/white-paper-form.md) — The white-paper form is a proposed lead-capture / white-paper request form that [[andrew-soane]] requested be added to the… [active, 0.5]
+- [windows-pro](vendors/windows-pro.md) — Windows Pro is the Microsoft business-grade operating system Janus licenses for its company laptops, procured alongside its broader… [active, 0.5]
+- [windows-pro-rollout](vendors/windows-pro-rollout.md) — The Windows Pro rollout is Janus's effort to deploy the Windows Pro operating system across its fleet of… [active, 0.5]
 - [wonda](vendors/wonda.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [wonder](vendors/wonder.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [xero](vendors/xero.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [yakin-global](vendors/yakin-global.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [zendesk](vendors/zendesk.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- […](vendors/….md) — (Stub - auto-created from references. Pending enrichment.)
 
 ## Departments
 
@@ -261,9 +254,9 @@ _Updated: 2026-06-04_
 - [company-setup-in-a-box](concepts/company-setup-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [consolidated-trial-balance](concepts/consolidated-trial-balance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [corporate-identity](concepts/corporate-identity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [corppass](concepts/corppass.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [corppass](concepts/corppass.md) — CorpPass is Singapore's corporate digital identity system — the company equivalent of SingPass — used to authenticate businesses…
 - [cost-recovery-fee-model](concepts/cost-recovery-fee-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [crm](concepts/crm.md) — (Stub - auto-created from references. Pending enrichment.)
+- [crm](concepts/crm.md) — A customer relationship management system that Janus's marketing function intends to spec and adopt to support its sales…
 - [daily-standup](concepts/daily-standup.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-credit-rating](concepts/data-credit-rating.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-sovereignty](concepts/data-sovereignty.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -288,7 +281,7 @@ _Updated: 2026-06-04_
 - [ideal-customer-profile](concepts/ideal-customer-profile.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [intra-group-data-transfer-agreement](concepts/intra-group-data-transfer-agreement.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [ip-licensing-structure](concepts/ip-licensing-structure.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [ipmvp](concepts/ipmvp.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [ipmvp](concepts/ipmvp.md) — IPMVP (International Performance Measurement and Verification Protocol) is an industry standard for measuring and verifying energy savings. In…
 - [ipo-positioning](concepts/ipo-positioning.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso](concepts/iso.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-9001](concepts/iso-9001.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -297,7 +290,7 @@ _Updated: 2026-06-04_
 - [iso-implementation](concepts/iso-implementation.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-standard](concepts/iso-standard.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-standardization](concepts/iso-standardization.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [janus](concepts/janus.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [janus](concepts/janus.md) — Janus (Janus Digital) is [[bonaventure-wong]]'s AI operating platform for the physical world — an open-architecture "model for buildings"…
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [local-currency-payroll](concepts/local-currency-payroll.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -335,7 +328,7 @@ _Updated: 2026-06-04_
 - [roundtable-luncheon](concepts/roundtable-luncheon.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [safe-financing](concepts/safe-financing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [setup-in-a-box](concepts/setup-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [singapore-bank-account](concepts/singapore-bank-account.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
+- [singapore-bank-account](concepts/singapore-bank-account.md) — The Singapore bank account is the corporate bank account Janus needs to open as part of its Singapore…
 - [singapore-continuity-base](concepts/singapore-continuity-base.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [singapore-entity](concepts/singapore-entity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [singapore-first-strategy](concepts/singapore-first-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -351,7 +344,7 @@ _Updated: 2026-06-04_
 - [transfer-pricing](concepts/transfer-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [uae-onshore-offshore](concepts/uae-onshore-offshore.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [uber-for-engineers](concepts/uber-for-engineers.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [uk-expansion](concepts/uk-expansion.md) — (Stub - auto-created from references. Pending enrichment.)
+- [uk-expansion](concepts/uk-expansion.md) — UK expansion is Janus's planned entry into the United Kingdom as the next market after [[singapore-market-entry]], and the…
 - [usage-based-pricing](concepts/usage-based-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [value-hypothesis-report](concepts/value-hypothesis-report.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [vcc-variable-capital-company](concepts/vcc-variable-capital-company.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -379,6 +372,8 @@ _Updated: 2026-06-04_
 - [iso-process-mapping](projects/iso-process-mapping.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-programme](projects/iso-programme.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-workflow](projects/iso-workflow.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [janus](projects/janus.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
+- [janus-brain-bootstrap](projects/janus-brain-bootstrap.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
 - [janus-digital-singapore](projects/janus-digital-singapore.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-global-expansion](projects/janus-global-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-uk-market-entry](projects/janus-uk-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -386,11 +381,11 @@ _Updated: 2026-06-04_
 - [jll-technology-partnership](projects/jll-technology-partnership.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [keppel-poc](projects/keppel-poc.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [manchester-asset](projects/manchester-asset.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [pm-workflow-agent](projects/pm-workflow-agent.md) — (Stub - auto-created from references. Pending enrichment.)
+- [pm-workflow-agent](projects/pm-workflow-agent.md) — The PM Workflow Agent is a proposed internal tool to be built from Janus's finalised project-management workflow and… [active]
 - [prime-radiant](projects/prime-radiant.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [round-hill-capital-pitch](projects/round-hill-capital-pitch.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [round-hill-proposal](projects/round-hill-proposal.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [round-hill-uk-poc](projects/round-hill-uk-poc.md) — (Stub - auto-created from references. Pending enrichment.)
+- [round-hill-uk-poc](projects/round-hill-uk-poc.md) — A proposed proof-of-concept engagement in the UK, originating from positive feedback by the chairman of [[round-hill-capital]], who wants… [active]
 - [roundhill-fairfax](projects/roundhill-fairfax.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-entity-setup](projects/singapore-entity-setup.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-expansion](projects/singapore-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -408,8 +403,8 @@ _Updated: 2026-06-04_
 - [training-modules](projects/training-modules.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [uk-market](projects/uk-market.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [uk-market-entry](projects/uk-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [wanda-pilot](projects/wanda-pilot.md) — (Stub - auto-created from meeting mentions. Pending enrichment from referencing sources.)
-- [wanda-poc](projects/wanda-poc.md) — (Stub - auto-created from references. Pending enrichment.)
+- [wanda-pilot](projects/wanda-pilot.md) — The Wanda Pilot is Janus's deployment of its platform at [[wanda-group]], beginning with a pilot in a Beijing… [active]
+- [wanda-poc](projects/wanda-poc.md) — The Wanda POC refers to a proof-of-concept that [[wanda]] (referenced as a Beijing Mall POC) ran involving Persequor,… [active]
 - [wanda-project](projects/wanda-project.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [website-redesign](projects/website-redesign.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [wonder-board-data-package](projects/wonder-board-data-package.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -569,14 +564,19 @@ _Updated: 2026-06-04_
 - [2026-06-04-singapore-ceo-physical-card](decisions/2026-06-04-singapore-ceo-physical-card.md) — The Singapore CEO (Joyce) will be issued a physical Airwallex card for in-person spend, with all other spend… [resolved, medium]
 - [2026-06-04-wework-singapore-office](decisions/2026-06-04-wework-singapore-office.md) — Janus Digital Singapore will use WeWork for its office space [resolved, high]
 
+## Lessons
+
+- [2026-06-04-windows-enrollment-postmortem](lessons/2026-06-04-windows-enrollment-postmortem.md) — **Who:** Bonaventure Wong, Office of CEO. **Repo:** `Janus-com/janus-prime-radiant-office-of-ceo`
+
 ## Questions
 
-- [ingest-2026-06-04-1200-druul-creative-vendor-page](questions/ingest-2026-06-04-1200-druul-creative-vendor-page.md) — Create `vendors/druul-creative.md` for Druul Holdings Limited trading as Druul Creative — a UK-registered creative services agency (company number… [active]
-- [ingest-2026-06-04-1200-new-entity-71-capital-management](questions/ingest-2026-06-04-1200-new-entity-71-capital-management.md) — Multiple source files reference 71 Capital Management — a Cayman Islands exempted company (incorporation no. HS-421374 / 421374),… [active]
-- [ingest-2026-06-04-1201-guildhall-cordell-recruitment-vendors](questions/ingest-2026-06-04-1201-guildhall-cordell-recruitment-vendors.md) — Create vendor pages for two recruitment agencies actively working with Janus Digital: [active]
-- [ingest-2026-06-04-1201-new-entity-janus-digital-global-holding](questions/ingest-2026-06-04-1201-new-entity-janus-digital-global-holding.md) — Source documents describe Janus Digital Global Holding Limited — ADGM company no. 27623, incorporated 5 May 2025 as… [active]
-- [ingest-2026-06-04-1202-new-entity-skyvision-ai](questions/ingest-2026-06-04-1202-new-entity-skyvision-ai.md) — Two Skyvision AI entities appear across multiple source documents: [active]
-- [ingest-2026-06-04-1202-vatic-labs-71capital-vendor-pages](questions/ingest-2026-06-04-1202-vatic-labs-71capital-vendor-pages.md) — Create entity pages for two financial advisory / fintech entities appearing in slides: [active]
+- [ingest-2026-06-05-0515-new-entity-anthropic-company](questions/ingest-2026-06-05-0515-new-entity-anthropic-company.md) — Create a new vendor entity page `vendors/anthropic.md` representing Anthropic the company (org-level), distinct from the existing product-level pages… [active, medium]
+- [ingest-2026-06-05-1420-new-person-matthew-lai](questions/ingest-2026-06-05-1420-new-person-matthew-lai.md) — Matthew Lai (full name: Hock Goon Lai) was hired as Solutions Architect at Janus Digital Singapore PTE. LTD.,… [active]
+- [ingest-2026-06-05-1421-new-entity-71-capital-management](questions/ingest-2026-06-05-1421-new-entity-71-capital-management.md) — 71 Capital Management appears in the Articles of Association for H&B Janus Digital Global Holdings Limited as a… [active]
+
+## Pulse
+
+- [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 
 ## Other
 

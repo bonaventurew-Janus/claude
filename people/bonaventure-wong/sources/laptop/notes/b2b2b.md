@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\b2b2b.md'
 original_size: 668
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for B2B2B business model; core go-to-market concept with no personal or confidential data."
 ---
+> **Related:** [[janus]], [[b2b2b-co-sell]], [[franchise-go-to-market]]
 
 > **Project context:** Part of [[janus|janus]]
 

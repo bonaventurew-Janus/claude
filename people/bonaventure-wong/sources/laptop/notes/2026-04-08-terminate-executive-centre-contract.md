@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.87
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-08-terminate-executive-centre-contract.md'
 original_size: 1152
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Vendor contract termination decision for Executive Centre UAE; work content in shared decisions/ folder."
 ---
+> **Related:** [[executive-centre]]
 
 > **Project context:** Part of [[janus|janus]]
 

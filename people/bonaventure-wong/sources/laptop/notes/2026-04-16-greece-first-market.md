@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-16-greece-first-market.md'
 original_size: 1133
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Decision record on geographic expansion approach via Christos for Greece; business strategy content suitable for department."
 ---
+> **Related:** [[janus]], [[bonaventure-wong]], [[christos-vlachos]], [[2026-04-16-christos-janus]], [[janus-global-expansion]]
 
 > **Project context:** Part of [[janus|janus]]
 

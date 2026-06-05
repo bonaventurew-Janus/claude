@@ -6,7 +6,7 @@ created: 2026-05-12
 updated: 2026-06-05
 status: active
 confidence: medium
-sources: [2026-05-12-marketing-ceo, anthropic-singapore-office]
+sources: [2026-05-12-marketing-ceo]
 related: [anthropic-api, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
@@ -28,4 +28,3 @@ Per `anthropic-singapore-office`, GIC first invested in Anthropic in September 2
 ## Sources
 
 - [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
-- [[anthropic-singapore-office]] — `sources/articles/anthropic-singapore-office.md`

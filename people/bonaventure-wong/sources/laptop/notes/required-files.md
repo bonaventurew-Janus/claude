@@ -7,7 +7,7 @@ created: 2026-06-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Documents\janus-brain-bootstrap\scripts\REQUIRED-FILES.txt'
 original_size: 2107
 original_ext: .txt
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:43Z'
 language: en
+sensitivity_reason: "Installer file manifest for janus-brain skill; tooling reference with no credentials or personal content."
 ---
+> **Related:** [[janus-brain-bootstrap]]
 
 > **Project context:** Part of [[janus-brain-bootstrap|janus-brain-bootstrap]]
 

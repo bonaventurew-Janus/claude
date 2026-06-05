@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\corppass.md'
 original_size: 982
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept page explaining Singapore CorpPass system in context of Janus entity setup; operational knowledge with no personal credentials or private data."
 ---
+> **Related:** [[singapore-expansion]], [[singapore-bank-account]], [[gwendolyn]], [[j-woo]], [[citadel-corporate-services]], [[singapore-entity-setup]]
 
 > **Project context:** Part of [[janus|janus]]
 

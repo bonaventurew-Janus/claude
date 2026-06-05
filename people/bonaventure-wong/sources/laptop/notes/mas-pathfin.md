@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\mas-pathfin.md'
 original_size: 764
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for MAS Pathfinder programme — regulatory and market entry concept, safe for department sharing."
 ---
+> **Related:** [[monetary-authority-of-singapore]], [[singapore-market]], [[janus]]
 
 > **Project context:** Part of [[janus|janus]]
 

@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-02-06
 status: active
 confidence: low
-sources: [2026-02-06-pj-meeting]
+sources: [2026-02-06-binder-handover-before-payment, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-02-06-binder-handover-before-payment]] — `people/bonaventure-wong/sources/laptop/notes/2026-02-06-binder-handover-before-payment.md`
 - [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

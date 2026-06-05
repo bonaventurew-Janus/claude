@@ -5,7 +5,7 @@ slug: per-market-equity-buckets
 created: 2026-05-06
 updated: 2026-05-06
 confidence: low
-sources: [2026-05-06-singapore]
+sources: [per-market-franchise-equity, 2026-03-05-uk-per-market-franchise-equity, 2026-05-06-singapore]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[per-market-franchise-equity]] — `people/bonaventure-wong/sources/laptop/notes/per-market-franchise-equity.md`
+- [[2026-03-05-uk-per-market-franchise-equity]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-05-uk-per-market-franchise-equity.md`
 - [[2026-05-06-singapore]] — `people/bonaventure-wong/meetings/2026-05-06-singapore.md`

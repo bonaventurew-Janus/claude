@@ -7,7 +7,7 @@ updated: 2026-02-17
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [company-set-up-in-a-box, company-setup-in-a-box, campaign-in-a-box, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[company-set-up-in-a-box]] — `people/bonaventure-wong/sources/laptop/notes/company-set-up-in-a-box.md`
+- [[company-setup-in-a-box]] — `people/bonaventure-wong/sources/laptop/notes/company-setup-in-a-box.md`
+- [[campaign-in-a-box]] — `people/bonaventure-wong/sources/laptop/notes/campaign-in-a-box.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

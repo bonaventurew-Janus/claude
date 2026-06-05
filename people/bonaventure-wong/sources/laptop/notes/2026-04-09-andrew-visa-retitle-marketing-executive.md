@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.76
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-09-andrew-visa-retitle-marketing-executive.md'
 original_size: 1303
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Decision about re-titling a named employee's visa role; work-level organizational decision but involves individual employment/visa terms."
 ---
+> **Related:** [[andrew-soane]], [[theresa-wong]], [[dwtc]]
 
 > **Project context:** Part of [[janus|janus]]
 

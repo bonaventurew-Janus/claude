@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.82
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-02-06-binder-handover-before-payment.md'
 original_size: 1241
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Commercial process decision about documentation handover preceding a 400k payment; work content shared in decisions/ folder."
 ---
+> **Related:** [[persige]], [[wanda]]
 
 > **Project context:** Part of [[janus|janus]]
 

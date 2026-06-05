@@ -7,7 +7,7 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
+sources: [agents, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[agents]] — `people/bonaventure-wong/sources/laptop/notes/agents.md`
 - [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

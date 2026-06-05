@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\account-based-marketing.md'
 original_size: 810
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept stub for account-based marketing approach used at Janus; business methodology content with no personal data."
 ---
+> **Related:** [[janus]], [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]]
 
 > **Project context:** Part of [[janus|janus]]
 

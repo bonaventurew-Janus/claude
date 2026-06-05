@@ -5,7 +5,7 @@ slug: real-time-noi-reporting
 created: 2026-05-14
 updated: 2026-05-14
 confidence: low
-sources: [2026-05-14-adia]
+sources: [operational-data-as-financial-data, 2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[operational-data-as-financial-data]] — `people/bonaventure-wong/sources/laptop/notes/operational-data-as-financial-data.md`
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`

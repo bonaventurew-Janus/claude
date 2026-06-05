@@ -6,7 +6,7 @@ created: 2026-05-14
 updated: 2026-05-14
 status: active
 confidence: low
-sources: [2026-05-14-adia]
+sources: [2026-03-01-prioritize-wonder-keppel, 2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-03-01-prioritize-wonder-keppel]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-01-prioritize-wonder-keppel.md`
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`

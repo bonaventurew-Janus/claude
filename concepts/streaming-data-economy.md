@@ -5,7 +5,7 @@ slug: streaming-data-economy
 created: 2026-05-05
 updated: 2026-05-05
 confidence: low
-sources: [2026-05-05-singapore-market]
+sources: [streaming-data-economy, batch-to-streaming-economy, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[streaming-data-economy]] — `people/bonaventure-wong/sources/laptop/notes/streaming-data-economy.md`
+- [[batch-to-streaming-economy]] — `people/bonaventure-wong/sources/laptop/notes/batch-to-streaming-economy.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

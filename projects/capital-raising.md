@@ -7,7 +7,7 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-12-finance]
+sources: [ipo-positioning, global-holding-ipo, fund-bucketing, 2026-05-12-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[ipo-positioning]] — `people/bonaventure-wong/sources/laptop/notes/ipo-positioning.md`
+- [[global-holding-ipo]] — `people/bonaventure-wong/sources/laptop/notes/global-holding-ipo.md`
+- [[fund-bucketing]] — `people/bonaventure-wong/sources/laptop/notes/fund-bucketing.md`
 - [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

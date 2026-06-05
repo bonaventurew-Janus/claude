@@ -7,7 +7,7 @@ created: 2026-06-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\Documents\janus-brain-bootstrap\skills\janus-brain\SKILL.md'
 original_size: 78285
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:43Z'
 language: en
+sensitivity_reason: "Full SKILL.md spec for janus-brain v2.0; internal tooling documentation, no credentials or personal data."
 ---
+> **Related:** [[janus-brain-bootstrap]]
 
 > **Project context:** Part of [[janus-brain-bootstrap|janus-brain-bootstrap]]
 

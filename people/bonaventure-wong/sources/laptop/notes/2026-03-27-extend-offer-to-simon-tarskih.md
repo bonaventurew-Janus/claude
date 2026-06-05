@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.76
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-03-27-extend-offer-to-simon-tarskih.md'
 original_size: 1392
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "HR decision to extend a job offer to a named candidate; work-level organizational decision but involves individual employment terms."
 ---
+> **Related:** [[simon-tarskih]], [[mariam-mahmood]]
 
 > **Project context:** Part of [[janus|janus]]
 

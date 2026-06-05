@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-04-20-remove-retrofit-cost-claim.md'
 original_size: 1153
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Decision record on removing a messaging claim from a client proposal deck; sales content suitable for department."
 ---
+> **Related:** [[janus]], [[andrew-soane]], [[2026-04-20-roundhill-proposal]], [[round-hill-capital]]
 
 > **Project context:** Part of [[janus|janus]]
 

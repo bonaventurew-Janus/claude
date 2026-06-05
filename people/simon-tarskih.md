@@ -7,7 +7,7 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-05-19-finance, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-03-janus-intro, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
+sources: [2026-03-27-extend-offer-to-simon-tarskih, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-05-19-finance, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-03-janus-intro, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-03-27-extend-offer-to-simon-tarskih]] — `people/bonaventure-wong/sources/laptop/notes/2026-03-27-extend-offer-to-simon-tarskih.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

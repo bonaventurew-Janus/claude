@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.83
 original_path: 'C:\Users\bonav\janus\prime-radiant\concepts\uk-expansion.md'
 original_size: 1455
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Concept page describing Janus UK expansion strategy and investor relationships; work content, share with dept."
 ---
+> **Related:** [[uk-expansion]], [[singapore-market-entry]], [[william]], [[richard-livingston]], [[michael-bickford]], [[ai-native-operations]], [[simar-ghassane]]
 
 > **Project context:** Part of [[janus|janus]]
 

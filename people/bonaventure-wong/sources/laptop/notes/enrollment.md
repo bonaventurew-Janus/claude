@@ -7,7 +7,7 @@ created: 2026-06-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Documents\janus-brain-bootstrap\ENROLLMENT.md'
 original_size: 15101
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:43Z'
 language: en
+sensitivity_reason: "Onboarding guide for the Janus Prime Radiant programme; internal dept tooling docs with no credentials."
 ---
+> **Related:** [[janus-brain-bootstrap]], [[jehad-altoutou]], [[michael-bruck]], [[fireflies]], [[obsidian]], [[github]]
 
 > **Project context:** Part of [[janus-brain-bootstrap|janus-brain-bootstrap]]
 

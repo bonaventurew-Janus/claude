@@ -5,7 +5,7 @@ slug: ai-for-the-physical-world
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: [2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew]
+sources: [amenitized-office, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[amenitized-office]] — `people/bonaventure-wong/sources/laptop/notes/amenitized-office.md`
 - [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
 - [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`

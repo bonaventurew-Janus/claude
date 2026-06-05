@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.87
 original_path: 'C:\Users\bonav\janus\prime-radiant\decisions\2026-03-01-singapore-continuity-base.md'
 original_size: 1390
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Business continuity strategy decision; work content in shared decisions/ folder."
 ---
+> **Related:** [[singapore-continuity-base]], [[singapore-entity]], [[singapore-expansion]]
 
 > **Project context:** Part of [[janus|janus]]
 

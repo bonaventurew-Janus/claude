@@ -7,7 +7,7 @@ created: 2026-06-04
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\janus\prime-radiant\index.md'
 original_size: 89589
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Vault-level wiki index listing all pages by category; internal dept knowledge base catalogue."
 ---
+> **Related:** [[janus-brain-bootstrap]], [[office-of-ceo]]
 
 > **Project context:** Part of [[janus|janus]]
 

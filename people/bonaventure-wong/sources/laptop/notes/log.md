@@ -7,7 +7,7 @@ created: 2026-06-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: 'C:\Users\bonav\janus\prime-radiant\log.md'
 original_size: 830
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-05T10:19:44Z'
 language: en
+sensitivity_reason: "Vault operation log with ingest run counts and escalation notes — operational metadata, safe for department sharing."
 ---
+> **Related:** [[janus]]
 
 > **Project context:** Part of [[janus|janus]]
 
