@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: ann-greed
 sources: [2026-04-07-finance-ceo]
-related: []
+related: [ann-greed, xero, airwallex, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

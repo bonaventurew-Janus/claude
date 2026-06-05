@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-singapore-meeting]
-related: []
+related: [singapore-entity, singapore-continuity-base, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

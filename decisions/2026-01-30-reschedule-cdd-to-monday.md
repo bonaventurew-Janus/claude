@@ -9,7 +9,7 @@ status: resolved
 owner: germaine-goh
 decided_by: bonaventure-wong
 sources: [2026-01-30-janus-digital-singapore-cdd]
-related: []
+related: [singapore-entity, germaine-goh, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

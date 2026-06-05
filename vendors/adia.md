@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-27-tax-advice-janus-digital, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-02-09-christos-bonaventure, 2026-05-18-townhall, 2026-05-14-adia, 2026-05-05-singapore-market, 2026-04-09-jll-ceo, 2026-04-07-bonaventureahmed, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-02-06-pj-meeting, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-03-nelsons-legal, 2026-05-22-stanley]
+sources: [2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-27-tax-advice-janus-digital, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-02-09-christos-bonaventure, 2026-05-18-townhall, 2026-05-05-singapore-market, 2026-04-09-jll-ceo, 2026-04-07-bonaventureahmed, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-02-06-pj-meeting, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-03-nelsons-legal, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
 - [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
 - [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`
@@ -39,7 +40,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
 - [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
 - [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`

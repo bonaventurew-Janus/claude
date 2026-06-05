@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-02-18-hiring-for-ai-native-office]
-related: []
+related: [ai-native-office, ai-native-office-hiring, michael-bruck]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

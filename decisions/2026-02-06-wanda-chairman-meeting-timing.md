@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: stanley-wang
 sources: [2026-02-06-pj-meeting]
-related: []
+related: [wanda-group, stanley-wang, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

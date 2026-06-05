@@ -8,6 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
+related: [janus-brain, digital-twin, ai-native]
 ---
 
 # Concept

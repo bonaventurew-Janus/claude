@@ -7,15 +7,15 @@ updated: 2026-06-05
 status: active
 audience: [department]
 auto_stub: true
-sources: [white-paper, wonder-client, wtc-landlord, x-platform, source-input-activity-output, streaming-capital, streaming-data-economy, streaming-economy, streaming-payments, thailand-nomad-visa-contingency, three-pillars-capital-operator-workers, train-the-trainer, transfer-pricing, uae-onshore-offshore, uber-for-engineers, uk-expansion, usage-based-pricing, value-hypothesis-report, vcc-variable-capital-company, verified-data, singapore-entity, singapore-first-strategy, sister-company-decoupling, setup-in-a-box, singapore-bank-account, singapore-continuity-base, role-based-access-control, roundtable-luncheon, safe-financing, rfq-three-quote-policy, real-time-audit, real-time-iso-auditing, real-time-noi-reporting, reit-poc-lighthouse, readme-3, proptech, qualifying-free-zone-person, portfolio-overlay, memory-engineering, message-house, monetary-authority-of-singapore, new-lever, ocado-model, offboarding-process, operational-data-as-financial-data, outcome-based-ai, outcome-based-model, outcome-based-pricing, outcome-based-revenue-model, per-market-equity-buckets]
+sources: [index, white-paper, wonder-client, wtc-landlord, x-platform, source-input-activity-output, streaming-capital, streaming-data-economy, streaming-economy, streaming-payments, thailand-nomad-visa-contingency, three-pillars-capital-operator-workers, train-the-trainer, transfer-pricing, uae-onshore-offshore, uber-for-engineers, uk-expansion, usage-based-pricing, value-hypothesis-report, vcc-variable-capital-company, verified-data, singapore-entity, singapore-first-strategy, sister-company-decoupling, setup-in-a-box, singapore-bank-account, singapore-continuity-base, role-based-access-control, roundtable-luncheon, safe-financing, rfq-three-quote-policy, real-time-audit, real-time-iso-auditing, real-time-noi-reporting, reit-poc-lighthouse, readme-3, proptech, qualifying-free-zone-person, portfolio-overlay, memory-engineering, message-house, monetary-authority-of-singapore, new-lever, ocado-model, offboarding-process, operational-data-as-financial-data, outcome-based-ai, outcome-based-model, outcome-based-pricing, outcome-based-revenue-model]
 ---
-
 # janus
 
 _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions, related entities._
 
 ## Sources
 
+- [[index]] — `people/bonaventure-wong/sources/laptop/notes/index.md`
 - [[white-paper]] — `people/bonaventure-wong/sources/laptop/notes/white-paper.md`
 - [[wonder-client]] — `people/bonaventure-wong/sources/laptop/notes/wonder-client.md`
 - [[wtc-landlord]] — `people/bonaventure-wong/sources/laptop/notes/wtc-landlord.md`
@@ -65,4 +65,3 @@ _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper
 - [[outcome-based-model]] — `people/bonaventure-wong/sources/laptop/notes/outcome-based-model.md`
 - [[outcome-based-pricing]] — `people/bonaventure-wong/sources/laptop/notes/outcome-based-pricing.md`
 - [[outcome-based-revenue-model]] — `people/bonaventure-wong/sources/laptop/notes/outcome-based-revenue-model.md`
-- [[per-market-equity-buckets]] — `people/bonaventure-wong/sources/laptop/notes/per-market-equity-buckets.md`

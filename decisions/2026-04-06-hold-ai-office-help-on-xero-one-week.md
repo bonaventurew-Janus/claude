@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [xero, airwallex, ai-native-office, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

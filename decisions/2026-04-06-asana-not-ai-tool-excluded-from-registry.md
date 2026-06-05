@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [asana, ai-management-system, michael-bruck, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

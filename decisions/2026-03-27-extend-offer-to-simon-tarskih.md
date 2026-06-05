@@ -9,7 +9,7 @@ status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
 sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
-related: []
+related: [simon-tarskih, mariam-mahmood, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

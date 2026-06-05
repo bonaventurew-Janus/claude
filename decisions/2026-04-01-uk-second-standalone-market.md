@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-01-uk-market]
-related: []
+related: [uk-expansion, singapore-first-strategy, market-by-market-spv, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

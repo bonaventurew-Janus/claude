@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [n8n, nemo-claw, ai-management-system, michael-bruck]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

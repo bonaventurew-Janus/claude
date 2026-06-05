@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-01-emergency-meeting]
-related: []
+related: [wonder-client, keppel-client, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

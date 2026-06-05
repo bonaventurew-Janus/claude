@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-uk]
-related: []
+related: [uk-expansion, per-market-franchise-equity, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
