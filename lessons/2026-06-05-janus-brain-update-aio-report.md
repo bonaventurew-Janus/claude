@@ -111,3 +111,7 @@ related: [office-of-ceo, 2026-06-04-windows-enrollment-postmortem]
 4. **Force UTF-8 on all Python file I/O** (fix #6 — Windows cp1252).
 5. **Installer:** probe default install dir after winget (tesseract false-negative, fix #1); write skill backup outside `~/.claude/skills/` (fix #2); auto-detect person slug in headless wrapper (fix #3).
 6. **Release hygiene:** tag a `v0.1.6` so enrollees pin to a release, not `main`.
+7. **Honor two new owner-preference knobs as first-class config** (added to this owner's `autopilot.yaml` `scope:` block 2026-06-05; the SKILL.md/prompt wiring that reads them is local and reverts on reinstall — upstream both the knobs and the wiring):
+   - `scope.include_recurring_meetings` (default false) — when true, Phase 3 step 2 and `meeting-parser-subagent.md` must NOT skip standups/1:1s/one-on-ones. This owner wants full meeting coverage.
+   - `scope.confidential_never_delete` (default true is safest) — make the **PRIVACY HARD RULE** canonical: confidential/self artifacts (incl. derived stubs + `questions/` escalations) are **relocated to `private/`, never deleted**, even when scrubbing a leak from the working tree. The 2026-06-05 leak cleanup *deleted* 2 escalation questions + 2 stubs; that should have been a relocate.
+8. **Optional:** archive resolved `ingest-*` questions to `questions/.resolved/` instead of deleting, so the answered-history is browsable in Obsidian (not only via git).
