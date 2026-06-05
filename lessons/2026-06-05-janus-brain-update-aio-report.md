@@ -18,6 +18,8 @@ related: [office-of-ceo, 2026-06-04-windows-enrollment-postmortem]
 **Why this doc:** Records how the **first post-enrollment update** went on Windows, the bugs hit and fixed during the verifying sync, what is confirmed working with no issues, and the current state of daily brain operations. Written for the **AI Office** to harden the skill and to track one open security item the owner has ruled on. Companion to [[2026-06-04-windows-enrollment-postmortem]].
 
 > **TL;DR** — Update applied cleanly: repo pulled `v0.1.5 → cc0d714` (+8 commits: multi-agent layer, evolution loop, agent ledger, headless-sync parity, Windows hardening), skill re-installed (78 → 88 files), headless auto-sync refreshed to **Claude-CLI mode** at 12:00/17:00 local, OCR fixed and confirmed. A verifying `/janus-brain sync` ran clean (exit 0) but surfaced **one high-severity design flaw (queue self-poisoning), one applier bug, and a privacy incident from the Obsidian-Git auto-push racing the sync**. The laptop slice completed and pushed; lint dropped 194 → 14 errors, **0 blockers**. Daily ops are healthy and on track to drain in ~2.5 days. **5 items marked ⬆️ for AIO to upstream.**
+>
+> **⚠️ Key lesson for AIO:** **re-running `install.ps1` reverts any local script patches** (it copies the repo's scripts over `~/.claude/skills/janus-brain/`). cc0d714 had absorbed most of the 2026-06-04 Windows enrollment fixes (YAML backslash quoting, UTF-8 lint, `walk-and-filter` exclusions) but **not** the `build-enrollment-queue.py` vault/bootstrap/OneDrive exclusions — which silently regressed and re-poisoned the queue. Every un-upstreamed local fix is a reinstall-time landmine; all must be merged into the repo.
 
 ---
 
@@ -57,7 +59,9 @@ related: [office-of-ceo, 2026-06-04-windows-enrollment-postmortem]
 ### B. Found and fixed by the orchestrator during the sync (need upstream fixes)
 4. **🔴 Queue self-poisoning (high severity).** The claimed 200-item slice was **98% junk**: 178 copies of the vault's own `concepts/`/`decisions/` pages + 18 of the `janus-brain-bootstrap` skill's own docs, and only **4 genuine user files**. The cold-walk had enqueued the vault and the bootstrap clone into themselves.
    - **Fixed this run:** deleted the 196 junk extracts and **purged 1,071 poisoned queue entries** (1,053 vault-self + 18 bootstrap). **955 genuine items remain pending.**
-   - ⬆️ **AIO action (priority):** `build-enrollment-queue.py` / `walk-and-filter.py` must exclude the vault root itself **and** `~/Documents/janus-brain-bootstrap` (and any path already under the vault) from the laptop walk. This is the single biggest correctness bug this run.
+   - **Root cause confirmed:** `build-enrollment-queue.py::_scan_laptop()` (the script the headless rescan uses) walks the home root but is **never passed the vault path**, so it descends into both the vault and the bootstrap repo. `walk-and-filter.py` *does* exclude them; the queue builder does not. The cc0d714 reinstall reverted the prior local guard.
+   - **Re-applied locally this session:** added a vault + `Documents/janus-brain-bootstrap` prune to `_scan_laptop`, and re-added `OneDrive`/`CrossDevice` to `WINDOWS_SKIP_DIRS` (owner scope decision). Verified by dry-run: full walk dropped **2,387 → 1,316 genuine laptop files**, no hang. ⚠️ **This is a local patch the next reinstall will revert.**
+   - ⬆️ **AIO action (priority):** upstream the exclusion into `build-enrollment-queue.py::_scan_laptop` (pass the vault path + bootstrap path and prune them) so it is not lost on the next update. This is the single biggest correctness bug this run.
 5. **Applier glob mismatch → stale-manifest replay.** `apply-enrichment-digests.py` globs `chunk_*.json` (underscore); leftover prior-fire manifests in `.state/ingest/` were re-applied and moved 138 already-published docs into `private/`.
    - **Fixed this run:** reverted the erroneous moves and archived the stale manifests.
    - ⬆️ **AIO action:** namespace ingest manifests per `run-id` and clear/relocate `.state/ingest/` at the start/end of each fire so a later fire can't replay an earlier one.
@@ -101,7 +105,7 @@ related: [office-of-ceo, 2026-06-04-windows-enrollment-postmortem]
 
 ## 7. AIO upstream checklist (⬆️)
 
-1. **Exclude vault root + `janus-brain-bootstrap` from the laptop walk** (fix #4 — priority; caused 98% junk).
+1. **Exclude vault root + `janus-brain-bootstrap` + OneDrive/CrossDevice from `build-enrollment-queue.py::_scan_laptop`** (fix #4 — priority; caused 98% junk). *Re-applied locally this session; will revert on next reinstall until upstreamed.*
 2. **Namespace ingest manifests per run-id / clear `.state/ingest/` per fire** (fix #5 — prevents stale-manifest replay).
 3. **Classify sensitivity before content is committable, or pause Obsidian-Git during a fire** (§4 — privacy design).
 4. **Force UTF-8 on all Python file I/O** (fix #6 — Windows cp1252).
