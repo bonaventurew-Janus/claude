@@ -1,0 +1,14 @@
+---
+type: project
+slug: janus-brain-bootstrap
+title: "janus-brain-bootstrap"
+created: 2026-06-05
+updated: 2026-06-05
+status: active
+audience: [department]
+auto_stub: true
+---
+
+# janus-brain-bootstrap
+
+_Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions, related entities._
