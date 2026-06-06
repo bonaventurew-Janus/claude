@@ -7,7 +7,7 @@ created: 2026-06-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Old Claude Chat\Janus_Project_Handover.md'
 original_size: 12343
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:36Z'
 language: en
+sensitivity_reason: "Company knowledge transfer covering corporate structure, platform benchmarks, brand standards, stakeholders, and strategic state — standard department-visible work content."
 ---
+> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], [[wanda-group]], [[pag]], [[delta-profit-model]]
 
 # Janus_Project_Handover
 

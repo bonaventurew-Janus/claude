@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-06-03
 status: active
 confidence: low
-sources: [2026-03-27-tax-advice-janus-digital, 2026-06-03-nelsons-legal]
+sources: [adgm-spv-brochure-1-1-2, janus-project-knowledge-transfer, 2026-03-27-tax-advice-janus-digital, 2026-06-03-nelsons-legal]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[adgm-spv-brochure-1-1-2]] — `people/bonaventure-wong/sources/laptop/pdfs/adgm-spv-brochure-1-1-2.md`
+- [[janus-project-knowledge-transfer]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-knowledge-transfer.md`
 - [[2026-03-27-tax-advice-janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md`
 - [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`

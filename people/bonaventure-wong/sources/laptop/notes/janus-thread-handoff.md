@@ -7,7 +7,7 @@ created: 2026-06-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Old Claude Chat\Janus_Thread_Handoff.md'
 original_size: 11257
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:36Z'
 language: en
+sensitivity_reason: "Thread continuity document covering June 2026 operating agenda, POC programme, benchmarks, and positioning rules — standard department-visible work content."
 ---
+> **Related:** [[keppel]], [[adia]], [[delta-profit-model]], [[ipmvp]], [[reuben-brothers]], [[mission-plus]], [[singapore-launch]]
 
 # Janus_Thread_Handoff
 

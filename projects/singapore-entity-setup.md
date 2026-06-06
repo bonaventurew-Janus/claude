@@ -7,7 +7,7 @@ updated: 2026-06-04
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-04-singapore-setup-in-a-box]
+sources: [janus-project-knowledge-transfer, 2026-06-04-singapore-setup-in-a-box]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[janus-project-knowledge-transfer]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-knowledge-transfer.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

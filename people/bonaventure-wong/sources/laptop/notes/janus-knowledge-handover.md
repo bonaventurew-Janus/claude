@@ -7,7 +7,7 @@ created: 2026-06-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Old Claude Chat\Janus_Knowledge_Handover.md'
 original_size: 11914
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:36Z'
 language: en
+sensitivity_reason: "Company knowledge transfer document covering Janus Digital positioning, benchmarks, stakeholder list, and working approach — standard department-visible work content."
 ---
+> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], [[delta-profit-model]], [[ipmvp]], [[sister-company-decoupling]]
 
 # Janus_Knowledge_Handover
 

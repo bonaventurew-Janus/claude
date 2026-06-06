@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-05_
+_Updated: 2026-06-06_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -252,6 +252,7 @@ _Updated: 2026-06-05_
 - [candidate-evaluation-workflow](concepts/candidate-evaluation-workflow.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [company-set-up-in-a-box](concepts/company-set-up-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [company-setup-in-a-box](concepts/company-setup-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [concept](concepts/concept.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [consolidated-trial-balance](concepts/consolidated-trial-balance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [corporate-identity](concepts/corporate-identity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [corppass](concepts/corppass.md) — CorpPass is Singapore's corporate digital identity system — the company equivalent of SingPass — used to authenticate businesses…
@@ -262,6 +263,7 @@ _Updated: 2026-06-05_
 - [data-sovereignty](concepts/data-sovereignty.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-value-chain](concepts/data-value-chain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [delta-profit-model](concepts/delta-profit-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [department](concepts/department.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [digital-twin](concepts/digital-twin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [digital-twin-bin-model](concepts/digital-twin-bin-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [digital-twin-of-processes](concepts/digital-twin-of-processes.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -293,6 +295,7 @@ _Updated: 2026-06-05_
 - [janus](concepts/janus.md) — Janus (Janus Digital) is [[bonaventure-wong]]'s AI operating platform for the physical world — an open-architecture "model for buildings"…
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [llm-wiki](concepts/llm-wiki.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [local-currency-payroll](concepts/local-currency-payroll.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [localization-strategy](concepts/localization-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [market-by-market-spv](concepts/market-by-market-spv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -312,6 +315,7 @@ _Updated: 2026-06-05_
 - [per-market-equity-buckets](concepts/per-market-equity-buckets.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-family-office-jv](concepts/per-market-family-office-jv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-franchise-equity](concepts/per-market-franchise-equity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [person](concepts/person.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [physical-world-ai-digital-twin](concepts/physical-world-ai-digital-twin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-based-ai](concepts/physics-based-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-based-ai-model](concepts/physics-based-ai-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -348,8 +352,11 @@ _Updated: 2026-06-05_
 - [usage-based-pricing](concepts/usage-based-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [value-hypothesis-report](concepts/value-hypothesis-report.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [vcc-variable-capital-company](concepts/vcc-variable-capital-company.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [vendor](concepts/vendor.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [verified-data](concepts/verified-data.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [white-paper](concepts/white-paper.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [wikilink](concepts/wikilink.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [wikilinks](concepts/wikilinks.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [wonder-client](concepts/wonder-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [wtc-landlord](concepts/wtc-landlord.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [x-platform](concepts/x-platform.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -567,17 +574,19 @@ _Updated: 2026-06-05_
 ## Lessons
 
 - [2026-06-04-windows-enrollment-postmortem](lessons/2026-06-04-windows-enrollment-postmortem.md) — **Who:** Bonaventure Wong, Office of CEO. **Repo:** `Janus-com/janus-prime-radiant-office-of-ceo`
+- [2026-06-05-janus-brain-update-aio-report](lessons/2026-06-05-janus-brain-update-aio-report.md) — **Who:** Bonaventure Wong, Office of CEO · **Repo:** `Janus-com/janus-prime-radiant-office-of-ceo`
 
 ## Questions
 
 - [ingest-2026-06-05-0515-new-entity-anthropic-company](questions/ingest-2026-06-05-0515-new-entity-anthropic-company.md) — Create a new vendor entity page `vendors/anthropic.md` representing Anthropic the company (org-level), distinct from the existing product-level pages… [active, medium]
-- [ingest-2026-06-05-1420-new-person-matthew-lai](questions/ingest-2026-06-05-1420-new-person-matthew-lai.md) — Matthew Lai (full name: Hock Goon Lai) was hired as Solutions Architect at Janus Digital Singapore PTE. LTD.,… [active]
-- [ingest-2026-06-05-1421-new-entity-71-capital-management](questions/ingest-2026-06-05-1421-new-entity-71-capital-management.md) — 71 Capital Management appears in the Articles of Association for H&B Janus Digital Global Holdings Limited as a… [active]
+- [ingest-2026-06-06-0900-new-vendor-clara-formations](questions/ingest-2026-06-06-0900-new-vendor-clara-formations.md) — Clara Formations appears in the ingested ADGM SPV brochure as the Company Service Provider (CSP) used for ADGM… [active]
 
 ## Pulse
 
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
+- [2026-06-05-evolution-candidates](pulse/2026-06-05-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 
 ## Other
 
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
+- [CMO_Hiring_Thread_Knowledge_Transfer](CMO_Hiring_Thread_Knowledge_Transfer.md) — **Thread Date:** March 2026

@@ -5,7 +5,7 @@ slug: sister-company-decoupling
 created: 2026-05-26
 updated: 2026-05-26
 confidence: low
-sources: [2026-05-26-90-day-plan-presentation-jon-austin]
+sources: [janus-knowledge-handover, 2026-05-26-90-day-plan-presentation-jon-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

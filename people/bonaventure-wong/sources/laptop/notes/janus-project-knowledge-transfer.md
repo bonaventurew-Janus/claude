@@ -7,7 +7,7 @@ created: 2026-06-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Old Claude Chat\Janus_Project_Knowledge_Transfer.md'
 original_size: 13563
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:36Z'
 language: en
+sensitivity_reason: "Company knowledge transfer covering ADGM corporate structure, Singapore SAFE fundraise, investor materials template, and technical stack — standard department-visible work content."
 ---
+> **Related:** [[adgm]], [[keppel]], [[delta-profit-model]], [[singapore-entity-setup]], [[capital-raising]], [[ipmvp]]
 
 # Janus_Project_Knowledge_Transfer
 

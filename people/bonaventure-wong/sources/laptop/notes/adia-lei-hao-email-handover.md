@@ -7,7 +7,7 @@ created: 2026-06-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Old Claude Chat\ADIA_Lei_Hao_Email_Handover.md'
 original_size: 8896
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:36Z'
 language: en
+sensitivity_reason: "Work content: email drafting context for ADIA/Wanda deal, includes business strategy and email variants — no personal HR, credentials, or third-party PII."
 ---
+> **Related:** [[adia]], [[wanda-group]], [[pag]], [[mubadala]], [[adia-wanda-pitch]], [[delta-profit-model]], [[ipmvp]]
 
 # ADIA_Lei_Hao_Email_Handover
 

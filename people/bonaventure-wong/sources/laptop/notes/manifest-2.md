@@ -7,7 +7,7 @@ created: 2026-06-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: 'C:\Users\bonav\Downloads\_To Review\MANIFEST.txt'
 original_size: 8871
 original_ext: .txt
@@ -15,6 +15,7 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-06T08:06:37Z'
 language: en
+sensitivity_reason: "File cleanup manifest listing duplicate and installer files moved in the Downloads folder — operational housekeeping log with no sensitive content."
 ---
 
 # Downloads — MANIFEST

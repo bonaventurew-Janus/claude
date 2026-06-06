@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [adia-lei-hao-email-handover, janus-knowledge-handover, janus-project-knowledge-transfer, janus-thread-handoff, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 captured_by: bonaventure-wong
 ---
 # Ipmvp
@@ -17,4 +17,8 @@ CMO candidate [[andrew-soane-cmo]] recommended building an independently verifia
 
 ## Sources
 
+- [[adia-lei-hao-email-handover]] — `people/bonaventure-wong/sources/laptop/notes/adia-lei-hao-email-handover.md`
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+- [[janus-project-knowledge-transfer]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-knowledge-transfer.md`
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
