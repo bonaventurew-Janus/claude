@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]
-related: []
+related: [wayne-ang, candidate-evaluation-workflow, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

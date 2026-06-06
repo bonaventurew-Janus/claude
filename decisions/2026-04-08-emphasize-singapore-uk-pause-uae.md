@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-bonaventureahmed]
-related: []
+related: [singapore-entity, uk-expansion, uae-onshore-offshore, 2026-04-07-pause-uae-emphasize-singapore-uk, 2026-04-08-pause-uae-market, 2026-04-09-focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-jll-ceo]
-related: []
+related: [claude-projects, claude, andrew-soane, anthropic-api]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

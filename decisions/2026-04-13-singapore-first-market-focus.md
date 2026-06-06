@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-13-marketing]
-related: []
+related: [singapore-first-strategy, singapore-entity, andrew-soane, joyce-woo, keppel, 2026-04-09-focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

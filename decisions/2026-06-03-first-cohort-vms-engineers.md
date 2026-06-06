@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Target customer VMS engineers as first certification cohort
 
 ## Decision

@@ -9,7 +9,7 @@ status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [mathu, candidate-evaluation-workflow, singapore-entity]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

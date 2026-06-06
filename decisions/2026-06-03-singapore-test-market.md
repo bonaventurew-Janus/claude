@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Use Singapore as primary test market before UK expansion
 
 ## Decision

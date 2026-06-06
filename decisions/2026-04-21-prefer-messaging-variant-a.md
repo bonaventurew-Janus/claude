@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-21-marketing]
-related: []
+related: [andrew-soane, 2026-04-21-drop-monitor-from-messaging]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

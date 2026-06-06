@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Build data rating (AAA-style) as primary competitive differentiator alongside models
 
 ## Decision

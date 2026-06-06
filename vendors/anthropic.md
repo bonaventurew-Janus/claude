@@ -1,0 +1,32 @@
+---
+type: vendor
+slug: anthropic
+title: Anthropic
+created: 2026-06-06
+updated: 2026-06-06
+status: active
+audience: department
+sensitivity: dept
+captured_by: claude
+confidence: high
+sources: []
+related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic, singapore-first-strategy]
+departments: [office-of-ceo]
+---
+# Anthropic
+
+Anthropic is the AI-safety company that builds and maintains the Claude model family. Janus's vendor stack is Anthropic-heavy: [[anthropic-api]] (metered API access), [[claude-code]] / [[claude-cowork]] / [[claude-projects]] are all Anthropic products powering day-to-day operations and the Prime Radiant itself.
+
+## Corporate / strategic facts
+
+- Privately held; as of early 2026 valued at approximately US$965B (Series H; ahead of OpenAI at ~US$852B).
+- [[gic]] (Singapore's sovereign-wealth fund) has been a major backer since Sept 2025 (US$13B round) and led the US$30B Series G in Feb 2026.
+- As of 2026-06-04, Anthropic posted four Singapore-based roles (APAC accounting, product support, research economist), signalling a Singapore office build-out. The firm has 12 global offices including Japan, South Korea, India, and Australia.
+
+## Why this matters to Janus
+
+Singapore's GIC backing ties Janus's primary AI vendor to the same sovereign-wealth apparatus that is relevant to Janus's [[singapore-first-strategy]]. A local Anthropic presence is a watch-item for: (1) regional API support/SLA; (2) talent-market competition; (3) state-adjacent positioning.
+
+## Scope note
+
+This page holds **company-level** facts (funding, offices, valuation, GIC linkage). **Product-level** usage and cost tracking live on [[anthropic-api]], [[claude]], [[claude-code]], [[claude-cowork]], [[claude-projects]].

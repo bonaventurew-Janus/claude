@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-manchester-asset]
-related: []
+related: [round-hill-capital, uk-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

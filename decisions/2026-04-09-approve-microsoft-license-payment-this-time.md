@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-you-approval-is-required-for-payment]
-related: []
+related: [microsoft, microsoft-365]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

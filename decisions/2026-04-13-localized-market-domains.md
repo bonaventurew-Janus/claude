@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-13-marketing]
-related: []
+related: [data-sovereignty, singapore-first-strategy, market-by-market-spv, 2026-04-07-localize-entities-per-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

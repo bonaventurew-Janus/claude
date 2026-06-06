@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
-related: []
+related: [uae-onshore-offshore, singapore-entity, uk-expansion, 2026-04-08-pause-uae-market, 2026-04-09-focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

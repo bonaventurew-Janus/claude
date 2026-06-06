@@ -9,7 +9,7 @@ status: resolved
 owner: ganesh-rao
 decided_by: ganesh-rao
 sources: [2026-04-10-wework-janus-google-meet]
-related: []
+related: [wework, ganesh-rao]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

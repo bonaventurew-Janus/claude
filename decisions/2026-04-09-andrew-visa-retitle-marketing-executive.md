@@ -9,7 +9,7 @@ status: resolved
 owner: theresa-wong
 decided_by: andrew-soane
 sources: [2026-04-09-jll-ceo]
-related: []
+related: [andrew-soane, theresa-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

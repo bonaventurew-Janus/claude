@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-clo-discussion]
-related: []
+related: [the-executive-centre, uae-onshore-offshore, 2026-04-08-pause-uae-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

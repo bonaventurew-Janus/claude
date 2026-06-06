@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-07-bonaventureahmed]
-related: []
+related: [2026-04-08-certify-train-integrator-engineers, asset-light-operations, ai-certification-program, engineer-gig-economy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

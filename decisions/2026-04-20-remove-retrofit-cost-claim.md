@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-04-20-roundhill-proposal]
-related: []
+related: [round-hill-capital, andrew-soane, 2026-04-20-scope-savings-example-to-utilities]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

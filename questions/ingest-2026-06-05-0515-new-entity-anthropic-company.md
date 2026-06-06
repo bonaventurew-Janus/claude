@@ -6,7 +6,7 @@ created: 2026-06-05
 updated: 2026-06-05
 audience: department
 departments: [office-of-ceo]
-status: active
+status: resolved
 owner: bonaventure-wong
 captured_by: claude
 confidence: medium
@@ -35,3 +35,7 @@ The ingested source `anthropic-singapore-office` is substantively about Anthropi
 3. Hold corporate facts only in pulse (`2026-06-05-anthropic-singapore-office`) until a second corporate signal arrives, then create the page.
 
 Awaiting curator decision. The pulse entry and GIC update have been filed regardless; this escalation only concerns the new entity page.
+
+## Answer
+
+Created `vendors/anthropic.md` (2026-06-06). The page holds company-level facts (valuation, GIC backing, Singapore office build-out) scoped separately from product pages. Evidence: [[anthropic-singapore-office]] (Business Times, 2026-06-04) and [[2026-04-27-ai-native-ceo]].
