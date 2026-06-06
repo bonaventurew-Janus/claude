@@ -14,6 +14,10 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
+parser_version: 3
+parsed_at: 2026-06-06T13:19:10Z
+transcript_status: empty
+skipped_reason: "empty transcript (no speakers, no sentences recorded)"
 ---
 
 # Re: New formation
