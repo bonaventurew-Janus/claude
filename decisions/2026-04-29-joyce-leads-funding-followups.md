@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-04-29-joyce-call]
-related: []
+related: [capital-raising, singapore-market-launch]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

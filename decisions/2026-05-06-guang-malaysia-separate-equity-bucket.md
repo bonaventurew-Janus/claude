@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-06-singapore]
-related: []
+related: [per-market-equity-buckets, market-by-market-spv]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo]
-related: []
+related: [singapore-market-launch, keppel-poc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

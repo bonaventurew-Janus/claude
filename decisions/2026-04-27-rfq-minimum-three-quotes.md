@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-27-ai-native-ceo]
-related: []
+related: [rfq-three-quote-policy, iso-9001]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

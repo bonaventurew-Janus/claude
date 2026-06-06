@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [iso-process-mapping, iso-implementation]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

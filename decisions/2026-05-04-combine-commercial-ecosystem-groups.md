@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-04-townhall]
-related: []
+related: [department-federation]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

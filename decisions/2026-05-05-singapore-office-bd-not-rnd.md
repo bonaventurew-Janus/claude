@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-05-singapore-market]
-related: []
+related: [singapore-hiring, janus-digital-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

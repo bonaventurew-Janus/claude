@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-08-iso-implentation]
-related: []
+related: [iso-implementation, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

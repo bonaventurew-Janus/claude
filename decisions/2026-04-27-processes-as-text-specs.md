@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-04-27-ai-native-ceo]
-related: []
+related: [iso-implementation, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

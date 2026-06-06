@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-29-joyce-call]
-related: []
+related: [keppel-poc, singapore-market-entry]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

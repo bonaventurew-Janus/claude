@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo]
-related: []
+related: [rfq-three-quote-policy, design-agency-rfp]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

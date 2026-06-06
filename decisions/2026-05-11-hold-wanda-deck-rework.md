@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [wanda-poc, wanda-pilot]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
