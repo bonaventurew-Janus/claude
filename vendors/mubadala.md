@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [adia-lei-hao-email-handover, 2026-05-14-adia, 2026-02-06-pj-meeting, 2026-05-22-stanley]
+sources: [2026-06-05-stanley, adia-lei-hao-email-handover, 2026-05-14-adia, 2026-02-06-pj-meeting, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
 - [[adia-lei-hao-email-handover]] — `people/bonaventure-wong/sources/laptop/notes/adia-lei-hao-email-handover.md`
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
 - [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
