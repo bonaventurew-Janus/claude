@@ -7,7 +7,7 @@ updated: 2026-02-17
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [company-setup-weekly-deck-pptx, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

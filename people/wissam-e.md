@@ -7,7 +7,7 @@ updated: 2026-03-02
 departments: []
 status: stub
 confidence: low
-sources: [2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
+sources: [wissam-essadki-cv-cformat, cover-letter-to-janus-digital, 2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[wissam-essadki-cv-cformat]] — `people/bonaventure-wong/sources/laptop/pdfs/wissam-essadki-cv-cformat.md`
+- [[cover-letter-to-janus-digital]] — `people/bonaventure-wong/sources/laptop/pdfs/cover-letter-to-janus-digital.md`
 - [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

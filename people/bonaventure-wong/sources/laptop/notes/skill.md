@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\Downloads\Janus one pager generator\SKILL.md'
 original_size: 8742
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-08T02:05:03Z'
 language: en
+sensitivity_reason: "Claude skill/prompt template for generating Janus investment one-pagers; operational tooling with no personal data."
 ---
+> **Related:** [[investment-one-pager]], [[janus-brain]]
 
 # SKILL
 

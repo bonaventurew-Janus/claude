@@ -1,0 +1,14 @@
+---
+type: question
+slug: ingest-2026-06-08-0607-new-vendor-skyvision-ai
+title: Create entity page for Skyvision AI Global FZE (DWTC entity, Hamad-owned)
+created: 2026-06-08
+updated: 2026-06-08
+status: active
+owner: bonaventure-wong
+audience: [department]
+captured_by: bonaventure-wong
+sources: [2026-3-2-noc-skyvision-global-1]
+---
+
+Skyvision AI Global FZE is a DWTC Free Zone company (License L-3441), with Hamad Saeed Mohammed Albadi Aldhaheri as shareholder and authorised signatory. Yu Zhang appointed as Manager March 2026. Related to Janus ecosystem. No entity page exists (only source documents from earlier chunks). Propose creating a vendor/entity page or clarifying relationship to Janus Digital.

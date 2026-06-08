@@ -7,7 +7,7 @@ created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.85
 original_path: 'C:\Users\bonav\Downloads\Claude Janus Digital Repo\Janus_Digital_Master_Knowledge.md'
 original_size: 35654
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-08T02:02:49Z'
 language: en
+sensitivity_reason: "Canonical company knowledge file designed to be uploaded to AI assistants; contains product, commercial model, and brand information but no private personal or financial data."
 ---
+> **Related:** [[janus]], [[keppel]], [[b2b2b]], [[outcome-based-model]], [[ai-native-operations]], [[singapore-market-entry]], [[physics-based-ai]], [[digital-twin]]
 
 # Janus_Digital_Master_Knowledge
 

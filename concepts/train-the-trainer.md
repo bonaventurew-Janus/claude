@@ -5,7 +5,7 @@ slug: train-the-trainer
 created: 2026-04-30
 updated: 2026-04-30
 confidence: low
-sources: [2026-04-30-interview-for-the-role-of-cco-alastair]
+sources: [ceo-strategic-briefing-pptx, 2026-04-30-interview-for-the-role-of-cco-alastair]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `people/bonaventure-wong/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`

@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-03-emma-mccall, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-19-it-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-20-adia-wanda, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-01-uk-market, 2026-03-01-emergency-meeting, 2026-02-18-hiring-for-ai-native-office, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
+sources: [janus-digital-head-of-ai-office-jd, janus-digital-head-of-ai-native-jd, 2026-06-03-emma-mccall, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-19-it-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-20-adia-wanda, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-08-iso-implentation, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-01-uk-market, 2026-03-01-emergency-meeting, 2026-02-18-hiring-for-ai-native-office, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
+- [[janus-digital-head-of-ai-native-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-native-jd.md`
 - [[2026-06-03-emma-mccall]] — `people/bonaventure-wong/meetings/2026-06-03-emma-mccall.md`
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
 - [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
