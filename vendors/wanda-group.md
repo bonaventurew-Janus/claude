@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-02-06
 status: active
 confidence: low
-sources: [adia-lei-hao-email-handover, janus-project-handover, 2026-02-06-pj-meeting]
+sources: [janus-project-handover, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[adia-lei-hao-email-handover]] — `people/bonaventure-wong/sources/laptop/notes/adia-lei-hao-email-handover.md`
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
 - [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

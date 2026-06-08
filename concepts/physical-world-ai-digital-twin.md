@@ -5,7 +5,7 @@ slug: physical-world-ai-digital-twin
 created: 2026-03-05
 updated: 2026-03-05
 confidence: low
-sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`

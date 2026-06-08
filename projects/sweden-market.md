@@ -7,7 +7,7 @@ updated: 2026-02-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [janus-sweden-onepager-feb-18, 2026-02-19-sweden-call]
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[janus-sweden-onepager-feb-18]] — `people/bonaventure-wong/sources/laptop/docs/janus-sweden-onepager-feb-18.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

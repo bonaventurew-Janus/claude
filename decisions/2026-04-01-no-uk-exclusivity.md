@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-01-uk-market]
+sources: []
 related: [uk-expansion, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 
 ## When
 
-2026-04-01 · meeting [[2026-04-01-uk-market]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 
 ## Sources
 
-- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-finance]
-related: [alwyn-zaw, 2026-05-12-finance]
+sources: []
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,6 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-finance]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 
 ## Sources
 
-- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

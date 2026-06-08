@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -19,4 +19,3 @@ Before development proceeds, [[bonaventure-wong]] required the workflow be cross
 
 ## Sources
 
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

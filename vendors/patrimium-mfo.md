@@ -6,7 +6,7 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 confidence: low
-sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`

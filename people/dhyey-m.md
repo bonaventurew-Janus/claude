@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-support]
 status: active
 confidence: medium
-sources: [2026-05-19-it-meeting, 2026-05-18-townhall]
+sources: [2026-05-19-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,4 +33,3 @@ Internal Janus employee, Dubai-based. Went through structured assessment includi
 ## Sources
 
 - [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

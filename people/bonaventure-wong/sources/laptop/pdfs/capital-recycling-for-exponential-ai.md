@@ -18,7 +18,6 @@ language: unknown
 needs_translation: true
 sensitivity_reason: "Strategic/investment deck (Capital Recycling for Exponential AI, joint 71Capital/Vatic Labs); dept-level strategic work content; body unextracted (image-heavy PDF), treated as dept."
 ---
-> **Related:** [[71cm-vatic-labs-growth-expansion-proposal]]
 
 # Capital_Recycling_For_Exponential_AI
 

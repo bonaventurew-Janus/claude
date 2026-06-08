@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-01-uk-market]
+sources: []
 related: [uk-expansion, janus, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ William asked whether the UK offering would be all of Janus or limited to buildi
 
 ## When
 
-2026-04-01 · meeting [[2026-04-01-uk-market]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ William asked whether the UK offering would be all of Janus or limited to buildi
 
 ## Sources
 
-- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

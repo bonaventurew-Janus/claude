@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [pm-workflow-agent, iso-implementation]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]] · owned by [[jdg-cr02-dxb]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 
 ## Sources
 
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-05-12-finance]
-related: [ann-greed, 2026-05-12-finance, 2026-05-12-salaries-paid-local-currency]
+sources: []
+related: [ann-greed, 2026-05-12-salaries-paid-local-currency]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,6 @@ Per-department tabs make each function its own department to manage and let lead
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-finance]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Per-department tabs make each function its own department to manage and let lead
 
 ## Sources
 
-- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

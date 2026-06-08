@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-02-09-christos-bonaventure, 2026-04-01-uk-market]
+sources: [2026-02-09-christos-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
-- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

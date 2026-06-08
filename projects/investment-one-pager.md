@@ -7,7 +7,7 @@ updated: 2026-02-18
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [janus-sweden-onepager-feb-18, skill, 2026-02-18-hiring-for-ai-native-office]
+sources: [skill, 2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[janus-sweden-onepager-feb-18]] — `people/bonaventure-wong/sources/laptop/docs/janus-sweden-onepager-feb-18.md`
 - [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`
 - [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`

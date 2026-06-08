@@ -11,7 +11,6 @@ captured_by: bonaventure-wong
 sources: []
 ---
 
-Brian Mort is a British CCO/CEO candidate submitted via Ignite Search and Selection. Currently Global Commercial Officer at Redsand (UAE), ex-CEO Blue Prism Plc. Should a people stub be created at `people/brian-mort.md`?
 
 ## Answer
 

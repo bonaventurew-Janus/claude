@@ -7,7 +7,7 @@ updated: 2026-06-05
 status: active
 audience: [department]
 auto_stub: true
-sources: [bonaventure-wong-janus-bio-1, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-head-of-ai-office-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-master-knowledge, janus-digital-accountant-manager-jd, 2026-04-03-janus-intro, 2026-04-01-uk-market]
+sources: [bonaventure-wong-janus-bio-1, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-head-of-ai-office-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-accountant-manager-jd, 2026-04-03-janus-intro]
 ---
 # janus
 
@@ -23,7 +23,5 @@ _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper
 - [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
 - [[janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
-- [[janus-digital-master-knowledge]] — `people/bonaventure-wong/sources/laptop/notes/janus-digital-master-knowledge.md`
 - [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
 - [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
-- [[2026-04-01-uk-market]] — `people/bonaventure-wong/meetings/2026-04-01-uk-market.md`

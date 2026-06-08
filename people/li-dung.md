@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-08-bonaventureahmed, 2026-03-05-uk, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-02-19-sweden-call]
+sources: [2026-04-08-bonaventureahmed, 2026-03-05-uk, 2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,5 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`

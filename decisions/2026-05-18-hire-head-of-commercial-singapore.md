@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-18-townhall]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-townhall]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 
 ## Sources
 
-- [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

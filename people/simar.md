@@ -7,7 +7,7 @@ updated: 2026-05-12
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-12-finance]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

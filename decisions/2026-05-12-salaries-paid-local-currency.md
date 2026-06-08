@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-05-12-finance]
-related: [ann-greed, 2026-05-12-finance, 2026-05-12-budget-tab-per-department]
+sources: []
+related: [ann-greed, 2026-05-12-budget-tab-per-department]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,6 @@ Paying in foreign currency where a local account exists incurs avoidable convers
 
 ## When
 
-2026-05-12 · meeting [[2026-05-12-finance]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Paying in foreign currency where a local account exists incurs avoidable convers
 
 ## Sources
 
-- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

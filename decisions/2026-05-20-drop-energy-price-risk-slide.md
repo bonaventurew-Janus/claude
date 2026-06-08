@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-05-20-adia-wanda]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ The IC section is for investors who don't directly care about operator-level ene
 
 ## When
 
-2026-05-20 · meeting [[2026-05-20-adia-wanda]] · decided by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ The IC section is for investors who don't directly care about operator-level ene
 
 ## Sources
 
-- [[2026-05-20-adia-wanda]] — `people/bonaventure-wong/meetings/2026-05-20-adia-wanda.md`

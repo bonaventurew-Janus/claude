@@ -7,7 +7,7 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, janus-project-knowledge-transfer, 2026-05-12-finance]
+sources: [jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,5 +42,3 @@ Project stub. Replace this notice with real content as the project develops.
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
-- [[janus-project-knowledge-transfer]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-knowledge-transfer.md`
-- [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`

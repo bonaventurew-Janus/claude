@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-master-knowledge, 2026-05-11-simar-bonaventure]
+sources: [jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-singapore-country-ceo-job-description, 2026-05-11-simar-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -45,5 +45,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
-- [[janus-digital-master-knowledge]] — `people/bonaventure-wong/sources/laptop/notes/janus-digital-master-knowledge.md`
 - [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`

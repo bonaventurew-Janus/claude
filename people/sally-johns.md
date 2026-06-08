@@ -7,7 +7,7 @@ updated: 2026-03-05
 departments: []
 status: stub
 confidence: low
-sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
