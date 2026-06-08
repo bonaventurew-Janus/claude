@@ -35,7 +35,6 @@ No candidates found.
 - `people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-05-uk.md` - low/default sensitivity confidence, missing sensitivity_reason
-- `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-25-rhc.md` - low/default sensitivity confidence, missing sensitivity_reason

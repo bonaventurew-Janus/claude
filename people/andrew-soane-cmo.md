@@ -7,7 +7,7 @@ updated: 2026-03-12
 departments: []
 status: stub
 confidence: low
-sources: [janus-digital-chief-marketing-officer-jd, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [janus-digital-chief-marketing-officer-jd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[janus-digital-chief-marketing-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-marketing-officer-jd.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

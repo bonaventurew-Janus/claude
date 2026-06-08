@@ -5,7 +5,7 @@ slug: campaign-in-a-box
 created: 2026-03-12
 updated: 2026-03-12
 confidence: low
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

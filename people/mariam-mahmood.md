@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [human-resources]
 status: active
 confidence: medium
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,7 +36,6 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
 - [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`
 - [[2026-05-12-finance]] — `people/bonaventure-wong/meetings/2026-05-12-finance.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`

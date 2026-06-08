@@ -5,7 +5,7 @@ slug: delta-profit-model
 created: 2026-03-12
 updated: 2026-03-12
 confidence: low
-sources: [adia-lei-hao-email-handover, janus-knowledge-handover, janus-project-handover, janus-project-knowledge-transfer, janus-thread-handoff, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [adia-lei-hao-email-handover, janus-knowledge-handover, janus-project-handover, janus-project-knowledge-transfer, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,4 +34,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
 - [[janus-project-knowledge-transfer]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-knowledge-transfer.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
