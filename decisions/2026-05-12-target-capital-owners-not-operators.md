@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-12-marketing-ceo]
-related: []
+related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-marketing-ceo]
-related: []
+related: [adia, 2026-05-12-marketing-ceo, 2026-05-14-do-not-alter-persegi-deck, 2026-05-14-summarize-persegi-and-layer-janus]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

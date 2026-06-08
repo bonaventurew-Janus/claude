@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-05-12-singapore-ceo]
-related: []
+related: [joyce-woo, 2026-05-12-singapore-ceo, 2026-05-12-singapore-as-launch-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

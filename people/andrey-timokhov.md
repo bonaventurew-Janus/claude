@@ -3,30 +3,34 @@ type: person
 title: Andrey Timokhov
 slug: andrey-timokhov
 created: 2026-05-19
-updated: 2026-05-19
-departments: []
-status: stub
-confidence: low
-sources: [2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment, 2026-05-19-hr-weekly]
-related: []
+updated: 2026-06-08
+departments: [it-support]
+status: active
+confidence: medium
+sources: [atimokhov-payslip-apr1-15-2026, atimokhov-payslip-apr16-30-2026, 2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-05-19-hr-weekly]
+related: [2026-04-27-self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
+person_status: internal
+employee_id: JDG-ITS-009
 ---
 # Andrey Timokhov
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Overview
+
+IT Support Specialist at Janus Digital Global FZE (employee ID JDG-ITS-009, IT Support dept). Joined 6 April 2026. Owner of the self-hosted email-signature migration (retiring Signature Hound). Source: [[atimokhov-payslip-apr1-15-2026]], [[2026-04-27-it-meeting]].
 
 ## Role
 
-(Title, team, primary department.)
+IT Support Specialist — IT Support department. Reports within the technology/operations function.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal Janus employee based in Dubai. Owns IT operational tasks including email signature hosting and M365 licence management. Referenced across multiple IT and townhall meetings.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Decision: [[2026-04-27-self-host-signature-images]] — owns the migration away from Signature Hound
 
 ## Sources
 

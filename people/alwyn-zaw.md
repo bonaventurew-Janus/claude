@@ -1,33 +1,36 @@
 ---
 type: person
-title: atnzaw@gmail.com
+title: Alwyn Thu Naung Zaw
 slug: alwyn-zaw
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-06-08
 departments: []
-status: stub
-confidence: low
-sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
-related: []
+status: candidate
+confidence: medium
+sources: [alwyn-thu-naung-zaw-cander, alwyn-reib-assessment-package, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
+related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-# atnzaw@gmail.com
+# Alwyn Thu Naung Zaw
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Overview
+
+Singaporean M&A professional (also written 蔡伟健), submitted via Cander / [[ignite-selection]]. Senior Associate at Tolaram; prior DBS Bank and KPMG Corporate Finance. Desired salary AED 55,000/month. Interviewed 1 May 2026 for REIB Associate role at Janus Digital. Source: [[alwyn-thu-naung-zaw-cander]], [[alwyn-reib-assessment-package]].
 
 ## Role
 
-(Title, team, primary department.)
+External candidate for Associate Investment Manager / REIB Associate role.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Singapore-based M&A professional with corporate finance background. Assessment package prepared by Janus using REIB framework. Interviewed alongside [[mariam-mahmood]] and [[bonaventure-wong]].
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Vendor: [[ignite-selection]] — recruiter (Cander) that presented Alwyn's CV
+- Decision: [[2026-05-12-defer-investment-banking-associate]] — hiring deferred until July
 
 ## Sources
 

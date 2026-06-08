@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-11-townhall]
-related: []
+related: [joyce-woo, 2026-05-11-townhall, 2026-05-11-singapore-first-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

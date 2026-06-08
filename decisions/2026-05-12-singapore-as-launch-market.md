@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-marketing-ceo]
-related: []
+related: [2026-05-12-marketing-ceo, 2026-05-11-singapore-first-market, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

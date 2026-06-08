@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-11-townhall]
-related: []
+related: [2026-05-11-townhall, 2026-05-11-joyce-owns-setup-in-the-box, 2026-05-12-singapore-as-launch-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

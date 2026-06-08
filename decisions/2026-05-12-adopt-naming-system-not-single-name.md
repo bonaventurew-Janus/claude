@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-05-12-marketing-ceo]
-related: []
+related: [andrew-soane, michael-bruck, 2026-05-12-marketing-ceo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

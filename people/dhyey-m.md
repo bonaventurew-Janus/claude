@@ -1,29 +1,31 @@
 ---
 type: person
-title: dhyeym@janusd.com
+title: Dhyey Mehta
 slug: dhyey-m
 created: 2026-05-19
-updated: 2026-05-19
-departments: []
-status: stub
-confidence: low
-sources: [dhyey-mehta-cander, 2026-05-19-it-meeting, 2026-05-18-townhall]
+updated: 2026-06-08
+departments: [it-support]
+status: active
+confidence: medium
+sources: [dhyey-mehta-it-support-specialist-final-assessment-package, dhyey-mehta-cv-vs-interview-crossref-fireflies-8apr26, dhyey-mehta-cander, 2026-05-19-it-meeting, 2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
-person_status: unknown
+person_status: internal
 ---
-# dhyeym@janusd.com
+# Dhyey Mehta
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Overview
+
+IT Support Specialist at Janus Digital Global FZE. Hired after an assessment process conducted via Cander/Chandrakumar. Current salary AED 12,000/month; expected AED 15,000. Speaks English (professional), Hindi, Gujarati. Source: [[dhyey-mehta-it-support-specialist-final-assessment-package]], [[dhyey-mehta-cander]].
 
 ## Role
 
-(Title, team, primary department.)
+IT Support Specialist — IT Support department.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal Janus employee, Dubai-based. Went through structured assessment including scenario-based interview evaluation. Referenced in IT meeting and townhall.
 
 ## Related
 

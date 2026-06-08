@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-05-11-townhall]
-related: []
+related: [michael-bruck, 2026-05-11-townhall, ai-native-office]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

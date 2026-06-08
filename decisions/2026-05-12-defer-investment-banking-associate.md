@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-finance]
-related: []
+related: [alwyn-zaw, 2026-05-12-finance]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

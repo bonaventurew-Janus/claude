@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-04-27-it-meeting]
-related: []
+related: [andrey-timokhov, 2026-04-27-it-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

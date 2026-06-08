@@ -1,33 +1,35 @@
 ---
 type: person
-title: brian.mort@btinternet.com
+title: Brian Mort
 slug: brian-mort
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-06-08
 departments: []
-status: stub
-confidence: low
-sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
-related: []
+status: candidate
+confidence: medium
+sources: [brian-mort-cco-assessment-package, brian-mort-ignite-search-and-selection, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-# brian.mort@btinternet.com
+# Brian Mort
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Overview
+
+British CCO/CEO-level candidate submitted via [[ignite-selection]]. Currently Global Commercial Officer at Redsand (UAE); former CEO of Blue Prism Plc. Salary open to AED 100,000/month + equity; immediately available. Source: [[brian-mort-ignite-search-and-selection]], [[brian-mort-cco-assessment-package]].
 
 ## Role
 
-(Title, team, primary department.)
+External CCO candidate. Interviewed 8 April 2026 for Janus Digital Global Chief Commercial Officer role.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+External candidate with 20+ years of international experience scaling revenues in emerging markets. Track record includes EBITDA growth and multi-region P&L. Presented by Ignite Search and Selection.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Vendor: [[ignite-selection]] — recruiter that submitted Brian Mort's CV
 
 ## Sources
 

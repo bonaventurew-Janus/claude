@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-05-12-ai-native-ceo]
-related: []
+related: [michael-bruck, 2026-05-12-training-first-rollout, ai-native-office]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

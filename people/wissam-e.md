@@ -1,29 +1,32 @@
 ---
 type: person
-title: wissame@janusd.com
+title: Wissam Essadki
 slug: wissam-e
 created: 2026-03-02
-updated: 2026-03-02
-departments: []
-status: stub
-confidence: low
-sources: [wissam-essadki-cv-cformat, cover-letter-to-janus-digital, 2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
+updated: 2026-06-08
+departments: [executive-office]
+status: active
+confidence: medium
+sources: [employment-contract-wissam-essadki, wessadki-payslip-apr1-15-2026, wessadki-payslip-apr16-30-2026, wissam-essadki-cv-cformat, cover-letter-to-janus-digital, 2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
-person_status: unknown
+person_status: internal
+employee_id: JDG-EA-005
 ---
-# wissame@janusd.com
+# Wissam Essadki
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+## Overview
+
+Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-005, Executive Management dept). Started 16 January 2026. Source: [[wessadki-payslip-apr1-15-2026]], [[employment-contract-wissam-essadki]].
 
 ## Role
 
-(Title, team, primary department.)
+Executive Assistant — Executive Management department. Started January 2026; attends townhall and admin meetings.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal Janus employee, Dubai-based. Hired via admin support process; has submitted CV and cover letter to Janus. Referenced in admin support meeting and townhalls.
 
 ## Related
 

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-singapore-ceo]
-related: []
+related: [keppel, 2026-05-12-singapore-ceo, 2026-05-12-deprioritize-keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

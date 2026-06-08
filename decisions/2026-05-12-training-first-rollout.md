@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-05-12-ai-native-ceo]
-related: []
+related: [michael-bruck, emma-mccall, 2026-05-12-ai-native-ceo, 2026-05-12-crm-off-critical-path]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
