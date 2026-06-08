@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [cordell-partners-cv-emre-okay, emre-okay-psychometric-report]
+sources: []
 ---
 
 Emre Okay appears as a CFO candidate sourced by Cordell Partners. CV and psychometric report both ingested. No `people/emre-okay.md` page exists yet. Propose creating a stub person page.

@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [andrey-grechin-cander, christoph-seitz-cander-1]
+sources: []
 ---
 
 Cander appears as a recruitment/headhunting agency that presented candidate CVs (Andrey Grechin, Christoph Seitz) to Janus Digital via Slack. Their standard terms & conditions footer appears on both CVs. No existing vendor page found. Propose creating `vendors/cander.md` as a recruitment vendor.

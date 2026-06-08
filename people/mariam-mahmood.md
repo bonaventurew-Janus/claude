@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [human-resources]
 status: active
 confidence: medium
-sources: [mmahmood-payslip-apr1-15-2026, mmahmood-payslip-apr16-30-2026, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-19-hr-weekly]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-18-townhall, 2026-05-12-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -18,7 +18,7 @@ employee_id: JDG-HR-008
 
 ## Overview
 
-HR Manager at Janus Digital Global FZE (employee ID JDG-HR-008, Human Resources dept). Started 1 January 2026. Participates in hiring interviews and HR weekly meetings. Source: [[mmahmood-payslip-apr1-15-2026]], [[2026-05-19-hr-weekly]].
+HR Manager at Janus Digital Global FZE (employee ID JDG-HR-008, Human Resources dept). Started 1 January 2026. Participates in hiring interviews and HR weekly meetings. Source: (private source), [[2026-05-19-hr-weekly]].
 
 ## Role
 

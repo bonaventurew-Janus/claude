@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [hamad-al-badi-aldhaheri-bio-260310-104356, h-b-janus-digital-global-holdings-limited-corporate-shareholder-resolution-h-b-o, janus-digital-global-holdings-limited-shareholders-resolution, 2025-11-10-h-b-office-two-foundation-pack]
+sources: [hamad-al-badi-aldhaheri-bio-260310-104356]
 ---
 
 Hamad Saeed Al Badi Al Dhaheri appears prominently across many sources as co-founder of Janus Digital and H&B entities, shareholder/director, and ADIA Director of Central Investment Services. No top-level `people/hamad-al-badi.md` page exists yet. Propose creating one.

@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [zliu-payslip-apr1-15-2026]
+sources: []
 ---
 
 Ziyang Liu appears as Senior Project Manager at Janus Digital Global FZE (Employee ID JDG-SPM-007, Department: Project Management, since 01 Jan 2026). Payslip ingested. No `people/ziyang-liu.md` page exists (only source documents). Propose creating a stub person page.

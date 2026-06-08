@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2026-05-14-m365-licenses-invoice-approval-request]
-related: []
+related: [euclid-wong, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-14-m365-monthly-trial-then-annual]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: []
 status: candidate
 confidence: medium
-sources: [alwyn-thu-naung-zaw-cander, alwyn-reib-assessment-package, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
+sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
 related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
@@ -17,7 +17,7 @@ person_status: external
 
 ## Overview
 
-Singaporean M&A professional (also written 蔡伟健), submitted via Cander / [[ignite-selection]]. Senior Associate at Tolaram; prior DBS Bank and KPMG Corporate Finance. Desired salary AED 55,000/month. Interviewed 1 May 2026 for REIB Associate role at Janus Digital. Source: [[alwyn-thu-naung-zaw-cander]], [[alwyn-reib-assessment-package]].
+Singaporean M&A professional (also written 蔡伟健), submitted via Cander / [[ignite-selection]]. Senior Associate at Tolaram; prior DBS Bank and KPMG Corporate Finance. Interviewed 1 May 2026 for REIB Associate role at Janus Digital. Source: (private source), (private source).
 
 ## Role
 

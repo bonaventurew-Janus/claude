@@ -18,7 +18,7 @@ employee_id: JDG-EA-004
 
 ## Overview
 
-Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-004). Canonical page: [[sunshine-v]]. Source: [[svundisa-payslip-apr1-15-2026]].
+Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-004). Canonical page: [[sunshine-v]]. Source: (private source).
 
 ## Role
 

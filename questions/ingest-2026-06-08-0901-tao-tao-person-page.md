@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [cordell-partners-cv-tao-tao-1]
+sources: []
 ---
 
 Tao Tao is a senior commercial and partnership leader submitted via Cordell Partners. No existing people page. CV sourced from Janus Slack download.

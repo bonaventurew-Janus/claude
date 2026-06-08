@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-support]
 status: active
 confidence: medium
-sources: [dhyey-mehta-it-support-specialist-final-assessment-package, dhyey-mehta-cv-vs-interview-crossref-fireflies-8apr26, dhyey-mehta-cander, 2026-05-19-it-meeting, 2026-05-18-townhall]
+sources: [dhyey-mehta-cander, 2026-05-19-it-meeting, 2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -17,7 +17,7 @@ person_status: internal
 
 ## Overview
 
-IT Support Specialist at Janus Digital Global FZE. Hired after an assessment process conducted via Cander/Chandrakumar. Current salary AED 12,000/month; expected AED 15,000. Speaks English (professional), Hindi, Gujarati. Source: [[dhyey-mehta-it-support-specialist-final-assessment-package]], [[dhyey-mehta-cander]].
+IT Support Specialist at Janus Digital Global FZE. Hired after an assessment process conducted via Cander/Chandrakumar. Speaks English (professional), Hindi, Gujarati. Source: (private source), [[dhyey-mehta-cander]].
 
 ## Role
 

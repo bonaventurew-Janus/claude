@@ -7,7 +7,7 @@ updated: 2026-05-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, janus-sweden-onepager-feb-18, edward-kee-formatted-resume, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, janus-sweden-onepager-feb-18, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,5 +42,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - [[janus-sweden-onepager-feb-18]] — `people/bonaventure-wong/sources/laptop/docs/janus-sweden-onepager-feb-18.md`
-- [[edward-kee-formatted-resume]] — `people/bonaventure-wong/sources/laptop/pdfs/edward-kee-formatted-resume.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

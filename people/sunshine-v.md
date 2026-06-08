@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [executive-office]
 status: active
 confidence: medium
-sources: [svundisa-payslip-apr1-15-2026, svundisa-payslip-apr16-30-2026, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
+sources: [2026-04-30-interview-for-the-role-of-cco-alastair, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-02-admin-support-meeting, 2026-05-18-townhall, 2026-05-11-townhall, 2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -18,7 +18,7 @@ employee_id: JDG-EA-004
 
 ## Overview
 
-Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-004, Executive Office dept). Started 1 September 2025. Also referenced as `sunshine-janusd` (sunshinev@janusd.com). Source: [[svundisa-payslip-apr1-15-2026]], [[2026-03-02-admin-support-meeting]].
+Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-004, Executive Office dept). Started 1 September 2025. Also referenced as `sunshine-janusd` (sunshinev@janusd.com). Source: (private source), [[2026-03-02-admin-support-meeting]].
 
 ## Role
 

@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-05-14-adia]
-related: []
+related: [rosa-wu, adia, 2026-05-14-adia, 2026-05-12-adia-package-janus-summary-layer, 2026-05-14-do-not-alter-persegi-deck]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

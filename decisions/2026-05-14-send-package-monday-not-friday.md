@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-14-adia]
-related: []
+related: [adia, 2026-05-14-adia, 2026-05-14-send-wonder-package-defer-strategic]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: jdg-cr01
 sources: [2026-05-14-m365-licenses-invoice-approval-request]
-related: []
+related: [euclid-wong, andrey-timokhov, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-14-focus-rollout-singapore-uae]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

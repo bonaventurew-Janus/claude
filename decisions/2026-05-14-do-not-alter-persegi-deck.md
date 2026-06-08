@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-14-adia]
-related: []
+related: [adia, 2026-05-14-adia, 2026-05-12-adia-package-janus-summary-layer, 2026-05-14-summarize-persegi-and-layer-janus]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

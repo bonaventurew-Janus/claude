@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [alexandra-micu-senior-ea-cv]
+sources: []
 ---
 
 Alexandra Micu appears as a Senior EA candidate. CV ingested. No `people/alexandra-micu.md` page exists. Propose creating a stub person page.

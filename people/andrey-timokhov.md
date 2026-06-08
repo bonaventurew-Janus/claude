@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-support]
 status: active
 confidence: medium
-sources: [atimokhov-payslip-apr1-15-2026, atimokhov-payslip-apr16-30-2026, 2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-05-19-hr-weekly]
+sources: [2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-18-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment, 2026-05-19-hr-weekly]
 related: [2026-04-27-self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -18,7 +18,7 @@ employee_id: JDG-ITS-009
 
 ## Overview
 
-IT Support Specialist at Janus Digital Global FZE (employee ID JDG-ITS-009, IT Support dept). Joined 6 April 2026. Owner of the self-hosted email-signature migration (retiring Signature Hound). Source: [[atimokhov-payslip-apr1-15-2026]], [[2026-04-27-it-meeting]].
+IT Support Specialist at Janus Digital Global FZE (employee ID JDG-ITS-009, IT Support dept). Joined 6 April 2026. Owner of the self-hosted email-signature migration (retiring Signature Hound). Source: (private source), [[2026-04-27-it-meeting]].
 
 ## Role
 

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-12-finance]
-related: []
+related: [ann-greed, 2026-05-12-finance, 2026-05-12-budget-tab-per-department]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

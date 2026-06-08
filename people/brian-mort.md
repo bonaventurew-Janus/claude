@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: []
 status: candidate
 confidence: medium
-sources: [brian-mort-cco-assessment-package, brian-mort-ignite-search-and-selection, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
 related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
@@ -17,7 +17,7 @@ person_status: external
 
 ## Overview
 
-British CCO/CEO-level candidate submitted via [[ignite-selection]]. Currently Global Commercial Officer at Redsand (UAE); former CEO of Blue Prism Plc. Salary open to AED 100,000/month + equity; immediately available. Source: [[brian-mort-ignite-search-and-selection]], [[brian-mort-cco-assessment-package]].
+British CCO/CEO-level candidate submitted via [[ignite-selection]]. Currently Global Commercial Officer at Redsand (UAE); former CEO of Blue Prism Plc. Immediately available. Source: (private source), (private source).
 
 ## Role
 
