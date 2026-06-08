@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: []
 status: candidate
 confidence: medium
-sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
+sources: []
 related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
@@ -34,4 +34,3 @@ Singapore-based M&A professional with corporate finance background. Assessment p
 
 ## Sources
 
-- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `people/bonaventure-wong/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`

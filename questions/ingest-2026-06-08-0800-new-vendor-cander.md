@@ -11,4 +11,4 @@ captured_by: bonaventure-wong
 sources: []
 ---
 
-Cander appears as a recruitment/headhunting agency that presented candidate CVs (Andrey Grechin, Christoph Seitz) to Janus Digital via Slack. Their standard terms & conditions footer appears on both CVs. No existing vendor page found. Propose creating `vendors/cander.md` as a recruitment vendor.
+Cander appears as a recruitment/headhunting agency that presented candidate CVs (names redacted — see `private/`) to Janus Digital via Slack. Their standard terms & conditions footer appears on both CVs. No existing vendor page found. Propose creating `vendors/cander.md` as a recruitment vendor.

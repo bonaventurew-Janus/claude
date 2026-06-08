@@ -5,7 +5,7 @@ slug: singapore-first-strategy
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: [2026-05-19-hr-weekly]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: []
 related: [uae-onshore-offshore, singapore-entity, uk-expansion, 2026-04-08-pause-uae-market, 2026-04-09-focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Regional geopolitics in February stalled real-estate clients' investment in the 
 
 ## When
 
-2026-04-09 · meeting [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Regional geopolitics in February stalled real-estate clients' investment in the 
 
 ## Sources
 
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`

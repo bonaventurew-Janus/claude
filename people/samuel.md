@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-19-hr-weekly]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

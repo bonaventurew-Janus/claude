@@ -7,7 +7,7 @@ updated: 2026-04-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`

@@ -5,7 +5,7 @@ slug: market-by-market-spv
 created: 2026-04-08
 updated: 2026-04-08
 confidence: low
-sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

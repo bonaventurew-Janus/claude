@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: []
 status: candidate
 confidence: medium
-sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+sources: []
 related: [ignite-selection]
 audience: department
 captured_by: bonaventure-wong
@@ -33,4 +33,3 @@ External candidate with 20+ years of international experience scaling revenues i
 
 ## Sources
 
-- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

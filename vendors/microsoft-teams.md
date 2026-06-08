@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: []
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,3 @@ The candidate, [[mohammad-shahbaz-alam]], noted he is currently running a Teams-
 
 ## Sources
 
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `people/bonaventure-wong/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`

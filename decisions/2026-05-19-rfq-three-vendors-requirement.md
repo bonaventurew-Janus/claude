@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: [2026-05-19-hr-weekly]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ The company is implementing the ISO standard, which requires at least three comp
 
 ## When
 
-2026-05-19 · meeting [[2026-05-19-hr-weekly]] · decided by [[bonaventure-wong]] · owned by [[mariam-mahmood]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ The company is implementing the ISO standard, which requires at least three comp
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

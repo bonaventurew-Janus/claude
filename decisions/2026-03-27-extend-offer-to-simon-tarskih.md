@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
+sources: []
 related: [simon-tarskih, mariam-mahmood, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## When
 
-2026-03-27 · meeting [[2026-03-27-meeting-to-discuss-assessment-report-simon]] · decided by [[bonaventure-wong]] · owned by [[mariam-mahmood]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## Sources
 
-- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`

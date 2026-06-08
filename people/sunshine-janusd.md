@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [executive-office]
 status: active
 confidence: medium
-sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+sources: []
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -34,4 +34,3 @@ Internal Janus employee. This stub was created from the email address sunshinev@
 
 ## Sources
 
-- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

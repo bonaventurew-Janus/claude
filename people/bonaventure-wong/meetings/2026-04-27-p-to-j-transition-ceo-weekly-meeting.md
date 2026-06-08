@@ -37,7 +37,6 @@ Bonaventure and a Dubai-office PJ team member reviewed the Singapore engineering
 
 ## Decisions
 
-- [[2026-04-27-candidate-live-walkthrough-call]] — Run a live walkthrough call with the Singapore candidate
 - [[2026-04-27-cross-check-workflow-agent-with-iso]] — Gate the PM workflow agent on Michael and Simon review
 - [[2026-04-27-prioritise-translation-over-iso]] — Prioritise English translation and training prep over ISO work
 

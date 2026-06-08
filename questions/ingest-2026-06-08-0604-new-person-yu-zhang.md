@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [2026-3-2-noc-skyvision-global-1]
+sources: []
 ---
 
 Yu Zhang appears as the newly appointed Manager of Skyvision AI Global FZE (DWTC, License L-3441) per NOC dated 2 March 2026. Signed by Hamad Saeed as shareholder. No `people/yu-zhang.md` page exists. Nationality: Chinese (PRC), Passport EK0170970, DOB 16 Jul 1983. Propose stub person page.

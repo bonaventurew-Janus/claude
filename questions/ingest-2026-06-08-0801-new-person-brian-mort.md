@@ -15,4 +15,3 @@ Brian Mort is a British CCO/CEO candidate submitted via Ignite Search and Select
 
 ## Answer
 
-Canonical page exists at [[brian-mort]] (`people/brian-mort.md`). Stub filled with role (CCO candidate, ex-CEO Blue Prism, Redsand), recruiter ([[ignite-selection]]), and assessment package sources added on 2026-06-08. Evidence: (private source), (private source), [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]].

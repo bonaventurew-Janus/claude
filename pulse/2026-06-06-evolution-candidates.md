@@ -39,7 +39,6 @@ No candidates found.
 - `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-25-rhc.md` - low/default sensitivity confidence, missing sensitivity_reason
-- `people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-04-01-uk-market.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md` - low/default sensitivity confidence, missing sensitivity_reason
@@ -48,7 +47,6 @@ No candidates found.
 - `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md` - low/default sensitivity confidence, missing sensitivity_reason
 - `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md` - low/default sensitivity confidence, missing sensitivity_reason
-- `people/bonaventure-wong/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md` - low/default sensitivity confidence, missing sensitivity_reason
 
 ## Empty Stub Candidates
 

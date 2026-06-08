@@ -15,4 +15,3 @@ Alwyn Thu Naung Zaw (蔡伟健) appears in a recruiter-submitted CV via Cander (
 
 ## Answer
 
-Canonical page exists at [[alwyn-zaw]] (`people/alwyn-zaw.md`). Stub filled with full name, role (REIB Associate candidate, Tolaram/DBS/KPMG background), recruiter ([[ignite-selection]] / Cander), and link to [[2026-05-12-defer-investment-banking-associate]] decision on 2026-06-08. Evidence: (private source), (private source), [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]].

@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-support]
 status: active
 confidence: medium
-sources: [dhyey-mehta-cander, 2026-05-19-it-meeting, 2026-05-18-townhall]
+sources: [2026-05-19-it-meeting, 2026-05-18-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -17,7 +17,6 @@ person_status: internal
 
 ## Overview
 
-IT Support Specialist at Janus Digital Global FZE. Hired after an assessment process conducted via Cander/Chandrakumar. Speaks English (professional), Hindi, Gujarati. Source: (private source), [[dhyey-mehta-cander]].
 
 ## Role
 
@@ -33,6 +32,5 @@ Internal Janus employee, Dubai-based. Went through structured assessment includi
 
 ## Sources
 
-- [[dhyey-mehta-cander]] — `people/bonaventure-wong/sources/laptop/docs/dhyey-mehta-cander.md`
 - [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-05-18-townhall]] — `people/bonaventure-wong/meetings/2026-05-18-townhall.md`

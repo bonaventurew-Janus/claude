@@ -11,6 +11,10 @@ people/*/private/
 # Items the parser still wants a human to review before they're shareable.
 people/*/.review-queue.md
 
+# Per-run reports may enumerate confidential source filenames — keep local.
+people/*/.last-run-report.md
+people/*/.last-run-diagnostic-report.md
+
 # Confidential-suffix overrides (belt + braces — anything explicitly named
 # *.confidential.md never gets pushed regardless of folder).
 *.confidential.md

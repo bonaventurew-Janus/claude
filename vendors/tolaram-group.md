@@ -6,7 +6,7 @@ created: 2026-05-01
 updated: 2026-05-01
 status: active
 confidence: low
-sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `people/bonaventure-wong/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-19-hr-weekly]
+sources: []
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,3 @@ In the 2026-05-19 HR Weekly discussion, BambooHR was noted as US-catered with li
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`

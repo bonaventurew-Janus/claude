@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-19-hr-weekly]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,6 @@ Singapore is the company's primary market and the new strategic focus. People re
 
 ## When
 
-2026-05-19 · meeting [[2026-05-19-hr-weekly]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +37,3 @@ Singapore is the company's primary market and the new strategic focus. People re
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `people/bonaventure-wong/meetings/2026-05-19-hr-weekly.md`
