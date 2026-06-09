@@ -31,6 +31,3 @@ Internal Janus employee. This stub was created from the email address sunshinev@
 ## Related
 
 - Person: [[sunshine-v]] — primary canonical stub
-
-## Sources
-

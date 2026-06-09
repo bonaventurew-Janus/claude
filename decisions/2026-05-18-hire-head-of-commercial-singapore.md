@@ -34,6 +34,3 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

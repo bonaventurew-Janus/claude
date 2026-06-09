@@ -34,6 +34,3 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

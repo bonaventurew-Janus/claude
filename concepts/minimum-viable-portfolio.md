@@ -5,13 +5,12 @@ slug: minimum-viable-portfolio
 created: 2026-06-08
 updated: 2026-06-08
 confidence: low
-sources: []
+sources: [2026-06-08-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Minimum Viable Portfolio
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-08-marketing-ceo]] on 2026-06-08._
-_Mention context:_ go-to-market framing for securing a mixed set of asset contracts
+- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`

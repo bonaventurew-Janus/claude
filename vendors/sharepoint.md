@@ -15,6 +15,3 @@ confidence: 0.5
 
 SharePoint is Microsoft's web-based collaboration and document-management platform. In the Janus context it came up as a candidate technology rather than an adopted vendor.
 
-
-## Sources
-

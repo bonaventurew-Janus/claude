@@ -34,6 +34,3 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

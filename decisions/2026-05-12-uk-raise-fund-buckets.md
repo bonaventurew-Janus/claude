@@ -34,6 +34,3 @@ Splitting into development versus working-capital buckets lets the team track ex
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

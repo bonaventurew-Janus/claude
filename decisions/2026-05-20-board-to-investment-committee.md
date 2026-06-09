@@ -34,6 +34,3 @@ The board is more operational, whereas the investment committee is focused on in
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

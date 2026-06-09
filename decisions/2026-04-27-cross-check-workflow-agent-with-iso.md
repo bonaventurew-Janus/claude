@@ -34,6 +34,3 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

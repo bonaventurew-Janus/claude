@@ -34,6 +34,3 @@ The company is concentrating commercial effort on Singapore, where the market is
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

@@ -34,6 +34,3 @@ These are simpler Singapore-side developer roles suitable for Matthew to begin w
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

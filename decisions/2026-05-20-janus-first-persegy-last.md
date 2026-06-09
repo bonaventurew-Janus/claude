@@ -34,6 +34,3 @@ Janus is where Janus adds value, so it should lead; the Persegy engineering data
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

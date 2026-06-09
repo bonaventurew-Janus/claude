@@ -15,6 +15,3 @@ confidence: 0.5
 
 Raspberry Pi is a low-cost single-board computer commonly used for edge-compute and hobbyist/embedded AI projects.
 
-
-## Sources
-

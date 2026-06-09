@@ -34,6 +34,3 @@ Singapore is already self-sustained as a standalone infrastructure; replicating 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

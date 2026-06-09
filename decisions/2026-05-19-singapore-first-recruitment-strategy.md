@@ -34,6 +34,3 @@ Singapore is the company's primary market and the new strategic focus. People re
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

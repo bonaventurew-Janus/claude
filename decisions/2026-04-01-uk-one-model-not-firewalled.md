@@ -34,6 +34,3 @@ William asked whether the UK offering would be all of Janus or limited to buildi
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

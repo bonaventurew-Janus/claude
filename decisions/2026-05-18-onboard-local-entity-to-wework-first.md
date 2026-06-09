@@ -34,6 +34,3 @@ WeWork access cards only work for members tied to the local entity; guests canno
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

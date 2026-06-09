@@ -34,6 +34,3 @@ With recruitment paused and being internalised via a new recruiter, Bonaventure 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

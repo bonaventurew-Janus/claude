@@ -36,3 +36,7 @@ With a deliberately small team, Andrew argued for generalists who can run brand,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
+sources: [2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,5 +19,6 @@ A key operational constraint surfaced in the AI-native CEO reviews: Claude Cowor
 
 ## Sources
 
+- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

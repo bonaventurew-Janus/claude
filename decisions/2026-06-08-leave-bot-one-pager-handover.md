@@ -36,3 +36,7 @@ Andre already reviewed and installed it, and it is software not infrastructure, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`

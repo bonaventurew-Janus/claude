@@ -7,7 +7,7 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-19-it-meeting, 2026-05-12-singapore-ceo, 2026-05-19-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-03-01-emergency-meeting, 2026-06-04-singapore-setup-in-a-box]
+sources: [2026-05-12-singapore-ceo, 2026-04-09-jll-ceo, 2026-05-19-it-meeting, 2026-05-19-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-08-clo-discussion, 2026-03-01-emergency-meeting, 2026-06-04-singapore-setup-in-a-box]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,12 +30,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-05-19-finance]] — `people/bonaventure-wong/meetings/2026-05-19-finance.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
 - [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
-- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
 - [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
 - [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`

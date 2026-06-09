@@ -34,6 +34,3 @@ Christos knows all the institutional and family-office players in Greece and is 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

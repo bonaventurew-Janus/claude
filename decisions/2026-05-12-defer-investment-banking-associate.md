@@ -34,6 +34,3 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

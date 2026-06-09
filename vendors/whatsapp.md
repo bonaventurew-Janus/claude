@@ -13,6 +13,3 @@ confidence: 0.5
 ---
 # Whatsapp
 
-
-## Sources
-

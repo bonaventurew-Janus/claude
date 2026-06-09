@@ -5,7 +5,7 @@ slug: digital-twin
 created: 2026-03-20
 updated: 2026-03-20
 confidence: low
-sources: [janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-05-11-townhall, 2026-05-05-singapore-market, 2026-04-20-roundhill-proposal, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro]
+sources: [janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, 2026-06-08-ai-native-ceo, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-05-11-townhall, 2026-05-05-singapore-market, 2026-04-20-roundhill-proposal, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,9 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
+- [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`
+- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`
 - [[janus-digital-chief-technology-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-technology-officer-jd.md`
 - [[janus-digital-head-of-infrastructure-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-infrastructure-jd.md`
 - [[bonaventure-wong-janus-bio-1]] — `people/bonaventure-wong/sources/laptop/pdfs/bonaventure-wong-janus-bio-1.md`

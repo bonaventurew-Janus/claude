@@ -15,6 +15,3 @@ confidence: 0.5
 
 Google Analytics is a web analytics platform for measuring website traffic and performance.
 
-
-## Sources
-

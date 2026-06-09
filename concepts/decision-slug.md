@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-03-simar-clo, 2026-06-04-ann-lunch, 2026-06-04-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi, 2026-06-05-finance, 2026-06-06-re-new-formation, 2026-06-02-adia-wanda, 2026-06-02-finance, 2026-06-02-iso-discussion, 2026-06-03-dinner-difc, 2026-06-03-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi]
 ---
-
 # Decision Slug
 
 _Auto-stub created because another page linked to this slug._

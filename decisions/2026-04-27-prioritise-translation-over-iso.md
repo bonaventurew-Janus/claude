@@ -34,6 +34,3 @@ Translation and bite-sized training modules are the immediate priority ahead of 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

@@ -15,6 +15,3 @@ confidence: 0.5
 
 
 It was named alongside other candidates — [[lano]] and [[bamboohr]] — for Theresa and Mariam to re-evaluate, with priority placed on genuine payroll capability and integration with [[airwallex]] and [[slack]]. Any selection would be subject to the company's three-RFQ procurement requirement. As of the source, no decision had been made; Employment Hero is one of several options under consideration, not an active vendor.
-
-## Sources
-

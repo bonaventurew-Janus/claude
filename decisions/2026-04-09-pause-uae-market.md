@@ -34,6 +34,3 @@ Regional geopolitics in February stalled real-estate clients' investment in the 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

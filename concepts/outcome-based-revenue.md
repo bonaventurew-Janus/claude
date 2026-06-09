@@ -5,7 +5,7 @@ slug: outcome-based-revenue
 created: 2026-06-04
 updated: 2026-06-04
 confidence: low
-sources: []
+sources: [janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -26,3 +26,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
+
+## Sources
+
+- [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
+- [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`

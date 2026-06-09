@@ -34,6 +34,3 @@ Bonaventure wants a banking-core CTO focused on data security, and that role onl
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

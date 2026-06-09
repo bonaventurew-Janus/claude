@@ -34,6 +34,3 @@ It is hard to onboard someone else to the level of understanding required, so th
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

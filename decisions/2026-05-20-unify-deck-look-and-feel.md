@@ -34,6 +34,3 @@ The package should feel like a single Janus-branded deliverable rather than brok
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

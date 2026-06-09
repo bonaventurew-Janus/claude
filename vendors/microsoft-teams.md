@@ -16,6 +16,3 @@ confidence: 0.5
 Microsoft Teams is a workplace communication and collaboration platform. In the context of Janus, it surfaces only as a comparison point against [[slack]], the platform Janus is standardising on as its centralised AI-native hub. During the interview for the [[slack]] Community Manager role, Teams was discussed unfavourably relative to Slack.
 
 The candidate, [[mohammad-shahbaz-alam]], noted he is currently running a Teams-to-Slack migration at his existing employer, and that there is no third-party tool for such a migration — it must be done with custom code. Teams is not part of Janus's own tool stack.
-
-## Sources
-

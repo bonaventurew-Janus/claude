@@ -14,6 +14,3 @@ confidence: 0.5
 # Blue Prism
 
 
-
-## Sources
-

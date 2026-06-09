@@ -36,3 +36,7 @@ The Keppel building already has the system running on existing sensors, so no ne
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`

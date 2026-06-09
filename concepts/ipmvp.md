@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [janus-knowledge-handover, janus-thread-handoff]
+sources: [janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-thread-handoff]
 captured_by: bonaventure-wong
 ---
 # Ipmvp
@@ -16,5 +16,7 @@ CMO candidate [[andrew-soane-cmo]] recommended building an independently verifia
 
 ## Sources
 
+- [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
+- [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`

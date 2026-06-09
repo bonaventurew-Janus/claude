@@ -34,6 +34,3 @@ Paying in foreign currency where a local account exists incurs avoidable convers
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

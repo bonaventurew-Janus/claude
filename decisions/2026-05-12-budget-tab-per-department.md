@@ -34,6 +34,3 @@ Per-department tabs make each function its own department to manage and let lead
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
