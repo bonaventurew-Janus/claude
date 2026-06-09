@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Resolve leave-bot dispute with a one-page install/config handover
 
 ## Decision

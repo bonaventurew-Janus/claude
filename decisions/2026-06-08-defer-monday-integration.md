@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Defer Monday.com integration to after Bonaventure returns
 
 ## Decision

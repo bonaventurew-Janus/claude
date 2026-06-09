@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Marketing hires positioned as senior-level generalists, not portfolio marketers
 
 ## Decision

@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-support]
 status: active
 confidence: medium
-sources: [2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment]
+sources: [2026-06-09-it-meeting, 2026-05-19-it-meeting, 2026-04-06-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment]
 related: [2026-04-27-self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
+- [[2026-06-09-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-it-meeting.md`
 - [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

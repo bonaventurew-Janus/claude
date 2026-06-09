@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Janus builds the Keppel 3D/BIM model; client only connects existing sensors
 
 ## Decision
