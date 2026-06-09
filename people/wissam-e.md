@@ -12,13 +12,12 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-employee_id: JDG-EA-005
+employee_id:
 ---
 # Wissam Essadki
 
 ## Overview
 
-Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-005, Executive Management dept). Started 16 January 2026. Source: (private source), (private source).
 
 ## Role
 

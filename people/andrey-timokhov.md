@@ -12,13 +12,12 @@ related: [2026-04-27-self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-employee_id: JDG-ITS-009
+employee_id:
 ---
 # Andrey Timokhov
 
 ## Overview
 
-IT Support Specialist at Janus Digital Global FZE (employee ID JDG-ITS-009, IT Support dept). Joined 6 April 2026. Owner of the self-hosted email-signature migration (retiring Signature Hound). Source: (private source), [[2026-04-27-it-meeting]].
 
 ## Role
 

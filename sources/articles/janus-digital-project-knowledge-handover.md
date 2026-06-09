@@ -28,7 +28,7 @@ swept_at: "2026-06-08T20:41:34Z"
 - **Commercial model:** Operating Profit Sharing / B2B2B
 - **Expansion target:** 60+ countries by year four; scaling headcount toward a **96-visa quota** target
 
-**Principal contact:** Bonaventure (Global CEO, employee ID JDG-CEO-001)
+**Principal contact:** Bonaventure (Global CEO
 **Co-Founder:** Hamad Saeed Al Badi
 **HR contacts:** TheresaW@JanusD.com and MariamM@JanusD.com
 

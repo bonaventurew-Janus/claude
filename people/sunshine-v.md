@@ -12,13 +12,12 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-employee_id: JDG-EA-004
+employee_id:
 ---
 # Sunshine Vundisa
 
 ## Overview
 
-Executive Assistant at Janus Digital Global FZE (employee ID JDG-EA-004, Executive Office dept). Started 1 September 2025. Also referenced as `sunshine-janusd` (sunshinev@janusd.com). Source: (private source), [[2026-03-02-admin-support-meeting]].
 
 ## Role
 
