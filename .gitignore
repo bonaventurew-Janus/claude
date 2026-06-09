@@ -11,6 +11,12 @@ people/*/private/
 # Items the parser still wants a human to review before they're shareable.
 people/*/.review-queue.md
 
+# Inbox sweep archive — raw originals of already-processed clips. The canonical,
+# sensitivity-routed copies live in sources/articles/ (dept) or private/ (confidential).
+# These raw archives bypass the sensitivity router and have leaked confidential
+# third-party content (client PII) into the dept repo — keep them strictly local.
+inbox/.swept/
+
 # Per-run reports may enumerate confidential source filenames — keep local.
 people/*/.last-run-report.md
 people/*/.last-run-diagnostic-report.md
