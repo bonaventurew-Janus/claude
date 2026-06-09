@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-05-18-ai-native-ceo]
-related: []
+related: [2026-05-18-deprecate-notion, 2026-05-18-prioritize-departments-over-individuals]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

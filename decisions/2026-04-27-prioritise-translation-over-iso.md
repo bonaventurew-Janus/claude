@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-04-27-ai-native-ceo]
 related: [training-modules, iso-implementation]
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Translation and bite-sized training modules are the immediate priority ahead of 
 
 ## When
 
+2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: []
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-05-18-hold-global-recruitment-focus-singapore, 2026-05-18-hire-head-of-commercial-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,6 +30,7 @@ Singapore is the company's primary market and the new strategic focus. People re
 
 ## When
 
+2026-05-19 · meeting [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

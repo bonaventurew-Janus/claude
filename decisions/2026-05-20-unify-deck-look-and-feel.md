@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: []
-related: []
+related: [2026-05-20-board-to-investment-committee, 2026-05-20-drop-energy-price-risk-slide, 2026-05-20-janus-first-persegy-last]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

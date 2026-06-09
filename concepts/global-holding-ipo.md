@@ -6,7 +6,7 @@ created: 2026-04-16
 updated: 2026-04-16
 confidence: low
 sources: []
-related: []
+related: [per-market-equity-buckets, per-market-franchise-equity]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -6,7 +6,7 @@ created: 2026-03-27
 updated: 2026-03-27
 confidence: low
 sources: []
-related: []
+related: [iso-9001, iso-implementation, iso-standard, iso-standardization]
 audience: department
 captured_by: bonaventure-wong
 departments: []
