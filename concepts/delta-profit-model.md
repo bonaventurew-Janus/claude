@@ -5,7 +5,7 @@ slug: delta-profit-model
 created: 2026-03-12
 updated: 2026-03-12
 confidence: low
-sources: [janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
+sources: [janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
+- [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
 - [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`

@@ -5,7 +5,7 @@ slug: physics-based-ai
 created: 2026-03-25
 updated: 2026-03-25
 confidence: low
-sources: [jd-singapore-investment-deck-jan26, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, janus-digital-singapore-investment-deck, 2026-03-25-rhc-janus]
+sources: [janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, jd-singapore-investment-deck-jan26, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, janus-digital-singapore-investment-deck, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
+- [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-chief-technology-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-technology-officer-jd.md`
 - [[janus-digital-head-of-infrastructure-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-infrastructure-jd.md`

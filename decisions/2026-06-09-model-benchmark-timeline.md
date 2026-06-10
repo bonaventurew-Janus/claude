@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Model benchmark—July/August physical version launch
 
 ## Decision

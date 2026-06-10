@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-09_
+_Updated: 2026-06-10_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -26,6 +26,7 @@ _Updated: 2026-06-09_
 - [arm](vendors/arm.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [artefact](vendors/artefact.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [asana](vendors/asana.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [asus](vendors/asus.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [attio](vendors/attio.md) — Attio is a CRM platform under evaluation by Janus as the customer-relationship system for the Janus Digital Singapore… [active, 0.5]
 - [avi-spl](vendors/avi-spl.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [aws](vendors/aws.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -61,6 +62,7 @@ _Updated: 2026-06-09_
 - [cursor-ide](vendors/cursor-ide.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dbs](vendors/dbs.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [deel](vendors/deel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [dell](vendors/dell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [demandlogic](vendors/demandlogic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dify](vendors/dify.md) — Dify is a development platform for building AI solutions, noted for its drag-and-drop approach to assembling applications. In… [active, 0.5]
 - [docusign](vendors/docusign.md) — Docusign is an electronic signature and agreement-management vendor. In the [[2026-06-04-singapore-setup-in-a-box]] meeting, [[bonaventure-wong]] suggested Docusign as a repository… [active, 0.5]
@@ -104,6 +106,7 @@ _Updated: 2026-06-09_
 - [intune](vendors/intune.md) — Intune is Microsoft's cloud-based device-management service, part of the [[microsoft-365]] stack. At Janus it is one of the… [active, 0.5]
 - [jll](vendors/jll.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [jll-technology](vendors/jll-technology.md) — JLL Technology is the technology arm of property manager [[jll]], one of the largest integrated asset-management solution providers.… [active, 0.5]
+- [johnson-control](vendors/johnson-control.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [johnson-controls](vendors/johnson-controls.md) —  [active, 0.5]
 - [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [kpmg](vendors/kpmg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -193,6 +196,7 @@ _Updated: 2026-06-09_
 - [signature-hound](vendors/signature-hound.md) — Signature Hound is an external email-signature management service that Janus previously used to host its email-signature images. At… [active, 0.5]
 - [slack](vendors/slack.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [soc-2](vendors/soc-2.md) — SOC 2 is a security and compliance attestation standard for service organizations. In the context of Janus, it… [active, 0.5]
+- [standard-chartered-bank](vendors/standard-chartered-bank.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [stripe](vendors/stripe.md) — Stripe is a payments platform referenced in Janus discussions as an architectural model rather than as a vendor… [active, 0.5]
 - [system-zero](vendors/system-zero.md) — System Zero is the accounting system Janus uses for its finances. It is connected to the [[airwallex]] banking… [active, 0.5]
 - [taobao](vendors/taobao.md) — Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-admin-support-meeting]], it was suggested as a channel for procuring… [active, 0.5]
@@ -234,6 +238,7 @@ _Updated: 2026-06-09_
 
 ## Concepts
 
+- [1password](concepts/1password.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [account-based-marketing](concepts/account-based-marketing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [agent-as-a-service](concepts/agent-as-a-service.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [agentic-ai](concepts/agentic-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -255,9 +260,11 @@ _Updated: 2026-06-09_
 - [ai-native-platform](concepts/ai-native-platform.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [amenitized-office](concepts/amenitized-office.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [asset-light-operations](concepts/asset-light-operations.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [avbt-sg-domain-invoice](concepts/avbt-sg-domain-invoice.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [b2b2b](concepts/b2b2b.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [b2b2b-co-sell](concepts/b2b2b-co-sell.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [batch-to-streaming-economy](concepts/batch-to-streaming-economy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [bit-deer](concepts/bit-deer.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [campaign-in-a-box](concepts/campaign-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [candidate-evaluation-workflow](concepts/candidate-evaluation-workflow.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [company-set-up-in-a-box](concepts/company-set-up-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -271,6 +278,7 @@ _Updated: 2026-06-09_
 - [daily-standup](concepts/daily-standup.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-credit-rating](concepts/data-credit-rating.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-provenance](concepts/data-provenance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [data-rating](concepts/data-rating.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-rating-system](concepts/data-rating-system.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-sovereignty](concepts/data-sovereignty.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [data-value-chain](concepts/data-value-chain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -286,10 +294,14 @@ _Updated: 2026-06-09_
 - [entity-cost-allocation](concepts/entity-cost-allocation.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [federation-of-models](concepts/federation-of-models.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [financial-controller-hire](concepts/financial-controller-hire.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [four-seasons](concepts/four-seasons.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [franchise-go-to-market](concepts/franchise-go-to-market.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [fund-bucketing](concepts/fund-bucketing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [global-entity-expansion](concepts/global-entity-expansion.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [global-holding-ipo](concepts/global-holding-ipo.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [gmail](concepts/gmail.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [google-calendar](concepts/google-calendar.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [google-meet](concepts/google-meet.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [hgtft](concepts/hgtft.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [htft-paper](concepts/htft-paper.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [html-output-format](concepts/html-output-format.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -307,12 +319,15 @@ _Updated: 2026-06-09_
 - [iso-implementation](concepts/iso-implementation.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-standard](concepts/iso-standard.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-standardization](concepts/iso-standardization.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [itot-ontology](concepts/itot-ontology.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [janus](concepts/janus.md) — Janus (Janus Digital) is [[bonaventure-wong]]'s AI operating platform for the physical world — an open-architecture "model for buildings"…
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [leave-bot-handover](concepts/leave-bot-handover.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [llm-wiki](concepts/llm-wiki.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [local-currency-payroll](concepts/local-currency-payroll.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [localization-strategy](concepts/localization-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [m365-licensing](concepts/m365-licensing.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [market-by-market-spv](concepts/market-by-market-spv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [mas-pathfin](concepts/mas-pathfin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [mas-uk-programme](concepts/mas-uk-programme.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -333,12 +348,14 @@ _Updated: 2026-06-09_
 - [per-market-equity-buckets](concepts/per-market-equity-buckets.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-family-office-jv](concepts/per-market-family-office-jv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-franchise-equity](concepts/per-market-franchise-equity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [per-seat-cost-model](concepts/per-seat-cost-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [person](concepts/person.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [physical-ai](concepts/physical-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physical-world-ai-digital-twin](concepts/physical-world-ai-digital-twin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-based-ai](concepts/physics-based-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-based-ai-model](concepts/physics-based-ai-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-first-model](concepts/physics-first-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [plaud](concepts/plaud.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [portfolio-overlay](concepts/portfolio-overlay.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [proptech](concepts/proptech.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [qualifying-free-zone-person](concepts/qualifying-free-zone-person.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -376,6 +393,7 @@ _Updated: 2026-06-09_
 - [vendor](concepts/vendor.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [verified-data](concepts/verified-data.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [vms-engineer-program](concepts/vms-engineer-program.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [whisper](concepts/whisper.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [white-paper](concepts/white-paper.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [wikilink](concepts/wikilink.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [wikilinks](concepts/wikilinks.md) — _Auto-stub created because another page linked to this slug._ [low]
@@ -390,6 +408,7 @@ _Updated: 2026-06-09_
 - [ai-native-saas-product](projects/ai-native-saas-product.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [ai-registry](projects/ai-registry.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [brand-pillars-message-house](projects/brand-pillars-message-house.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [capital-land-poc](projects/capital-land-poc.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [capital-raising](projects/capital-raising.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-rd-team](projects/china-rd-team.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-reits-benchmarking](projects/china-reits-benchmarking.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -439,6 +458,7 @@ _Updated: 2026-06-09_
 - [vadec](projects/vadec.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [wanda-pilot](projects/wanda-pilot.md) — The Wanda Pilot is Janus's deployment of its platform at [[wanda-group]], beginning with a pilot in a Beijing… [active]
 - [wanda-poc](projects/wanda-poc.md) — The Wanda POC refers to a proof-of-concept that [[wanda]] (referenced as a Beijing Mall POC) ran involving Persequor,… [active]
+- [wanda-portfolio](projects/wanda-portfolio.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [wanda-project](projects/wanda-project.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [website-redesign](projects/website-redesign.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [wonder-board-data-package](projects/wonder-board-data-package.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -601,6 +621,14 @@ _Updated: 2026-06-09_
 - [2026-06-08-keppel-builds-3d-model-internally](decisions/2026-06-08-keppel-builds-3d-model-internally.md) — Janus takes the client's building plans and produces the BIM/3D digital twin itself, while the client connects their… [resolved, medium]
 - [2026-06-08-leave-bot-one-pager-handover](decisions/2026-06-08-leave-bot-one-pager-handover.md) — The leave bot stays handed over to Andre with a one-pager on how to install and configure it,… [resolved, high]
 - [2026-06-08-senior-generalist-marketing-roles](decisions/2026-06-08-senior-generalist-marketing-roles.md) — Andrew will hire the two new marketing roles as senior-manager-level generalists rather than portfolio marketers, broadening the remit [resolved, medium]
+- [2026-06-09-1password-review](decisions/2026-06-09-1password-review.md) — IT will evaluate whether 1Password is cost-justified or if cheaper password manager alternatives should be used for non-admin… [resolved, medium]
+- [2026-06-09-budget-first-sheet](decisions/2026-06-09-budget-first-sheet.md) — Budget will include a dedicated first sheet showing per-seat onboarding costs that drive the monthly budget calculation tied… [resolved, high]
+- [2026-06-09-capital-land-poc-extension](decisions/2026-06-09-capital-land-poc-extension.md) — Extend Capital Land POC to year-end with alternating weekly device control with Johnson Control, add new deliverables (AI… [resolved, high]
+- [2026-06-09-fireflies-debug](decisions/2026-06-09-fireflies-debug.md) — Michael will investigate Fireflies reliability issues; if unresolved, team will evaluate Whisper as alternative [resolved, medium]
+- [2026-06-09-laptop-contingency](decisions/2026-06-09-laptop-contingency.md) — IT will develop a contingency plan with alternative vendors in case primary laptop supplier (ASUS) runs out of… [resolved, high]
+- [2026-06-09-m365-approval-to-ann](decisions/2026-06-09-m365-approval-to-ann.md) — M365 license approval will be obtained from Ann Greed in Finance rather than CEO sign-off [resolved, high]
+- [2026-06-09-model-benchmark-timeline](decisions/2026-06-09-model-benchmark-timeline.md) — Accelerate to physical version in July/August for market introduction, with iterative improvement over 3-4 months post-professor review. Prioritize… [resolved, high]
+- [2026-06-09-uk-visa-six-month](decisions/2026-06-09-uk-visa-six-month.md) — Apply for six-month UK visa starting end of July, renew after if needed. Easier path than two-year; prepare… [resolved, high]
 
 ## Lessons
 
@@ -628,6 +656,8 @@ _Updated: 2026-06-09_
 - [2026-06-05-evolution-candidates](pulse/2026-06-05-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 - [2026-06-06-evolution-candidates](pulse/2026-06-06-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 - [2026-06-08-evolution-candidates](pulse/2026-06-08-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
+- [2026-06-09-evolution-candidates](pulse/2026-06-09-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
+- [2026-06-10-evolution-candidates](pulse/2026-06-10-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 
 ## Other
 

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # UK visa—start six-month (not two-year) in late July
 
 ## Decision

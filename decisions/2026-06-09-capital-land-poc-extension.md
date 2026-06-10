@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Capital Land POC extension to year-end with cost recovery
 
 ## Decision
