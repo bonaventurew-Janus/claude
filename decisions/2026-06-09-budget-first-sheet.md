@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Create per-seat cost model as first sheet in budget
 
 ## Decision

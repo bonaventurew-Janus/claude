@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Establish contingency plan for laptop sourcing
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # M365 approval delegated to Finance (Ann Greed)
 
 ## Decision

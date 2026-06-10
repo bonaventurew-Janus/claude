@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-08-ai-native-ceo]
 ---
-
 # Leave Bot Handover
 
 _Auto-stub created because another page linked to this slug._

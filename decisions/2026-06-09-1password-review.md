@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Review 1Password necessity and cheaper alternatives
 
 ## Decision
