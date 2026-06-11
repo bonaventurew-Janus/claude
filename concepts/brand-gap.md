@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
 ---
-
 # Brand Gap
 
 _Auto-stub created because another page linked to this slug._

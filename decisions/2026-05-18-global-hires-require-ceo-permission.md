@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-18-marketing-ceo]
 related: [2026-05-18-marketing-ceo, 2026-05-18-hold-global-recruitment-focus-singapore, 2026-05-18-global-recruitment-on-hold]
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ With recruitment paused and being internalised via a new recruiter, Bonaventure 
 
 ## When
 
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

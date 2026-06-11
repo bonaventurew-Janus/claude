@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal Singapore expansion planning call; discusses corporate setup and recruitment without individual salary or personal financial data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:03Z"
 parser_version: 3

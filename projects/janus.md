@@ -7,7 +7,7 @@ updated: 2026-06-05
 status: active
 audience: [department]
 auto_stub: true
-sources: [janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, bonaventure-wong-janus-bio-1, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-head-of-ai-office-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-accountant-manager-jd, 2026-04-03-janus-intro]
+sources: [2026-04-03-janus-intro, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, bonaventure-wong-janus-bio-1, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-head-of-ai-office-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-accountant-manager-jd]
 ---
 # janus
 
@@ -15,6 +15,7 @@ _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper
 
 ## Sources
 
+- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[bonaventure-wong-janus-bio-1]] — `people/bonaventure-wong/sources/laptop/pdfs/bonaventure-wong-janus-bio-1.md`
@@ -26,4 +27,3 @@ _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper
 - [[janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
 - [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
-- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`

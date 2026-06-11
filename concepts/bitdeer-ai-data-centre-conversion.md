@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
 ---
-
 # Bitdeer Ai Data Centre Conversion
 
 _Auto-stub created because another page linked to this slug._

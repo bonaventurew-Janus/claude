@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
 sources: [2026-05-19-it-meeting]
-related: []
+related: [2026-05-19-it-meeting, euclid-wong, 2026-05-18-microsoft-office-request-approval-process]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

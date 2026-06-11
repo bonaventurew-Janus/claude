@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
-sources: []
+sources: [2026-05-19-it-meeting]
 related: [2026-05-19-it-meeting, euclid-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Most staff can rely on Google Workspace; only customer-facing teams need Office,
 
 ## When
 
+2026-05-19 · meeting [[2026-05-19-it-meeting]] · decided by [[euclid-wong]]
 
 ## Implications
 

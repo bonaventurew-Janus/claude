@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [uk-expansion, singapore-first-strategy, market-by-market-spv, bonaventure-wong]
+sources: [2026-03-25-rhc]
+related: [uk-expansion, singapore-first-strategy, market-by-market-spv, bonaventure-wong, 2026-03-25-rhc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,6 +30,7 @@ Singapore is already self-sustained as a standalone infrastructure; replicating 
 
 ## When
 
+2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

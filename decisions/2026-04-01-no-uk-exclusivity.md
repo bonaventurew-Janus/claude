@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [uk-expansion, bonaventure-wong]
+sources: [2026-03-25-rhc]
+related: [uk-expansion, bonaventure-wong, william-aitken, 2026-03-25-rhc]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -30,6 +30,7 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 
 ## When
 
+2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

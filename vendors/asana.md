@@ -6,7 +6,7 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 confidence: low
-sources: [2026-05-04-townhall, 2026-05-12-singapore-ceo, 2026-04-06-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing]
+sources: [2026-04-06-ai-native-ceo, 2026-05-04-townhall, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-04-13-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
 - [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
-- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
 - [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`

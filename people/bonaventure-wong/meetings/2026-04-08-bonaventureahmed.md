@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "External advisory call on market strategy, IPO structure, and talent design; contains adviser name and strategic positioning without personal financial or compensation data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:05Z"
 parser_version: 3

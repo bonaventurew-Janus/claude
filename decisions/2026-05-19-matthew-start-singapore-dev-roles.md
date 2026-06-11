@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: theresa-wong
 decided_by: bonaventure-wong
-sources: []
-related: []
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-hold-global-recruitment-focus-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,6 +30,7 @@ These are simpler Singapore-side developer roles suitable for Matthew to begin w
 
 ## When
 
+2026-05-19 · meeting [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

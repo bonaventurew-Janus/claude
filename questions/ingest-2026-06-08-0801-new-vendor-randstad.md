@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: []
+sources: [2026-05-18-marketing-ceo]
 ---
 
 Randstad Pte. Limited appears as the Singapore-based recruitment agency that presented Edward Kee's CV to Janus Digital. Contact: Amir Hamzah (amir.hamzah@randstad.com.sg). No existing vendor page found. Propose creating `vendors/randstad.md`.

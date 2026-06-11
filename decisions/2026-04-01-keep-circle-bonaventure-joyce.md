@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [joyce-woo, uk-expansion, bonaventure-wong]
+sources: [2026-03-25-rhc]
+related: [joyce-woo, uk-expansion, bonaventure-wong, 2026-03-25-rhc]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -30,6 +30,7 @@ It is hard to onboard someone else to the level of understanding required, so th
 
 ## When
 
+2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

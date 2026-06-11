@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-02-06
 status: active
 confidence: low
-sources: [2026-04-09-jll-ceo, 2026-06-05-stanley, janus-project-handover, 2026-05-14-adia, 2026-02-06-pj-meeting]
+sources: [2026-02-06-pj-meeting, 2026-04-09-jll-ceo, 2026-06-05-stanley, janus-project-handover, 2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
 - [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
 - [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
 - [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`

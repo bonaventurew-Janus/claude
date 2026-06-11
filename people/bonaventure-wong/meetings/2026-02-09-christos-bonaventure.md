@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Business development meeting discussing market expansion and company overview; contains counterparty name and strategic intent without personal financial data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:01Z"
 parser_version: 3

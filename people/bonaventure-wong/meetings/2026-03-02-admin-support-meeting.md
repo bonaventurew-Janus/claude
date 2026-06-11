@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal office-admin procurement sync covering facilities and branding items; no personal financial data or confidential terms."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:02Z"
 parser_version: 3

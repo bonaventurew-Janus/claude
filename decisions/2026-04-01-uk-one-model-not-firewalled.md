@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [uk-expansion, janus, bonaventure-wong]
+sources: [2026-03-25-rhc]
+related: [uk-expansion, janus, bonaventure-wong, william-aitken, 2026-03-25-rhc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,6 +30,7 @@ William asked whether the UK offering would be all of Janus or limited to buildi
 
 ## When
 
+2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

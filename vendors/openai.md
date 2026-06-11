@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-11-simar-bonaventure, 2026-02-19-sweden-call]
+sources: [2026-02-19-sweden-call, 2026-05-11-simar-bonaventure]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,5 +19,5 @@ In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market A
 
 ## Sources
 
-- [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
+- [[2026-05-11-simar-bonaventure]] — `people/bonaventure-wong/meetings/2026-05-11-simar-bonaventure.md`

@@ -12,6 +12,8 @@ audience: ceo-only
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Business meeting record covering CDD/due-diligence scheduling; contains professional counterparty names and company context but no personal financial data or confidential terms."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:01Z"
 parser_version: 3

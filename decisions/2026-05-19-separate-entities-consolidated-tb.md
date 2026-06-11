@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-05-19-finance]
-related: []
+related: [2026-05-19-finance, ann-greed, market-by-market-spv]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

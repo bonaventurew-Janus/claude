@@ -12,6 +12,8 @@ audience: ceo-only
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Business development call discussing Sweden market expansion and company strategy; contains prospect name and strategic intent without personal financial or confidential contractual data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:02Z"
 parser_version: 3

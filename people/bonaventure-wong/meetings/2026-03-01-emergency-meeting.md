@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal business-continuity emergency call discussing operational response to regional geopolitical crisis; dept-visible without personal financial or confidential HR terms."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:02Z"
 parser_version: 3

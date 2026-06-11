@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
-sources: []
-related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, euclid-wong]
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, euclid-wong, wework]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -30,6 +30,7 @@ WeWork access cards only work for members tied to the local entity; guests canno
 
 ## When
 
+2026-05-19 · meeting [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

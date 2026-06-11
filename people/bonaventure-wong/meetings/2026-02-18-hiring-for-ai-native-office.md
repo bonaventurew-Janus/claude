@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal hiring and team-structure discussion; contains role names and hiring intent without individual salary or PII beyond professional context."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:02Z"
 parser_version: 3

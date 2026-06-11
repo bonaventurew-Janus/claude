@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "External tax advisory call with EY covering structuring options for Janus Digital; contains adviser names and high-level tax strategy without personal financial or confidential transaction data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:04Z"
 parser_version: 3

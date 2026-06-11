@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-19-iso-discussion]
-related: []
+related: [2026-05-19-iso-discussion, simon-tarskih, rosa-wu, 2026-05-19-iso-start-with-one-sample-flow]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

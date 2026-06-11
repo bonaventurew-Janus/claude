@@ -6,7 +6,7 @@ created: 2026-04-03
 updated: 2026-04-03
 status: active
 confidence: low
-sources: [janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description, 2026-04-03-janus-intro]
+sources: [2026-04-03-janus-intro, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
 - [[janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
 - [[janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
-- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`

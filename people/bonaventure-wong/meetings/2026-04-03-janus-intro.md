@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Business development intro call covering Janus platform overview and expansion; contains prospect name and commercial context without personal financial data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:04Z"
 parser_version: 3

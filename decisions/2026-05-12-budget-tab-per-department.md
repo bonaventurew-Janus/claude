@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-12-singapore-ceo]
 related: [ann-greed, 2026-05-12-salaries-paid-local-currency, 2026-05-12-singapore-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Per-department tabs make each function its own department to manage and let lead
 
 ## When
 
+2026-05-12 · meeting [[2026-05-12-singapore-ceo]] · decided by [[ann-greed]]
 
 ## Implications
 

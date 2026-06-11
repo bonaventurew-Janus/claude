@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal finance setup meeting covering Xero/Airwallex onboarding; contains financial controller name and system access config without personal compensation or confidential deal data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:05Z"
 parser_version: 3

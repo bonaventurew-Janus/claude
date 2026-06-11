@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: []
+sources: [janus-thread-handoff]
 ---
 
 Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital FZE effective 23 February 2026. Employment contract signed by Bonaventure Wong. No existing people page found for this slug.

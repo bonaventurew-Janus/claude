@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-hold-global-recruitment-focus-singapore, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-02-09-christos-bonaventure]
 related: [christos-vlachos, per-market-equity-buckets, global-entity-expansion, 2026-02-09-christos-bonaventure]
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Christos knows all the institutional and family-office players in Greece and is 
 
 ## When
 
+2026-02-09 · meeting [[2026-02-09-christos-bonaventure]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

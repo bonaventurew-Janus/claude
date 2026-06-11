@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "External advisory call discussing company market strategy and geopolitical contingency; contains adviser name and strategic framing without personal financial or compensation data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:05Z"
 parser_version: 3

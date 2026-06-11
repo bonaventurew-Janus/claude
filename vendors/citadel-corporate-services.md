@@ -6,7 +6,7 @@ created: 2026-01-30
 updated: 2026-01-30
 status: active
 confidence: low
-sources: [2026-01-30-janus-digital-singapore-cdd, 2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-meeting, 2026-01-30-janus-digital-singapore-cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-01-30-janus-digital-singapore-cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore-cdd.md`
 - [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-01-30-janus-digital-singapore-cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore-cdd.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, simon-tarskih, rosa-wu, 2026-05-19-source-first-iso-rollout]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

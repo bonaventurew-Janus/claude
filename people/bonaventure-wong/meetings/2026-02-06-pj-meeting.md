@@ -12,6 +12,8 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_confidence: 0.85
+sensitivity_reason: "Internal Janus/Persige strategic meeting covering pilot, funding, and talent matters; dept-visible without personal financial or individual compensation data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:01Z"
 parser_version: 3

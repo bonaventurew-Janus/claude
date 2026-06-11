@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-10-druul-creative-presentation]
 ---
-
 # Miro
 
 _Auto-stub created because another page linked to this slug._

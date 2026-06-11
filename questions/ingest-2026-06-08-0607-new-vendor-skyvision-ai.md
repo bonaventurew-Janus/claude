@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: []
+sources: [janus-project-handover, janus-thread-handoff]
 ---
 
 Skyvision AI Global FZE is a DWTC Free Zone company (License L-3441), with Hamad Saeed Mohammed Albadi Aldhaheri as shareholder and authorised signatory. Yu Zhang appointed as Manager March 2026. Related to Janus ecosystem. No entity page exists (only source documents from earlier chunks). Propose creating a vendor/entity page or clarifying relationship to Janus Digital.
