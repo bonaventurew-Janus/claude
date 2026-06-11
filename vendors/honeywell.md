@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [janus-digital-chief-commercial-officer-jd, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-05-05-singapore-market, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
+sources: [2026-06-10-druul-creative-presentation, janus-digital-chief-commercial-officer-jd, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-05-05-singapore-market, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - [[strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo]] — `people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo.md`
 - [[janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
