@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-10_
+_Updated: 2026-06-11_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -291,6 +291,7 @@ _Updated: 2026-06-10_
 - [document-control-convention](concepts/document-control-convention.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [dubai-onboarding-guidance](concepts/dubai-onboarding-guidance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [engineer-gig-economy](concepts/engineer-gig-economy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [engineer-light](concepts/engineer-light.md) — Engineer light is Janus Digital's strategic thesis for the next structural shift in building operations. It applies the… [high]
 - [entity-cost-allocation](concepts/entity-cost-allocation.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [federation-of-models](concepts/federation-of-models.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [financial-controller-hire](concepts/financial-controller-hire.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -322,6 +323,7 @@ _Updated: 2026-06-10_
 - [itot-ontology](concepts/itot-ontology.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [janus](concepts/janus.md) — Janus (Janus Digital) is [[bonaventure-wong]]'s AI operating platform for the physical world — an open-architecture "model for buildings"…
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [janus-digital-project-knowledge-handover-2](concepts/janus-digital-project-knowledge-handover-2.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [leave-bot-handover](concepts/leave-bot-handover.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [llm-wiki](concepts/llm-wiki.md) — _Auto-stub created because another page linked to this slug._ [low]
@@ -649,6 +651,7 @@ _Updated: 2026-06-10_
 - [ingest-2026-06-08-0801-new-vendor-randstad](questions/ingest-2026-06-08-0801-new-vendor-randstad.md) — Randstad Pte. Limited appears as the Singapore-based recruitment agency that presented Edward Kee's CV to Janus Digital. Contact:… [active]
 - [ingest-2026-06-08-0802-new-person-dhyey-mehta](questions/ingest-2026-06-08-0802-new-person-dhyey-mehta.md) — Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who interviewed on 10 March 2026. Post-interview… [active]
 - [ingest-2026-06-08-0903-liu-ziyang-person-page](questions/ingest-2026-06-08-0903-liu-ziyang-person-page.md) — Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital… [active]
+- [ingest-2026-06-11-0800-jll-spark-new-entity](questions/ingest-2026-06-11-0800-jll-spark-new-entity.md) — Create a new vendor entity page at `vendors/jll-spark.md` for JLL Spark, described in the credentials deck as JLL's… [active]
 
 ## Pulse
 
