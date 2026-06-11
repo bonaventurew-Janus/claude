@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Include a penalty clause for portfolio assets not onboarded within the agreed window
 
 ## Decision

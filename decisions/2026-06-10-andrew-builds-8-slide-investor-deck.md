@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Andrew to build a standardised ~8-slide investor-facing deck
 
 ## Decision

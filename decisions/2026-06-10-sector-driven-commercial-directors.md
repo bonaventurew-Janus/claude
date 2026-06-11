@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Commercial directors to be sector-specialised, not generalist
 
 ## Decision

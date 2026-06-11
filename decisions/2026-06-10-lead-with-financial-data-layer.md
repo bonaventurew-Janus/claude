@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead all prospect conversations at the financial/investor level first
 
 ## Decision

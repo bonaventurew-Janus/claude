@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-05-singapore-market]
+sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Regional / per-market listing kept as an option alongside consolidated global listing
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Provisional alignment on 'Real Asset Intelligence' as brand tagline
 
 ## Decision

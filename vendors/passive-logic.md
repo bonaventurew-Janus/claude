@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-06-10-druul-creative-presentation]
+sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
 - [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`

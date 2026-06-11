@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # No dedicated marketing hire at local market level at this stage
 
 ## Decision

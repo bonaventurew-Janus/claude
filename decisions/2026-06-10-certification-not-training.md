@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Programme named 'certification', not 'training'
 
 ## Decision

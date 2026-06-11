@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # WeWork confirmed as default local office solution
 
 ## Decision

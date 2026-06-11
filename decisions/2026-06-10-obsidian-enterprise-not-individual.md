@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Obsidian vault moved from individual to enterprise/corporate shared model
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Introduce Bitdeer EVP of Engineering as next point of contact
 
 ## Decision

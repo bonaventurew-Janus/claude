@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Adopt two-pillar (Commercial + Certification) org model at local market level
 
 ## Decision

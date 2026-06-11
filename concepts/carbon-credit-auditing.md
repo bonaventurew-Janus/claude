@@ -5,7 +5,7 @@ slug: carbon-credit-auditing
 created: 2026-06-10
 updated: 2026-06-10
 confidence: low
-sources: []
+sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
 related: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -26,3 +26,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
+
+## Sources
+
+- [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`

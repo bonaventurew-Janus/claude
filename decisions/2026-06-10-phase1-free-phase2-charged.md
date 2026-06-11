@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Phase 1 financial-data layer provided as value-add; Phase 2 charged based on usage
 
 ## Decision

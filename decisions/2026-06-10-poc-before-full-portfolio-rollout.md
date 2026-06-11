@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Require a proof-of-concept before full portfolio deployment
 
 ## Decision
