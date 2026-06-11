@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [2026-05-18-marketing-ceo, 2026-05-18-hold-global-recruitment-focus-singapore, 2026-05-18-global-recruitment-on-hold]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

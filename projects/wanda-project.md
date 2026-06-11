@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: []
 sources: []
-related: []
+related: [wanda-poc, wanda-pilot, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-02-06-pj-meeting]
 audience: department
 captured_by: bonaventure-wong
 ---

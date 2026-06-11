@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: ann-greed
 sources: [2026-05-19-finance]
-related: []
+related: [2026-05-19-finance]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

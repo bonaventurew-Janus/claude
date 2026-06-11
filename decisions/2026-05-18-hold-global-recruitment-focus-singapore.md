@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [2026-05-18-marketing-ceo, 2026-05-19-singapore-first-recruitment-strategy, 2026-05-18-global-hires-require-ceo-permission, 2026-05-18-hire-head-of-commercial-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

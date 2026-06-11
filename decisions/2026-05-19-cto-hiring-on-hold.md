@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

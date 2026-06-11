@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 confidence: low
 sources: []
-related: []
+related: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 departments: []

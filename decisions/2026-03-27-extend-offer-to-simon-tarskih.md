@@ -9,7 +9,7 @@ status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
 sources: []
-related: [simon-tarskih, mariam-mahmood, bonaventure-wong]
+related: [simon-tarskih, mariam-mahmood, bonaventure-wong, 2026-03-27-tax-advice-janus-digital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

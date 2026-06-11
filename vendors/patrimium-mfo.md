@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 confidence: low
 sources: []
-related: []
+related: [patrimium-boardroom]
 audience: department
 captured_by: bonaventure-wong
 departments: []

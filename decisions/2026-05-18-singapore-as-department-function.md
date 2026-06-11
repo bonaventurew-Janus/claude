@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-05-18-ai-native-ceo]
-related: []
+related: [2026-05-18-ai-native-ceo]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

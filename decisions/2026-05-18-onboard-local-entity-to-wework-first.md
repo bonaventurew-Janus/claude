@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, euclid-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

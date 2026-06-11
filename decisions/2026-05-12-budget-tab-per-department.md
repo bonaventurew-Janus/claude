@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: []
-related: [ann-greed, 2026-05-12-salaries-paid-local-currency]
+related: [ann-greed, 2026-05-12-salaries-paid-local-currency, 2026-05-12-singapore-ceo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

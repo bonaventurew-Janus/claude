@@ -7,7 +7,7 @@ updated: 2026-03-12
 status: active
 confidence: low
 sources: []
-related: []
+related: [rixos, meos-implementation-proposal-for-rixos-premium-saadiyat-island, rixos-software-platform-enhancements-functionality-and-expected-value, rixos-premium-accor-group-10-27-25]
 audience: department
 captured_by: bonaventure-wong
 departments: []

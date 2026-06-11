@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: [christos-vlachos, per-market-equity-buckets, global-entity-expansion]
+related: [christos-vlachos, per-market-equity-buckets, global-entity-expansion, 2026-02-09-christos-bonaventure]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

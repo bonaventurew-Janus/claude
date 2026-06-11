@@ -7,7 +7,7 @@ updated: 2026-06-04
 status: active
 confidence: low
 sources: []
-related: []
+related: [sequoia, 2026-02-09-christos-bonaventure]
 audience: department
 captured_by: bonaventure-wong
 departments: []
