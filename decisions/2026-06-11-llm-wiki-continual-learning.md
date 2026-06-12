@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Institutional memory via LLM wiki with continual learning, not RAG
 
 ## Decision

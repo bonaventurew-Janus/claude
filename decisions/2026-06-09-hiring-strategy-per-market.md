@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus hiring on Singapore market first; add London talent pool; scale by market performance
 
 ## Decision
@@ -35,6 +34,3 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

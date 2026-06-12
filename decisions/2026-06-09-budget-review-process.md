@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Enforce strict budget alignment; Michael to support budget checking; weekly expense review cadence
 
 ## Decision
@@ -35,6 +34,3 @@ Current spending is fragmented across departments with no budget coordination. T
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Process salary payments on Thursday to ensure weekend delivery
 
 ## Decision
@@ -35,6 +34,3 @@ Funds take 1-3 days to clear through partner banks; paying Thursday mitigates we
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

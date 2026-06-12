@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Select Twenty (open-source CRM) over Salesforce/HubSpot
 
 ## Decision

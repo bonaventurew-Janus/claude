@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Maintain separate budgets and ledgers for each market entity despite centralized payments
 
 ## Decision
@@ -35,6 +34,3 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Evaluate Hermes as agentic framework
 
 ## Decision

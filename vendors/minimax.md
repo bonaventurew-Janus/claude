@@ -11,7 +11,6 @@ confidence: 0.5
 stub: true
 sources: [ai-ipo-comps-analysis-request]
 ---
-
 # Minimax
 
 (Stub - referenced by an enriched entity; pending its own enrichment.)
