@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead with Concept one, borrow from Concept two
 
 ## Decision

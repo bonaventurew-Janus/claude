@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Pair authentic photography with existing-derived colour palette
 
 ## Decision

@@ -6,7 +6,7 @@ created: 2026-06-11
 updated: 2026-06-11
 confidence: low
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [markdown]
 audience: department
 captured_by: bonaventure-wong
 departments: []

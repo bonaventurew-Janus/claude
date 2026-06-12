@@ -6,7 +6,7 @@ created: 2026-04-06
 updated: 2026-04-06
 confidence: low
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
 departments: []

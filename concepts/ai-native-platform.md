@@ -6,7 +6,7 @@ created: 2026-05-04
 updated: 2026-05-04
 confidence: low
 sources: [2026-05-04-townhall]
-related: []
+related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
 departments: []

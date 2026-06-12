@@ -6,7 +6,7 @@ created: 2026-04-09
 updated: 2026-04-09
 confidence: low
 sources: [janus-digital-head-of-ai-office-jd, janus-digital-head-of-ai-native-jd]
-related: []
+related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -6,7 +6,7 @@ created: 2026-02-17
 updated: 2026-02-17
 confidence: low
 sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, 2026-04-27-marketing-ceo, 2026-04-21-marketing]
-related: []
+related: [ai-native-operations]
 audience: department
 captured_by: bonaventure-wong
 departments: []
