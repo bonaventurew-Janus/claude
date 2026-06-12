@@ -3,33 +3,19 @@ type: vendor
 title: Druul Creative
 slug: druul-creative
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-11
 status: active
-confidence: low
-sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
-related: []
+confidence: medium
+sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, druul-creative-direction-brief]
+related: [druul-creative-brand-project, brand-gap, real-asset-intelligence, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Druul Creative
 
-Vendor stub. Replace this notice with real content as you learn more.
+Brand and creative agency engaged on the Janus Digital brand evolution — moving the brand from a buildings / BMS proposition to a real-asset intelligence positioning. Key contacts: [[stuart-anthony|Stuart Anthony]] (Creative Director) and [[simon-phillips-druul|Simon Phillips]] (Brand). [[andrew-soane|Andrew Soane]] facilitates on the Janus side.
 
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
-
-## Status
-
-- (Active / under evaluation / deprecated — and why)
-
-## Notes
-
-(Pricing, contact owner, integration touchpoints, gotchas.)
-
-## Sources
-
-- [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
-- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`
+- Brand strategy and foundation: brand promise / tagline ("Real Asset Intelligence"), brand personality (Sharp, Embracing, Conviction, Fluent, Grounded), and t

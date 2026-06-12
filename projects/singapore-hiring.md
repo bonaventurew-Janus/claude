@@ -3,36 +3,19 @@ type: project
 title: Singapore Hiring
 slug: singapore-hiring
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-06-11
 status: active
 owner: bonaventure-wong
-departments: []
-sources: []
-related: []
+departments: [office-of-ceo]
+sources: [country-head-of-commercial-jd]
+related: [2026-05-18-hire-head-of-commercial-singapore, 2026-06-10-sector-driven-commercial-directors, 2026-06-10-two-pillar-org-structure, 2026-06-10-lead-with-financial-data-layer, singapore-market-entry, delta-profit-model]
 audience: department
 captured_by: bonaventure-wong
 ---
 # Singapore Hiring
 
-Project stub. Replace this notice with real content as the project develops.
+Staffing the Singapore launch market. The two-pillar local org ([[2026-06-10-two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the marquee commercial role is the **Country Head of Commercial**.
 
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
-
-## Key decisions
-
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
-
-## Status
-
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
-
-## Open questions
-
-- (Things the owner needs to resolve.)
-
-## Related projects
-
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+Build the in-market team that lets

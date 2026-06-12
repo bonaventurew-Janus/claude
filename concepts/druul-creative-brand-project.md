@@ -6,16 +6,10 @@ created: 2026-06-11
 updated: 2026-06-11
 audience: department
 captured_by: bonaventure-wong
-confidence: low
-auto_stub: true
-sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
+confidence: medium
+sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, druul-creative-direction-brief]
+related: [druul-creative, brand-gap, real-asset-intelligence, message-house, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
 
-_Auto-stub created because another page linked to this slug._
-
-## Sources
-
-- [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
-- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`
+The brand-evolution project run with [[druul-creative|Druul Creative]] to reposition Janus Digital from a buildings / BMS proposition to a **real-asset intelligence** business — an AI-native platform that turns verified operating data into financial authority across the portfolio and up to boar

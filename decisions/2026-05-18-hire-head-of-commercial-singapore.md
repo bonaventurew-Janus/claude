@@ -3,13 +3,13 @@ type: decision
 title: "Hire head of commercial for Singapore, not a chief commercial officer"
 slug: 2026-05-18-hire-head-of-commercial-singapore
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-06-11
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-18-marketing-ceo]
-related: [2026-05-18-marketing-ceo, 2026-05-19-singapore-first-recruitment-strategy, 2026-05-18-hold-global-recruitment-focus-singapore]
+sources: [2026-05-18-marketing-ceo, country-head-of-commercial-jd]
+related: [2026-05-18-marketing-ceo, 2026-05-19-singapore-first-recruitment-strategy, 2026-05-18-hold-global-recruitment-focus-singapore, singapore-hiring, 2026-06-10-lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,8 +30,4 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[bonaventure-wong]]
-
-## Implications
-
-- (to be populated by the owner)
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]]
