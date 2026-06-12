@@ -18,4 +18,27 @@ Staffing the Singapore launch market. The two-pillar local org ([[2026-06-10-two
 
 ## Goal
 
-Build the in-market team that lets
+Build the in-market team that lets Singapore stand up as Janus's flag/launch market — led by a Country Head of Commercial who owns the full go-to-market engine (BD, Sales, RevOps) under the B2B2B Operating Profit Sharing model.
+
+## Country Head of Commercial
+
+As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Notable framing: the role is positioned as a **financial-data / fintech leadership** hire (~15 years in the financial industry around fintech, Bloomberg / Refinitiv / S&P-style commercial DNA) and an **AI-native** commercial role. Mandate is **profit contribution, not volume**; success measured on incremental profit, NRR (120%+), New Business Floor, data integrity for [[delta-profit-model|Delta Profit]] calculation, and commercial certification. Reports solid-line to the Country CEO, functional-line to the global CCO. This aligns with [[2026-06-10-lead-with-financial-data-layer]] (lead with the financial-data layer) and the decision to hire a head of commercial rather than a CCO ([[2026-05-18-hire-head-of-commercial-singapore]]).
+
+## Key decisions
+
+- [[2026-05-18-hire-head-of-commercial-singapore]] — hire a head of commercial for Singapore, not a chief commercial officer.
+- [[2026-06-10-sector-driven-commercial-directors]] — commercial directors to be sector-specialised, not generalist.
+- [[2026-06-10-two-pillar-org-structure]] — local org built around Commercial and Certification pillars.
+
+## Status
+
+- Active. JD for Country Head of Commercial updated (2026-06-09) and filed.
+
+## Open questions
+
+- Sourcing channel and shortlist for the Country Head of Commercial role.
+- How sector-specialised commercial directors phase in beneath the Country Head of Commercial.
+
+## Related projects
+
+- [[singapore-market-entry]]

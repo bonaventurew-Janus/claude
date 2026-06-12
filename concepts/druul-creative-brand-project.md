@@ -7,9 +7,30 @@ updated: 2026-06-11
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
-sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, druul-creative-direction-brief]
+sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
 related: [druul-creative, brand-gap, real-asset-intelligence, message-house, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
 
-The brand-evolution project run with [[druul-creative|Druul Creative]] to reposition Janus Digital from a buildings / BMS proposition to a **real-asset intelligence** business — an AI-native platform that turns verified operating data into financial authority across the portfolio and up to boar
+The brand-evolution project run with [[druul-creative|Druul Creative]] to reposition Janus Digital from a buildings / BMS proposition to a **real-asset intelligence** business — an AI-native platform that turns verified operating data into financial authority across the portfolio and up to board level. Differentiation rests on the depth and provenance of the data and an outcome-based, physics-trained model; ultimately the data itself becomes the moat.
+
+## Strategic foundation
+
+- **Tagline:** "Real Asset Intelligence" (a play on real estate / real assets / asset intelligence), landing on "intelligence" over "foresight" as more credible. See [[2026-06-10-real-asset-intelligence-tagline]].
+- **Brand personality:** Sharp, Embracing, Conviction, Fluent, Grounded.
+- **Tone of voice:** "Confidently sharp" — Authoritative, Ambitious, Anchored; a flexible framework with regional guardrails.
+- **Competitive white space:** identified via Druul's [[brand-gap|Brand Gap]] tool against 75F, BrainBox AI, PassiveLogic, Measurabl and Facilio, with Bloomberg as a financial-authority outlier. Incumbents (Honeywell, Johnson Controls) were intentionally excluded as partners/ecosystem rather than competitors.
+
+## Two creative routes
+
+Both routes shared the same strategic foundation, so the choice between them was executional, not strategic. **Concept 1 (evolve the current brand):** onyx-led palette with warm golds and buildings lit up; Poppins + Roboto; posed warm-toned photography. **Concept 2 (bolder step-change):** deep indigo + teal primaries; Inter + IBM Plex Sans; candid documentary photography; textured gradients / data-in-motion. Full comparison in [[druul-creative-direction-brief]].
+
+## Direction chosen
+
+As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, carrying Concept 2's candid people photography and a restrained data-motion device** — see [[2026-06-11-druul-concept-1-creative-direction]]. Next: Bonaventure and Andrew mark up the Miro boards; confirm direction to Druul; finalise the brand-personality word set and hand to Teresa to translate into culture and brand behaviours.
+
+## Sources
+
+- [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
+- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
+- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`

@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-11_
+_Updated: 2026-06-12_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -72,7 +72,7 @@ _Updated: 2026-06-11_
 - [draw-io](vendors/draw-io.md) — draw.io is a diagramming tool. In the [[2026-05-08-iso-implentation]] working session, [[simon-tarskih]] recommended it as a drawing tool for… [active, 0.5]
 - [drfg](vendors/drfg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dril](vendors/dril.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [druul-creative](vendors/druul-creative.md) — Brand and creative agency on the Janus real-asset-intelligence brand evolution; contacts Stuart Anthony (CD) and Simon Phillips (Brand) [active, medium]
+- [druul-creative](vendors/druul-creative.md) — Brand and creative agency engaged on the Janus Digital brand evolution — moving the brand from a buildings… [active, medium]
 - [dwtc](vendors/dwtc.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [ea-games](vendors/ea-games.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [eastgate-capital](vendors/eastgate-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -101,6 +101,7 @@ _Updated: 2026-06-11_
 - [google-workspace](vendors/google-workspace.md) — IT relies on Google Workspace as the system of record for several internal processes. At the [[2026-04-27-it-meeting]], [[andrey-timokhov]]… [active, 0.5]
 - [guildhall](vendors/guildhall.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [guildhall-agency](vendors/guildhall-agency.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [harney-company](vendors/harney-company.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [harvey](vendors/harvey.md) — Harvey is a legal AI tool. In the [[2026-04-08-clo-discussion]], Bonaventure Wong cited Harvey as a high-multiple AI tooling… [active, 0.5]
 - [honeywell](vendors/honeywell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [honeywell-forge](vendors/honeywell-forge.md) — Honeywell Forge is an incumbent building-management AI/optimization platform for real estate assets. In the [[2026-04-13-marketing]] go-to-market discussion, Bonaventure… [active, 0.5]
@@ -221,10 +222,12 @@ _Updated: 2026-06-11_
 - [the-executive-centre](vendors/the-executive-centre.md) — The Executive Centre is a serviced/flexible office provider in Singapore evaluated by Janus as a candidate location for… [active, 0.5]
 - [tolaram-group](vendors/tolaram-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [trafalgar](vendors/trafalgar.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [trafalgar-corporate](vendors/trafalgar-corporate.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [tri-granite](vendors/tri-granite.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [triple-link](vendors/triple-link.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [tsinghua](vendors/tsinghua.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [tsinghua-university](vendors/tsinghua-university.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [twenty](vendors/twenty.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [universal-studios](vendors/universal-studios.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [utopia-smart](vendors/utopia-smart.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [utopia-smart-centres](vendors/utopia-smart-centres.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -290,6 +293,7 @@ _Updated: 2026-06-11_
 - [company-setup-in-a-box](concepts/company-setup-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [concept](concepts/concept.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [consolidated-trial-balance](concepts/consolidated-trial-balance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [continual-learning-llm](concepts/continual-learning-llm.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [corporate-identity](concepts/corporate-identity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [corppass](concepts/corppass.md) — CorpPass is Singapore's corporate digital identity system — the company equivalent of SingPass — used to authenticate businesses…
 - [cost-recovery-fee-model](concepts/cost-recovery-fee-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -309,7 +313,7 @@ _Updated: 2026-06-11_
 - [digital-twin-bin-model](concepts/digital-twin-bin-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [digital-twin-of-processes](concepts/digital-twin-of-processes.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [document-control-convention](concepts/document-control-convention.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [druul-creative-brand-project](concepts/druul-creative-brand-project.md) — Brand-evolution project with Druul repositioning Janus to "real-asset intelligence"; Concept 1 chosen as lead creative direction [medium]
+- [druul-creative-brand-project](concepts/druul-creative-brand-project.md) — The brand-evolution project run with [[druul-creative|Druul Creative]] to reposition Janus Digital from a buildings / BMS proposition to… [medium]
 - [dubai-onboarding-guidance](concepts/dubai-onboarding-guidance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [engineer-gig-economy](concepts/engineer-gig-economy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [engineer-light](concepts/engineer-light.md) — Engineer light is Janus Digital's strategic thesis for the next structural shift in building operations. It applies the… [high]
@@ -353,6 +357,7 @@ _Updated: 2026-06-11_
 - [local-currency-payroll](concepts/local-currency-payroll.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [localization-strategy](concepts/localization-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [m365-licensing](concepts/m365-licensing.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [markdown-knowledge-base](concepts/markdown-knowledge-base.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [market-by-market-spv](concepts/market-by-market-spv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [marketing-in-a-box](concepts/marketing-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [mas-pathfin](concepts/mas-pathfin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -367,6 +372,7 @@ _Updated: 2026-06-11_
 - [obsidian-enterprise-knowledge-graph](concepts/obsidian-enterprise-knowledge-graph.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [ocado-model](concepts/ocado-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [offboarding-process](concepts/offboarding-process.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [on-device-inference](concepts/on-device-inference.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [operating-vs-financial-data-split](concepts/operating-vs-financial-data-split.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [operational-data-as-financial-data](concepts/operational-data-as-financial-data.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [orchestration-layer](concepts/orchestration-layer.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -375,6 +381,7 @@ _Updated: 2026-06-11_
 - [outcome-based-pricing](concepts/outcome-based-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [outcome-based-revenue](concepts/outcome-based-revenue.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [outcome-based-revenue-model](concepts/outcome-based-revenue-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [per-market-budgeting](concepts/per-market-budgeting.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-equity-buckets](concepts/per-market-equity-buckets.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-family-office-jv](concepts/per-market-family-office-jv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-franchise-equity](concepts/per-market-franchise-equity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -445,6 +452,7 @@ _Updated: 2026-06-11_
 ## Projects
 
 - [adia-wanda-pitch](projects/adia-wanda-pitch.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [ai-native-infrastructure](projects/ai-native-infrastructure.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [ai-native-saas-product](projects/ai-native-saas-product.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [ai-registry](projects/ai-registry.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [brand-pillars-message-house](projects/brand-pillars-message-house.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -458,6 +466,8 @@ _Updated: 2026-06-11_
 - [department-federation](projects/department-federation.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [design-agency-rfp](projects/design-agency-rfp.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [fairfax-proposal](projects/fairfax-proposal.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [global-expansion-2026](projects/global-expansion-2026.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [institutional-memory-wiki](projects/institutional-memory-wiki.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [investment-one-pager](projects/investment-one-pager.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-compliance](projects/iso-compliance.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-process-mapping](projects/iso-process-mapping.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -482,7 +492,7 @@ _Updated: 2026-06-11_
 - [roundhill-fairfax](projects/roundhill-fairfax.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-entity-setup](projects/singapore-entity-setup.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-expansion](projects/singapore-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [singapore-hiring](projects/singapore-hiring.md) — Staffing the Singapore launch market; marquee role is the Country Head of Commercial (BD+Sales+RevOps, financial-data/fintech profile) [active]
+- [singapore-hiring](projects/singapore-hiring.md) — Staffing the Singapore launch market. The two-pillar local org ([[2026-06-10-two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the… [active]
 - [singapore-launch](projects/singapore-launch.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-market](projects/singapore-market.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-market-entry](projects/singapore-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -664,11 +674,15 @@ _Updated: 2026-06-11_
 - [2026-06-08-senior-generalist-marketing-roles](decisions/2026-06-08-senior-generalist-marketing-roles.md) — Andrew will hire the two new marketing roles as senior-manager-level generalists rather than portfolio marketers, broadening the remit [resolved, medium]
 - [2026-06-09-1password-review](decisions/2026-06-09-1password-review.md) — IT will evaluate whether 1Password is cost-justified or if cheaper password manager alternatives should be used for non-admin… [resolved, medium]
 - [2026-06-09-budget-first-sheet](decisions/2026-06-09-budget-first-sheet.md) — Budget will include a dedicated first sheet showing per-seat onboarding costs that drive the monthly budget calculation tied… [resolved, high]
+- [2026-06-09-budget-review-process](decisions/2026-06-09-budget-review-process.md) — Implement budget checking at each invoice approval; Michael supports finance to ensure expenses correlate with approved budgets; departments… [resolved, high]
 - [2026-06-09-capital-land-poc-extension](decisions/2026-06-09-capital-land-poc-extension.md) — Extend Capital Land POC to year-end with alternating weekly device control with Johnson Control, add new deliverables (AI… [resolved, high]
 - [2026-06-09-fireflies-debug](decisions/2026-06-09-fireflies-debug.md) — Michael will investigate Fireflies reliability issues; if unresolved, team will evaluate Whisper as alternative [resolved, medium]
+- [2026-06-09-hiring-strategy-per-market](decisions/2026-06-09-hiring-strategy-per-market.md) — Don't hire multiple people simultaneously; start with Singapore market, can recruit from London talent pool, and scale regionally… [resolved, high]
 - [2026-06-09-laptop-contingency](decisions/2026-06-09-laptop-contingency.md) — IT will develop a contingency plan with alternative vendors in case primary laptop supplier (ASUS) runs out of… [resolved, high]
 - [2026-06-09-m365-approval-to-ann](decisions/2026-06-09-m365-approval-to-ann.md) — M365 license approval will be obtained from Ann Greed in Finance rather than CEO sign-off [resolved, high]
 - [2026-06-09-model-benchmark-timeline](decisions/2026-06-09-model-benchmark-timeline.md) — Accelerate to physical version in July/August for market introduction, with iterative improvement over 3-4 months post-professor review. Prioritize… [resolved, high]
+- [2026-06-09-salary-payment-timing-thursday](decisions/2026-06-09-salary-payment-timing-thursday.md) — Schedule salary payments for Thursday to ensure funds arrive by Friday before the Monday bank holiday [resolved, high]
+- [2026-06-09-separate-entity-budgets](decisions/2026-06-09-separate-entity-budgets.md) — Each market (Singapore, Global, etc.) tracks its own 5M allocation, budget, and P&L separately; all payments booked to… [resolved, high]
 - [2026-06-09-uk-visa-six-month](decisions/2026-06-09-uk-visa-six-month.md) — Apply for six-month UK visa starting end of July, renew after if needed. Easier path than two-year; prepare… [resolved, high]
 - [2026-06-10-andrew-builds-8-slide-investor-deck](decisions/2026-06-10-andrew-builds-8-slide-investor-deck.md) — Andrew will prepare a short, cohesive investor-level deck (approximately 8 slides) repurposed from existing materials, usable as a… [resolved, high]
 - [2026-06-10-certification-not-training](decisions/2026-06-10-certification-not-training.md) — Janus will use the term 'certification' rather than 'training' because it signals credentialling people already in their roles,… [resolved, high]
@@ -685,7 +699,10 @@ _Updated: 2026-06-11_
 - [2026-06-10-sector-driven-commercial-directors](decisions/2026-06-10-sector-driven-commercial-directors.md) — Commercial directors will be hired and organised by sector (e.g. hospitality, finance, shopping malls) rather than as generalists… [resolved, high]
 - [2026-06-10-two-pillar-org-structure](decisions/2026-06-10-two-pillar-org-structure.md) — The local organisation will be structured around exactly two pillars — Commercial and Certification — with all other… [resolved, high]
 - [2026-06-10-wework-default-office](decisions/2026-06-10-wework-default-office.md) — WeWork will be the go-to office facility for local market CEOs while other options are evaluated [resolved, high]
-- [2026-06-11-druul-concept-1-creative-direction](decisions/2026-06-11-druul-concept-1-creative-direction.md) — Proceed with Druul Concept 1 (evolve current brand, softened with white) as lead direction, carrying selected Concept 2 elements [resolved, high]
+- [2026-06-11-adopt-hermes-framework](decisions/2026-06-11-adopt-hermes-framework.md) — Michael will evaluate and implement Hermes as the abstraction layer for agentic AI, leveraging its multi-provider integration and… [resolved, high]
+- [2026-06-11-druul-concept-1-creative-direction](decisions/2026-06-11-druul-concept-1-creative-direction.md) — Proceed with Druul Creative's **Concept 1 (evolve the current brand)** as the lead creative direction, softened with white,… [resolved, high]
+- [2026-06-11-llm-wiki-continual-learning](decisions/2026-06-11-llm-wiki-continual-learning.md) — The team will continue using markdown-based LLM wiki with progressive discovery and continual learning loop for institutional memory… [resolved, high]
+- [2026-06-11-twenty-crm-over-salesforce](decisions/2026-06-11-twenty-crm-over-salesforce.md) — Marketing and operations will standardize on Twenty CRM, a commercial open-source solution, instead of proprietary enterprise platforms [resolved, high]
 
 ## Lessons
 
@@ -715,4 +732,11 @@ _Updated: 2026-06-11_
 - [2026-06-06-evolution-candidates](pulse/2026-06-06-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 - [2026-06-08-evolution-candidates](pulse/2026-06-08-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 - [2026-06-09-evolution-candidates](pulse/2026-06-09-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
-- [2026-06-10-evolution-candidates](pulse/2026-06-10-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlo
+- [2026-06-10-evolution-candidates](pulse/2026-06-10-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
+- [2026-06-11-evolution-candidates](pulse/2026-06-11-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
+
+## Other
+
+- [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
+- [CMO_Hiring_Thread_Knowledge_Transfer](CMO_Hiring_Thread_Knowledge_Transfer.md) — **Thread Date:** March 2026
+- [bonaventure-wong](bonaventure-wong.md) — 

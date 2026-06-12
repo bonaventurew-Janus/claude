@@ -30,4 +30,10 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 
 ## When
 
-2026-05-18 · meeting [[2026-05-18-marketing-ceo]]
+2026-05-18 · meeting [[2026-05-18-marketing-ceo]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- The role was scoped in an updated JD (2026-06-09, [[country-head-of-commercial-jd]]): titled **Country Head of Commercial**, unifying BD, Sales and RevOps under a single in-market mandate, profit-contribution accountable, reporting solid-line to the Country CEO and functional-line to the global CCO.
+- The JD frames the profile as financial-data / fintech leadership (~15 years), reinforcing [[2026-06-10-lead-with-financial-data-layer]].
+- Tracked under [[singapore-hiring]].

@@ -9,8 +9,13 @@ captured_by: bonaventure-wong
 status: active
 confidence: 0.5
 stub: true
+sources: [ai-ipo-comps-analysis-request]
 ---
 
 # Minimax
 
 (Stub - referenced by an enriched entity; pending its own enrichment.)
+
+## Sources
+
+- [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

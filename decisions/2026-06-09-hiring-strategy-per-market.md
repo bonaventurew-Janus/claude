@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,8 +31,10 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-finance]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+

@@ -36,3 +36,7 @@ Hermes abstracts away API and provider-specific integrations, providing guard ra
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`

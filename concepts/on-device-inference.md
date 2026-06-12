@@ -5,13 +5,12 @@ slug: on-device-inference
 created: 2026-06-11
 updated: 2026-06-11
 confidence: low
-sources: []
+sources: [2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # On Device Inference
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-11-meeting-discussion-with-jon]] on 2026-06-11._
-_Mention context:_ Edge-based AI processing on individual and department levels before cloud aggregation
+- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`

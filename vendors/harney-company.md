@@ -12,7 +12,6 @@ audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Harney Company
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-06-09-finance]] on 2026-06-09._
-_Mention context:_ Corporate secretary service for Cayman Islands entity setup; quoted 4,000

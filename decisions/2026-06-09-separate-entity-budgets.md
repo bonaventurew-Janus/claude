@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,8 +31,10 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-finance]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+

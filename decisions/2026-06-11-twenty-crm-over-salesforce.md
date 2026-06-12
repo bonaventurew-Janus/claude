@@ -36,3 +36,7 @@ Twenty is flexible, headless-capable, fully open-source with good code quality, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`

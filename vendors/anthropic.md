@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: []
+sources: [ai-ipo-comps-analysis-request, 2026-06-11-meeting-discussion-with-jon]
 related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic, singapore-first-strategy]
 departments: [office-of-ceo]
 ---
@@ -30,3 +30,8 @@ Singapore's GIC backing ties Janus's primary AI vendor to the same sovereign-wea
 ## Scope note
 
 This page holds **company-level** facts (funding, offices, valuation, GIC linkage). **Product-level** usage and cost tracking live on [[anthropic-api]], [[claude]], [[claude-code]], [[claude-cowork]], [[claude-projects]].
+
+## Sources
+
+- [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`

@@ -6,13 +6,12 @@ created: 2026-06-11
 updated: 2026-06-11
 status: active
 confidence: low
-sources: []
+sources: [2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Twenty
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-06-11-meeting-discussion-with-jon]] on 2026-06-11._
-_Mention context:_ Open-source CRM being standardized for marketing and sales
+- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`
