@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-05-22-bonaventure-andrew]
-related: []
+related: [2026-05-22-ai-model-at-brand-apex, account-based-marketing, campaign-in-a-box]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

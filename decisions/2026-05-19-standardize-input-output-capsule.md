@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-19-iso-discussion]
-related: []
+related: [ai-encapsulated-standards, iso-compliance, iso-standard]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

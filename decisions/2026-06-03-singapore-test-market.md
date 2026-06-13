@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
 sources: [2026-06-03-emma-mccall]
-related: []
+related: [2026-05-22-focus-100pct-singapore, 2026-06-03-first-cohort-vms-engineers, certification-programme, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

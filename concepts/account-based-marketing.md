@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 confidence: low
 sources: []
-related: []
+related: [campaign-in-a-box, marketing-in-a-box]
 audience: department
 captured_by: bonaventure-wong
 departments: []

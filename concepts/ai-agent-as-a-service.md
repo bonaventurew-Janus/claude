@@ -6,7 +6,7 @@ created: 2026-05-20
 updated: 2026-05-20
 confidence: low
 sources: []
-related: []
+related: [agent-as-a-service, agentic-ai, ai-as-a-service]
 audience: department
 captured_by: bonaventure-wong
 departments: []

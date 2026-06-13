@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-05-22-bonaventure-andrew]
-related: []
+related: [2026-05-22-brand-before-platform-rename, brand-pillars-message-house]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
 sources: [2026-06-03-emma-mccall]
-related: []
+related: [2026-06-03-first-cohort-vms-engineers, ai-certification-program, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
 sources: [2026-06-03-emma-mccall]
-related: []
+related: [2026-06-03-certification-branding-shift, 2026-06-03-singapore-test-market, certification-programme, keppel-bim-certification]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

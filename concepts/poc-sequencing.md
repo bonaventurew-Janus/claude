@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 confidence: low
 sources: []
-related: []
+related: [keppel-poc, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
 departments: []

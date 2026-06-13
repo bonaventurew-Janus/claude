@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-22-stanley]
-related: []
+related: [2026-05-22-register-singapore-name-first, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

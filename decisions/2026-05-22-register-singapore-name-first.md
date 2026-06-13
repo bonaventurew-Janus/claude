@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-05-22-jng-yeau-gid]
-related: []
+related: [2026-05-22-focus-100pct-singapore, singapore-entity-setup, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-22-jng-yeau-gid]
-related: []
+related: [2026-05-22-sequence-brand-before-platform-name, brand-identity-refresh, brand-pillars-message-house]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

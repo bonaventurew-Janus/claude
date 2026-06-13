@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-22-bonaventure-andrew]
-related: []
+related: [2026-05-22-esg-its-own-pillar, brand-pillars-message-house, esg-sustainability-reporting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

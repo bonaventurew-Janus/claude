@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 confidence: low
 sources: []
-related: []
+related: [agentic-iot-orchestration, ai-agent-as-a-service]
 audience: department
 captured_by: bonaventure-wong
 departments: []
