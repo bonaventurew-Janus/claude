@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-12_
+_Updated: 2026-06-13_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -278,6 +278,8 @@ _Updated: 2026-06-12_
 - [ai-native-organization](concepts/ai-native-organization.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [ai-native-platform](concepts/ai-native-platform.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [amenitized-office](concepts/amenitized-office.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [analyst-relations](concepts/analyst-relations.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [anthropic-sdk](concepts/anthropic-sdk.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [asset-light-operations](concepts/asset-light-operations.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [avbt-sg-domain-invoice](concepts/avbt-sg-domain-invoice.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [b2b2b](concepts/b2b2b.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -286,9 +288,12 @@ _Updated: 2026-06-12_
 - [bit-deer](concepts/bit-deer.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [bitdeer-ai-data-centre-conversion](concepts/bitdeer-ai-data-centre-conversion.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [brand-gap](concepts/brand-gap.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [brand-identity-refresh](concepts/brand-identity-refresh.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [budget-enforcement](concepts/budget-enforcement.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [campaign-in-a-box](concepts/campaign-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [candidate-evaluation-workflow](concepts/candidate-evaluation-workflow.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [carbon-credit-auditing](concepts/carbon-credit-auditing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [claude-api](concepts/claude-api.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [company-set-up-in-a-box](concepts/company-set-up-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [company-setup-in-a-box](concepts/company-setup-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [concept](concepts/concept.md) — _Auto-stub created because another page linked to this slug._ [low]
@@ -314,6 +319,7 @@ _Updated: 2026-06-12_
 - [digital-twin-of-processes](concepts/digital-twin-of-processes.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [document-control-convention](concepts/document-control-convention.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [druul-creative-brand-project](concepts/druul-creative-brand-project.md) — The brand-evolution project run with [[druul-creative|Druul Creative]] to reposition Janus Digital from a buildings / BMS proposition to… [medium]
+- [dubai-innovation-city](concepts/dubai-innovation-city.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [dubai-onboarding-guidance](concepts/dubai-onboarding-guidance.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [engineer-gig-economy](concepts/engineer-gig-economy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [engineer-light](concepts/engineer-light.md) — Engineer light is Janus Digital's strategic thesis for the next structural shift in building operations. It applies the… [high]
@@ -329,6 +335,7 @@ _Updated: 2026-06-12_
 - [gmail](concepts/gmail.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [google-calendar](concepts/google-calendar.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [google-meet](concepts/google-meet.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [hermes](concepts/hermes.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [hgtft](concepts/hgtft.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [htft-paper](concepts/htft-paper.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [html-output-format](concepts/html-output-format.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -352,11 +359,13 @@ _Updated: 2026-06-12_
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [janus-digital-project-knowledge-handover-2](concepts/janus-digital-project-knowledge-handover-2.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [keppel-relationship](concepts/keppel-relationship.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [leave-bot-handover](concepts/leave-bot-handover.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [llm-wiki](concepts/llm-wiki.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [local-currency-payroll](concepts/local-currency-payroll.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [localization-strategy](concepts/localization-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [m365-licensing](concepts/m365-licensing.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [markdown](concepts/markdown.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [markdown-knowledge-base](concepts/markdown-knowledge-base.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [market-by-market-spv](concepts/market-by-market-spv.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [marketing-in-a-box](concepts/marketing-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -367,6 +376,7 @@ _Updated: 2026-06-12_
 - [minimum-viable-portfolio](concepts/minimum-viable-portfolio.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [miro](concepts/miro.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [monetary-authority-of-singapore](concepts/monetary-authority-of-singapore.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [nanoplan](concepts/nanoplan.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [new-lever](concepts/new-lever.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [noi-net-operating-income](concepts/noi-net-operating-income.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [obsidian-enterprise-knowledge-graph](concepts/obsidian-enterprise-knowledge-graph.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -424,11 +434,14 @@ _Updated: 2026-06-12_
 - [streaming-payments](concepts/streaming-payments.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [streaming-vs-batch-economy](concepts/streaming-vs-batch-economy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [tacit-knowledge-codification](concepts/tacit-knowledge-codification.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [temporal](concepts/temporal.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [thailand-nomad-visa-contingency](concepts/thailand-nomad-visa-contingency.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [three-pillars-capital-operator-workers](concepts/three-pillars-capital-operator-workers.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [train-the-trainer](concepts/train-the-trainer.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [transfer-pricing](concepts/transfer-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [treasury-consolidation](concepts/treasury-consolidation.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [tree-search-decision-model](concepts/tree-search-decision-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [twenty-crm](concepts/twenty-crm.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [two-pillar-org-model](concepts/two-pillar-org-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [uae-onshore-offshore](concepts/uae-onshore-offshore.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [uber-for-engineering](concepts/uber-for-engineering.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -703,6 +716,8 @@ _Updated: 2026-06-12_
 - [2026-06-11-druul-concept-1-creative-direction](decisions/2026-06-11-druul-concept-1-creative-direction.md) — Proceed with Druul Creative's **Concept 1 (evolve the current brand)** as the lead creative direction, softened with white,… [resolved, high]
 - [2026-06-11-llm-wiki-continual-learning](decisions/2026-06-11-llm-wiki-continual-learning.md) — The team will continue using markdown-based LLM wiki with progressive discovery and continual learning loop for institutional memory… [resolved, high]
 - [2026-06-11-twenty-crm-over-salesforce](decisions/2026-06-11-twenty-crm-over-salesforce.md) — Marketing and operations will standardize on Twenty CRM, a commercial open-source solution, instead of proprietary enterprise platforms [resolved, high]
+- [2026-06-12-lead-with-concept-one](decisions/2026-06-12-lead-with-concept-one.md) — The brand direction will lead with Concept one while carrying over selected elements from Concept two, with the… [resolved, high]
+- [2026-06-12-photography-colour-palette](decisions/2026-06-12-photography-colour-palette.md) — If the authentic, activity-based photography style is used, the brand will use the proposed colour palette reflective of… [resolved, medium]
 
 ## Lessons
 
