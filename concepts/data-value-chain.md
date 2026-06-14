@@ -3,10 +3,10 @@ type: concept
 title: Data Value Chain
 slug: data-value-chain
 created: 2026-04-01
-updated: 2026-04-01
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [data-rating-system]
 audience: department
 captured_by: bonaventure-wong
 departments: []

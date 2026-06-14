@@ -3,13 +3,13 @@ type: decision
 title: Janus builds the Keppel 3D/BIM model; client only connects existing sensors
 slug: 2026-06-08-keppel-builds-3d-model-internally
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-08-ai-native-ceo]
-related: []
+related: [digital-twin, data-provenance, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

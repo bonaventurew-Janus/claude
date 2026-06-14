@@ -3,10 +3,10 @@ type: concept
 title: Company Setup In A Box
 slug: company-setup-in-a-box
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [2026-06-04-singapore-setup-in-a-box]
 audience: department
 captured_by: bonaventure-wong
 departments: []

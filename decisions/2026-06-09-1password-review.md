@@ -3,13 +3,13 @@ type: decision
 title: Review 1Password necessity and cheaper alternatives
 slug: 2026-06-09-1password-review
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
 sources: [2026-06-09-it-meeting]
-related: []
+related: [1password]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

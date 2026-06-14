@@ -3,13 +3,13 @@ type: decision
 title: Use WeWork for the Singapore office
 slug: 2026-06-04-wework-singapore-office
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-04-singapore-setup-in-a-box]
-related: []
+related: [wework, company-setup-in-a-box, amenitized-office]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

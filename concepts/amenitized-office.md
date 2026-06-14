@@ -3,10 +3,10 @@ type: concept
 title: Amenitized Office
 slug: amenitized-office
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [wework]
 audience: department
 captured_by: bonaventure-wong
 departments: []

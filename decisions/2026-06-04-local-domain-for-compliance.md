@@ -3,13 +3,13 @@ type: decision
 title: Use local Singapore domain only where compliance requires
 slug: 2026-06-04-local-domain-for-compliance
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2026-06-04-singapore-setup-in-a-box]
-related: []
+related: [company-setup-in-a-box, singapore-entity]
 audience: department
 captured_by: bonaventure-wong
 confidence: low

@@ -3,13 +3,13 @@ type: decision
 title: Do not pursue IP protection/filing for Singapore
 slug: 2026-06-04-drop-singapore-ip-filing
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-04-singapore-setup-in-a-box]
-related: []
+related: [company-setup-in-a-box, singapore-entity]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

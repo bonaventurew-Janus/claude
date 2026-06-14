@@ -3,10 +3,10 @@ type: concept
 title: Usage Based Pricing
 slug: usage-based-pricing
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [cost-recovery-fee-model]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -3,13 +3,13 @@ type: decision
 title: Issue a physical Airwallex card to the Singapore CEO
 slug: 2026-06-04-singapore-ceo-physical-card
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-06-04-singapore-setup-in-a-box]
-related: []
+related: [company-setup-in-a-box]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
