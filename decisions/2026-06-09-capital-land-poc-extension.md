@@ -3,13 +3,13 @@ type: decision
 title: Capital Land POC extension to year-end with cost recovery
 slug: 2026-06-09-capital-land-poc-extension
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb-office
 decided_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [capital-land, poc-sequencing, johnson-controls]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

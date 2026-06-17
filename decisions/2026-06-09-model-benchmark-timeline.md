@@ -3,13 +3,13 @@ type: decision
 title: Model benchmark—July/August physical version launch
 slug: 2026-06-09-model-benchmark-timeline
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr02-dxb-office
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,13 +3,13 @@ type: decision
 title: Introduce Bitdeer EVP of Engineering as next point of contact
 slug: 2026-06-10-introduce-evp-engineering
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bitdeer-rep
 decided_by: bitdeer-rep
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [bitdeer, bitdeer-ai-data-centre-conversion, bitdeer-rep]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

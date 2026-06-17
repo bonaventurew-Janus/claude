@@ -3,13 +3,13 @@ type: decision
 title: Resolve leave-bot dispute with a one-page install/config handover
 slug: 2026-06-08-leave-bot-one-pager-handover
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-08-ai-native-ceo]
-related: []
+related: [leave-bot-handover, simplest-tracker]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

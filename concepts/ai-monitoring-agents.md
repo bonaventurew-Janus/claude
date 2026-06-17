@@ -3,10 +3,10 @@ type: concept
 title: Ai Monitoring Agents
 slug: ai-monitoring-agents
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-17-it-meeting]
-related: []
+related: [andrey-timokhov, slack, simplest-tracker]
 audience: department
 captured_by: bonaventure-wong
 departments: []

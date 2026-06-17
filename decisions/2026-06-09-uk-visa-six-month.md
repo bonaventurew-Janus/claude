@@ -3,13 +3,13 @@ type: decision
 title: UK visa—start six-month (not two-year) in late July
 slug: 2026-06-09-uk-visa-six-month
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [uk-expansion]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

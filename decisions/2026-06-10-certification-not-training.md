@@ -3,13 +3,13 @@ type: decision
 title: "Programme named 'certification', not 'training'"
 slug: 2026-06-10-certification-not-training
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [ai-certification-program, moat-through-certification]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

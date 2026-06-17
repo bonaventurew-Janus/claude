@@ -3,13 +3,13 @@ type: decision
 title: "Marketing hires positioned as senior-level generalists, not portfolio marketers"
 slug: 2026-06-08-senior-generalist-marketing-roles
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-08-marketing-ceo]
-related: []
+related: [account-based-marketing, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
