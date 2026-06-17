@@ -5,7 +5,7 @@ slug: digital-twin
 created: 2026-03-20
 updated: 2026-03-20
 confidence: low
-sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-10-bitdeer-ai-data-centre-conversion, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, 2026-06-08-ai-native-ceo, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-05-11-townhall, 2026-05-05-singapore-market, 2026-04-20-roundhill-proposal, 2026-04-08-clo-discussion]
+sources: [2026-06-15-catchup-grey-b, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-10-bitdeer-ai-data-centre-conversion, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, 2026-06-08-ai-native-ceo, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-05-11-townhall, 2026-05-05-singapore-market, 2026-04-20-roundhill-proposal, 2026-04-08-clo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[2026-06-15-catchup-grey-b]] — `people/bonaventure-wong/meetings/2026-06-15-catchup-grey-b.md`
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/docs/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
 - [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
