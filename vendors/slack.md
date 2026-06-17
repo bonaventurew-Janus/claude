@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-04-06-ai-native-ceo, 2026-03-02-admin-support-meeting, 2026-02-06-pj-meeting, 2026-05-04-townhall, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-09-it-meeting, 2026-05-12-singapore-ceo, 2026-06-08-marketing-ceo, 2026-04-09-jll-ceo, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
+sources: [2026-06-17-druul-creative-work, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-04-06-ai-native-ceo, 2026-03-02-admin-support-meeting, 2026-02-06-pj-meeting, 2026-05-04-townhall, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-09-it-meeting, 2026-05-12-singapore-ceo, 2026-06-08-marketing-ceo, 2026-04-09-jll-ceo, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-16-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-16-ai-native-ceo.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`

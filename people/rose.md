@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-27-marketing-ceo]
+sources: [2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-04-06-ai-native-ceo, 2026-03-02-admin-support-meeting, 2026-02-06-pj-meeting, 2026-05-14-adia, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-04-21-marketing]
+sources: [2026-06-17-druul-creative-work, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-04-06-ai-native-ceo, 2026-03-02-admin-support-meeting, 2026-02-06-pj-meeting, 2026-05-14-adia, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-04-21-marketing]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,6 +21,7 @@ Gemini also figures in an open governance question: when non-AI-Office staff (e.
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-16-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-16-ai-native-ceo.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
