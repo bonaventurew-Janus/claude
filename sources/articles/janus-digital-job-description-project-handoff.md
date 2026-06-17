@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: Janus Digital — Job Description Project Handoff
+source_url: 
+authors: []
+captured_at: "2026-06-17T09:02:51Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: Janus_Digital_JD_Project_Handoff.md
+swept_at: "2026-06-17T09:02:51Z"
+---
+
 # Janus Digital — Job Description Project Handoff
 
 > **Purpose of this document:** A complete knowledge transfer so a fresh Claude session (or new account) can pick up the Janus Digital JD library project with zero loss of context. Hand this to the new account as the first message, attach the project files, and the work continues seamlessly.
