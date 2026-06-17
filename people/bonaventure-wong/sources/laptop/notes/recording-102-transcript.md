@@ -7,7 +7,7 @@ created: 2026-06-15
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.80
 original_path: 'C:\Users\bonav\Downloads\recording #102-transcript.txt'
 original_size: 792
 original_ext: .txt
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-16T14:54:46Z'
 language: en
+sensitivity_reason: "Short transcript excerpt discussing Janus decentralized AI model strategy and geopolitical context; no individual PII or confidential financial data."
 ---
+> **Related:** [[localization-strategy]], [[federation-of-models]]
 
 # recording #102-transcript
 

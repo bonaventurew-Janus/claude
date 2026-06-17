@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [country-head-of-commercial-jd]
+sources: [sg-health-accident-insurance-final-recommendation-aia]
 related: [2026-05-18-hire-head-of-commercial-singapore, 2026-06-10-sector-driven-commercial-directors, 2026-06-10-two-pillar-org-structure, 2026-06-10-lead-with-financial-data-layer, singapore-market-entry, delta-profit-model]
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,7 @@ As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Not
 ## Related projects
 
 - [[singapore-market-entry]]
+
+## Sources
+
+- [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
