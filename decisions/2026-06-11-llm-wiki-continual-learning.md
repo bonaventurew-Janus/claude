@@ -3,13 +3,13 @@ type: decision
 title: "Institutional memory via LLM wiki with continual learning, not RAG"
 slug: 2026-06-11-llm-wiki-continual-learning
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [institutional-memory-wiki, continual-learning-llm, continual-learning-network-effect, janus-brain-bootstrap]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

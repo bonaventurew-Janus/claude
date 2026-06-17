@@ -3,8 +3,9 @@ type: project
 slug: janus-brain-bootstrap
 title: "janus-brain-bootstrap"
 created: 2026-06-05
-updated: 2026-06-05
+updated: 2026-06-14
 status: active
+related: [prime-radiant, institutional-memory-wiki, obsidian]
 audience: [department]
 auto_stub: true
 sources: []

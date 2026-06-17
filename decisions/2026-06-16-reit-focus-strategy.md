@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus commercialization roadmap on REIT/real estate market vertical
 
 ## Decision

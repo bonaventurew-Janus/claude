@@ -3,13 +3,13 @@ type: decision
 title: M365 approval delegated to Finance (Ann Greed)
 slug: 2026-06-09-m365-approval-to-ann
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [microsoft-365, ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,18 +3,17 @@ type: decision
 title: Hire ISO lead for process documentation and standardization pilot
 slug: 2026-06-16-iso-process-documentation-pilot
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [iso-compliance, iso-programme, iso-process-mapping]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hire ISO lead for process documentation and standardization pilot
 
 ## Decision

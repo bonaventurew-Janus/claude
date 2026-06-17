@@ -3,13 +3,13 @@ type: decision
 title: Debug Fireflies or evaluate alternatives
 slug: 2026-06-09-fireflies-debug
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [fireflies]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

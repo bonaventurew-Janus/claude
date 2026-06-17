@@ -3,13 +3,13 @@ type: decision
 title: Establish contingency plan for laptop sourcing
 slug: 2026-06-09-laptop-contingency
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [asus, dell, andrey-timokhov]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

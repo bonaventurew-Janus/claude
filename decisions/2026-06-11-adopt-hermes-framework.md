@@ -3,13 +3,13 @@ type: decision
 title: Evaluate Hermes as agentic framework
 slug: 2026-06-11-adopt-hermes-framework
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [agentic-ai, agent-as-a-service, institutional-memory-wiki]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

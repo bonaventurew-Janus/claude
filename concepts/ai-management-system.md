@@ -3,10 +3,10 @@ type: concept
 title: Ai Management System
 slug: ai-management-system
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-19-iso-discussion]
-related: []
+related: [ai-native-methodology, ai-encapsulated-standards, iso-compliance]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -3,18 +3,17 @@ type: decision
 title: Migrate Prime Radiant from laptop-based to cloud VPS infrastructure
 slug: 2026-06-16-prime-radiant-cloud-migration
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: bonaventure-wong
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [prime-radiant, janus-brain-bootstrap, hostinger, aws]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Migrate Prime Radiant from laptop-based to cloud VPS infrastructure
 
 ## Decision

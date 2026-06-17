@@ -3,13 +3,13 @@ type: decision
 title: Obsidian vault moved from individual to enterprise/corporate shared model
 slug: 2026-06-10-obsidian-enterprise-not-individual
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [obsidian, janus-brain-bootstrap, prime-radiant, agent-as-a-service]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
