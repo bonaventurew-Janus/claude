@@ -1,0 +1,15 @@
+---
+type: concept
+title: Singapore Reit Expansion
+slug: singapore-reit-expansion
+created: 2026-06-18
+updated: 2026-06-18
+audience: department
+captured_by: bonaventure-wong
+confidence: low
+auto_stub: true
+---
+
+# Singapore Reit Expansion
+
+_Auto-stub created because another page linked to this slug._
