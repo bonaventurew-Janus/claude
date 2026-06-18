@@ -42,3 +42,6 @@ people/*/.last-run-diagnostic-report.md
 *.swp
 *.swo
 *~
+
+# v0.3.6 migration: allow last-status.json health snapshot for fleet visibility
+!.state/last-status.json
