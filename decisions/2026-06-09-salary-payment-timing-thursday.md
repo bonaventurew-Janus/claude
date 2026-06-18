@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [local-currency-payroll, 2026-06-09-separate-entity-budgets, ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

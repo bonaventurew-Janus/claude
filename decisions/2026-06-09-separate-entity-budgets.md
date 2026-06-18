@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [per-market-budgeting, fund-bucketing, treasury-consolidation, 2026-06-09-budget-review-process, 2026-06-09-hiring-strategy-per-market, 2026-06-03-opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

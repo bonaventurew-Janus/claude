@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [per-market-budgeting, singapore-first-strategy, 2026-06-09-separate-entity-budgets, 2026-04-27-focus-singapore-primary-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

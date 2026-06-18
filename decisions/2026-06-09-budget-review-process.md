@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [budget-enforcement, per-market-budgeting, 2026-06-09-separate-entity-budgets, 2026-06-09-budget-first-sheet]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -34,3 +34,10 @@ Current spending is fragmented across departments with no budget coordination. T
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Concept: [[budget-enforcement]] — the enforcement mechanism this decision operationalises
+- Concept: [[per-market-budgeting]] — budget is tracked per market entity
+- Decision: [[2026-06-09-separate-entity-budgets]] — companion decision on separate ledgers
+- Decision: [[2026-06-09-budget-first-sheet]] — per-seat cost model driving the budget calculation
