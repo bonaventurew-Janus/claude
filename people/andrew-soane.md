@@ -7,7 +7,7 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-17-druul-creative-work, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, 2026-03-02-admin-support-meeting, 2026-05-04-townhall, 2026-06-10-two-pillar-organisational-strategy, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-10-druul-creative-presentation, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-12-singapore-ceo, 2026-06-08-marketing-ceo, 2026-06-08-ai-native-ceo, 2026-04-09-jll-ceo, 2026-05-22-bonaventure-andrew, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-19-it-meeting, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-19-finance, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-06-singapore, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-jng-yeau-gid, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting-2, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, 2026-03-02-admin-support-meeting, 2026-05-04-townhall, 2026-06-10-two-pillar-organisational-strategy, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-10-druul-creative-presentation, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-12-singapore-ceo, 2026-06-08-marketing-ceo, 2026-06-08-ai-native-ceo, 2026-04-09-jll-ceo, 2026-05-22-bonaventure-andrew, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-19-it-meeting, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-19-finance, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-06-singapore, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-jng-yeau-gid, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-16-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-16-ai-native-ceo.md`

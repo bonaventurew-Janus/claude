@@ -34,3 +34,9 @@ Funds take 1-3 days to clear through partner banks; paying Thursday mitigates we
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Concept: [[local-currency-payroll]] — payroll process this timing decision supports
+- Decision: [[2026-06-09-separate-entity-budgets]] — per-entity ledgers that salary timing feeds into
+- Person: [[ann-greed]] — Financial Controller responsible for executing salary runs

@@ -36,3 +36,7 @@ Adding the trademark symbol will further differentiate and protect the brand aga
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: []
+related: [2026-06-10-analyst-relations-strategy, 2026-06-10-messaging-framework-delivery, 2026-06-09-hiring-strategy-per-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -36,3 +36,7 @@ Pure marketing expertise insufficient; roles must articulate C-suite strategy, u
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -34,3 +34,11 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Concept: [[per-market-budgeting]] — the concept this decision implements
+- Concept: [[fund-bucketing]] — approach to separating fund allocations per entity
+- Concept: [[treasury-consolidation]] — how entity payments are consolidated centrally
+- Decision: [[2026-06-09-budget-review-process]] — enforcement mechanism for these separate budgets
+- Decision: [[2026-06-03-opco-revenue-rolls-up-to-cayman]] — structural context: OpCos retained in UAE, revenue rolls to Cayman

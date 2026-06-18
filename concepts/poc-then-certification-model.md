@@ -5,13 +5,12 @@ slug: poc-then-certification-model
 created: 2026-06-16
 updated: 2026-06-16
 confidence: low
-sources: []
+sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Poc Then Certification Model
 
 Concept stub. Replace this notice with a real definition once the idea crystallises.
@@ -30,9 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] on 2026-06-16._
-_Mention context:_ new execution sequence prioritizing practical POC experience before certification scaling
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md`

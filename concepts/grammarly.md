@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-17-druul-creative-work]
 ---
-
 # Grammarly
 
 _Auto-stub created because another page linked to this slug._

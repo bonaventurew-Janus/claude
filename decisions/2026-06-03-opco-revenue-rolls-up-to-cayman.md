@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-nelsons-legal]
-related: []
+related: [2026-06-03-set-up-cayman-holdco-now, 2026-06-09-separate-entity-budgets, 2026-05-22-connect-foundation-to-opco]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

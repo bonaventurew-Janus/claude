@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [2026-06-10-lead-with-financial-data-layer, 2026-06-10-messaging-framework-delivery]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

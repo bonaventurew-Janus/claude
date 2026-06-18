@@ -25,4 +25,9 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Related concepts
 
-- (Wikilinks to adjacent `concepts/<slug>` pages.)
+- [[budget-enforcement]] — the control layer applied within each market budget
+- [[fund-bucketing]] — how capital is divided across markets before budgeting
+- [[treasury-consolidation]] — how per-market figures roll up centrally
+- [[local-currency-payroll]] — payroll is denominated in local currency per market
+- Decision: [[2026-06-09-separate-entity-budgets]] — implements this concept
+- Decision: [[2026-06-09-hiring-strategy-per-market]] — hiring scales with per-market budget

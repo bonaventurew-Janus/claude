@@ -13,3 +13,9 @@ auto_stub: true
 # Budget Enforcement
 
 _Auto-stub created because another page linked to this slug._
+
+## Related
+
+- Decision: [[2026-06-09-budget-review-process]] — implements budget enforcement with Michael's support and weekly expense review
+- Concept: [[per-market-budgeting]] — enforcement is applied per-market
+- Concept: [[fund-bucketing]] — companion concept: funds are bucketed before enforcement applies

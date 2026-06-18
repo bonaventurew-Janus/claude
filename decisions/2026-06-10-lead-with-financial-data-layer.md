@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [2026-06-10-andrew-builds-8-slide-investor-deck, 2026-06-10-messaging-framework-delivery, 2026-06-10-analyst-relations-strategy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

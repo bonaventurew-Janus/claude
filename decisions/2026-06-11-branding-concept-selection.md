@@ -36,3 +36,7 @@ Concept One better communicates Janus's core value proposition: simplifying comp
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-branding-concept-discussion]] — `people/bonaventure-wong/meetings/2026-06-11-branding-concept-discussion.md`

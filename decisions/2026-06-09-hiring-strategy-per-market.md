@@ -34,3 +34,10 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Concept: [[singapore-first-strategy]] — strategic rationale for Singapore as primary market
+- Concept: [[per-market-budgeting]] — each market carries its own hiring budget
+- Decision: [[2026-04-27-focus-singapore-primary-market]] — earlier decision establishing Singapore priority
+- Decision: [[2026-06-09-separate-entity-budgets]] — per-entity financial structure that this hiring approach serves

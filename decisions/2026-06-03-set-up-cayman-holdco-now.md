@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-nelsons-legal]
-related: []
+related: [2026-06-03-opco-revenue-rolls-up-to-cayman, 2026-05-22-use-safe-note-for-round, 2026-05-22-connect-foundation-to-opco, 2026-06-10-consultancy-entity-structure]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

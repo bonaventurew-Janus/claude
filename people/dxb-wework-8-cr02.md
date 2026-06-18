@@ -7,7 +7,7 @@ updated: 2026-04-01
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-05-singapore-meeting, 2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong

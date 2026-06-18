@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: []
+related: [2026-06-10-marketing-roles-expansion, 2026-06-10-messaging-framework-delivery]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -36,3 +36,7 @@ Analyst credibility critical for operator confidence and market positioning; For
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

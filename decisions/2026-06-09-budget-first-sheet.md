@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [2026-06-09-budget-review-process, 2026-06-09-separate-entity-budgets, per-market-budgeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

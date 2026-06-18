@@ -36,3 +36,7 @@ Attempting to hide structural complexity will backfire with listed company compl
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md`

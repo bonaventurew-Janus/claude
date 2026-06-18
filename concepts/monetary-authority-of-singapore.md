@@ -25,4 +25,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Related concepts
 
-- (Wikilinks to adjacent `concepts/<slug>` pages.)
+- [[local-currency-payroll]] — MAS rules govern Singapore payroll
+- [[singapore-first-strategy]] — MAS oversight is part of the Singapore regulatory landscape
+- [[per-market-budgeting]] — MAS compliance costs factor into Singapore market budget

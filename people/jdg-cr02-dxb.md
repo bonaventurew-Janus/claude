@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong

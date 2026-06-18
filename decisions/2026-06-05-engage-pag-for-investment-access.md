@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
 sources: [2026-06-05-stanley]
-related: []
+related: [2026-06-10-lead-with-financial-data-layer, 2026-05-12-adia-package-janus-summary-layer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

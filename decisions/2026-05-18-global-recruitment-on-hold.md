@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-05-18-marketing-ceo]
-related: []
+related: [2026-06-09-hiring-strategy-per-market, 2026-05-12-defer-investment-banking-associate]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

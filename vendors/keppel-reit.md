@@ -6,13 +6,12 @@ created: 2026-06-12
 updated: 2026-06-12
 status: active
 confidence: low
-sources: []
+sources: [2026-06-12-druul-proposals-reit-bd]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Keppel Reit
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-06-12-druul-proposals-reit-bd]] on 2026-06-12._
-_Mention context:_ Mentioned as related REIT partner opportunity in Singapore
+- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`

@@ -9,7 +9,6 @@ audience: [department]
 auto_stub: true
 sources: [janus-digital-chief-legal-officer-jd, janus-clo-job-description, 2026-06-17-druul-creative-work, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-27-it-meeting]
 ---
-
 # Claude
 
 _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions, related entities._

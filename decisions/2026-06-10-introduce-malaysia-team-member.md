@@ -9,7 +9,7 @@ status: resolved
 owner: bitdeer-rep
 decided_by: bitdeer-rep
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [2026-06-10-dubai-innovation-city-exploration, 2026-06-10-lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

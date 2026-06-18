@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: []
+related: [2026-05-18-global-recruitment-on-hold, 2026-06-09-hiring-strategy-per-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

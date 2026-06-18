@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: [2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-bonaventure-andrew, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-05-19-finance, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-clo-discussion, 2026-05-22-jng-yeau-gid, 2026-05-22-stanley]
+sources: [2026-06-12-druul-proposals-reit-bd, 2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-bonaventure-andrew, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-05-19-finance, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-clo-discussion, 2026-05-22-jng-yeau-gid, 2026-05-22-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
 - [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `people/bonaventure-wong/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

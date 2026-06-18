@@ -25,4 +25,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Related concepts
 
-- (Wikilinks to adjacent `concepts/<slug>` pages.)
+- [[agentic-ai]] — conference tracks agentic AI engineering practices
+- [[ai-native-methodology]] — AI-native approaches covered at the conference

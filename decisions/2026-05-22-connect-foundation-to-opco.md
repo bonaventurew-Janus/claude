@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-22-stanley]
-related: []
+related: [2026-05-22-use-safe-note-for-round, 2026-06-03-set-up-cayman-holdco-now, 2026-06-03-opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

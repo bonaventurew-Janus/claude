@@ -25,4 +25,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Related concepts
 
-- (Wikilinks to adjacent `concepts/<slug>` pages.)
+- [[per-market-budgeting]] — funds are bucketed per market before the budget is set
+- [[budget-enforcement]] — enforcement follows once funds are bucketed
+- [[treasury-consolidation]] — consolidated treasury view sits above the buckets
+- Decision: [[2026-06-09-separate-entity-budgets]] — each market entity receives its own bucket
