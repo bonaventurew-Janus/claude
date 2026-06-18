@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Simplify to one light and one dark master design
 
 ## Decision

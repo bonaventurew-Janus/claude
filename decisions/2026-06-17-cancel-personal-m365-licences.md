@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Move M365 onto company tenant, cancel personal-card licences
 
 ## Decision

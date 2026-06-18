@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # No petty-cash card; weekly Friday purchase requests
 
 ## Decision

@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-05-05-singapore-market]
+sources: [meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,9 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`
+- [[meeting-agenda-janus-and-keppel]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel.md`
+- [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
+- [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`

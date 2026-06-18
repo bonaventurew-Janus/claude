@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Adopt the Janus Digital logo lockup
 
 ## Decision

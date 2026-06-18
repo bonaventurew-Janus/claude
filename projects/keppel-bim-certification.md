@@ -7,7 +7,7 @@ updated: 2026-06-08
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-08-ai-native-ceo]
+sources: [meeting-agenda-janus-and-keppel-1, 2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`
 - [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`

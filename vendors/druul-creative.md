@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-11
 status: active
 confidence: medium
-sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
+sources: [discuss-agree-latest-druul-creative-work-9675f679-2ce5, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
 related: [druul-creative-brand-project, brand-gap, real-asset-intelligence, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Active. As of 2026-06-11, agency work was on pause pending Janus's decision on c
 
 ## Sources
 
+- [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-12-druul-proposals]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`

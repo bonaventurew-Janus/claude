@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Approve third LogMeIn Resolve licence for Singapore
 
 ## Decision

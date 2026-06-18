@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Drop in-house leave app, use a Slack marketplace tracker
 
 ## Decision
