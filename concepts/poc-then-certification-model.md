@@ -5,7 +5,7 @@ slug: poc-then-certification-model
 created: 2026-06-16
 updated: 2026-06-16
 confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md`

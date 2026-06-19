@@ -6,7 +6,7 @@ created: 2026-06-16
 updated: 2026-06-16
 status: active
 confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting-2]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md`
