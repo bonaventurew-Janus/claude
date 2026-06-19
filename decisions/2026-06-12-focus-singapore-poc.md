@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Focus all building optimization POC efforts on Singapore market
 
 ## Decision

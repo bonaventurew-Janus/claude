@@ -5,7 +5,7 @@ slug: message-house
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid]
+sources: [druul-creative-topics, janus-brand-message-house-final-05-06-26, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-internal-messaging-guide-draft-v1-2, druul-creative-presentation-ce8ea09f-9bbf, 2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,11 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+- [[janus-brand-message-house-final-05-06-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-brand-message-house-final-05-06-26.md`
+- [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
+- [[janus-digital-internal-messaging-guide-draft-v1-2-redline]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2-redline.md`
+- [[janus-digital-internal-messaging-guide-draft-v1-2]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
+- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
 - [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`
 - [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`

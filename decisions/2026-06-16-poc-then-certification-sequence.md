@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Shift from certification-first to balanced POC-then-certification approach
 
 ## Decision

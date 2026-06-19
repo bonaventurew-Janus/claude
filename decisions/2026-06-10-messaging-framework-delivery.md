@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Finalize messaging framework with 2 direction options
 
 ## Decision

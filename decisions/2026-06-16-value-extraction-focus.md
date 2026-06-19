@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Shift value proposition from savings optimization to value extraction
 
 ## Decision

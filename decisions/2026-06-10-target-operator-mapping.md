@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Map 3+ target operators across multiple sectors
 
 ## Decision

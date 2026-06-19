@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Explore Dubai Innovation City IC 2.0 partnership
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hire two senior marketing roles with C-suite capability
 
 ## Decision

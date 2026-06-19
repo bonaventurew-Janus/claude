@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-11
 status: active
 confidence: medium
-sources: [discuss-agree-latest-druul-creative-work-9675f679-2ce5, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
+sources: [druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-internal-messaging-guide-draft-v1-2, druul-creative-presentation-ce8ea09f-9bbf, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
 related: [druul-creative-brand-project, brand-gap, real-asset-intelligence, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,11 @@ Active. As of 2026-06-11, agency work was on pause pending Janus's decision on c
 
 ## Sources
 
+- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+- [[janus-digital-internal-messaging-guide-draft-v1-2-redline]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2-redline.md`
+- [[janus-digital-internal-messaging-guide-draft-v1-2]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
+- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
+- [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-12-druul-proposals]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals.md`

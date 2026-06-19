@@ -7,7 +7,7 @@ updated: 2026-03-12
 departments: []
 status: stub
 confidence: low
-sources: [janus-digital-chief-marketing-officer-jd]
+sources: [druul-creative-presentation-ce8ea09f-9bbf, druul-2, janus-digital-chief-marketing-officer-jd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
+- [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
 - [[janus-digital-chief-marketing-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-marketing-officer-jd.md`

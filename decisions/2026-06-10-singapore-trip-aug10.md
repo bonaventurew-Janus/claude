@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Schedule Singapore trip for August 10
 
 ## Decision

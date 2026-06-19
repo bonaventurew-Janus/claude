@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting-2, 2026-06-12-druul-proposals-reit-bd]
 ---
-
 # Star Hill Global
 
 _Auto-stub created because another page linked to this slug._

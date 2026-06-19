@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Select Concept One for Janus Real Asset Intelligence branding
 
 ## Decision

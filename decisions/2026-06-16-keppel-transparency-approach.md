@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Adopt transparent disclosure strategy with Keppel on company structure
 
 ## Decision

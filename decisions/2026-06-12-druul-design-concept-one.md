@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Select Concept 1 (inverted black-to-white) for Druul branding, with modifications
 
 ## Decision

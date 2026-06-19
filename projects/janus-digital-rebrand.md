@@ -7,7 +7,7 @@ updated: 2026-06-17
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-17-druul-creative-work]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, 2026-06-17-druul-creative-work]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
 - [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Establish proactive analyst relations with Forrester and Gartner
 
 ## Decision
