@@ -3,13 +3,13 @@ type: decision
 title: Require at least three comparable RFQs before vendor approval
 slug: 2026-05-19-rfq-three-vendors-requirement
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: []
-related: [2026-05-19-iso-discussion, iso-compliance, rfq-three-quote-policy]
+sources: [2026-05-08-iso-implentation]
+related: [2026-05-19-iso-discussion, iso-compliance, rfq-three-quote-policy, 2026-04-27-design-agency-rfq-three-quotes, 2026-04-27-rfq-minimum-three-quotes]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

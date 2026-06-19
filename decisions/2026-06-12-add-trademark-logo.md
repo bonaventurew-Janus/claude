@@ -3,13 +3,13 @@ type: decision
 title: Add trademark symbol to Janus logo
 slug: 2026-06-12-add-trademark-logo
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-12-druul-proposals-reit-bd]
-related: []
+related: [2026-06-11-branding-concept-selection, corporate-identity]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

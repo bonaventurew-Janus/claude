@@ -3,13 +3,13 @@ type: decision
 title: Phase 1 financial-data layer provided as value-add; Phase 2 charged based on usage
 slug: 2026-06-10-phase1-free-phase2-charged
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: andrew-soane
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [poc-sequencing]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

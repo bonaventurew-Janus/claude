@@ -3,13 +3,13 @@ type: decision
 title: Require a proof-of-concept before full portfolio deployment
 slug: 2026-06-10-poc-before-full-portfolio-rollout
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: andrew-soane
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [poc-sequencing, poc-then-certification-model, reit-poc-lighthouse]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,10 +3,10 @@ type: concept
 title: Value Extraction Strategy
 slug: value-extraction-strategy
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [batch-to-streaming-economy, poc-then-certification-model]
 audience: department
 captured_by: bonaventure-wong
 departments: []

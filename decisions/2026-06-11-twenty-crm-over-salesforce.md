@@ -3,13 +3,13 @@ type: decision
 title: Select Twenty (open-source CRM) over Salesforce/HubSpot
 slug: 2026-06-11-twenty-crm-over-salesforce
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [crm, twenty, twenty-crm]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

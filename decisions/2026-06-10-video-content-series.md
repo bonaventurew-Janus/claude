@@ -3,13 +3,13 @@ type: decision
 title: Produce CEO video interview series
 slug: 2026-06-10-video-content-series
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: []
+related: [analyst-relations, brand-identity-refresh]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,13 +3,13 @@ type: decision
 title: Select Concept One for Janus Real Asset Intelligence branding
 slug: 2026-06-11-branding-concept-selection
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-11-branding-concept-discussion]
-related: []
+sources: [2026-06-11-branding-concept-discussion, 2026-06-10-druul-creative-presentation]
+related: [brand-identity-refresh, druul-creative]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

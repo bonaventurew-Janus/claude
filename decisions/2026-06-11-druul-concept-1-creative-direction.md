@@ -3,13 +3,13 @@ type: decision
 title: "Lead brand creative with Druul Concept 1, carrying selected Concept 2 elements"
 slug: 2026-06-11-druul-concept-1-creative-direction
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [2026-06-10-real-asset-intelligence-tagline, druul-creative, druul-creative-brand-project, brand-gap, real-asset-intelligence]
+sources: [2026-06-11-branding-concept-discussion]
+related: [2026-06-10-real-asset-intelligence-tagline, druul-creative, druul-creative-brand-project, brand-gap, real-asset-intelligence, corporate-identity]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

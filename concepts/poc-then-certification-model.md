@@ -3,10 +3,10 @@ type: concept
 title: Poc Then Certification Model
 slug: poc-then-certification-model
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [iso-certification, poc-sequencing]
 audience: department
 captured_by: bonaventure-wong
 departments: []

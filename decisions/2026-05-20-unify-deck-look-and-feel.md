@@ -3,13 +3,13 @@ type: decision
 title: Run all content through one Claude deck skill for consistent styling
 slug: 2026-05-20-unify-deck-look-and-feel
 created: 2026-05-20
-updated: 2026-05-20
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: []
-related: [2026-05-20-board-to-investment-committee, 2026-05-20-drop-energy-price-risk-slide, 2026-05-20-janus-first-persegy-last]
+related: [2026-05-20-board-to-investment-committee, 2026-05-20-drop-energy-price-risk-slide, 2026-05-20-janus-first-persegy-last, claude-api]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,13 +3,13 @@ type: decision
 title: Map 3+ target operators across multiple sectors
 slug: 2026-06-10-target-operator-mapping
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: []
+related: [batch-to-streaming-economy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

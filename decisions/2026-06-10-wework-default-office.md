@@ -3,13 +3,13 @@ type: decision
 title: WeWork confirmed as default local office solution
 slug: 2026-06-10-wework-default-office
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-two-pillar-organisational-strategy]
-related: []
+sources: [2026-06-10-two-pillar-organisational-strategy, 2026-04-10-wework-janus-google-meet]
+related: [wework]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

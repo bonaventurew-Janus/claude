@@ -3,12 +3,12 @@ type: decision
 title: Schedule Singapore trip for August 10
 slug: 2026-06-10-singapore-trip-aug10
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-05-06-singapore]
 related: []
 audience: department
 captured_by: bonaventure-wong
