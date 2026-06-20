@@ -812,12 +812,8 @@ _Updated: 2026-06-20_
 
 ## Briefs
 
-- [janus-singapore-investment-guan-questions](briefs/janus-singapore-investment-guan-questions.md) — Guan — an engineer-investor with China reach and Singapore doors — was pitched the $5M-for-10% Singapore-market stake on… [active, high]
 
 ## Other
 
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
-- [CMO_Hiring_Thread_Knowledge_Transfer](CMO_Hiring_Thread_Knowledge_Transfer.md) — **Thread Date:** March 2026
-- [HANDOFF_Guan_Pitch_Review](HANDOFF_Guan_Pitch_Review.md) — *Prepared to move this work to another account. This file is self-contained: upload it to the new thread…
-- [Untitled](Untitled.md) — 
 - [bonaventure-wong](bonaventure-wong.md) — 

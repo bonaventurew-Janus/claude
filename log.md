@@ -118,16 +118,6 @@
 - escalations:       0 (see questions/ingest-*.md)
 - validation errors: 0
 
-## [2026-06-20 00:45] brief | janus-singapore-investment-guan-questions | created
-- created: briefs/janus-singapore-investment-guan-questions.md
-- sources: inbox/Guan_Questions_Structured.md, HANDOFF_Guan_Pitch_Review.md
-- notes: aha-shape brief on Guan's decline of the SG $5M/10% stake; flags ringfence/value-flow + 30% SG-shareholding as model-level blockers before July. inbox/Guan_Questions_Structured.md still pending full ingest (not yet filed to sources/).
-
-## [2026-06-20 01:10] update | janus-singapore-investment-guan-questions | full-transcript verify
-- updated: briefs/janus-singapore-investment-guan-questions.md (added 3 under-weighted gaps; market-base overstatement, equipment savings ceiling, local-models vs cross-border-data contradiction)
-- verified against full 19 Jun pitch transcript (uploaded)
-- notes: gaps feed the July follow-up + email draft; transcript still pending formal ingest to sources/articles/.
-
 ## [2026-06-20 13:09] batch-ingest | janus-brain | 0 items
 - chunks processed:  1
 - pages created:     0
