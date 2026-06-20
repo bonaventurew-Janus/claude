@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: HANDOFF — AI Energy Venture Pitch Review (Guan / Bonaventure)
+source_url: 
+authors: []
+captured_at: "2026-06-20T13:01:14Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: HANDOFF_Guan_Pitch_Review.md
+swept_at: "2026-06-20T13:01:14Z"
+---
+
 # HANDOFF — AI Energy Venture Pitch Review (Guan / Bonaventure)
 
 *Prepared to move this work to another account. This file is self-contained: upload it to the new thread to continue.*
@@ -58,4 +74,3 @@ Legend: ✅ answered · 🟡 partially answered · ❌ open / not resolved to Gu
 - He can pass the deck to the **CSO team** (most powerful agency team on sustainability/resilience roadmapping) and open doors to MNCs, agencies, hotels, property/M\&E owners.  
 - He'll help **as a friend** regardless; investment stays open if the gaps are plugged.  
 - Next sync: **July**, when he's next back; informal coffee with CTO/CTL.
-

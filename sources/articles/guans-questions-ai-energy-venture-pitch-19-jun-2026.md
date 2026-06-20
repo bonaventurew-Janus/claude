@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: "Guan's Questions — AI Energy Venture Pitch (19 Jun 2026\\)"
+source_url: 
+authors: []
+captured_at: "2026-06-20T13:01:14Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: Guan_Questions_Structured.md
+swept_at: "2026-06-20T13:01:14Z"
+---
+
 # Guan's Questions — AI Energy Venture Pitch (19 Jun 2026\)
 
 Guan (Speaker 1\) acted as the investor evaluating the deal. He is an engineer by background and pushed on the technology as hard as the financials. His questions and concerns fall into five themes. Timestamps reference the transcript.
@@ -51,4 +67,3 @@ Guan (Speaker 1\) acted as the investor evaluating the deal. He is an engineer b
 1. **The financial model gaps** — with markets ringfenced and data-sovereignty tightening, how does value from business he introduces actually flow back to his Singapore investment?  
 2. **Defensibility** — if the tech is easy to copy and incumbents (CapitaLand, Persagi) already do similar, what stops competition, especially in non-relationship-based Singapore?  
 3. **The numbers** — how is $234M ARR / the property counts realistically achieved, and how is the roll-up to listing structured in detail?
-
