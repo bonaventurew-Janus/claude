@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-two-pillar-organisational-strategy, 2026-04-10-wework-janus-google-meet]
+sources: [2026-06-10-two-pillar-organisational-strategy]
 related: [wework]
 audience: department
 captured_by: bonaventure-wong

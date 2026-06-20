@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-05-06-singapore]
+sources: [2026-06-10-strategic-planning-marketing-recruitment]
 related: []
 audience: department
 captured_by: bonaventure-wong

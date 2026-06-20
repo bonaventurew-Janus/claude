@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-11-branding-concept-discussion, 2026-06-10-druul-creative-presentation]
+sources: [2026-06-11-branding-concept-discussion]
 related: [brand-identity-refresh, druul-creative]
 audience: department
 captured_by: bonaventure-wong

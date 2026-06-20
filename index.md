@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-19_
+_Updated: 2026-06-20_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -300,6 +300,7 @@ _Updated: 2026-06-19_
 - [brand-gap](concepts/brand-gap.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [brand-identity-refresh](concepts/brand-identity-refresh.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [budget-enforcement](concepts/budget-enforcement.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [building-generative-operation-simulator](concepts/building-generative-operation-simulator.md) — A generative large model system purpose-built for building operations, based on the Heterogeneous Graph Temporal Fusion Transformer (HGTFT)… [high]
 - [campaign-in-a-box](concepts/campaign-in-a-box.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [candidate-evaluation-workflow](concepts/candidate-evaluation-workflow.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [carbon-credit-auditing](concepts/carbon-credit-auditing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -397,6 +398,7 @@ _Updated: 2026-06-19_
 - [moat-through-certification](concepts/moat-through-certification.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [monetary-authority-of-singapore](concepts/monetary-authority-of-singapore.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [morgan-stanley](concepts/morgan-stanley.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [multiphysics-time-series-forecasting](concepts/multiphysics-time-series-forecasting.md) — The problem of forecasting time-series variables in systems governed by multiple interacting physical domains (e.g., thermal, hydraulic, electrical,… [high]
 - [nanoplan](concepts/nanoplan.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [new-lever](concepts/new-lever.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [noi-net-operating-income](concepts/noi-net-operating-income.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -808,9 +810,14 @@ _Updated: 2026-06-19_
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
+## Briefs
+
+- [janus-singapore-investment-guan-questions](briefs/janus-singapore-investment-guan-questions.md) — Guan — an engineer-investor with China reach and Singapore doors — was pitched the $5M-for-10% Singapore-market stake on… [active, high]
+
 ## Other
 
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [CMO_Hiring_Thread_Knowledge_Transfer](CMO_Hiring_Thread_Knowledge_Transfer.md) — **Thread Date:** March 2026
+- [HANDOFF_Guan_Pitch_Review](HANDOFF_Guan_Pitch_Review.md) — *Prepared to move this work to another account. This file is self-contained: upload it to the new thread…
 - [Untitled](Untitled.md) — 
 - [bonaventure-wong](bonaventure-wong.md) — 

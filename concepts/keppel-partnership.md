@@ -13,6 +13,3 @@ sources: []
 # Keppel Partnership
 
 _Auto-stub created because another page linked to this slug._
-
-## Sources
-

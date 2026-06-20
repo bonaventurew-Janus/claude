@@ -7,7 +7,7 @@ updated: 2026-06-05
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-05-stanley]
+sources: [hgtft-neurips2025, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`
 - [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`

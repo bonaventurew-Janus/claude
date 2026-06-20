@@ -14,6 +14,3 @@ sources: []
 # Singapore Reit Expansion
 
 _Auto-stub created because another page linked to this slug._
-
-## Sources
-
