@@ -3,13 +3,13 @@ type: decision
 title: "Select Concept 1 (inverted black-to-white) for Druul branding, with modifications"
 slug: 2026-06-12-druul-design-concept-one
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-12-druul-proposals-reit-bd]
-related: []
+related: [druul-rebranding, corporate-identity, 2026-06-12-lead-with-concept-one]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

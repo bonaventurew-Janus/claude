@@ -3,10 +3,10 @@ type: concept
 title: Ai Encapsulated Standards
 slug: ai-encapsulated-standards
 created: 2026-03-27
-updated: 2026-03-27
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [iso, iso-implementation, iso-certification, ai-certification-program]
 audience: department
 captured_by: bonaventure-wong
 departments: []

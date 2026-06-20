@@ -3,13 +3,13 @@ type: decision
 title: Focus all building optimization POC efforts on Singapore market
 slug: 2026-06-12-focus-singapore-poc
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-06-14
 departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-12-druul-proposals-reit-bd]
-related: []
+related: [keppel-poc, certification-programme, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

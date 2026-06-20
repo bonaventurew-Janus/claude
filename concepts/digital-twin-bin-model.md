@@ -3,10 +3,10 @@ type: concept
 title: Digital Twin Bin Model
 slug: digital-twin-bin-model
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-06-14
 confidence: low
 sources: [introduction-of-building-simulator-and-hgtft-update, hgtft-neurips2025, 2026-04-13-marketing]
-related: []
+related: [htft-paper, multiphysics-time-series-forecasting, ai-for-the-physical-world, physical-world-ai-digital-twin]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -3,10 +3,10 @@ type: concept
 title: Real Time Iso Auditing
 slug: real-time-iso-auditing
 created: 2026-04-29
-updated: 2026-04-29
+updated: 2026-06-14
 confidence: low
 sources: [2026-04-29-joyce-call]
-related: []
+related: [iso-implementation, ai-encapsulated-standards, iso]
 audience: department
 captured_by: bonaventure-wong
 departments: []

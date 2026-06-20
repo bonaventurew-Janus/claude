@@ -3,10 +3,10 @@ type: concept
 title: Operational Data As Financial Data
 slug: operational-data-as-financial-data
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-22-stanley]
-related: []
+related: [digital-twin-bin-model, real-time-noi-reporting, streaming-data-economy, data-rating-system]
 audience: department
 captured_by: bonaventure-wong
 departments: []

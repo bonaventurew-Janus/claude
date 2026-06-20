@@ -3,10 +3,10 @@ type: concept
 title: Ai For The Physical World
 slug: ai-for-the-physical-world
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-06-14
 confidence: low
 sources: [introduction-of-building-simulator-and-hgtft-update, hgtft-neurips2025, 2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid]
-related: []
+related: [physics-first-model, digital-twin-bin-model, building-generative-operation-simulator, agentic-iot-orchestration]
 audience: department
 captured_by: bonaventure-wong
 departments: []

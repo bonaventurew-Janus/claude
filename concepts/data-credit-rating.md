@@ -3,10 +3,10 @@ type: concept
 title: Data Credit Rating
 slug: data-credit-rating
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-03-nelsons-legal]
-related: []
+related: [data-rating-system, operational-data-as-financial-data, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

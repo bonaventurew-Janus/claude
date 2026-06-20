@@ -3,10 +3,10 @@ type: concept
 title: Agentic Iot Orchestration
 slug: agentic-iot-orchestration
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [ai-for-the-physical-world, digital-twin-bin-model, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 departments: []

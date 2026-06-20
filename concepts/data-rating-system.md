@@ -3,10 +3,10 @@ type: concept
 title: Data Rating System
 slug: data-rating-system
 created: 2026-06-05
-updated: 2026-06-05
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-05-stanley]
-related: []
+related: [data-credit-rating, operational-data-as-financial-data, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

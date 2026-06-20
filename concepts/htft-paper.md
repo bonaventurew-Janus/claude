@@ -3,10 +3,10 @@ type: concept
 title: Htft Paper
 slug: htft-paper
 created: 2026-02-06
-updated: 2026-02-06
+updated: 2026-06-14
 confidence: low
 sources: [introduction-of-building-simulator-and-hgtft-update, hgtft-neurips2025, 2026-02-06-pj-meeting]
-related: []
+related: [physics-first-model, building-generative-operation-simulator, multiphysics-time-series-forecasting, digital-twin-bin-model]
 audience: department
 captured_by: bonaventure-wong
 departments: []

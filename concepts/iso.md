@@ -3,10 +3,10 @@ type: concept
 title: Iso
 slug: iso
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-19-iso-discussion]
-related: []
+related: [iso-implementation, iso-certification, iso-standardization, real-time-iso-auditing]
 audience: department
 captured_by: bonaventure-wong
 departments: []

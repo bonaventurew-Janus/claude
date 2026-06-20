@@ -3,12 +3,12 @@ type: project
 title: World Model Evaluation
 slug: world-model-evaluation
 created: 2026-06-05
-updated: 2026-06-05
+updated: 2026-06-14
 status: active
 owner: bonaventure-wong
 departments: []
 sources: [hgtft-neurips2025, 2026-06-05-stanley]
-related: []
+related: [building-generative-operation-simulator, htft-paper, multiphysics-time-series-forecasting, physics-first-model]
 audience: department
 captured_by: bonaventure-wong
 ---

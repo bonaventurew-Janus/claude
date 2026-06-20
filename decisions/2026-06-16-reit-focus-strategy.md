@@ -3,13 +3,13 @@ type: decision
 title: Focus commercialization roadmap on REIT/real estate market vertical
 slug: 2026-06-16-reit-focus-strategy
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [reit-commercialization, agent-as-a-service, keppel-poc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

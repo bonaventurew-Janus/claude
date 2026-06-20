@@ -3,10 +3,10 @@ type: concept
 title: Digital Twin Of Processes
 slug: digital-twin-of-processes
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-06-14
 confidence: low
 sources: [2026-04-27-ai-native-ceo]
-related: []
+related: [digital-twin-bin-model, physical-world-ai-digital-twin, ai-native-operations]
 audience: department
 captured_by: bonaventure-wong
 departments: []

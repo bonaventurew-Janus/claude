@@ -3,10 +3,10 @@ type: concept
 title: Physics Based Ai
 slug: physics-based-ai
 created: 2026-03-25
-updated: 2026-03-25
+updated: 2026-06-14
 confidence: low
 sources: [2026-03-25-rhc-janus, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, jd-singapore-investment-deck-jan26, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, janus-digital-singapore-investment-deck]
-related: []
+related: [physics-first-model, htft-paper, ai-for-the-physical-world]
 audience: department
 captured_by: bonaventure-wong
 departments: []

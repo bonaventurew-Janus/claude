@@ -3,13 +3,13 @@ type: decision
 title: "Drop in-house leave app, use a Slack marketplace tracker"
 slug: 2026-06-17-drop-gnomey-leave-app
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: []
+related: [leave-bot-handover]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -3,10 +3,10 @@ type: concept
 title: Iso Implementation
 slug: iso-implementation
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-08-iso-implentation]
-related: []
+related: [iso, iso-standardization, iso-certification, real-time-iso-auditing, ai-encapsulated-standards]
 audience: department
 captured_by: bonaventure-wong
 departments: []

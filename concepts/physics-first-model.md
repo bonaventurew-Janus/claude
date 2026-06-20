@@ -3,10 +3,10 @@ type: concept
 title: Physics First Model
 slug: physics-first-model
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-06-14
 confidence: low
 sources: [introduction-of-building-simulator-and-hgtft-update, hgtft-neurips2025, 2026-05-22-jng-yeau-gid]
-related: []
+related: [htft-paper, building-generative-operation-simulator, ai-for-the-physical-world, physics-based-ai]
 audience: department
 captured_by: bonaventure-wong
 departments: []

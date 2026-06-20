@@ -3,10 +3,10 @@ type: concept
 title: Ai Certification Program
 slug: ai-certification-program
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-03-emma-mccall]
-related: []
+related: [iso-certification, ai-encapsulated-standards, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 departments: []

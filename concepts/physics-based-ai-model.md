@@ -3,10 +3,10 @@ type: concept
 title: Physics Based Ai Model
 slug: physics-based-ai-model
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-06-14
 confidence: low
 sources: [janus-digital-ai-software-engineer, 2026-06-03-nelsons-legal]
-related: []
+related: [physics-first-model, physics-based-ai, building-generative-operation-simulator]
 audience: department
 captured_by: bonaventure-wong
 departments: []

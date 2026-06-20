@@ -3,10 +3,10 @@ type: concept
 title: Agent As A Service
 slug: agent-as-a-service
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [agentic-ai, ai-native-operations, ai-native-platform]
 audience: department
 captured_by: bonaventure-wong
 departments: []
