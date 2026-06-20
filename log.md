@@ -117,3 +117,8 @@
 - sources filed:     0
 - escalations:       0 (see questions/ingest-*.md)
 - validation errors: 0
+
+## [2026-06-20 00:45] brief | janus-singapore-investment-guan-questions | created
+- created: briefs/janus-singapore-investment-guan-questions.md
+- sources: inbox/Guan_Questions_Structured.md, HANDOFF_Guan_Pitch_Review.md
+- notes: aha-shape brief on Guan's decline of the SG $5M/10% stake; flags ringfence/value-flow + 30% SG-shareholding as model-level blockers before July. inbox/Guan_Questions_Structured.md still pending full ingest (not yet filed to sources/).
