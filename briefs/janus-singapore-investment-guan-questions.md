@@ -5,6 +5,7 @@ slug: janus-singapore-investment-guan-questions
 created: 2026-06-20
 updated: 2026-06-20
 audience: ceo-only
+verified_against: 06-19-investment-pitch-transcript (full read 2026-06-20)
 departments: [office-of-ceo]
 countries: [sg]
 status: active
@@ -50,6 +51,14 @@ Guan acted as the investor and pushed on the technology as hard as the financial
 4. **Investor return / dilution math** — what a key early investor actually nets at listing after group-level dilution.
 5. **Competitive moat articulation** — sharpen the knowledge-base/accuracy moat vs CapitaLand's multi-brand system and Persagi.
 6. **Restructure to ~30% Singapore shareholding** — Office of CEO decision; needed for GLC support and ESG/grant eligibility, achievable via a trust.
+
+## Under-weighted gaps surfaced on a full transcript read (2026-06-20)
+
+A pass over the complete 19 Jun transcript (now filed; see sources) surfaced three items the original handoff treated as "partial" but which are effectively unaddressed, and which any sophisticated investor will raise again:
+
+- **The market base may be overstated.** Guan pushed that the top-down "commercial and services" TAM behind the $7.8bn / "30% of all buildings" figure likely sweeps in HDB households, convenience stores (7-Elevens) and SMEs that are not target clients. The co-pitchers answered "not households" but never reconciled the headline number to the real target set (~100–200 sizeable Singapore buildings). Open item #3 (bottom-up case study) must close this, not just show one strong building.
+- **A savings ceiling from equipment limits.** His engineering objection — much existing equipment cannot be finely tuned depending on brand/maker, and the production-side equipment that consumes the most energy is largely untouchable (only environmental controls) — was never answered. It caps the per-asset savings the whole revenue model rests on.
+- **Local-models-vs-cross-border-data contradiction.** Bonaventure stated all models are kept local for data sovereignty, which directly undercuts the "financial data flows back to Singapore" revenue stream offered as the fix for the ringfence/value-flow concern (open item #2). The two answers cancel; the July materials need one coherent account of how local-only data still builds Singapore value. This contradiction, not delivery, is the crux of the decline.
 
 ## Guan's asks & commitments for July
 
