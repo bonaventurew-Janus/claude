@@ -1,0 +1,15 @@
+---
+type: concept
+title: P To J Transition
+slug: p-to-j-transition
+created: 2026-06-22
+updated: 2026-06-22
+audience: department
+captured_by: bonaventure-wong
+confidence: low
+auto_stub: true
+---
+
+# P To J Transition
+
+_Auto-stub created because another page linked to this slug._

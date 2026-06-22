@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-05-19-it-meeting, 2026-05-11-townhall]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-19-it-meeting, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
 - [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
