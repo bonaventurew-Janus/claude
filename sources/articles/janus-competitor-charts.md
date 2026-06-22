@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-competitor-charts
+source_url: "https://fonts.googleapis.com\""
+authors: []
+captured_at: "2026-06-22T00:50:15Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-competitor-charts.html
+swept_at: "2026-06-22T00:50:15Z"
+---
+
+# janus-competitor-charts
+
 <!DOCTYPE html>
 <!--
   Janus HTML deck — Competitor charts (positioning matrix, capability matrix, landscape map)

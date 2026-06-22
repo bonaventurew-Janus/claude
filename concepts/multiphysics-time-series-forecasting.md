@@ -5,7 +5,7 @@ slug: multiphysics-time-series-forecasting
 created: 2026-06-20
 updated: 2026-06-20
 confidence: high
-sources: []
+sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai]
 related: [htft-paper, physics-first-model, building-generative-operation-simulator, digital-twin-bin-model]
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,8 @@ Building energy systems, nuclear reactors, aerospace vehicles, biomedical device
 - [[building-generative-operation-simulator]] — applied system for building operations
 - [[physics-first-model]] — design philosophy
 - [[digital-twin-bin-model]] — digital twin framing for physical system modeling
+
+## Sources
+
+- [[janus-competitor-landscape-hgtft]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft.md`
+- [[competitor-analysis-non-traditional-ai]] — `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`

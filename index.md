@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-20_
+_Updated: 2026-06-22_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -809,9 +809,6 @@ _Updated: 2026-06-20_
 
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
-
-## Briefs
-
 
 ## Other
 

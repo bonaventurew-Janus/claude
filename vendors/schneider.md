@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+sources: [passivelogic-technology-applications-and-market, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,5 @@ In a March 2026 pitch to [[tim-weston]], Bonaventure Wong described Schneider as
 
 ## Sources
 
+- [[passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`

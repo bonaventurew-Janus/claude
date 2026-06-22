@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-thread-handoff]
+sources: [singapore-building-statistics-research-plan, singapore-energy-sector-breakdown, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-thread-handoff]
 captured_by: bonaventure-wong
 ---
 # Ipmvp
@@ -16,6 +16,8 @@ CMO candidate [[andrew-soane-cmo]] recommended building an independently verifia
 
 ## Sources
 
+- [[singapore-building-statistics-research-plan]] — `people/bonaventure-wong/sources/laptop/docs/singapore-building-statistics-research-plan.md`
+- [[singapore-energy-sector-breakdown]] — `people/bonaventure-wong/sources/laptop/docs/singapore-energy-sector-breakdown.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`

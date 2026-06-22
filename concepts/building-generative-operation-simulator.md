@@ -5,7 +5,7 @@ slug: building-generative-operation-simulator
 created: 2026-06-20
 updated: 2026-06-20
 confidence: high
-sources: []
+sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai]
 related: [htft-paper, physics-first-model, ai-for-the-physical-world, multiphysics-time-series-forecasting]
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,8 @@ Analogous to ChatGPT in being a pre-trained large model with multi-task capabili
 - [[physics-first-model]] — broader principle of physics-informed modeling
 - [[ai-for-the-physical-world]] — strategic framing
 - [[multiphysics-time-series-forecasting]] — the forecasting problem class this addresses
+
+## Sources
+
+- [[janus-competitor-landscape-hgtft]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft.md`
+- [[competitor-analysis-non-traditional-ai]] — `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`
