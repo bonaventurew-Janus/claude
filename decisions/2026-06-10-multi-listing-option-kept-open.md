@@ -3,13 +3,13 @@ type: decision
 title: Regional / per-market listing kept as an option alongside consolidated global listing
 slug: 2026-06-10-multi-listing-option-kept-open
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-two-pillar-organisational-strategy]
-related: []
+related: [singapore-first-strategy, per-market-franchise-equity]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

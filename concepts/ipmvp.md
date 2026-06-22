@@ -3,11 +3,13 @@ type: concept
 slug: ipmvp
 title: Ipmvp
 created: 2026-06-04
+related: [delta-profit-model, esg-sustainability-reporting, carbon-credit-auditing, singapore-first-strategy, outcome-based-revenue]
 audience: department
 sensitivity: dept
 stub: false
 sources: [singapore-building-statistics-research-plan, singapore-energy-sector-breakdown, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, janus-knowledge-handover, janus-thread-handoff]
 captured_by: bonaventure-wong
+updated: 2026-06-14
 ---
 # Ipmvp
 

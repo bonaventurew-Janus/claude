@@ -3,13 +3,13 @@ type: decision
 title: No petty-cash card; weekly Friday purchase requests
 slug: 2026-06-17-no-petty-cash-weekly-requests
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: []
+related: [rfq-three-quote-policy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

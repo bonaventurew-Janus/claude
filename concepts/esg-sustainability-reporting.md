@@ -3,10 +3,10 @@ type: concept
 title: Esg Sustainability Reporting
 slug: esg-sustainability-reporting
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [passivelogic-technology-applications-and-market, singapore-building-statistics-research-plan, singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [carbon-credit-auditing, ipmvp, digital-twin, predictive-maintenance, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

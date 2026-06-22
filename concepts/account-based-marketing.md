@@ -3,10 +3,10 @@ type: concept
 title: Account Based Marketing
 slug: account-based-marketing
 created: 2026-03-12
-updated: 2026-03-12
+updated: 2026-06-14
 confidence: low
-sources: []
-related: [campaign-in-a-box, marketing-in-a-box]
+sources: [2026-04-13-marketing]
+related: [campaign-in-a-box, marketing-in-a-box, singapore-first-strategy, franchise-go-to-market]
 audience: department
 captured_by: bonaventure-wong
 departments: []

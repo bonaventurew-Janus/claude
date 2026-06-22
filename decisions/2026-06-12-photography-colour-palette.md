@@ -3,13 +3,13 @@ type: decision
 title: Pair authentic photography with existing-derived colour palette
 slug: 2026-06-12-photography-colour-palette
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-12-druul-proposals]
-related: []
+related: [corporate-identity, 2026-06-12-lead-with-concept-one]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -3,10 +3,10 @@ type: concept
 title: Predictive Maintenance
 slug: predictive-maintenance
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [digital-twin, building-generative-operation-simulator, hgtft, esg-sustainability-reporting, ipmvp]
 audience: department
 captured_by: bonaventure-wong
 departments: []

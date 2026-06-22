@@ -3,13 +3,13 @@ type: decision
 title: "Move M365 onto company tenant, cancel personal-card licences"
 slug: 2026-06-17-cancel-personal-m365-licences
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
 sources: [2026-06-17-it-meeting]
-related: []
+related: [m365-licensing, 2026-06-17-defer-major-infra-to-august]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

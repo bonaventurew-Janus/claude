@@ -3,13 +3,13 @@ type: decision
 title: Include a penalty clause for portfolio assets not onboarded within the agreed window
 slug: 2026-06-10-penalty-clause-for-delayed-asset-onboarding
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [outcome-based-revenue, delta-profit-model, minimum-viable-portfolio]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -3,13 +3,13 @@ type: decision
 title: Simplify to one light and one dark master design
 slug: 2026-06-17-two-master-brand-designs
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-17-druul-creative-work]
-related: []
+related: [corporate-identity, 2026-06-17-janus-digital-logo-lockup]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

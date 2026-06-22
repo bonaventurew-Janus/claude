@@ -3,10 +3,10 @@ type: concept
 title: Singapore First Strategy
 slug: singapore-first-strategy
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-06-14
 confidence: low
 sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai, passivelogic-technology-applications-and-market, singapore-building-statistics-research-plan, singapore-energy-sector-breakdown]
-related: []
+related: [singapore-continuity-base, esg-sustainability-reporting, digital-twin, ipmvp]
 audience: department
 captured_by: bonaventure-wong
 departments: []

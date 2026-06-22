@@ -3,13 +3,13 @@ type: decision
 title: Route AI-office tool requests through IT
 slug: 2026-06-17-it-in-loop-for-ai-office-tools
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-17-druul-creative-work]
-related: []
+related: [agentic-ai, 2026-06-17-defer-major-infra-to-august]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

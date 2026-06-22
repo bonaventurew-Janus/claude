@@ -3,7 +3,8 @@ type: concept
 title: Hgtft
 slug: hgtft
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-06-14
+related: [building-generative-operation-simulator, multiphysics-time-series-forecasting, physics-based-ai, digital-twin]
 audience: department
 captured_by: bonaventure-wong
 confidence: low

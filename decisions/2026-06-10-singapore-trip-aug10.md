@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: []
+related: [singapore-first-strategy, singapore-continuity-base]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

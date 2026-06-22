@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-06-14
 confidence: low
 sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai, passivelogic-technology-applications-and-market, 2026-03-25-rhc-janus, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, jd-singapore-investment-deck-jan26, janus-digital-chief-technology-officer-jd, janus-digital-head-of-infrastructure-jd, bonaventure-wong-janus-bio-1, janus-digital-singapore-investment-deck]
-related: [physics-first-model, htft-paper, ai-for-the-physical-world]
+related: [physics-first-model, htft-paper, ai-for-the-physical-world, hgtft, building-generative-operation-simulator, multiphysics-time-series-forecasting, digital-twin]
 audience: department
 captured_by: bonaventure-wong
 departments: []

@@ -3,13 +3,13 @@ type: decision
 title: Defer major infrastructure decision to August
 slug: 2026-06-17-defer-major-infra-to-august
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: []
+related: [2026-06-17-cancel-personal-m365-licences, 2026-06-17-it-in-loop-for-ai-office-tools]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

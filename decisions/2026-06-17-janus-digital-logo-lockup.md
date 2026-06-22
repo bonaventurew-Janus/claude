@@ -3,13 +3,13 @@ type: decision
 title: Adopt the Janus Digital logo lockup
 slug: 2026-06-17-janus-digital-logo-lockup
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-06-14
 departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-17-druul-creative-work]
-related: []
+related: [corporate-identity, 2026-06-17-two-master-brand-designs]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
