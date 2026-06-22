@@ -1,0 +1,72 @@
+<svg viewbox="0 0 1000 510" role="img" aria-label="2x2 positioning matrix of built-world AI companies">
+        <!-- quadrant shading -->
+        <rect x="90" y="40" width="435" height="220" fill="#F7F9FA" />
+        <rect x="525" y="40" width="435" height="220" fill="#DBEEFF" opacity="0.5" />
+        <rect x="90" y="260" width="435" height="220" fill="#FFFFFF" />
+        <rect x="525" y="260" width="435" height="220" fill="#F7F9FA" />
+        <!-- grid frame -->
+        <rect x="90" y="40" width="870" height="440" fill="none" stroke="#DBE4EA" stroke-width="1" />
+        <line x1="525" y1="40" x2="525" y2="480" stroke="#C5D0D8" stroke-width="1" stroke-dasharray="4 4"></line>
+        <line x1="90" y1="260" x2="960" y2="260" stroke="#C5D0D8" stroke-width="1" stroke-dasharray="4 4"></line>
+
+        <!-- quadrant labels -->
+        <text x="108" y="62" font-family="Montserrat" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#94A3B8">ENGINEERING SIMULATION &amp; DATA PLATFORMS</text>
+        <text x="952" y="246" text-anchor="end" font-family="Montserrat" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#013A7D">GENERATIVE AUTONOMOUS BUILDING</text>
+        <text x="952" y="472" text-anchor="end" font-family="Montserrat" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#94A3B8">BUILDING AUTOMATION INCUMBENTS</text>
+        <text x="108" y="472" font-family="Montserrat" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#94A3B8">LEGACY POINT CONTROLS</text>
+
+        <!-- axis arrows -->
+        <line x1="90" y1="496" x2="960" y2="496" stroke="#5D676F" stroke-width="1.5"></line>
+        <polygon points="960,496 951,492 951,500" fill="#5D676F"></polygon>
+        <line x1="74" y1="480" x2="74" y2="40" stroke="#5D676F" stroke-width="1.5"></line>
+        <polygon points="74,40 70,49 78,49" fill="#5D676F"></polygon>
+        <text x="90" y="509" font-family="Montserrat" font-size="12.5" fill="#5D676F">Generic / horizontal AI</text>
+        <text x="960" y="509" text-anchor="end" font-family="Montserrat" font-size="12.5" font-weight="600" fill="#013A7D">Purpose-built for building operation</text>
+        <text x="-480" y="22" transform="rotate(-90)" font-family="Montserrat" font-size="12.5" fill="#5D676F">Rule- &amp; control-based</text>
+        <text x="-40" y="22" transform="rotate(-90)" text-anchor="end" font-family="Montserrat" font-size="12.5" font-weight="600" fill="#013A7D">Generative physics simulation</text>
+
+        <!-- competitor points (navy, muted) -->
+        <g font-family="Montserrat" font-size="13.5" fill="#013A7D">
+          <!-- Palantir -->
+          <circle cx="247" cy="190" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="259" y="194" font-weight="600">Palantir</text>
+          <!-- Siemens Simcenter -->
+          <circle cx="421" cy="119" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="433" y="116" font-weight="600">Siemens Simcenter</text>
+          <!-- Altair -->
+          <circle cx="351" cy="154" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="333" y="146" text-anchor="end" font-weight="600">Altair</text>
+          <!-- BrainBox AI -->
+          <circle cx="647" cy="269" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="659" y="273" font-weight="600">BrainBox AI</text>
+          <!-- PassiveLogic -->
+          <circle cx="786" cy="172" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="774" y="164" text-anchor="end" font-weight="600">PassiveLogic</text>
+          <!-- 75F -->
+          <circle cx="612" cy="357" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="624" y="361" font-weight="600">75F</text>
+          <!-- Honeywell -->
+          <circle cx="751" cy="392" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="763" y="396" font-weight="600">Honeywell</text>
+          <!-- Azbil -->
+          <circle cx="699" cy="427" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="687" y="431" text-anchor="end" font-weight="600">Azbil</text>
+          <!-- OpenAI -->
+          <circle cx="194" cy="163" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="182" y="167" text-anchor="end" font-weight="600">OpenAI</text>
+          <!-- Nvidia -->
+          <circle cx="281" cy="93" r="7" fill="#013A7D" opacity="0.55"></circle>
+          <text x="269" y="97" text-anchor="end" font-weight="600">Nvidia</text>
+        </g>
+
+        <!-- Smart IoT category marker (hollow = category, not a vendor) -->
+        <circle cx="560" cy="393" r="7" fill="#FFFFFF" stroke="#013A7D" stroke-width="2"></circle>
+        <text x="548" y="397" text-anchor="end" font-family="Montserrat" font-size="13.5" font-weight="600" fill="#013A7D">Smart IoT*</text>
+
+        <!-- Janus hero -->
+        <circle cx="882" cy="84" r="22" fill="#DBEEFF"></circle>
+        <circle cx="882" cy="84" r="11" fill="#013A7D"></circle>
+        <circle cx="882" cy="84" r="11" fill="none" stroke="#FCB745" stroke-width="3"></circle>
+        <text x="855" y="70" text-anchor="end" font-family="Montserrat" font-size="15" font-weight="700" fill="#013A7D">Janus Digital HGTFT</text>
+        <text x="855" y="89" text-anchor="end" font-family="Montserrat" font-size="11.5" fill="#21456F">Generative · cold-start · heterogeneous</text>
+      </svg>
