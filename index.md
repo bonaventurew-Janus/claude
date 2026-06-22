@@ -501,7 +501,6 @@ _Updated: 2026-06-22_
 - [wikilinks](concepts/wikilinks.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [wonder-client](concepts/wonder-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [wonder-investment-engagement](concepts/wonder-investment-engagement.md) — _Auto-stub created because another page linked to this slug._ [low]
-- [wonder-project](concepts/wonder-project.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [wtc-landlord](concepts/wtc-landlord.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [x-platform](concepts/x-platform.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 
@@ -783,16 +782,9 @@ _Updated: 2026-06-22_
 - [2026-06-12-focus-singapore-poc](decisions/2026-06-12-focus-singapore-poc.md) — The team decided to concentrate proof-of-concept efforts and resources on Singapore, where the company has existing presence and… [resolved, high]
 - [2026-06-12-lead-with-concept-one](decisions/2026-06-12-lead-with-concept-one.md) — The brand direction will lead with Concept one while carrying over selected elements from Concept two, with the… [resolved, high]
 - [2026-06-12-photography-colour-palette](decisions/2026-06-12-photography-colour-palette.md) — If the authentic, activity-based photography style is used, the brand will use the proposed colour palette reflective of… [resolved, medium]
-- [2026-06-16-adia-deprioritise-pivot-to-multi-channel](decisions/2026-06-16-adia-deprioritise-pivot-to-multi-channel.md) — Stop relying on ADIA as the sole investor channel and open parallel routes to avoid bottlenecks [resolved, 0.9]
 - [2026-06-16-iso-process-documentation-pilot](decisions/2026-06-16-iso-process-documentation-pilot.md) — Onboard new ISO lead (part-time, possible full-time expansion) to document workflows and create ISO-compliant process maps as template… [resolved, high]
-- [2026-06-16-keppel-full-decoupling-frank-disclosure](decisions/2026-06-16-keppel-full-decoupling-frank-disclosure.md) — Janus will not attempt to present a unified structure with Persegi/Genesis to Keppel; companies are legally, financially, and… [resolved, 0.97]
-- [2026-06-16-oue-delay-indonesia](decisions/2026-06-16-oue-delay-indonesia.md) — Indonesia engagement via OUE's Lippo family connection is deferred until political situation stabilises [resolved, 0.93]
-- [2026-06-16-pag-primary-gp-focus](decisions/2026-06-16-pag-primary-gp-focus.md) — PAG is the main GP to pursue; Morgan Stanley real estate introductions are secondary [resolved, 0.92]
 - [2026-06-16-prime-radiant-cloud-migration](decisions/2026-06-16-prime-radiant-cloud-migration.md) — Defer full cloud architecture design; prioritize getting MVP working first on VPS (Hostinger/AWS), then optimize cost and performance… [resolved, high]
 - [2026-06-16-reit-focus-strategy](decisions/2026-06-16-reit-focus-strategy.md) — Prioritize REIT market as lead vertical for agents-as-service and dynamic pricing solutions [resolved, high]
-- [2026-06-16-reit-value-prop-margin-not-savings](decisions/2026-06-16-reit-value-prop-margin-not-savings.md) — Stop leading with savings optimisation; lead with how Janus AI enables REITs to extract more asset value, grow… [resolved, 0.94]
-- [2026-06-16-singapore-team-relocation-august](decisions/2026-06-16-singapore-team-relocation-august.md) — If the POC proceeds, the Dubai delivery team will relocate to Singapore in August [resolved, 0.88]
-- [2026-06-16-uk-after-singapore-comfort](decisions/2026-06-16-uk-after-singapore-comfort.md) — UK market entry will only be pursued after Singapore operations are stable [resolved, 0.9]
 - [2026-06-17-approve-third-logmein-licence](decisions/2026-06-17-approve-third-logmein-licence.md) — Bonaventure approved a third LogMeIn Resolve remote-access licence for the Singapore edge server [resolved, medium]
 - [2026-06-17-cancel-personal-m365-licences](decisions/2026-06-17-cancel-personal-m365-licences.md) — The team moved all M365 licences onto the company tenant and cancelled the licences previously paid on Bonaventure's… [resolved, high]
 - [2026-06-17-defer-major-infra-to-august](decisions/2026-06-17-defer-major-infra-to-august.md) — Bonaventure decided the larger infrastructure question (Thailand/Malaysia, DIFC, on-prem server room) will be decided in August, not deferred… [resolved, medium]
@@ -827,10 +819,8 @@ _Updated: 2026-06-22_
 
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
-- [2026-06-22-evolution-candidates](pulse/2026-06-22-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 
 ## Other
 
-- [2026-06-22-evolution-candidates](private/pulse/2026-06-22-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [bonaventure-wong](bonaventure-wong.md) — 
