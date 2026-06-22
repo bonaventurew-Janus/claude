@@ -10,10 +10,6 @@ confidence: low
 auto_stub: true
 sources: []
 ---
-
 # P To J Transition
 
 _Auto-stub created because another page linked to this slug._
-
-## Sources
-

@@ -3,10 +3,10 @@ type: concept
 title: Key Account Management
 slug: key-account-management
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [account-based-marketing, ideal-customer-profile, operator-targeting]
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -26,6 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-

@@ -3,10 +3,10 @@ type: concept
 title: Certification First
 slug: certification-first
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [poc-then-certification-model, moat-through-certification, iso-certification]
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -26,6 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-

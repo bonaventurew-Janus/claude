@@ -3,10 +3,10 @@ type: concept
 title: Reit
 slug: reit
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [reit-financial-data-layer, reit-financial-intelligence, reit-poc-lighthouse]
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -26,6 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
