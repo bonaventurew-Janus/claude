@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.92
 ---
-
 # PAG designated primary GP focus over Morgan Stanley real estate
 
 ## Decision

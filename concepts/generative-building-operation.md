@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [janus-competitor-charts]
 ---
-
 # Generative Building Operation
 
 _Auto-stub created because another page linked to this slug._

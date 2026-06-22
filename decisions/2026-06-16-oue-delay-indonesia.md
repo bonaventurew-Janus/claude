@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.93
 ---
-
 # Delay OUE Indonesia engagement due to political instability
 
 ## Decision

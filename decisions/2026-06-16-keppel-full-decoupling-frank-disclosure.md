@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.97
 ---
-
 # Full legal/commercial decoupling from Persegi; frank disclosure to Keppel on company structure
 
 ## Decision

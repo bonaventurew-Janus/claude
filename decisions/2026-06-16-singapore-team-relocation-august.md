@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.88
 ---
-
 # Target August for Dubai delivery team relocation to Singapore
 
 ## Decision

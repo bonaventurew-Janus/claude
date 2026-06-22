@@ -10,7 +10,6 @@ confidence: low
 auto_stub: true
 sources: [janus-competitor-charts]
 ---
-
 # Siemens Simcenter
 
 _Auto-stub created because another page linked to this slug._

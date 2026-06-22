@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.9
 ---
-
 # Deprioritise ADIA single-channel pursuit; open multiple investor channels
 
 ## Decision

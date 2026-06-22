@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.9
 ---
-
 # UK expansion follows after Singapore is stable and comfortable
 
 ## Decision

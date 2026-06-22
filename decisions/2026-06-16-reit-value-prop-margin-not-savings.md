@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: 0.94
 ---
-
 # Reframe value proposition from energy savings to margin growth and asset acquisition
 
 ## Decision
