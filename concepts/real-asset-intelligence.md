@@ -3,10 +3,10 @@ type: concept
 title: Real Asset Intelligence
 slug: real-asset-intelligence
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
-related: []
+related: [noi-net-operating-income, reit-financial-data-layer, real-time-noi-reporting, digital-twin]
 audience: department
 captured_by: bonaventure-wong
 departments: []

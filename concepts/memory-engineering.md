@@ -3,10 +3,10 @@ type: concept
 title: Memory Engineering
 slug: memory-engineering
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-11-townhall]
-related: []
+related: [janus-brain, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
 departments: []

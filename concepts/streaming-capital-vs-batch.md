@@ -3,10 +3,10 @@ type: concept
 title: Streaming Capital Vs Batch
 slug: streaming-capital-vs-batch
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [streaming-capital, streaming-economy, batch-to-streaming-economy, streaming-vs-batch-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

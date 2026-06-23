@@ -3,10 +3,10 @@ type: concept
 title: Outcome Based Revenue
 slug: outcome-based-revenue
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-14
 confidence: low
 sources: [janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd]
-related: []
+related: [outcome-based-model, outcome-based-pricing, outcome-based-revenue-model, usage-based-pricing]
 audience: department
 captured_by: bonaventure-wong
 departments: []

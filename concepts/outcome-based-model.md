@@ -3,10 +3,10 @@ type: concept
 title: Outcome Based Model
 slug: outcome-based-model
 created: 2026-04-30
-updated: 2026-04-30
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-10-druul-creative-presentation, janus-digital-chief-commercial-officer-jd, janus-digital-uae-country-ceo-job-description, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, janus-digital-chief-sales-officer-jd, janus-digital-accountant-manager-jd]
-related: []
+related: [outcome-based-revenue, outcome-based-pricing, outcome-based-revenue-model, delta-profit-model]
 audience: department
 captured_by: bonaventure-wong
 departments: []

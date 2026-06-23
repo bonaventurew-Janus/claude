@@ -3,10 +3,10 @@ type: concept
 title: Streaming Capital
 slug: streaming-capital
 created: 2026-04-07
-updated: 2026-04-07
+updated: 2026-06-14
 confidence: low
 sources: [2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
-related: []
+related: [streaming-economy, streaming-payments, streaming-capital-vs-batch, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

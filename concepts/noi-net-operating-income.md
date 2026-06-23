@@ -3,10 +3,10 @@ type: concept
 title: Noi Net Operating Income
 slug: noi-net-operating-income
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [real-asset-intelligence, reit-financial-data-layer, real-time-noi-reporting]
 audience: department
 captured_by: bonaventure-wong
 departments: []

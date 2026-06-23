@@ -3,10 +3,10 @@ type: concept
 title: Iso Standards
 slug: iso-standards
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-06-14
 confidence: low
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [iso, iso-9001, iso-9004, iso-standardization, iso-certification]
 audience: department
 captured_by: bonaventure-wong
 departments: []

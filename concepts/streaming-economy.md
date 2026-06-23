@@ -3,10 +3,10 @@ type: concept
 title: Streaming Economy
 slug: streaming-economy
 created: 2026-04-03
-updated: 2026-04-03
+updated: 2026-06-14
 confidence: low
 sources: [2026-04-03-janus-intro]
-related: []
+related: [streaming-capital, streaming-payments, streaming-data-economy, batch-to-streaming-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []

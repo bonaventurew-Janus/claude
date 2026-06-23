@@ -3,10 +3,10 @@ type: concept
 title: Ai As A Service
 slug: ai-as-a-service
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-11-simar-bonaventure]
-related: []
+related: [agents-as-a-service, agent-as-a-service, ai-agent-as-a-service]
 audience: department
 captured_by: bonaventure-wong
 departments: []

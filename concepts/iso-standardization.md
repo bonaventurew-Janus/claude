@@ -3,10 +3,10 @@ type: concept
 title: Iso Standardization
 slug: iso-standardization
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-06-14
 confidence: low
 sources: [2026-05-11-townhall]
-related: []
+related: [iso, iso-9001, iso-standard, iso-certification]
 audience: department
 captured_by: bonaventure-wong
 departments: []

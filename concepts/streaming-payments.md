@@ -3,10 +3,10 @@ type: concept
 title: Streaming Payments
 slug: streaming-payments
 created: 2026-02-19
-updated: 2026-02-19
+updated: 2026-06-14
 confidence: low
 sources: [2026-02-19-sweden-call]
-related: []
+related: [streaming-economy, streaming-capital, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
 departments: []
