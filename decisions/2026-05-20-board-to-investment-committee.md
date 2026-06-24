@@ -34,3 +34,10 @@ The board is more operational, whereas the investment committee is focused on in
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Decision: [[2026-05-20-drop-energy-price-risk-slide]] — companion deck decision from same session
+- Decision: [[2026-05-20-janus-first-persegy-last]] — companion ordering decision
+- Decision: [[2026-05-20-unify-deck-look-and-feel]] — companion styling decision
+- Person: [[andrew-soane]] — owner of the deck work

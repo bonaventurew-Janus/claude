@@ -34,3 +34,10 @@ The IC section is for investors who don't directly care about operator-level ene
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Decision: [[2026-05-20-board-to-investment-committee]] — companion reframing decision
+- Decision: [[2026-05-20-janus-first-persegy-last]] — companion ordering decision
+- Decision: [[2026-05-20-unify-deck-look-and-feel]] — companion styling decision
+- Person: [[andrew-soane]] — owner of the deck work

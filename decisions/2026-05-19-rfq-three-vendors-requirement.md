@@ -34,3 +34,11 @@ The company is implementing the ISO standard, which requires at least three comp
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Source: [[2026-05-08-iso-implentation]] — ISO meeting where three-quote RFQ rule was discussed
+- Decision: [[2026-04-27-design-agency-rfq-three-quotes]] — earlier RFQ decision for design agency
+- Decision: [[2026-04-27-rfq-minimum-three-quotes]] — the general RFQ policy decision
+- Person: [[mariam-mahmood]] — owner responsible for implementing the RFQ process
+- Concept: [[iso-compliance]] — the ISO standard driving this requirement

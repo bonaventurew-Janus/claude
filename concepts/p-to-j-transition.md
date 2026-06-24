@@ -3,13 +3,21 @@ type: concept
 title: P To J Transition
 slug: p-to-j-transition
 created: 2026-06-22
-updated: 2026-06-22
+updated: 2026-06-24
 audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: []
+sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+related: [euclid-wong, rosa-wu, china-rd-team]
 ---
 # P To J Transition
 
-_Auto-stub created because another page linked to this slug._
+The handover process from the previous CEO/leadership structure (Persegi era) to Janus, covering technical, operational, and organizational workstreams. Weekly CEO meetings tracked progress from February 2026 onward.
+
+## Related
+
+- Source: [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — early weekly meeting in the transition series
+- Person: [[euclid-wong]] — key participant in transition planning
+- Person: [[rosa-wu]] — co-owner of technical transition workstreams
+- Project: [[china-rd-team]] — one of the transition workstreams

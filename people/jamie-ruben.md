@@ -3,27 +3,19 @@ type: person
 title: Jamie Ruben
 slug: jamie-ruben
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-06-24
 departments: []
 status: stub
 confidence: low
 sources: []
-related: []
+related: [jamie-rubin]
 audience: department
 captured_by: bonaventure-wong
 ---
 # Jamie Ruben
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
-## Role
-
-(Title, team, primary department.)
-
-## Context
-
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Person stub. Likely the same individual as [[jamie-rubin]] (alternate spelling). See that page for sourced context — prospective UK-market investor for Janus, referenced for a March 2026 UK meeting.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Person: [[jamie-rubin]] — canonical page with sources (check for deduplication)

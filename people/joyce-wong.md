@@ -8,7 +8,7 @@ departments: []
 status: stub
 confidence: low
 sources: []
-related: []
+related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
@@ -27,4 +27,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Person: [[joyce-woo]] — likely canonical page for the same person (joycew@janusd.com)

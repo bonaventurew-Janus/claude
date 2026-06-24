@@ -8,7 +8,7 @@ departments: []
 status: stub
 confidence: low
 sources: []
-related: []
+related: [jdg-cr02, jdg-cr02-janusd]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
@@ -25,6 +25,11 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 (Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
 
+## Context
+
+Conference room Fireflies calendar account (jdg-cr03@janusd.com). Companion to the jdg-cr02 conference room cluster.
+
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Person: [[jdg-cr02]] — companion conference room account
+- Person: [[jdg-cr02-janusd]] — related room account

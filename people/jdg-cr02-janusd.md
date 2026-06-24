@@ -8,7 +8,7 @@ departments: []
 status: stub
 confidence: low
 sources: []
-related: []
+related: [jdg-cr02, jdg-cr02-dxb-office, jdg-cr02-dxb-room]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
@@ -25,6 +25,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 (Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
 
+## Context
+
+Conference room Fireflies calendar account (jdg-cr02@janusd.com). Same conference room appears as [[jdg-cr02-dxb-office]] and [[jdg-cr02-dxb-room]] depending on meeting context.
+
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Person: [[jdg-cr02]] — base slug for the same room
+- Person: [[jdg-cr02-dxb-office]] — alternate slug
+- Person: [[jdg-cr02-dxb-room]] — alternate slug

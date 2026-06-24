@@ -3,13 +3,20 @@ type: concept
 title: Phe
 slug: phe
 created: 2026-06-22
-updated: 2026-06-22
+updated: 2026-06-24
 audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+related: [wanda-portfolio, wanda-project, wanda-poc]
 ---
 # Phe
 
-_Auto-stub created because another page linked to this slug._
+PHE (likely Wanda/PHE — the internal approver at the Wanda portfolio relationship) is a contact referenced in June 2026 in the context of the Wanda/PHE proposal timeline. Janus was awaiting PHE's buy-in before finalizing the Wanda portfolio proposal.
+
+## Related
+
+- Source: [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — meeting where Wanda/PHE proposal timing was discussed
+- Project: [[wanda-portfolio]] — the Wanda portfolio project awaiting PHE response
+- Project: [[wanda-project]] — broader Wanda engagement

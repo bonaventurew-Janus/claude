@@ -34,3 +34,10 @@ The package should feel like a single Janus-branded deliverable rather than brok
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Decision: [[2026-05-20-board-to-investment-committee]] — companion reframing decision
+- Decision: [[2026-05-20-drop-energy-price-risk-slide]] — companion energy-risk removal
+- Decision: [[2026-05-20-janus-first-persegy-last]] — companion ordering decision
+- Vendor: [[claude-api]] — the Claude deck skill used for consistent styling

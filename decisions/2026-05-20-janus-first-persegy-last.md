@@ -34,3 +34,10 @@ Janus is where Janus adds value, so it should lead; the Persegy engineering data
 ## Implications
 
 - (to be populated by the owner)
+
+## Related
+
+- Decision: [[2026-05-20-board-to-investment-committee]] — companion reframing decision
+- Decision: [[2026-05-20-drop-energy-price-risk-slide]] — companion energy-risk removal
+- Decision: [[2026-05-20-unify-deck-look-and-feel]] — companion styling decision
+- Vendor: [[persegian]] — the Persegian content going last as appendix
