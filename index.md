@@ -119,7 +119,7 @@ _Updated: 2026-06-24_
 - [jll-spark](vendors/jll-spark.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [jll-technology](vendors/jll-technology.md) — JLL Technology is the technology arm of property manager [[jll]], one of the largest integrated asset-management solution providers.… [active, 0.5]
 - [johnson-control](vendors/johnson-control.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [johnson-controls](vendors/johnson-controls.md) — - [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md` [active, 0.5]
+- [johnson-controls](vendors/johnson-controls.md) — - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md` [active, 0.5]
 - [kepler](vendors/kepler.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [keppel-reit](vendors/keppel-reit.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -265,7 +265,7 @@ _Updated: 2026-06-24_
 
 - [1password](concepts/1password.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [account-based-marketing](concepts/account-based-marketing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [adia-partnership](concepts/adia-partnership.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [adia-partnership](concepts/adia-partnership.md) — Janus's commercial relationship with ADIA (Abu Dhabi Investment Authority) as a prospective investor and channel partner for the… [low]
 - [agent-as-a-service](concepts/agent-as-a-service.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [agentic-ai](concepts/agentic-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [agentic-iot-orchestration](concepts/agentic-iot-orchestration.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -381,8 +381,8 @@ _Updated: 2026-06-24_
 - [janus-brain](concepts/janus-brain.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [janus-digital-project-knowledge-handover-2](concepts/janus-digital-project-knowledge-handover-2.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [keppel-client](concepts/keppel-client.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [keppel-partnership](concepts/keppel-partnership.md) — _Auto-stub created because another page linked to this slug._ [low]
-- [keppel-relationship](concepts/keppel-relationship.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [keppel-partnership](concepts/keppel-partnership.md) — Janus's commercial relationship with Keppel Corporation as an anchor Singapore client (34 buildings live with pathway to 50).… [low]
+- [keppel-relationship](concepts/keppel-relationship.md) — Janus's ongoing relationship with Keppel Corporation as anchor Singapore client, managed primarily via Joyce Woo at the board/fund… [low]
 - [key-account-management](concepts/key-account-management.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [leave-bot-handover](concepts/leave-bot-handover.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [llm-wiki](concepts/llm-wiki.md) — _Auto-stub created because another page linked to this slug._ [low]
@@ -402,7 +402,7 @@ _Updated: 2026-06-24_
 - [miro](concepts/miro.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [moat-through-certification](concepts/moat-through-certification.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [monetary-authority-of-singapore](concepts/monetary-authority-of-singapore.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [morgan-stanley](concepts/morgan-stanley.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [morgan-stanley](concepts/morgan-stanley.md) — Referenced in Bonaventure Wong's professional background as one of the tier-one financial institutions he worked with prior to… [low]
 - [multiphysics-time-series-forecasting](concepts/multiphysics-time-series-forecasting.md) — The problem of forecasting time-series variables in systems governed by multiple interacting physical domains (e.g., thermal, hydraulic, electrical,… [high]
 - [nanoplan](concepts/nanoplan.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [new-lever](concepts/new-lever.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -420,7 +420,7 @@ _Updated: 2026-06-24_
 - [outcome-based-pricing](concepts/outcome-based-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [outcome-based-revenue](concepts/outcome-based-revenue.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [outcome-based-revenue-model](concepts/outcome-based-revenue-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [p-to-j-transition](concepts/p-to-j-transition.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [p-to-j-transition](concepts/p-to-j-transition.md) — The handover process from the previous CEO/leadership structure (Persegi era) to Janus, covering technical, operational, and organizational workstreams.… [low]
 - [pantone](concepts/pantone.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [per-market-budgeting](concepts/per-market-budgeting.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-market-equity-buckets](concepts/per-market-equity-buckets.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -428,7 +428,7 @@ _Updated: 2026-06-24_
 - [per-market-franchise-equity](concepts/per-market-franchise-equity.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [per-seat-cost-model](concepts/per-seat-cost-model.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [person](concepts/person.md) — _Auto-stub created because another page linked to this slug._ [low]
-- [phe](concepts/phe.md) — _Auto-stub created because another page linked to this slug._ [low]
+- [phe](concepts/phe.md) — PHE (likely Wanda/PHE — the internal approver at the Wanda portfolio relationship) is a contact referenced in June… [low]
 - [physical-ai](concepts/physical-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physical-world-ai-digital-twin](concepts/physical-world-ai-digital-twin.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [physics-based-ai](concepts/physics-based-ai.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -813,12 +813,13 @@ _Updated: 2026-06-24_
 - [ingest-2026-06-08-0801-new-vendor-randstad](questions/ingest-2026-06-08-0801-new-vendor-randstad.md) — Randstad Pte. Limited appears as the Singapore-based recruitment agency that presented Edward Kee's CV to Janus Digital. Contact:… [active]
 - [ingest-2026-06-08-0802-new-person-dhyey-mehta](questions/ingest-2026-06-08-0802-new-person-dhyey-mehta.md) — Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who interviewed on 10 March 2026. Post-interview… [active]
 - [ingest-2026-06-08-0903-liu-ziyang-person-page](questions/ingest-2026-06-08-0903-liu-ziyang-person-page.md) — Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital… [active]
-- [ingest-2026-06-11-0800-jll-spark-new-entity](questions/ingest-2026-06-11-0800-jll-spark-new-entity.md) — Create a new vendor entity page at `vendors/jll-spark.md` for JLL Spark, described in the credentials deck as JLL's… [active]
+- [ingest-2026-06-11-0800-jll-spark-new-entity](questions/ingest-2026-06-11-0800-jll-spark-new-entity.md) — Create a new vendor entity page at `vendors/jll-spark.md` for JLL Spark, described in the credentials deck as JLL's… [resolved]
 
 ## Pulse
 
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
+- [2026-06-24-evolution-candidates](pulse/2026-06-24-evolution-candidates.md) — This report is generated by `evolution-candidates.py`. It is an observe/learn backlog, not a final answer [medium]
 
 ## Other
 

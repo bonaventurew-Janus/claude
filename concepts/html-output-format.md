@@ -5,7 +5,7 @@ slug: html-output-format
 created: 2026-05-12
 updated: 2026-05-12
 confidence: low
-sources: [2026-05-12-ai-native-ceo]
+sources: [readme-1, readme, 2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,4 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
+- [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
 - [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`

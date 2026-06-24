@@ -157,3 +157,11 @@
 - sources filed:     0
 - escalations:       0 (see questions/ingest-*.md)
 - validation errors: 0
+
+## [2026-06-24 13:07] batch-ingest | janus-brain | 0 items
+- chunks processed:  1
+- pages created:     0
+- pages updated:     0
+- sources filed:     0
+- escalations:       0 (see questions/ingest-*.md)
+- validation errors: 0
