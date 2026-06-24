@@ -5,7 +5,7 @@ slug: iso-standard
 created: 2026-05-19
 updated: 2026-05-19
 confidence: low
-sources: []
+sources: [gm-sle-scorecard-rosa]
 related: [iso-9001, iso-certification, iso-implementation]
 audience: department
 captured_by: bonaventure-wong
@@ -26,3 +26,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
+
+## Sources
+
+- [[gm-sle-scorecard-rosa]] — `people/bonaventure-wong/sources/laptop/sheets/gm-sle-scorecard-rosa.md`
