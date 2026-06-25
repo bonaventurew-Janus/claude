@@ -7,7 +7,7 @@ created: 2026-06-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Claude Janus-html-deck v2.1-20260624T142452Z-3-001\Claude Janus-html-deck v2.1\Archive v2.0 - DO NOT USE\SKILL.md'
 original_size: 16221
 original_ext: .md
@@ -15,7 +15,9 @@ category: notes
 extracted_with: text-copy
 extracted_at: '2026-06-25T08:02:27Z'
 language: en
+sensitivity_reason: "Internal tooling documentation (deprecated v2.0 Claude skill for Janus-branded HTML decks); no credentials, PII, or deal economics — dept-visible by nature."
 ---
+> **Related:** [[janus-brain]], [[andrew-soane]], [[janus-digital-rebrand]]
 
 # Downloads — SKILL
 

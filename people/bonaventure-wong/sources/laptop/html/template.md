@@ -7,7 +7,7 @@ created: 2026-06-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.90
 original_path: 'C:\Users\bonav\Downloads\Claude Janus-html-deck v2.1-20260624T142452Z-3-001\Claude Janus-html-deck v2.1\template.html'
 original_size: 356898
 original_ext: .html
@@ -17,7 +17,9 @@ extracted_at: '2026-06-25T08:02:26Z'
 media_count: 3
 media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\template'
 language: en
+sensitivity_reason: "Hardened v2.1 HTML deck template with placeholder content only; no credentials, PII, or deal economics — dept-visible tooling asset."
 ---
+> **Related:** [[janus-brain]], [[janus-digital-rebrand]]
 
 # template
 
@@ -366,4 +368,3 @@ class="icon card-icon" />
 
 
 </div>
-

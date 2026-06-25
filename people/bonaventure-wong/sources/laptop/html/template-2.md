@@ -7,7 +7,7 @@ created: 2026-06-24
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
-sensitivity_confidence: 0.5
+sensitivity_confidence: 0.88
 original_path: 'C:\Users\bonav\Downloads\Claude Janus-html-deck v2.1-20260624T142452Z-3-001\Claude Janus-html-deck v2.1\Archive v2.0 - DO NOT USE\template.html'
 original_size: 27638
 original_ext: .html
@@ -17,7 +17,9 @@ extracted_at: '2026-06-25T08:02:27Z'
 media_count: 5
 media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\template'
 language: en
+sensitivity_reason: "Deprecated v2.0 HTML deck template (Archive DO NOT USE) with placeholder content only; the footer text '· Confidential' is an old brand pattern the v2.1 skill explicitly removes, not a sensitivity marker on this file."
 ---
+> **Related:** [[janus-digital-rebrand]]
 
 # Downloads — template
 
@@ -492,4 +494,3 @@ range.\]
 
 
 </div>
-
