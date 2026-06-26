@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: [PlaceHolder] Janus digitial catch up
+source_url: 
+authors: []
+captured_at: "2026-06-26T08:01:01Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: -PlaceHolder-Janus-digitial-catch-up-af5c8f37-87b1.md
+swept_at: "2026-06-26T08:01:01Z"
+---
+
 # [PlaceHolder] Janus digitial catch up
 
 **Meeting Date:** 25th Jun, 2026 - 11:00 AM
@@ -230,4 +246,4 @@
 **BC-11 (12 pax)** *[01:02:25]*: And they say, then I don't want this. 
 **BC-11 (12 pax)** *[01:02:26]*: Yeah, yeah, because that's the costly. 
 **BC-11 (12 pax)** *[01:02:29]*: Yeah, I think we have to. 
-**BC-11 (12 pax)** *[01:02:30]*: Oh yeah, sure, of course. Yeah. Happy to, happy to talk some more. 
+**BC-11 (12 pax)** *[01:02:30]*: Oh yeah, sure, of course. Yeah. Happy to, happy to talk some more.

@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-singapore-investor-deck-v21b
+source_url: "https://fonts.googleapis.com\""
+authors: []
+captured_at: "2026-06-26T08:01:01Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-singapore-investor-deck-v21b.html
+swept_at: "2026-06-26T08:01:01Z"
+---
+
+# janus-singapore-investor-deck-v21b
+
 <!DOCTYPE html>
 <!--
   Janus HTML deck - TEMPLATE v2.1 (2026-06-24)
