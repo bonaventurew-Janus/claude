@@ -1,49 +1,49 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 49,
-      "graph-linker": 103,
-      "meeting-intelligence": 37,
-      "orchestrator": 82,
+      "evolution": 51,
+      "graph-linker": 106,
+      "meeting-intelligence": 38,
+      "orchestrator": 83,
       "remediation": 2,
-      "sensitivity-classifier": 22,
+      "sensitivity-classifier": 23,
       "source-discovery": 94
     },
     "by_scope": {
-      "classification": 22,
-      "evolution": 46,
-      "fireflies": 22,
-      "graph": 103,
+      "classification": 23,
+      "evolution": 47,
+      "fireflies": 23,
+      "graph": 106,
       "inbox": 23,
       "laptop": 15,
       "meetings": 16,
-      "queue": 142
+      "queue": 144
     },
-    "generated_at": "2026-06-26T13:00:59Z",
+    "generated_at": "2026-06-26T13:12:50Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
-        "processed": 4,
+        "processed": 2,
         "reason": "apply enrichment digests",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-25T08:08:25Z"
+        "ts": "2026-06-26T13:07:54Z"
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 0,
-        "reason": "Phase7.5 candidate scan ran (9 open-Q all recruiting/CFO, 25 weak/25 edge-gap/25 empty-stub); pulse->private. Edge-subagent SKIPPED: 0 new dept content this fire (all laptop+mtgs went private) + dept-safe AI-concept cluster already densely wired (idempotent), residuals all forbidden-topic (finance/entity-decoupling/recruiting/investor)",
+        "processed": 84,
+        "reason": "evolution candidate scan",
         "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-26T08:10:02Z"
+        "ts": "2026-06-26T13:11:46Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
         "processed": 0,
-        "reason": "best-effort<=10: 5 silent/skipped (H&B x2, Floor-plan, Finance, Marketing-CEO); 3 substantive already pv/private from prior fires (Catch-up CPO interview 01KVR2QEPD, Jake-Wimbush 01KVZ06TZK, Singapore 01KVSB18HN) - all 0 dept-HEAD hits",
+        "reason": "0 new substantive: 5 silent/skipped (H&B Two x2, Floor-plan, Finance, Marketing-CEO), 3 already private from prior fires (Jake-Wimbush, Catch-up CPO, Singapore) - all 0 dept-HEAD hits",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-26T08:08:43Z"
+        "ts": "2026-06-26T13:11:44Z"
       },
       "graph": {
         "agent": "graph-linker",
@@ -51,7 +51,7 @@
         "reason": "ensure missing wikilink stubs",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-26T08:10:03Z"
+        "ts": "2026-06-26T13:12:50Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -78,12 +78,12 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "orchestrator",
-        "processed": 3,
-        "reason": "catch-up: claimed bounded queue slice",
-        "remaining": 0,
+        "agent": "evolution",
+        "processed": 0,
+        "reason": "candidate scan only; edge-subagent skipped (dept-safe AI-concept clusters already densely wired idempotent 0-new; residuals all forbidden-topic recruiting/finance/investor/entity-decoupling; 2 new UK docs not in candidate set). Pulse relocated to private/pulse.",
+        "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-26T13:00:59Z"
+        "ts": "2026-06-26T13:12:41Z"
       }
     },
     "recent_failures": [
@@ -356,16 +356,16 @@
         "ts": "2026-06-26T13:00:59Z"
       }
     ],
-    "records_considered": 389,
+    "records_considered": 397,
     "version": 1
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
   "forensic_summary": {
     "issues_by_category_24h": {
-      "classification": 1,
+      "classification": 0,
       "config": 0,
-      "extraction": 6,
+      "extraction": 5,
       "git": 0,
       "lint": 6,
       "mcp": 0,
@@ -375,8 +375,8 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 23450,
-    "last_run_finished_at": "2026-06-26T13:00:59Z",
+    "last_run_duration_seconds": 23970,
+    "last_run_finished_at": "2026-06-26T13:09:39Z",
     "last_run_started_at": "2026-06-26T06:30:09Z",
     "phases_completed": [
       "2.5",
@@ -441,7 +441,7 @@
       },
       {
         "category": "lint",
-        "count": 5,
+        "count": 6,
         "redacted_summary": "168 entity pages have zero source backlinks",
         "severity": "info"
       }
@@ -462,8 +462,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 1,
-    "info": 11,
-    "warn": 3
+    "info": 10,
+    "warn": 2
   },
   "lint": {
     "broken_wikilinks": 4685,
@@ -516,15 +516,30 @@
     "by_kind": {
       "laptop_file": 2613
     },
-    "done": 789,
-    "drained_at": "2026-06-26T08:05:19.390272+00:00",
+    "done": 792,
+    "drained_at": "2026-06-26T13:09:39.791971+00:00",
     "est_days_to_drain": 0.0,
     "failed": 0,
-    "in_progress": 3,
+    "in_progress": 0,
     "pending": 0,
     "skipped": 1821
   },
   "recent_issues": [
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "lint: errors=132 warnings=4968"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "84 evolution candidates found"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "168 entity pages have zero source backlinks"
+    },
     {
       "category": "extraction",
       "severity": "info",
@@ -534,26 +549,11 @@
       "category": "extraction",
       "severity": "info",
       "summary": "incremental rescan: +3 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=99 warnings=4963"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "84 evolution candidates found"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-06-26T08:11:33.171205+00:00",
+    "fireflies_last_fetched_at": "2026-06-26T13:15:38.577895+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-06-26T13:00:59.452908+00:00",
     "obsidian_last_walked_at": "2026-06-26T13:00:59.452908+00:00"
@@ -580,7 +580,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-06-26T13:00:59Z",
+  "snapshot_at": "2026-06-26T13:15:38Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
