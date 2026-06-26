@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-25_
+_Updated: 2026-06-26_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -798,6 +798,7 @@ _Updated: 2026-06-25_
 
 - [2026-06-04-windows-enrollment-postmortem](lessons/2026-06-04-windows-enrollment-postmortem.md) — **Who:** Bonaventure Wong, Office of CEO. **Repo:** `Janus-com/janus-prime-radiant-office-of-ceo`
 - [2026-06-05-janus-brain-update-aio-report](lessons/2026-06-05-janus-brain-update-aio-report.md) — **Who:** Bonaventure Wong, Office of CEO · **Repo:** `Janus-com/janus-prime-radiant-office-of-ceo`
+- [2026-06-26-janus-brain-v0.4.6-aio-bug-and-ceo-settings-report](lessons/2026-06-26-janus-brain-v0.4.6-aio-bug-and-ceo-settings-report.md) — **For:** Jehad (AIO / repo owner) — to harden `Janusd-io/janus-brain-bootstrap` so the next enrollment + update has zero…
 
 ## Questions
 
