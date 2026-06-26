@@ -26,7 +26,7 @@ people/*/.last-run-diagnostic-report.md
 *.confidential.md
 
 # Local-only skill state (per-clone caches; never relevant to teammates).
-.state/
+.state/*
 .processed/
 
 # Obsidian per-vault config that's machine-specific (workspace layout,
