@@ -1,25 +1,25 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 47,
-      "graph-linker": 102,
-      "meeting-intelligence": 36,
-      "orchestrator": 80,
+      "evolution": 49,
+      "graph-linker": 103,
+      "meeting-intelligence": 37,
+      "orchestrator": 81,
       "remediation": 2,
       "sensitivity-classifier": 22,
       "source-discovery": 91
     },
     "by_scope": {
       "classification": 22,
-      "evolution": 44,
-      "fireflies": 21,
-      "graph": 102,
+      "evolution": 46,
+      "fireflies": 22,
+      "graph": 103,
       "inbox": 22,
       "laptop": 15,
       "meetings": 16,
-      "queue": 138
+      "queue": 139
     },
-    "generated_at": "2026-06-26T08:01:01Z",
+    "generated_at": "2026-06-26T08:10:03Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -31,27 +31,27 @@
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 92,
-        "reason": "evolution candidate scan",
-        "remaining": 92,
+        "processed": 0,
+        "reason": "Phase7.5 candidate scan ran (9 open-Q all recruiting/CFO, 25 weak/25 edge-gap/25 empty-stub); pulse->private. Edge-subagent SKIPPED: 0 new dept content this fire (all laptop+mtgs went private) + dept-safe AI-concept cluster already densely wired (idempotent), residuals all forbidden-topic (finance/entity-decoupling/recruiting/investor)",
+        "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-25T13:08:38Z"
+        "ts": "2026-06-26T08:10:02Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
-        "processed": 1,
-        "reason": "best-effort<=10: 1 new substantive meeting (Jake Wimbush recruitment/IR-candidate convo, confidential) hand-written to private; all other transcripts since 06-15 already pv3/private/silent/dup; Catch-up CPO interview + both P-to-J fids verified 0 dept hits",
+        "processed": 0,
+        "reason": "best-effort<=10: 5 silent/skipped (H&B x2, Floor-plan, Finance, Marketing-CEO); 3 substantive already pv/private from prior fires (Catch-up CPO interview 01KVR2QEPD, Jake-Wimbush 01KVZ06TZK, Singapore 01KVSB18HN) - all 0 dept-HEAD hits",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-25T13:08:26Z"
+        "ts": "2026-06-26T08:08:43Z"
       },
       "graph": {
         "agent": "graph-linker",
         "processed": 0,
-        "reason": "backlink sources to entities",
-        "remaining": 168,
+        "reason": "ensure missing wikilink stubs",
+        "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-25T13:09:26Z"
+        "ts": "2026-06-26T08:10:03Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -80,10 +80,10 @@
       "queue": {
         "agent": "orchestrator",
         "processed": 8,
-        "reason": "catch-up: claimed bounded queue slice",
+        "reason": "completed queue slice; queue drained",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-26T08:01:01Z"
+        "ts": "2026-06-26T08:05:19Z"
       }
     },
     "recent_failures": [
@@ -356,7 +356,7 @@
         "ts": "2026-06-26T08:01:01Z"
       }
     ],
-    "records_considered": 380,
+    "records_considered": 385,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -365,7 +365,7 @@
     "issues_by_category_24h": {
       "classification": 1,
       "config": 0,
-      "extraction": 6,
+      "extraction": 5,
       "git": 0,
       "lint": 8,
       "mcp": 0,
@@ -375,11 +375,12 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 5452,
-    "last_run_finished_at": "2026-06-26T08:01:01Z",
+    "last_run_duration_seconds": 5710,
+    "last_run_finished_at": "2026-06-26T08:05:19Z",
     "last_run_started_at": "2026-06-26T06:30:09Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -461,8 +462,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 1,
-    "info": 12,
-    "warn": 4
+    "info": 10,
+    "warn": 5
   },
   "lint": null,
   "person_slug": "bonaventure-wong",
@@ -470,15 +471,25 @@
     "by_kind": {
       "laptop_file": 2610
     },
-    "done": 781,
-    "drained_at": "2026-06-25T13:05:51.537535+00:00",
+    "done": 789,
+    "drained_at": "2026-06-26T08:05:19.390272+00:00",
     "est_days_to_drain": 0.0,
     "failed": 0,
-    "in_progress": 8,
+    "in_progress": 0,
     "pending": 0,
     "skipped": 1821
   },
   "recent_issues": [
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "lint: errors=99 warnings=4963"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "84 evolution candidates found"
+    },
     {
       "category": "extraction",
       "severity": "info",
@@ -493,21 +504,11 @@
       "category": "other",
       "severity": "info",
       "summary": "<person>: all required checks passed"
-    },
-    {
-      "category": "other",
-      "severity": "error",
-      "summary": "<person>: 6 required check(s) failed"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "incremental rescan: +10 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-06-25T08:20:00+00:00",
+    "fireflies_last_fetched_at": "2026-06-26T08:11:33.171205+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-06-26T08:01:00.825937+00:00",
     "obsidian_last_walked_at": "2026-06-26T08:01:00.825937+00:00"
@@ -534,7 +535,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-06-26T08:01:01Z",
+  "snapshot_at": "2026-06-26T08:11:33Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
