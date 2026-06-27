@@ -1,25 +1,25 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 51,
-      "graph-linker": 106,
-      "meeting-intelligence": 38,
-      "orchestrator": 84,
+      "evolution": 53,
+      "graph-linker": 109,
+      "meeting-intelligence": 39,
+      "orchestrator": 86,
       "remediation": 2,
       "sensitivity-classifier": 23,
       "source-discovery": 97
     },
     "by_scope": {
       "classification": 23,
-      "evolution": 47,
-      "fireflies": 23,
-      "graph": 106,
+      "evolution": 49,
+      "fireflies": 24,
+      "graph": 109,
       "inbox": 24,
-      "laptop": 15,
+      "laptop": 16,
       "meetings": 16,
-      "queue": 147
+      "queue": 148
     },
-    "generated_at": "2026-06-27T08:03:44Z",
+    "generated_at": "2026-06-27T08:13:33Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -31,19 +31,19 @@
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 84,
-        "reason": "evolution candidate scan",
+        "processed": 0,
+        "reason": "candidate scan ran; pulse relocated to private (recruiting/CFO leak). SKIPPED edge-subagent: 0 new dept candidates (starhill already wired w/ related edges); residual 9 open-Q recruiting + 75 forbidden/already-wired backlog",
         "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-26T13:11:46Z"
+        "ts": "2026-06-27T08:10:53Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
         "processed": 0,
-        "reason": "0 new substantive: 5 silent/skipped (H&B Two x2, Floor-plan, Finance, Marketing-CEO), 3 already private from prior fires (Jake-Wimbush, Catch-up CPO, Singapore) - all 0 dept-HEAD hits",
+        "reason": "0 new substantive: 5 silent/skipped (H&B-Two x2, Floor-plan, Finance, Marketing-CEO); 3 already private from prior fires (Jake-Wimbush 01KVZ06TZK, Catch-up/CPO 01KVR2QEPD, Singapore 01KVSB18HN) - all 0 dept-HEAD hits",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-26T13:11:44Z"
+        "ts": "2026-06-27T08:09:47Z"
       },
       "graph": {
         "agent": "graph-linker",
@@ -51,7 +51,7 @@
         "reason": "ensure missing wikilink stubs",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-26T13:12:50Z"
+        "ts": "2026-06-27T08:13:33Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -63,11 +63,11 @@
       },
       "laptop": {
         "agent": "orchestrator",
-        "processed": 9,
-        "reason": "steady-state: 9 Downloads files all confidential (H&B foundation corp set, owner CV, 2 NOC, 2 Singapore investor decks) -> extracted + relocated to private; also remediated pre-tracked root investor-deck leak (v21 pdf+pptx, root html, 22 deck slide-render images) + inbox-sweep article",
+        "processed": 2,
+        "reason": "steady-state slice: starhill REIT research (public equity research, dept@0.9) + steve-gray CV (candidate, relocated private)",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-25T13:06:05Z"
+        "ts": "2026-06-27T08:08:46Z"
       },
       "meetings": {
         "agent": "meeting-intelligence",
@@ -80,10 +80,10 @@
       "queue": {
         "agent": "orchestrator",
         "processed": 2,
-        "reason": "catch-up: claimed bounded queue slice",
+        "reason": "completed queue slice; queue drained",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-27T08:03:44Z"
+        "ts": "2026-06-27T08:08:31Z"
       }
     },
     "recent_failures": [
@@ -356,7 +356,7 @@
         "ts": "2026-06-27T08:03:44Z"
       }
     ],
-    "records_considered": 401,
+    "records_considered": 409,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -367,7 +367,7 @@
       "config": 0,
       "extraction": 4,
       "git": 0,
-      "lint": 7,
+      "lint": 6,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -375,11 +375,12 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 209,
-    "last_run_finished_at": "2026-06-27T08:03:44Z",
+    "last_run_duration_seconds": 496,
+    "last_run_finished_at": "2026-06-27T08:08:31Z",
     "last_run_started_at": "2026-06-27T08:00:15Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -422,6 +423,12 @@
       },
       {
         "category": "lint",
+        "count": 7,
+        "redacted_summary": "168 entity pages have zero source backlinks",
+        "severity": "info"
+      },
+      {
+        "category": "lint",
         "count": 6,
         "redacted_summary": "95 evolution candidates found",
         "severity": "info"
@@ -436,12 +443,6 @@
         "category": "lint",
         "count": 6,
         "redacted_summary": "155 entity pages have zero source backlinks",
-        "severity": "info"
-      },
-      {
-        "category": "lint",
-        "count": 6,
-        "redacted_summary": "168 entity pages have zero source backlinks",
         "severity": "info"
       }
     ],
@@ -462,7 +463,7 @@
     "blocker": 0,
     "error": 0,
     "info": 9,
-    "warn": 2
+    "warn": 1
   },
   "lint": {
     "broken_wikilinks": 4721,
@@ -515,15 +516,25 @@
     "by_kind": {
       "laptop_file": 2616
     },
-    "done": 792,
-    "drained_at": "2026-06-26T13:09:39.791971+00:00",
+    "done": 794,
+    "drained_at": "2026-06-27T08:08:31.616130+00:00",
     "est_days_to_drain": 0.0,
     "failed": 0,
-    "in_progress": 2,
+    "in_progress": 0,
     "pending": 0,
     "skipped": 1822
   },
   "recent_issues": [
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "84 evolution candidates found"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "168 entity pages have zero source backlinks"
+    },
     {
       "category": "extraction",
       "severity": "info",
@@ -538,21 +549,11 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=132 warnings=4968"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "84 evolution candidates found"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-06-26T13:15:38.577895+00:00",
+    "fireflies_last_fetched_at": "2026-06-27T08:18:42.350392+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-06-27T08:03:44.501396+00:00",
     "obsidian_last_walked_at": "2026-06-27T08:03:44.501396+00:00"
@@ -579,7 +580,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-06-27T08:03:44Z",
+  "snapshot_at": "2026-06-27T08:18:42Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
