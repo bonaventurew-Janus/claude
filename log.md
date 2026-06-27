@@ -173,3 +173,9 @@
 - sources filed:     0
 - escalations:       0 (see questions/ingest-*.md)
 - validation errors: 0
+
+## [2026-06-27 12:10] sync | steady-state fire
+- filed source: people/bonaventure-wong/sources/laptop/docs/starhill-global-reit-research.md (public REIT equity research, dept)
+- privacy: relocated re-extracted TAM revenue-model deck to private (orphan _media gate); stripped 6 dangling refs
+- meetings: 0 new (all silent/dup or already private); evolution scan ran (pulse private)
+- validation errors: 0
