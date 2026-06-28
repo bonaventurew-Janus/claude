@@ -1,25 +1,25 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 55,
-      "graph-linker": 110,
-      "meeting-intelligence": 39,
-      "orchestrator": 87,
+      "evolution": 57,
+      "graph-linker": 112,
+      "meeting-intelligence": 40,
+      "orchestrator": 89,
       "remediation": 2,
       "sensitivity-classifier": 23,
-      "source-discovery": 100
+      "source-discovery": 102
     },
     "by_scope": {
       "classification": 23,
-      "evolution": 51,
-      "fireflies": 24,
-      "graph": 110,
-      "inbox": 24,
-      "laptop": 16,
+      "evolution": 52,
+      "fireflies": 25,
+      "graph": 112,
+      "inbox": 25,
+      "laptop": 17,
       "meetings": 16,
-      "queue": 152
+      "queue": 155
     },
-    "generated_at": "2026-06-28T08:00:18Z",
+    "generated_at": "2026-06-28T08:03:34Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -31,27 +31,27 @@
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 0,
-        "reason": "evening fire: candidate scan ran (same 9/25/25/25 backlog as AM); pulse relocated to private (36 leaky terms). SKIPPED edge-subagent: 0 new dept content (0 laptop/0 meetings/0 inbox), residual all forbidden-topic (recruiting/CFO/finance/entity-decoupling) or already-wired AI-concept cluster",
+        "processed": 84,
+        "reason": "evolution candidate scan",
         "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-27T13:03:55Z"
+        "ts": "2026-06-28T08:02:31Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
         "processed": 0,
-        "reason": "0 new substantive: 5 silent/skipped (H&B-Two x2, Floor-plan, Finance, Marketing-CEO); 3 already private from prior fires (Jake-Wimbush 01KVZ06TZK, Catch-up/CPO 01KVR2QEPD, Singapore 01KVSB18HN) - all 0 dept-HEAD hits",
+        "reason": "0 new: 5 silent/skipped, 3 substantive (jake-wimbush/catch-up/singapore) already private from prior fires, 0 dept-HEAD hits",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-27T08:09:47Z"
+        "ts": "2026-06-28T08:03:34Z"
       },
       "graph": {
         "agent": "graph-linker",
         "processed": 0,
-        "reason": "ensure missing wikilink stubs",
-        "remaining": 0,
+        "reason": "backlink sources to entities",
+        "remaining": 168,
         "status": "ok",
-        "ts": "2026-06-27T13:04:15Z"
+        "ts": "2026-06-28T08:03:11Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -59,15 +59,15 @@
         "reason": "inbox sweep",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-27T08:03:44Z"
+        "ts": "2026-06-28T08:02:19Z"
       },
       "laptop": {
         "agent": "orchestrator",
-        "processed": 2,
-        "reason": "steady-state slice: starhill REIT research (public equity research, dept@0.9) + steve-gray CV (candidate, relocated private)",
+        "processed": 0,
+        "reason": "queue drained; incremental rescan added=0; inbox sweep 0 targets",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-27T08:08:46Z"
+        "ts": "2026-06-28T08:03:34Z"
       },
       "meetings": {
         "agent": "meeting-intelligence",
@@ -78,43 +78,15 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "source-discovery",
+        "agent": "evolution",
         "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2616,
-        "status": "warn",
-        "ts": "2026-06-28T08:00:18Z"
+        "reason": "0 new dept content; candidate set identical to prior fires (already-wired AI clusters idempotent, residual open-Qs forbidden-topic); pulse relocated to private, edge-subagent skipped",
+        "remaining": 84,
+        "status": "ok",
+        "ts": "2026-06-28T08:03:34Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {
-            "laptop_file": 10
-          },
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 10,
-        "person": "unknown",
-        "processed": 10,
-        "reason": "incremental queue build",
-        "remaining": 2610,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 3,
-        "status": "warn",
-        "ts": "2026-06-26T06:30:10Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -352,9 +324,35 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-06-28T08:00:18Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2616,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-06-28T08:01:23Z"
       }
     ],
-    "records_considered": 416,
+    "records_considered": 425,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -363,9 +361,9 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 5,
+      "extraction": 4,
       "git": 0,
-      "lint": 6,
+      "lint": 8,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -373,11 +371,12 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 0,
-    "last_run_finished_at": "2026-06-28T08:00:18Z",
+    "last_run_duration_seconds": 65,
+    "last_run_finished_at": "2026-06-28T08:01:23Z",
     "last_run_started_at": "2026-06-28T08:00:18Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -420,7 +419,7 @@
       },
       {
         "category": "lint",
-        "count": 7,
+        "count": 8,
         "redacted_summary": "168 entity pages have zero source backlinks",
         "severity": "info"
       },
@@ -459,7 +458,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 10,
+    "info": 11,
     "warn": 1
   },
   "lint": {
@@ -524,6 +523,16 @@
   },
   "recent_issues": [
     {
+      "category": "lint",
+      "severity": "info",
+      "summary": "168 entity pages have zero source backlinks"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "84 evolution candidates found"
+    },
+    {
       "category": "extraction",
       "severity": "info",
       "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
@@ -537,21 +546,11 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=135 warnings=4973"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "84 evolution candidates found"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-06-27T13:05:17.544019+00:00",
+    "fireflies_last_fetched_at": "2026-06-28T08:04:00.673243+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-06-28T08:01:23.691073+00:00",
     "obsidian_last_walked_at": "2026-06-28T08:01:23.691073+00:00"
@@ -578,7 +577,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-06-28T08:01:23Z",
+  "snapshot_at": "2026-06-28T08:04:00Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
