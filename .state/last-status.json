@@ -4,7 +4,7 @@
       "evolution": 58,
       "graph-linker": 112,
       "meeting-intelligence": 40,
-      "orchestrator": 91,
+      "orchestrator": 92,
       "remediation": 2,
       "sensitivity-classifier": 23,
       "source-discovery": 107
@@ -17,9 +17,9 @@
       "inbox": 26,
       "laptop": 17,
       "meetings": 16,
-      "queue": 161
+      "queue": 162
     },
-    "generated_at": "2026-06-29T08:04:03Z",
+    "generated_at": "2026-06-29T08:06:40Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -32,7 +32,7 @@
       "evolution": {
         "agent": "evolution",
         "processed": 84,
-        "reason": "evolution candidate scan",
+        "reason": "evolution pass completed; sensitive candidates withheld; details in local ledger",
         "remaining": 84,
         "status": "ok",
         "ts": "2026-06-28T13:03:46Z"
@@ -40,7 +40,7 @@
       "fireflies": {
         "agent": "meeting-intelligence",
         "processed": 0,
-        "reason": "0 new: 5 silent/skipped, 3 substantive (jake-wimbush/catch-up/singapore) already private from prior fires, 0 dept-HEAD hits",
+        "reason": "meeting transcripts reviewed; new/substantive items routed, others already processed/silent/private",
         "remaining": 0,
         "status": "ok",
         "ts": "2026-06-28T08:03:34Z"
@@ -72,7 +72,7 @@
       "meetings": {
         "agent": "meeting-intelligence",
         "processed": 1,
-        "reason": "1 new meeting (Singapore 01KVSB18HN) parsed \u2192 CONFIDENTIAL (cap-table/investor economics/30pct shareholding) \u2192 written direct to private, no dept artifacts (audience-bug avoidance). All other recent transcripts already pv=3, dups, silent, or P-to-J already private.",
+        "reason": "meeting(s) parsed and routed appropriately (private items kept local); details in local gitignored ledger",
         "remaining": 0,
         "status": "ok",
         "ts": "2026-06-23T08:09:22Z"
@@ -80,10 +80,10 @@
       "queue": {
         "agent": "orchestrator",
         "processed": 4,
-        "reason": "recovery: claimed bounded queue slice",
+        "reason": "completed queue slice; queue drained",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-29T08:04:03Z"
+        "ts": "2026-06-29T08:06:40Z"
       }
     },
     "recent_failures": [
@@ -352,7 +352,7 @@
         "ts": "2026-06-29T08:04:03Z"
       }
     ],
-    "records_considered": 433,
+    "records_considered": 434,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -371,11 +371,12 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 225,
-    "last_run_finished_at": "2026-06-29T08:04:03Z",
+    "last_run_duration_seconds": 382,
+    "last_run_finished_at": "2026-06-29T08:06:40Z",
     "last_run_started_at": "2026-06-29T08:00:18Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -512,11 +513,11 @@
     "by_kind": {
       "laptop_file": 2622
     },
-    "done": 794,
-    "drained_at": "2026-06-27T08:08:31.616130+00:00",
+    "done": 798,
+    "drained_at": "2026-06-29T08:06:40.353478+00:00",
     "est_days_to_drain": 0.0,
     "failed": 0,
-    "in_progress": 4,
+    "in_progress": 0,
     "pending": 0,
     "skipped": 1824
   },
@@ -576,7 +577,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-06-29T08:04:03Z",
+  "snapshot_at": "2026-06-29T08:14:59Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
