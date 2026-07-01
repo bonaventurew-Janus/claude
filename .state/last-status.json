@@ -1,9 +1,9 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 62,
+      "evolution": 64,
       "graph-linker": 116,
-      "meeting-intelligence": 42,
+      "meeting-intelligence": 43,
       "orchestrator": 99,
       "remediation": 2,
       "sensitivity-classifier": 23,
@@ -11,15 +11,15 @@
     },
     "by_scope": {
       "classification": 23,
-      "evolution": 57,
-      "fireflies": 27,
+      "evolution": 59,
+      "fireflies": 28,
       "graph": 116,
       "inbox": 28,
       "laptop": 20,
       "meetings": 16,
       "queue": 170
     },
-    "generated_at": "2026-07-01T14:24:10Z",
+    "generated_at": "2026-07-01T14:28:02Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -35,15 +35,15 @@
         "reason": "evolution pass completed; sensitive candidates withheld; details in local ledger",
         "remaining": 84,
         "status": "ok",
-        "ts": "2026-06-29T13:07:07Z"
+        "ts": "2026-07-01T14:28:02Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
         "processed": 0,
-        "reason": "last-7d window: all transcripts silent/skipped or already processed in prior fires; 0 new substantive",
+        "reason": "last-7d transcripts: 7 silent/skipped, 2 already handled privately; no new substantive meetings",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-06-29T13:06:31Z"
+        "ts": "2026-07-01T14:26:19Z"
       },
       "graph": {
         "agent": "graph-linker",
@@ -354,7 +354,7 @@
         "ts": "2026-07-01T14:12:45Z"
       }
     ],
-    "records_considered": 457,
+    "records_considered": 460,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -365,7 +365,7 @@
       "config": 0,
       "extraction": 2,
       "git": 0,
-      "lint": 1,
+      "lint": 2,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -422,14 +422,14 @@
       {
         "category": "lint",
         "count": 9,
-        "redacted_summary": "lint errors exceed threshold (>50)",
-        "severity": "warn"
+        "redacted_summary": "84 evolution candidates found",
+        "severity": "info"
       },
       {
         "category": "lint",
-        "count": 8,
-        "redacted_summary": "84 evolution candidates found",
-        "severity": "info"
+        "count": 9,
+        "redacted_summary": "lint errors exceed threshold (>50)",
+        "severity": "warn"
       },
       {
         "category": "lint",
@@ -460,7 +460,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 3,
+    "info": 4,
     "warn": 0
   },
   "lint": {
@@ -527,6 +527,11 @@
     {
       "category": "lint",
       "severity": "info",
+      "summary": "84 evolution candidates found"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
       "summary": "168 entity pages have zero source backlinks"
     },
     {
@@ -543,11 +548,6 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=156 warnings=5015"
     }
   ],
   "rescan": {
@@ -579,7 +579,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-07-01T14:24:10Z",
+  "snapshot_at": "2026-07-01T14:28:03Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
