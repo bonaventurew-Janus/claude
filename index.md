@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-06-26_
+_Updated: 2026-07-01_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -825,3 +825,4 @@ _Updated: 2026-06-26_
 
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [bonaventure-wong](bonaventure-wong.md) — 
+- [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer
