@@ -1,32 +1,56 @@
 # TASKS
 
-_Last updated: 2026-06-30 — seeded from inbox email + folder triage_
+_Last updated: 2026-07-01 — refreshed from inbox scan_
 
-## Active — action on you
+## 🔴 Approvals waiting on you (Airwallex — month-end, time-sensitive)
 
-- [ ] **Approve Airwallex transfer** to WeWork Middle East DWTC FZE (submitted by Ann Greed) — ref P260625-ZJE2O5J
-- [ ] **Pay Airwallex reimbursement** — AED 1,365.59 (your own, submitted 20 Jun)
-- [ ] **Clear Airwallex backlog** — 12 open tasks / card expenses to approve in Janus Digital Global org
-- [ ] **Fix recurring card spending-limit failures** (Asana $269.80, Monday.com €70, Hostinger $73.99) — raise limit with Ann; payments still bouncing
-- [ ] **Complete Cayman compliance questionnaire** — Ascentium / Kelly Yuen (passport + address proof already sent for Theresa)
-- [ ] **Provide UAE Corporate Tax authorised-signatory details + supporting docs** — kounted.ae (must also reflect on company licence) — ref #1609625
-- [ ] **Reply to Chao Xiao (SVP)** — LinkedIn, flagged twice as waiting
+- [ ] **Approve batch: "30th June Salaries Global"** — B260629-N4XYJ29
+- [ ] **Approve batch: "Singapore Salaries June 2026"** — B260629-TSPPTEI
+- [ ] **Approve transfer to Ascentium (Cayman) Ltd** — P260629-ETG25CV (Cayman incorporation fee)
+- [ ] **Approve transfer to Janus Digital Singapore Pte Ltd** — P260629-ZQV43BW
+- [ ] **Approve transfers to Ting Wen Wong** — P260630-MF84XS7 and P260630-32PZH7C
+- [ ] **Approve transfer to WeWork Middle East DWTC FZE** — P260625-ZJE2O5J (from last week)
+- [ ] **Clear remaining Airwallex backlog** — reimbursement AED 1,365.59 + open card expenses
 
-## Active — in motion / follow-up
+## 🟠 Sign / decide (internal — Theresa)
 
-- [ ] **Steve Gray hire** (Chief Platform Officer, relocating UAE) — CV received & forwarded to Theresa; drive HR next steps
-- [ ] **PAG / Aadi Susanto** — awaiting his revert re: Newland Commercial Management (intro via Michael Yeh)
-- [ ] **YTL / Starhill (Jonathan Kuah)** — Joyce scheduling Mon/Tue next week; "Introduction – Starhill Global" invite Tue 30 Jun 11:00 GST
-- [ ] **Keppel (Shaw Xiao)** — meeting Thursday; agenda sent by Rosa
+- [ ] **Steve Gray contract** — review & approve (AED 65K salary, 0.25% equity)
+- [ ] **Jon Austin part-time Mission+ agreement** — effective 1 Jul; sign if OK
+- [ ] **Jon Austin Mission Agreement (updated)** — IP + confidentiality clause added; decide whether to also have Jon sign our NDA
+- [ ] **Pay June CPF contributions** — Theresa requested; CPF EZPay file already submitted (202601111E-PTE-01)
+- [ ] **Airwallex admin** (from Asana): add Ann to bank account access for CPF; add Joyce so Singapore CEO can approve local SG expenses
 
-## Inbox folder — filing
+## 🟡 Compliance / admin
 
-- [ ] **Process 25 Jun catch-up transcript** (`-PlaceHolder-Janus-digitial-catch-up…md`) → summarise into meeting notes
-- [ ] **File PAG dossier** (`PAG Private Equity Research Outline.docx`) → PAG project
-- [ ] **File investor deck** (`janus-singapore-investor-deck-v21b.html`) → fundraising materials
-- [ ] **Remove duplicate clippings** (MGX/DayOne, Jane Street) — already swept to `sources/articles/`
+- [ ] **DWTC visa cancellation (Siamen Tarskikh)** — app 260629-000293 returned twice; attach current DWTC-issued visa copy to finalise
+- [ ] **UOB corporate bank account questionnaire** — complete & return (Joyce sent; birthplace Abu Dhabi + other citizenships noted)
+- [ ] **1Password** — complete account recovery for Andrew Soane (he's locked out)
+- [ ] **UAE Corporate Tax signatory details** — provide to kounted.ae + reflect on licence (ref #1609625)
+- [ ] **monday.com (enreap/Dhawal)** — respond re: requirements, or decline
 
-## Calendar — next week
+## 🟢 Deals / relationships (in motion)
 
-- Mon 29 Jun: IT Meeting (11:45); Emma McCall – Head of Certification/Training (14:00); AI Native–CEO 15:00 _(declined by Michael, on leave)_
-- Tue 30 Jun: Starhill Global intro (11:00)
+- [ ] **PAG meeting** — Tue 7 Jul 12:00–13:30 GST (Andrew Soane accepted); prep from PAG dossier
+- [ ] **Keppel** — first leadership meeting done (26 Jun); Joyce sent recap, Bryan Ong looped in wider team; NDA reviewed as standard. **SG trip Mon rescheduled** — Joyce to confirm new dates
+- [ ] **Starhill / YTL (Jonathan Kuah)** — intro meeting held 30 Jun (Fireflies recap available)
+- [ ] **Steve Gray hire** — contract now in hand (see sign list above)
+- [ ] **ISO 9001 project (Christophe / c_laiwai)** — proposal expected in a few days; await
+- [ ] **Kelvin Tan (Audax)** — "Dinner in SG" invite (27 Jun); reply
+
+## Inbox folder — filing (from last ingest)
+
+- [ ] Process 25 Jun catch-up transcript → meeting notes
+- [ ] File PAG dossier → PAG project (needed for 7 Jul meeting)
+- [ ] File investor deck v21b → fundraising materials
+- [ ] Remove duplicate clippings (MGX/DayOne, Jane Street)
+
+## ✅ Done since last update
+
+- Cayman incorporation compliance review **approved**; invoice paid, Ascentium proceeding once funds land
+- Keppel & Starhill meetings held
+
+## 🗓 Travel next week
+
+- Grand Hyatt Hong Kong: 7–15 Jul (conf #24705160)
+- UrCove Shanghai Jing'an: booked/updated
+- Grand Hyatt Singapore: one stay cancelled, another updated — confirm against rescheduled SG trip
