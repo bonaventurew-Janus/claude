@@ -6,7 +6,7 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 confidence: low
-sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-04-09-you-approval-is-required-for-payment]
+sources: [2026-04-09-you-approval-is-required-for-payment, 2026-05-14-m365-licenses-invoice-approval-request]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
 - [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

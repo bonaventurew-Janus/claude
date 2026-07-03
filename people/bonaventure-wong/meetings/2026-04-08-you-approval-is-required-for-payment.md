@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Largely unintelligible transcript of a short approval-request session; minimal content captured — low information density, marked dept for consistency."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3

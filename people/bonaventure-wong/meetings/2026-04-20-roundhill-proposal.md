@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Internal pitch-prep session for Round Hill Capital covering deal scope, opex savings, and deck strategy — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3

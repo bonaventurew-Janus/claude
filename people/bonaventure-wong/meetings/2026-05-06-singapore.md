@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Investor debrief and equity structure discussion with Singapore market lead; covers investor relations and fundraising pipeline — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
 parser_version: 3

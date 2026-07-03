@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "1:1 with incoming CLO candidate covering legal/IP structure, geopolitical risk, and market strategy — business-confidential; contains strategic discussion but no personal financial or medical data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:05Z"
 parser_version: 3

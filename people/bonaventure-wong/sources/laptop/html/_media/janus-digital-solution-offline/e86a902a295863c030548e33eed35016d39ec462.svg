@@ -1,0 +1,11 @@
+<svg viewbox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0f1e3d" />
+    <g transform="translate(600 400)">
+      <circle r="180" fill="none" stroke="#e8913a" stroke-width="6" opacity="0.4"></circle>
+      <circle r="130" fill="none" stroke="#e8913a" stroke-width="6" opacity="0.7"></circle>
+      <circle r="80" fill="#e8913a"></circle>
+      <text x="0" y="14" text-anchor="middle" fill="#0f1e3d" font-family="system-ui" font-weight="800" font-size="44">J</text>
+    </g>
+    <text x="600" y="640" text-anchor="middle" fill="#fff" font-family="system-ui" font-weight="700" font-size="36" letter-spacing="4">JANUS</text>
+    <text x="600" y="680" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="system-ui" font-size="18" letter-spacing="2">Digital Solution</text>
+  </svg>

@@ -1,0 +1,9 @@
+<svg viewbox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0f1e3d" />
+    <rect x="300" y="250" width="180" height="300" rx="14" fill="#1a365d" />
+    <rect x="510" y="250" width="180" height="300" rx="14" fill="#1a365d" />
+    <rect x="720" y="250" width="180" height="300" rx="14" fill="#1a365d" stroke="#e8913a" stroke-width="4" />
+    <text x="600" y="180" font-family="-apple-system,sans-serif" font-size="56" font-weight="800" fill="#ffffff" text-anchor="middle">NOI</text>
+    <text x="810" y="420" font-family="monospace" font-size="40" font-weight="800" fill="#f5b041" text-anchor="middle">£468k</text>
+    <circle cx="900" cy="250" r="10" fill="#10b981"></circle>
+  </svg>

@@ -8,6 +8,13 @@
 # scored `self` or `confidential` (or `dept` below 0.7 confidence) here.
 people/*/private/
 
+# Extraction quarantine. Phase 4.5 extracts raw content (incl. _media/ image
+# dirs) here BEFORE sensitivity classification; the Phase 6 applier promotes
+# only classified .md out to sources/ (dept) or private/ (confidential).
+# Leftover quarantine _media/ bypasses the router and has leaked confidential
+# chart images into the dept repo — keep the whole quarantine strictly local.
+people/*/.incoming/
+
 # Items the parser still wants a human to review before they're shareable.
 people/*/.review-queue.md
 

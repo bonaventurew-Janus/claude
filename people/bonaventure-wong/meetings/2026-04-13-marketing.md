@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Marketing onboarding and strategy session covering go-to-market, capital raising, and platform positioning — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3

@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "ISO implementation working session covering process encoding, document control, and AI-tool evaluation — operational, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
 parser_version: 3

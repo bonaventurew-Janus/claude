@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Office services discussion with WeWork about HVAC issues and service credits; covers office lease experience — business-operational, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3

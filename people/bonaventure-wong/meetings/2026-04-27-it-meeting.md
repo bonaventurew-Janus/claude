@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "IT status review covering AWS migration costs, Windows licensing, and vendor payment setup — business-operational, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:07Z"
 parser_version: 3

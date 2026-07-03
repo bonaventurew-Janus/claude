@@ -5,7 +5,7 @@ slug: real-time-audit
 created: 2026-04-27
 updated: 2026-04-27
 confidence: low
-sources: [data-integrity-auditing-2, janus-why-stay-connected-2, janus-why-stay-connected, data-integrity-auditing, 2026-04-27-ai-native-ceo]
+sources: [2026-04-27-ai-native-ceo, data-integrity-auditing-2, janus-why-stay-connected-2, janus-why-stay-connected, data-integrity-auditing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,8 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`
 - [[data-integrity-auditing-2]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing-2.md`
 - [[janus-why-stay-connected-2]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected-2.md`
 - [[janus-why-stay-connected]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected.md`
 - [[data-integrity-auditing]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing.md`
-- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`

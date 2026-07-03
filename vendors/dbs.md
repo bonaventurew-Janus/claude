@@ -6,7 +6,7 @@ created: 2026-05-05
 updated: 2026-05-05
 status: active
 confidence: low
-sources: [company-setup-weekly-deck-pptx, 2026-05-05-singapore-market]
+sources: [2026-05-05-singapore-market, company-setup-weekly-deck-pptx]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
+- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`

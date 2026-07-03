@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "CEO briefing of incoming Singapore market lead covering company progress, fundraising pipeline, and hiring strategy — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:08Z"
 parser_version: 3

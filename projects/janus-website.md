@@ -7,7 +7,7 @@ updated: 2026-04-21
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [discuss-agree-latest-druul-creative-work-9675f679-2ce5, 2026-04-21-marketing]
+sources: [2026-04-21-marketing, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`
+- [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`

@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Short procurement-approval discussion about Microsoft Office/Windows licenses; covers budget and procurement decisions — business-confidential, no personal financial or medical data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3

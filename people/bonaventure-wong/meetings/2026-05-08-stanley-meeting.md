@@ -13,7 +13,9 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "Short meeting between CEO and Stanley Wang (71 Capital); transcript not captured. Marked dept for consistency."
 task_tracker: none
+related: [stanley-wang, 71-capital]
 ---
 
 # Stanley meeting

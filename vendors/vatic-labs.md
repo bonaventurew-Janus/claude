@@ -6,7 +6,7 @@ created: 2026-02-09
 updated: 2026-02-09
 status: active
 confidence: low
-sources: [2026-02-09-christos-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-christos-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`

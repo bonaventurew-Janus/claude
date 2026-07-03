@@ -12,6 +12,7 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sensitivity_reason: "External CTO candidate recruiting conversation covering role scope, proptech product, and go-to-market — business-confidential, no personal salary or compensation details."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:10Z"
 parser_version: 3

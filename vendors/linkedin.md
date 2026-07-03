@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-12-druul-proposals-reit-bd, 2026-05-04-townhall, 2026-06-08-marketing-ceo, 2026-04-13-marketing]
+sources: [2026-05-04-townhall, 2026-04-13-marketing, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,7 +21,7 @@ LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recr
 
 ## Sources
 
-- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
-- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
