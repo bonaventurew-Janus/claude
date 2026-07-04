@@ -367,9 +367,9 @@
     "issues_by_category_24h": {
       "classification": 3,
       "config": 0,
-      "extraction": 5,
+      "extraction": 4,
       "git": 0,
-      "lint": 10,
+      "lint": 9,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -401,6 +401,12 @@
       },
       {
         "category": "lint",
+        "count": 12,
+        "redacted_summary": "<person:99> lint pass complete",
+        "severity": "info"
+      },
+      {
+        "category": "lint",
         "count": 11,
         "redacted_summary": "168 entity pages have zero source backlinks",
         "severity": "info"
@@ -412,9 +418,9 @@
         "severity": "info"
       },
       {
-        "category": "lint",
-        "count": 11,
-        "redacted_summary": "<person:99> lint pass complete",
+        "category": "extraction",
+        "count": 10,
+        "redacted_summary": "incremental rescan: +1 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
         "severity": "info"
       },
       {
@@ -428,12 +434,6 @@
         "count": 9,
         "redacted_summary": "meeting subagent reported errors: <file>.json",
         "severity": "error"
-      },
-      {
-        "category": "extraction",
-        "count": 9,
-        "redacted_summary": "incremental rescan: +1 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "severity": "info"
       },
       {
         "category": "lint",
@@ -464,30 +464,30 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 1,
-    "info": 14,
+    "info": 12,
     "warn": 3
   },
   "lint": {
-    "broken_wikilinks": 4933,
+    "broken_wikilinks": 5100,
     "by_category": {
       "audience_valid": 5,
       "departments_in_vocab": 6,
       "frontmatter_present": 17,
       "log_legacy": 1,
-      "orphan": 8,
+      "orphan": 9,
       "related_resolve": 4,
-      "required_fields": 202,
+      "required_fields": 204,
       "slug_discipline": 1,
       "slug_matches_filename": 9,
       "slug_unique": 148,
       "sources_resolve": 6,
-      "type_set": 7,
-      "wikilinks_resolve": 4933
+      "type_set": 8,
+      "wikilinks_resolve": 5100
     },
-    "errors": 234,
-    "missing_frontmatter": 219,
-    "orphan_pages": 8,
-    "ran_at": "2026-07-02T15:10:35Z",
+    "errors": 237,
+    "missing_frontmatter": 221,
+    "orphan_pages": 9,
+    "ran_at": "2026-07-03T14:54:43Z",
     "stale_pages": 0,
     "top_offenders": [
       {
@@ -507,27 +507,37 @@
         "issues": 173
       },
       {
-        "file": "people\\bonaventure-wong\\private\\people\\bonaventure-wong\\sources\\laptop\\pdfs\\<file>.md",
-        "issues": 90
+        "file": "people\\bonaventure-wong\\private\\sources\\laptop\\pdfs\\<file>.md",
+        "issues": 122
       }
     ],
     "version": 1,
-    "warnings": 5113
+    "warnings": 5281
   },
   "person_slug": "bonaventure-wong",
   "queue": {
     "by_kind": {
-      "laptop_file": 2661
+      "laptop_file": 2662
     },
     "done": 835,
     "drained_at": "2026-07-03T14:27:28.452320+00:00",
-    "est_days_to_drain": 0.0,
+    "est_days_to_drain": 0.5,
     "failed": 0,
     "in_progress": 0,
-    "pending": 0,
+    "pending": 1,
     "skipped": 1826
   },
   "recent_issues": [
+    {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +1 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> lint pass complete"
+    },
     {
       "category": "lint",
       "severity": "info",
@@ -542,24 +552,14 @@
       "category": "classification",
       "severity": "error",
       "summary": "PRIVACY: <file>.py + index generator scan private/, leaking confidential slugs/paths into <person> pulse + index + <person>"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=285 warnings=5309"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "109 entity pages got refreshed Sources sections"
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-03T14:54:40.523201+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-03T14:18:10.666007+00:00",
-    "obsidian_last_walked_at": "2026-07-03T14:18:10.666007+00:00"
+    "laptop_last_walked_at": "2026-07-04T09:01:11.579116+00:00",
+    "obsidian_last_walked_at": "2026-07-04T09:01:11.579116+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -583,7 +583,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.4.6",
-  "snapshot_at": "2026-07-03T14:54:40Z",
+  "snapshot_at": "2026-07-04T09:01:11Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
