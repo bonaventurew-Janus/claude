@@ -5,7 +5,7 @@ slug: ai-native-office
 created: 2026-04-09
 updated: 2026-04-09
 confidence: low
-sources: [janus-digital-head-of-ai-office-jd, janus-digital-head-of-ai-native-jd]
+sources: [janus-ai-native-video-script, janus-digital-head-of-ai-office-jd, janus-digital-head-of-ai-native-jd]
 related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
+- [[janus-ai-native-video-script]] — `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
 - [[janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
 - [[janus-digital-head-of-ai-native-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-native-jd.md`
