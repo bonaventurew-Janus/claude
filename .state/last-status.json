@@ -371,9 +371,9 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 4,
+      "extraction": 5,
       "git": 0,
-      "lint": 3,
+      "lint": 4,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -399,7 +399,7 @@
       },
       {
         "category": "security",
-        "count": 3,
+        "count": 4,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -528,30 +528,30 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 2,
-    "info": 7,
+    "info": 9,
     "warn": 0
   },
   "lint": {
-    "broken_wikilinks": 694,
+    "broken_wikilinks": 695,
     "by_category": {
-      "audience_valid": 5,
+      "audience_valid": 6,
       "departments_in_vocab": 6,
       "frontmatter_present": 4,
       "log_legacy": 1,
       "orphan": 10,
       "related_resolve": 2,
-      "required_fields": 129,
+      "required_fields": 131,
       "slug_discipline": 1,
       "slug_matches_filename": 6,
       "slug_unique": 148,
       "sources_resolve": 1,
-      "type_set": 10,
-      "wikilinks_resolve": 694
+      "type_set": 11,
+      "wikilinks_resolve": 695
     },
-    "errors": 220,
-    "missing_frontmatter": 133,
+    "errors": 221,
+    "missing_frontmatter": 135,
     "orphan_pages": 10,
-    "ran_at": "2026-07-10T08:11:20Z",
+    "ran_at": "2026-07-10T13:51:56Z",
     "stale_pages": 0,
     "top_offenders": [
       {
@@ -576,36 +576,26 @@
       }
     ],
     "version": 1,
-    "warnings": 797
+    "warnings": 801
   },
   "person_slug": "bonaventure-wong",
   "queue": {
     "by_kind": {
-      "laptop_file": 2709
+      "laptop_file": 2727
     },
     "done": 858,
     "drained_at": "2026-07-10T13:41:32.327350+00:00",
-    "est_days_to_drain": 0.0,
+    "est_days_to_drain": 0.5,
     "failed": 0,
     "in_progress": 0,
-    "pending": 0,
-    "skipped": 1851
+    "pending": 15,
+    "skipped": 1854
   },
   "recent_issues": [
     {
-      "category": "lint",
-      "severity": "info",
-      "summary": "92 evolution candidates found"
-    },
-    {
       "category": "extraction",
       "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "incremental rescan: +1 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+      "summary": "incremental rescan: +18 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
     },
     {
       "category": "security",
@@ -616,14 +606,24 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "92 evolution candidates found"
+    },
+    {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-10T13:51:52.404932+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-10T13:39:46.043261+00:00",
-    "obsidian_last_walked_at": "2026-07-10T13:39:46.043261+00:00"
+    "laptop_last_walked_at": "2026-07-11T08:00:20.632465+00:00",
+    "obsidian_last_walked_at": "2026-07-11T08:00:20.632465+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -647,7 +647,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.5.5",
-  "snapshot_at": "2026-07-10T13:51:52Z",
+  "snapshot_at": "2026-07-11T08:00:20Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
