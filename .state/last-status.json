@@ -369,14 +369,14 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 5,
+      "extraction": 6,
       "git": 0,
-      "lint": 5,
+      "lint": 6,
       "mcp": 0,
       "other": 0,
       "path": 0,
       "scope": 0,
-      "security": 2,
+      "security": 3,
       "subagent": 0
     },
     "last_run_duration_seconds": 569,
@@ -397,7 +397,7 @@
       },
       {
         "category": "security",
-        "count": 4,
+        "count": 5,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -525,8 +525,8 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 2,
-    "info": 10,
+    "error": 3,
+    "info": 12,
     "warn": 0
   },
   "lint": {
@@ -541,7 +541,7 @@
       "required_fields": 131,
       "slug_discipline": 1,
       "slug_matches_filename": 6,
-      "slug_unique": 148,
+      "slug_unique": 154,
       "sources_resolve": 1,
       "type_set": 11,
       "wikilinks_resolve": 695
@@ -549,7 +549,7 @@
     "errors": 221,
     "missing_frontmatter": 135,
     "orphan_pages": 10,
-    "ran_at": "2026-07-10T13:51:56Z",
+    "ran_at": "2026-07-11T08:15:20Z",
     "stale_pages": 0,
     "top_offenders": [
       {
@@ -574,22 +574,37 @@
       }
     ],
     "version": 1,
-    "warnings": 801
+    "warnings": 807
   },
   "person_slug": "bonaventure-wong",
   "queue": {
     "by_kind": {
-      "laptop_file": 2727
+      "laptop_file": 2729
     },
     "done": 873,
     "drained_at": "2026-07-11T08:09:49.259030+00:00",
-    "est_days_to_drain": 0.0,
+    "est_days_to_drain": 0.5,
     "failed": 0,
     "in_progress": 0,
-    "pending": 0,
+    "pending": 2,
     "skipped": 1854
   },
   "recent_issues": [
+    {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +2 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "security",
+      "severity": "error",
+      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> lint pass complete"
+    },
     {
       "category": "lint",
       "severity": "info",
@@ -599,29 +614,14 @@
       "category": "lint",
       "severity": "info",
       "summary": "8 entity pages got refreshed Sources sections"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "167 entity pages have zero source backlinks"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "slug collisions <person> for 4 files"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-11T08:15:17.458228+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-11T08:03:51.211200+00:00",
-    "obsidian_last_walked_at": "2026-07-11T08:03:51.211200+00:00"
+    "laptop_last_walked_at": "2026-07-11T13:00:21.459499+00:00",
+    "obsidian_last_walked_at": "2026-07-11T13:00:21.459499+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -645,7 +645,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.5.5",
-  "snapshot_at": "2026-07-11T08:15:17Z",
+  "snapshot_at": "2026-07-11T13:00:21Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
