@@ -367,7 +367,7 @@
       "config": 0,
       "extraction": 3,
       "git": 0,
-      "lint": 9,
+      "lint": 6,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -522,7 +522,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 2,
-    "info": 12,
+    "info": 9,
     "warn": 0
   },
   "lint": {
@@ -614,7 +614,7 @@
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-07-12T08:13:42.296659+00:00",
+    "fireflies_last_fetched_at": "2026-07-12T13:11:35.498937+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-07-12T13:00:24.056176+00:00",
     "obsidian_last_walked_at": "2026-07-12T13:00:24.056176+00:00"
@@ -641,7 +641,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.5.5",
-  "snapshot_at": "2026-07-12T13:08:59Z",
+  "snapshot_at": "2026-07-12T13:11:35Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
