@@ -1,1 +1,8 @@
-{}
+{
+  "newFileLocation": "root",
+  "mobilePullAction": "workspace:goto-tab-4",
+  "userIgnoreFilters": null,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "absolute"
+}

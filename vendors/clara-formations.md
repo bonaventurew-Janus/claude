@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
-sources: []
+sources: [2026-adgm-financial-reporting-information-sheet]
 related: [adgm, market-by-market-spv, singapore-entity, hub-and-spoke-entity-structure]
 departments: [office-of-ceo]
 ---
@@ -36,3 +36,7 @@ Clara is an ADGM-licensed Company Service Provider (CSP) used by Janus Digital G
 
 - Clara has sole access to the ADGM portal for integrity of records; Janus can view its own data via the Clara Platform.
 - Corporate tax registration with the UAE FTA must be handled directly by the SPV within 3 months of incorporation; Clara does not manage the FTA portal.
+
+## Sources
+
+- [[2026-adgm-financial-reporting-information-sheet]] — `people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet.md`
