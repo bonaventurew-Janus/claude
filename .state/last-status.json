@@ -1,25 +1,25 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 84,
+      "evolution": 86,
       "graph-linker": 131,
       "meeting-intelligence": 52,
       "orchestrator": 129,
       "remediation": 2,
       "sensitivity-classifier": 24,
-      "source-discovery": 149
+      "source-discovery": 151
     },
     "by_scope": {
       "classification": 24,
-      "evolution": 77,
+      "evolution": 79,
       "fireflies": 37,
       "graph": 131,
-      "inbox": 38,
+      "inbox": 39,
       "laptop": 29,
       "meetings": 16,
-      "queue": 219
+      "queue": 220
     },
-    "generated_at": "2026-07-12T08:10:03Z",
+    "generated_at": "2026-07-12T13:07:41Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -31,11 +31,11 @@
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 92,
-        "reason": "evolution candidate scan",
+        "processed": 0,
+        "reason": "steady-state 2nd fire: candidate scan run; edge-subagent skipped (identical backlog wired earlier same day, no new dept content this fire); maintenance pulse routed to private",
         "remaining": 92,
         "status": "ok",
-        "ts": "2026-07-12T08:09:43Z"
+        "ts": "2026-07-12T13:07:41Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
@@ -59,7 +59,7 @@
         "reason": "inbox sweep",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-12T08:04:26Z"
+        "ts": "2026-07-12T13:03:35Z"
       },
       "laptop": {
         "agent": "orchestrator",
@@ -78,43 +78,15 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "orchestrator",
-        "processed": 5,
-        "reason": "completed queue slice; queue drained",
-        "remaining": 0,
-        "status": "ok",
-        "ts": "2026-07-12T08:07:25Z"
+        "agent": "source-discovery",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2734,
+        "status": "warn",
+        "ts": "2026-07-12T13:00:24Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {
-            "laptop_file": 4
-          },
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 4,
-        "person": "bonaventure-wong",
-        "processed": 4,
-        "reason": "incremental queue build",
-        "remaining": 2708,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 2,
-        "status": "warn",
-        "ts": "2026-07-10T08:00:24Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -356,9 +328,35 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-07-12T08:04:26Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2734,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-07-12T13:00:24Z"
       }
     ],
-    "records_considered": 571,
+    "records_considered": 575,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -367,9 +365,9 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 4,
+      "extraction": 3,
       "git": 0,
-      "lint": 8,
+      "lint": 9,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -377,8 +375,8 @@
       "security": 2,
       "subagent": 0
     },
-    "last_run_duration_seconds": 424,
-    "last_run_finished_at": "2026-07-12T08:07:25Z",
+    "last_run_duration_seconds": 18003,
+    "last_run_finished_at": "2026-07-12T13:00:24Z",
     "last_run_started_at": "2026-07-12T08:00:21Z",
     "phases_completed": [
       "2.5",
@@ -395,7 +393,7 @@
       },
       {
         "category": "security",
-        "count": 6,
+        "count": 7,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -532,7 +530,7 @@
     "by_category": {
       "audience_valid": 6,
       "departments_in_vocab": 6,
-      "frontmatter_present": 5,
+      "frontmatter_present": 7,
       "log_legacy": 1,
       "orphan": 10,
       "related_resolve": 2,
@@ -544,10 +542,10 @@
       "type_set": 11,
       "wikilinks_resolve": 695
     },
-    "errors": 222,
-    "missing_frontmatter": 136,
+    "errors": 224,
+    "missing_frontmatter": 138,
     "orphan_pages": 10,
-    "ran_at": "2026-07-11T13:15:24Z",
+    "ran_at": "2026-07-12T08:13:45Z",
     "stale_pages": 0,
     "top_offenders": [
       {
@@ -594,32 +592,32 @@
       "summary": "92 evolution candidates found"
     },
     {
-      "category": "lint",
-      "severity": "info",
-      "summary": "6 entity pages got refreshed Sources sections"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "166 entity pages have zero source backlinks"
-    },
-    {
       "category": "extraction",
       "severity": "info",
       "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
     },
     {
-      "category": "extraction",
+      "category": "security",
+      "severity": "error",
+      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+    },
+    {
+      "category": "lint",
       "severity": "info",
-      "summary": "incremental rescan: +5 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+      "summary": "<person> lint pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "92 evolution candidates found"
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-12T08:13:42.296659+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-12T08:04:25.823098+00:00",
-    "obsidian_last_walked_at": "2026-07-12T08:04:25.823098+00:00"
+    "laptop_last_walked_at": "2026-07-12T13:00:24.056176+00:00",
+    "obsidian_last_walked_at": "2026-07-12T13:00:24.056176+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -643,7 +641,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.5.5",
-  "snapshot_at": "2026-07-12T08:13:42Z",
+  "snapshot_at": "2026-07-12T13:08:59Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
