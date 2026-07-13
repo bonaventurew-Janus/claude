@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-03_
+_Updated: 2026-07-13_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -119,7 +119,7 @@ _Updated: 2026-07-03_
 - [jll-spark](vendors/jll-spark.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [jll-technology](vendors/jll-technology.md) — JLL Technology is the technology arm of property manager [[jll]], one of the largest integrated asset-management solution providers.… [active, 0.5]
 - [johnson-control](vendors/johnson-control.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [johnson-controls](vendors/johnson-controls.md) — - [[bca-greenmark-2021-nrb-scoring-breakdown-2]] — `people/bonaventure-wong/sources/laptop/sheets/bca-greenmark-2021-nrb-scoring-breakdown-2.md` [active, 0.5]
+- [johnson-controls](vendors/johnson-controls.md) — - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md` [active, 0.5]
 - [kepler](vendors/kepler.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [keppel-reit](vendors/keppel-reit.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -820,8 +820,11 @@ _Updated: 2026-07-03_
 
 - [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
+
 ## Other
 
+- [2026-06-04](2026-06-04.md) — 
+- [2026-07-12](2026-07-12.md) — 
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [Welcome to OUE REIT](Clippings/Welcome to OUE REIT.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
 - [bonaventure-wong](bonaventure-wong.md) — 
