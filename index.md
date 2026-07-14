@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-13_
+_Updated: 2026-07-14_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
