@@ -1,49 +1,49 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 87,
-      "graph-linker": 136,
-      "meeting-intelligence": 53,
-      "orchestrator": 132,
+      "evolution": 89,
+      "graph-linker": 139,
+      "meeting-intelligence": 54,
+      "orchestrator": 134,
       "remediation": 2,
-      "sensitivity-classifier": 24,
+      "sensitivity-classifier": 25,
       "source-discovery": 158
     },
     "by_scope": {
-      "classification": 24,
-      "evolution": 80,
-      "fireflies": 38,
-      "graph": 136,
+      "classification": 25,
+      "evolution": 82,
+      "fireflies": 39,
+      "graph": 139,
       "inbox": 41,
-      "laptop": 29,
+      "laptop": 30,
       "meetings": 16,
-      "queue": 228
+      "queue": 229
     },
-    "generated_at": "2026-07-14T08:03:00Z",
+    "generated_at": "2026-07-14T08:29:29Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
-        "processed": 11,
+        "processed": 4,
         "reason": "apply enrichment digests",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-03T14:25:00Z"
+        "ts": "2026-07-14T08:10:22Z"
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 84,
+        "processed": 0,
         "reason": "evolution pass completed; sensitive candidates withheld; details in local ledger",
-        "remaining": 84,
+        "remaining": 92,
         "status": "ok",
-        "ts": "2026-07-13T13:21:46Z"
+        "ts": "2026-07-14T08:29:29Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
-        "processed": 2,
-        "reason": "best-effort <=10: 2 team meetings parsed (1 dept, 1 routed private); recurring weekly + 1:1s skipped per fire instruction; 1 silent; remainder already parsed/dup",
+        "processed": 3,
+        "reason": "best-effort <=10: 3 substantive meetings parsed and routed to local private per sensitivity; 1 silent; recurring weekly + 1:1 skipped per fire instruction; remainder dup/already-parsed",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-13T13:21:08Z"
+        "ts": "2026-07-14T08:27:17Z"
       },
       "graph": {
         "agent": "graph-linker",
@@ -51,7 +51,7 @@
         "reason": "ensure missing wikilink stubs",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-13T13:23:12Z"
+        "ts": "2026-07-14T08:29:29Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -63,11 +63,11 @@
       },
       "laptop": {
         "agent": "orchestrator",
-        "processed": 5,
-        "reason": "processed bounded laptop slice; 1 dept reference source promoted, remainder routed to local private",
+        "processed": 23,
+        "reason": "steady-state slice: 4 dept sources promoted, remainder routed to private per sensitivity policy",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-12T08:09:03Z"
+        "ts": "2026-07-14T08:12:09Z"
       },
       "meetings": {
         "agent": "meeting-intelligence",
@@ -80,10 +80,10 @@
       "queue": {
         "agent": "orchestrator",
         "processed": 23,
-        "reason": "recovery: claimed bounded queue slice",
+        "reason": "completed queue slice; queue drained",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-14T08:03:00Z"
+        "ts": "2026-07-14T08:11:59Z"
       }
     },
     "recent_failures": [
@@ -360,7 +360,7 @@
         "ts": "2026-07-14T08:03:00Z"
       }
     ],
-    "records_considered": 592,
+    "records_considered": 601,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -371,7 +371,7 @@
       "config": 0,
       "extraction": 5,
       "git": 0,
-      "lint": 6,
+      "lint": 8,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -379,11 +379,12 @@
       "security": 2,
       "subagent": 0
     },
-    "last_run_duration_seconds": 156,
-    "last_run_finished_at": "2026-07-14T08:03:00Z",
+    "last_run_duration_seconds": 695,
+    "last_run_finished_at": "2026-07-14T08:11:59Z",
     "last_run_started_at": "2026-07-14T08:00:24Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -525,7 +526,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 2,
-    "info": 9,
+    "info": 11,
     "warn": 2
   },
   "lint": {
@@ -580,15 +581,25 @@
     "by_kind": {
       "laptop_file": 2779
     },
-    "done": 892,
-    "drained_at": "2026-07-13T13:09:36.133671+00:00",
+    "done": 915,
+    "drained_at": "2026-07-14T08:11:59.369978+00:00",
     "est_days_to_drain": 0.0,
     "failed": 0,
-    "in_progress": 23,
+    "in_progress": 0,
     "pending": 0,
     "skipped": 1864
   },
   "recent_issues": [
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "92 evolution candidates found"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "166 entity pages have zero source backlinks"
+    },
     {
       "category": "extraction",
       "severity": "info",
@@ -603,16 +614,6 @@
       "category": "security",
       "severity": "error",
       "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "warn",
-      "summary": "lint: errors=226 warnings=815"
     }
   ],
   "rescan": {
@@ -644,7 +645,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v0.5.9",
-  "snapshot_at": "2026-07-14T08:03:00Z",
+  "snapshot_at": "2026-07-14T08:29:42Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
