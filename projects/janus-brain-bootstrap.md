@@ -9,6 +9,8 @@ related: [prime-radiant, institutional-memory-wiki, obsidian]
 audience: [department]
 auto_stub: true
 sources: []
+captured_by: bonaventure-wong
+owner: bonaventure-wong
 ---
 # janus-brain-bootstrap
 

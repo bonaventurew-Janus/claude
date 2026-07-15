@@ -12,6 +12,10 @@ topics: []
 related: []
 swept_from: janus-competitor-charts.html
 swept_at: "2026-06-22T00:50:15Z"
+slug: janus-competitor-charts-article
+created: 2026-06-22
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # janus-competitor-charts

@@ -12,6 +12,10 @@ topics: [hiring, singapore, commercial, revops, fintech, delta-profit, b2b2b]
 related: [singapore-hiring, 2026-05-18-hire-head-of-commercial-singapore, 2026-06-10-sector-driven-commercial-directors, 2026-06-10-two-pillar-org-structure, 2026-06-10-lead-with-financial-data-layer, delta-profit-model, b2b2b]
 swept_from: Janus_Digital_Country_Head_of_Commercial_JD_Updated.docx
 swept_at: "2026-06-12T00:00:00Z"
+slug: country-head-of-commercial-jd
+created: 2026-06-09
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # Country Head of Commercial — Job Description (Singapore)

@@ -8,6 +8,8 @@ status: active
 audience: [department]
 auto_stub: true
 sources: [2026-04-03-janus-intro, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, bonaventure-wong-janus-bio-1, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, ai-marketing-strategy-for-cmo, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-head-of-ai-office-jd, janus-digital-singapore-country-ceo-job-description, janus-digital-accountant-manager-jd]
+captured_by: bonaventure-wong
+owner: bonaventure-wong
 ---
 # janus
 

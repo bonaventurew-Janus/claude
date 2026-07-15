@@ -12,6 +12,10 @@ topics: []
 related: []
 swept_from: PAG, CITIC Capital, Ares join forces with ADIA subsidiary and Mubadala  to invest in Newland Commercial Management, the largest shopping mall manager in the world.md
 swept_at: "2026-06-22T13:02:54Z"
+slug: pag-citic-capital-ares-join-forces-with-adia-subsidiary-and
+created: 2026-06-22
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # PAG, CITIC Capital, Ares join forces with ADIA subsidiary and Mubadala  to invest in Newland Commercial Management, the largest shopping mall manager in the world

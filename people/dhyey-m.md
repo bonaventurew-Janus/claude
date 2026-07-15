@@ -4,7 +4,7 @@ title: Dhyey Mehta
 slug: dhyey-m
 created: 2026-05-19
 updated: 2026-06-08
-departments: [it-support]
+departments: [it-ops]
 status: active
 confidence: medium
 sources: [2026-05-19-it-meeting]

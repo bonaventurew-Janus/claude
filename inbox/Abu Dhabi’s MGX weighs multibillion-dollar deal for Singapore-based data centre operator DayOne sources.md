@@ -8,6 +8,11 @@ description: The firm has invested in some of the largest AI companies globally 
 tags: 
 swept: true
 swept_to: sources\articles\abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore.md
+type: source
+source_type: article
+slug: abu-dhabi-s-mgx-weighs-multibillion-dollar-deal-for-singapore-based-data-centre-operator-dayone-sources
+captured_by: bonaventure-wong
+audience: department
 ---
 The firm has invested in some of the largest AI companies globally
 

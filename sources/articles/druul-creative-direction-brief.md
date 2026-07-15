@@ -12,6 +12,10 @@ topics: [brand, druul-creative, real-asset-intelligence, creative-direction]
 related: [druul-creative, druul-creative-brand-project, brand-gap, real-asset-intelligence]
 swept_from: Janus_Druul_Creative_Direction_Brief.docx
 swept_at: "2026-06-12T00:00:00Z"
+slug: druul-creative-direction-brief
+created: 2026-06-11
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # Druul Creative Presentation — Direction Brief

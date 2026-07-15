@@ -516,7 +516,6 @@ _Updated: 2026-07-14_
 - [certification-programme](projects/certification-programme.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-rd-team](projects/china-rd-team.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-reits-benchmarking](projects/china-reits-benchmarking.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [claude](projects/claude.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
 - [company-budget-forecast](projects/company-budget-forecast.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [company-in-a-box](projects/company-in-a-box.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [department-federation](projects/department-federation.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -531,7 +530,6 @@ _Updated: 2026-07-14_
 - [iso-process-standardization](projects/iso-process-standardization.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-programme](projects/iso-programme.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-workflow](projects/iso-workflow.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [janus](projects/janus.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
 - [janus-ai-global-expansion](projects/janus-ai-global-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-brain-bootstrap](projects/janus-brain-bootstrap.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
 - [janus-digital-rebrand](projects/janus-digital-rebrand.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -826,6 +824,5 @@ _Updated: 2026-07-14_
 - [2026-06-04](2026-06-04.md) —
 - [2026-07-12](2026-07-12.md) —
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
-- [Welcome to OUE REIT](Clippings/Welcome to OUE REIT.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
-- [bonaventure-wong](bonaventure-wong.md) —
+- [Welcome to OUE REIT](Clippings/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
 - [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer

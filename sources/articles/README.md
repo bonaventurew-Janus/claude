@@ -1,3 +1,12 @@
+---
+type: source
+source_type: article
+slug: readme
+title: "Readme"
+created: 2026-06-08
+captured_by: bonaventure-wong
+audience: department
+---
 # sources/articles/
 
 Saved articles, blog posts, white papers, and research material captured for dept-shared reading.

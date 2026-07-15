@@ -4,7 +4,7 @@ title: Wissam Essadki
 slug: wissam-e
 created: 2026-03-02
 updated: 2026-06-08
-departments: [executive-office]
+departments: [office-of-ceo]
 status: active
 confidence: medium
 sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]

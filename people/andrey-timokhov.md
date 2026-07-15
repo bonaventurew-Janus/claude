@@ -4,7 +4,7 @@ title: Andrey Timokhov
 slug: andrey-timokhov
 created: 2026-05-19
 updated: 2026-06-08
-departments: [it-support]
+departments: [it-ops]
 status: active
 confidence: medium
 sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-06-09-it-meeting, 2026-05-19-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request]

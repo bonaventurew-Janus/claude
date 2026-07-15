@@ -4,7 +4,7 @@ title: Sunshine Vundisa
 slug: sunshine-janusd
 created: 2026-04-08
 updated: 2026-06-08
-departments: [executive-office]
+departments: [office-of-ceo]
 status: active
 confidence: medium
 sources: []

@@ -7,6 +7,11 @@ created: 2026-07-02
 description: "OUE Real Estate Investment Trust ('OUE REIT') is a Singapore real estate investment trust ('REIT') listed on the Singapore Exchange Securities Trading Limited ('SGX-ST')."
 tags:
   - "clippings"
+type: source
+source_type: article
+slug: welcome-to-oue-reit
+captured_by: bonaventure-wong
+audience: department
 ---
 [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
 

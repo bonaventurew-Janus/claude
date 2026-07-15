@@ -4,7 +4,7 @@ title: Mariam Mahmood
 slug: mariam-mahmood
 created: 2026-05-26
 updated: 2026-06-08
-departments: [human-resources]
+departments: [hr]
 status: active
 confidence: medium
 sources: [2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-04-townhall, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]

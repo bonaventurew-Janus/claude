@@ -8,6 +8,11 @@ created: 2026-06-04
 description: "The startup has GIC as one of its major financial backers Read more at The Business Times."
 tags:
   - "clippings"
+type: source
+source_type: article
+slug: anthropic-singapore-office
+captured_by: bonaventure-wong
+audience: department
 ---
 The startup has GIC as one of its major financial backers
 

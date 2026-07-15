@@ -12,6 +12,10 @@ topics: []
 related: []
 swept_from: Abu Dhabi’s MGX weighs multibillion-dollar deal for Singapore-based data centre operator DayOne sources.md
 swept_at: "2026-06-23T13:02:49Z"
+slug: abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore
+created: 2026-06-23
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # Abu Dhabi’s MGX weighs multibillion-dollar deal for Singapore-based data centre operator DayOne: sources

@@ -12,6 +12,10 @@ topics: []
 related: []
 swept_from: 2026-global-ai-jobs-barometer-global-findings.pdf
 swept_at: "2026-07-01T14:12:45Z"
+slug: 2026-global-ai-jobs-barometer-global-findings
+created: 2026-07-01
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # 2026-global-ai-jobs-barometer-global-findings

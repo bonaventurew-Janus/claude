@@ -12,6 +12,10 @@ topics: []
 related: []
 swept_from: Janus_Digital_JD_Project_Handoff.md
 swept_at: "2026-06-17T09:02:51Z"
+slug: janus-digital-job-description-project-handoff
+created: 2026-06-17
+captured_by: bonaventure-wong
+audience: department
 ---
 
 # Janus Digital — Job Description Project Handoff

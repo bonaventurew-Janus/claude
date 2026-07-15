@@ -8,6 +8,8 @@ status: active
 audience: [department]
 auto_stub: true
 sources: [2026-05-11-townhall, 2026-05-11-simar-bonaventure, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-27-marketing-ceo, 2026-04-27-it-meeting, 2026-04-27-ai-native-ceo, janus-competitor-charts, druul-creative-topics, janus-digital-chief-legal-officer-jd-3, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd, janus-clo-job-description, 2026-06-17-druul-creative-work, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office, 2026-06-10-janus-obsidian-ai-architecture]
+captured_by: bonaventure-wong
+owner: bonaventure-wong
 ---
 # Claude
 

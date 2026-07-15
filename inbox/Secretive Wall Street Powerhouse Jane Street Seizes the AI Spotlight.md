@@ -8,6 +8,11 @@ description: The firm has surged from a handful of staffers to 3,500 with plans 
 tags: 
 swept: true
 swept_to: sources\articles\secretive-wall-street-powerhouse-jane-street-seizes-the-ai-s.md
+type: source
+source_type: article
+slug: secretive-wall-street-powerhouse-jane-street-seizes-the-ai-spotlight
+captured_by: bonaventure-wong
+audience: department
 ---
 ![Jane Street’s office building in lower Manhattan across from the World Trade Center.](https://images.wsj.net/im-81690651/?width=1920&height=2400)
 

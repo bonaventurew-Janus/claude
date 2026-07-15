@@ -17,6 +17,8 @@ source_type: meeting
 slug: 2026-07-13-it-meeting
 migrated_from: people/bonaventure-wong/meetings/2026-07-13-it-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+created: 2026-06-08
+captured_by: bonaventure-wong
 ---
 
 # IT Meeting (2026-07-13)

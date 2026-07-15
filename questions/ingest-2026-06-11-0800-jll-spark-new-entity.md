@@ -8,7 +8,7 @@ status: resolved
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [janus-jll-credentials-deck-09-06-26, 2026-06-10-strategic-planning-marketing-recruitment]
+sources: [2026-06-10-strategic-planning-marketing-recruitment]
 ---
 # Create vendors/jll-spark.md for JLL's venture/technology unit
 
