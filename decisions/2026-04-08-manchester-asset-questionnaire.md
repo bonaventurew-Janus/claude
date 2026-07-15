@@ -38,4 +38,4 @@ The team has an evaluation structure for apartment operating income and cost but
 
 ## Sources
 
-- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`

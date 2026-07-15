@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

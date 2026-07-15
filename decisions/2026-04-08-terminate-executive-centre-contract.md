@@ -38,4 +38,4 @@ With the UAE market paused and operations relocated to Singapore, the company ca
 
 ## Sources
 
-- [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

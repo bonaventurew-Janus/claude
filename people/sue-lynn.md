@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

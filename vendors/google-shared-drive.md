@@ -21,4 +21,4 @@ As a result, the team decided to sync the knowledge base via [[github]] instead 
 
 - [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
 - [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
-- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

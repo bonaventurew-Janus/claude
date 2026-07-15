@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`

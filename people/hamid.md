@@ -30,8 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`
-- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
-- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
-- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
-- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

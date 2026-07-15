@@ -33,4 +33,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
 - [[passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`
 - [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

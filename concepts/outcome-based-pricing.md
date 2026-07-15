@@ -29,9 +29,9 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
-- [[2026-03-25-rhc-janus]] — `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md`
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
-- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
-- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
+- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`

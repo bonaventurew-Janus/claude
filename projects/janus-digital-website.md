@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

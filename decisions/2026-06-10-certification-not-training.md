@@ -38,4 +38,4 @@ The distinction positions Janus as a domain-certifying authority rather than a g
 
 ## Sources
 
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

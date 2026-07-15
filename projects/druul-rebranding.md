@@ -42,4 +42,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
 - [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
 - [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
-- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`

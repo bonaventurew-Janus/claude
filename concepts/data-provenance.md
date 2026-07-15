@@ -30,4 +30,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

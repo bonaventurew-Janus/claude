@@ -38,4 +38,4 @@ Ensures Dr. Jang is in structural legal control, gives investors a clear connect
 
 ## Sources
 
-- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

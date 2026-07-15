@@ -38,4 +38,4 @@ Free advisory creates liability exposure; formal fee-based consultancy provides 
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

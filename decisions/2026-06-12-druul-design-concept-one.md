@@ -38,4 +38,4 @@ Concept 1 offers better scalability across media (documents, slides, white paper
 
 ## Sources
 
-- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`

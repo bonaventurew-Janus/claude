@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
-- [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
-- [[2026-06-09-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-it-meeting.md`
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

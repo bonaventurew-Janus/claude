@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

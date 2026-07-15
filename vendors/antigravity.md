@@ -17,4 +17,4 @@ Antigravity is a Google development environment / IDE that has been configured f
 
 ## Sources
 
-- [[2026-04-06-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

@@ -38,4 +38,4 @@ Decentralizing per market insulates the business from cross-border political ris
 
 ## Sources
 
-- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

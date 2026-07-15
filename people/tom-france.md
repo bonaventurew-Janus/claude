@@ -31,5 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
-- [[2026-03-25-rhc-janus]] — `people/bonaventure-wong/meetings/2026-03-25-rhc-janus.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`

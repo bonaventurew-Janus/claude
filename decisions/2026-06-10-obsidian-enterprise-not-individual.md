@@ -38,4 +38,4 @@ The first iteration was individual; the second moves it to enterprise so that ev
 
 ## Sources
 
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

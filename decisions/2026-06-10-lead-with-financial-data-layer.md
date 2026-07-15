@@ -38,4 +38,4 @@ No competitor — including Honeywell — is addressing the financial data audie
 
 ## Sources
 
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `people/bonaventure-wong/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

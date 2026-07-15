@@ -17,4 +17,4 @@ Docusign is an electronic signature and agreement-management vendor. In the [[20
 
 ## Sources
 
-- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

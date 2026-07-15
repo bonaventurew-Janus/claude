@@ -38,4 +38,4 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

@@ -20,4 +20,4 @@ In the [[2026-05-18-marketing-ceo]] meeting, Reitas came up as a potential netwo
 ## Sources
 
 - [[singapore-reit-margin-factors-research-2]] — `people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research-2.md`
-- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`

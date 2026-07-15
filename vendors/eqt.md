@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`

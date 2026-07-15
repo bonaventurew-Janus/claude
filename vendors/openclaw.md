@@ -19,4 +19,4 @@ The OpenClaw account is attributed to [[michael-bruck]]. Bonaventure took an act
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

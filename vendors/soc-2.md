@@ -19,4 +19,4 @@ It sits within a broader security and data-sovereignty strategy where Janus aims
 
 ## Sources
 
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

@@ -30,4 +30,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[janus-digital-ai-software-engineer]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-ai-software-engineer.md`
-- [[2026-06-03-nelsons-legal]] — `people/bonaventure-wong/meetings/2026-06-03-nelsons-legal.md`
+- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`

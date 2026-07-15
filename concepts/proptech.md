@@ -29,7 +29,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`

@@ -38,4 +38,4 @@ Bonaventure does not want to redo the existing static website or commit AI/dev r
 
 ## Sources
 
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-10-druul-creative-presentation]] — `people/bonaventure-wong/meetings/2026-06-10-druul-creative-presentation.md`
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

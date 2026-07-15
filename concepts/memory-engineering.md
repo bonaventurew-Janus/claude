@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

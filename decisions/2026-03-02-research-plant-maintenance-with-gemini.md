@@ -38,4 +38,4 @@ The maintenance quotations were very close in price and the stated requirement s
 
 ## Sources
 
-- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

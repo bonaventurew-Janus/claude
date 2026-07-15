@@ -19,5 +19,5 @@ Figma was ultimately rejected for that role because it has no textual representa
 
 ## Sources
 
-- [[2026-04-29-joyce-call]] — `people/bonaventure-wong/meetings/2026-04-29-joyce-call.md`
-- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`

@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

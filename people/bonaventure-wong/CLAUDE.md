@@ -40,7 +40,7 @@ people/bonaventure-wong/
 
 ## Operating Rules
 
-- Treat `people/bonaventure-wong/sources/` and `people/bonaventure-wong/meetings/` as department-visible once pushed.
+- Treat `people/bonaventure-wong/sources/` and `sources/meetings/` as department-visible once pushed.
 - Keep credentials, salary, HR, legal, health, family, personal finance, journals, 1:1 manager notes, and uncertain sensitivity items in `private/`.
 - Do not move private items back into shared folders unless Bonaventure Wong explicitly confirms they are safe for department visibility.
 - Use the shared root folders for durable department knowledge extracted from sources: decisions, projects, processes, vendors, concepts, and top-level people stubs.
@@ -61,7 +61,7 @@ They keep their original body and receive Prime Radiant frontmatter. Enrichment 
 
 Fireflies meeting digests live in:
 
-`people/bonaventure-wong/meetings/`
+`sources/meetings/`
 
 Raw transcripts remain in Fireflies. Meeting notes link back to the Fireflies transcript URL and contain the parsed digest: Summary, Decisions, Action items, This week, Long horizon, Findings, Open questions, Blockers, Tool mentions, Topics, and Related.
 

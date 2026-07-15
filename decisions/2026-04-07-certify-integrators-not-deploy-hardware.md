@@ -38,4 +38,4 @@ The company is AI-native and lean, focused on high-value tasks; integrator/hardw
 
 ## Sources
 
-- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

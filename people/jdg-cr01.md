@@ -31,8 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
-- [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

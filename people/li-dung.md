@@ -30,7 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`
-- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

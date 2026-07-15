@@ -38,4 +38,4 @@ A full local-domain rollout adds cost from a brand perspective, but compliance a
 
 ## Sources
 
-- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

@@ -29,8 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
-- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
 - [[template]] — `people/bonaventure-wong/sources/laptop/html/template.md`
 - [[skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`
 - [[skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`

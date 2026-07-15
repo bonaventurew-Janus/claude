@@ -29,7 +29,7 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[data-integrity-auditing-2]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing-2.md`
 - [[janus-why-stay-connected-2]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected-2.md`
 - [[janus-why-stay-connected]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected.md`

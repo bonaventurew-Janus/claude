@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

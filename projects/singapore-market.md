@@ -39,7 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
 - [[singapore-building-inventory-statistics-v16]] — `people/bonaventure-wong/sources/laptop/pdfs/singapore-building-inventory-statistics-v16.md`
 - [[meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`

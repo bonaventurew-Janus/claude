@@ -38,4 +38,4 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

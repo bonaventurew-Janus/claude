@@ -19,4 +19,4 @@ In the [[2026-05-08-iso-implentation]] working session, Marp was raised as a can
 
 ## Sources
 
-- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

@@ -30,23 +30,23 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-13-it-meeting]] — `people/bonaventure-wong/meetings/2026-07-13-it-meeting.md`
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `people/bonaventure-wong/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-05-05-singapore-market]] — `people/bonaventure-wong/meetings/2026-05-05-singapore-market.md`
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
-- [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
-- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`
-- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
-- [[2026-03-27-tax-advice-janus-digital]] — `people/bonaventure-wong/meetings/2026-03-27-tax-advice-janus-digital.md`
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `people/bonaventure-wong/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
-- [[2026-03-05-singapore-meeting]] — `people/bonaventure-wong/meetings/2026-03-05-singapore-meeting.md`
-- [[2026-02-19-sweden-call]] — `people/bonaventure-wong/meetings/2026-02-19-sweden-call.md`
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-02-09-christos-bonaventure]] — `people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md`
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
-- [[2026-06-10-two-pillar-organisational-strategy]] — `people/bonaventure-wong/meetings/2026-06-10-two-pillar-organisational-strategy.md`
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
+- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

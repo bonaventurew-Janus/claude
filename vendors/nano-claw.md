@@ -19,4 +19,4 @@ The approach is owned by [[michael-bruck]] as a longer-horizon item tied to the 
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

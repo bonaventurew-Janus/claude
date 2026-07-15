@@ -19,7 +19,7 @@ In the [[iso-process-mapping]] effort, Google Drive serves as the documentation 
 
 ## Sources
 
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

@@ -20,5 +20,5 @@ By the [[2026-05-19-it-meeting]], Janus had begun migrating users off Google lap
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

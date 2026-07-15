@@ -38,5 +38,5 @@ Bonaventure does not want Janus pigeonholed as prop tech (which depresses valuat
 
 ## Sources
 
-- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`
-- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

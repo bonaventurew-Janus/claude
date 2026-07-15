@@ -38,4 +38,4 @@ The vault is still ingesting Bonaventure's files in chunks over the week, so the
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

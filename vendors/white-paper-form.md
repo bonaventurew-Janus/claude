@@ -19,4 +19,4 @@ In the [[2026-05-19-it-meeting]], [[bonaventure-wong]] put the form and the asso
 
 ## Sources
 
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

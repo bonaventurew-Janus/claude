@@ -38,4 +38,4 @@ Providing the layer free in Phase 1 lets Janus learn how clients actually use an
 
 ## Sources
 
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `people/bonaventure-wong/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

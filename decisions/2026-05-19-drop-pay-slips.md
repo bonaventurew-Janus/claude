@@ -38,4 +38,4 @@ Pay slips aren't mandatory in the UAE, the look-and-feel was never cleaned up, a
 
 ## Sources
 
-- [[2026-05-19-finance]] — `people/bonaventure-wong/meetings/2026-05-19-finance.md`
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

@@ -31,5 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

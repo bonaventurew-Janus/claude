@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-it-meeting.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

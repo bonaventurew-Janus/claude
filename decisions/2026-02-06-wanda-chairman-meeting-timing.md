@@ -38,4 +38,4 @@ Stanley advised waiting until Wanda finishes its internal reporting (engineering
 
 ## Sources
 
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`

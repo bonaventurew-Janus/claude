@@ -38,4 +38,4 @@ Both reviewers were happy with the lockup; moving from 'Janus' to 'Janus Digital
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

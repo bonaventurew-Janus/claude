@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-06-15-catchup-grey-b]] — `people/bonaventure-wong/meetings/2026-06-15-catchup-grey-b.md`
+- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`

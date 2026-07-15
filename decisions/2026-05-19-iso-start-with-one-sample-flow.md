@@ -38,4 +38,4 @@ Rosa's written workflow output was incorrect and too deep into sub-processes; wo
 
 ## Sources
 
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

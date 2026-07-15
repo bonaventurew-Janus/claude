@@ -17,4 +17,4 @@ Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-adm
 
 ## Sources
 
-- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

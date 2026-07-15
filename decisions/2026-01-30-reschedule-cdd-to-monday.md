@@ -38,4 +38,4 @@ The CDD verification requires the participant's passport, which Bonaventure did 
 
 ## Sources
 
-- [[2026-01-30-janus-digital-singapore-cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore-cdd.md`
+- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`

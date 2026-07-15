@@ -34,4 +34,4 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 ## Sources
 
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
-- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

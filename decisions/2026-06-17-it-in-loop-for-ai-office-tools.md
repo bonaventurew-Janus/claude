@@ -38,4 +38,4 @@ A leave-request app built by the AI office was a buggy pilot not built for produ
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

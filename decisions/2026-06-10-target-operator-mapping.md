@@ -38,4 +38,4 @@ Multiple engagement paths reduce risk of Keppel dependency; proof-of-concept mod
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

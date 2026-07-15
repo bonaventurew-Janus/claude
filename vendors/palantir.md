@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
-- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`

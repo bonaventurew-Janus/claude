@@ -38,4 +38,4 @@ Singapore is already set up (office, bank account opening in progress), there is
 
 ## Sources
 
-- [[2026-03-01-emergency-meeting]] — `people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md`
+- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`

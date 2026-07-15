@@ -29,4 +29,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

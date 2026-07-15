@@ -21,7 +21,7 @@ LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recr
 
 ## Sources
 
-- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
-- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
-- [[2026-06-12-druul-proposals-reit-bd]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

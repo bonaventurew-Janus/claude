@@ -38,4 +38,4 @@ Customers in the UAE are not ready following the six-week geopolitical disruptio
 
 ## Sources
 
-- [[2026-04-08-clo-discussion]] — `people/bonaventure-wong/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

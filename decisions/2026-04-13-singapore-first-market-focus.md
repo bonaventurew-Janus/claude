@@ -38,4 +38,4 @@ Singapore's term sheet is closest to signing (~4 weeks) and serves as a premium,
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

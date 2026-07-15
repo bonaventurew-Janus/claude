@@ -17,4 +17,4 @@ Tencent Cloud is a cloud computing provider. In the [[2026-05-19-p-to-j-transiti
 
 ## Sources
 
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

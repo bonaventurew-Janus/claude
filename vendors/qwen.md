@@ -19,4 +19,4 @@ The strategic framing, advised by Ahmed, is that the AI function should remain m
 
 ## Sources
 
-- [[2026-04-08-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`

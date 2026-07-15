@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

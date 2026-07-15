@@ -31,4 +31,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[sgreit-starhill-global-reit-real-time-financial-data-flow-de]] — `people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de.md`
 - [[noi-transparency-dashboard-standalone]] — `people/bonaventure-wong/sources/laptop/html/noi-transparency-dashboard-standalone.md`
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

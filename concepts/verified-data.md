@@ -31,4 +31,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[data-integrity-auditing-2]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing-2.md`
 - [[data-integrity-auditing]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing.md`
-- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

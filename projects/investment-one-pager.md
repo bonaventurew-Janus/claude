@@ -39,5 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
 - [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`

@@ -31,4 +31,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[recording-102-transcript-2]] — `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript-2.md`
 - [[recording-102-transcript]] — `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `people/bonaventure-wong/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

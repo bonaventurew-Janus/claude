@@ -33,4 +33,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 - [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
 - [[janus-digital-internal-messaging-guide-draft-v1-2-redline]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2-redline.md`
 - [[janus-digital-internal-messaging-guide-draft-v1-2]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
-- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

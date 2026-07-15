@@ -19,4 +19,4 @@ Azure appears as a cloud option for certain markets rather than the primary plat
 
 ## Sources
 
-- [[2026-03-05-uk]] — `people/bonaventure-wong/meetings/2026-03-05-uk.md`
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

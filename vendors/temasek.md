@@ -30,7 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `people/bonaventure-wong/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
-- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
-- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

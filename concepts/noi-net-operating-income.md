@@ -30,4 +30,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[pe-asset-light-kpi-drivers-master-framework]] — `people/bonaventure-wong/sources/laptop/docs/pe-asset-light-kpi-drivers-master-framework.md`
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `people/bonaventure-wong/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

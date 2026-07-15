@@ -19,4 +19,4 @@ In that context, MAS offered to sponsor Janus to get validated in the REIT space
 
 ## Sources
 
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `people/bonaventure-wong/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

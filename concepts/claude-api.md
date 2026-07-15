@@ -17,5 +17,5 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-07-13-it-meeting]] — `people/bonaventure-wong/meetings/2026-07-13-it-meeting.md`
-- [[2026-06-11-meeting-discussion-with-jon]] — `people/bonaventure-wong/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

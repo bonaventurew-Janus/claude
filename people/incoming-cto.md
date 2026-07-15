@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

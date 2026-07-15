@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

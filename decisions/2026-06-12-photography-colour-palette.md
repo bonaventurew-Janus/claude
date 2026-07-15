@@ -38,4 +38,4 @@ Andrew argued the chosen photography is complementary to that colour palette and
 
 ## Sources
 
-- [[2026-06-12-druul-proposals]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals.md`
+- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`

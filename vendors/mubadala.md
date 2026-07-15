@@ -31,7 +31,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[pag-private-equity-research-outline]] — `people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md`
-- [[2026-02-06-pj-meeting]] — `people/bonaventure-wong/meetings/2026-02-06-pj-meeting.md`
-- [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
-- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

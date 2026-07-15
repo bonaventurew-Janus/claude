@@ -29,8 +29,8 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-27-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
 - [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`

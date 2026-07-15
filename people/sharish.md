@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `people/bonaventure-wong/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

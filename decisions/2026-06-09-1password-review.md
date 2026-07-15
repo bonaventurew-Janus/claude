@@ -38,4 +38,4 @@ Current 1Password adoption is low (some users never use it). Non-admin users can
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-it-meeting.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

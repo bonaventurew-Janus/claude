@@ -38,4 +38,4 @@ Druul offered too many variety executions; a hybrid and a web-carousel style do 
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `people/bonaventure-wong/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

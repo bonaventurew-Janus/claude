@@ -31,5 +31,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[introduction-of-building-simulator-and-hgtft-update]] — `people/bonaventure-wong/sources/laptop/pdfs/introduction-of-building-simulator-and-hgtft-update.md`
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`
-- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`
-- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

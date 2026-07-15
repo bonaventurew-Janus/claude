@@ -19,4 +19,4 @@ It sits alongside other planned marketing tools such as [[linkedin-sales-navigat
 
 ## Sources
 
-- [[2026-05-18-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

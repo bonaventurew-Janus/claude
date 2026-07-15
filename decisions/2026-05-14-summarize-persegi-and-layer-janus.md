@@ -38,4 +38,4 @@ The recipient (Lee Howe) will not read or understand the granular operator-level
 
 ## Sources
 
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

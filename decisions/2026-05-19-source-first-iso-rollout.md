@@ -38,4 +38,4 @@ Departments and people are stuck at the first two gates (source and input). Goin
 
 ## Sources
 
-- [[2026-05-19-iso-discussion]] — `people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md`
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

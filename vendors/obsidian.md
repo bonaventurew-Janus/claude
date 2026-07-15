@@ -30,13 +30,13 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-13-it-meeting]] — `people/bonaventure-wong/meetings/2026-07-13-it-meeting.md`
-- [[2026-05-11-townhall]] — `people/bonaventure-wong/meetings/2026-05-11-townhall.md`
-- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
-- [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
-- [[2026-06-16-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-16-ai-native-ceo.md`
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `people/bonaventure-wong/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
-- [[2026-06-08-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-ai-native-ceo.md`
-- [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
-- [[2026-05-18-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

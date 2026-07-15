@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-20-roundhill-proposal]] — `people/bonaventure-wong/meetings/2026-04-20-roundhill-proposal.md`
-- [[2026-04-03-janus-intro]] — `people/bonaventure-wong/meetings/2026-04-03-janus-intro.md`
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`

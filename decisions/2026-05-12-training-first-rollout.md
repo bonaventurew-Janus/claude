@@ -38,4 +38,4 @@ Training has much fuller existing documentation and an incoming head of training
 
 ## Sources
 
-- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

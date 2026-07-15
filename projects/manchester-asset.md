@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-04-08-manchester-asset]] — `people/bonaventure-wong/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`

@@ -38,4 +38,4 @@ Keeping local offices lean and focused avoids duplication of shared-service role
 
 ## Sources
 
-- [[2026-06-10-two-pillar-organisational-strategy]] — `people/bonaventure-wong/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

@@ -19,4 +19,4 @@ In the [[2026-05-12-ai-native-ceo]] meeting, it was raised in the context of the
 
 ## Sources
 
-- [[2026-05-12-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

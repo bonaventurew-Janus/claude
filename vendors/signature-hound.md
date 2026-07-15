@@ -19,4 +19,4 @@ With the new manager in place, Janus decided to retire Signature Hound and close
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `people/bonaventure-wong/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

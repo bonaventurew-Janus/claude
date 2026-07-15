@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

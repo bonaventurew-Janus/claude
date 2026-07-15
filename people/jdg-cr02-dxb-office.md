@@ -31,5 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

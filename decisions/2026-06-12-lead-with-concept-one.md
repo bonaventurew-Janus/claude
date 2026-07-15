@@ -38,4 +38,4 @@ Concept one's lit-up-asset imagery and authentic photography better convey the d
 
 ## Sources
 
-- [[2026-06-12-druul-proposals]] — `people/bonaventure-wong/meetings/2026-06-12-druul-proposals.md`
+- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`

@@ -38,4 +38,4 @@ Transferring Claude projects between a personal and the company account is near-
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `people/bonaventure-wong/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

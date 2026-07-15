@@ -38,4 +38,4 @@ Singapore is the testing ground to learn from the current structure, and the tea
 
 ## Sources
 
-- [[2026-05-04-townhall]] — `people/bonaventure-wong/meetings/2026-05-04-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

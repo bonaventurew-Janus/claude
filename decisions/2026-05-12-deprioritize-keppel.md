@@ -38,4 +38,4 @@ Keppel is stalled by an internal ownership/people problem and the ongoing region
 
 ## Sources
 
-- [[2026-05-12-singapore-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

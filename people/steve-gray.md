@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-15-catchup-grey-b]] — `people/bonaventure-wong/meetings/2026-06-15-catchup-grey-b.md`
+- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`

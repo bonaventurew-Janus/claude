@@ -38,4 +38,4 @@ Mirrors Bonaventure's own setup; the card is used only when in-person payment is
 
 ## Sources
 
-- [[2026-06-04-singapore-setup-in-a-box]] — `people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

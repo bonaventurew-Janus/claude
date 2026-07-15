@@ -38,4 +38,4 @@ Research and explore IC 2.0 partnership positioning as core innovation partner; 
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

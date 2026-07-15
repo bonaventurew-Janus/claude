@@ -38,4 +38,4 @@ Geopolitical circumstances in the Middle East make it the wrong moment to push t
 
 ## Sources
 
-- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`

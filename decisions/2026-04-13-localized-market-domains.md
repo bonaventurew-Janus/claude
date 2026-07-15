@@ -38,4 +38,4 @@ AI is data-sovereignty sensitive, so to win critical-infrastructure business eac
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

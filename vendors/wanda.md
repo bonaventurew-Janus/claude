@@ -30,7 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[pag-private-equity-research-outline]] — `people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md`
 - [[press-release-dec-12-2023-final]] — `people/bonaventure-wong/sources/laptop/pdfs/press-release-dec-12-2023-final.md`
-- [[2026-05-22-stanley]] — `people/bonaventure-wong/meetings/2026-05-22-stanley.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

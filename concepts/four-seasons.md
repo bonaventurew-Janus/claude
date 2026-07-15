@@ -16,4 +16,4 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `people/bonaventure-wong/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

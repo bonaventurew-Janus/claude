@@ -38,4 +38,4 @@ Following Middle East disruption, the market (not the company) is not committed,
 
 ## Sources
 
-- [[2026-04-07-bonaventureahmed]] — `people/bonaventure-wong/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

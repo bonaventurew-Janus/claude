@@ -38,4 +38,4 @@ ISO 9004 does not permit selecting a vendor on a claimed best price alone; three
 
 ## Sources
 
-- [[2026-04-27-ai-native-ceo]] — `people/bonaventure-wong/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`

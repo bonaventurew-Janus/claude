@@ -19,4 +19,4 @@ This framing is used as a differentiation angle for Janus: where Measurabl packa
 
 ## Sources
 
-- [[2026-04-21-marketing]] — `people/bonaventure-wong/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`

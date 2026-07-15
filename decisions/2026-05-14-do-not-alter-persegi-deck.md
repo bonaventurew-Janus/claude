@@ -38,4 +38,4 @@ Persegi is the sister company driving the execution/technical side and that was 
 
 ## Sources
 
-- [[2026-05-14-adia]] — `people/bonaventure-wong/meetings/2026-05-14-adia.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

@@ -38,4 +38,4 @@ A naming system scales across future market-specific MEOS variants and other off
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

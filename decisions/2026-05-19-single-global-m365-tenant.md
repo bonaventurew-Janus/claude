@@ -38,4 +38,4 @@ A single tenant simplifies administration and the licensing channel (now paid by
 
 ## Sources
 
-- [[2026-05-19-it-meeting]] — `people/bonaventure-wong/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

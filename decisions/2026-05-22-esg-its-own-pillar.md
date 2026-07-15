@@ -38,4 +38,4 @@ Andrew argued ESG is important enough in the eyes of institutional buyers and fu
 
 ## Sources
 
-- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

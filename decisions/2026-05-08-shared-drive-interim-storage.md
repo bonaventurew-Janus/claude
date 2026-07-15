@@ -38,4 +38,4 @@ It is the easiest, simplest, and fastest way to test ideas at the department/cit
 
 ## Sources
 
-- [[2026-05-08-iso-implentation]] — `people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

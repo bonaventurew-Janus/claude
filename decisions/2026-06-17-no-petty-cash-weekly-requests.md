@@ -38,4 +38,4 @@ Cash is a nightmare for accounts and every item must still be itemised by depart
 
 ## Sources
 
-- [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

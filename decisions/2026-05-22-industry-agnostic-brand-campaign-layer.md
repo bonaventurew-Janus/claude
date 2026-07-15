@@ -38,4 +38,4 @@ This preserves flexibility to expand into new industries without rebuilding the 
 
 ## Sources
 
-- [[2026-05-22-bonaventure-andrew]] — `people/bonaventure-wong/meetings/2026-05-22-bonaventure-andrew.md`
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

@@ -38,4 +38,4 @@ PAG is identified as the private equity GP with operational control. ADIA and Mu
 
 ## Sources
 
-- [[2026-06-05-stanley]] — `people/bonaventure-wong/meetings/2026-06-05-stanley.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

@@ -38,4 +38,4 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 
 ## Sources
 
-- [[2026-04-10-wework-janus-google-meet]] — `people/bonaventure-wong/meetings/2026-04-10-wework-janus-google-meet.md`
+- [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`

@@ -29,6 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `people/bonaventure-wong/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[introduction-of-building-simulator-and-hgtft-update]] — `people/bonaventure-wong/sources/laptop/pdfs/introduction-of-building-simulator-and-hgtft-update.md`
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`

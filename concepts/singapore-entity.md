@@ -34,4 +34,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 - [[bmc-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/bmc-janusd-sg.md`
 - [[pestel-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/pestel-janusd-sg.md`
 - [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
-- [[2026-04-07-finance-ceo]] — `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md`
+- [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`

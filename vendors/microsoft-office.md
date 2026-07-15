@@ -19,4 +19,4 @@ The 2026-04-09 procurement discussion centred on buying Office/Windows licences 
 
 ## Sources
 
-- [[2026-04-09-you-approval-is-required-for-payment]] — `people/bonaventure-wong/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`

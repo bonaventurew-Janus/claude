@@ -19,4 +19,4 @@ In the [[2026-03-02-admin-support-meeting]], Temu was suggested (alongside [[tao
 
 ## Sources
 
-- [[2026-03-02-admin-support-meeting]] — `people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

@@ -38,4 +38,4 @@ Field-based engineers have concrete domain expertise and on-ground feedback loop
 
 ## Sources
 
-- [[2026-06-03-emma-mccall]] — `people/bonaventure-wong/meetings/2026-06-03-emma-mccall.md`
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

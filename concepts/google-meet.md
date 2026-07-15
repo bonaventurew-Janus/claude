@@ -16,4 +16,4 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-06-08-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

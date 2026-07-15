@@ -38,4 +38,4 @@ Manual reconciliation and itemisation take too much time and would force a finan
 
 ## Sources
 
-- [[2026-05-19-finance]] — `people/bonaventure-wong/meetings/2026-05-19-finance.md`
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

@@ -38,4 +38,4 @@ The programme spans both Singapore and the UK, but it started with the Singapore
 
 ## Sources
 
-- [[2026-05-22-jng-yeau-gid]] — `people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

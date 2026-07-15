@@ -31,4 +31,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[janus-why-stay-connected-2]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected-2.md`
 - [[janus-why-stay-connected]] — `people/bonaventure-wong/sources/laptop/slides/janus-why-stay-connected.md`
-- [[2026-03-25-rhc]] — `people/bonaventure-wong/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`

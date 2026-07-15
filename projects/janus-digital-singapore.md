@@ -39,7 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-01-30-janus-digital-singapore-cdd]] — `people/bonaventure-wong/meetings/2026-01-30-janus-digital-singapore-cdd.md`
+- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`

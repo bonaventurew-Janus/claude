@@ -19,4 +19,4 @@ The website not yet being live was called out as a blocker on the funding round:
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

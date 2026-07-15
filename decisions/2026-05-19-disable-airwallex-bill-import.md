@@ -38,4 +38,4 @@ The feature was auto-pulling unpaid Xero bills into Airwallex across the 71 Capi
 
 ## Sources
 
-- [[2026-05-19-finance]] — `people/bonaventure-wong/meetings/2026-05-19-finance.md`
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

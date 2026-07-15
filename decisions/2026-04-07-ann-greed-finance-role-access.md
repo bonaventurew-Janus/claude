@@ -38,4 +38,4 @@ Ann could not perform the setup because she lacked permission; granting her the 
 
 ## Sources
 
-- [[2026-04-07-finance-ceo]] — `people/bonaventure-wong/meetings/2026-04-07-finance-ceo.md`
+- [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`

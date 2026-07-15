@@ -38,4 +38,4 @@ He needs the CTO on board to architect and rebuild the platform/UI by year-end, 
 
 ## Sources
 
-- [[2026-06-17-it-meeting]] — `people/bonaventure-wong/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
