@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-08-iso-implentation]
+sources: []
 related: [iso-implementation, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Generating PowerPoint/Word with Claude is inefficient and expensive: it spins up
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

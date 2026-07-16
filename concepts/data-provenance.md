@@ -5,7 +5,7 @@ slug: data-provenance
 created: 2026-06-08
 updated: 2026-06-08
 confidence: low
-sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-06-08-ai-native-ceo]
+sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

@@ -3,10 +3,10 @@ type: concept
 title: Ai Engineer Conference
 slug: ai-engineer-conference
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-06-14
 confidence: low
 sources: []
-related: []
+related: [agentic-ai, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
 departments: []

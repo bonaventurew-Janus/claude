@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-it-meeting]
+sources: []
 related: [ann-greed, 2026-04-27-it-meeting, andrey-timokhov]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

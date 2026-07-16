@@ -5,7 +5,7 @@ slug: b2b2b-co-sell
 created: 2026-05-12
 updated: 2026-05-12
 confidence: low
-sources: [janus-digital-chief-legal-officer-jd-3, 2026-05-12-marketing-ceo]
+sources: [janus-digital-chief-legal-officer-jd-3]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[janus-digital-chief-legal-officer-jd-3]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-legal-officer-jd-3.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

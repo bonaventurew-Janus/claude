@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-12-druul-proposals]
+sources: []
 related: [corporate-identity, 2026-06-12-photography-colour-palette]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Concept one's lit-up-asset imagery and authentic photography better convey the d
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`

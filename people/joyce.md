@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-bonaventure-andrew, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-19-finance, 2026-05-22-jng-yeau-gid, 2026-05-22-stanley]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,21 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

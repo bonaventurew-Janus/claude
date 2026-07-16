@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-04-townhall, 2026-04-13-marketing, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo]
+sources: []
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -18,10 +18,3 @@ LinkedIn is the professional social network Janus Digital uses as a core marketi
 In the April 2026 marketing meeting, LinkedIn was named the primary social channel, with [[andrew-soane]] taking ownership of company social accounts (LinkedIn, TikTok, YouTube, Twitter/X, Instagram) and the website, and [[bonaventure-wong]] reviewing Andrew's draft LinkedIn post. At the May 2026 townhall, Bonaventure noted only four people were registered on LinkedIn as working for Janus Digital and that the company page was still a placeholder, so he asked the whole team to update their LinkedIn employment to Janus Digital to improve visibility and discoverability.
 
 LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recruiter subscription was identified as a needed tool for the new in-house recruiter [[matthew-castro]] to source Singapore roles.
-
-## Sources
-
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

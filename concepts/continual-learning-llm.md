@@ -5,7 +5,7 @@ slug: continual-learning-llm
 created: 2026-06-11
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: []
 related: [continual-learning-network-effect, institutional-memory-wiki, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

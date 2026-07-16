@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-you-approval-is-required-for-payment]
+sources: []
 related: [microsoft, microsoft-365]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ He approved 'at this time' to unblock the immediate need, but flagged that the t
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`

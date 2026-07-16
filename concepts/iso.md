@@ -5,7 +5,7 @@ slug: iso
 created: 2026-05-19
 updated: 2026-06-14
 confidence: low
-sources: [2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-19-iso-discussion]
+sources: []
 related: [iso-implementation, iso-certification, iso-standardization, real-time-iso-auditing]
 audience: department
 captured_by: bonaventure-wong
@@ -26,9 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-janus-obsidian-ai-architecture]
+sources: []
 related: [ai-certification-program, moat-through-certification]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The distinction positions Janus as a domain-certifying authority rather than a g
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

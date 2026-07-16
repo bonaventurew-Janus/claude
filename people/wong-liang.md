@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-june-25, janus-keppel-agenda]
+sources: [janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
 - [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`

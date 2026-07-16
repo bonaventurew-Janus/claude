@@ -5,7 +5,7 @@ slug: itot-ontology
 created: 2026-06-09
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [agentic-iot-orchestration, digital-twin-bin-model, building-generative-operation-simulator]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

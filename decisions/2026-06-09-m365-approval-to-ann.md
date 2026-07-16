@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: [2026-06-09-it-meeting]
+sources: []
 related: [microsoft-365, ann-greed]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure clarified that budget sync decisions belong with Finance. IT needs t
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

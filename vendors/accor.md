@@ -6,7 +6,7 @@ created: 2026-02-19
 updated: 2026-02-19
 status: active
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc, 2026-03-25-rhc-janus, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,14 +27,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
-
-## Sources
-
-- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
-- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
-- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`

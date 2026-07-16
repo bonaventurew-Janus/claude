@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-04-townhall]
+sources: []
 related: [department-federation]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Three groups under one leader was deemed unnecessary; combining business develop
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

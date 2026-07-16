@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-04-06-ai-native-ceo]
+sources: []
 related: [n8n, nemo-claw, ai-management-system, michael-bruck]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ After evaluating options across the registry, n8n was selected for automation. N
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

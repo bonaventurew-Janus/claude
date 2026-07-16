@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: []
 related: [analyst-relations, brand-identity-refresh]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Video content foundation essential for operator engagement and investor confiden
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

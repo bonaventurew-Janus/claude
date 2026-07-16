@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-jll-ceo]
+sources: []
 related: [claude-projects, claude, andrew-soane, anthropic-api]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Transferring Claude projects between a personal and the company account is near-
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

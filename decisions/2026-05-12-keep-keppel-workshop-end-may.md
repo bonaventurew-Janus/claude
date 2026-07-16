@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore-ceo]
+sources: []
 related: [keppel, 2026-05-12-singapore-ceo, 2026-05-12-deprioritize-keppel]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The workshop is already ongoing so it is worth completing; Janus attends as engi
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

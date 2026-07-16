@@ -7,7 +7,7 @@ updated: 2026-06-11
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
-sources: [druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation]
+sources: [druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5]
 related: [druul-creative, brand-gap, real-asset-intelligence, message-house, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
@@ -35,4 +35,3 @@ As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, car
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
 - [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

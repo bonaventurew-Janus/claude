@@ -5,7 +5,7 @@ slug: ideal-customer-profile
 created: 2026-05-12
 updated: 2026-05-12
 confidence: low
-sources: [druul-creative-topics, 2026-05-12-ai-native-ceo]
+sources: [druul-creative-topics]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

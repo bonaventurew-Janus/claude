@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-clo-discussion]
+sources: []
 related: [uae-onshore-offshore, singapore-entity, 2026-04-07-pause-uae-emphasize-singapore-uk, 2026-04-08-emphasize-singapore-uk-pause-uae, 2026-04-09-pause-uae-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Customers in the UAE are not ready following the six-week geopolitical disruptio
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
-sources: [2026-06-17-it-meeting]
+sources: []
 related: [m365-licensing, 2026-06-17-defer-major-infra-to-august]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Paid licences were added to the tenant immediately and the migration went smooth
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

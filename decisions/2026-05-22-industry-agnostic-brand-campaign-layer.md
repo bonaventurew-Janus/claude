@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-05-22-bonaventure-andrew]
+sources: []
 related: [2026-05-22-ai-model-at-brand-apex, account-based-marketing, campaign-in-a-box]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ This preserves flexibility to expand into new industries without rebuilding the 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

@@ -7,7 +7,7 @@ updated: 2026-05-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [gm-sle-scorecard-rosa, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-06-17-druul-creative-work, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [gm-sle-scorecard-rosa, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,8 +44,5 @@ Project stub. Replace this notice with real content as the project develops.
 - [[meeting-agenda-janus-and-keppel]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel.md`
 - [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
 - [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

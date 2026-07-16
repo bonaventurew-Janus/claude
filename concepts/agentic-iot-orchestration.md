@@ -5,7 +5,7 @@ slug: agentic-iot-orchestration
 created: 2026-06-10
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: []
 related: [ai-for-the-physical-world, digital-twin-bin-model, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

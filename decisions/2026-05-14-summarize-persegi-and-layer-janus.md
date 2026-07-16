@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-05-14-adia]
+sources: []
 related: [rosa-wu, adia, 2026-05-14-adia, 2026-05-12-adia-package-janus-summary-layer, 2026-05-14-do-not-alter-persegi-deck]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The recipient (Lee Howe) will not read or understand the granular operator-level
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

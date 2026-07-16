@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-16-ai-native-ceo]
+sources: []
 related: [reit-commercialization, agent-as-a-service, keppel-poc]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ REITs are a high-margin sweet spot; compliance is baseline cost, not competitive
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: [ai-ipo-comps-analysis-request, 2026-06-11-meeting-discussion-with-jon]
+sources: [ai-ipo-comps-analysis-request]
 related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic, singapore-first-strategy]
 departments: [office-of-ceo]
 ---
@@ -34,4 +34,3 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 ## Sources
 
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

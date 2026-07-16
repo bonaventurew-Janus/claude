@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: [2026-04-27-it-meeting]
+sources: []
 related: [andrey-timokhov, 2026-04-27-it-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Previously signature images were hot-linked from the Signature Hound site and re
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

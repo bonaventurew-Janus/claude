@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr02-dxb-office
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ First version sufficient to go to market; growth possible with subsequent update
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

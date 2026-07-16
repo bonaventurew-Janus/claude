@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
-sources: [2026-06-08-ai-native-ceo]
+sources: []
 related: [janus-brain]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The vault is still ingesting Bonaventure's files in chunks over the week, so the
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

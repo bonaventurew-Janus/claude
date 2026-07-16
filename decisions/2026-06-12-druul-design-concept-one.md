@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-06-12-druul-proposals-reit-bd]
+sources: []
 related: [druul-rebranding, corporate-identity, 2026-06-12-lead-with-concept-one]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Concept 1 offers better scalability across media (documents, slides, white paper
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`

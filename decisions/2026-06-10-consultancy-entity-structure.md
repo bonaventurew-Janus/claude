@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: []
 related: [2026-06-03-set-up-cayman-holdco-now, 2026-06-10-lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Free advisory creates liability exposure; formal fee-based consultancy provides 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -5,7 +5,7 @@ slug: ai-management-system
 created: 2026-05-19
 updated: 2026-06-14
 confidence: low
-sources: [2026-05-19-iso-discussion]
+sources: []
 related: [ai-native-methodology, ai-encapsulated-standards, iso-compliance]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

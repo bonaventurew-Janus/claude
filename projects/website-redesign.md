@@ -7,7 +7,7 @@ updated: 2026-05-18
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [druul-creative-topics, 2026-05-18-ai-native-ceo]
+sources: [druul-creative-topics]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,3 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

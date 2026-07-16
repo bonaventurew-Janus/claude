@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-hold-global-recruitment-focus-singapore, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ UAE capital is already allocated until next year so investing six months with no
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

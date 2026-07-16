@@ -5,7 +5,7 @@ slug: data-credit-rating
 created: 2026-06-03
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-03-nelsons-legal]
+sources: []
 related: [data-rating-system, operational-data-as-financial-data, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`

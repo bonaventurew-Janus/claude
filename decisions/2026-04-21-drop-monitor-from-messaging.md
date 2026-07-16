@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-21-marketing]
+sources: []
 related: [andrew-soane, 2026-04-21-prefer-messaging-variant-a]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure argued 'monitor' reads as passive — watching something go wrong ra
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`

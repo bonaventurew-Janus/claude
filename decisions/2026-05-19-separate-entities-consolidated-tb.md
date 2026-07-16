@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-05-19-finance]
+sources: []
 related: [2026-05-19-finance, ann-greed, market-by-market-spv]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Payments had been routed through Global and Singapore was mixed in, distorting p
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

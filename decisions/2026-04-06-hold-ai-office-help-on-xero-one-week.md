@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-06-ai-native-ceo]
+sources: []
 related: [xero, airwallex, ai-native-office, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Finance is still populating Xero and bringing Airwallex online for outbound paym
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

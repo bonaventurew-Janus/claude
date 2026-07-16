@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-two-pillar-organisational-strategy]
+sources: []
 related: [2026-06-10-two-pillar-org-structure, account-based-marketing]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Marketing is a global shared service. What local offices need is operational coo
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

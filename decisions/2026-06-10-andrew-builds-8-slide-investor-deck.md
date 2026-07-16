@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: []
 related: [2026-06-10-lead-with-financial-data-layer, 2026-06-10-messaging-framework-delivery]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure is having multiple investor-level conversations in Singapore this we
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

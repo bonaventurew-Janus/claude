@@ -5,7 +5,7 @@ slug: reit-poc-lighthouse
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: [comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 2026-05-22-stanley]
+sources: [comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

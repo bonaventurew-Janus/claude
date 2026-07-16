@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-04-27-ai-native-ceo]
+sources: []
 related: [iso-implementation, ai-native-methodology]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Figma has no textual representation and is token-intensive for Claude to read/wr
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`

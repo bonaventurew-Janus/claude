@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-13-marketing]
+sources: []
 related: [data-sovereignty, singapore-first-strategy, market-by-market-spv, 2026-04-07-localize-entities-per-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ AI is data-sovereignty sensitive, so to win critical-infrastructure business eac
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

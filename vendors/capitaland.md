@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-04-29-joyce-call, capitaland-singapore-ai-buildings, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: [capitaland-singapore-ai-buildings]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

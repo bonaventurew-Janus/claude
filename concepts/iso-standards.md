@@ -5,7 +5,7 @@ slug: iso-standards
 created: 2026-06-10
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-10-janus-obsidian-ai-architecture]
+sources: []
 related: [iso, iso-9001, iso-9004, iso-standardization, iso-certification]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

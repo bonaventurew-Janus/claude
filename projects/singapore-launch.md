@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-05-11-townhall, janus-thread-handoff, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo]
+sources: [janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,7 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

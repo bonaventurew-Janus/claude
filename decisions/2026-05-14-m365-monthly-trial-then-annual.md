@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: jdg-cr01
-sources: [2026-05-14-m365-licenses-invoice-approval-request]
+sources: []
 related: [euclid-wong, andrey-timokhov, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-14-focus-rollout-singapore-uae]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The vendor (LWcom) caused friction on the first interaction, so committing annua
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

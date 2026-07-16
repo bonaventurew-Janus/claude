@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
-sources: [2026-05-19-iso-discussion]
+sources: []
 related: [2026-05-19-iso-discussion, simon-tarskih, 2026-05-19-pilot-source-approach-with-rosa, 2026-05-19-iso-start-with-one-sample-flow]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Departments and people are stuck at the first two gates (source and input). Goin
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: []
 related: [singapore-first-strategy, singapore-continuity-base]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Aug 10 avoids July 1st National Day public holidays and MAS/government ties; two
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

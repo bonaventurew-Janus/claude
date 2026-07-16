@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bitdeer-rep
 decided_by: bitdeer-rep
-sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
+sources: []
 related: [bitdeer, bitdeer-ai-data-centre-conversion, bitdeer-rep]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The Bitdeer commercial rep acknowledged that neither he nor the other attendees 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

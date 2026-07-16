@@ -5,7 +5,7 @@ slug: noi-net-operating-income
 created: 2026-06-10
 updated: 2026-06-14
 confidence: low
-sources: [pe-asset-light-kpi-drivers-master-framework, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [pe-asset-light-kpi-drivers-master-framework]
 related: [real-asset-intelligence, reit-financial-data-layer, real-time-noi-reporting]
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[pe-asset-light-kpi-drivers-master-framework]] — `people/bonaventure-wong/sources/laptop/docs/pe-asset-light-kpi-drivers-master-framework.md`
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

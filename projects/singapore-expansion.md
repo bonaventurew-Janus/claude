@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-03-05-singapore-meeting, janus-digital-singapore-country-ceo-job-description]
+sources: [janus-digital-singapore-country-ceo-job-description]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-06-singapore]
+sources: []
 related: [per-market-equity-buckets, market-by-market-spv]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Counting cross-border introductions as Singapore P&L would create structural pro
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: [2026-06-17-it-meeting]
+sources: []
 related: [leave-bot-handover]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Claude's review found the app home-crafted, not enterprise-ready, with no securi
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

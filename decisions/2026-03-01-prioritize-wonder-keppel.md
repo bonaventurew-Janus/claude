@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-01-emergency-meeting]
+sources: []
 related: [wonder-client, keppel-client, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Wonder is the least resource-intensive to close (just a proposal meeting) and Ke
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`

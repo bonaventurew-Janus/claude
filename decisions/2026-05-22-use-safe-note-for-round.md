@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-22-stanley]
+sources: []
 related: [2026-05-22-connect-foundation-to-opco, 2026-06-03-set-up-cayman-holdco-now]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ A SAFE note requires lesser due diligence and lets the round close while the cor
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

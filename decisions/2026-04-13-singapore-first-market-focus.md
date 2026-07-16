@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-13-marketing]
+sources: []
 related: [singapore-first-strategy, singapore-entity, andrew-soane, joyce-woo, keppel, 2026-04-09-focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Singapore's term sheet is closest to signing (~4 weeks) and serves as a premium,
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

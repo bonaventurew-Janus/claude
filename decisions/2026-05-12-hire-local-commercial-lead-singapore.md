@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing-ceo]
+sources: []
 related: [2026-05-12-marketing-ceo, 2026-05-11-singapore-first-market, 2026-05-12-singapore-as-launch-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ A global CCO has not been found, and each market is its own market needing on-th
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

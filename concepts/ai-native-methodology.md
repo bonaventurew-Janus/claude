@@ -5,7 +5,7 @@ slug: ai-native-methodology
 created: 2026-04-06
 updated: 2026-04-06
 confidence: low
-sources: [janus-ai-native-video-script, 2026-04-06-ai-native-ceo]
+sources: [janus-ai-native-video-script]
 related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[janus-ai-native-video-script]] — `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

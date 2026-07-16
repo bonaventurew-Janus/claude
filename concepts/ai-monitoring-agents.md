@@ -5,8 +5,8 @@ slug: ai-monitoring-agents
 created: 2026-06-17
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-17-it-meeting]
-related: [andrey-timokhov, slack, simplest-tracker]
+sources: []
+related: [andrey-timokhov, slack, simplest-tracker, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-22-stanley]
+sources: []
 related: [2026-05-22-register-singapore-name-first, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Singapore is seen as the regional lighthouse that will drive the rest of Asia-Pa
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

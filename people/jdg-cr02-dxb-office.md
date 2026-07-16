@@ -7,7 +7,7 @@ updated: 2026-04-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-09-you-approval-is-required-for-payment, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,8 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

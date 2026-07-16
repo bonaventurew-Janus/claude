@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [hr]
 status: active
 confidence: medium
-sources: [2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-04-townhall, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,16 +30,3 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

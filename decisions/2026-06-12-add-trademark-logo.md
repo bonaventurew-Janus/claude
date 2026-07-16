@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-12-druul-proposals-reit-bd]
+sources: []
 related: [2026-06-11-branding-concept-selection, corporate-identity]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Adding the trademark symbol will further differentiate and protect the brand aga
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`

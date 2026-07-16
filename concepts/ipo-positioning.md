@@ -5,7 +5,7 @@ slug: ipo-positioning
 created: 2026-02-06
 updated: 2026-02-06
 confidence: low
-sources: [ai-ipo-comps-analysis-request, 2026-02-06-pj-meeting]
+sources: [ai-ipo-comps-analysis-request]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Sources
 
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`

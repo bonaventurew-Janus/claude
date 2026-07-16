@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-05-uk]
+sources: []
 related: [uk-expansion, per-market-franchise-equity, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The UK is described as a sweet-spot market because 75% of commercial buildings s
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

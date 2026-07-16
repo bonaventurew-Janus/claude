@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ganesh-rao
 decided_by: ganesh-rao
-sources: [2026-04-10-wework-janus-google-meet]
+sources: []
 related: [wework, ganesh-rao]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`

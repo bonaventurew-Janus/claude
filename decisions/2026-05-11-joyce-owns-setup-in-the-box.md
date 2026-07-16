@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-11-townhall]
+sources: []
 related: [joyce-woo, 2026-05-11-townhall, 2026-05-11-singapore-first-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure wants a single receiving-end owner to tick the boxes and give the te
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

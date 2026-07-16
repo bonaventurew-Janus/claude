@@ -7,7 +7,7 @@ updated: 2026-03-01
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-04-20-roundhill-proposal, 2026-04-08-manchester-asset, 2026-03-01-emergency-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,11 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
-- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
-- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
-sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [iso-process-mapping, iso-implementation]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The macro flowchart and translated knowledge base are largely complete, so the n
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

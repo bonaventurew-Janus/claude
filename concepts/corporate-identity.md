@@ -5,7 +5,7 @@ slug: corporate-identity
 created: 2026-04-09
 updated: 2026-04-09
 confidence: low
-sources: [2026-04-09-jll-ceo, readme-1, readme]
+sources: [readme-1, readme]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,6 +29,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
 - [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
 - [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`

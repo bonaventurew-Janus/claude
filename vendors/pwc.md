@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-06-03
 status: active
 confidence: low
-sources: [janus-knowledge-handover, janus-project-handover, 2026-06-03-nelsons-legal]
+sources: [janus-knowledge-handover, janus-project-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,4 +32,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`

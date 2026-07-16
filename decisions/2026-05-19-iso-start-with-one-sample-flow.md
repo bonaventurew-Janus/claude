@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, simon-tarskih, rosa-wu, 2026-05-19-source-first-iso-rollout]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Rosa's written workflow output was incorrect and too deep into sub-processes; wo
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

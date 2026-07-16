@@ -6,7 +6,7 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: [2026-05-08-iso-implentation, 2026-06-11-meeting-discussion-with-jon, 2026-04-06-ai-native-ceo, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-03-emma-mccall, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,13 +27,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
-
-## Sources
-
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

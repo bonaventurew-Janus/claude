@@ -5,7 +5,7 @@ slug: ai-as-a-service
 created: 2026-05-11
 updated: 2026-06-14
 confidence: low
-sources: [2026-05-11-simar-bonaventure]
+sources: []
 related: [agents-as-a-service, agent-as-a-service, ai-agent-as-a-service]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`

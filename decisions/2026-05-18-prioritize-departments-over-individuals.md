@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-18-ai-native-ceo]
+sources: []
 related: [2026-05-18-github-synced-knowledge-base, 2026-05-18-deprecate-notion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Individual knowledge bases add a layer of complexity that can be solved later; t
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

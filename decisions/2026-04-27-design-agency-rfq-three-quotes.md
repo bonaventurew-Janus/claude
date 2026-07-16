@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing-ceo]
+sources: []
 related: [rfq-three-quote-policy, design-agency-rfp]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`

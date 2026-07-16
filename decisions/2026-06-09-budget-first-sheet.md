@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: [2026-06-09-it-meeting]
+sources: []
 related: [2026-06-09-budget-review-process, 2026-06-09-separate-entity-budgets, per-market-budgeting]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Current budget is built as a silo without headcount visibility. Per-seat model a
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

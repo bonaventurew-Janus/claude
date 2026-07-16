@@ -5,7 +5,7 @@ slug: transfer-pricing
 created: 2026-03-27
 updated: 2026-03-27
 confidence: low
-sources: [2026-03-27-tax-advice-janus-digital]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`

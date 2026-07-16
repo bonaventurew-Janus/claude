@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-02-06-pj-meeting]
+sources: []
 related: [persige, wanda-group, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Hand-delivering and walking through every document ensures the counterparty full
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-jll-ceo, readme-1, readme]
+sources: [readme-1, readme]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,6 +19,5 @@ A key limitation surfaced in the meeting: Claude projects cannot be transferred 
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
 - [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
 - [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`

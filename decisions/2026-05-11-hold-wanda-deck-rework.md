@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: [wanda-poc, wanda-pilot]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure was concerned that reworking the very abstract deck would inadverten
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

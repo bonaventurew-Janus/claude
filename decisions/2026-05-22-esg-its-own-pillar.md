@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-22-jng-yeau-gid]
+sources: []
 related: [2026-05-22-ai-model-at-brand-apex, brand-pillars-message-house, esg-sustainability-reporting]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Andrew argued ESG is important enough in the eyes of institutional buyers and fu
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

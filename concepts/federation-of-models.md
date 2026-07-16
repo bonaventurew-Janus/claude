@@ -5,7 +5,7 @@ slug: federation-of-models
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: [recording-102-transcript-2, recording-102-transcript, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: [recording-102-transcript-2, recording-102-transcript]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[recording-102-transcript-2]] — `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript-2.md`
 - [[recording-102-transcript]] — `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

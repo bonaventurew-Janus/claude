@@ -5,7 +5,7 @@ slug: esg-sustainability-reporting
 created: 2026-06-10
 updated: 2026-06-14
 confidence: low
-sources: [passivelogic-technology-applications-and-market, singapore-building-statistics-research-plan, singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-06-10-bitdeer-ai-data-centre-conversion]
+sources: [passivelogic-technology-applications-and-market, singapore-building-statistics-research-plan, singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
 related: [carbon-credit-auditing, ipmvp, digital-twin, predictive-maintenance, singapore-first-strategy]
 audience: department
 captured_by: bonaventure-wong
@@ -33,4 +33,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 - [[singapore-building-statistics-research-plan]] — `people/bonaventure-wong/sources/laptop/docs/singapore-building-statistics-research-plan.md`
 - [[singapore-energy-sector-breakdown]] — `people/bonaventure-wong/sources/laptop/docs/singapore-energy-sector-breakdown.md`
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

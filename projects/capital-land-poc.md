@@ -7,7 +7,7 @@ updated: 2026-06-09
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [capitaland-singapore-ai-buildings, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [capitaland-singapore-ai-buildings]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,3 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

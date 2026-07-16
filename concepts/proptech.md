@@ -5,7 +5,7 @@ slug: proptech
 created: 2026-03-25
 updated: 2026-03-25
 confidence: low
-sources: [2026-03-25-rhc, janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui]
+sources: [janus-digital-country-head-of-commercial-jd-june, janus-digital-country-head-of-commercial-jd-june10, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd, strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,7 +29,6 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 ## Sources
 
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`

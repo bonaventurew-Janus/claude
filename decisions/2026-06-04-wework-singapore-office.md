@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-04-singapore-setup-in-a-box]
+sources: []
 related: [wework, company-setup-in-a-box, amenitized-office]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ WeWork was selected as the office solution; the contract terms still need to be 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

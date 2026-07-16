@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-05-singapore-market]
+sources: []
 related: [singapore-market-launch, janus-digital-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The UAE situation is too uncertain to be the lead market right now, while Singap
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

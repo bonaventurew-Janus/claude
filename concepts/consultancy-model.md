@@ -5,7 +5,7 @@ slug: consultancy-model
 created: 2026-06-10
 updated: 2026-06-10
 confidence: low
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: []
 related: [institutional-memory-wiki, continual-learning-llm, continual-learning-network-effect, janus-brain-bootstrap]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Wiki + markdown + index + linting + simple grep-based semantic search is more ma
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

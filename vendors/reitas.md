@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [singapore-reit-margin-factors-research-2, 2026-05-18-marketing-ceo]
+sources: [singapore-reit-margin-factors-research-2]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,4 +20,3 @@ In the [[2026-05-18-marketing-ceo]] meeting, Reitas came up as a potential netwo
 ## Sources
 
 - [[singapore-reit-margin-factors-research-2]] — `people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research-2.md`
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

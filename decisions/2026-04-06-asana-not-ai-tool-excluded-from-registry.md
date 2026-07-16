@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-04-06-ai-native-ceo]
+sources: []
 related: [asana, ai-management-system, michael-bruck, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Asana surfaced organically among teams (Lysander, the sandbox project board), an
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

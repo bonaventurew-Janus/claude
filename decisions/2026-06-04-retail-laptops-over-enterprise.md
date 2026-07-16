@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
-sources: [2026-06-04-singapore-setup-in-a-box]
+sources: []
 related: [company-setup-in-a-box]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Volume is too low to justify enterprise procurement, which costs roughly 2.5x; a
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-07-13-it-meeting, 2026-05-19-it-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,8 +27,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
-
-## Sources
-
-- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

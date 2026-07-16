@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-06-04-singapore-setup-in-a-box]
+sources: []
 related: [company-setup-in-a-box]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Mirrors Bonaventure's own setup; the card is used only when in-person payment is
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

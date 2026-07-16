@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-22-jng-yeau-gid]
+sources: []
 related: [2026-05-22-sequence-brand-before-platform-name, brand-identity-refresh, brand-pillars-message-house]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The platform name should come out of the overarching brand strategy rather than 
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

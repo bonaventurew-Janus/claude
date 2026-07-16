@@ -5,7 +5,7 @@ slug: data-rating-system
 created: 2026-06-05
 updated: 2026-06-14
 confidence: low
-sources: [2026-06-05-stanley]
+sources: []
 related: [data-credit-rating, operational-data-as-financial-data, streaming-data-economy]
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

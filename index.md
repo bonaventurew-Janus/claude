@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-14_
+_Updated: 2026-07-16_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -50,7 +50,7 @@ _Updated: 2026-07-14_
 - [cary-consulting](vendors/cary-consulting.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [cbre](vendors/cbre.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [centre-point](vendors/centre-point.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [chatgpt](vendors/chatgpt.md) — - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md` [active, 0.5]
+- [chatgpt](vendors/chatgpt.md) —  [active, 0.5]
 - [citadel](vendors/citadel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [citadel-corporate-services](vendors/citadel-corporate-services.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [clara-formations](vendors/clara-formations.md) — Clara is an ADGM-licensed Company Service Provider (CSP) used by Janus Digital Global Holdings for ADGM Special Purpose… [active, high]
@@ -243,7 +243,7 @@ _Updated: 2026-07-14_
 - [wanda](vendors/wanda.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [wanda-group](vendors/wanda-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [wework](vendors/wework.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [whatsapp](vendors/whatsapp.md) — - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md` [active, 0.5]
+- [whatsapp](vendors/whatsapp.md) —  [active, 0.5]
 - [white-paper-form](vendors/white-paper-form.md) — The white-paper form is a proposed lead-capture / white-paper request form that [[andrew-soane]] requested be added to the… [active, 0.5]
 - [windows-pro](vendors/windows-pro.md) — Windows Pro is the Microsoft business-grade operating system Janus licenses for its company laptops, procured alongside its broader… [active, 0.5]
 - [windows-pro-rollout](vendors/windows-pro-rollout.md) — The Windows Pro rollout is Janus's effort to deploy the Windows Pro operating system across its fleet of… [active, 0.5]
@@ -821,8 +821,8 @@ _Updated: 2026-07-14_
 
 ## Other
 
-- [2026-06-04](2026-06-04.md) —
-- [2026-07-12](2026-07-12.md) —
+- [2026-06-04](2026-06-04.md) — _Empty legacy placeholder retained for path stability._
+- [2026-07-12](2026-07-12.md) — _Empty legacy placeholder retained for path stability._
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
-- [Welcome to OUE REIT](Clippings/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
 - [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer
+- [welcome-to-oue-reit](Clippings/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)

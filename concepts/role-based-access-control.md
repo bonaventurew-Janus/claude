@@ -5,7 +5,7 @@ slug: role-based-access-control
 created: 2026-05-22
 updated: 2026-05-22
 confidence: low
-sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -26,7 +26,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 ## Related concepts
 
 - (Wikilinks to adjacent `concepts/<slug>` pages.)
-
-## Sources
-
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

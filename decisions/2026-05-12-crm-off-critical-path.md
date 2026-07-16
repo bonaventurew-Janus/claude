@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-05-12-ai-native-ceo]
+sources: []
 related: [michael-bruck, 2026-05-12-training-first-rollout, ai-native-office]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ A CRM is a system of record that can be slotted in later as an additional signal
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

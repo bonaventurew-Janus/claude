@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-05-singapore-market]
+sources: []
 related: [uk-market, roundhill-fairfax]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Janus lacks an on-the-ground team and time-zone coverage to support UK clients (
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

@@ -5,7 +5,7 @@ slug: predictive-maintenance
 created: 2026-06-10
 updated: 2026-06-14
 confidence: low
-sources: [singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-06-10-bitdeer-ai-data-centre-conversion]
+sources: [singapore-energy-sector-breakdown, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
 related: [digital-twin, building-generative-operation-simulator, hgtft, esg-sustainability-reporting, ipmvp]
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,3 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[singapore-energy-sector-breakdown]] — `people/bonaventure-wong/sources/laptop/docs/singapore-energy-sector-breakdown.md`
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/docs/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

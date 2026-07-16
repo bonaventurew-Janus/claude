@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-10-janus-obsidian-ai-architecture]
+sources: []
 related: [obsidian, janus-brain-bootstrap, prime-radiant, agent-as-a-service]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ The first iteration was individual; the second moves it to enterprise so that ev
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

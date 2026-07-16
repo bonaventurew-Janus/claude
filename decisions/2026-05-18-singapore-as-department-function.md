@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: [2026-05-18-ai-native-ceo]
+sources: []
 related: [2026-05-18-ai-native-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Bonaventure and Michael agreed the repository should be centralized and departme
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

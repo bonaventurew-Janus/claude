@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-04-townhall]
+sources: []
 related: [singapore-market-launch, uk-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Singapore is the testing ground to learn from the current structure, and the tea
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
