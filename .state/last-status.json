@@ -361,14 +361,26 @@
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
-  "escalation": null,
+  "escalation": {
+    "active": true,
+    "generated_at": "2026-07-19T16:45:23Z",
+    "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
+    "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
+    "reasons": [
+      "5 error run issue(s)",
+      "3 lint error(s)"
+    ],
+    "severity": "error",
+    "status": "active",
+    "version": 1
+  },
   "forensic_summary": {
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
       "extraction": 0,
       "git": 0,
-      "lint": 1,
+      "lint": 3,
       "mcp": 0,
       "other": 0,
       "path": 0,
@@ -523,55 +535,48 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 1,
+    "info": 3,
     "warn": 0
   },
   "lint": {
-    "broken_wikilinks": 1406,
+    "broken_wikilinks": 0,
     "by_category": {
-      "audience_valid": 13,
-      "folder_type_match": 91,
-      "frontmatter_present": 4,
+      "lesson_quality": 3,
       "log_legacy": 1,
-      "orphan": 10,
-      "related_resolve": 2,
-      "required_fields": 23,
+      "orphan": 49,
+      "semantic_filename": 214,
       "slug_discipline": 1,
-      "slug_matches_filename": 8,
-      "slug_unique": 152,
-      "sources_resolve": 1,
-      "type_set": 11,
-      "wikilinks_resolve": 1406
+      "slug_matches_filename": 2
     },
-    "errors": 856,
-    "missing_frontmatter": 27,
-    "orphan_pages": 10,
-    "ran_at": "2026-07-17T13:13:05Z",
+    "errors": 3,
+    "missing_frontmatter": 0,
+    "orphan_pages": 49,
+    "ran_at": "2026-07-19T16:45:23Z",
     "stale_pages": 0,
     "top_offenders": [
       {
-        "file": "private\\sources\\laptop\\pdfs\\<file>.md",
-        "issues": 708
+        "file": "lessons\\<file>.md",
+        "issues": 3
       },
       {
-        "file": "people\\bonaventure-wong\\private\\laptop\\pdfs\\<file>.md",
-        "issues": 42
+        "file": "lessons\\<file>.md",
+        "issues": 2
       },
       {
-        "file": "people\\bonaventure-wong\\private\\laptop\\pdfs\\<file>.md",
-        "issues": 33
+        "file": "lessons\\<file>.md",
+        "issues": 2
       },
       {
-        "file": "people\\bonaventure-wong\\private\\laptop\\pdfs\\<file>.md",
-        "issues": 33
+        "file": "decisions\\<file>.md",
+        "issues": 1
       },
       {
-        "file": "private\\people\\bonaventure-wong\\sources\\laptop\\pdfs\\<file>.md",
-        "issues": 32
+        "file": "decisions\\<file>.md",
+        "issues": 1
       }
     ],
     "version": 1,
-    "warnings": 867
+    "warnings": 267
   },
   "person_slug": "bonaventure-wong",
   "qa": null,
@@ -591,6 +596,16 @@
     {
       "category": "lint",
       "severity": "info",
+      "summary": "<person> escalation summary complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> lint pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
       "summary": "123 evolution candidates found"
     },
     {
@@ -602,16 +617,6 @@
       "category": "extraction",
       "severity": "info",
       "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "security",
-      "severity": "error",
-      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
     }
   ],
   "rescan": {
@@ -643,7 +648,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.0",
-  "snapshot_at": "2026-07-19T16:45:20Z",
+  "snapshot_at": "2026-07-19T16:45:23Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
