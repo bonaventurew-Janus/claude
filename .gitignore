@@ -55,3 +55,8 @@ people/*/.last-run-diagnostic-report.md
 
 # Defensive: vault-root private/ must never be tracked (anomalous relocation target)
 /private/
+
+# Orphan-review operational tickets (curate-orphans.py). These are regenerable
+# work items, not dept knowledge, and their titles/bodies name confidential
+# deals/counterparties + link private laptop sources — keep strictly local.
+/review/

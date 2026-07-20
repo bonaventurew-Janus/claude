@@ -24,9 +24,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 (Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
 
-## Context
-
-Singapore investor in Janus's Singapore entity launch (alongside Guang Ong/Dr Fu). Referenced in the context of Janus raising ~$5M for the Singapore market entity. (Source: [[2026-05-11-meetingdiscussion-with-jon-austin-online]])
 
 ## Related
 
