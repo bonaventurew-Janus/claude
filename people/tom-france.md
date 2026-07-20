@@ -7,7 +7,7 @@ updated: 2026-03-25
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-25-rhc, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+  - Evidence: nus's physics-based, outcome-based AI building-management platform to Round Hill Capital (Tom France, William Aitken, Ollie Bowring). He described the product as a per-market franc
+- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
+  - Evidence: ed (thermodynamic, not language/number based) AI proptech platform to Round Hill Capital (Tom France, Ollie Bowring), introduced by William Aitken of ACRS Capital. The platform sit

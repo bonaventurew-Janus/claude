@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+  - Evidence: -dung]] — former Microsoft / Citadel AI officer hired to build the model team - Person: [[vincent]] — Bjorn's startup partner in San Francisco - Concept: [[outcome-based-pricing]]

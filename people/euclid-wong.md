@@ -7,7 +7,7 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: [2026-07-13-it-meeting]
+sources: [2026-06-16-ai-native-ceo, adia-call-briefing-for-persagy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+  - Evidence: base to identify and clean up orphaned attachments - [ ] @jehad-altoutou Coordinate with Euclid Wong and Andrey Timokhov to get leave-request automation service live on production
+- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
+  - Evidence: ao -- China team, ADIA. Sits on the Wanda board. Bonaventure Walt (Global CEO), Rosa Wu, Euclid Wong (Dubai) Initial introduction; explore ADIA-level support for the Wanda engageme

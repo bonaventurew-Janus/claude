@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: []
+sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -29,3 +29,8 @@ Executive Assistant — Executive Office department.
 ## Related
 
 - Person: [[sunshine-v]] — primary canonical stub
+
+## Sources
+
+- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
+  - Evidence: ams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce recording acros

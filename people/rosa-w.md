@@ -7,7 +7,7 @@ updated: 2026-05-20
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-01-emergency-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
+  - Evidence: aint blocking direct service of the UAE client - Person: [[rosa-wong]] — listed attendee (rosaw@janusd.com), did not speak - Concept: [[wonder-client]] — top-priority client; least

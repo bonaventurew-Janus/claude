@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-22-stanley, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+  - Evidence: and possibly meet Friday afternoon. - @bonaventure-wong Follow up for an answer from Adia/Lihao on the project; expecting a response by next week. - @team Prepare the team, trainin
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: eport numbers, while keeping the proposition consistent and layering a summary on top for Lihao. On Keppel, Sammy reported Regional CEO Mr. Wong Liang is keen to promote Janus/Pers
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+  - Evidence: o through layered introductions (via PAG as GP and its portfolio companies); a contact at Lihao reportedly has another ~1,000 department stores to route to Janus, partly because Ja

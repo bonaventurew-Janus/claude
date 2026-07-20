@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [oue-reit-introduction-july-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
+  - Evidence: EXT STEPS For questions and further discussion Joyce Woo CEO Singapore +65 9739 9118 joycew@janusd.com www.janusd.sg Bonaventure Wong Global CEO & Co-Founder +971 55 889 9168 bonav
