@@ -12,6 +12,7 @@ source_type: article
 slug: welcome-to-oue-reit
 captured_by: bonaventure-wong
 audience: department
+related: [vault-maintenance-review]
 ---
 [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
 
@@ -70,3 +71,9 @@ prime office and retail space
 [Follow us on **LinkedIn**](https://sg.linkedin.com/company/ouect "LinkedIn")
 
 [![](https://www.ouereit.com/images/backtotop.jpg)](# "Back to top")
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/clippings-welcome-to-oue-reit.md`
+
+Answer is required:
