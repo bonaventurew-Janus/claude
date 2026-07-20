@@ -7,7 +7,7 @@ updated: 2026-01-30
 departments: []
 status: stub
 confidence: low
-sources: [2026-01-30-janus-digital-singapore-cdd]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,8 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`
-  - Evidence: session between Bonaventure Wong (Janus Digital) and the Citadel Corporate Services team (Germaine Goh, Gwendolin Lee). Most of the call was spent confirming the Fireflies AI note-

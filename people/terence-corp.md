@@ -7,7 +7,7 @@ updated: 2026-04-29
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-29-joyce-call]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,8 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-  - Evidence: nd return her agreement by Saturday and follow up with funding contacts (Dr. Fu, Veronica/Terence Corp) once officially onboard. ## Decisions - [[one-client-at-a-time]] — Pursue on
