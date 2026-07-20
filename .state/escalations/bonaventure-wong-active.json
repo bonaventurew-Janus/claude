@@ -1,123 +1,382 @@
 {
-  "active": false,
+  "active": true,
   "dept": "office-of-ceo",
   "evidence": {
     "lint": {
       "by_category": {},
       "errors": 0,
       "orphan_pages": 0,
-      "ran_at": "2026-07-20T05:38:48Z",
+      "ran_at": "2026-07-20T13:20:55Z",
       "sample_issues": [],
       "top_offenders": [],
       "warnings": 0
     },
-    "paths": [],
+    "paths": [
+      ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
+      ".state/meeting-digest/2026-02-06-pj-meeting.json",
+      ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
+      ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
+      ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
+      ".state/meeting-digest/2026-02-19-sweden-call.json",
+      ".state/meeting-digest/2026-03-01-emergency-meeting.json",
+      ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
+      ".state/meeting-digest/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.json",
+      ".state/meeting-digest/2026-03-05-singapore-meeting.json",
+      ".state/meeting-digest/2026-03-05-uk.json",
+      ".state/meeting-digest/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.json",
+      ".state/meeting-digest/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.json",
+      ".state/meeting-digest/2026-03-25-rhc-janus.json",
+      ".state/meeting-digest/2026-03-25-rhc.json",
+      ".state/meeting-digest/2026-03-27-meeting-to-discuss-assessment-report---simon.json",
+      ".state/meeting-digest/2026-03-27-tax-advice---janus-digital.json",
+      ".state/meeting-digest/2026-04-01-uk-market.json",
+      ".state/meeting-digest/2026-04-03-janus-intro.json",
+      ".state/meeting-digest/2026-04-06-ai-native---ceo.json",
+      ".state/meeting-digest/2026-04-07-bonaventureahmed.json",
+      ".state/meeting-digest/2026-04-07-finance-ceo.json",
+      ".state/meeting-digest/2026-04-08-bonaventureahmed.json",
+      ".state/meeting-digest/2026-04-08-clo-discussion.json",
+      ".state/meeting-digest/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.json",
+      ".state/meeting-digest/2026-04-08-manchester-asset.json",
+      ".state/meeting-digest/2026-04-08-you-approval-is-required-for-payment.json",
+      ".state/meeting-digest/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.json",
+      ".state/meeting-digest/2026-04-09-jll-ceo.json",
+      ".state/meeting-digest/2026-04-09-you-approval-is-required-for-payment.json"
+    ],
     "qa": {
-      "auto_fixable": 0,
+      "auto_fixable": 65,
       "counts": {
         "blocker": 0,
-        "error": 0,
-        "info": 0,
+        "error": 20,
+        "info": 65,
         "warn": 0
       },
-      "issues": [],
-      "ran_at": "2026-07-20T05:38:57Z",
-      "status": "pass",
+      "issues": [
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-02-06-pj-meeting.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-02-19-sweden-call.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-01-emergency-meeting.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-05-uk.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-25-rhc-janus.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-25-rhc.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-03-27-meeting-to-discuss-assessment-report---simon.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-03-27-tax-advice---janus-digital.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-04-01-uk-market.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-03-janus-intro.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-06-ai-native---ceo.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-07-bonaventureahmed.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-07-finance-ceo.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-08-bonaventureahmed.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-08-clo-discussion.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-08-manchester-asset.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-08-you-approval-is-required-for-payment.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": false,
+          "category": "extraction",
+          "check": "manifest_meeting_file_exists",
+          "file": ".state/meeting-digest/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.json",
+          "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+          "severity": "error",
+          "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-09-jll-ceo.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        },
+        {
+          "auto_fixable": true,
+          "category": "extraction",
+          "check": "manifest_meeting_file_renamed",
+          "file": ".state/meeting-digest/2026-04-09-you-approval-is-required-for-payment.json",
+          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+          "severity": "info",
+          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+        }
+      ],
+      "ran_at": "2026-07-20T13:20:55Z",
+      "status": "fail",
       "summary": {
         "meeting_files": 92,
-        "meeting_manifests": 0,
+        "meeting_manifests": 96,
         "parsed_meetings": 89,
-        "source_refs_checked": 25,
+        "source_refs_checked": 205,
         "source_refs_unresolved": 0
       }
     },
     "run_issues": [
       {
-        "category": "other",
+        "category": "extraction",
+        "counts": {},
+        "details": "file=.state/<person>/<file>.json; evidence={\"meeting_file\": \"C:<path-class:people>\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun <file>.py.",
+        "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "ts": "2026-07-20T13:15:04Z"
+      },
+      {
+        "category": "lint",
         "counts": {
-          "people_with_matches": 100,
-          "updated": 103
+          "orphan_entities": 144,
+          "total_entities": 935
         },
-        "details": "Full report: .state/<file>.json",
+        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
         "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
+        "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "100 people page(s) have <person> source evidence",
-        "ts": "2026-07-20T07:58:17Z"
+        "summary": "144 entity pages have zero source backlinks",
+        "ts": "2026-07-20T13:19:29Z"
       },
       {
         "category": "lint",
         "counts": {
-          "duplicate_groups": 12
-        },
-        "details": "Review .state/<file>.json before merging identities.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "12 duplicate person identity candidate group(s)",
-        "ts": "2026-07-20T07:58:28Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 103
+          "updated": 770
         },
         "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "103 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T07:58:28Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 15
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "15 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T07:58:28Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T07:58:28Z"
-      },
-      {
-        "category": "other",
-        "counts": {
-          "people_with_matches": 100,
-          "updated": 11
-        },
-        "details": "Full report: .state/<file>.json",
         "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
+        "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "100 people page(s) have <person> source evidence",
-        "ts": "2026-07-20T07:58:57Z"
+        "summary": "770 entity pages got refreshed Sources sections",
+        "ts": "2026-07-20T13:19:29Z"
       },
       {
         "category": "other",
         "counts": {
           "people_with_matches": 99,
-          "updated": 100
+          "updated": 120
         },
         "details": "Full report: .state/<file>.json",
         "phase": "phase-6.5",
@@ -125,7 +384,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "99 people page(s) have <person> source evidence",
-        "ts": "2026-07-20T07:59:51Z"
+        "ts": "2026-07-20T13:19:45Z"
       },
       {
         "category": "lint",
@@ -138,34 +397,34 @@
         "severity": "warn",
         "suggested_fix": "",
         "summary": "12 duplicate person identity candidate group(s)",
-        "ts": "2026-07-20T08:00:43Z"
+        "ts": "2026-07-20T13:19:45Z"
       },
       {
         "category": "lint",
         "counts": {
-          "queued": 0,
-          "weak_stubs": 102
+          "queued": 20,
+          "weak_stubs": 104
         },
         "details": "",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "102 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T08:00:43Z"
+        "summary": "104 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T13:19:45Z"
       },
       {
         "category": "lint",
         "counts": {
-          "ambiguous_stubs": 15
+          "ambiguous_stubs": 12
         },
         "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "15 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T08:00:43Z"
+        "summary": "12 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T13:19:45Z"
       },
       {
         "category": "lint",
@@ -178,133 +437,41 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T08:00:43Z"
+        "ts": "2026-07-20T13:19:45Z"
       },
       {
-        "category": "other",
+        "category": "lint",
         "counts": {
-          "people_with_matches": 99,
-          "updated": 0
+          "merged": 3,
+          "rewritten_files": 3
         },
-        "details": "Full report: .state/<file>.json",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
+        "details": "people/<file>.md, people/<file>.md, people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "99 people page(s) have <person> source evidence",
-        "ts": "2026-07-20T08:02:34Z"
+        "summary": "merged 3 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:46Z"
       },
       {
         "category": "lint",
         "counts": {
-          "duplicate_groups": 12
+          "merged": 4,
+          "rewritten_files": 3
         },
-        "details": "Review .state/<file>.json before merging identities.",
+        "details": "people/<file>.md, people/<file>.md, people/<file>.md, people/<file>.md",
         "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "12 duplicate person identity candidate group(s)",
-        "ts": "2026-07-20T08:02:46Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 102
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
+        "script": "merge-people-exact.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "102 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T08:02:46Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 15
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "15 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T08:02:46Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T08:02:46Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "duplicate_groups": 12
-        },
-        "details": "Review .state/<file>.json before merging identities.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "12 duplicate person identity candidate group(s)",
-        "ts": "2026-07-20T08:07:53Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 102
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "102 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T08:07:53Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 15
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "15 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T08:07:53Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T08:07:53Z"
+        "summary": "merged 4 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:48Z"
       },
       {
         "category": "lint",
         "counts": {
           "merged": 1,
-          "rewritten_files": 5
+          "rewritten_files": 1
         },
         "details": "people/<file>.md",
         "phase": "phase-6.6",
@@ -312,13 +479,41 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "merged 1 duplicate people page(s) into people/<file>.md",
-        "ts": "2026-07-20T08:09:59Z"
+        "ts": "2026-07-20T13:19:48Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 6,
+          "rewritten_files": 14
+        },
+        "details": "people/<file>.md, people/<file>.md, people/<file>.md, people/<file>.md, people/<file>.md, people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 6 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:52Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 2,
+          "rewritten_files": 2
+        },
+        "details": "people/<file>.md, people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 2 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:53Z"
       },
       {
         "category": "lint",
         "counts": {
           "merged": 1,
-          "rewritten_files": 5
+          "rewritten_files": 2
         },
         "details": "people/<file>.md",
         "phase": "phase-6.6",
@@ -326,13 +521,27 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "merged 1 duplicate people page(s) into people/<file>.md",
-        "ts": "2026-07-20T08:10:49Z"
+        "ts": "2026-07-20T13:19:54Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 3,
+          "rewritten_files": 4
+        },
+        "details": "people/<file>.md, people/<file>.md, people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 3 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:55Z"
       },
       {
         "category": "lint",
         "counts": {
           "merged": 1,
-          "rewritten_files": 5
+          "rewritten_files": 1
         },
         "details": "people/<file>.md",
         "phase": "phase-6.6",
@@ -340,13 +549,13 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "merged 1 duplicate people page(s) into people/<file>.md",
-        "ts": "2026-07-20T08:11:23Z"
+        "ts": "2026-07-20T13:19:56Z"
       },
       {
         "category": "lint",
         "counts": {
           "merged": 1,
-          "rewritten_files": 5
+          "rewritten_files": 1
         },
         "details": "people/<file>.md",
         "phase": "phase-6.6",
@@ -354,64 +563,174 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "merged 1 duplicate people page(s) into people/<file>.md",
-        "ts": "2026-07-20T08:12:13Z"
+        "ts": "2026-07-20T13:19:56Z"
       },
       {
         "category": "lint",
         "counts": {
-          "duplicate_groups": 12
+          "merged": 3,
+          "rewritten_files": 11
         },
-        "details": "Review .state/<file>.json before merging identities.",
+        "details": "people/<file>.md, people/<file>.md, people/<file>.md",
         "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "12 duplicate person identity candidate group(s)",
-        "ts": "2026-07-20T08:12:21Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 101
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
+        "script": "merge-people-exact.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "101 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T08:12:21Z"
+        "summary": "merged 3 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:58Z"
       },
       {
         "category": "lint",
         "counts": {
-          "ambiguous_stubs": 15
+          "merged": 1,
+          "rewritten_files": 2
         },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "details": "people/<file>.md",
         "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
+        "script": "merge-people-exact.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "15 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T08:12:21Z"
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:59Z"
       },
       {
         "category": "lint",
         "counts": {
-          "generic_stubs": 2
+          "merged": 1,
+          "rewritten_files": 0
         },
-        "details": "",
+        "details": "people/<file>.md",
         "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
+        "script": "merge-people-exact.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T08:12:21Z"
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T13:19:59Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {
+          "candidates": 5
+        },
+        "details": "queue=.state/<file>.json",
+        "phase": "heal",
+        "script": "speaker-reconcile-candidates.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
+        "ts": "2026-07-20T13:20:00Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "archived": 0,
+          "auto_linked": 7,
+          "human_answers": 0,
+          "orphans_seen": 58,
+          "review": 51
+        },
+        "details": ".state/<file>.json",
+        "phase": "heal",
+        "script": "curate-orphans.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "orphan curation archived 0; <person> 7; 51 need semantic review",
+        "ts": "2026-07-20T13:20:47Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "failures": 0,
+          "steps": 12
+        },
+        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
+        "phase": "maintenance",
+        "script": "maintenance-pass.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass completed",
+        "ts": "2026-07-20T13:20:48Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass complete",
+        "ts": "2026-07-20T13:20:48Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> lint pass complete",
+        "ts": "2026-07-20T13:20:55Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "file=.state/<person>/<file>.json; evidence={\"meeting_file\": \"C:<path-class:people>\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun <file>.py.",
+        "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "ts": "2026-07-20T13:20:56Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "file=.state/<person>/<file>.json; evidence={\"meeting_file\": \"C:<path-class:people>\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun <file>.py.",
+        "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "ts": "2026-07-20T13:20:56Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "file=.state/<person>/<file>.json; evidence={\"meeting_file\": \"C:<path-class:people>\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun <file>.py.",
+        "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "ts": "2026-07-20T13:20:56Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "file=.state/<person>/<file>.json; evidence={\"meeting_file\": \"C:<path-class:people>\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun <file>.py.",
+        "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "ts": "2026-07-20T13:20:56Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> QA pass complete",
+        "ts": "2026-07-20T13:20:56Z"
       }
     ]
   },
-  "generated_at": "2026-07-20T10:12:07Z",
+  "generated_at": "2026-07-20T13:20:56Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -420,37 +739,42 @@
     "redacted": true
   },
   "recommendations": [
-    "No hard escalation remains; continue normal sync/heal monitoring."
+    "Run post-run QA self-heal once; redispatch parser only for malformed/empty meeting manifests.",
+    "Inspect run-issues entries by phase/script; fix deterministic script failures before enrolling more users."
   ],
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
-  "severity": "warn",
-  "skill_version": "v2.1.5",
-  "snapshot_at": "2026-07-20T08:07:34Z",
-  "status": "resolved",
+  "severity": "error",
+  "skill_version": "v2.1.14",
+  "snapshot_at": "2026-07-20T13:20:52Z",
+  "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
-    "headline": "office-of-ceo/bonaventure-wong Janus Brain health escalation resolved",
+    "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "lint_errors": 0,
     "lint_warnings": 0,
     "qa_counts": {
       "blocker": 0,
-      "error": 0,
-      "info": 0,
+      "error": 20,
+      "info": 65,
       "warn": 0
     },
-    "qa_status": "pass",
-    "reasons": [],
+    "qa_status": "fail",
+    "reasons": [
+      "5 recent error run issue(s)",
+      "20 QA error(s)",
+      "QA status is fail"
+    ],
     "recent_run_issue_counts": {
       "blocker": 0,
-      "error": 0,
-      "info": 23,
-      "warn": 5
+      "error": 5,
+      "info": 24,
+      "warn": 1
     },
     "run_issue_counts": {
       "blocker": 0,
-      "error": 0,
-      "info": 23,
-      "warn": 5
+      "error": 5,
+      "info": 24,
+      "warn": 1
     }
   },
   "version": 1

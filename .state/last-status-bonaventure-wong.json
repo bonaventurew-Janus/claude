@@ -3,7 +3,7 @@
     "by_agent": {
       "evolution": 104,
       "graph-linker": 146,
-      "health-qa": 2,
+      "health-qa": 3,
       "meeting-intelligence": 62,
       "orchestrator": 146,
       "remediation": 4,
@@ -15,13 +15,13 @@
       "evolution": 96,
       "fireflies": 47,
       "graph": 146,
-      "health": 2,
+      "health": 3,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
       "queue": 248
     },
-    "generated_at": "2026-07-20T13:20:48Z",
+    "generated_at": "2026-07-20T13:20:56Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -61,7 +61,7 @@
         "reason": "post-run QA gate",
         "remaining": 20,
         "status": "fail",
-        "ts": "2026-07-20T13:15:04Z"
+        "ts": "2026-07-20T13:20:56Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -97,34 +97,6 @@
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {
-            "laptop_file": 2
-          },
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 2,
-        "person": "bonaventure-wong",
-        "processed": 2,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-07-16T13:00:22Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -354,30 +326,58 @@
         "skipped": 0,
         "status": "fail",
         "ts": "2026-07-20T13:15:04Z"
+      },
+      {
+        "agent": "health-qa",
+        "details": {
+          "auto_fixable": 65,
+          "counts": {
+            "blocker": 0,
+            "error": 20,
+            "info": 65,
+            "warn": 0
+          }
+        },
+        "failed": 20,
+        "found": 85,
+        "person": "bonaventure-wong",
+        "processed": 1,
+        "reason": "post-run QA gate",
+        "remaining": 20,
+        "run_id": "",
+        "scope": "health",
+        "since": null,
+        "skipped": 0,
+        "status": "fail",
+        "ts": "2026-07-20T13:20:56Z"
       }
     ],
-    "records_considered": 664,
+    "records_considered": 665,
     "version": 1
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
   "escalation": {
-    "active": false,
-    "generated_at": "2026-07-20T10:12:07Z",
-    "headline": "office-of-ceo/bonaventure-wong Janus Brain health escalation resolved",
+    "active": true,
+    "generated_at": "2026-07-20T13:20:56Z",
+    "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
-    "reasons": [],
-    "severity": "warn",
-    "status": "resolved",
+    "reasons": [
+      "5 recent error run issue(s)",
+      "20 QA error(s)",
+      "QA status is fail"
+    ],
+    "severity": "error",
+    "status": "active",
     "version": 1
   },
   "forensic_summary": {
     "issues_by_category_24h": {
       "classification": 1,
       "config": 0,
-      "extraction": 11,
+      "extraction": 15,
       "git": 0,
-      "lint": 36,
+      "lint": 39,
       "mcp": 0,
       "other": 2,
       "path": 0,
@@ -401,15 +401,15 @@
         "severity": "error"
       },
       {
-        "category": "subagent",
-        "count": 9,
-        "redacted_summary": "meeting subagent reported errors: <file>.json",
+        "category": "extraction",
+        "count": 12,
+        "redacted_summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
         "severity": "error"
       },
       {
-        "category": "extraction",
-        "count": 8,
-        "redacted_summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
+        "category": "subagent",
+        "count": 9,
+        "redacted_summary": "meeting subagent reported errors: <file>.json",
         "severity": "error"
       },
       {
@@ -530,8 +530,8 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 10,
-    "info": 39,
+    "error": 14,
+    "info": 42,
     "warn": 5
   },
   "lint": {
@@ -540,7 +540,7 @@
     "errors": 0,
     "missing_frontmatter": 0,
     "orphan_pages": 0,
-    "ran_at": "2026-07-20T05:38:48Z",
+    "ran_at": "2026-07-20T13:20:55Z",
     "stale_pages": 0,
     "top_offenders": [],
     "version": 1,
@@ -555,13 +555,13 @@
       "info": 65,
       "warn": 0
     },
-    "ran_at": "2026-07-20T13:15:04Z",
+    "ran_at": "2026-07-20T13:20:55Z",
     "status": "fail",
     "summary": {
       "meeting_files": 92,
       "meeting_manifests": 96,
       "parsed_meetings": 89,
-      "source_refs_checked": 25,
+      "source_refs_checked": 205,
       "source_refs_unresolved": 0
     },
     "top_issues": [
@@ -664,27 +664,27 @@
     {
       "category": "lint",
       "severity": "info",
-      "summary": "deterministic maintenance pass complete"
+      "summary": "<person> escalation summary complete"
     },
     {
       "category": "lint",
       "severity": "info",
-      "summary": "deterministic maintenance pass completed"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "orphan curation archived 0; <person> 7; 51 need semantic review"
+      "summary": "<person> QA pass complete"
     },
     {
       "category": "extraction",
-      "severity": "info",
-      "summary": "5 meeting(s) need Fireflies speaker reconciliation"
+      "severity": "error",
+      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
     },
     {
-      "category": "lint",
-      "severity": "info",
-      "summary": "merged 1 duplicate people page(s) into people/<file>.md"
+      "category": "extraction",
+      "severity": "error",
+      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
+    },
+    {
+      "category": "extraction",
+      "severity": "error",
+      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
     }
   ],
   "rescan": {
@@ -716,7 +716,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.14",
-  "snapshot_at": "2026-07-20T13:20:52Z",
+  "snapshot_at": "2026-07-20T13:20:56Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }

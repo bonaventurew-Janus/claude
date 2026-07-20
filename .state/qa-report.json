@@ -1094,13 +1094,13 @@
     }
   ],
   "person": "bonaventure-wong",
-  "ran_at": "2026-07-20T13:15:04Z",
+  "ran_at": "2026-07-20T13:20:55Z",
   "status": "fail",
   "summary": {
     "meeting_files": 92,
     "meeting_manifests": 96,
     "parsed_meetings": 89,
-    "source_refs_checked": 25,
+    "source_refs_checked": 205,
     "source_refs_unresolved": 0
   },
   "version": 1
