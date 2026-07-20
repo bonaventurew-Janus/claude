@@ -39,7 +39,7 @@ Druul Creative (Stuart Anthony and Simon Phillips) presented two creative brand 
 
 ## Decisions
 
-- [[2026-06-10-real-asset-intelligence-tagline]] — Provisional alignment on 'Real Asset Intelligence' as brand tagline
+- [[real-asset-intelligence-tagline]] — Provisional alignment on 'Real Asset Intelligence' as brand tagline
 
 ## Action items
 

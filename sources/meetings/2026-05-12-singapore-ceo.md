@@ -39,8 +39,8 @@ Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonave
 
 ## Decisions
 
-- [[2026-05-12-deprioritize-keppel]] — Deprioritize Keppel, pivot to opening new clients
-- [[2026-05-12-keep-keppel-workshop-end-may]] — Run Keppel workshop end of May
+- [[deprioritize-keppel]] — Deprioritize Keppel, pivot to opening new clients
+- [[keep-keppel-workshop-end-may]] — Run Keppel workshop end of May
 
 ## Action items
 

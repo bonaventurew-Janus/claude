@@ -39,8 +39,8 @@ Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 w
 
 ## Decisions
 
-- [[2026-05-12-training-first-rollout]] — Start next brain rollout with Training, not Marketing
-- [[2026-05-12-crm-off-critical-path]] — Keep CRM off the critical path for marketing rollout
+- [[training-first-rollout]] — Start next brain rollout with Training, not Marketing
+- [[crm-off-critical-path]] — Keep CRM off the critical path for marketing rollout
 
 ## Action items
 

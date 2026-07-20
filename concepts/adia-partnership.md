@@ -9,7 +9,7 @@ captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
 sources: [2026-05-14-adia, 2026-05-12-marketing-ceo]
-related: [adia, 2026-05-12-adia-package-janus-summary-layer]
+related: [adia, adia-package-janus-summary-layer]
 ---
 # Adia Partnership
 
@@ -18,4 +18,4 @@ Janus's commercial relationship with ADIA (Abu Dhabi Investment Authority) as a 
 ## Related
 
 - Vendor: [[adia]] — ADIA entity page
-- Decision: [[2026-05-12-adia-package-janus-summary-layer]] — decision to add Janus layer over Persegian ADIA materials
+- Decision: [[adia-package-janus-summary-layer]] — decision to add Janus layer over Persegian ADIA materials

@@ -39,11 +39,11 @@ Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through
 
 ## Decisions
 
-- [[2026-06-04-drop-singapore-ip-filing]] — Do not pursue IP protection/filing for Singapore
-- [[2026-06-04-wework-singapore-office]] — Use WeWork for the Singapore office
-- [[2026-06-04-retail-laptops-over-enterprise]] — Buy retail laptops instead of enterprise hardware for Singapore
-- [[2026-06-04-singapore-ceo-physical-card]] — Issue a physical Airwallex card to the Singapore CEO
-- [[2026-06-04-local-domain-for-compliance]] — Use local Singapore domain only where compliance requires
+- [[drop-singapore-ip-filing]] — Do not pursue IP protection/filing for Singapore
+- [[wework-singapore-office]] — Use WeWork for the Singapore office
+- [[retail-laptops-over-enterprise]] — Buy retail laptops instead of enterprise hardware for Singapore
+- [[singapore-ceo-physical-card]] — Issue a physical Airwallex card to the Singapore CEO
+- [[local-domain-for-compliance]] — Use local Singapore domain only where compliance requires
 
 ## Action items
 
@@ -88,7 +88,7 @@ Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through
 
 ## Blockers
 
-- Joyce cannot sign the WeWork contract (or other agreements) until the board issues a resolution delegating signing authority to her, prepared by Citadel via Gwendolyn. (blocks: [[2026-06-04-wework-singapore-office]]; owner: @bonaventure-wong)
+- Joyce cannot sign the WeWork contract (or other agreements) until the board issues a resolution delegating signing authority to her, prepared by Citadel via Gwendolyn. (blocks: [[wework-singapore-office]]; owner: @bonaventure-wong)
 - CRM-dependent marketing/pipeline work (pipeline config, target-account onboarding, reporting dashboards) cannot proceed until a CRM is selected. (owner: @bonaventure-wong)
 
 ## Tool mentions

@@ -40,8 +40,8 @@ Onboarding and strategy 1:1 between Bonaventure Wong (CEO/CFO) and Andrew Soane,
 
 ## Decisions
 
-- [[2026-04-13-singapore-first-market-focus]] — Make Singapore the first market focus for marketing
-- [[2026-04-13-localized-market-domains]] — Use separate localized model domains per market
+- [[singapore-first-market-focus]] — Make Singapore the first market focus for marketing
+- [[localized-market-domains]] — Use separate localized model domains per market
 
 ## Action items
 

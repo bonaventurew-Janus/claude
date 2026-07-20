@@ -40,9 +40,9 @@ Bonaventure and Michael discussed how to digitize Janus's business processes as 
 
 ## Decisions
 
-- [[2026-04-27-processes-as-text-specs]] — Capture processes as text specs, render visuals on demand
-- [[2026-04-27-rfq-minimum-three-quotes]] — RFQ process requires minimum three comparable quotes
-- [[2026-04-27-iso-top-priority]] — ISO implementation is current top priority
+- [[processes-as-text-specs]] — Capture processes as text specs, render visuals on demand
+- [[rfq-minimum-three-quotes]] — RFQ process requires minimum three comparable quotes
+- [[iso-top-priority]] — ISO implementation is current top priority
 
 ## Action items
 

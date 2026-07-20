@@ -27,4 +27,4 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[per-market-budgeting]] — portfolio-level view sits above per-market budgets
 - [[treasury-consolidation]] — consolidated treasury provides the portfolio overlay
-- Decision: [[2026-06-03-opco-revenue-rolls-up-to-cayman]] — revenue roll-up enables portfolio-level view
+- Decision: [[opco-revenue-rolls-up-to-cayman]] — revenue roll-up enables portfolio-level view

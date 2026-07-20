@@ -39,8 +39,8 @@ Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/Chin
 
 ## Decisions
 
-- [[2026-05-19-iso-start-with-one-sample-flow]] — Start ISO mapping with one simple sample flow via Simon
-- [[2026-05-19-refocus-headcount-on-singapore]] — Refocus hiring and headcount on Singapore, hold UAE
+- [[iso-start-with-one-sample-flow]] — Start ISO mapping with one simple sample flow via Simon
+- [[refocus-headcount-on-singapore]] — Refocus hiring and headcount on Singapore, hold UAE
 
 ## Action items
 

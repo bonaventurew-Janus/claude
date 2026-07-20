@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 confidence: medium
 sources: [druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-internal-messaging-guide-draft-v1-2, druul-creative-presentation-ce8ea09f-9bbf, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5]
-related: [druul-creative-brand-project, brand-gap, real-asset-intelligence, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
+related: [druul-creative-brand-project, brand-gap, real-asset-intelligence, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -24,7 +24,7 @@ Brand and creative agency engaged on the Janus Digital brand evolution — movin
 
 ## Status
 
-Active. As of 2026-06-11, agency work was on pause pending Janus's decision on creative direction. Janus has since chosen Concept 1 as the lead direction (see [[2026-06-11-druul-concept-1-creative-direction]]), which unblocks the agency to build out the specific deliverables list. Full creative boards shared via Miro for mark-up.
+Active. As of 2026-06-11, agency work was on pause pending Janus's decision on creative direction. Janus has since chosen Concept 1 as the lead direction (see [[druul-concept-1-creative-direction]]), which unblocks the agency to build out the specific deliverables list. Full creative boards shared via Miro for mark-up.
 
 ## Notes
 

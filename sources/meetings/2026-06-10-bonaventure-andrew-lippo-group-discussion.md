@@ -39,11 +39,11 @@ Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-da
 
 ## Decisions
 
-- [[2026-06-10-lead-with-financial-data-layer]] — Lead all prospect conversations at the financial/investor level first
-- [[2026-06-10-poc-before-full-portfolio-rollout]] — Require a proof-of-concept before full portfolio deployment
-- [[2026-06-10-phase1-free-phase2-charged]] — Phase 1 financial-data layer provided as value-add; Phase 2 charged based on usage
-- [[2026-06-10-penalty-clause-for-delayed-asset-onboarding]] — Include a penalty clause for portfolio assets not onboarded within the agreed window
-- [[2026-06-10-andrew-builds-8-slide-investor-deck]] — Andrew to build a standardised ~8-slide investor-facing deck
+- [[lead-with-financial-data-layer]] — Lead all prospect conversations at the financial/investor level first
+- [[poc-before-full-portfolio-rollout]] — Require a proof-of-concept before full portfolio deployment
+- [[phase1-free-phase2-charged]] — Phase 1 financial-data layer provided as value-add; Phase 2 charged based on usage
+- [[penalty-clause-for-delayed-asset-onboarding]] — Include a penalty clause for portfolio assets not onboarded within the agreed window
+- [[andrew-builds-8-slide-investor-deck]] — Andrew to build a standardised ~8-slide investor-facing deck
 
 ## Action items
 

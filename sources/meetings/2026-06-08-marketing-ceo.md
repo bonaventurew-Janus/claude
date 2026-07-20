@@ -39,7 +39,7 @@ Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 
 
 ## Decisions
 
-- [[2026-06-08-senior-generalist-marketing-roles]] — Marketing hires positioned as senior-level generalists, not portfolio marketers
+- [[senior-generalist-marketing-roles]] — Marketing hires positioned as senior-level generalists, not portfolio marketers
 
 ## Action items
 

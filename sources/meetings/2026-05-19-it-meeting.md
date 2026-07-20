@@ -39,9 +39,9 @@ The Dubai IT team walked Bonaventure through their current workstream: M365 lice
 
 ## Decisions
 
-- [[2026-05-19-single-global-m365-tenant]] — Single global M365 tenant for all offices
-- [[2026-05-19-hold-white-paper-website]] — Put white-paper form and website rebuild on hold
-- [[2026-05-19-zendesk-rollout-this-week]] — Roll out Zendesk IT service desk this week
+- [[single-global-m365-tenant]] — Single global M365 tenant for all offices
+- [[hold-white-paper-website]] — Put white-paper form and website rebuild on hold
+- [[zendesk-rollout-this-week]] — Roll out Zendesk IT service desk this week
 
 ## Action items
 

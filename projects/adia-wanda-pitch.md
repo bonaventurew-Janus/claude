@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: []
 sources: []
-related: []
+related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Review status
+
+This page is connected to [[vault-maintenance-review]] because it has no confirmed source or business graph relationship yet. The detailed review ticket is `review/orphans/projects-adia-wanda-pitch.md`. Keep this page in review until a meeting, source, or human answer provides evidence for the right relationship.

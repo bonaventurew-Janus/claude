@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 sources: [druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5]
-related: [druul-creative, brand-gap, real-asset-intelligence, message-house, 2026-06-11-druul-concept-1-creative-direction, 2026-06-10-real-asset-intelligence-tagline]
+related: [druul-creative, brand-gap, real-asset-intelligence, message-house, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
 
@@ -16,7 +16,7 @@ The brand-evolution project run with [[druul-creative|Druul Creative]] to reposi
 
 ## Strategic foundation
 
-- **Tagline:** "Real Asset Intelligence" (a play on real estate / real assets / asset intelligence), landing on "intelligence" over "foresight" as more credible. See [[2026-06-10-real-asset-intelligence-tagline]].
+- **Tagline:** "Real Asset Intelligence" (a play on real estate / real assets / asset intelligence), landing on "intelligence" over "foresight" as more credible. See [[real-asset-intelligence-tagline]].
 - **Brand personality:** Sharp, Embracing, Conviction, Fluent, Grounded.
 - **Tone of voice:** "Confidently sharp" — Authoritative, Ambitious, Anchored; a flexible framework with regional guardrails.
 - **Competitive white space:** identified via Druul's [[brand-gap|Brand Gap]] tool against 75F, BrainBox AI, PassiveLogic, Measurabl and Facilio, with Bloomberg as a financial-authority outlier. Incumbents (Honeywell, Johnson Controls) were intentionally excluded as partners/ecosystem rather than competitors.
@@ -27,7 +27,7 @@ Both routes shared the same strategic foundation, so the choice between them was
 
 ## Direction chosen
 
-As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, carrying Concept 2's candid people photography and a restrained data-motion device** — see [[2026-06-11-druul-concept-1-creative-direction]]. Next: Bonaventure and Andrew mark up the Miro boards; confirm direction to Druul; finalise the brand-personality word set and hand to Teresa to translate into culture and brand behaviours.
+As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, carrying Concept 2's candid people photography and a restrained data-motion device** — see [[druul-concept-1-creative-direction]]. Next: Bonaventure and Andrew mark up the Miro boards; confirm direction to Druul; finalise the brand-personality word set and hand to Teresa to translate into culture and brand behaviours.
 
 ## Sources
 

@@ -10,6 +10,8 @@ sources: []
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: ["2026-05-12-ai-native-ceo"]
+
 ---
 # Raspberry Pi
 

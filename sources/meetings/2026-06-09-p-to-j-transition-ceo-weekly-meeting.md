@@ -39,9 +39,9 @@ CEO discussed Wanda/PHE proposal timing (wait until Thursday/Friday), model benc
 
 ## Decisions
 
-- [[2026-06-09-capital-land-poc-extension]] — Capital Land POC extension to year-end with cost recovery
-- [[2026-06-09-model-benchmark-timeline]] — Model benchmark—July/August physical version launch
-- [[2026-06-09-uk-visa-six-month]] — UK visa—start six-month (not two-year) in late July
+- [[capital-land-poc-extension]] — Capital Land POC extension to year-end with cost recovery
+- [[model-benchmark-timeline]] — Model benchmark—July/August physical version launch
+- [[uk-visa-six-month]] — UK visa—start six-month (not two-year) in late July
 
 ## Action items
 

@@ -39,10 +39,10 @@ Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a t
 
 ## Decisions
 
-- [[2026-05-18-reorder-message-house-pillars]] — Lead the message house with data/asset intelligence
-- [[2026-05-18-push-roundtable-to-september]] — Push the Singapore roundtable to early September
-- [[2026-05-18-proceed-dril-branding-sow]] — Proceed with the Dril branding SOW
-- [[2026-05-18-global-recruitment-on-hold]] — Hold global recruitment until recruiter onboards
+- [[reorder-message-house-pillars]] — Lead the message house with data/asset intelligence
+- [[push-roundtable-to-september]] — Push the Singapore roundtable to early September
+- [[proceed-dril-branding-sow]] — Proceed with the Dril branding SOW
+- [[global-recruitment-on-hold]] — Hold global recruitment until recruiter onboards
 
 ## Action items
 
@@ -84,7 +84,7 @@ Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a t
 
 ## Blockers
 
-- There is no team in place to serve inbound leads or customers, so generating demand at scale now risks failure to deliver. (blocks: [[2026-05-18-push-roundtable-to-september]]; owner: @joyce-woo)
+- There is no team in place to serve inbound leads or customers, so generating demand at scale now risks failure to deliver. (blocks: [[push-roundtable-to-september]]; owner: @joyce-woo)
 - Training capacity is a major bottleneck limiting how quickly the company can onboard and serve customers. (owner: @joyce-woo)
 
 ## Tool mentions

@@ -39,11 +39,11 @@ Bonaventure and a second participant worked through the organisational architect
 
 ## Decisions
 
-- [[2026-06-10-two-pillar-org-structure]] — Adopt two-pillar (Commercial + Certification) org model at local market level
-- [[2026-06-10-sector-driven-commercial-directors]] — Commercial directors to be sector-specialised, not generalist
-- [[2026-06-10-wework-default-office]] — WeWork confirmed as default local office solution
-- [[2026-06-10-no-local-marketing-hire]] — No dedicated marketing hire at local market level at this stage
-- [[2026-06-10-multi-listing-option-kept-open]] — Regional / per-market listing kept as an option alongside consolidated global listing
+- [[two-pillar-org-structure]] — Adopt two-pillar (Commercial + Certification) org model at local market level
+- [[sector-driven-commercial-directors]] — Commercial directors to be sector-specialised, not generalist
+- [[wework-default-office]] — WeWork confirmed as default local office solution
+- [[no-local-marketing-hire]] — No dedicated marketing hire at local market level at this stage
+- [[multi-listing-option-kept-open]] — Regional / per-market listing kept as an option alongside consolidated global listing
 
 ## Action items
 

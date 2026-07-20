@@ -1,0 +1,144 @@
+{
+  "agent_ledger": {
+    "by_agent": {
+      "health-qa": 3
+    },
+    "by_scope": {
+      "health": 3
+    },
+    "generated_at": "2026-07-20T05:38:57Z",
+    "last_by_scope": {
+      "health": {
+        "agent": "health-qa",
+        "processed": 1,
+        "reason": "post-run QA gate",
+        "remaining": 0,
+        "status": "ok",
+        "ts": "2026-07-20T05:38:57Z"
+      }
+    },
+    "recent_failures": [],
+    "records_considered": 3,
+    "version": 1
+  },
+  "autopilot_enabled": true,
+  "autopilot_mode": "mode=background-fill",
+  "escalation": null,
+  "forensic_summary": {
+    "issues_by_category_24h": {
+      "classification": 0,
+      "config": 0,
+      "extraction": 0,
+      "git": 0,
+      "lint": 1,
+      "mcp": 0,
+      "other": 0,
+      "path": 0,
+      "scope": 0,
+      "security": 0,
+      "subagent": 0
+    },
+    "phases_completed": [],
+    "phases_failed": [],
+    "review_queue_depth": 0,
+    "top_issue_summaries": [
+      {
+        "category": "lint",
+        "count": 1,
+        "redacted_summary": "orphan curation archived 23; <person:1> 13; 75 need semantic review",
+        "severity": "info"
+      }
+    ],
+    "totals": {
+      "bytes_pushed": 0,
+      "inbox_swept": 0,
+      "laptop_files_extracted": 0,
+      "laptop_files_skipped": 0,
+      "laptop_files_walked": 0,
+      "meetings_parsed": 0,
+      "obsidian_notes_pulled": 0,
+      "stubs_created": 0,
+      "stubs_filled": 0
+    },
+    "version": 1
+  },
+  "issue_counts_24h": {
+    "blocker": 0,
+    "error": 0,
+    "info": 1,
+    "warn": 0
+  },
+  "lint": {
+    "broken_wikilinks": 0,
+    "by_category": {},
+    "errors": 0,
+    "missing_frontmatter": 0,
+    "orphan_pages": 0,
+    "ran_at": "2026-07-20T05:38:48Z",
+    "stale_pages": 0,
+    "top_offenders": [],
+    "version": 1,
+    "warnings": 0
+  },
+  "person_slug": "bonaventure-wong",
+  "qa": {
+    "auto_fixable": 0,
+    "counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 0,
+      "warn": 0
+    },
+    "ran_at": "2026-07-20T05:38:57Z",
+    "status": "pass",
+    "summary": {
+      "meeting_files": 92,
+      "meeting_manifests": 0,
+      "parsed_meetings": 89,
+      "source_refs_checked": 25,
+      "source_refs_unresolved": 0
+    },
+    "top_issues": [],
+    "version": 1
+  },
+  "queue": {
+    "by_kind": {},
+    "done": 0,
+    "drained_at": null,
+    "est_days_to_drain": 0.0,
+    "failed": 0,
+    "in_progress": 0,
+    "pending": 0,
+    "skipped": 0
+  },
+  "recent_issues": [
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "orphan curation archived 23; <person> 13; 75 need semantic review"
+    }
+  ],
+  "rescan": {
+    "cold_start": true,
+    "fireflies_last_fetched_at": null,
+    "inbox_last_swept_at": null,
+    "laptop_last_walked_at": null,
+    "obsidian_last_walked_at": null
+  },
+  "scope_in_use": {
+    "categories": [
+      "pdf",
+      "docx",
+      "md",
+      "pptx"
+    ],
+    "fireflies_horizon_days": 90,
+    "laptop_root": "/Users/jehad/Documents",
+    "scope_locked": false,
+    "scope_locked_reason": ""
+  },
+  "skill_version": "v2.1.1",
+  "snapshot_at": "2026-07-20T05:39:01Z",
+  "vault": "/private/tmp/janus-ceo-clean-20260720",
+  "version": 1
+}

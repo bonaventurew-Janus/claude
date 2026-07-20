@@ -8,7 +8,7 @@ departments: [it-ops]
 status: active
 confidence: medium
 sources: []
-related: [2026-04-27-self-host-signature-images]
+related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
@@ -29,4 +29,4 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Related
 
-- Decision: [[2026-04-27-self-host-signature-images]] — owns the migration away from Signature Hound
+- Decision: [[self-host-signature-images]] — owns the migration away from Signature Hound

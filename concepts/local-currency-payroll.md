@@ -27,5 +27,5 @@ Concept stub. Replace this notice with a real definition once the idea crystalli
 
 - [[per-market-budgeting]] — payroll is a key line item within each market's budget
 - [[monetary-authority-of-singapore]] — MAS regulations shape Singapore payroll requirements
-- Decision: [[2026-06-09-salary-payment-timing-thursday]] — salary timing decision that operationalises local payroll
-- Decision: [[2026-06-09-separate-entity-budgets]] — payroll charged to each entity separately
+- Decision: [[salary-payment-timing-thursday]] — salary timing decision that operationalises local payroll
+- Decision: [[separate-entity-budgets]] — payroll charged to each entity separately

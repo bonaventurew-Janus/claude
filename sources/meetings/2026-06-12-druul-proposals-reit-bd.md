@@ -39,9 +39,9 @@ Bonaventure discussed a productive week of REIT business development in Singapor
 
 ## Decisions
 
-- [[2026-06-12-focus-singapore-poc]] — Focus all building optimization POC efforts on Singapore market
-- [[2026-06-12-druul-design-concept-one]] — Select Concept 1 (inverted black-to-white) for Druul branding, with modifications
-- [[2026-06-12-add-trademark-logo]] — Add trademark symbol to Janus logo
+- [[focus-singapore-poc]] — Focus all building optimization POC efforts on Singapore market
+- [[druul-design-concept-one]] — Select Concept 1 (inverted black-to-white) for Druul branding, with modifications
+- [[add-trademark-logo]] — Add trademark symbol to Janus logo
 
 ## Action items
 

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "vault": "/private/tmp/janus-ceo-clean-20260720",
+  "ran_at": "2026-07-20T05:38:48Z",
+  "stats": {
+    "errors": 0,
+    "warnings": 0,
+    "total": 0
+  },
+  "errors": 0,
+  "warnings": 0,
+  "orphan_pages": 0,
+  "broken_wikilinks": 0,
+  "missing_frontmatter": 0,
+  "stale_pages": 0,
+  "by_category": {},
+  "top_offenders": [],
+  "issues": []
+}

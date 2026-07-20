@@ -39,9 +39,9 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 
 ## Decisions
 
-- [[2026-05-19-source-first-iso-rollout]] — Start ISO process documentation with 'source' first, gate by gate
-- [[2026-05-19-pilot-source-approach-with-rosa]] — Pilot the source-first approach with Rosa instead of Michael/Jihad
-- [[2026-05-19-standardize-input-output-capsule]] — Standardize source/input/output as the protected 'capsule' skill
+- [[source-first-iso-rollout]] — Start ISO process documentation with 'source' first, gate by gate
+- [[pilot-source-approach-with-rosa]] — Pilot the source-first approach with Rosa instead of Michael/Jihad
+- [[standardize-input-output-capsule]] — Standardize source/input/output as the protected 'capsule' skill
 
 ## Action items
 

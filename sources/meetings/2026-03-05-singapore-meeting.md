@@ -41,7 +41,7 @@ Bonaventure (in the Dubai office) and J Woo (a Singapore-based contact handling 
 
 ## Decisions
 
-- [[2026-03-05-singapore-as-temporary-remote-bridge]] — Treat Singapore as a temporary remote bridge
+- [[singapore-as-temporary-remote-bridge]] — Treat Singapore as a temporary remote bridge
 
 ## Action items
 

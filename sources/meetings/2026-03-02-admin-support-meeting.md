@@ -41,9 +41,9 @@ A short office-admin sync covering several procurement and facilities items. The
 
 ## Decisions
 
-- [[2026-03-02-glassware-fix-logo-and-frost-first]] — Fix glass-one logo and do frosting first as template
-- [[2026-03-02-research-plant-maintenance-with-gemini]] — Use Gemini to define plant-maintenance package before re-quoting
-- [[2026-03-02-source-id-holders-china-platforms]] — Source ID card holders via Chinese platforms
+- [[glassware-fix-logo-and-frost-first]] — Fix glass-one logo and do frosting first as template
+- [[research-plant-maintenance-with-gemini]] — Use Gemini to define plant-maintenance package before re-quoting
+- [[source-id-holders-china-platforms]] — Source ID card holders via Chinese platforms
 
 ## Action items
 

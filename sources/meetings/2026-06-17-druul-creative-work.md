@@ -39,9 +39,9 @@ Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work fo
 
 ## Decisions
 
-- [[2026-06-17-janus-digital-logo-lockup]] — Adopt the Janus Digital logo lockup
-- [[2026-06-17-two-master-brand-designs]] — Simplify to one light and one dark master design
-- [[2026-06-17-it-in-loop-for-ai-office-tools]] — Route AI-office tool requests through IT
+- [[janus-digital-logo-lockup]] — Adopt the Janus Digital logo lockup
+- [[two-master-brand-designs]] — Simplify to one light and one dark master design
+- [[it-in-loop-for-ai-office-tools]] — Route AI-office tool requests through IT
 
 ## Action items
 

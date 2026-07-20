@@ -18,6 +18,8 @@ media_count: 1
 media_dir: people\bonaventure-wong\sources\laptop\docs\_media\bim-modeler-digital-twin-specialist-jd
 language: en
 sensitivity_reason: "Job description for BIM Modeler / Digital Twin Specialist role at Janus Digital — publicly-intended recruitment document."
+related: ["janus-digital-bim-modeler-digital-twin-specialist-jd"]
+
 ---
 
 # BIM_Modeler_Digital_Twin_Specialist_JD

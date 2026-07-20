@@ -8,13 +8,13 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 sources: [sg-health-accident-insurance-final-recommendation-aia]
-related: [2026-05-18-hire-head-of-commercial-singapore, 2026-06-10-sector-driven-commercial-directors, 2026-06-10-two-pillar-org-structure, 2026-06-10-lead-with-financial-data-layer, singapore-market-entry, delta-profit-model]
+related: [hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, singapore-market-entry, delta-profit-model]
 audience: department
 captured_by: bonaventure-wong
 ---
 # Singapore Hiring
 
-Staffing the Singapore launch market. The two-pillar local org ([[2026-06-10-two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the marquee commercial role is the **Country Head of Commercial**.
+Staffing the Singapore launch market. The two-pillar local org ([[two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the marquee commercial role is the **Country Head of Commercial**.
 
 ## Goal
 
@@ -22,13 +22,13 @@ Build the in-market team that lets Singapore stand up as Janus's flag/launch mar
 
 ## Country Head of Commercial
 
-As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Notable framing: the role is positioned as a **financial-data / fintech leadership** hire (~15 years in the financial industry around fintech, Bloomberg / Refinitiv / S&P-style commercial DNA) and an **AI-native** commercial role. Mandate is **profit contribution, not volume**; success measured on incremental profit, NRR (120%+), New Business Floor, data integrity for [[delta-profit-model|Delta Profit]] calculation, and commercial certification. Reports solid-line to the Country CEO, functional-line to the global CCO. This aligns with [[2026-06-10-lead-with-financial-data-layer]] (lead with the financial-data layer) and the decision to hire a head of commercial rather than a CCO ([[2026-05-18-hire-head-of-commercial-singapore]]).
+As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Notable framing: the role is positioned as a **financial-data / fintech leadership** hire (~15 years in the financial industry around fintech, Bloomberg / Refinitiv / S&P-style commercial DNA) and an **AI-native** commercial role. Mandate is **profit contribution, not volume**; success measured on incremental profit, NRR (120%+), New Business Floor, data integrity for [[delta-profit-model|Delta Profit]] calculation, and commercial certification. Reports solid-line to the Country CEO, functional-line to the global CCO. This aligns with [[lead-with-financial-data-layer]] (lead with the financial-data layer) and the decision to hire a head of commercial rather than a CCO ([[hire-head-of-commercial-singapore]]).
 
 ## Key decisions
 
-- [[2026-05-18-hire-head-of-commercial-singapore]] — hire a head of commercial for Singapore, not a chief commercial officer.
-- [[2026-06-10-sector-driven-commercial-directors]] — commercial directors to be sector-specialised, not generalist.
-- [[2026-06-10-two-pillar-org-structure]] — local org built around Commercial and Certification pillars.
+- [[hire-head-of-commercial-singapore]] — hire a head of commercial for Singapore, not a chief commercial officer.
+- [[sector-driven-commercial-directors]] — commercial directors to be sector-specialised, not generalist.
+- [[two-pillar-org-structure]] — local org built around Commercial and Certification pillars.
 
 ## Status
 

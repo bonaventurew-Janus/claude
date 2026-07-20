@@ -39,9 +39,9 @@ Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, 
 
 ## Decisions
 
-- [[2026-06-08-defer-monday-integration]] — Defer Monday.com integration to after Bonaventure returns
-- [[2026-06-08-keppel-builds-3d-model-internally]] — Janus builds the Keppel 3D/BIM model; client only connects existing sensors
-- [[2026-06-08-leave-bot-one-pager-handover]] — Resolve leave-bot dispute with a one-page install/config handover
+- [[defer-monday-integration]] — Defer Monday.com integration to after Bonaventure returns
+- [[keppel-builds-3d-model-internally]] — Janus builds the Keppel 3D/BIM model; client only connects existing sensors
+- [[leave-bot-one-pager-handover]] — Resolve leave-bot dispute with a one-page install/config handover
 
 ## Action items
 

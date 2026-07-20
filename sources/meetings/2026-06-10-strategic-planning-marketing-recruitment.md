@@ -39,14 +39,14 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 
 ## Decisions
 
-- [[2026-06-10-marketing-roles-expansion]] — Hire two senior marketing roles with C-suite capability
-- [[2026-06-10-messaging-framework-delivery]] — Finalize messaging framework with 2 direction options
-- [[2026-06-10-singapore-trip-aug10]] — Schedule Singapore trip for August 10
-- [[2026-06-10-video-content-series]] — Produce CEO video interview series
-- [[2026-06-10-analyst-relations-strategy]] — Establish proactive analyst relations with Forrester and Gartner
-- [[2026-06-10-target-operator-mapping]] — Map 3+ target operators across multiple sectors
-- [[2026-06-10-consultancy-entity-structure]] — Create formal consultancy entity for investor brokering
-- [[2026-06-10-dubai-innovation-city-exploration]] — Explore Dubai Innovation City IC 2.0 partnership
+- [[marketing-roles-expansion]] — Hire two senior marketing roles with C-suite capability
+- [[messaging-framework-delivery]] — Finalize messaging framework with 2 direction options
+- [[singapore-trip-aug10]] — Schedule Singapore trip for August 10
+- [[video-content-series]] — Produce CEO video interview series
+- [[analyst-relations-strategy]] — Establish proactive analyst relations with Forrester and Gartner
+- [[target-operator-mapping]] — Map 3+ target operators across multiple sectors
+- [[consultancy-entity-structure]] — Create formal consultancy entity for investor brokering
+- [[dubai-innovation-city-exploration]] — Explore Dubai Innovation City IC 2.0 partnership
 
 ## Action items
 

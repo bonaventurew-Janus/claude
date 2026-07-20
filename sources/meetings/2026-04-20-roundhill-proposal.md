@@ -40,9 +40,9 @@ Internal prep/review session ahead of a Thursday 10am pitch to Round Hill Capita
 
 ## Decisions
 
-- [[2026-04-20-deliver-deck-live-not-in-advance]] — Present the deck live and leave it behind rather than sending ahead
-- [[2026-04-20-scope-savings-example-to-utilities]] — Frame the OpEx-savings example around utilities only
-- [[2026-04-20-remove-retrofit-cost-claim]] — Remove the avoided-retrofit-cost claim from the deck
+- [[deliver-deck-live-not-in-advance]] — Present the deck live and leave it behind rather than sending ahead
+- [[scope-savings-example-to-utilities]] — Frame the OpEx-savings example around utilities only
+- [[remove-retrofit-cost-claim]] — Remove the avoided-retrofit-cost claim from the deck
 
 ## Action items
 

@@ -39,11 +39,11 @@ IT-Ops walked Bonaventure through office infrastructure, licensing, hardware pro
 
 ## Decisions
 
-- [[2026-06-17-cancel-personal-m365-licences]] — Move M365 onto company tenant, cancel personal-card licences
-- [[2026-06-17-no-petty-cash-weekly-requests]] — No petty-cash card; weekly Friday purchase requests
-- [[2026-06-17-drop-gnomey-leave-app]] — Drop in-house leave app, use a Slack marketplace tracker
-- [[2026-06-17-approve-third-logmein-licence]] — Approve third LogMeIn Resolve licence for Singapore
-- [[2026-06-17-defer-major-infra-to-august]] — Defer major infrastructure decision to August
+- [[cancel-personal-m365-licences]] — Move M365 onto company tenant, cancel personal-card licences
+- [[no-petty-cash-weekly-requests]] — No petty-cash card; weekly Friday purchase requests
+- [[drop-gnomey-leave-app]] — Drop in-house leave app, use a Slack marketplace tracker
+- [[approve-third-logmein-licence]] — Approve third LogMeIn Resolve licence for Singapore
+- [[defer-major-infra-to-august]] — Defer major infrastructure decision to August
 
 ## Action items
 
@@ -87,7 +87,7 @@ IT-Ops walked Bonaventure through office infrastructure, licensing, hardware pro
 ## Blockers
 
 - Computers in the Dubai office cannot transfer large data between each other because there is no local network; transfers rely on undersized 32GB thumb drives. (owner: @andrey-timokhov)
-- The in-house leave app is stuck and cannot be re-enabled cleanly; HR keeps asking for it back while IT considers it unsupportable. (blocks: [[2026-06-17-drop-gnomey-leave-app]]; owner: @andrey-timokhov)
+- The in-house leave app is stuck and cannot be re-enabled cleanly; HR keeps asking for it back while IT considers it unsupportable. (blocks: [[drop-gnomey-leave-app]]; owner: @andrey-timokhov)
 
 ## Tool mentions
 

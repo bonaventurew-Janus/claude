@@ -4,7 +4,7 @@ title: Analyst Relations
 slug: analyst-relations
 created: 2026-06-12
 updated: 2026-06-14
-related: [2026-06-10-analyst-relations-strategy]
+related: [analyst-relations-strategy]
 audience: department
 captured_by: bonaventure-wong
 confidence: low

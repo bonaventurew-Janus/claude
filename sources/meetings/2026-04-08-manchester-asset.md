@@ -40,7 +40,7 @@ Bonaventure briefed the team on an inbound opportunity from Round Hill Capital (
 
 ## Decisions
 
-- [[2026-04-08-manchester-asset-questionnaire]] — Send Round Hill a data questionnaire for the Manchester asset
+- [[manchester-asset-questionnaire]] — Send Round Hill a data questionnaire for the Manchester asset
 
 ## Action items
 

@@ -39,9 +39,9 @@ Bonaventure introduced Michael (AI-native team at DXB) and Jono Austin (Australi
 
 ## Decisions
 
-- [[2026-06-11-adopt-hermes-framework]] — Evaluate Hermes as agentic framework
-- [[2026-06-11-twenty-crm-over-salesforce]] — Select Twenty (open-source CRM) over Salesforce/HubSpot
-- [[2026-06-11-llm-wiki-continual-learning]] — Institutional memory via LLM wiki with continual learning, not RAG
+- [[adopt-hermes-framework]] — Evaluate Hermes as agentic framework
+- [[twenty-crm-over-salesforce]] — Select Twenty (open-source CRM) over Salesforce/HubSpot
+- [[llm-wiki-continual-learning]] — Institutional memory via LLM wiki with continual learning, not RAG
 
 ## Action items
 

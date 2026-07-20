@@ -32,7 +32,7 @@ The ingested source `anthropic-singapore-office` is substantively about Anthropi
 
 1. Create `vendors/anthropic.md` as the company entity (recommended); repoint the Singapore/funding facts there.
 2. Append the corporate facts to `anthropic-api.md` and leave it as the de-facto company page (simpler, but conflates product and company).
-3. Hold corporate facts only in pulse (`2026-06-05-anthropic-singapore-office`) until a second corporate signal arrives, then create the page.
+3. Hold corporate facts only in pulse (`anthropic-singapore-office-signal`) until a second corporate signal arrives, then create the page.
 
 Awaiting curator decision. The pulse entry and GIC update have been filed regardless; this escalation only concerns the new entity page.
 

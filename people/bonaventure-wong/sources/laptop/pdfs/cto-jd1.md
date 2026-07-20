@@ -16,6 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:21Z"
 language: en
 sensitivity_reason: "Earlier draft CTO job description for Janus Digital (marked CONFIDENTIAL, similar to cto-jd-janus-digital-docx) — dept-level hiring document."
+related: ["cto-jd1"]
+
 ---
 
 # CTO JD1

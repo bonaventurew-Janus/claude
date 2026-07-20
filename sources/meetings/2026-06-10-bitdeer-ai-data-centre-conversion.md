@@ -39,8 +39,8 @@ Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer
 
 ## Decisions
 
-- [[2026-06-10-introduce-evp-engineering]] — Introduce Bitdeer EVP of Engineering as next point of contact
-- [[2026-06-10-introduce-malaysia-team-member]] — Introduce Bitdeer Malaysia team member
+- [[introduce-evp-engineering]] — Introduce Bitdeer EVP of Engineering as next point of contact
+- [[introduce-malaysia-team-member]] — Introduce Bitdeer Malaysia team member
 
 ## Action items
 

@@ -40,7 +40,7 @@ Joyce Woo debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Si
 
 ## Decisions
 
-- [[2026-05-06-guang-malaysia-separate-equity-bucket]] — Malaysia introductions handled as a separate equity bucket, not Singapore P&L
+- [[guang-malaysia-separate-equity-bucket]] — Malaysia introductions handled as a separate equity bucket, not Singapore P&L
 
 ## Action items
 

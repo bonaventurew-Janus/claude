@@ -39,8 +39,8 @@ Bonaventure Wong met with Joss Morris of Nelsons Legal (an external Cayman law f
 
 ## Decisions
 
-- [[2026-06-03-set-up-cayman-holdco-now]] — Set up the Cayman Holdco now rather than later
-- [[2026-06-03-opco-revenue-rolls-up-to-cayman]] — OpCos retained in UAE; revenue rolls up to Cayman for exit
+- [[set-up-cayman-holdco-now]] — Set up the Cayman Holdco now rather than later
+- [[opco-revenue-rolls-up-to-cayman]] — OpCos retained in UAE; revenue rolls up to Cayman for exit
 
 ## Action items
 

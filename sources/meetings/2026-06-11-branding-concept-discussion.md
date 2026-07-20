@@ -39,7 +39,7 @@ Bonaventure reviewed two branding concepts for Janus Real Asset Intelligence and
 
 ## Decisions
 
-- [[2026-06-11-branding-concept-selection]] — Select Concept One for Janus Real Asset Intelligence branding
+- [[branding-concept-selection]] — Select Concept One for Janus Real Asset Intelligence branding
 
 ## 🏔️ Long horizon
 

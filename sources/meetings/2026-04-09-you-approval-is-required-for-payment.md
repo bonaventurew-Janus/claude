@@ -40,7 +40,7 @@ A short procurement-approval discussion (largely between Bonaventure Wong and a 
 
 ## Decisions
 
-- [[2026-04-09-approve-microsoft-license-payment-this-time]] — Approve the Microsoft license payment for now
+- [[approve-microsoft-license-payment-this-time]] — Approve the Microsoft license payment for now
 
 ## Action items
 

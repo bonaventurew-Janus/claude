@@ -18,6 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-financial-controller-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Financial Controller role; intended for external recruitment with no personal compensation or identity data."
+related: ["janus-digital-job-description-project-handoff"]
+
 ---
 
 # Janus_Digital_Financial_Controller_JD

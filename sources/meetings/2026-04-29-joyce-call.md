@@ -40,9 +40,9 @@ Bonaventure Wong briefed Joyce Woo (joining the company full-time the following 
 
 ## Decisions
 
-- [[2026-04-29-one-client-at-a-time]] — Pursue one anchor Singapore client at a time
-- [[2026-04-29-keppel-first-capitaland-later]] — Start with Keppel, hold off on Capital Land
-- [[2026-04-29-joyce-leads-funding-followups]] — Joyce owns the funding follow-ups
+- [[one-client-at-a-time]] — Pursue one anchor Singapore client at a time
+- [[keppel-first-capitaland-later]] — Start with Keppel, hold off on Capital Land
+- [[joyce-leads-funding-followups]] — Joyce owns the funding follow-ups
 
 ## Action items
 

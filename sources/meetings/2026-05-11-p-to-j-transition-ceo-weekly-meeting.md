@@ -40,8 +40,8 @@ Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal dra
 
 ## Decisions
 
-- [[2026-05-11-defer-simon-iso-mapping]] — Let Simon run AI-native pass before drilling down with Rosa on ISO mapping
-- [[2026-05-11-hold-wanda-deck-rework]] — Hold on reworking the Wanda deck pending more information
+- [[defer-simon-iso-mapping]] — Let Simon run AI-native pass before drilling down with Rosa on ISO mapping
+- [[hold-wanda-deck-rework]] — Hold on reworking the Wanda deck pending more information
 
 ## Action items
 

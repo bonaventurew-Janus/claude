@@ -41,9 +41,9 @@ Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopoliti
 
 ## Decisions
 
-- [[2026-04-08-emphasize-singapore-uk-pause-uae]] — Pause local Middle East/UAE business; emphasize Singapore and UK
-- [[2026-04-08-thailand-tech-hub-contingency]] — Stand up a Thailand tech hub as contingency if conflict continues
-- [[2026-04-08-certify-train-integrator-engineers]] — Certify and train clients'/integrators' engineers rather than deploy own labor
+- [[emphasize-singapore-uk-pause-uae]] — Pause local Middle East/UAE business; emphasize Singapore and UK
+- [[thailand-tech-hub-contingency]] — Stand up a Thailand tech hub as contingency if conflict continues
+- [[certify-train-integrator-engineers]] — Certify and train clients'/integrators' engineers rather than deploy own labor
 
 ## Action items
 

@@ -40,7 +40,7 @@ Bonaventure Wong met with WeWork's Ganesh Rao and community manager Salah Medhat
 
 ## Decisions
 
-- [[2026-04-10-wework-meeting-room-credit-waiver]] — WeWork to waive meeting-room credit overages for two months
+- [[wework-meeting-room-credit-waiver]] — WeWork to waive meeting-room credit overages for two months
 
 ## Action items
 

@@ -39,10 +39,10 @@ Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message hou
 
 ## Decisions
 
-- [[2026-05-22-ai-model-at-brand-apex]] — AI model sits at the apex of the brand house
-- [[2026-05-22-esg-its-own-pillar]] — ESG / sustainability elevated to its own pillar
-- [[2026-05-22-brand-before-platform-rename]] — Finalize brand pillars before renaming the platform
-- [[2026-05-22-register-singapore-name-first]] — Register the company name for Singapore first
+- [[ai-model-at-brand-apex]] — AI model sits at the apex of the brand house
+- [[esg-its-own-pillar]] — ESG / sustainability elevated to its own pillar
+- [[brand-before-platform-rename]] — Finalize brand pillars before renaming the platform
+- [[register-singapore-name-first]] — Register the company name for Singapore first
 
 ## Action items
 

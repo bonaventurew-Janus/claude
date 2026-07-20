@@ -39,11 +39,11 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 
 ## Decisions
 
-- [[2026-06-09-m365-approval-to-ann]] — M365 approval delegated to Finance (Ann Greed)
-- [[2026-06-09-laptop-contingency]] — Establish contingency plan for laptop sourcing
-- [[2026-06-09-budget-first-sheet]] — Create per-seat cost model as first sheet in budget
-- [[2026-06-09-1password-review]] — Review 1Password necessity and cheaper alternatives
-- [[2026-06-09-fireflies-debug]] — Debug Fireflies or evaluate alternatives
+- [[m365-approval-to-ann]] — M365 approval delegated to Finance (Ann Greed)
+- [[laptop-contingency]] — Establish contingency plan for laptop sourcing
+- [[budget-first-sheet]] — Create per-seat cost model as first sheet in budget
+- [[1password-review]] — Review 1Password necessity and cheaper alternatives
+- [[fireflies-debug]] — Debug Fireflies or evaluate alternatives
 
 ## Action items
 

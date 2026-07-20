@@ -39,11 +39,11 @@ Bonaventure and Andrew aligned on a go-to-market strategy for Janus in real esta
 
 ## Decisions
 
-- [[2026-05-12-target-capital-owners-not-operators]] — Position Janus at the capital/board level, not the operator level
-- [[2026-05-12-hire-local-commercial-lead-singapore]] — Hire a local commercial lead in Singapore while continuing global CCO search
-- [[2026-05-12-singapore-as-launch-market]] — Use Singapore as the launch market to create buzz
-- [[2026-05-12-adia-package-janus-summary-layer]] — Add a Janus summary layer over Persegian's original ADIA materials
-- [[2026-05-12-adopt-naming-system-not-single-name]] — Adopt a product naming system rather than one name for everything
+- [[target-capital-owners-not-operators]] — Position Janus at the capital/board level, not the operator level
+- [[hire-local-commercial-lead-singapore]] — Hire a local commercial lead in Singapore while continuing global CCO search
+- [[singapore-as-launch-market]] — Use Singapore as the launch market to create buzz
+- [[adia-package-janus-summary-layer]] — Add a Janus summary layer over Persegian's original ADIA materials
+- [[adopt-naming-system-not-single-name]] — Adopt a product naming system rather than one name for everything
 
 ## Action items
 

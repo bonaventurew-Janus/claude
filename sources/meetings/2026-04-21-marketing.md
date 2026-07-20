@@ -40,8 +40,8 @@ Bonaventure Wong and Andrew Soane (about a week into the marketing role) worked 
 
 ## Decisions
 
-- [[2026-04-21-drop-monitor-from-messaging]] — Drop 'monitor' from Janus messaging
-- [[2026-04-21-prefer-messaging-variant-a]] — Use messaging variant A (narrative, partner-facing)
+- [[drop-monitor-from-messaging]] — Drop 'monitor' from Janus messaging
+- [[prefer-messaging-variant-a]] — Use messaging variant A (narrative, partner-facing)
 
 ## Action items
 

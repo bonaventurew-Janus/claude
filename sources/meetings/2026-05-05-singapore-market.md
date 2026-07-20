@@ -40,10 +40,10 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 
 ## Decisions
 
-- [[2026-05-05-singapore-first-flag-market]] — Make Singapore the first flagship market
-- [[2026-05-05-singapore-office-bd-not-rnd]] — Singapore office is BD and training, not R&D
-- [[2026-05-05-singapore-company-dubai-rnd-positioning]] — Position Janus as a Singapore company with Dubai R&D
-- [[2026-05-05-slow-down-uk-roundhill]] — Slow down UK / Round Hill until Singapore is established
+- [[singapore-first-flag-market]] — Make Singapore the first flagship market
+- [[singapore-office-bd-not-rnd]] — Singapore office is BD and training, not R&D
+- [[singapore-company-dubai-rnd-positioning]] — Position Janus as a Singapore company with Dubai R&D
+- [[slow-down-uk-roundhill]] — Slow down UK / Round Hill until Singapore is established
 
 ## Action items
 

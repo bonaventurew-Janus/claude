@@ -39,8 +39,8 @@ Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions
 
 ## Decisions
 
-- [[2026-06-12-lead-with-concept-one]] — Lead with Concept one, borrow from Concept two
-- [[2026-06-12-photography-colour-palette]] — Pair authentic photography with existing-derived colour palette
+- [[lead-with-concept-one]] — Lead with Concept one, borrow from Concept two
+- [[photography-colour-palette]] — Pair authentic photography with existing-derived colour palette
 
 ## Action items
 

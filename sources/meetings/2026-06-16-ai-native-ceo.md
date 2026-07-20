@@ -39,9 +39,9 @@ Bonaventure and Jehad discussed Prime Radiant knowledge-base architecture, orpha
 
 ## Decisions
 
-- [[2026-06-16-prime-radiant-cloud-migration]] — Migrate Prime Radiant from laptop-based to cloud VPS infrastructure
-- [[2026-06-16-reit-focus-strategy]] — Focus commercialization roadmap on REIT/real estate market vertical
-- [[2026-06-16-iso-process-documentation-pilot]] — Hire ISO lead for process documentation and standardization pilot
+- [[prime-radiant-cloud-migration]] — Migrate Prime Radiant from laptop-based to cloud VPS infrastructure
+- [[reit-focus-strategy]] — Focus commercialization roadmap on REIT/real estate market vertical
+- [[iso-process-documentation-pilot]] — Hire ISO lead for process documentation and standardization pilot
 
 ## Action items
 

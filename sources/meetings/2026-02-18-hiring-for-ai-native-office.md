@@ -41,8 +41,8 @@ Bonaventure and Michael scoped the first hire for the AI Native office. They agr
 
 ## Decisions
 
-- [[2026-02-18-ai-office-first-hire-not-senior]] — First AI Native office hire is junior, not senior
-- [[2026-02-18-ai-office-hire-requirements]] — Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling
+- [[ai-office-first-hire-not-senior]] — First AI Native office hire is junior, not senior
+- [[ai-office-hire-requirements]] — Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling
 
 ## Action items
 

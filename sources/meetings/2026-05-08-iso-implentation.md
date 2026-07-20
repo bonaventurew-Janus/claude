@@ -40,8 +40,8 @@ An ISO-implementation working session reviewing how the AI Operations department
 
 ## Decisions
 
-- [[2026-05-08-shared-drive-interim-storage]] — Use a shared Google Drive for the department in the interim
-- [[2026-05-08-avoid-word-powerpoint-formats]] — Move away from Word/PowerPoint generation toward text formats
+- [[shared-drive-interim-storage]] — Use a shared Google Drive for the department in the interim
+- [[avoid-word-powerpoint-formats]] — Move away from Word/PowerPoint generation toward text formats
 
 ## 🎯 This week
 

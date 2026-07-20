@@ -39,8 +39,8 @@ IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup
 
 ## Decisions
 
-- [[2026-05-14-m365-monthly-trial-then-annual]] — Start M365 on 10 monthly licences before committing annually
-- [[2026-05-14-focus-rollout-singapore-uae]] — Focus licensing/device rollout on Singapore and UAE
+- [[m365-monthly-trial-then-annual]] — Start M365 on 10 monthly licences before committing annually
+- [[focus-rollout-singapore-uae]] — Focus licensing/device rollout on Singapore and UAE
 
 ## Action items
 

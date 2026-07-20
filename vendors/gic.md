@@ -19,7 +19,7 @@ GIC is Singapore's sovereign wealth fund, managing the government's foreign rese
 
 ## Anthropic backing
 
-Per `anthropic-singapore-office`, GIC first invested in Anthropic in September 2025 (part of a ~US$13B round), then led a US$30B Series G in February 2026. A subsequent Series H reportedly valued Anthropic at ~US$965B. This ties Janus's core AI supplier to Singapore's sovereign-wealth apparatus — a consideration as Anthropic builds out a local presence (see [[2026-06-05-anthropic-singapore-office]]).
+Per `anthropic-singapore-office`, GIC first invested in Anthropic in September 2025 (part of a ~US$13B round), then led a US$30B Series G in February 2026. A subsequent Series H reportedly valued Anthropic at ~US$965B. This ties Janus's core AI supplier to Singapore's sovereign-wealth apparatus — a consideration as Anthropic builds out a local presence (see [[anthropic-singapore-office-signal]]).
 
 ## Notes
 

@@ -40,8 +40,8 @@ IT status review covering the AWS data-retrieval case (running ~7,600 USD this m
 
 ## Decisions
 
-- [[2026-04-27-self-host-signature-images]] — Self-host email-signature images and retire Signature Hound
-- [[2026-04-27-per-vendor-payment-cards]] — Issue one payment card per vendor
+- [[self-host-signature-images]] — Self-host email-signature images and retire Signature Hound
+- [[per-vendor-payment-cards]] — Issue one payment card per vendor
 
 ## Action items
 

@@ -39,11 +39,11 @@ Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou)
 
 ## Decisions
 
-- [[2026-05-18-github-synced-knowledge-base]] — Sync knowledge base via GitHub instead of Google Shared Drive
-- [[2026-05-18-redesign-janus-website]] — Redesign the website (HTML to TypeScript/React) rather than just add a landing page
-- [[2026-05-18-deprecate-notion]] — Stop using Notion
-- [[2026-05-18-prioritize-departments-over-individuals]] — Focus on department-level knowledge bases before individual ones
-- [[2026-05-18-singapore-as-department-function]] — Treat the Singapore office as a department-level function
+- [[github-synced-knowledge-base]] — Sync knowledge base via GitHub instead of Google Shared Drive
+- [[redesign-janus-website]] — Redesign the website (HTML to TypeScript/React) rather than just add a landing page
+- [[deprecate-notion]] — Stop using Notion
+- [[prioritize-departments-over-individuals]] — Focus on department-level knowledge bases before individual ones
+- [[singapore-as-department-function]] — Treat the Singapore office as a department-level function
 
 ## Action items
 

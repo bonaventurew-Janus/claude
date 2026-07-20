@@ -19,7 +19,7 @@ parsed_at: "2026-06-04T13:46:02Z"
 parser_version: 3
 summary: "Emergency call convened by Bonaventure Wong amid regional missile/drone attacks near Dubai (Jebel Ali port, the Palm, City Walk, Burj Al Arab) following the killing of Iranian senior leadership"
 topics: [business-continuity, regional-crisis, singapore-base, overseas-hiring, it-security, client-priorities, fundraising, onshore-offshore]
-decisions: [2026-03-01-singapore-continuity-base, 2026-03-01-prioritize-wonder-keppel]
+decisions: [singapore-continuity-base-ceo-continuity, 2026-03-01-prioritize-wonder-keppel]
 action_items_count: 1
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-03-01-emergency-meeting.md
@@ -41,8 +41,8 @@ Emergency call convened by Bonaventure Wong amid regional missile/drone attacks 
 
 ## Decisions
 
-- [[2026-03-01-singapore-continuity-base]] — Use Singapore as continuity base if UAE deteriorates
-- [[2026-03-01-prioritize-wonder-keppel]] — Prioritize Wonder and Keppel; deprioritize low-value work
+- [[singapore-continuity-base-ceo-continuity]] — Use Singapore as continuity base if UAE deteriorates
+- [[prioritize-wonder-keppel]] — Prioritize Wonder and Keppel; deprioritize low-value work
 
 ## Action items
 

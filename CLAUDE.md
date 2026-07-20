@@ -141,7 +141,7 @@ sources/           → dept-shared immutable raw inputs. LLM reads, never modifi
   meetings/        → wikilink stubs auto-emitted by /janus-brain's applier; each
                      embeds the canonical per-person meeting digest via ![[…]] for
                      dept-wide browsability. Per-person canonical digests live at
-                     people/<slug>/meetings/.
+                     sources/meetings/.
   linear/          → manually-pasted Linear exports (no auto-ingest from this dir)
   notion/          → manually-pasted Notion exports (no auto-ingest)
   monday/          → manually-pasted Monday exports (no auto-ingest)
@@ -196,7 +196,7 @@ The following pre-2026-05-22 paths are deprecated. The linter warns on writes he
 | `pulse/` | `YYYY-MM-DD-<slug>.md` | `2026-05-01-anthropic-skills-ga.md` |
 | `briefs/` | `<topic>.md` (canonical) or `<topic>-YYYY-qN.md` (snapshot) | `agent-frameworks-2026-q2.md` |
 | `sources/articles/` | `<source-slug>.md` | `karpathy-llm-wiki.md` |
-| `people/<slug>/meetings/` | `YYYY-MM-DD-<meeting-slug>.md` | `2026-04-22-vendor-eval-cursor.md` |
+| `sources/meetings/` | `YYYY-MM-DD-<meeting-slug>.md` | `2026-04-22-vendor-eval-cursor.md` |
 | `sources/linear/` | `<team>-<id>.md` | `aio-142.md` |
 | `sources/notion/` | `<page-slug>.md` or `<workspace>-<page-slug>.md` | `ops-notebook-q2-okrs.md` |
 | `sources/monday/` | `<board>-<id>.md` | `ops-3492.md` |
@@ -295,7 +295,7 @@ The Obsidian Git plugin executes pull/commit/push automatically while the vault 
 
 ### 5.1 Ingest
 
-**Trigger:** anything appearing in `inbox/`. Curator drops sources there manually (clipped articles, PDFs, URL files, transcripts), or scheduled jobs deposit candidates there. The `/janus-brain` skill also writes per-person captures directly into `people/<slug>/sources/` and `people/<slug>/meetings/`.
+**Trigger:** anything appearing in `inbox/`. Curator drops sources there manually (clipped articles, PDFs, URL files, transcripts), or scheduled jobs deposit candidates there. The `/janus-brain` skill also writes per-person captures directly into `people/<slug>/sources/` and `sources/meetings/`.
 
 #### The flow
 
@@ -476,7 +476,7 @@ A neutral industry summary belongs in `concepts/` or `pulse/` instead. A brief e
 
 The dept vault is push-shared with the whole Office of CEO department. Anything checked in is visible to every teammate.
 
-Anything classified `self` or `confidential` (or `dept` with sensitivity confidence < 0.7) **must** live in `people/<slug>/private/` (gitignored) — NEVER at the vault root and NEVER in `people/<slug>/sources/` or `people/<slug>/meetings/`. The `/janus-brain` Phase 6 applier routes these automatically based on the enrichment subagent's classification.
+Anything classified `self` or `confidential` (or `dept` with sensitivity confidence < 0.7) **must** live in `people/<slug>/private/` (gitignored) — NEVER at the vault root and NEVER in `people/<slug>/sources/` or `sources/meetings/`. The `/janus-brain` Phase 6 applier routes these automatically based on the enrichment subagent's classification.
 
 If you author a file by hand that should stay private, name it `*.confidential.md` (matched by `.gitignore`) or place it under `people/<your-slug>/private/`.
 

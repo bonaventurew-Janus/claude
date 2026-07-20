@@ -1,0 +1,37 @@
+---
+type: decision
+title: Terminate the Executive Centre UAE contract
+slug: terminate-executive-centre-contract
+created: 2026-04-08
+updated: 2026-04-08
+departments: [office-of-ceo]
+status: resolved
+owner: bonaventure-wong
+decided_by: bonaventure-wong
+sources: []
+related: [the-executive-centre, uae-onshore-offshore, pause-uae-market]
+audience: department
+captured_by: bonaventure-wong
+confidence: high
+---
+# Terminate the Executive Centre UAE contract
+
+## Decision
+
+Move to terminate the Executive Centre contract covering the UAE.
+
+## Why
+
+With the UAE market paused and operations relocated to Singapore, the company can no longer operate the Executive Centre arrangement, so it is initiating termination given the circumstances.
+
+## Evidence
+
+> Bonaventure Wong: in a contract with Executive Centre, which is for the uae and we're now looking to kind of terminate that.
+
+## When
+
+2026-04-08 · meeting [[2026-04-08-clo-discussion]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- (to be populated by the owner)

@@ -39,9 +39,9 @@ Rosa Wu presents Emma McCall's certification and training strategy to empower fi
 
 ## Decisions
 
-- [[2026-06-03-certification-branding-shift]] — Shift from training to certification language
-- [[2026-06-03-first-cohort-vms-engineers]] — Target customer VMS engineers as first certification cohort
-- [[2026-06-03-singapore-test-market]] — Use Singapore as primary test market before UK expansion
+- [[certification-branding-shift]] — Shift from training to certification language
+- [[first-cohort-vms-engineers]] — Target customer VMS engineers as first certification cohort
+- [[singapore-test-market]] — Use Singapore as primary test market before UK expansion
 
 ## 🎯 This week
 

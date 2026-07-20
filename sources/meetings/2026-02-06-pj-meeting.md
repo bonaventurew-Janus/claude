@@ -41,9 +41,9 @@ Janus (Dubai side, led by the speaker Stanley addresses as 'Michael') and Persig
 
 ## Decisions
 
-- [[2026-02-06-wanda-chairman-meeting-timing]] — Meet Wanda chairman in early March after CNY
-- [[2026-02-06-binder-handover-before-payment]] — In-person binder handover precedes 400k payment
-- [[2026-02-06-defer-ahmed-transition-six-months]] — Defer Ahmed transition by six months
+- [[wanda-chairman-meeting-timing]] — Meet Wanda chairman in early March after CNY
+- [[binder-handover-before-payment]] — In-person binder handover precedes 400k payment
+- [[defer-ahmed-transition-six-months]] — Defer Ahmed transition by six months
 
 ## Action items
 

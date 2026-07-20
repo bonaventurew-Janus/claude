@@ -39,10 +39,10 @@ Andrew raised four concerns about Bonaventure's V3 brand/messaging document. The
 
 ## Decisions
 
-- [[2026-05-22-ai-model-at-brand-apex]] — Put the AI model at the apex of the brand message house
-- [[2026-05-22-industry-agnostic-brand-campaign-layer]] — Keep brand industry-agnostic; handle industries as campaigns
-- [[2026-05-22-esg-sustainability-own-pillar]] — Sustainability/ESG gets its own pillar
-- [[2026-05-22-sequence-brand-before-platform-name]] — Finalize brand messaging before the platform rename
+- [[ai-model-at-brand-apex]] — Put the AI model at the apex of the brand message house
+- [[industry-agnostic-brand-campaign-layer]] — Keep brand industry-agnostic; handle industries as campaigns
+- [[esg-sustainability-own-pillar]] — Sustainability/ESG gets its own pillar
+- [[sequence-brand-before-platform-name]] — Finalize brand messaging before the platform rename
 
 ## Action items
 

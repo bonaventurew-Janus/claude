@@ -40,9 +40,9 @@ Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and ag
 
 ## Decisions
 
-- [[2026-04-27-focus-singapore-primary-market]] — Focus on Singapore as the primary market
-- [[2026-04-27-defer-roundhill-until-michael-confirms]] — Slow Roundhill/Fairfax expectations until Michael confirms
-- [[2026-04-27-design-agency-rfq-three-quotes]] — Proceed with two shortlisted agencies but document three quotes
+- [[focus-singapore-primary-market]] — Focus on Singapore as the primary market
+- [[defer-roundhill-until-michael-confirms]] — Slow Roundhill/Fairfax expectations until Michael confirms
+- [[design-agency-rfq-three-quotes]] — Proceed with two shortlisted agencies but document three quotes
 
 ## Action items
 

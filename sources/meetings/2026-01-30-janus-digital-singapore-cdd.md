@@ -41,7 +41,7 @@ This was an aborted customer due diligence (CDD) session between Bonaventure Won
 
 ## Decisions
 
-- [[2026-01-30-reschedule-cdd-to-monday]] — Reschedule CDD session to Monday 12:00pm
+- [[reschedule-cdd-to-monday]] — Reschedule CDD session to Monday 12:00pm
 
 ## Action items
 

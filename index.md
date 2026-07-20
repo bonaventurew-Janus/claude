@@ -555,7 +555,7 @@ _Updated: 2026-07-16_
 - [roundhill-fairfax](projects/roundhill-fairfax.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-entity-setup](projects/singapore-entity-setup.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-expansion](projects/singapore-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [singapore-hiring](projects/singapore-hiring.md) — Staffing the Singapore launch market. The two-pillar local org ([[2026-06-10-two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the… [active]
+- [singapore-hiring](projects/singapore-hiring.md) — Staffing the Singapore launch market. The two-pillar local org ([[two-pillar-org-structure]]) means hiring concentrates on **Commercial** and **Certification**; the… [active]
 - [singapore-launch](projects/singapore-launch.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-market](projects/singapore-market.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-market-entry](projects/singapore-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -588,7 +588,7 @@ _Updated: 2026-07-16_
 - [2026-02-18-ai-office-first-hire-not-senior](decisions/2026-02-18-ai-office-first-hire-not-senior.md) — The initial AI Native office hire will be a junior-to-mid coder rather than a senior position, since more… [resolved, high]
 - [2026-02-18-ai-office-hire-requirements](decisions/2026-02-18-ai-office-hire-requirements.md) — The hire must have roughly two years of experience, a computer science or software engineering degree, and be… [resolved, high]
 - [2026-03-01-prioritize-wonder-keppel](decisions/2026-03-01-prioritize-wonder-keppel.md) — Top priority is the Wonder and Keppel clients; the single-hotel low-value opportunity is deprioritized in favor of high-value… [resolved, medium]
-- [2026-03-01-singapore-continuity-base](decisions/2026-03-01-singapore-continuity-base.md) — If the situation goes sideways or overseas recruitment stalls, the C-suite and delivery relocate to Singapore as the… [resolved, medium]
+- [singapore-continuity-base-ceo-continuity](decisions/singapore-continuity-base-ceo-continuity.md) — If the situation goes sideways or overseas recruitment stalls, the C-suite and delivery relocate to Singapore as the… [resolved, medium]
 - [2026-03-02-glassware-fix-logo-and-frost-first](decisions/2026-03-02-glassware-fix-logo-and-frost-first.md) — Have the vendor reprint/fix the logo on the first glass and complete the frosting first, then produce the… [resolved, medium]
 - [2026-03-02-research-plant-maintenance-with-gemini](decisions/2026-03-02-research-plant-maintenance-with-gemini.md) — Run a Gemini research pass on office plant-maintenance requirements to define a proper monthly package, then cross-check the… [resolved, medium]
 - [2026-03-02-source-id-holders-china-platforms](decisions/2026-03-02-source-id-holders-china-platforms.md) — Get set up on Chinese sourcing platforms (Taobao/Temu/Alibaba) to request quotations for ID card holders and ship them… [resolved, medium]
@@ -618,7 +618,7 @@ _Updated: 2026-07-16_
 - [2026-04-09-approve-microsoft-license-payment-this-time](decisions/2026-04-09-approve-microsoft-license-payment-this-time.md) — Bonaventure approved the immediate Microsoft license payment for this round while deferring the broader purchase decision to a… [resolved, high]
 - [2026-04-09-build-marketing-on-company-claude-account](decisions/2026-04-09-build-marketing-on-company-claude-account.md) — Andrew will build marketing assets on the shared company Claude account (via a marketing@ mailbox) rather than a… [resolved, medium]
 - [2026-04-09-focus-markets-uk-singapore](decisions/2026-04-09-focus-markets-uk-singapore.md) — Near-term marketing and go-to-market focus is UK and Singapore, plus general global material [resolved, high]
-- [2026-04-09-pause-uae-market](decisions/2026-04-09-pause-uae-market.md) — Janus has paused the UAE market launch and redeployed that capital to accelerate UK, US, and Singapore, to… [resolved, high]
+- [pause-uae-market-redeploy-capital](decisions/pause-uae-market-redeploy-capital.md) — Janus has paused the UAE market launch and redeployed that capital to accelerate UK, US, and Singapore, to… [resolved, high]
 - [2026-04-10-wework-meeting-room-credit-waiver](decisions/2026-04-10-wework-meeting-room-credit-waiver.md) — WeWork will waive any charges above Janus's allocated monthly meeting-room credits for the next two months while the… [resolved, high]
 - [2026-04-13-localized-market-domains](decisions/2026-04-13-localized-market-domains.md) — Each market gets a decoupled local entity and a localized model URL (e.g. janusd.uk / meos.janusd.uk) rather than… [resolved, medium]
 - [2026-04-13-singapore-first-market-focus](decisions/2026-04-13-singapore-first-market-focus.md) — Marketing and team effort focuses on Singapore first, with UK addressed afterward [resolved, high]
@@ -816,7 +816,7 @@ _Updated: 2026-07-16_
 
 ## Pulse
 
-- [2026-06-05-anthropic-singapore-office](pulse/2026-06-05-anthropic-singapore-office.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
+- [anthropic-singapore-office-signal](pulse/anthropic-singapore-office-signal.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
 ## Other

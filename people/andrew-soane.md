@@ -31,7 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-07-13-it-meeting]] — `people/bonaventure-wong/meetings/2026-07-13-it-meeting.md`
+- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
 - [[skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`
 - [[skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
 - [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`

@@ -7,7 +7,7 @@ updated: 2026-04-30
 status: active
 confidence: low
 sources: []
-related: []
+related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -27,3 +27,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
+
+## Review status
+
+This page is connected to [[vault-maintenance-review]] because it has no confirmed source or business graph relationship yet. The detailed review ticket is `review/orphans/vendors-crystal-lagoons.md`. Keep this page in review until a meeting, source, or human answer provides evidence for the right relationship.

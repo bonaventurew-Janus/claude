@@ -39,8 +39,8 @@ Bonaventure (Speaker 1) walked an unidentified guest (Speaker 2) through Janus's
 
 ## Decisions
 
-- [[2026-06-10-certification-not-training]] — Programme named 'certification', not 'training'
-- [[2026-06-10-obsidian-enterprise-not-individual]] — Obsidian vault moved from individual to enterprise/corporate shared model
+- [[certification-not-training]] — Programme named 'certification', not 'training'
+- [[obsidian-enterprise-not-individual]] — Obsidian vault moved from individual to enterprise/corporate shared model
 
 ## Action items
 
