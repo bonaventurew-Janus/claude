@@ -1,0 +1,457 @@
+{
+  "active": false,
+  "dept": "office-of-ceo",
+  "evidence": {
+    "lint": {
+      "by_category": {},
+      "errors": 0,
+      "orphan_pages": 0,
+      "ran_at": "2026-07-20T05:38:48Z",
+      "sample_issues": [],
+      "top_offenders": [],
+      "warnings": 0
+    },
+    "paths": [],
+    "qa": {
+      "auto_fixable": 0,
+      "counts": {
+        "blocker": 0,
+        "error": 0,
+        "info": 0,
+        "warn": 0
+      },
+      "issues": [],
+      "ran_at": "2026-07-20T05:38:57Z",
+      "status": "pass",
+      "summary": {
+        "meeting_files": 92,
+        "meeting_manifests": 0,
+        "parsed_meetings": 89,
+        "source_refs_checked": 25,
+        "source_refs_unresolved": 0
+      }
+    },
+    "run_issues": [
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 100,
+          "updated": 103
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "100 people page(s) have <person> source evidence",
+        "ts": "2026-07-20T07:58:17Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "duplicate_groups": 12
+        },
+        "details": "Review .state/<file>.json before merging identities.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "12 duplicate person identity candidate group(s)",
+        "ts": "2026-07-20T07:58:28Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 103
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "103 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T07:58:28Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 15
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "15 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T07:58:28Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-20T07:58:28Z"
+      },
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 100,
+          "updated": 11
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "100 people page(s) have <person> source evidence",
+        "ts": "2026-07-20T07:58:57Z"
+      },
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 99,
+          "updated": 100
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "99 people page(s) have <person> source evidence",
+        "ts": "2026-07-20T07:59:51Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "duplicate_groups": 12
+        },
+        "details": "Review .state/<file>.json before merging identities.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "12 duplicate person identity candidate group(s)",
+        "ts": "2026-07-20T08:00:43Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 102
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "102 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T08:00:43Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 15
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "15 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T08:00:43Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-20T08:00:43Z"
+      },
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 99,
+          "updated": 0
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "99 people page(s) have <person> source evidence",
+        "ts": "2026-07-20T08:02:34Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "duplicate_groups": 12
+        },
+        "details": "Review .state/<file>.json before merging identities.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "12 duplicate person identity candidate group(s)",
+        "ts": "2026-07-20T08:02:46Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 102
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "102 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T08:02:46Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 15
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "15 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T08:02:46Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-20T08:02:46Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "duplicate_groups": 12
+        },
+        "details": "Review .state/<file>.json before merging identities.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "12 duplicate person identity candidate group(s)",
+        "ts": "2026-07-20T08:07:53Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 102
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "102 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T08:07:53Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 15
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "15 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T08:07:53Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-20T08:07:53Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 1,
+          "rewritten_files": 5
+        },
+        "details": "people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T08:09:59Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 1,
+          "rewritten_files": 5
+        },
+        "details": "people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T08:10:49Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 1,
+          "rewritten_files": 5
+        },
+        "details": "people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T08:11:23Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "merged": 1,
+          "rewritten_files": 5
+        },
+        "details": "people/<file>.md",
+        "phase": "phase-6.6",
+        "script": "merge-people-exact.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "merged 1 duplicate people page(s) into people/<file>.md",
+        "ts": "2026-07-20T08:12:13Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "duplicate_groups": 12
+        },
+        "details": "Review .state/<file>.json before merging identities.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "12 duplicate person identity candidate group(s)",
+        "ts": "2026-07-20T08:12:21Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 101
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "101 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-20T08:12:21Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 15
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "15 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-20T08:12:21Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-20T08:12:21Z"
+      }
+    ]
+  },
+  "generated_at": "2026-07-20T10:12:07Z",
+  "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
+  "person": "bonaventure-wong",
+  "privacy": {
+    "private_paths_redacted": true,
+    "raw_content_included": false,
+    "redacted": true
+  },
+  "recommendations": [
+    "No hard escalation remains; continue normal sync/heal monitoring."
+  ],
+  "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
+  "severity": "warn",
+  "skill_version": "v2.1.5",
+  "snapshot_at": "2026-07-20T08:07:34Z",
+  "status": "resolved",
+  "summary": {
+    "active_run_issue_window_hours": 24,
+    "headline": "office-of-ceo/bonaventure-wong Janus Brain health escalation resolved",
+    "lint_errors": 0,
+    "lint_warnings": 0,
+    "qa_counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 0,
+      "warn": 0
+    },
+    "qa_status": "pass",
+    "reasons": [],
+    "recent_run_issue_counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 23,
+      "warn": 5
+    },
+    "run_issue_counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 23,
+      "warn": 5
+    }
+  },
+  "version": 1
+}
