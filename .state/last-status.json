@@ -3,7 +3,7 @@
     "by_agent": {
       "evolution": 104,
       "graph-linker": 146,
-      "health-qa": 3,
+      "health-qa": 5,
       "meeting-intelligence": 62,
       "orchestrator": 146,
       "remediation": 4,
@@ -15,13 +15,13 @@
       "evolution": 96,
       "fireflies": 47,
       "graph": 146,
-      "health": 3,
+      "health": 5,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
       "queue": 248
     },
-    "generated_at": "2026-07-20T13:20:56Z",
+    "generated_at": "2026-07-20T13:27:26Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -59,9 +59,9 @@
         "agent": "health-qa",
         "processed": 1,
         "reason": "post-run QA gate",
-        "remaining": 20,
-        "status": "fail",
-        "ts": "2026-07-20T13:20:56Z"
+        "remaining": 0,
+        "status": "ok",
+        "ts": "2026-07-20T13:27:26Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -352,7 +352,7 @@
         "ts": "2026-07-20T13:20:56Z"
       }
     ],
-    "records_considered": 665,
+    "records_considered": 667,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -375,14 +375,14 @@
     "issues_by_category_24h": {
       "classification": 1,
       "config": 0,
-      "extraction": 15,
+      "extraction": 16,
       "git": 0,
       "lint": 39,
       "mcp": 0,
       "other": 2,
       "path": 0,
       "scope": 2,
-      "security": 2,
+      "security": 3,
       "subagent": 0
     },
     "last_run_duration_seconds": 17996,
@@ -396,7 +396,7 @@
     "top_issue_summaries": [
       {
         "category": "security",
-        "count": 19,
+        "count": 20,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -530,8 +530,8 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 14,
-    "info": 42,
+    "error": 15,
+    "info": 43,
     "warn": 5
   },
   "lint": {
@@ -551,15 +551,15 @@
     "auto_fixable": 65,
     "counts": {
       "blocker": 0,
-      "error": 20,
+      "error": 0,
       "info": 65,
       "warn": 0
     },
-    "ran_at": "2026-07-20T13:20:55Z",
-    "status": "fail",
+    "ran_at": "2026-07-20T13:27:26Z",
+    "status": "pass",
     "summary": {
       "meeting_files": 92,
-      "meeting_manifests": 96,
+      "meeting_manifests": 69,
       "parsed_meetings": 89,
       "source_refs_checked": 205,
       "source_refs_unresolved": 0
@@ -630,18 +630,18 @@
         "severity": "info"
       },
       {
-        "auto_fixable": false,
+        "auto_fixable": true,
         "category": "extraction",
-        "check": "manifest_meeting_file_exists",
-        "file": ".state/meeting-digest/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.json",
-        "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-        "severity": "error"
+        "check": "manifest_meeting_file_renamed",
+        "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
+        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
+        "severity": "info"
       },
       {
         "auto_fixable": true,
         "category": "extraction",
         "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
+        "file": ".state/meeting-digest/2026-03-05-uk.json",
         "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
         "severity": "info"
       }
@@ -662,6 +662,16 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "security",
+      "severity": "error",
+      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -675,24 +685,14 @@
       "category": "extraction",
       "severity": "error",
       "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
-    },
-    {
-      "category": "extraction",
-      "severity": "error",
-      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
-    },
-    {
-      "category": "extraction",
-      "severity": "error",
-      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-20T13:19:27.078812+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-20T13:00:33.386079+00:00",
-    "obsidian_last_walked_at": "2026-07-20T13:00:33.386079+00:00"
+    "laptop_last_walked_at": "2026-07-20T13:37:32.592679+00:00",
+    "obsidian_last_walked_at": "2026-07-20T13:37:32.592679+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -716,7 +716,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.14",
-  "snapshot_at": "2026-07-20T13:20:56Z",
+  "snapshot_at": "2026-07-20T13:37:32Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
