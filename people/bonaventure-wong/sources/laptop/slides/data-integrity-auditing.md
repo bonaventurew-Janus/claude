@@ -16,6 +16,8 @@ extracted_with: pandoc
 extracted_at: '2026-06-16T14:54:46Z'
 language: en
 sensitivity_reason: "Investor-facing slide deck addressing data integrity and tamper-resistance; no PII, credentials, or confidential financials."
+related: ["data-integrity-auditing-2"]
+
 ---
 > **Related:** real-time-audit, verified-data
 

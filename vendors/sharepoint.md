@@ -17,5 +17,7 @@ related: [vault-maintenance-review]
 SharePoint is Microsoft's web-based collaboration and document-management platform. In the Janus context it came up as a candidate technology rather than an adopted vendor.
 
 ## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/vendors-sharepoint.md`
 
-This page is connected to [[vault-maintenance-review]] because it has no confirmed source or business graph relationship yet. The detailed review ticket is `review/orphans/vendors-sharepoint.md`. Keep this page in review until a meeting, source, or human answer provides evidence for the right relationship.
+Answer is required:

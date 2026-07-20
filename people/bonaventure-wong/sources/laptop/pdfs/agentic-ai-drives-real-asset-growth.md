@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:12Z"
 language: en
 sensitivity_reason: "Industry analysis and Janus strategic content on agentic AI in real assets — public-facing research piece that Janus uses as market positioning material."
+related: [vault-maintenance-review]
 ---
-
 # Agentic AI Drives Real Asset Growth
 
 _Extracted from `Downloads/Agentic AI Drives Real Asset Growth.pdf` on 2026-06-04._
@@ -506,5 +506,8 @@ Operations, accessed May 13, 2026, https://www.forbes.com/councils/forbesfinance
 
 https://www.janushenderson.com/en-gb/investor/article/jh-explorer-in-japan-the -big-digital-push/ 34.TOKYO's MARKET & TREND REPORT, accessed May 13, 2026, https://www.investtokyo.metro.tokyo.lg.jp/en/archive/unleash_tokyo/date/report.p df 35.Global Real Estate Outlook - JLL, accessed May 13, 2026, https://www.jll.com/en-us/insights/market-outlook/global-real-estate 36.Japan Artificial Intelligence (AI) Optimised Data Center Market Report 2030, accessed May 13, 2026, https://www.mordorintelligence.com/industry-reports/japan-artificial-intelligence -ai-data-center-market
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-drives-real-asset-growth.md`
 
-
+Answer is required:

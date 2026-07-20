@@ -18,8 +18,8 @@ media_count: 2
 media_dir: people\bonaventure-wong\sources\laptop\docs\_media\article-249-uae-law-case-studies
 language: en
 sensitivity_reason: "Research report on UAE Civil Transactions Law Article 249 (exceptional circumstances doctrine) — legal analysis reference with no personal or confidential data."
+related: [vault-maintenance-review]
 ---
-
 # Article 249 UAE Law Case Studies
 
 _Extracted from `Downloads/Article 249 UAE Law Case Studies.docx` on 2026-06-04._
@@ -1918,3 +1918,8 @@ the face of unprecedented regional hostility.
 
     [<u>https://www.lexismiddleeast.com/pn/UnitedArabEmirates/UAE_Law_No_25_2025_on_Civil_Transactions/en</u>](https://www.lexismiddleeast.com/pn/UnitedArabEmirates/UAE_Law_No_25_2025_on_Civil_Transactions/en)
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
+
+Answer is required:

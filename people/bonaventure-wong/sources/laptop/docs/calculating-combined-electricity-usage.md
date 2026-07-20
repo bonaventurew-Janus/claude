@@ -18,8 +18,8 @@ media_count: 3
 media_dir: people\bonaventure-wong\sources\laptop\docs\_media\calculating-combined-electricity-usage
 language: en
 sensitivity_reason: "Research report on UK commercial property energy usage and decarbonization — market analysis reference with no personal or confidential data."
+related: [vault-maintenance-review]
 ---
-
 # Calculating Combined Electricity Usage
 
 _Extracted from `Downloads/Calculating Combined Electricity Usage.docx` on 2026-06-04._
@@ -1318,3 +1318,8 @@ is essential for the future viability of these massive UK portfolios.
 
     [<u>https://boutiquehotelnews.com/news/industry/ares-eq-uk-hotel-portfolio/</u>](https://boutiquehotelnews.com/news/industry/ares-eq-uk-hotel-portfolio/)
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-calculating-combined-electricity-usage.md`
+
+Answer is required:

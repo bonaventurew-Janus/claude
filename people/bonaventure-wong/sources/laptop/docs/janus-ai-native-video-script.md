@@ -17,8 +17,8 @@ category: docs
 extracted_with: pandoc
 extracted_at: '2026-07-11T08:05:16Z'
 language: en
+related: [vault-maintenance-review]
 ---
-
 # janus-ai-native-video-script
 
 _Extracted from `Downloads/janus-ai-native-video-script.docx` on 2026-07-11._
@@ -386,3 +386,9 @@ It is time we ran on it too.
 \[END — hold wordmark, strapline, ™\]
 
 ## Related
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-ai-native-video-script.md`
+
+Answer is required:

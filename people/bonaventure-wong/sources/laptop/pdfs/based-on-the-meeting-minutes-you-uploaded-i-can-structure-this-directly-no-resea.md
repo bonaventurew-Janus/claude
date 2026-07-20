@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
 sensitivity_reason: "Structured action items extracted from a Feb 9 meeting — internal operational document covering hiring, legal, and BD; mentions named teammates but is dept-level content."
+related: [vault-maintenance-review]
 ---
-
 # Based on the meeting minutes you uploaded, I can structure this directly — no research needed since all the information is in the document
 
 _Extracted from `Downloads/Based on the meeting minutes you uploaded, I can structure this directly — no research needed since all the information is in the document.pdf` on 2026-06-04._
@@ -76,5 +76,8 @@ Logistics
 
 4, Level 9
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
 
-
+Answer is required:

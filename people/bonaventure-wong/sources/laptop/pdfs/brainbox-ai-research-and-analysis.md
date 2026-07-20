@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:17Z"
 language: en
 sensitivity_reason: "Competitive intelligence research and analysis on BrainBox AI — strategic dept-level content, no personal data."
+related: [vault-maintenance-review]
 ---
-
 # Brainbox AI Research and Analysis
 
 _Extracted from `Downloads/Brainbox AI Research and Analysis.pdf` on 2026-06-04._
@@ -378,5 +378,8 @@ accessed January 27, 2026, https://brainboxai.com/en/articles/introducing-aria-r
 
 accessed January 27, 2026, https://www.enersee.ai/insights/brainbox-ai-alternatives 39.Sharing is caring: Open-protocol BAS for future proof facilities - BrainBox AI, accessed January 27, 2026, https://brainboxai.com/en/articles/sharing-is-caring-open-protocol-bas-for-futur e-proof-facilities 40.Bulletproofing your building data: Why IT teams love BrainBox AI, accessed January 27, 2026, https://brainboxai.com/en/articles/bulletproofing-your-building-data-why-it-team s-love-brainbox-ai 41.Leveraging AI and AER for Sustainable Excellence: Loyola University's Schreiber Center, accessed January 27, 2026, https://brainboxai.com/en/case-studies/leveraging-ai-and-aer-for-sustainable-ex cellence-loyola-universitys-schreiber-center
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-brainbox-ai-research-and-analysis.md`
 
-
+Answer is required:

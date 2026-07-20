@@ -18,8 +18,8 @@ media_count: 2
 media_dir: people\bonaventure-wong\sources\laptop\slides\_media\company-setup-weekly-deck
 language: en
 sensitivity_reason: "Janus Digital Singapore market entry weekly status deck — internal operational planning slide deck covering 8 departments and 79 deliverables for 90-day launch; dept-level operational content."
+related: [vault-maintenance-review]
 ---
-
 # Company_Setup_Weekly_Deck
 
 _Extracted from `Downloads/Company_Setup_Weekly_Deck.pptx` on 2026-06-04._
@@ -1006,3 +1006,8 @@ Template
 
 Company Setup in a Box - Singapore Template v1.0
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
+
+Answer is required:

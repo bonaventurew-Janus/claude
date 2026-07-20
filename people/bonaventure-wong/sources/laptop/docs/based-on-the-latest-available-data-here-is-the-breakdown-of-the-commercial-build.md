@@ -16,8 +16,8 @@ extracted_with: pandoc
 extracted_at: "2026-06-04T12:52:16Z"
 language: en
 sensitivity_reason: "Market research document on Singapore commercial building stock and utility usage — public data analysis with no personal or confidential information."
+related: [vault-maintenance-review]
 ---
-
 # Based on the latest available data, here is the breakdown of the commercial building stock and its total utility usage in Singapore_
 
 _Extracted from `Downloads/Based on the latest available data, here is the breakdown of the commercial building stock and its total utility usage in Singapore_.docx` on 2026-06-04._
@@ -120,3 +120,8 @@ Tension peak demand capacity charges, District Cooling capacity fees
 
 which would significantly increase the final operational expenditure).
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build.md`
+
+Answer is required:

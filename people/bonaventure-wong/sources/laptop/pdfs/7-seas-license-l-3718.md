@@ -16,13 +16,16 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:11Z"
 language: en
 sensitivity_reason: "Extraction yielded only the text 'place-of-signature' — PDF rendering failure; no sensitive data recoverable from extracted content."
+related: [vault-maintenance-review]
 ---
-
 # 7 seas license L-3718
 
 _Extracted from `Downloads/7 seas license L-3718.pdf` on 2026-06-04._
 
 place-of-signature
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-7-seas-license-l-3718.md`
 
-
+Answer is required:

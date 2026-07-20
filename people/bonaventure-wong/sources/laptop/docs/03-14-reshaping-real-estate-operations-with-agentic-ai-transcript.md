@@ -16,8 +16,8 @@ extracted_with: pandoc
 extracted_at: "2026-06-04T12:52:08Z"
 language: en
 sensitivity_reason: "Transcript of a published/publicly-presented article on agentic AI in real estate operations; no personal or confidential data."
+related: [vault-maintenance-review]
 ---
-
 # 03-14_Reshaping_Real_Estate_Operations_with_Agentic_AI-transcript
 
 _Extracted from `Downloads/03-14_Reshaping_Real_Estate_Operations_with_Agentic_AI-transcript.docx` on 2026-06-04._
@@ -956,3 +956,8 @@ That is how domains become learnable systems rather than one-off
 
 automations.
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
+
+Answer is required:

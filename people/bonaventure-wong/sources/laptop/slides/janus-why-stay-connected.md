@@ -18,6 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\slides\_media\janus-why-stay-connected'
 language: en
 sensitivity_reason: "Marketing/product retention slide explaining value of continuous Janus platform connectivity; no PII or confidential financials."
+related: ["janus-why-stay-connected-2"]
+
 ---
 > **Related:** outcome-based-ai, real-time-audit
 

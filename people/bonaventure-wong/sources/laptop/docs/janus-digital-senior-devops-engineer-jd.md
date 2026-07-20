@@ -18,6 +18,7 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-senior-devops-engineer-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Senior DevOps Engineer role; intended for external distribution."
+related: [vault-maintenance-review]
 ---
 > **Related:** data-sovereignty, ai-native-operations
 
@@ -996,3 +997,9 @@ applications from candidates of all backgrounds who share our passion
 for building world-class infrastructure that powers AI transformation of
 
 the built environment.*
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-devops-engineer-jd.md`
+
+Answer is required:

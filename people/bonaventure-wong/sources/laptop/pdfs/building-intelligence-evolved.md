@@ -17,9 +17,14 @@ extracted_at: "2026-06-04T12:52:18Z"
 language: unknown
 needs_translation: true
 sensitivity_reason: "Empty body with unknown language flag; title suggests Janus product/positioning deck — dept by default, pending content review."
+related: [vault-maintenance-review]
 ---
-
 # Building_Intelligence_Evolved
 
 _Extracted from `Downloads/Building_Intelligence_Evolved.pdf` on 2026-06-04._
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-building-intelligence-evolved.md`
+
+Answer is required:

@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:12Z"
 language: en
 sensitivity_reason: "Public-source market research on agentic AI valuation multiples; no personal or confidential data."
+related: [vault-maintenance-review]
 ---
-
 # Agentic AI Valuation Multiples Research
 
 _Extracted from `Downloads/Agentic AI Valuation Multiples Research.pdf` on 2026-06-04._
@@ -394,5 +394,8 @@ arr-can-be-worth-2b-and-then-disappear/ 66.State of Software 2025: Rethinking th
 
 March 25, 2026, https://sparkco.ai/blog/net-revenue-retention-benchmarks-for-b2b-ai-in-2025 68.2025 SaaS Benchmarks Report by High Alpha, accessed March 25, 2026, https://2994607.fs1.hubspotusercontent-na1.net/hubfs/2994607/2025%20SaaS%2 0Benchmarks%20Report.pdf
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-valuation-multiples-research.md`
 
-
+Answer is required:

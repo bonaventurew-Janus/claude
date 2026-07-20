@@ -18,8 +18,8 @@ media_count: 19
 media_dir: 'people\bonaventure-wong\.incoming\sources\laptop\slides\_media\startup-monthly-reporting-pack-prerevenue-early-growth'
 language: en
 sensitivity_reason: "PPTX slide deck version of the Janus Digital startup reporting pack guide; generic educational content with no actual financial figures or client data."
+related: [vault-maintenance-review]
 ---
-
 # Startup-Monthly-Reporting-Pack-PreRevenue-Early-Growth
 
 _Extracted from `Downloads/Startup-Monthly-Reporting-Pack-PreRevenue-Early-Growth.pptx` on 2026-07-03._
@@ -594,3 +594,8 @@ Five rules for the early-stage pack
 
 A pack that tells the founder exactly how long they have — and what to do about it.
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
+
+Answer is required:

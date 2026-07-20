@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: '2026-07-13T13:05:49Z'
 language: en
 sensitivity_reason: "Public UAE Federal Tax Authority educational bulletin — no entity-specific or PII content."
+related: [vault-maintenance-review]
 ---
-
 # Basic Tax Information bulletin- Free Zone Person-English
 
 _Extracted from `Downloads/Basic Tax Information bulletin- Free Zone Person-English.pdf` on 2026-07-13._
@@ -213,3 +213,9 @@ The compliance requirements for Corporate Tax purposes applicable to a Free Zone
 - Tax Return and Corporate Tax payment: A Free Zone Person, including a Qualifying Free Zone Person, is required to pay Corporate Tax (if any) and file their Tax Return to the FTA in the form and manner prescribed by the FTA within 9 months from the end of the relevant Tax Period.
 
 - Maintaining records and documents: A Free Zone Person shall maintain all records and documents for a period of 7 years following the end of the Tax Period to which they relate.
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-basic-tax-information-bulletin-free-zone-person-english.md`
+
+Answer is required:

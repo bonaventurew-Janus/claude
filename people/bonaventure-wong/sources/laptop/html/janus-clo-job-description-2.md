@@ -18,8 +18,8 @@ media_count: 3
 media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\janus-clo-job-description'
 language: en
 sensitivity_reason: "Public-facing CLO job description (HTML version from Downloads) with careers@ contact; no internal compensation, candidate scoring, or hiring-process notes."
+related: [vault-maintenance-review]
 ---
-
 # Downloads — janus-clo-job-description
 
 _Extracted from `Downloads/janus-clo-job-description.html` on 2026-06-18._
@@ -569,3 +569,9 @@ Contact: <careers@janusd.com>
 
 
 </div>
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-html-janus-clo-job-description-2.md`
+
+Answer is required:

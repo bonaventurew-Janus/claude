@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:21Z"
 language: en
 sensitivity_reason: "CTO job description for Janus Digital (final/detailed version, marked CONFIDENTIAL but for internal/recruiting use) — dept-level hiring document with company positioning, tech stack requirements, and compensation philosophy; no individual p"
+related: [vault-maintenance-review]
 ---
-
 # CTO_JD_Janus_Digital.docx
 
 _Extracted from `Downloads/CTO_JD_Janus_Digital.docx.pdf` on 2026-06-04._
@@ -338,5 +338,8 @@ Janus Digital is committed to building a diverse, inclusive team. We encourage a
 
 Janus Digital | Chief Technology Officer | Page 10
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-cto-jd-janus-digital-docx.md`
 
-
+Answer is required:

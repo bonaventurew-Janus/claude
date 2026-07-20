@@ -16,8 +16,8 @@ extracted_with: pdftotext
 extracted_at: "2026-06-04T12:52:17Z"
 language: en
 sensitivity_reason: "Job description for BIM Modeler / Digital Twin Specialist — public-facing hiring document with no personal data."
+related: [vault-maintenance-review]
 ---
-
 # BIM_Modeler_JD.docx
 
 _Extracted from `Downloads/BIM_Modeler_JD.docx.pdf` on 2026-06-04._
@@ -80,5 +80,8 @@ Why This Role?
 
 This is not a drafting job; it is a systems engineering role within a BIM environment. You will be defining the standards for the next generation of autonomous buildings in one of the world's most forward-thinking smart cities. If you are ready to stop drawing lines and start building intelligence, apply now.
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-bim-modeler-jd-docx.md`
 
-
+Answer is required:

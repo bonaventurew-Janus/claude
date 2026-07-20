@@ -18,8 +18,8 @@ media_count: 18
 media_dir: people\bonaventure-wong\sources\laptop\slides\_media\autonomous-intelligence-for-real-assets
 language: en
 sensitivity_reason: "Janus Digital product/company deck (Autonomous Intelligence for Real Assets) — image-only slides with no extractable text; standard company marketing/pitch deck, dept content."
+related: [vault-maintenance-review]
 ---
-
 # Autonomous_Intelligence_for_Real_Assets
 
 _Extracted from `Downloads/Autonomous_Intelligence_for_Real_Assets.pptx` on 2026-06-04._
@@ -166,3 +166,8 @@ _Extracted from `Downloads/Autonomous_Intelligence_for_Real_Assets.pptx` on 2026
 
 ![](C:\Users\bonav\janus\prime-radiant\people\bonaventure-wong\sources\laptop\slides\_media\autonomous-intelligence-for-real-assets/ppt/media/image18.png "Picture 2")
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-slides-autonomous-intelligence-for-real-assets.md`
+
+Answer is required:

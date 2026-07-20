@@ -16,9 +16,14 @@ extracted_with: pdftotext
 extracted_at: '2026-06-08T20:49:18Z'
 language: unknown
 needs_translation: true
+related: [vault-maintenance-review]
 ---
-
 # JD Global Digitalization Delivery Engineer (1)
 
 _Extracted from `Downloads/Janus Slack Download/JD Global Digitalization Delivery Engineer (1).pdf` on 2026-06-08._
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-global-digitalization-delivery-engineer-1.md`
+
+Answer is required:

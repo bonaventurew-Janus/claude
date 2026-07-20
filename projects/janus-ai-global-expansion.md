@@ -38,5 +38,7 @@ Project stub. Replace this notice with real content as the project develops.
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
 
 ## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/projects-janus-ai-global-expansion.md`
 
-This page is connected to [[vault-maintenance-review]] because it has no confirmed source or business graph relationship yet. The detailed review ticket is `review/orphans/projects-janus-ai-global-expansion.md`. Keep this page in review until a meeting, source, or human answer provides evidence for the right relationship.
+Answer is required:

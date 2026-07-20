@@ -18,8 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-human-resource-manager-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Human Resource Manager role; intended for external recruitment with no personal compensation or identity data."
+related: [vault-maintenance-review]
 ---
-
 # Janus_Digital_Human_Resource_Manager_JD
 
 _Extracted from `Downloads/Janus JD/JD FEB26/Janus_Digital_Human_Resource_Manager_JD.docx` on 2026-06-08._
@@ -1049,3 +1049,9 @@ applications from candidates of all backgrounds who share our passion
 for transforming the built environment through aligned-incentive AI
 
 partnerships.*
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-human-resource-manager-jd.md`
+
+Answer is required:

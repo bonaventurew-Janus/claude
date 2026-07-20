@@ -18,8 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\.incoming\sources\laptop\html\_media\janus-digital-solution-offline'
 language: en
 sensitivity_reason: "Bundled self-contained offline demo HTML file (Janus Digital product demo); contains no client financial data — only a loading stub referencing a packaged SVG thumbnail."
+related: [vault-maintenance-review]
 ---
-
 # Janus Digital Solution (offline)
 
 _Extracted from `Downloads/Janus Digital Solution (offline).html` on 2026-07-03._
@@ -45,3 +45,9 @@ Unpacking...
 
 
 </div>
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-html-janus-digital-solution-offline.md`
+
+Answer is required:

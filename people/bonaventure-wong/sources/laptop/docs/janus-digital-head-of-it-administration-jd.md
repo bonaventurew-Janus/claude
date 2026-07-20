@@ -18,8 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-head-of-it-administration-jd'
 language: en
 sensitivity_reason: "Head of IT Administration job description — internal hiring document, shareable with department."
+related: [vault-maintenance-review]
 ---
-
 # Janus_Digital_Head_of_IT_Administration_JD
 
 _Extracted from `Downloads/Janus Download/Janus_Digital_Head_of_IT_Administration_JD.docx` on 2026-06-08._
@@ -1025,3 +1025,9 @@ for operational excellence and enabling global teams through technology.
 
 
 —
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-it-administration-jd.md`
+
+Answer is required:

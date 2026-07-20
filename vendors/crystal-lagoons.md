@@ -29,5 +29,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 
 ## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/vendors-crystal-lagoons.md`
 
-This page is connected to [[vault-maintenance-review]] because it has no confirmed source or business graph relationship yet. The detailed review ticket is `review/orphans/vendors-crystal-lagoons.md`. Keep this page in review until a meeting, source, or human answer provides evidence for the right relationship.
+Answer is required:
