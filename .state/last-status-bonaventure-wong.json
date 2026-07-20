@@ -8,7 +8,7 @@
       "orchestrator": 146,
       "remediation": 4,
       "sensitivity-classifier": 25,
-      "source-discovery": 175
+      "source-discovery": 176
     },
     "by_scope": {
       "classification": 25,
@@ -19,9 +19,9 @@
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 248
+      "queue": 249
     },
-    "generated_at": "2026-07-20T13:27:26Z",
+    "generated_at": "2026-07-20T13:37:32Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -88,41 +88,15 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "remediation",
-        "processed": 0,
-        "reason": "deterministic lint remediation",
-        "remaining": 0,
-        "status": "ok",
-        "ts": "2026-07-20T13:20:48Z"
-      }
-    },
-    "recent_failures": [
-      {
         "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
         "processed": 0,
         "reason": "incremental queue build",
         "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
         "status": "warn",
-        "ts": "2026-07-17T08:00:24Z"
-      },
+        "ts": "2026-07-20T13:37:32Z"
+      }
+    },
+    "recent_failures": [
       {
         "agent": "source-discovery",
         "details": {
@@ -350,9 +324,35 @@
         "skipped": 0,
         "status": "fail",
         "ts": "2026-07-20T13:20:56Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-07-20T13:37:32Z"
       }
     ],
-    "records_considered": 667,
+    "records_considered": 668,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -373,7 +373,7 @@
   },
   "forensic_summary": {
     "issues_by_category_24h": {
-      "classification": 1,
+      "classification": 2,
       "config": 0,
       "extraction": 16,
       "git": 0,
@@ -385,8 +385,8 @@
       "security": 3,
       "subagent": 0
     },
-    "last_run_duration_seconds": 17996,
-    "last_run_finished_at": "2026-07-20T13:00:33Z",
+    "last_run_duration_seconds": 20215,
+    "last_run_finished_at": "2026-07-20T13:37:32Z",
     "last_run_started_at": "2026-07-20T08:00:37Z",
     "phases_completed": [
       "2.5"
@@ -455,6 +455,12 @@
         "severity": "error"
       },
       {
+        "category": "classification",
+        "count": 1,
+        "redacted_summary": "automated maintenance leaked confidential deal content to dept HEAD (pushed)",
+        "severity": "error"
+      },
+      {
         "category": "git",
         "count": 1,
         "redacted_summary": "gh repo create failed for Janus-com/<person:1>",
@@ -507,12 +513,6 @@
         "count": 4,
         "redacted_summary": "meeting skipped: 2026-06-03-<person:52>",
         "severity": "warn"
-      },
-      {
-        "category": "extraction",
-        "count": 4,
-        "redacted_summary": "meeting skipped: 2026-06-03-re-1533475-h-b-<person:53>",
-        "severity": "warn"
       }
     ],
     "totals": {
@@ -530,7 +530,7 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 15,
+    "error": 16,
     "info": 43,
     "warn": 5
   },
@@ -662,6 +662,11 @@
   },
   "recent_issues": [
     {
+      "category": "classification",
+      "severity": "error",
+      "summary": "automated maintenance leaked confidential deal content to dept HEAD (pushed)"
+    },
+    {
       "category": "extraction",
       "severity": "info",
       "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
@@ -680,11 +685,6 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> QA pass complete"
-    },
-    {
-      "category": "extraction",
-      "severity": "error",
-      "summary": "QA manifest_meeting_file_exists: Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists."
     }
   ],
   "rescan": {
@@ -716,7 +716,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.14",
-  "snapshot_at": "2026-07-20T13:37:32Z",
+  "snapshot_at": "2026-07-20T14:00:09Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
