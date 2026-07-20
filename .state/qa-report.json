@@ -2,7 +2,7 @@
   "auto_fixable": 65,
   "counts": {
     "blocker": 0,
-    "error": 20,
+    "error": 0,
     "info": 65,
     "warn": 0
   },
@@ -112,18 +112,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md"
-      },
-      "file": ".state/meeting-digest/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -148,18 +136,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.md"
-      },
-      "file": ".state/meeting-digest/2026-03-12-andrew-x-bonaventure---cmo-presentation---google-meet.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -201,18 +177,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-03-27-meeting-to-discuss-assessment-report---simon.md"
-      },
-      "file": ".state/meeting-digest/2026-03-27-meeting-to-discuss-assessment-report---simon.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -224,18 +188,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-01-uk-market.md"
-      },
-      "file": ".state/meeting-digest/2026-04-01-uk-market.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -316,18 +268,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.md"
-      },
-      "file": ".state/meeting-digest/2026-04-08-interview---for-the-role-of-cco---brian-mort-online.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -352,18 +292,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.md"
-      },
-      "file": ".state/meeting-digest/2026-04-09-interview---for-the-role-of-slack-community-manager---mohamm.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -418,18 +346,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-16-christos---janus.md"
-      },
-      "file": ".state/meeting-digest/2026-04-16-christos---janus.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -441,18 +357,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-21-interview---for-the-role-of-associate-investment-banker---wa.md"
-      },
-      "file": ".state/meeting-digest/2026-04-21-interview---for-the-role-of-associate-investment-banker---wa.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -507,18 +411,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md"
-      },
-      "file": ".state/meeting-digest/2026-04-27-p-to-j-transition-ceo-weekly-meeting.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -530,30 +422,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-04-30-interview---for-the-role-of-cco---alastair.md"
-      },
-      "file": ".state/meeting-digest/2026-04-30-interview---for-the-role-of-cco---alastair.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-05-01-interview---for-the-role-of-associate-investment-manager---a.md"
-      },
-      "file": ".state/meeting-digest/2026-05-01-interview---for-the-role-of-associate-investment-manager---a.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -673,18 +541,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-05-12-finance.md"
-      },
-      "file": ".state/meeting-digest/2026-05-12-finance.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -763,18 +619,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:/Users/bonav/janus/prime-radiant/people/bonaventure-wong/meetings/2026-05-18-townhall.md"
-      },
-      "file": ".state/meeting-digest/2026-05-18-townhall.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -786,18 +630,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-05-19-hr-weekly.md"
-      },
-      "file": ".state/meeting-digest/2026-05-19-hr-weekly.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -837,18 +669,6 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-05-20-adia---wanda.md"
-      },
-      "file": ".state/meeting-digest/2026-05-20-adia---wanda.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     },
     {
       "auto_fixable": true,
@@ -968,42 +788,6 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     },
     {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md"
-      },
-      "file": ".state/meeting-digest/2026-06-09-call-with-christophe-wai-bonaventure-wong.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-06-09-finance.md"
-      },
-      "file": ".state/meeting-digest/2026-06-09-finance.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-06-09-it-meeting.md"
-      },
-      "file": ".state/meeting-digest/2026-06-09-it-meeting.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
       "auto_fixable": true,
       "category": "extraction",
       "check": "manifest_meeting_file_renamed",
@@ -1067,38 +851,14 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.md"
-      },
-      "file": ".state/meeting-digest/2026-06-16-p-to-j-transition-ceo-weekly-meeting-2.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
-    },
-    {
-      "auto_fixable": false,
-      "category": "extraction",
-      "check": "manifest_meeting_file_exists",
-      "evidence": {
-        "meeting_file": "C:\\Users\\bonav\\janus\\prime-radiant\\people\\bonaventure-wong\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md"
-      },
-      "file": ".state/meeting-digest/2026-06-16-p-to-j-transition-ceo-weekly-meeting.json",
-      "problem": "Manifest points at a missing/invalid meeting_file and no canonical meeting with the same fireflies_id exists.",
-      "severity": "error",
-      "suggested_fix": "Recreate the meeting scaffold from Fireflies metadata, then rerun apply-meeting-digests.py."
     }
   ],
-  "person": "bonaventure-wong",
-  "ran_at": "2026-07-20T13:20:55Z",
-  "status": "fail",
+  "person": "",
+  "ran_at": "2026-07-20T13:26:42Z",
+  "status": "pass",
   "summary": {
     "meeting_files": 92,
-    "meeting_manifests": 96,
+    "meeting_manifests": 69,
     "parsed_meetings": 89,
     "source_refs_checked": 205,
     "source_refs_unresolved": 0
