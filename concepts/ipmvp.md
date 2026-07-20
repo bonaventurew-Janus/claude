@@ -14,7 +14,7 @@ updated: 2026-06-14
 # Ipmvp
 
 
-CMO candidate [[andrew-soane-cmo]] recommended building an independently verifiable outcomes dashboard certified to IPMVP standards to "bulletproof" the savings proposition and underpin Janus's outcome-sharing commercial model ([[delta-profit-model]]) — the promise that Janus only gets paid when it delivers verified energy savings. He positioned this as a key competitive differentiator, noting that closest competitors such as [[passive-logic]], [[demandlogic]], and [[75f]] do not offer independently verified dashboards relevant to the Singapore/UK/UAE markets (75F relies on US-only NREL/GTI standards).
+CMO candidate [[andrew-soane]] recommended building an independently verifiable outcomes dashboard certified to IPMVP standards to "bulletproof" the savings proposition and underpin Janus's outcome-sharing commercial model ([[delta-profit-model]]) — the promise that Janus only gets paid when it delivers verified energy savings. He positioned this as a key competitive differentiator, noting that closest competitors such as [[passive-logic]], [[demandlogic]], and [[75f]] do not offer independently verified dashboards relevant to the Singapore/UK/UAE markets (75F relies on US-only NREL/GTI standards).
 
 ## Sources
 

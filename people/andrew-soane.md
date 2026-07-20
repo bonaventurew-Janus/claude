@@ -3,7 +3,7 @@ type: person
 title: andrews@janusd.com
 slug: andrew-soane
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
@@ -12,6 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo]
 ---
 # andrews@janusd.com
 

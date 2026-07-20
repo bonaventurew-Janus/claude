@@ -17,7 +17,7 @@ extracted_at: '2026-06-19T13:01:59Z'
 language: en
 sensitivity_reason: "CEO-to-CMO feedback memo on Druul creative concepts; business branding direction, no credentials, salary, or personal PII."
 ---
-> **Related:** [[druul-creative]], [[druul-rebranding]], [[andrew-soane-cmo]], [[druul-creative-brand-project]]
+> **Related:** [[druul-creative]], [[druul-rebranding]], [[andrew-soane]], [[druul-creative-brand-project]]
 
 # DRUUL_~2
 

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Public-facing job description for CMO role; intended for external distribution and hiring pipeline."
 ---
-> **Related:** [[andrew-soane-cmo]], [[b2b2b]], [[outcome-based-revenue-model]], [[hgtft]]
+> **Related:** [[andrew-soane]], [[b2b2b]], [[outcome-based-revenue-model]], [[hgtft]]
 
 # Janus_Digital_Chief_Marketing_Officer_JD
 

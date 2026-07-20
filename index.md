@@ -365,7 +365,7 @@ _Updated: 2026-07-16_
 - [ideal-customer-profile](concepts/ideal-customer-profile.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [intra-group-data-transfer-agreement](concepts/intra-group-data-transfer-agreement.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [ip-licensing-structure](concepts/ip-licensing-structure.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
-- [ipmvp](concepts/ipmvp.md) — CMO candidate [[andrew-soane-cmo]] recommended building an independently verifiable outcomes dashboard certified to IPMVP standards to "bulletproof" the savings…
+- [ipmvp](concepts/ipmvp.md) — CMO candidate [[andrew-soane]] recommended building an independently verifiable outcomes dashboard certified to IPMVP standards to "bulletproof" the savings…
 - [ipo-positioning](concepts/ipo-positioning.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso](concepts/iso.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [iso-9001](concepts/iso-9001.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
