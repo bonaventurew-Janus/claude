@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [iso-implementation]
+sources: [2026-05-08-iso-implentation]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ It is the easiest, simplest, and fastest way to test ideas at the department/cit
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

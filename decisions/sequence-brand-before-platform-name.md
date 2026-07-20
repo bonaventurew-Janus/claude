@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
+sources: [2026-05-22-bonaventure-andrew]
 related: [brand-before-platform-rename, brand-pillars-message-house]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ The platform name should emerge from the overarching brand strategy. Bonaventure
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

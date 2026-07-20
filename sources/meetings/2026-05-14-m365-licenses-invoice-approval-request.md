@@ -105,7 +105,6 @@ IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup
 - Vendor: [[fireflies]] — flagged for unexplained recurring charges to investigate
 - Person: [[ann-greed]] — finance lead to provide budget template and process the approval
 - Person: [[bonaventure-wong]] — acting CFO; approver for the licence request
-- Concept: [[entity-cost-allocation]] — licence costs to be split across Singapore/UK/global for tax reasons
 
 ---
 

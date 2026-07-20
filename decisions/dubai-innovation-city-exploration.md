@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-strategic-planning-marketing-recruitment]
 related: [lead-with-financial-data-layer, introduce-malaysia-team-member]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Research and explore IC 2.0 partnership positioning as core innovation partner; 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -54,4 +54,4 @@ Operational IT sync covering SaaS cost control, network stability, hardware proc
 SaaS budget / cost control · Monday.com Pro · Wi-Fi network isolation · hardware procurement · Logitech licensing · Zendesk API onboarding · Claude seat administration · Prime Radiant / Obsidian integration
 
 ## Related
-[[monday-com]] · [[zendesk]] · [[logitech]] · [[obsidian]] · [[claude-api]] · [[slack]] · [[aws]]
+[[monday-com]] · [[zendesk]] · [[logitech]] · [[obsidian]] · claude-api · [[slack]] · [[aws]]

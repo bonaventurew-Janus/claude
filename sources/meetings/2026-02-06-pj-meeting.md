@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # PJ Meeting
 
 **Date:** 2026-02-06
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[stanley-wang]], [[rosa-w]], [[jdg-cr01]], [[jdg-cr02]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[stanley-wang]], [[rosa-wu]], [[jdg-cr01]], [[jdg-cr02]]
 **Duration:** 44 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65)
 
@@ -121,9 +121,6 @@ Janus (Dubai side, led by the speaker Stanley addresses as 'Michael') and Persig
 - Person: [[ahmed]] — to be transitioned in ~6 months; Lee Dung to help him understand the work
 - Person: [[jamie-rubin]] — UK meeting booked for 8 March (Reuben Brothers)
 - Person: [[nigam]] — technical audience the AI-generated explanation is aimed at
-- Concept: [[htft-paper]] — source material synthesized into the technical explanation
-- Concept: [[x-platform]] — core technology described in the explainer
-- Concept: [[ipo-positioning]] — Wanda IPO drives the NOI/valuation positioning strategy
 
 ---
 

@@ -99,9 +99,6 @@ Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono A
 - Vendor: [[shangri-la]] — wants the platform rolled out globally, not just Singapore
 - Vendor: [[mas]] — regulator that informally endorsed Janus and is top of the regional tree
 - Vendor: [[adia]] — Abu Dhabi investor wanting all properties surfaced across every market
-- Concept: [[federation-of-models]] — core AI architecture of specialized models with a supervisor
-- Concept: [[role-based-access-control]] — proposed model for scoping data access across the platform
-- Concept: [[data-sovereignty]] — key cross-border constraint for multi-market deployments
 
 ---
 

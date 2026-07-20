@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\.incoming\sources\laptop\html\_media\noi-tra
 language: en
 sensitivity_reason: "Bundled standalone HTML NOI Transparency Dashboard demo (Janus Digital product); loading-stub only, no client-specific financial data visible in extracted text."
 ---
-> **Related:** [[real-time-noi-reporting]]
+> **Related:** real-time-noi-reporting
 
 # NOI Transparency Dashboard (standalone)
 

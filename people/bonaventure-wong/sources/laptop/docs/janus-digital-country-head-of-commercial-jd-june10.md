@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-cou
 language: en
 sensitivity_reason: "Generic public-facing recruiting job description for the Country Head of Commercial role at Janus Digital; no salary figures, named candidates, or PII, intended for external publication."
 ---
-> **Related:** [[janus]], [[hgtft]], [[delta-profit-model]], [[b2b2b]], [[proptech]], [[digital-twin]], [[physics-based-ai]], [[ipmvp]]
+> **Related:** [[janus]], hgtft, delta-profit-model, b2b2b, proptech, digital-twin, physics-based-ai, [[ipmvp]]
 
 # Janus_Digital_Country_Head_of_Commercial_JD_June10
 

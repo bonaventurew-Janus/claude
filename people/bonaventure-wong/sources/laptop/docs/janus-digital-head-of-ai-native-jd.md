@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-hea
 language: en
 sensitivity_reason: "Public-facing job description for Head of AI Native role; intended for external distribution."
 ---
-> **Related:** [[ai-native-office]], [[ai-native-operations]], [[michael-bruck]]
+> **Related:** ai-native-office, ai-native-operations, [[michael-bruck]]
 
 # Janus_Digital_Head_of_AI_Native_JD
 

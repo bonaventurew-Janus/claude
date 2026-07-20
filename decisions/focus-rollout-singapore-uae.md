@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-14-m365-licenses-invoice-approval-request]
 related: [euclid-wong, 2026-05-14-m365-licenses-invoice-approval-request, m365-monthly-trial-then-annual]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Global control over laptops is 'nice to have, not a must have' given the frictio
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

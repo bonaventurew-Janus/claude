@@ -7,7 +7,7 @@ updated: 2026-01-30
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, janus-digital-uae-country-ceo-job-description]
+sources: [2026-01-30-janus-digital-singapore-cdd, jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, janus-digital-uae-country-ceo-job-description]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`

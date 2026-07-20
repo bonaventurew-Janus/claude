@@ -104,8 +104,6 @@ Bonaventure Wong and Andrew Soane (about a week into the marketing role) worked 
 - Vendor: [[keppel]] — operator/partner discussed as B2B2B key account
 - Vendor: [[accor]] — operator cited as portfolio-scale case study example
 - Vendor: [[excelion-capital]] — secondary source verifying the Manchester BTR cap rate
-- Concept: [[ai-native]] — core positioning for Janus brand and product
-- Concept: [[b2b2b]] — go-to-market model selling through operators not building-by-building
 - Project: [[janus-website]] — named as the current primary channel for communicating the brand
 
 ---

@@ -7,7 +7,7 @@ updated: 2026-06-17
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [template-2, template, skill-2, skill-3, janus-digital-internal-messaging-guide-v1-0-19-6-26]
+sources: [2026-06-17-druul-creative-work, template-2, template, skill-2, skill-3, janus-digital-internal-messaging-guide-v1-0-19-6-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[template-2]] — `people/bonaventure-wong/sources/laptop/html/template-2.md`
 - [[template]] — `people/bonaventure-wong/sources/laptop/html/template.md`
 - [[skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`

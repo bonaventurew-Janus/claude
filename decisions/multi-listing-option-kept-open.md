@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-first-strategy, per-market-franchise-equity]
+sources: [2026-06-10-two-pillar-organisational-strategy]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Some markets (Singapore, Greece) may want or require their own listing; refusing
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

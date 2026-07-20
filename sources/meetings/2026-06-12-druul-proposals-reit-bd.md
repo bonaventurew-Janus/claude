@@ -95,14 +95,12 @@ Bonaventure discussed a productive week of REIT business development in Singapor
 
 ## Related
 
-- Vendor: [[star-hill-global]] — REIT prospect for building optimization partnership; primary subject of business development discussion
 - Vendor: [[ytl-corporation]] — Malaysian family business backing Star Hill Global REIT; owner of Singapore REIT operations
 - Vendor: [[keppel-reit]] — Mentioned as related REIT partner opportunity in Singapore
 - Vendor: [[shangri-la]] — Hospitality/real estate partner under discussion; awaiting feedback for official meeting
 - Vendor: [[palantir]] — Competitive positioning benchmark for Janus Digital's real asset intelligence platform
 - Project: [[druul-rebranding]] — Design and branding proposal under review; logo, design system, and positioning
 - Person: [[joyce]] — Team member being onboarded to LinkedIn profile this week
-- Concept: [[chiller-optimization-benchmark]] — Key value proposition for REIT partnerships; benchmarking service to improve margin without capex
 
 ---
 

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-19-finance]
 related: [2026-05-19-finance]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ The feature was auto-pulling unpaid Xero bills into Airwallex across the 71 Capi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Publicly-distributable job description for Chief Sales Officer; contains company overview and hiring criteria but no salary or private data."
 ---
-> **Related:** [[janus]], [[b2b2b]], [[outcome-based-model]], [[keppel]], [[singapore-market-entry]]
+> **Related:** [[janus]], b2b2b, outcome-based-model, [[keppel]], [[singapore-market-entry]]
 
 # Janus_Digital_Chief_Sales_Officer_JD
 

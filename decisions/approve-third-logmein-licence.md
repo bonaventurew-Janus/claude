@@ -8,8 +8,8 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: []
-related: [logmein-resolve, role-based-access-control]
+sources: [2026-06-17-it-meeting]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Two existing licences are used by IT and by Lysander's team; the third covers th
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

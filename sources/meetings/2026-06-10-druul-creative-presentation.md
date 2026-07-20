@@ -83,8 +83,6 @@ Druul Creative (Stuart Anthony and Simon Phillips) presented two creative brand 
 
 ## Tool mentions
 
-- [[brand-gap]] — Druul's proprietary AI competitive analysis platform; used to benchmark Janus against direct competitors and Bloomberg; presented during meeting
-- [[miro]] — Used by Druul to present creative concepts; link to be shared with Bonaventure and Andrew for async review and optional team voting
 
 ## Topics
 
@@ -107,8 +105,6 @@ Druul Creative (Stuart Anthony and Simon Phillips) presented two creative brand 
 - Vendor: [[honeywell]] — incumbent; considered ecosystem partner not direct competitor; excluded from Brand Gap set
 - Vendor: [[johnson-controls]] — incumbent; considered ecosystem partner not direct competitor; excluded from Brand Gap set
 - Person: [[theresa-wong]] — mentioned by Andrew as the person to loop in for translating brand personality into culture and HR frameworks
-- Concept: [[real-asset-intelligence]] — recommended tagline for Janus Digital brand — primary output of this meeting
-- Concept: [[outcome-based-model]] — Janus commercial model discussed as differentiator: clients pay 30% of savings only when savings are delivered
 
 ---
 

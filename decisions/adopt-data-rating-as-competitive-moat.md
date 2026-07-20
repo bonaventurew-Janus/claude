@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
-sources: []
-related: [data-rating-system, data-value-chain]
+sources: [2026-06-05-stanley]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Data quality directly impacts model output ('junk in, junk out'). By owning both
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

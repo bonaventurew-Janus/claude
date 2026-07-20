@@ -77,7 +77,7 @@ Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer
 
 ## Blockers
 
-- The Bitdeer commercial rep is not the right decision-maker for technical and operational platform evaluation; progress is blocked until the EVP of Engineering is introduced and engaged. (blocks: [[bitdeer-ai-data-centre-conversion]]; owner: @bitdeer-rep)
+- The Bitdeer commercial rep is not the right decision-maker for technical and operational platform evaluation; progress is blocked until the EVP of Engineering is introduced and engaged. (blocks: bitdeer-ai-data-centre-conversion; owner: @bitdeer-rep)
 
 ## Topics
 
@@ -95,9 +95,6 @@ Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer
 - Vendor: [[nvidia]] — Bitdeer is an Nvidia cloud partner and purchases GPUs directly
 - Vendor: [[kepler]] — mentioned as Temasek-affiliated entity; ABIA client of the platform partner
 - Vendor: [[temasek]] — mentioned as parent of Kepler, institutional client reference
-- Concept: [[digital-twin]] — core technology of the platform partner's offering — buildings modelled wire-by-wire
-- Concept: [[esg-sustainability-reporting]] — key use-case pitched to Bitdeer for AI data-centre sites
-- Concept: [[predictive-maintenance]] — platform partner's IoT platform capability pitched for data-centre ops
 - Person: [[sharish]] — mentioned by Speaker 3 as a contact they were talking to about Bitdeer collaboration; not present
 
 ---

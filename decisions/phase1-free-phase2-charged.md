@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: andrew-soane
-sources: []
-related: [poc-sequencing]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Providing the layer free in Phase 1 lets Janus learn how clients actually use an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

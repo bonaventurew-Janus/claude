@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 confidence: low
-sources: [passivelogic-technology-applications-and-market]
+sources: [2026-05-11-simar-bonaventure, passivelogic-technology-applications-and-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`

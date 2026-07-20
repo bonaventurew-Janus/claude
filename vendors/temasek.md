@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: []
+sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-05-22-stanley, 2026-05-12-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,10 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
+
+## Sources
+
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

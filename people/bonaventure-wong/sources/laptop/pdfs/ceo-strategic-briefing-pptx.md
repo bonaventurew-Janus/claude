@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\ceo-strategic-bri
 language: en
 sensitivity_reason: "Internal CEO strategic briefing deck on hiring, scaling, and AI-native operations; internal department-visible strategy content."
 ---
-> **Related:** [[ai-native-operations]], [[persegy]], [[global-entity-expansion]], [[train-the-trainer]]
+> **Related:** ai-native-operations, [[persegy]], global-entity-expansion, train-the-trainer
 
 # CEO_Strategic_Briefing.pptx
 

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-ai-
 language: en
 sensitivity_reason: "Generic AI Software Engineer job description; public-facing recruitment content with no salary figures, candidate assessments, or credentials."
 ---
-> **Related:** [[outcome-based-revenue-model]], [[physics-based-ai-model]]
+> **Related:** outcome-based-revenue-model, physics-based-ai-model
 
 # Janus_Digital_AI Software Engineer
 

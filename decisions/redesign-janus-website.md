@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: []
+sources: [2026-05-18-ai-native-ceo]
 related: [2026-05-18-ai-native-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ While building the Singapore landing page in Claude Code, they discovered it cou
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

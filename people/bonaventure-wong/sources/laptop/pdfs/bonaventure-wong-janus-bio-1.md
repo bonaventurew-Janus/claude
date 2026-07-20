@@ -17,7 +17,7 @@ extracted_at: '2026-06-08T02:05:57Z'
 language: en
 sensitivity_reason: "Official public-facing executive biography for Bonaventure Wong as Co-Founder and Global CEO of Janus Digital; designed for publication."
 ---
-> **Related:** [[janus]], [[b2b2b]], [[physics-based-ai]], [[digital-twin]]
+> **Related:** [[janus]], b2b2b, physics-based-ai, digital-twin
 
 # Bonaventure Wong Janus bio (1)
 
@@ -72,6 +72,3 @@ Bonaventure Wong is Co-Founder and Global CEO of Janus Digital, pioneering auton
 
 
 conventional language-based or number-based AI models, Janus is purpose-built on real-world physical dimensions--light, space, distance, materials, temperature, and flow--delivering true autonomous intelligence explicitly engineered for the built environment. Janus empowers operators across hospitality, commercial real estate, airports, shopping malls, hospitals, and theme parks with AI that enhances their profit margins, drives operational efficiency, and ensures regulatory compliance. Wong is leading Janus's accelerated global expansion into 10 countries in 2026 across the Middle East, Asia, Europe, and Latin America.
-
-
-

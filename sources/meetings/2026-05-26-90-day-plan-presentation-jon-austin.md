@@ -94,12 +94,9 @@ CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-
 
 - Person: [[jono-austin]] — prospective CTO candidate presenting the 90-day plan; primary participant
 - Person: [[michael-bruck]] — Bonaventure cites Michael as running the four-person internal AI-native team
-- Concept: [[data-sovereignty]] — recurring strategic theme; residency by design and higher compliance bar
-- Concept: [[sister-company-decoupling]] — technology and entity separation targeted within 12-18 months
 - Vendor: [[aws]] — Jono's background and Janus's cloud platform
 - Vendor: [[honeywell]] — building-management-system vendor to integrate
 - Vendor: [[siemens]] — building-management-system vendor to integrate
-- Concept: [[mas-pathfin]] — MAS AI-in-finance initiative Janus was invited to join
 - Project: [[singapore-market-launch]] — immediate focus market for delivery
 
 ---

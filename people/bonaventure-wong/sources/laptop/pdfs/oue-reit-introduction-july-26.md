@@ -19,7 +19,7 @@ media_dir: 'people/bonaventure-wong/sources/laptop/pdfs/_media/oue-reit-introduc
 language: en
 sensitivity_reason: "Janus Digital introductory pitch deck for OUE REIT management; contains only publicly known OUE REIT portfolio facts and Janus Digital platform claims — no non-public OUE REIT financials or confidential commercial terms."
 ---
-> **Related:** [[oue]], [[reit-commercialization]], [[reit-financial-intelligence]], [[johnson-controls]], [[brainbox]]
+> **Related:** [[oue]], [[reit-commercialization]], reit-financial-intelligence, [[johnson-controls]], [[brainbox]]
 
 # OUE Reit Introduction July 26
 

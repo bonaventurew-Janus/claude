@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\janus-digital-int
 language: en
 sensitivity_reason: "Internal messaging guide v1.0 for all Janus Digital staff; covers brand name, elevator pitches, talking stats, FAQs, and writing guide — explicitly designed for broad internal circulation; no credentials, compensation, or deal economics."
 ---
-> **Related:** [[message-house]], [[brand-pillars-message-house]], [[human-amplifier]], [[janus-digital-rebrand]], [[outcome-based-revenue-model]]
+> **Related:** message-house, [[brand-pillars-message-house]], human-amplifier, [[janus-digital-rebrand]], outcome-based-revenue-model
 
 # Janus-Digital_Internal-messaging-guide_v1.0_19.6.26
 

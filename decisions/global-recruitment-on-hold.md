@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
-sources: []
+sources: [2026-05-18-marketing-ceo]
 related: [hiring-strategy-per-market, defer-investment-banking-associate]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Joyce stated this in the morning town hall; the new recruiter is still onboardin
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

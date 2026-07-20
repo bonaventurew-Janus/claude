@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-sin
 language: en
 sensitivity_reason: "Publicly-distributable job description for Singapore Country CEO; covers market strategy and requirements, no salary or private data."
 ---
-> **Related:** [[janus]], [[keppel]], [[singapore-market-entry]], [[b2b2b]], [[singapore-expansion]]
+> **Related:** [[janus]], [[keppel]], [[singapore-market-entry]], b2b2b, [[singapore-expansion]]
 
 # Janus_Digital_Singapore_Country_CEO_Job_Description
 

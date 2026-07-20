@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\singapore-energy-
 language: en
 sensitivity_reason: "Public third-party market research on Singapore energy sector consumption, grid infrastructure, and regulatory regime from EMA, BCA, and independent analysts; no confidential Janus content."
 ---
-> **Related:** [[singapore-first-strategy]], [[esg-sustainability-reporting]], [[singapore-reit-expansion]], [[ipmvp]], [[carbon-credit-auditing]], [[predictive-maintenance]], [[digital-twin]]
+> **Related:** singapore-first-strategy, esg-sustainability-reporting, singapore-reit-expansion, [[ipmvp]], carbon-credit-auditing, predictive-maintenance, digital-twin
 
 # Singapore Energy Sector Breakdown
 

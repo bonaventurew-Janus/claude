@@ -7,7 +7,7 @@ updated: 2026-02-19
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Sources
+
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`

@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # P to J Transition CEO weekly meeting
 
 **Date:** 2026-02-17
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[jdg-cr02-dxb-room]], [[dxb-wework-8-cr01-room]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[jdg-cr02]], [[dxb-wework-cr01]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPTK3BR44)
 
@@ -105,8 +105,6 @@ Bonaventure walked Rosa Wu (and Euclid) through how to split the technical-trans
 - Project: [[china-rd-team]] — central topic: outsourced Persegi engineering team and liaison
 - Person: [[michael-bruck]] — AI Office lead; two more people approved to join his office for product evaluation
 - Person: [[euclid-wong]] — to split transition workload with Rosa and own one track
-- Concept: [[ai-native]] — foundational strategy framing the whole transition and hiring approach
-- Concept: [[engineer-gig-economy]] — long-term 'Uber of engineers' / licensed-engineer marketplace vision
 
 ---
 

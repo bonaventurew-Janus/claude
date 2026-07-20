@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\template'
 language: en
 sensitivity_reason: "Hardened v2.1 HTML deck template with placeholder content only; no credentials, PII, or deal economics — dept-visible tooling asset."
 ---
-> **Related:** [[janus-brain]], [[janus-digital-rebrand]]
+> **Related:** janus-brain, [[janus-digital-rebrand]]
 
 # template
 

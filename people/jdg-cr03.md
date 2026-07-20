@@ -3,15 +3,16 @@ type: person
 title: jdg-cr03@janusd.com
 slug: jdg-cr03
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
-sources: []
-related: [jdg-cr02, jdg-cr02-janusd]
+sources: [2026-05-04-townhall]
+related: [jdg-cr02]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+aliases: [jdg-cr03@janusd.com, dxb wework cr03, dxb-wework-cr03]
 ---
 # jdg-cr03@janusd.com
 
@@ -32,4 +33,4 @@ Conference room Fireflies calendar account (jdg-cr03@janusd.com). Companion to t
 ## Related
 
 - Person: [[jdg-cr02]] — companion conference room account
-- Person: [[jdg-cr02-janusd]] — related room account
+- Person: [[jdg-cr02]] — related room account

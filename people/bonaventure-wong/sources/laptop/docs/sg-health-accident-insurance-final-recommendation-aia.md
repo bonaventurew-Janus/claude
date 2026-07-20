@@ -17,7 +17,7 @@ extracted_at: '2026-06-17T09:04:17Z'
 language: en
 sensitivity_reason: "Company-level HR benefits recommendation comparing insurance products for Singapore employees; no individual PII, salaries, or named personal compensation data."
 ---
-> **Related:** [[aia]], [[singapore-hiring]], [[singapore-entity]]
+> **Related:** [[aia]], [[singapore-hiring]], singapore-entity
 
 # SG Health & Accident Insurance_Final_Recommendation_AIA
 
@@ -1186,4 +1186,3 @@ the trade-offs accepted by choosing the AIA stack:
 *Prepared by Janus Digital HR. Refer to AIA policy contracts for full
 
 terms and conditions.*
-

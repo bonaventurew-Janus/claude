@@ -7,7 +7,7 @@ updated: 2026-06-16
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Sources
+
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

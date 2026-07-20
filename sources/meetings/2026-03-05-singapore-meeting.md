@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Singapore meeting
 
 **Date:** 2026-03-05
-**Attendees:** [[bonaventure-wong]], [[j-woo]], [[dxb-wework-8-cr02-room]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]], [[j-woo]], [[dxb-wework-cr02-ideahub]], [[bonaventure-wong]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J)
 
@@ -112,8 +112,6 @@ Bonaventure (in the Dubai office) and J Woo (a Singapore-based contact handling 
 - Person: [[adnan]] — Cary Consulting contact for SG recruitment
 - Person: [[rosa]] — requested SG certificate of incorporation to share with Keppel
 - Person: [[william]] — mentioned in passing re territorial coverage of EE deal
-- Concept: [[vcc-variable-capital-company]] — structure DRFG is setting up in Singapore
-- Concept: [[financial-controller-hire]] — ex-PwC candidate in final assessment
 
 ---
 

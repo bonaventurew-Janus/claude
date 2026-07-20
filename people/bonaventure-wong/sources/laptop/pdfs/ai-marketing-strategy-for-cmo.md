@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\ai-marketing-stra
 language: en
 sensitivity_reason: "AI-generated strategic marketing guide for CMO role; synthesises public research and internal strategy but contains no salary, personal, or financial data."
 ---
-> **Related:** [[janus]], [[b2b2b]], [[outcome-based-model]], [[ai-native-operations]], [[keppel]]
+> **Related:** [[janus]], b2b2b, outcome-based-model, ai-native-operations, [[keppel]]
 
 # AI Marketing Strategy for CMO
 

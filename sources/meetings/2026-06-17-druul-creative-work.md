@@ -87,9 +87,7 @@ Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work fo
 
 - [[claude]] — creating decks/documents and as one proofreading model
 - [[gemini]] — proposed as the alternate model for cross-proofreading
-- [[grammarly]] — cited as a possible markdown-aware grammar proofing agent
 - [[slack]] — suggested as the source for an off-the-shelf leave-request app
-- [[pantone]] — Bonaventure's preferred (now deprecated) colour reference system
 
 ## Topics
 
@@ -112,7 +110,6 @@ Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work fo
 - Person: [[rose]] — Andrew helping Rose with the Keppel deck tomorrow
 - Person: [[guang]] — Bonaventure meeting him in Singapore Friday about other markets
 - Vendor: [[keppel]] — CEO call on the 25th; handover/POC partner
-- Concept: [[ai-proofreading-process]] — second-set-of-eyes content release workflow discussed
 
 ---
 

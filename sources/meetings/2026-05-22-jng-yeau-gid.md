@@ -94,15 +94,9 @@ Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message hou
 
 ## Related
 
-- Concept: [[message-house]] — central brand artifact being revised across V1, V2 and V3
-- Concept: [[ai-for-the-physical-world]] — proposed overarching brand positioning
-- Concept: [[physics-first-model]] — named as the likely messaging pushback point
 - Vendor: [[salesforce]] — cited as the model-house structural example
 - Person: [[joyce]] — owns the market-entry checklist and operating-model setup; non-attendee
 - Person: [[keppel]] — Singapore relationship to leverage for recruitment and market entry
-- Concept: [[mas-uk-programme]] — joint Singapore (MAS) / UK programme Andrew will register for
-- Concept: [[uber-for-engineers]] — campaign idea expected to launch first in Singapore
-- Concept: [[verified-data]] — data-verification/audit positioning to weave into messaging
 
 ---
 

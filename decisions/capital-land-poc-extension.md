@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb-office
 decided_by: bonaventure-wong
-sources: []
-related: [capital-land, poc-sequencing, johnson-controls]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+related: [capital-land, johnson-controls]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,8 +30,12 @@ Need time for new CIO transition to Janus, avoid open-ended POC without visibili
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]] · owned by [[jdg-cr02-dxb-office]]
+2026-06-09 · meeting [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]] · owned by [[jdg-cr02]]
 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

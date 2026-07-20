@@ -115,7 +115,6 @@ IT status review covering the AWS data-retrieval case (running ~7,600 USD this m
 - Person: [[ann-greed]] — Finance lead who will create the per-vendor payment cards
 - Person: [[rosa]] — to be checked re the Persechi POC charges and contract
 - Person: [[jonathan]] — first employee run through the new offboarding process
-- Concept: [[offboarding-process]] — new offboarding workflow first executed for Jonathan
 
 ---
 

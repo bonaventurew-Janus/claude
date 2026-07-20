@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [per-market-franchise-equity, uk-expansion, market-by-market-spv, bonaventure-wong]
+sources: [2026-03-05-uk]
+related: [uk-expansion, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ The structure lets Janus raise capital locally per market and keeps a fixed dilu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

@@ -6,7 +6,7 @@ created: 2026-06-20
 updated: 2026-06-14
 confidence: high
 sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai]
-related: [htft-paper, physics-first-model, ai-for-the-physical-world, multiphysics-time-series-forecasting, predictive-maintenance, esg-sustainability-reporting, ipmvp, singapore-first-strategy]
+related: [multiphysics-time-series-forecasting, ipmvp]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -32,9 +32,6 @@ Analogous to ChatGPT in being a pre-trained large model with multi-task capabili
 
 ## Related concepts
 
-- [[htft-paper]] — the underlying HGTFT model
-- [[physics-first-model]] — broader principle of physics-informed modeling
-- [[ai-for-the-physical-world]] — strategic framing
 - [[multiphysics-time-series-forecasting]] — the forecasting problem class this addresses
 
 ## Sources

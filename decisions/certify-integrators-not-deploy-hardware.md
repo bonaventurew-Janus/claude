@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [certify-train-integrator-engineers, asset-light-operations, ai-certification-program, engineer-gig-economy]
+sources: [2026-04-07-bonaventureahmed]
+related: [certify-train-integrator-engineers]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ The company is AI-native and lean, focused on high-value tasks; integrator/hardw
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

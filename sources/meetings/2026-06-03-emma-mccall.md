@@ -64,7 +64,6 @@ Rosa Wu presents Emma McCall's certification and training strategy to empower fi
 ## Tool mentions
 
 - [[linear]] — mentioned for tracking certification program initiatives
-- [[ai-models-and-tools]] — central to certification curriculum; repository of models for engineers to use and certify with
 
 ## Topics
 
@@ -79,8 +78,6 @@ Rosa Wu presents Emma McCall's certification and training strategy to empower fi
 ## Related
 
 - Person: [[emma-mccall]] — subject of meeting; head of certification/training strategy; not present as speaker
-- Concept: [[ai-certification-program]] — core initiative under discussion; strategy for validating and scaling AI tool adoption
-- Concept: [[vms-engineer-program]] — first target cohort for certification; guinea pig group for iteration
 - Vendor: [[airwallex]] — mentioned in context of domain expertise and on-ground operations
 
 ---

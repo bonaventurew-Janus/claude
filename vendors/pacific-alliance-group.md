@@ -6,7 +6,7 @@ created: 2026-04-29
 updated: 2026-04-29
 status: active
 confidence: low
-sources: []
+sources: [2026-04-29-joyce-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
+
+## Sources
+
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

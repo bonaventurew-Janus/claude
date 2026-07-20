@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: [oue-reit-introduction-july-26]
+sources: [2026-04-08-clo-discussion, oue-reit-introduction-july-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
 - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`

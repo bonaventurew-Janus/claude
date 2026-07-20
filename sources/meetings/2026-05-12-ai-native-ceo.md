@@ -121,8 +121,6 @@ Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 w
 - Person: [[guang]] — cap-table member who opens Singapore doors
 - Vendor: [[factset]] — discussed materially as a data/signal source
 - Vendor: [[bloomberg]] — cost/AI-fit comparison baseline against FactSet
-- Concept: [[ideal-customer-profile]] — marketing ICP/personas to seed the marketing brain
-- Concept: [[html-output-format]] — proposed standard for decks and dashboards over PowerPoint
 
 ---
 

@@ -3,15 +3,16 @@ type: person
 title: jdg-cr02@janusd.com
 slug: jdg-cr02
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
-sources: []
-related: []
+sources: [2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-marketing-ceo, 2026-03-02-admin-support-meeting, 2026-03-25-rhc, 2026-02-06-pj-meeting, 2026-04-08-you-approval-is-required-for-payment, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-you-approval-is-required-for-payment, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-03-janus-intro]
+related: [jdg-cr02, jdg-cr02-dxb-office, jdg-cr02-dxb-room]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+aliases: [jdg-cr02@janusd.com, jdg cr02 dxb office, jdg cr02 dxb, jdg cr02 janusd, m meyer, jdg cr02 dxb room, fireflies notetaker, jdg-cr02-dxb-office, jdg-cr02-dxb, jdg-cr02-janusd, m-meyer, jdg-cr02-dxb-room, fireflies-notetaker]
 ---
 # jdg-cr02@janusd.com
 
@@ -28,3 +29,16 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-04-08-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-08-you-approval-is-required-for-payment.md`

@@ -3,7 +3,7 @@ type: person
 title: rnp@guildhall.agency
 slug: rami-naim
 created: 2026-03-12
-updated: 2026-03-12
+updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
@@ -12,6 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [rnp@guildhall.agency, rnp guildhall, rnp-guildhall]
 ---
 # rnp@guildhall.agency
 

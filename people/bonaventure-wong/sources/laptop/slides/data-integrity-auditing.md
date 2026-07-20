@@ -17,7 +17,7 @@ extracted_at: '2026-06-16T14:54:46Z'
 language: en
 sensitivity_reason: "Investor-facing slide deck addressing data integrity and tamper-resistance; no PII, credentials, or confidential financials."
 ---
-> **Related:** [[real-time-audit]], [[verified-data]]
+> **Related:** real-time-audit, verified-data
 
 # Data_Integrity_Auditing
 
@@ -80,4 +80,3 @@ How do we verify the numbers are real, not tweaked?
 
 
 ▪   Aligned incentives —  outcome-based — both counterparties are paid on output, so each side is motivated to keep data accurate.
-

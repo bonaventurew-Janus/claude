@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: []
-related: [per-market-budgeting, fund-bucketing, treasury-consolidation, budget-review-process, hiring-strategy-per-market, opco-revenue-rolls-up-to-cayman]
+related: [budget-review-process, hiring-strategy-per-market, opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -37,8 +37,5 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 
 ## Related
 
-- Concept: [[per-market-budgeting]] — the concept this decision implements
-- Concept: [[fund-bucketing]] — approach to separating fund allocations per entity
-- Concept: [[treasury-consolidation]] — how entity payments are consolidated centrally
 - Decision: [[budget-review-process]] — enforcement mechanism for these separate budgets
 - Decision: [[opco-revenue-rolls-up-to-cayman]] — structural context: OpCos retained in UAE, revenue rolls to Cayman

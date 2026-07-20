@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # IT  Meeting
 
 **Date:** 2026-05-19
-**Attendees:** [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01-dxb-room]], [[dhyey-m]], [[joyce-w]]
+**Attendees:** [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyey-m]], [[joyce-woo]]
 **Duration:** 32 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KRZR05RBZR615G1HVKG3VCED)
 
@@ -113,14 +113,13 @@ The Dubai IT team walked Bonaventure through their current workstream: M365 lice
 - Person: [[michael-bruck]] — AI Office curator who suggested Cloudflare for hosting
 - Person: [[jehad-altoutou]] — AI/dev team member pulled into the white-paper form meeting
 - Person: [[theresa-wong]] — one of two travelling users whose laptop migration is deferred
-- Person: [[joyce-w]] — Singapore staff relaying the new-hire laptop
+- Person: [[joyce-woo]] — Singapore staff relaying the new-hire laptop
 - Person: [[dhyey-m]] — new IT team member handling laptop replacement
 - Person: [[matthew]] — Singapore new hire needing a laptop and confirmed start date
 - Person: [[rosa]] — carrying the laptop from to Beijing en route to Singapore
 - Vendor: [[microsoft-365]] — licensing discussed at length
 - Vendor: [[zendesk]] — service-desk rollout, primary IT initiative
 - Vendor: [[logitech]] — AV hardware vendor visit planned
-- Concept: [[iso]] — named by CEO as the current priority that should outrank the website work
 - Project: [[singapore-marketing-launch]] — context for the white-paper form request
 
 ---

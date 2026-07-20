@@ -6,8 +6,8 @@ created: 2026-05-12
 updated: 2026-06-05
 status: active
 confidence: medium
-sources: []
-related: [anthropic-api, singapore-first-strategy]
+sources: [2026-05-12-marketing-ceo]
+related: [anthropic-api]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -24,3 +24,7 @@ Per `anthropic-singapore-office`, GIC first invested in Anthropic in September 2
 ## Notes
 
 - As of 2026-06-05, no direct Janus–GIC commercial relationship is recorded; this page tracks GIC as a market/strategic actor.
+
+## Sources
+
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

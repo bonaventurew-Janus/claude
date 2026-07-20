@@ -17,7 +17,7 @@ extracted_at: '2026-06-19T13:01:59Z'
 language: en
 sensitivity_reason: "Consolidated branding-project reference covering brand strategy, creative direction, and internal process notes — work content safe for department visibility; no credentials, compensation, or named-candidate material."
 ---
-> **Related:** [[druul-creative]], [[druul-rebranding]], [[message-house]], [[website-redesign]], [[ideal-customer-profile]]
+> **Related:** [[druul-creative]], [[druul-rebranding]], message-house, [[website-redesign]], ideal-customer-profile
 
 > **Project context:** Part of [[claude|Claude]]
 

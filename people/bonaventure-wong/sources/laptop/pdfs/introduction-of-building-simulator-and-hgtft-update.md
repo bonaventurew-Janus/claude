@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\introduction-of-b
 language: en
 sensitivity_reason: "Technical product deck on Building Generative Operation Simulator and HGTFT; no PII, no compensation, no deal economics."
 ---
-> **Related:** [[htft-paper]], [[ai-for-the-physical-world]], [[physics-first-model]], [[digital-twin-bin-model]]
+> **Related:** htft-paper, ai-for-the-physical-world, physics-first-model, digital-twin-bin-model
 
 # Introduction of Building Simulator and HGTFT update
 

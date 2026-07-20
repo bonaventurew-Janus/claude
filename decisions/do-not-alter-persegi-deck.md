@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-14-adia]
 related: [adia, 2026-05-14-adia, adia-package-janus-summary-layer, summarize-persegi-and-layer-janus]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Persegi is the sister company driving the execution/technical side and that was 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

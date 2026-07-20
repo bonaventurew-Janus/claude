@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-03-02-admin-support-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -16,3 +16,7 @@ confidence: 0.5
 Alibaba is a Chinese e-commerce and wholesale sourcing platform. In the context of Janus, it was raised as one of several Chinese platforms (alongside [[taobao]] and [[temu]]) suggested for cheaper office procurement.
 
 During the [[2026-03-02-admin-support-meeting]], the team found locally-quoted plastic ID card holders expensive (~50 each) and agreed to source cheaper alternatives via these Chinese platforms, with [[euclid-wong]] suggested as a helper for setting them up.
+
+## Sources
+
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

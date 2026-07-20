@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\druul-creative-pr
 language: en
 sensitivity_reason: "Fireflies transcript of the Druul creative presentation meeting; business branding discussion, no credentials, salary, or personal PII beyond participants' names already in vault."
 ---
-> **Related:** [[druul-creative]], [[druul-rebranding]], [[simon-phillips-druul]], [[andrew-soane]], [[message-house]]
+> **Related:** [[druul-creative]], [[druul-rebranding]], [[simon-phillips-druul]], [[andrew-soane]], message-house
 
 # Druul-Creative-presentation-ce8ea09f-9bbf
 

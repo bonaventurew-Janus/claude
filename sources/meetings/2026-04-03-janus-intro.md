@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Janus Intro
 
 **Date:** 2026-04-03
-**Attendees:** [[bonaventure-wong]], [[m-meyer]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]]
 **Duration:** 59 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KN6326Q6Z1KK2BRJCGGV8H06)
 
@@ -41,9 +41,9 @@ Introductory networking call between Bonaventure Wong and M Meyer, an Italian re
 
 ## Action items
 
-- [ ] @m-meyer Send Bonaventure her email address so he can prepare a tailored introduction deck. (raised by @bonaventure-wong)
-- [ ] @bonaventure-wong Prepare a substantive, real-estate-tailored introduction deck for Meyer to use with prospective contacts. (raised by @m-meyer)
-- [ ] @m-meyer Send Bonaventure the list of people she wants to introduce him to for his approval before making any introduction.
+- [ ] @jdg-cr02 Send Bonaventure her email address so he can prepare a tailored introduction deck. (raised by @bonaventure-wong)
+- [ ] @bonaventure-wong Prepare a substantive, real-estate-tailored introduction deck for Meyer to use with prospective contacts. (raised by @jdg-cr02)
+- [ ] @jdg-cr02 Send Bonaventure the list of people she wants to introduce him to for his approval before making any introduction.
 
 ## 🎯 This week
 
@@ -70,7 +70,7 @@ Introductory networking call between Bonaventure Wong and M Meyer, an Italian re
 ## Open questions
 
 - Where and how should Meyer's network and capabilities connect into Janus's strategy? (raised by @bonaventure-wong)
-- Given 58% savings in year one, what incremental savings can Janus sustain in years two, three and four, and how does that affect ongoing fees? (raised by @m-meyer)
+- Given 58% savings in year one, what incremental savings can Janus sustain in years two, three and four, and how does that affect ongoing fees? (raised by @jdg-cr02)
 
 ## Tool mentions
 
@@ -89,9 +89,9 @@ Introductory networking call between Bonaventure Wong and M Meyer, an Italian re
 
 ## Related
 
-- Person: [[m-meyer]] — external guest; offered network introductions for Janus
+- Person: [[jdg-cr02]] — external guest; offered network introductions for Janus
 - Person: [[hamid]] — Bonaventure's co-investor / family-office partner; introduced Meyer via his wife Maha
-- Person: [[joyce-wu]] — Janus Singapore CEO, ex-head of private banking at DBS/OCBC
+- Person: [[joyce-woo]] — Janus Singapore CEO, ex-head of private banking at DBS/OCBC
 - Person: [[simon-tarskih]] — referenced re: encapsulating expert knowledge into AI ('We were talking to Simon')
 - Person: [[richard-bloxham]] — JLL #2 leading technology/ESG investment; Meyer suggested as an introduction
 - Vendor: [[keppel]] — completed POC in Singapore; wants global rollout
@@ -101,9 +101,6 @@ Introductory networking call between Bonaventure Wong and M Meyer, an Italian re
 - Vendor: [[blackstone]] — Meyer's firm 20%-owned by Blackstone, which uses AI for building management
 - Vendor: [[accor]] — Meyer offered intro to Accor head of strategy / Orient Express CEO
 - Vendor: [[maple-tree]] — Meyer's Singapore real-estate client, cited as part of the Keppel/Singapore family
-- Concept: [[digital-twin]] — Janus creates a live digital twin of each building to run and optimize it
-- Concept: [[outcome-based-pricing]] — Janus charges only on realized savings, taking ~30% of the Delta
-- Concept: [[streaming-economy]] — Bonaventure's vision of moving from batch payments to streaming via AI-optimized data
 
 ---
 

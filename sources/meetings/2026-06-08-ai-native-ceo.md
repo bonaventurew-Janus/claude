@@ -86,7 +86,7 @@ Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, 
 
 ## Blockers
 
-- Andre has taken the leave bot down, so nobody can currently apply for leave, pending resolution of the handover misunderstanding between Euclid and Bonaventure. (blocks: [[leave-bot-handover]]; owner: @bonaventure-wong)
+- Andre has taken the leave bot down, so nobody can currently apply for leave, pending resolution of the handover misunderstanding between Euclid and Bonaventure. (blocks: leave-bot-handover; owner: @bonaventure-wong)
 
 ## Tool mentions
 
@@ -95,9 +95,6 @@ Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, 
 - [[obsidian]] — vault editor; mobile sync requires paid subscription and vault key
 - [[claude-cowork]] — sandboxed assistant for working against the vault directory, no mobile support
 - [[claude-code]] — used for the vault enrollment; full computer/terminal access
-- [[google-calendar]] — MCP connector used to reschedule meetings across time zones
-- [[gmail]] — connector that could send the drafted note to Andre directly
-- [[plaud]] — raw transcripts dropped into inbox for vault ingestion
 - [[azbil]] — existing EMS provider whose sensors Keppel connects to Janus
 - [[arm]] — potential partner for secure-enclave sensor provenance via low-end MCU IP
 
@@ -126,8 +123,6 @@ Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, 
 - Vendor: [[keppel]] — client whose building already runs the system on existing sensors
 - Vendor: [[arm]] — potential provenance/secure-enclave hardware partner
 - Vendor: [[azbil]] — existing EMS vendor at the Keppel building
-- Concept: [[data-provenance]] — recurring theme: provenance from sensor source through to the data
-- Concept: [[digital-twin]] — the BIM/3D physical-digital model Janus builds
 
 ---
 

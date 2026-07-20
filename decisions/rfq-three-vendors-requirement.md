@@ -9,7 +9,7 @@ status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
 sources: [2026-05-08-iso-implentation]
-related: [2026-05-19-iso-discussion, iso-compliance, rfq-three-quote-policy, design-agency-rfq-three-quotes, rfq-minimum-three-quotes]
+related: [2026-05-19-iso-discussion, iso-compliance, design-agency-rfq-three-quotes, rfq-minimum-three-quotes]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

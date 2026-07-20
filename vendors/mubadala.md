@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [pag-private-equity-research-outline]
+sources: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-14-adia, 2026-02-06-pj-meeting, pag-private-equity-research-outline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
 - [[pag-private-equity-research-outline]] — `people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md`

@@ -18,9 +18,8 @@ language: unknown
 needs_translation: true
 sensitivity_reason: "Business Model Canvas for Janus Digital Singapore; pdftotext extracted no body content; strategy framework document, no individual PII or deal economics."
 ---
-> **Related:** [[singapore-market-entry]], [[singapore-entity]]
+> **Related:** [[singapore-market-entry]], singapore-entity
 
 # BMC - JanusD SG
 
 _Extracted from `Downloads/BMC - JanusD SG.pdf` on 2026-06-17._
-

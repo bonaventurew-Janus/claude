@@ -81,7 +81,6 @@ Bonaventure Wong met with WeWork's Ganesh Rao and community manager Salah Medhat
 - Vendor: [[wework]] — WeWork is the office provider and primary subject of the meeting
 - Person: [[salah-medhat]] — WeWork community manager, on the call, owns service follow-ups
 - Person: [[ganesh-rao]] — WeWork representative who offered the credit waiver
-- Concept: [[wtc-landlord]] — WeWork's landlord (WTC) referenced re: no financial concessions
 
 ---
 

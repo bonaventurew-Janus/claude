@@ -9,8 +9,8 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: [ai-ipo-comps-analysis-request]
-related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic, singapore-first-strategy]
+sources: [2026-06-11-meeting-discussion-with-jon, ai-ipo-comps-analysis-request]
+related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic]
 departments: [office-of-ceo]
 ---
 # Anthropic
@@ -25,7 +25,7 @@ Anthropic is the AI-safety company that builds and maintains the Claude model fa
 
 ## Why this matters to Janus
 
-Singapore's GIC backing ties Janus's primary AI vendor to the same sovereign-wealth apparatus that is relevant to Janus's [[singapore-first-strategy]]. A local Anthropic presence is a watch-item for: (1) regional API support/SLA; (2) talent-market competition; (3) state-adjacent positioning.
+Singapore's GIC backing ties Janus's primary AI vendor to the same sovereign-wealth apparatus that is relevant to Janus's singapore-first-strategy. A local Anthropic presence is a watch-item for: (1) regional API support/SLA; (2) talent-market competition; (3) state-adjacent positioning.
 
 ## Scope note
 
@@ -33,4 +33,5 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 
 ## Sources
 
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Public-facing job description for the CTO role describing technology architecture and HGTFT platform; no personal data."
 ---
-> **Related:** [[b2b2b]], [[digital-twin]], [[physics-based-ai]], [[data-sovereignty]]
+> **Related:** b2b2b, digital-twin, physics-based-ai, data-sovereignty
 
 # Janus_Digital_Chief_Technology_Officer_JD
 
@@ -1252,4 +1252,3 @@ infrastructure.
 
 
 —
-

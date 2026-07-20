@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\competitor-analys
 language: en
 sensitivity_reason: "Public third-party competitive research on non-traditional AI paradigms (physics-informed, causal, embodied, neuromorphic); no Janus deal economics, employee PII, or confidential corporate content."
 ---
-> **Related:** [[hgtft]], [[physics-based-ai]], [[multiphysics-time-series-forecasting]], [[building-generative-operation-simulator]], [[digital-twin]], [[singapore-first-strategy]]
+> **Related:** hgtft, physics-based-ai, [[multiphysics-time-series-forecasting]], [[building-generative-operation-simulator]], digital-twin, singapore-first-strategy
 
 # Competitor Analysis_ Non-Traditional AI
 

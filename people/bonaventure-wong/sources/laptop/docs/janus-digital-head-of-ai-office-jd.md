@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-hea
 language: en
 sensitivity_reason: "Publicly-distributable job description for Head of AI Office; describes role scope and requirements, no salary or private data."
 ---
-> **Related:** [[janus]], [[ai-native-operations]], [[ai-native-office]], [[michael-bruck]]
+> **Related:** [[janus]], ai-native-operations, ai-native-office, [[michael-bruck]]
 
 # Janus_Digital_Head_of_AI_Office_JD
 

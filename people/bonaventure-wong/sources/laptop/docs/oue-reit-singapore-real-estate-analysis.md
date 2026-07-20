@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.9
 sensitivity_reason: 'Public equity research on SGX-listed OUE REIT (public filings/footnotes only); no Janus deal economics or PII.'
-related: [oue, real-asset-intelligence]
+related: [oue]
 original_path: 'C:\Users\bonav\Downloads\OUE REIT_ Singapore Real Estate Analysis.docx'
 original_size: 3321229
 original_ext: .docx
@@ -1924,4 +1924,3 @@ converge with its true intrinsic value.
     accessed June 30, 2026,
 
     [<u>https://www.moomoo.com/news/post/64652576/oue-reit-could-see-further-interest-rate-tailwinds-market-talk</u>](https://www.moomoo.com/news/post/64652576/oue-reit-could-see-further-interest-rate-tailwinds-market-talk)
-

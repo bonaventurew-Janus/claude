@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # P to J Transition CEO weekly meeting
 
 **Date:** 2026-05-19
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02]], [[joyce-wu]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02]], [[joyce-woo]]
 **Duration:** 65 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KRASZT5SZ4FRDBCBS9HGJR7J)
 
@@ -125,7 +125,6 @@ Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/Chin
 - Project: [[keppel-poc]] — showcase POC outcomes to present to investors
 - Vendor: [[persuke]] — currently builds the platform/infrastructure; reports to OneDA
 - Vendor: [[oneda]] — recipient of the POC report; APIs for agent-as-a-service
-- Concept: [[agent-as-a-service]] — AI agents built on OneDA APIs sold to business units
 
 ---
 

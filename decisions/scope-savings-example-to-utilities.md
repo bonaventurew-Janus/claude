@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [round-hill-capital, andrew-soane, remove-retrofit-cost-claim, outcome-based-pricing]
+sources: [2026-04-20-roundhill-proposal]
+related: [round-hill-capital, andrew-soane, remove-retrofit-cost-claim]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ The 2.01M baseline covers many line items (security, etc.) that cannot be cut 30
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`

@@ -19,7 +19,6 @@ This page currently has no incoming or outgoing graph links.
 - [[sources/articles/druul-creative-direction-brief]] — score 4; strong token overlap: analysis, brainbox
 - [[sources/articles/janus-druul-creative-direction-brief]] — score 4; strong token overlap: analysis, brainbox
 - [[sources/meetings/2026-06-10-druul-creative-presentation]] — score 4; strong token overlap: analysis, brainbox, research
-- [[concepts/digital-twin]] — score 3; strong token overlap: analysis, research
 
 ## Human Answer Required
 

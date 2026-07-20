@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\comprehensive-bot
 language: en
 sensitivity_reason: "Public/academic market-research report on Singapore commercial and residential building stock; no credentials, PII, or deal economics."
 ---
-> **Related:** [[singapore-market]], [[reit-poc-lighthouse]]
+> **Related:** [[singapore-market]], reit-poc-lighthouse
 
 # Comprehensive Bottom-Up Analysis of Commercial Building Stock in Singapore
 

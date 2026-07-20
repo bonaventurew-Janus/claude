@@ -17,7 +17,7 @@ extracted_at: '2026-06-19T13:02:00Z'
 language: en
 sensitivity_reason: "Internal messaging guide v1.2 (clean copy); brand messaging, tone of voice, and proof points intended for all staff; no credentials, compensation, or named-candidate data."
 ---
-> **Related:** [[druul-creative]], [[message-house]], [[outcome-based-revenue-model]], [[human-amplifier]]
+> **Related:** [[druul-creative]], message-house, outcome-based-revenue-model, human-amplifier
 
 # Janus-Digital_Internal-Messaging-Guide_DRAFT_v1.2
 
@@ -922,4 +922,3 @@ ask first. Andrew
 ([<u>bonaventurew@janusd.com</u>](mailto:bonaventurew@janusd.com)), or
 
 your line manager.
-

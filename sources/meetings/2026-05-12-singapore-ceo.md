@@ -128,9 +128,6 @@ Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonave
 - Vendor: [[airwallex]] — payments platform in onboarding
 - Vendor: [[ocbc]] — SG banking account
 - Vendor: [[kpmg]] — tax/transfer-pricing advisor scoped to SG/UK
-- Concept: [[safe-financing]] — structure for the 5M Singapore raise capped under 10% equity
-- Concept: [[three-pillars-capital-operator-workers]] — core Janus positioning framework discussed
-- Concept: [[hub-and-spoke-entity-structure]] — localized entities with no cross-market dealings
 
 ---
 

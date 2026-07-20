@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-05-singapore-market, 2026-04-13-marketing, 2026-04-20-roundhill-proposal, 2026-04-21-marketing, 2026-04-09-jll-ceo, 2026-04-08-bonaventureahmed, 2026-04-08-clo-discussion, 2026-04-07-bonaventureahmed, 2026-06-15-catchup-grey-b, 2026-04-03-janus-intro, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,16 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`

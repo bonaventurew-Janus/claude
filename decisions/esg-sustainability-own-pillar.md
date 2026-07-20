@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [esg-its-own-pillar, brand-pillars-message-house, esg-sustainability-reporting]
+sources: [2026-05-22-bonaventure-andrew]
+related: [esg-its-own-pillar, brand-pillars-message-house]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ ESG is a core requirement of the institutional investors and fund managers Janus
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

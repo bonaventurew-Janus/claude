@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-uae
 language: en
 sensitivity_reason: "Public-facing job description for UAE Country CEO role; no personal or compensation data."
 ---
-> **Related:** [[b2b2b]], [[outcome-based-model]], [[janus-digital-singapore]]
+> **Related:** b2b2b, outcome-based-model, [[janus-digital-singapore]]
 
 # Janus_Digital_UAE_Country_CEO_Job_Description
 
@@ -584,4 +584,3 @@ Qualified candidates should submit:
 
 
 *Janus Digital is committed to building a diverse team.*
-

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-16-ai-native-ceo]
 related: [prime-radiant, janus-brain-bootstrap, hostinger, aws]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure emphasized timing is not urgent — focus first on connectivity and 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

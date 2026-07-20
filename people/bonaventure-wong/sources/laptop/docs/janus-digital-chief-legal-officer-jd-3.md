@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Generic CLO job description; public-facing recruitment content with no salary figures, named-candidate assessments, or credentials."
 ---
-> **Related:** [[outcome-based-revenue-model]], [[b2b2b-co-sell]]
+> **Related:** outcome-based-revenue-model, b2b2b-co-sell
 
 > **Project context:** Part of [[claude|Claude]]
 

@@ -110,8 +110,6 @@ Intro/recruiting conversation between Bonaventure Wong (Janus global CEO, from a
 - Vendor: [[mission-plus]] — organization (Rishipal Singh) that introduced Jono Austin
 - Person: [[li-deng]] — ex-Microsoft Global AI officer, ex-Citadel; on Janus AI board
 - Person: [[ahmed-tawazi]] — ex-Apple head of AI/ML research; targeted hire
-- Concept: [[outcome-based-pricing]] — Janus takes 30% of delivered savings instead of SaaS subscription
-- Concept: [[ai-native-operations]] — building internal business processes around agentic AI
 
 ---
 

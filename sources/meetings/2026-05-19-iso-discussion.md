@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # ISO Discussion
 
 **Date:** 2026-05-19
-**Attendees:** [[simon-tarskih]], [[bonaventure-wong]], [[fireflies-notetaker]]
+**Attendees:** [[simon-tarskih]], [[bonaventure-wong]], [[jdg-cr02]]
 **Duration:** 30 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KRGCB060KKXXDD2W6CVARA78)
 
@@ -76,8 +76,8 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 
 ## Blockers
 
-- Everything routing through Simon for approval makes him a bottleneck, preventing departments from progressing on their own. (blocks: [[iso]]; owner: @simon-tarskih)
-- The team is stuck at the first two gates (source and input); until people understand source, they cannot advance to later process stages. (blocks: [[iso]]; owner: @bonaventure-wong)
+- Everything routing through Simon for approval makes him a bottleneck, preventing departments from progressing on their own. (blocks: iso; owner: @simon-tarskih)
+- The team is stuck at the first two gates (source and input); until people understand source, they cannot advance to later process stages. (blocks: iso; owner: @bonaventure-wong)
 
 ## Tool mentions
 
@@ -97,8 +97,6 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 
 ## Related
 
-- Concept: [[ai-management-system]] — primary subject of the meeting; ISO-style AI management system being built
-- Concept: [[source-input-activity-output]] — the layered process model agreed on as the documentation approach
 - Vendor: [[slack]] — proposed standardized source for process inputs
 - Vendor: [[airwallex]] — named as a finance data source to enrich
 - Person: [[pj-rosen]] — Rosa, the trainer chosen as the pilot for the source-first approach

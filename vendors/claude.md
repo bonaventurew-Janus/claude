@@ -6,21 +6,35 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [janus-competitor-charts, druul-creative-topics, janus-digital-chief-legal-officer-jd-3, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd, janus-clo-job-description]
+sources: [2026-06-17-druul-creative-work, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-townhall, 2026-04-27-ai-native-ceo, 2026-04-27-it-meeting, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-08-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-04-07-bonaventureahmed, 2026-02-18-hiring-for-ai-native-office, 2026-05-11-simar-bonaventure, 2026-02-19-sweden-call, janus-competitor-charts, druul-creative-topics, janus-digital-chief-legal-officer-jd-3, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd, janus-clo-job-description]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
 ---
 # Claude
 
-Claude is Anthropic's AI model and product family, and the core AI vendor underpinning Janus's AI-native operating model. It is used across the [[ai-native-office]] for generating decks and RFQs, reading and writing process specs, CV screening, and coding via Claude Code / Cowork. The AI Office's stack is built on a Google + Anthropic core, with Claude as the primary model running under the hood — accessed via the [[anthropic-api]] and intended to sit behind [[slack]] as a single front-end through the Anthropic SDK.
+Claude is Anthropic's AI model and product family, and the core AI vendor underpinning Janus's AI-native operating model. It is used across the ai-native-office for generating decks and RFQs, reading and writing process specs, CV screening, and coding via Claude Code / Cowork. The AI Office's stack is built on a Google + Anthropic core, with Claude as the primary model running under the hood — accessed via the [[anthropic-api]] and intended to sit behind [[slack]] as a single front-end through the Anthropic SDK.
 
-Claude powers the team's AI-native loop and the internal "[[janus-brain]]" knowledge base: [[michael-bruck]] and [[jehad-altoutou]] built a working knowledge-base prototype in roughly two days using Claude, and a custom Claude "skill" pulls Fireflies standup transcripts to update [[linear]] and [[notion]] in about five minutes. Claude's skill spec (also followed by OpenAI) is treated as a way to describe processes as near-English programming, with ISO process flows potentially turned directly into skills.
+Claude powers the team's AI-native loop and the internal "janus-brain" knowledge base: [[michael-bruck]] and [[jehad-altoutou]] built a working knowledge-base prototype in roughly two days using Claude, and a custom Claude "skill" pulls Fireflies standup transcripts to update [[linear]] and [[notion]] in about five minutes. Claude's skill spec (also followed by OpenAI) is treated as a way to describe processes as near-English programming, with ISO process flows potentially turned directly into skills.
 
 Janus deliberately stays model-agnostic, continuously benchmarking Claude against alternatives such as [[openai-codex]] (GPT-5.5) and [[gemini]] for coding and RFQ work. Claude API usage has also surfaced cost-governance issues: unexplained recurring [[anthropic-api]] charges traced to the infrastructure team ([[lysander]]), and rising Claude charges tied to unapproved [[openclaw]] usage attributed to [[michael-bruck]], which prompted the move to per-vendor payment cards.
 
 ## Sources
 
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
 - [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
 - [[janus-digital-chief-legal-officer-jd-3]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-legal-officer-jd-3.md`

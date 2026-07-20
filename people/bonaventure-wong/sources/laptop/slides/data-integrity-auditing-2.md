@@ -17,7 +17,7 @@ extracted_at: '2026-06-17T09:04:17Z'
 language: en
 sensitivity_reason: "Duplicate extraction of data integrity slide deck; identical content; no PII, credentials, or confidential financials."
 ---
-> **Related:** [[real-time-audit]], [[verified-data]]
+> **Related:** real-time-audit, verified-data
 
 # Downloads — Data_Integrity_Auditing
 
@@ -80,4 +80,3 @@ How do we verify the numbers are real, not tweaked?
 
 
 ▪   Aligned incentives —  outcome-based — both counterparties are paid on output, so each side is motivated to keep data accurate.
-

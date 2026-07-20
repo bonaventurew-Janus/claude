@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
-sources: []
+sources: [2026-06-03-emma-mccall]
 related: [focus-100pct-singapore, first-cohort-vms-engineers, certification-programme, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Singapore market showing strong early adoption and engineer learning velocity. T
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # AI Native - CEO
 
 **Date:** 2026-04-27
-**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[dxb-wework-ideahub-room]]
+**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[dxb-wework-cr02-ideahub]]
 **Duration:** 52 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPM38BM7KG01CN02JWTEKJTZ)
 
@@ -118,9 +118,6 @@ Bonaventure and Michael discussed how to digitize Janus's business processes as 
 - Person: [[andrew-soane]] — marketing lead who must run the CRM/agency RFQ and present to Finance
 - Person: [[ann-greed]] — told to get the RFQ process going for finance
 - Person: [[lysander]] — infrastructure team member suspected of generating the unexplained Anthropic API charges
-- Concept: [[iso-9004]] — management-system standard guiding the process-documentation and three-quote RFQ rules
-- Concept: [[digital-twin-of-processes]] — the productized SaaS value proposition Janus intends to sell
-- Concept: [[real-time-audit]] — strategic direction for the ISO implementation
 - Vendor: [[hostinger]] — hosting vendor for the development server
 - Vendor: [[airwallex]] — expense/payment system to be documented under ISO
 - Vendor: [[openai-codex]] — coding tool under evaluation against Claude

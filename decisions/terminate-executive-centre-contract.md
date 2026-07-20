@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [the-executive-centre, uae-onshore-offshore, pause-uae-market]
+sources: [2026-04-08-clo-discussion]
+related: [the-executive-centre, pause-uae-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ With the UAE market paused and operations relocated to Singapore, the company ca
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

@@ -94,7 +94,6 @@ Bonaventure (host, 'jdg-cr02 DXB Office') gave Christos Vlachos a wide-ranging u
 - Vendor: [[tencent]] — shareholder of the original Chinese entity; prior cloud provider
 - Vendor: [[sequoia]] — shareholder of the original Chinese entity
 - Project: [[wonder-shopping-malls]] — recently won 500-mall project in China
-- Concept: [[outcome-based-pricing]] — no-savings-no-fee commercial model emphasized in the pitch
 
 ---
 

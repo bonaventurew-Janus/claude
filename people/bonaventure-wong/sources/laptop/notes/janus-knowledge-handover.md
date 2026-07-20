@@ -17,7 +17,7 @@ extracted_at: '2026-06-06T08:06:36Z'
 language: en
 sensitivity_reason: "Company knowledge transfer document covering Janus Digital positioning, benchmarks, stakeholder list, and working approach — standard department-visible work content."
 ---
-> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], [[delta-profit-model]], [[ipmvp]], [[sister-company-decoupling]]
+> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], delta-profit-model, [[ipmvp]], sister-company-decoupling
 
 # Janus_Knowledge_Handover
 

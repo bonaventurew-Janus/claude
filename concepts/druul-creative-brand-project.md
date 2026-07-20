@@ -7,8 +7,8 @@ updated: 2026-06-11
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
-sources: [druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5]
-related: [druul-creative, brand-gap, real-asset-intelligence, message-house, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
+sources: [druul-2, 2026-06-10-druul-creative-presentation, discuss-agree-latest-druul-creative-work-9675f679-2ce5, jun-11-10-57-am-c1922fd5-c8d5, druul-creative-presentation-7fa4679f-efc5]
+related: [druul-creative, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
 
@@ -19,7 +19,7 @@ The brand-evolution project run with [[druul-creative|Druul Creative]] to reposi
 - **Tagline:** "Real Asset Intelligence" (a play on real estate / real assets / asset intelligence), landing on "intelligence" over "foresight" as more credible. See [[real-asset-intelligence-tagline]].
 - **Brand personality:** Sharp, Embracing, Conviction, Fluent, Grounded.
 - **Tone of voice:** "Confidently sharp" — Authoritative, Ambitious, Anchored; a flexible framework with regional guardrails.
-- **Competitive white space:** identified via Druul's [[brand-gap|Brand Gap]] tool against 75F, BrainBox AI, PassiveLogic, Measurabl and Facilio, with Bloomberg as a financial-authority outlier. Incumbents (Honeywell, Johnson Controls) were intentionally excluded as partners/ecosystem rather than competitors.
+- **Competitive white space:** identified via Druul's brand-gap tool against 75F, BrainBox AI, PassiveLogic, Measurabl and Facilio, with Bloomberg as a financial-authority outlier. Incumbents (Honeywell, Johnson Controls) were intentionally excluded as partners/ecosystem rather than competitors.
 
 ## Two creative routes
 
@@ -32,6 +32,7 @@ As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, car
 ## Sources
 
 - [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
 - [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`

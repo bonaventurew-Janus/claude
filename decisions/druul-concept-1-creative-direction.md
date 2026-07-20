@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-11-branding-concept-discussion]
-related: [real-asset-intelligence-tagline, druul-creative, druul-creative-brand-project, brand-gap, real-asset-intelligence, corporate-identity]
+related: [real-asset-intelligence-tagline, druul-creative, druul-creative-brand-project]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

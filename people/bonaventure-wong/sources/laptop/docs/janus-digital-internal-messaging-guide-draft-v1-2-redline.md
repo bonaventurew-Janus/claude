@@ -17,7 +17,7 @@ extracted_at: '2026-06-19T13:01:59Z'
 language: en
 sensitivity_reason: "Internal messaging guide (redlined draft); brand messaging, tone of voice, and proof points intended for all staff; no credentials, compensation, or named-candidate data."
 ---
-> **Related:** [[druul-creative]], [[message-house]], [[outcome-based-revenue-model]], [[human-amplifier]]
+> **Related:** [[druul-creative]], message-house, outcome-based-revenue-model, human-amplifier
 
 > **Project context:** Part of [[claude|Claude]]
 
@@ -914,4 +914,3 @@ ask first. Andrew
 ([<u>bonaventurew@janusd.com</u>](mailto:bonaventurew@janusd.com)), or
 
 your line manager.
-

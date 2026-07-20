@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
-sources: []
+sources: [2026-06-05-stanley]
 related: [lead-with-financial-data-layer, adia-package-janus-summary-layer]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ PAG is identified as the private equity GP with operational control. ADIA and Mu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

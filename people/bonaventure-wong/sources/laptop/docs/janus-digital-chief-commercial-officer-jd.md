@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Public-facing job description for the CCO role at Janus Digital; describes commercial strategy and Delta Profit framework but contains no personal or credentials information."
 ---
-> **Related:** [[b2b2b]], [[outcome-based-model]], [[janus-digital-singapore]], [[keppel-poc]], [[siemens]], [[honeywell]]
+> **Related:** b2b2b, outcome-based-model, [[janus-digital-singapore]], [[keppel-poc]], [[siemens]], [[honeywell]]
 
 # Janus_Digital_Chief_Commercial_Officer_JD
 
@@ -1436,4 +1436,3 @@ applications from candidates of all backgrounds who share our passion
 for transforming the built environment through aligned-incentive AI
 
 partnerships.*
-

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-04-06-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -14,3 +14,7 @@ confidence: 0.5
 # Antigravity
 
 Antigravity is a Google development environment / IDE that has been configured for the Janus AI Office team. It was noted in the [[2026-04-06-ai-native-ceo]] meeting as one of the tools set up for the team alongside the broader operating stack ([[claude]], [[n8n]], [[github]], and [[gemini]]) during the AI Office's first week of foundation work.
+
+## Sources
+
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

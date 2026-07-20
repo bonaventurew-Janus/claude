@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
-sources: []
+sources: [2026-06-03-emma-mccall]
 related: [certification-branding-shift, singapore-test-market, certification-programme, keppel-bim-certification]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Field-based engineers have concrete domain expertise and on-ground feedback loop
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

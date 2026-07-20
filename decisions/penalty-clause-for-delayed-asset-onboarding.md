@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [outcome-based-revenue, delta-profit-model, minimum-viable-portfolio]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ This mechanism accelerates scale and protects Janus's revenue trajectory ahead o
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

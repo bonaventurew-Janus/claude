@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Emergency Meeting
 
 **Date:** 2026-03-01
-**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[michael-bruck]], [[rosa-wong]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[michael-bruck]], [[rosa-wu]]
 **Duration:** 15 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE)
 
@@ -95,11 +95,7 @@ Emergency call convened by Bonaventure Wong amid regional missile/drone attacks 
 - Person: [[bonaventure-wong]] — convened the meeting and presented the continuity strategy (speaker labeled jdg-cr02 DXB Office)
 - Person: [[euclid-wong]] — named as owner of IT security/code-access for remote work
 - Person: [[theresa-wong]] — doing crisis management and at the top of HR hiring rethink
-- Concept: [[singapore-continuity-base]] — proposed fallback operating base for the C-suite and delivery
-- Concept: [[uae-onshore-offshore]] — regulatory constraint blocking direct service of the UAE client
-- Person: [[rosa-wong]] — listed attendee (rosaw@janusd.com), did not speak
-- Concept: [[wonder-client]] — top-priority client; least resource to close via proposal meeting
-- Concept: [[keppel-client]] — second-priority client offering good ARR
+- Person: [[rosa-wu]] — listed attendee (rosaw@janusd.com), did not speak
 
 ---
 

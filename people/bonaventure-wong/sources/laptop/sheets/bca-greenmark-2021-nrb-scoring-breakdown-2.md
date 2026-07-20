@@ -17,7 +17,7 @@ extracted_at: '2026-07-03T14:19:22Z'
 language: en
 sensitivity_reason: "BCA Green Mark 2021 NRB scoring breakdown with JCI/BMS vendor scope analysis; based on public BCA standards, no client financial data or personal information."
 ---
-> **Related:** [[johnson-controls]], [[reit-financial-intelligence]]
+> **Related:** [[johnson-controls]], reit-financial-intelligence
 
 # BCA_GreenMark_2021_NRB_Scoring_Breakdown_2
 

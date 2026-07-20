@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-first-strategy, uk-expansion, emphasize-singapore-uk-pause-uae, singapore-first-market-focus, pause-uae-market-redeploy-capital]
+sources: [2026-04-09-jll-ceo]
+related: [uk-expansion, emphasize-singapore-uk-pause-uae, singapore-first-market-focus, pause-uae-market-redeploy-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Janus is moving one market at a time to avoid being flooded; UK and Singapore ar
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

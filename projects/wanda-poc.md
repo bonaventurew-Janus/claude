@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -18,3 +18,7 @@ The Wanda POC refers to a proof-of-concept that [[wanda]] (referenced as a Beiji
 As of the [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]], the work on this project centers on recovering and translating the underlying materials. [[dr-jiang]]'s team had sent a deck that [[rosa-wu]] found to be an abstract, future-vision/idea presentation (covering governance, silos, decision concepts) made after the POC rather than the actual winning POC pitch. The source material is extremely abstract even in Chinese and uses uncommon language, making it hard to translate and understand without speaking to the authors. [[bonaventure-wong]] repeatedly stressed obtaining the original winning POC pitch deck and concrete POC report numbers from Dr. Jiang / Dr. John or the project manager, while keeping the proposition consistent and layering a summary on top for [[lihao]].
 
 This project is currently blocked: Rosa cannot accurately reproduce the materials from the slides alone and needs time with Dr. John / Dr. Jiang before the work can progress. A decision was taken to hold on reworking the Wanda deck pending more information. [[claude]] was used to generate translations of the abstract slides.
+
+## Sources
+
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

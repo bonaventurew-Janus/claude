@@ -18,9 +18,8 @@ language: unknown
 needs_translation: true
 sensitivity_reason: "VRIO framework analysis for Janus Digital Singapore; pdftotext extracted no body content; strategy framework document, no individual PII or deal economics."
 ---
-> **Related:** [[singapore-market-entry]], [[singapore-entity]]
+> **Related:** [[singapore-market-entry]], singapore-entity
 
 # VRIO - JanusD SG
 
 _Extracted from `Downloads/VRIO - JanusD SG.pdf` on 2026-06-17._
-

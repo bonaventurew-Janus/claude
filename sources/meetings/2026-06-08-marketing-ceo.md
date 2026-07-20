@@ -75,7 +75,6 @@ Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 
 - [[linkedin]] — primary channel for executive positioning and brand presence
 - [[slack]] — used to share the deck and to move the call to a huddle
 - [[google-drive]] — stores the latest Verify/JLL document to be re-checked
-- [[google-meet]] — meeting platform with persistent audio quality issues
 
 ## Topics
 
@@ -94,8 +93,6 @@ Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 
 - Person: [[joyce]] — leadership figure who needs a built-up LinkedIn presence for executive positioning
 - Person: [[michael-bruck]] — named as one of those who must play a part in executive positioning
 - Vendor: [[jll]] — Verify/JLL document on Google Drive flagged for re-check
-- Concept: [[minimum-viable-portfolio]] — go-to-market framing for securing a mixed set of asset contracts
-- Concept: [[human-amplifier]] — first of the six marketing principles, reusing the pillar name
 
 ---
 

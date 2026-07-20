@@ -17,7 +17,6 @@ This page currently has no incoming or outgoing graph links.
 
 - [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion]] — score 10; exact title phrase appears in candidate, strong token overlap: hill, star
 - [[sources/meetings/2026-06-12-druul-proposals-reit-bd]] — score 10; exact title phrase appears in candidate, strong token overlap: hill, star
-- [[concepts/star-hill-global]] — score 9; exact title phrase appears in candidate, strong token overlap: hill, star
 - [[decisions/andrew-builds-8-slide-investor-deck]] — score 9; exact title phrase appears in candidate, strong token overlap: hill, star
 - [[decisions/lead-with-financial-data-layer]] — score 9; exact title phrase appears in candidate, strong token overlap: hill, star
 

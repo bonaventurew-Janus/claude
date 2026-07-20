@@ -93,8 +93,6 @@ Bonaventure and Michael scoped the first hire for the AI Native office. They agr
 ## Related
 
 - Person: [[shanley]] — tech recruiter meeting rescheduled to Friday
-- Concept: [[ai-native-office-hiring]] — primary subject of the meeting
-- Concept: [[candidate-evaluation-workflow]] — tiered filtering workflow to be built by Michael
 - Project: [[investment-one-pager]] — Bonaventure's research one-pager discussed at end of meeting
 - Vendor: [[cursor-ide]] — named as required tooling for the hire
 - Vendor: [[github]] — used as a candidate-screening filter

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-market-launch, localization-strategy]
+sources: [2026-05-05-singapore-market]
+related: [singapore-market-launch]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ A Singaporean identity leverages local trust and funding, keeps messaging neutra
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

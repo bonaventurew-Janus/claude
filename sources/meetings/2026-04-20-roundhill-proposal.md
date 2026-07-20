@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Roundhill Proposal
 
 **Date:** 2026-04-20
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[rosa-wong]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[rosa-wu]]
 **Duration:** 45 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPGR4B6ENH48DKSQTWDP66AP)
 
@@ -101,9 +101,8 @@ Internal prep/review session ahead of a Thursday 10am pitch to Round Hill Capita
 
 - Project: [[round-hill-proposal]] — primary subject of the meeting; the pitch deck being prepared
 - Vendor: [[round-hill-capital]] — prospective client fund for the Manchester build-to-rent pitch
-- Concept: [[digital-twin]] — core value proposition discussed throughout the deck review
 - Person: [[michael-bruck]] — referenced as the party expected to fund the engagement and as a recipient with deck-delivery preferences
-- Person: [[rosa-wong]] — built the OpEx/revenue Excel model underpinning the deck; present in the DXB room
+- Person: [[rosa-wu]] — built the OpEx/revenue Excel model underpinning the deck; present in the DXB room
 
 ---
 

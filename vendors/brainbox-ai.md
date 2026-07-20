@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [capitaland-singapore-ai-buildings, janus-competitor-charts, janus-competitor-charts, druul-creative-presentation-7fa4679f-efc5]
+sources: [2026-06-10-druul-creative-presentation, capitaland-singapore-ai-buildings, janus-competitor-charts, janus-competitor-charts, druul-creative-presentation-7fa4679f-efc5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-charts.md`

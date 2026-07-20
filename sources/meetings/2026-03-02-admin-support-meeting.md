@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Admin Support Meeting
 
 **Date:** 2026-03-02
-**Attendees:** [[sunshine-v]], [[bonaventure-wong]], [[wissam-e]], [[dxb-wework-8-cr01-ideahub]], [[jdg-cr02]]
+**Attendees:** [[sunshine-v]], [[bonaventure-wong]], [[wissam-e]], [[dxb-wework-cr01]], [[jdg-cr02]]
 **Duration:** 35 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJ749192WS6D577W7H4EZERJ)
 
@@ -98,7 +98,6 @@ A short office-admin sync covering several procurement and facilities items. The
 - Person: [[euclid-wong]] — suggested as helper for setting up Chinese sourcing platforms
 - Person: [[andrew-soane]] — named as needing a check on the phone/line conclusion
 - Vendor: [[wework]] — reviewed as a coworking/office-space option
-- Concept: [[dubai-onboarding-guidance]] — onboarding guidance video to be amended
 
 ---
 

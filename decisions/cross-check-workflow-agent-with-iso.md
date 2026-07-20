@@ -9,7 +9,7 @@ status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
 sources: [2026-04-27-ai-native-ceo]
-related: [pm-workflow-agent, iso-implementation]
+related: [pm-workflow-agent]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

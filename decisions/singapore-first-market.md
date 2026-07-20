@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-11-townhall]
 related: [2026-05-11-townhall, joyce-owns-setup-in-the-box, singapore-as-launch-market]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Singapore is the furthest-along opportunity and a clean place to line up securit
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

@@ -93,7 +93,6 @@ Joyce Woo debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Si
 - Person: [[michael-bickford]] — runs a GBP 50B real estate fund, cited as a UK case study
 - Vendor: [[keppel]] — existing property relationship targeted for a Singapore POC
 - Project: [[singapore-white-paper]] — white paper Joyce is to review and sign off
-- Concept: [[per-market-equity-buckets]] — equity structure separating Singapore P&L from cross-border introductions
 
 ---
 

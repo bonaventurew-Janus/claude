@@ -9,7 +9,7 @@ captured_at: "2026-06-09T00:00:00Z"
 sensitivity: dept
 sensitivity_confidence: 0.85
 topics: [hiring, singapore, commercial, revops, fintech, delta-profit, b2b2b]
-related: [singapore-hiring, hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, delta-profit-model, b2b2b]
+related: [singapore-hiring, hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer]
 swept_from: Janus_Digital_Country_Head_of_Commercial_JD_Updated.docx
 swept_at: "2026-06-12T00:00:00Z"
 slug: country-head-of-commercial-jd

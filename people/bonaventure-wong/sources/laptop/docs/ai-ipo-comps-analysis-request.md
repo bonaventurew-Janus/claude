@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\ai-ipo-comps-anal
 language: en
 sensitivity_reason: "Generic market-research report on public AI-company IPO comparables (CoreWeave, Cerebras, Zhipu, MiniMax) with no Janus internal financials, cap-table, or named-deal terms."
 ---
-> **Related:** [[minimax]], [[nvidia]], [[anthropic]], [[openai]], [[palantir]], [[tsinghua-university]], [[ipo-positioning]], [[global-holding-ipo]]
+> **Related:** [[minimax]], [[nvidia]], [[anthropic]], [[openai]], [[palantir]], [[tsinghua-university]], ipo-positioning, global-holding-ipo
 
 # AI IPO Comps Analysis Request
 

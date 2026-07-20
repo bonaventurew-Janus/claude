@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
+sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
 - [[singapore-building-inventory-statistics-v16]] — `people/bonaventure-wong/sources/laptop/pdfs/singapore-building-inventory-statistics-v16.md`
 - [[meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`

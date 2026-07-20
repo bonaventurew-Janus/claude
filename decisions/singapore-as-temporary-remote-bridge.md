@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-entity, singapore-continuity-base, bonaventure-wong]
+sources: [2026-03-05-singapore-meeting]
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ The Middle East crisis grounded flights and made some candidates go quiet; frami
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`

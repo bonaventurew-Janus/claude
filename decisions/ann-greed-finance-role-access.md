@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-04-07-finance-ceo]
 related: [ann-greed, xero, airwallex, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Ann could not perform the setup because she lacked permission; granting her the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`

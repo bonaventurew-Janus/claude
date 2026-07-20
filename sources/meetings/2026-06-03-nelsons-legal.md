@@ -94,8 +94,6 @@ Bonaventure Wong met with Joss Morris of Nelsons Legal (an external Cayman law f
 - Vendor: [[adia]] — sovereign fund Bonaventure has been engaging; 1500 shopping malls signed up
 - Person: [[ann-greed]] — company FC, ex-PwC Cayman (Irish), referenced as 'And greed'
 - Person: [[joss-morris]] — external Nelsons Legal advisor on the call
-- Concept: [[physics-based-ai-model]] — Bonaventure's differentiator: 92% realism vs LLM hallucination, managing buildings/power grids autonomously
-- Concept: [[data-credit-rating]] — proposed AAA-style rating for verified/auditable operating data, discussed with MAS
 
 ---
 

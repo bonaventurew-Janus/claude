@@ -10,7 +10,7 @@ sensitivity: dept
 sensitivity_confidence: 0.9
 sensitivity_reason: 'public equity research on listed Starhill Global REIT (SGX:P40U); public filings only, no Janus deal economics/PII'
 topics: [reit, singapore-real-estate, equity-research, retail-property]
-related: [reit, star-hill-global, singapore-reit-expansion, reit-financial-intelligence]
+related: []
 original_path: 'C:\Users\bonav\Downloads\Starhill Global REIT Research.docx'
 original_size: 4984209
 original_ext: .docx
@@ -1989,4 +1989,3 @@ investment vehicle within the S-REIT sector.
     2026,
 
     [<u>https://www.minichart.com.sg/sgx-latest-annoucements/page/1304/</u>](https://www.minichart.com.sg/sgx-latest-annoucements/page/1304/)
-

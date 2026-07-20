@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [uk-expansion, singapore-first-strategy, bonaventure-wong]
+sources: [2026-03-25-rhc]
+related: [uk-expansion, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Geopolitical circumstances in the Middle East make it the wrong moment to push t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`

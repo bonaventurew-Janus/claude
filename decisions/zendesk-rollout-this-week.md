@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
-sources: []
+sources: [2026-05-19-it-meeting]
 related: [slack, zendesk]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Zendesk is tested and working; Slack ticket submission and notifications functio
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

@@ -124,8 +124,6 @@ Onboarding and strategy 1:1 between Bonaventure Wong (CEO/CFO) and Andrew Soane,
 - Vendor: [[jll]] — incumbent courting Janus; positioning as neutral tech partner
 - Vendor: [[triple-link]] — leasing-platform company considered for investment/partnership
 - Vendor: [[persegi]] — sister company whose pitch and contracts Janus is transitioning away from
-- Concept: [[digital-twin-bin-model]] — core live model differentiator vs static BIN blueprints
-- Concept: [[localization-strategy]] — decoupled local entities/models per market for data sovereignty
 
 ---
 

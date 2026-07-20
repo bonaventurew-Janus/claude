@@ -101,15 +101,11 @@ Bonaventure (Speaker 1) walked an unidentified guest (Speaker 2) through Janus's
 ## Related
 
 - Project: [[certification-programme]] — primary internal initiative discussed; first product milestone
-- Project: [[agent-as-a-service]] — named as external product direction, ~12 months horizon
-- Project: [[data-rating]] — strategic differentiator concept discussed at length
-- Concept: [[obsidian-enterprise-knowledge-graph]] — central technical architecture of the meeting
 - Vendor: [[temasek]] — named as institutional data consumer giving Janus credibility
 - Vendor: [[keppel]] — named as example institutional client using Janus data
 - Vendor: [[shangri-la]] — target client for engineering certification; pursuing head-of-engineering intro
 - Person: [[matthew]] — mentioned by Bonaventure at meeting close ('Matthew, I'll meet you up there'); identity unknown
 - Person: [[incoming-cto]] — named as responsible for wrapping Obsidian with permissions/authentication layer
-- Concept: [[iso-standards]] — governance and ISO compliance baked into agent output requirements
 
 ---
 

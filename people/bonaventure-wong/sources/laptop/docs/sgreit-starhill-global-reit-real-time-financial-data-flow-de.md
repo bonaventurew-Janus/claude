@@ -17,7 +17,7 @@ extracted_at: '2026-07-03T14:19:39Z'
 language: en
 sensitivity_reason: "Janus Digital-authored demo companion document for a Starhill Global REIT pitch; no non-public SGREIT financial data, describes platform mechanics and data-flow architecture."
 ---
-> **Related:** [[real-time-noi-reporting]], [[reit-financial-intelligence]], [[reit-commercialization]]
+> **Related:** real-time-noi-reporting, reit-financial-intelligence, [[reit-commercialization]]
 
 # SGREIT Starhill Global REIT — real-time financial data flow Demo
 
@@ -130,4 +130,3 @@ supplier.
 > is fully self-contained and runs offline — no login, no network
 
 > connection, no installation.
-

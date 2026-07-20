@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: []
-related: [michael-bruck, 2026-05-11-townhall, ai-native-office]
+sources: [2026-05-11-townhall]
+related: [michael-bruck, 2026-05-11-townhall]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Bonaventure and Simon found a workable process; standardizing now structures the
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

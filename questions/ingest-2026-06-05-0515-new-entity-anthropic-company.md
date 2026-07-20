@@ -25,7 +25,7 @@ The ingested source `anthropic-singapore-office` is substantively about Anthropi
 
 ## Reasoning / trade-offs
 
-- **For:** Janus's stack is Anthropic-heavy and Anthropic is now a Singapore-market actor adjacent to Janus's [[singapore-first-strategy]]. Corporate facts (funding, offices, valuation, GIC linkage) will keep accruing and need a home; scattering them across product pages causes drift.
+- **For:** Janus's stack is Anthropic-heavy and Anthropic is now a Singapore-market actor adjacent to Janus's singapore-first-strategy. Corporate facts (funding, offices, valuation, GIC linkage) will keep accruing and need a home; scattering them across product pages causes drift.
 - **Against:** Risk of duplication/overlap with the five existing `anthropic-*` / `claude-*` product pages. Need a clear scoping rule: company-level page holds corporate/strategic facts; product pages hold product/usage facts.
 
 ## Alternatives

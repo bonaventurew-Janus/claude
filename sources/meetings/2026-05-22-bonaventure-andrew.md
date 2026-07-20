@@ -100,10 +100,6 @@ Andrew raised four concerns about Bonaventure's V3 brand/messaging document. The
 - Person: [[joyce]] — given ownership of the company-set-up-in-a-box checklist and a fortnightly cadence with Andrew
 - Vendor: [[keppel]] — Singapore relationship to be leveraged for recruitment
 - Vendor: [[salesforce]] — used as the reference example for a simple brand message house
-- Concept: [[ai-for-the-physical-world]] — proposed overarching brand positioning
-- Concept: [[company-set-up-in-a-box]] — market-entry checklist being built, owned by Joyce
-- Concept: [[message-house]] — core artifact under revision in this meeting
-- Concept: [[uber-for-engineers]] — offering expected to launch first in Singapore as a campaign
 
 ---
 

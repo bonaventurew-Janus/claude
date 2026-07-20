@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -16,3 +16,9 @@ confidence: 0.5
 Claude Cowork is the primary agent interface the AI Office uses to chat with and operate the [[prime-radiant]] knowledge base, working alongside [[obsidian]] as the markdown vault front end. It reads and acts over the brain's directory of source files and wiki pages, serving as the conversational layer on top of the [[github]]-synced vault.
 
 A key operational constraint surfaced in the AI-native CEO reviews: Claude Cowork expects all files to be present locally, whereas [[google-shared-drive]] streams files on demand. Because Cowork could not run against Drive's streaming storage, the team moved the knowledge base from a Google Shared Drive to a GitHub-synced Obsidian/markdown setup — a blocker that had delayed onboarding [[andrew-soane]] in Marketing. Alongside it, [[fireflies]] feeds meeting transcripts into the vault as the first data load.
+
+## Sources
+
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

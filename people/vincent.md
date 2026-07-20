@@ -31,4 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-  - Evidence: -dung]] — former Microsoft / Citadel AI officer hired to build the model team - Person: [[vincent]] — Bjorn's startup partner in San Francisco - Concept: [[outcome-based-pricing]]
+  - Evidence: -dung]] — former Microsoft / Citadel AI officer hired to build the model team - Person: [[vincent]] — Bjorn's startup partner in San Francisco - Concept: outcome-based-pricing

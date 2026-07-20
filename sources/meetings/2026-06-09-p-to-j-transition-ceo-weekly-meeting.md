@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # P to J Transition CEO weekly meeting
 
 **Date:** 2026-06-09
-**Attendees:** [[bonaventure-wong]], [[jdg-cr02-dxb-office]], [[rosa-wu]], [[euclid-wong]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[rosa-wu]], [[euclid-wong]]
 **Duration:** 52 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KT3P5JGE5QWRD2VC5Z0TRZ61)
 
@@ -45,32 +45,32 @@ CEO discussed Wanda/PHE proposal timing (wait until Thursday/Friday), model benc
 
 ## Action items
 
-- [ ] @jdg-cr02-dxb-office Wait until Thursday/Friday for Wanda/PHE response; if no answer, contact Hamis to escalate. (due: 2026-06-13; raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Wait until Thursday/Friday for Wanda/PHE response; if no answer, contact Hamis to escalate. (due: 2026-06-13; raised by @bonaventure-wong)
 - [ ] @bonaventure-wong Reach out to NUS and Guang (introduce to NUS dean) for model benchmark university partnerships.
 - [ ] @bonaventure-wong Talk to Joyce about university teacher contacts for model benchmark deployment.
-- [ ] @jdg-cr02-dxb-office Share NOI transparency dashboard documents with Joyce; prepare to discuss design/adaptability.
-- [ ] @jdg-cr02-dxb-office Send ARM AI agent collaboration details to CEO for review. (raised by @bonaventure-wong)
-- [ ] @jdg-cr02-dxb-office Prepare and finalize Capital Land POC extension deck; circulate to Michael Bigfoot (chairman) after completion. (raised by @bonaventure-wong)
-- [ ] @jdg-cr02-dxb-office Prepare documentation and plan for August relocation to UAE for operational presence and POC certification process. (due: 2026-08-31; raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Share NOI transparency dashboard documents with Joyce; prepare to discuss design/adaptability.
+- [ ] @jdg-cr02 Send ARM AI agent collaboration details to CEO for review. (raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Prepare and finalize Capital Land POC extension deck; circulate to Michael Bigfoot (chairman) after completion. (raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Prepare documentation and plan for August relocation to UAE for operational presence and POC certification process. (due: 2026-08-31; raised by @bonaventure-wong)
 - [ ] @bonaventure-wong Obtain UK visa invitation letter sample from agent; prepare company sponsorship docs. (due: 2026-07-31)
 
 ## 🎯 This week
 
-- @jdg-cr02-dxb-office Capital Land meeting scheduled (either attendee or Andrew); present POC extension proposal.
+- @jdg-cr02 Capital Land meeting scheduled (either attendee or Andrew); present POC extension proposal.
 - @bonaventure-wong Bit Deer (AI data centre) meeting scheduled to discuss partnership/POC opportunity.
 
 ## 🏔️ Long horizon
 
 - Wanda portfolio rollout and ADIA/PHG portfolio expansion—critical for 10-country presence and investor positioning. (owner: @bonaventure-wong; horizon: 2026-2027)
 - Data-verified provenance for sustainability/carbon credit monetization via Keppel REIT partnership. (owner: @bonaventure-wong; horizon: 2026-2027)
-- ITOT ontology platform demo (July) and integration with device/AI agent orchestration capabilities. (owner: @jdg-cr02-dxb-office; horizon: 2026-07)
+- ITOT ontology platform demo (July) and integration with device/AI agent orchestration capabilities. (owner: @jdg-cr02; horizon: 2026-07)
 - Singapore market expansion—10+ POC leads (Radisson, Hotel101, Shangri-La, Mandarin) and REIT investor engagement. (owner: @bonaventure-wong; horizon: 2026-2027)
 
 ## Findings
 
 - Capital Land POC has extended significantly without clear KPI closure; risk of indefinite engagement as benchmarking exercise. (stated by @bonaventure-wong)
 - Li Dung unavailable for model benchmark university partnership (next four weeks busy). (stated by @bonaventure-wong)
-- Capital Land unable to grant full device control yet due to green mark occupancy requirement (80% not yet reached). (stated by @jdg-cr02-dxb-office)
+- Capital Land unable to grant full device control yet due to green mark occupancy requirement (80% not yet reached). (stated by @jdg-cr02)
 - University partnerships require professor-to-professor introduction; direct outreach results in slower engagement. (stated by @bonaventure-wong; confidence: medium)
 - ARM AI agent capability (autonomous device control via QR/code, no pre-programming) offers collaboration potential for ontology/orchestration. (stated by @bonaventure-wong; confidence: medium)
 
@@ -85,7 +85,7 @@ CEO discussed Wanda/PHE proposal timing (wait until Thursday/Friday), model benc
 
 - Mohammed Bin Zayed University timing is hard due to school finishing; limits initial deployment partner options. (blocks: [[bonaventure-wong]]; owner: @bonaventure-wong)
 - August is summer holiday season across markets; limits meeting availability for POC strategizing. (blocks: [[bonaventure-wong]]; owner: @bonaventure-wong)
-- Workshop delay affecting Capital Land decision timeline (won't decide until end of year). (blocks: [[jdg-cr02-dxb-office]]; owner: @jdg-cr02-dxb-office)
+- Workshop delay affecting Capital Land decision timeline (won't decide until end of year). (blocks: [[jdg-cr02]]; owner: @jdg-cr02)
 
 ## Tool mentions
 
@@ -94,8 +94,6 @@ CEO discussed Wanda/PHE proposal timing (wait until Thursday/Friday), model benc
 - [[capital-land-poc]] — Extended to year-end; alternating weekly device control with Johnson Control; adds AI report and NOI transparency.
 - [[johnson-control]] — Competitor on Capital Land POC; concurrent device control for benchmarking; feature differentiation opportunity.
 - [[arm]] — AI agent vendor for autonomous device control; potential collaboration on ontology/orchestration layer.
-- [[bit-deer]] — AI data centre (37 MW Singapore, 5 GW global); POC opportunity scheduled for meeting this week.
-- [[four-seasons]] — Investor property (Singapore + 5 in Indonesia); investor approved POC rollout after holidays.
 
 ## Topics
 
@@ -113,8 +111,6 @@ CEO discussed Wanda/PHE proposal timing (wait until Thursday/Friday), model benc
 - Project: [[keppel-poc]] — Janus transition enables deeper REIT relationship; data monetization opportunity for Keppel REIT portfolio transparency.
 - Project: [[wanda-portfolio]] — Awaiting proposal buy-in from Wanda/PHE; critical for 10-country expansion strategy and investor positioning.
 - Project: [[capital-land-poc]] — Extended to year-end; POC strategy central to Singapore market expansion and transition to Janus.
-- Concept: [[itot-ontology]] — Demo in July; integrates IT/OT data via semantic modelling, dynamic linking, AI auto-labelling; foundation for device orchestration.
-- Concept: [[data-rating]] — NOI transparency dashboard (real-time LOI, OPEX breakdown, agent suggestions) built for Fairfax, adaptable to office/commercial/mall.
 - Vendor: [[johnson-control]] — Concurrent competitor on Capital Land POC; feature differentiation (NOI transparency, green mark, carbon credit) is competitive advantage.
 - Vendor: [[arm]] — AI agent vendor; autonomous device control capability (1,400 phones demo) offers potential ontology/orchestration collaboration.
 - Person: [[li-dung]] — Proposed initial deployment partner for model benchmark; unavailable next four weeks.

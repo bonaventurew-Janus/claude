@@ -135,9 +135,6 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 - Vendor: [[adia]] — Abu Dhabi sovereign fund; conversation shifted to real-time portfolio visibility
 - Vendor: [[dbs]] — courting CFO candidate Steve Monahan
 - Vendor: [[honeywell]] — cited as an example BMS/model vendor Janus benchmarks against
-- Concept: [[streaming-data-economy]] — core thesis: real-time granular data up the capital chain
-- Concept: [[digital-twin]] — data-audit onboarding step for asset data
-- Concept: [[new-lever]] — Bonaventure's positioning concept for AI-created margin beyond legacy levers
 
 ---
 

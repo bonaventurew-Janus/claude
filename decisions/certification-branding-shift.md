@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
-sources: []
-related: [first-cohort-vms-engineers, ai-certification-program, certification-programme]
+sources: [2026-06-03-emma-mccall]
+related: [first-cohort-vms-engineers, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Avoids messaging that current employees need retraining for new AI tools. Instea
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

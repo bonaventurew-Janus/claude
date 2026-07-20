@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-it-meeting]
 related: [fireflies]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Fireflies has been unreliable (sign-on looping, file disappearance) and is expen
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

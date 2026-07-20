@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [ai-ipo-comps-analysis-request]
+sources: [2026-05-11-simar-bonaventure, 2026-02-19-sweden-call, ai-ipo-comps-analysis-request]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,6 @@ In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market A
 
 ## Sources
 
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

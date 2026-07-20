@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 related: [uk-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Six-month visa simpler approval pathway; can reapply if needed. Timing aligns wi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

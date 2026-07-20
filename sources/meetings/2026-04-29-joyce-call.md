@@ -123,9 +123,6 @@ Bonaventure Wong briefed Joyce Woo (joining the company full-time the following 
 - Vendor: [[keppel]] — first/quick-win anchor client target (30+ buildings); ISO compliance path via Croatia
 - Vendor: [[capitaland]] — bigger anchor target that also opens the UK; deliberately deferred until Keppel engagement is finished
 - Vendor: [[pacific-alliance-group]] — co-investment partner in a China PE shopping-mall portfolio discussed as a data-delivery use case
-- Concept: [[iso-9001]] — to be implemented as the company's business-metrics foundation
-- Concept: [[real-time-iso-auditing]] — core productized offering: streaming rather than batched ISO auditing
-- Concept: [[ai-native-organization]] — target operating model layering AI agents on ISO/workflow foundations
 
 ---
 

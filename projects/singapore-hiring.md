@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 sources: [sg-health-accident-insurance-final-recommendation-aia]
-related: [hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, singapore-market-entry, delta-profit-model]
+related: [hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, singapore-market-entry]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -22,7 +22,7 @@ Build the in-market team that lets Singapore stand up as Janus's flag/launch mar
 
 ## Country Head of Commercial
 
-As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Notable framing: the role is positioned as a **financial-data / fintech leadership** hire (~15 years in the financial industry around fintech, Bloomberg / Refinitiv / S&P-style commercial DNA) and an **AI-native** commercial role. Mandate is **profit contribution, not volume**; success measured on incremental profit, NRR (120%+), New Business Floor, data integrity for [[delta-profit-model|Delta Profit]] calculation, and commercial certification. Reports solid-line to the Country CEO, functional-line to the global CCO. This aligns with [[lead-with-financial-data-layer]] (lead with the financial-data layer) and the decision to hire a head of commercial rather than a CCO ([[hire-head-of-commercial-singapore]]).
+As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Notable framing: the role is positioned as a **financial-data / fintech leadership** hire (~15 years in the financial industry around fintech, Bloomberg / Refinitiv / S&P-style commercial DNA) and an **AI-native** commercial role. Mandate is **profit contribution, not volume**; success measured on incremental profit, NRR (120%+), New Business Floor, data integrity for delta-profit-model calculation, and commercial certification. Reports solid-line to the Country CEO, functional-line to the global CCO. This aligns with [[lead-with-financial-data-layer]] (lead with the financial-data layer) and the decision to hire a head of commercial rather than a CCO ([[hire-head-of-commercial-singapore]]).
 
 ## Key decisions
 

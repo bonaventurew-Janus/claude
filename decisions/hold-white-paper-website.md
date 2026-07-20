@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-19-it-meeting]
 related: [2026-05-19-it-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure does not want to redo the existing static website or commit AI/dev r
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

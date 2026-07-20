@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-03-02-admin-support-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -14,3 +14,7 @@ confidence: 0.5
 # Taobao
 
 Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-admin-support-meeting]], it was suggested as a channel for procuring cheaper office supplies — specifically plastic ID card holders, after local quotations (~50 each) were deemed expensive versus alternatives nearer ~15 each. It was named alongside [[temu]] and [[alibaba]] as Chinese platforms to source from, with [[euclid-wong]] suggested as a helper for setting up these platforms.
+
+## Sources
+
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

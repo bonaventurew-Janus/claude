@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
+sources: [2026-05-22-jng-yeau-gid]
 related: [focus-100pct-singapore, singapore-entity-setup, singapore-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ The programme spans both Singapore and the UK, but it started with the Singapore
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`

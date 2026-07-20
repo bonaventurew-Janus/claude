@@ -8,8 +8,8 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: []
-related: [rfq-three-quote-policy]
+sources: [2026-06-17-it-meeting]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Cash is a nightmare for accounts and every item must still be itemised by depart
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

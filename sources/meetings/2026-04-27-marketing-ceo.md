@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Marketing -CEO
 
 **Date:** 2026-04-27
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]], [[dxb-wework-8-cr02-ideahub]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]], [[dxb-wework-cr02-ideahub]]
 **Duration:** 72 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPMXM8VS8Y3BM1KRCAGB0PFX)
 
@@ -125,9 +125,6 @@ Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and ag
 - Person: [[li-hao]] — ADIA-side contact to receive POC documentation
 - Person: [[tom]] — Roundhill team contact whose expectations must be slowed
 - Person: [[roger-reuben]] — prospective client (the Rubens) discussed alongside Michael
-- Concept: [[ai-native]] — central theme: building AI-native internal processes as differentiator and product
-- Concept: [[ocado-model]] — analogy for productizing in-house AI expertise into a consulting/license business
-- Concept: [[iso-9001]] — governance standard requiring three RFQ quotes for procurement
 
 ---
 

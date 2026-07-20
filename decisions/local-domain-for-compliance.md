@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
-sources: []
-related: [company-setup-in-a-box, singapore-entity]
+sources: [2026-06-04-singapore-setup-in-a-box]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: low
@@ -35,3 +35,7 @@ A full local-domain rollout adds cost from a brand perspective, but compliance a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

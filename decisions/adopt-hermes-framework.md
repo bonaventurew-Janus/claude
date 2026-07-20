@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-dxb-office
 decided_by: michael-dxb-office
-sources: []
-related: [agentic-ai, agent-as-a-service, institutional-memory-wiki]
+sources: [2026-06-11-meeting-discussion-with-jon]
+related: [institutional-memory-wiki]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Hermes abstracts away API and provider-specific integrations, providing guard ra
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

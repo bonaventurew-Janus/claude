@@ -103,8 +103,6 @@ A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CL
 - Vendor: [[executive-centre]] — UAE contract being terminated
 - Vendor: [[jll]] — global CEO requested a meeting in London
 - Vendor: [[brainbox]] — competitor discussed for product differentiation
-- Concept: [[digital-twin]] — core product unifying building data points
-- Concept: [[thailand-nomad-visa-contingency]] — engineering relocation contingency plan via UAE nexus
 
 ---
 

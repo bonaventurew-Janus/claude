@@ -17,7 +17,7 @@ extracted_at: '2026-06-16T14:54:46Z'
 language: en
 sensitivity_reason: "Short transcript excerpt discussing Janus decentralized AI model strategy and geopolitical context; no individual PII or confidential financial data."
 ---
-> **Related:** [[localization-strategy]], [[federation-of-models]]
+> **Related:** localization-strategy, federation-of-models
 
 # recording #102-transcript
 

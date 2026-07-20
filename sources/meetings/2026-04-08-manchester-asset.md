@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Manchester asset
 
 **Date:** 2026-04-08
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wong]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]]
 **Duration:** 12 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67)
 

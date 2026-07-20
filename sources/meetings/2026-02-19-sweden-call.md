@@ -116,8 +116,6 @@ A 1:1 strategy call between Bonaventure Wong (Janus principal, speaking from the
 - Person: [[guang]] — Singapore investor to be onboarded once the legal entity is set up
 - Person: [[li-dung]] — former Microsoft / Citadel AI officer hired to build the model team
 - Person: [[vincent]] — Bjorn's startup partner in San Francisco
-- Concept: [[outcome-based-pricing]] — Janus business model: no savings, no fee, 30% of savings delta
-- Concept: [[streaming-payments]] — long-term vision of real-time payment rails for consumers and businesses
 
 ---
 

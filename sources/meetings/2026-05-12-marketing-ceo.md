@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Marketing -CEO
 
 **Date:** 2026-05-12
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[fireflies-notetaker]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]]
 **Duration:** 64 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KQRX7PZVARW56HR9F00YR9Y6)
 
@@ -123,9 +123,6 @@ Bonaventure and Andrew aligned on a go-to-market strategy for Janus in real esta
 - Vendor: [[radisson]] — named as a global prospect
 - Vendor: [[gic]] — Singapore sovereign fund target for Joyce
 - Vendor: [[temasek]] — Singapore sovereign capital target for Joyce
-- Concept: [[b2b2b-co-sell]] — go-to-market model of co-selling/co-marketing with asset-management firms
-- Concept: [[roundtable-luncheon]] — fund-manager roundtable event planned for early July plus a smaller May 18th group
-- Concept: [[white-paper]] — thought-leadership anchor for opening conversations with funds
 
 ---
 

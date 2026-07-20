@@ -6,7 +6,7 @@ created: 2026-06-20
 updated: 2026-06-20
 confidence: high
 sources: [janus-competitor-landscape-hgtft, competitor-analysis-non-traditional-ai]
-related: [htft-paper, physics-first-model, building-generative-operation-simulator, digital-twin-bin-model]
+related: [building-generative-operation-simulator]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -32,10 +32,7 @@ Building energy systems, nuclear reactors, aerospace vehicles, biomedical device
 
 ## Related concepts
 
-- [[htft-paper]] — HGTFT, the model architecture developed for this problem class
 - [[building-generative-operation-simulator]] — applied system for building operations
-- [[physics-first-model]] — design philosophy
-- [[digital-twin-bin-model]] — digital twin framing for physical system modeling
 
 ## Sources
 

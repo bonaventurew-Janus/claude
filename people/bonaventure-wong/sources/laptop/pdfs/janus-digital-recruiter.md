@@ -1,5 +1,5 @@
 ---
-related: [real-asset-intelligence, agentic-ai, ai-native-methodology, outcome-based-pricing]
+related: []
 sensitivity_reason: 'external recruitment-partner talking-points briefing; public-facing brand/positioning + quotable proof figures; no comp/candidate names/fundraise/cap-table/named clients'
 type: source
 source_type: laptop

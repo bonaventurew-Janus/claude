@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-12-marketing-ceo]
 related: [adia, 2026-05-12-marketing-ceo, do-not-alter-persegi-deck, summarize-persegi-and-layer-janus]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ The materials Persegian sent were not up to the standard Janus would hand to ADI
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

@@ -98,9 +98,6 @@ Bonaventure Wong held an intro call with EY (Mohamed Araji, Gianmaria Favaloro, 
 
 - Vendor: [[ey]] — tax advisory firm leading the engagement; three EY advisors on the call
 - Person: [[ann-greed]] — Janus finance lead Bonaventure will introduce to take the lead on the tax work
-- Concept: [[qualifying-free-zone-person]] — core UAE 0% tax status discussed throughout
-- Concept: [[transfer-pricing]] — EY (Prashant) to advise on arm's-length recharges between entities
-- Concept: [[ip-licensing-structure]] — centralising 100% of IP in ADGM holding and licensing to subsidiaries
 - Vendor: [[adgm]] — Abu Dhabi free zone where the holding company sits
 - Vendor: [[dwtc]] — Dubai free zone operating entity with ~30 staff
 - Person: [[adia]] — UAE client whose portfolio sits in a non-territorial-rights country, prompting revenue-centralisation pause

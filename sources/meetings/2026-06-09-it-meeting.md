@@ -84,7 +84,7 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 
 ## Blockers
 
-- M365 licenses expire on Monday 2026-06-16 and require payment this week to maintain service continuity. (blocks: [[m365-licensing]]; owner: @andrey-timokhov)
+- M365 licenses expire on Monday 2026-06-16 and require payment this week to maintain service continuity. (blocks: m365-licensing; owner: @andrey-timokhov)
 - Fireflies reliability issues (looping, file disappearance) are blocking effective use of the tool and require urgent debugging or replacement evaluation. (blocks: [[fireflies]]; owner: @michael-bruck)
 
 ## Tool mentions
@@ -92,11 +92,9 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 - [[microsoft-365]] — Monthly licensing costs and payment approval process
 - [[asus]] — Primary laptop vendor with price increases and availability concerns
 - [[dell]] — Alternative laptop vendor being considered as contingency
-- [[1password]] — Password manager with low adoption and high cost, under review for replacement
 - [[monday-com]] — Subscription tool with single sign-on integration
 - [[slack]] — Single sign-on integration with IT infrastructure
 - [[fireflies]] — Meeting recording tool experiencing reliability issues, may be replaced
-- [[whisper]] — Alternative to Fireflies being evaluated
 
 ## Topics
 
@@ -114,7 +112,6 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 - Person: [[michael-bruck]] — Tasked with debugging Fireflies issues and evaluating alternatives
 - Vendor: [[asus]] — Primary laptop supplier with price increases and potential stock constraints
 - Vendor: [[dell]] — Alternative laptop vendor being considered
-- Concept: [[per-seat-cost-model]] — Budget methodology linking per-seat costs to headcount planning
 
 ---
 

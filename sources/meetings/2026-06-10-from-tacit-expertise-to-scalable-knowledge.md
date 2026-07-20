@@ -84,8 +84,6 @@ Michael and Bonaventure discussed codifying Rosa's tacit solution-architecture e
 - Person: [[rosa]] — solution architect whose tacit expertise is the primary subject; not on the call; meeting with her scheduled Mon/Tue — no last name in transcript, needs stub
 - Person: [[andrew-soane]] — mentioned as prior recipient of equivalent AI knowledge package for marketing
 - Vendor: [[keppel]] — named as the deployment target for the solution-architecture AI tool
-- Concept: [[tacit-knowledge-codification]] — central methodology theme of the meeting
-- Concept: [[tree-search-decision-model]] — identified as the underlying structure for solution-architecture recommendations
 
 ---
 

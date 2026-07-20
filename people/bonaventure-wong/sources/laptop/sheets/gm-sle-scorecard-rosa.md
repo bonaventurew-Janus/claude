@@ -17,7 +17,7 @@ extracted_at: '2026-06-24T08:03:05Z'
 language: en
 sensitivity_reason: "Vendor-neutral BCA Green Mark 2021 SLE evaluation scorecard (Rosa is a version codename); Janus methodology IP with no cap-table, personal HR, or ownership data."
 ---
-> **Related:** [[iso-standard]], [[real-asset-intelligence]], [[keppel-poc]]
+> **Related:** iso-standard, real-asset-intelligence, [[keppel-poc]]
 
 # GM_SLE_Scorecard_Rosa
 

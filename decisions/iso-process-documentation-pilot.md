@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-16-ai-native-ceo]
 related: [iso-compliance, iso-programme, iso-process-mapping]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Current process articulation is bottleneck. ISO lead will establish methodology 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

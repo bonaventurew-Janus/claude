@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-strategic-planning-marketing-recruitment]
 related: [andrew-builds-8-slide-investor-deck, analyst-relations-strategy, marketing-roles-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Messaging is bottleneck for all downstream marketing activities (case study, vid
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [certify-integrators-not-deploy-hardware, asset-light-operations, ai-certification-program, engineer-gig-economy, keppel]
+sources: [2026-04-08-bonaventureahmed]
+related: [certify-integrators-not-deploy-hardware, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ As an AI-native, lean company Janus wants to avoid low-margin, high-labor integr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`

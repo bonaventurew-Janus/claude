@@ -8,8 +8,8 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
-related: [corporate-identity, janus-digital-logo-lockup]
+sources: [2026-06-17-druul-creative-work]
+related: [janus-digital-logo-lockup]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Druul offered too many variety executions; a hybrid and a web-carousel style do 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

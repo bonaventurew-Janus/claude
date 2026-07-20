@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: []
-related: [per-market-budgeting, singapore-first-strategy, separate-entity-budgets, focus-singapore-primary-market]
+related: [separate-entity-budgets, focus-singapore-primary-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -37,7 +37,5 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 
 ## Related
 
-- Concept: [[singapore-first-strategy]] — strategic rationale for Singapore as primary market
-- Concept: [[per-market-budgeting]] — each market carries its own hiring budget
 - Decision: [[focus-singapore-primary-market]] — earlier decision establishing Singapore priority
 - Decision: [[separate-entity-budgets]] — per-entity financial structure that this hiring approach serves

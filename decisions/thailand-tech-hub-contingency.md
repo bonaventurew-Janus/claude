@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [thailand-nomad-visa-contingency, singapore-continuity-base, emphasize-singapore-uk-pause-uae]
+sources: [2026-04-08-bonaventureahmed]
+related: [emphasize-singapore-uk-pause-uae]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Most technical staff are Asia-based and unwilling to come to UAE due to the war.
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`

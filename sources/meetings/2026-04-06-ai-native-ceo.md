@@ -118,8 +118,6 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 - Vendor: [[notion]] — operations log of standups and issues
 - Project: [[ai-registry]] — 53-tool registry tracked in Linear, the week's main work
 - Project: [[town-hall-ai-showcase]] — agreed mini-project to showcase AI-native capability to the org
-- Concept: [[ai-native-methodology]] — transcribe-to-records playbook to roll out across departments
-- Concept: [[daily-standup]] — software-style standup methodology proposed for other groups
 
 ---
 

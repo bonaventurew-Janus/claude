@@ -7,8 +7,8 @@ updated: 2026-06-14
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [hgtft-neurips2025]
-related: [building-generative-operation-simulator, htft-paper, multiphysics-time-series-forecasting, physics-first-model]
+sources: [2026-06-05-stanley, hgtft-neurips2025]
+related: [building-generative-operation-simulator, multiphysics-time-series-forecasting]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`

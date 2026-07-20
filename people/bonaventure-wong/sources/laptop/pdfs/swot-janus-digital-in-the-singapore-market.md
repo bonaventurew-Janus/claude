@@ -18,9 +18,8 @@ language: unknown
 needs_translation: true
 sensitivity_reason: "SWOT analysis for Janus Digital in Singapore; pdftotext extracted no body content; strategy framework document, no individual PII or deal economics."
 ---
-> **Related:** [[singapore-market-entry]], [[singapore-entity]]
+> **Related:** [[singapore-market-entry]], singapore-entity
 
 # SWOT — Janus Digital in the Singapore market
 
 _Extracted from `Downloads/SWOT — Janus Digital in the Singapore market.pdf` on 2026-06-16._
-

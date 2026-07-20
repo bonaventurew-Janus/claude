@@ -37,7 +37,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Decisions
 
-(populated by meeting parser — list of `[[decision-slug]]` with one-line description)
+(populated by meeting parser — list of `decision-slug` with one-line description)
 
 ## Action items
 

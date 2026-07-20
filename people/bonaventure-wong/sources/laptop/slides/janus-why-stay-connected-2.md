@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\slides\_media\janus-why-stay-
 language: en
 sensitivity_reason: "Duplicate extraction of Janus Why Stay Connected slide; identical content; no PII or confidential financials."
 ---
-> **Related:** [[outcome-based-ai]], [[real-time-audit]]
+> **Related:** outcome-based-ai, real-time-audit
 
 # Downloads — Janus_Why_Stay_Connected
 

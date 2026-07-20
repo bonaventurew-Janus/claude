@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\slides\_media\janus-digital-s
 language: en
 sensitivity_reason: "Singapore investment deck (PPTX) intended for investor audiences; contains market data, Keppel POC details, and financial projections but no personal salary or private data."
 ---
-> **Related:** [[janus]], [[keppel]], [[singapore-market-entry]], [[capital-raising]], [[outcome-based-model]], [[physics-based-ai]]
+> **Related:** [[janus]], [[keppel]], [[singapore-market-entry]], [[capital-raising]], outcome-based-model, physics-based-ai
 
 # Janus_Digital_Singapore_Investment_Deck
 
@@ -1290,4 +1290,3 @@ Follow-on capacity for regional expansion
 
 
 Building Intelligence, Autonomously
-

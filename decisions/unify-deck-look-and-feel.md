@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: []
-related: [board-to-investment-committee, drop-energy-price-risk-slide, janus-first-persegy-last, claude-api]
+related: [board-to-investment-committee, drop-energy-price-risk-slide, janus-first-persegy-last]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -40,4 +40,3 @@ The package should feel like a single Janus-branded deliverable rather than brok
 - Decision: [[board-to-investment-committee]] — companion reframing decision
 - Decision: [[drop-energy-price-risk-slide]] — companion energy-risk removal
 - Decision: [[janus-first-persegy-last]] — companion ordering decision
-- Vendor: [[claude-api]] — the Claude deck skill used for consistent styling

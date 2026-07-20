@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-continuity-base, singapore-entity, bonaventure-wong]
+sources: [2026-03-01-emergency-meeting]
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Singapore is already set up (office, bank account opening in progress), there is
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`

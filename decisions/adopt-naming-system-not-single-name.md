@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
+sources: [2026-05-12-marketing-ceo]
 related: [andrew-soane, michael-bruck, 2026-05-12-marketing-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ A naming system scales across future market-specific MEOS variants and other off
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

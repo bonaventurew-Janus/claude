@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\strategic-market-
 language: en
 sensitivity_reason: "Market intelligence research report on Spain commercial real estate and autonomous building technology; department-shareable strategic analysis."
 ---
-> **Related:** [[proptech]], [[outcome-based-revenue-model]], [[digital-twin]]
+> **Related:** proptech, outcome-based-revenue-model, digital-twin
 
 # Strategic Market Intelligence Report_ Spain Commercial Real Estate & Autonomous Building Technology
 

@@ -18,7 +18,7 @@ extraction_truncated: true
 language: en
 sensitivity_reason: "Public-domain expert research report on Singapore TFEC sectoral data (2014–2024); no credentials, PII, or personal financial content."
 ---
-> **Related:** [[mas-singapore]], [[singapore-market]], [[esg-sustainability-reporting]], [[carbon-credit-auditing]], [[data-provenance]]
+> **Related:** [[mas-singapore]], [[singapore-market]], esg-sustainability-reporting, carbon-credit-auditing, data-provenance
 
 # Strategic Analysis of Singapore’s Total Final Energy Consumption_ Sectoral Dynamics, Vectors, and Methodologies (2014–2024)
 

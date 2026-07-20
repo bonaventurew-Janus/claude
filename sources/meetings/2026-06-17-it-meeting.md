@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # IT Meeting
 
 **Date:** 2026-06-17
-**Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-dxb-office]], [[dhyeym-internal]]
+**Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyeym-internal]]
 **Duration:** 88 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTJSQ8K9A3RG4WQWAEMT5MJV)
 
@@ -96,11 +96,8 @@ IT-Ops walked Bonaventure through office infrastructure, licensing, hardware pro
 - [[logitech]] — conferencing bar/camera being trialled; smaller unit incoming for testing
 - [[monday-com]] — invitation sent to Bonaventure; he confirmed accepting it
 - [[slack]] — marketplace leave/vacation apps evaluated to replace in-house app; IT to support
-- [[simplest-tracker]] — candidate Slack marketplace leave tracker to replace the in-house app
-- [[logmein-resolve]] — remote-access licensing; third licence approved for Singapore edge server
 - [[fireflies]] — admin meetings were visible to everyone; privacy settings need tightening
 - [[hostinger]] — where the in-house leave app is hosted; cited as patchwork infrastructure
-- [[resend]] — email service the in-house leave app depends on
 - [[obsidian]] — Bonaventure's knowledge base reading Fireflies/Slack, cited as a model to emulate
 
 ## Topics
@@ -125,8 +122,6 @@ IT-Ops walked Bonaventure through office infrastructure, licensing, hardware pro
 - Vendor: [[microlabs]] — current laptop vendor whose price rose to ~7k with Windows Home
 - Vendor: [[almond]] — alternate laptop vendor quoting ExpertBook P5 enterprise hardware
 - Vendor: [[difc]] — innovation hub offering rental/visa/licensing incentives for relocation
-- Concept: [[ai-monitoring-agents]] — proposed per-person self-monitoring agents and agents-as-a-service
-- Concept: [[software-adoption-process]] — IT to define business-owner-driven request/evaluation process for new software
 
 ---
 

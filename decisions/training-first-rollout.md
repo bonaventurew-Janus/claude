@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-12-ai-native-ceo]
 related: [michael-bruck, emma-mccall, 2026-05-12-ai-native-ceo, crm-off-critical-path]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Training has much fuller existing documentation and an incoming head of training
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

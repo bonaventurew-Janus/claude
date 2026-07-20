@@ -87,18 +87,11 @@ Bonaventure introduced Michael (AI-native team at DXB) and Jono Austin (Australi
 
 ## Tool mentions
 
-- [[claude-api]] — Core LLM for institutional memory wiki, presentation generation, and agentic AI
 - [[linear]] — Project tracking system replacing Jira, integrates with meeting transcripts for automated task/project updates
 - [[gemini]] — Alternative LLM tested alongside Claude for institutional memory tasks
-- [[hermes]] — Agentic framework being evaluated for multi-provider integration and enterprise guard rails
-- [[nanoplan]] — Containerized agent framework for safer non-technical user access via Slack
-- [[twenty-crm]] — Open-source CRM being adopted for marketing and sales, replacing Salesforce
 - [[cloudflare]] — Recommended for lightweight static site hosting with workers for content management
 - [[github]] — Version control and sync mechanism for markdown wiki, push/pull workflow for multi-user collaboration
 - [[slack]] — UI layer for accessing institutional memory and agent-driven workflows
-- [[markdown]] — Core file format for all institutional knowledge, linting, and progressive discovery in the wiki system
-- [[anthropic-sdk]] — Planned framework for building agents directly instead of relying on Claude Code wrappers
-- [[temporal]] — Commercial open-source workflow engine referenced as successful monetization model for developer tools
 
 ## Topics
 
@@ -121,9 +114,6 @@ Bonaventure introduced Michael (AI-native team at DXB) and Jono Austin (Australi
 - Vendor: [[cloudflare]] — Recommended infrastructure for global website and content management
 - Vendor: [[linear]] — Project tracking system replacing Jira, integrates with memory system
 - Person: [[jono-austin]] — External advisor on fintech architecture, open-source adoption, Hermes evaluation
-- Concept: [[continual-learning-llm]] — Core concept replacing RAG: knowledge distills and improves with each meeting ingestion
-- Concept: [[on-device-inference]] — Edge-based AI processing on individual and department levels before cloud aggregation
-- Concept: [[markdown-knowledge-base]] — Simple, transparent, lintable file format for institutional memory instead of proprietary databases
 
 ---
 

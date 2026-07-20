@@ -89,8 +89,6 @@ Strategic discussion with Steve Gray (external tech/gaming expert) on Janus's AI
 
 - Project: [[janus-platform-reit]] — Primary focus of conversation; AI-optimized real estate platform targeting REIT operators
 - Person: [[rosa]] — Domain expert from sister companies; to be engaged for follow-up discussion on legacy system integration and platform design
-- Concept: [[digital-twin]] — Core method: building digital twins with simulated/real data for audit, training, and customer optimization scenarios
-- Concept: [[moat-through-certification]] — Strategy to build vendor lock-in via field engineer upskilling and union-aligned training programs
 
 ---
 

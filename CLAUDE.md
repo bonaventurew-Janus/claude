@@ -38,7 +38,7 @@ This naming signals the gravity of the system (this isn't a tracker; it's the in
 
 ### Domain generalisability
 
-This schema is portable across departments. What stays constant: kebab-case file naming, frontmatter discipline, low/high-stakes ingest split, slug-form `[[wikilinks]]`, the inbox-as-intake flow, the lint cadence, the per-source-type ingest rules, the brief-shape guidance in §6.
+This schema is portable across departments. What stays constant: kebab-case file naming, frontmatter discipline, low/high-stakes ingest split, slug-form `wikilinks`, the inbox-as-intake flow, the lint cadence, the per-source-type ingest rules, the brief-shape guidance in §6.
 
 What's per-domain: the entity vocabulary and the system-of-record map (see end of §1). Each domain vault ships its own `CLAUDE.md` derived from this template with placeholders substituted at bootstrap time.
 
@@ -230,7 +230,7 @@ captured_by: bonaventure-wong   # provenance — whose contribution / ingest pro
 confidence: high | medium | low | rumor   # for vendor / pulse / brief
 sensitivity: dept | self | confidential   # for source pages (set by Phase 5 enrichment)
 sources: [karpathy-llm-wiki, 2026-04-22-vendor-eval-cursor]   # source slugs
-related: [linear, q3-rebrand]   # other vault page slugs — PLAIN slugs, never [[wikilink]] syntax
+related: [linear, q3-rebrand]   # other vault page slugs — PLAIN slugs, never wikilink syntax
 ---
 ```
 
@@ -247,7 +247,7 @@ related: [linear, q3-rebrand]   # other vault page slugs — PLAIN slugs, never 
 - `confidence` is required for `vendor`, `pulse`, `brief`.
 - `sensitivity` is set on per-person source pages by the Phase 5 enrichment subagent. `self` and `confidential` items are routed to `people/<slug>/private/` by the Phase 6 applier.
 - `sources` lists the slugs (not paths) of items that informed the page. Update when new sources reinforce or contradict the page.
-- `related` lists vault page slugs (any folder) for explicit cross-linking. **Plain slugs only in YAML** — no `[[wikilink]]` syntax (brackets break the parser). Use Obsidian-style `[[wikilinks]]` in the body too — both are useful.
+- `related` lists vault page slugs (any folder) for explicit cross-linking. **Plain slugs only in YAML** — no `wikilink` syntax (brackets break the parser). Use Obsidian-style `wikilinks` in the body too — both are useful.
 
 ### Department vocabulary (locked)
 
@@ -267,8 +267,8 @@ The frontmatter fields collectively encode this vault as a **four-graph structur
 
 | Edge type | Frontmatter encoding | Body encoding | Example query it answers |
 |---|---|---|---|
-| **Entity** | `departments`, `owner`, `decided_by`, `captured_by`; `related` when the target is a person / department / vendor / client | `[[person]]` / `[[department]]` / `[[vendor]]` wikilinks | "Every decision Bonaventure Wong has touched." |
-| **Semantic** | `related` when the target is a concept / brief / project | `[[concept]]` wikilinks; `## Adjacent concepts` sections; `## Related` footers | "What do we know about <topic>?" |
+| **Entity** | `departments`, `owner`, `decided_by`, `captured_by`; `related` when the target is a person / department / vendor / client | `person` / `department` / `vendor` wikilinks | "Every decision Bonaventure Wong has touched." |
+| **Semantic** | `related` when the target is a concept / brief / project | `concept` wikilinks; `## Adjacent concepts` sections; `## Related` footers | "What do we know about <topic>?" |
 | **Temporal** | `created`, `updated`; date-prefixed slugs for `decision` / `lesson` / `pulse` | Dated body claims ("As of 2026-05-13, …") | "What changed between April and May?" |
 | **Causal** | `sources` (precedent pages); chains of decision / lesson links via `related` | `## Why` / `## Evidence` sections; explicit "supersedes" prose; decision-record templates | "Why did we reject <vendor>?" |
 
@@ -316,7 +316,7 @@ The Obsidian Git plugin executes pull/commit/push automatically while the vault 
 - Updating an existing entity/concept/project page with new factual content from the source.
 - Adding a new `pulse/` entry (always atomic, always reversible).
 - Adding source slugs to a page's `sources:` frontmatter.
-- Adding `[[wikilinks]]` between existing pages.
+- Adding `wikilinks` between existing pages.
 - Creating a new source file in `sources/` or under `people/<slug>/sources/`.
 
 **High-stakes — file a `questions/` page for Bonaventure Wong's review before acting:**
@@ -420,9 +420,9 @@ Track ingest count by counting `^## \[.*\] ingest` lines in `log.md` after the m
 Lint pass checks:
 1. **Contradictions** — pages that disagree on facts. Flag pairs.
 2. **Stale claims** — pages whose `updated` field is older than the most recent source about that topic. Flag for refresh.
-3. **Orphan pages** — pages with no `related` references and no inbound `[[wikilinks]]`. Decide: keep, link, or archive.
+3. **Orphan pages** — pages with no `related` references and no inbound `wikilinks`. Decide: keep, link, or archive.
 4. **Missing pages** — concepts/entities/people mentioned across multiple pages but lacking their own page. Propose creation (as `questions/` escalations).
-5. **Broken references** — `related:` slugs and `[[wikilinks]]` that point to non-existent files.
+5. **Broken references** — `related:` slugs and `wikilinks` that point to non-existent files.
 6. **Frontmatter compliance** — pages missing required fields per type.
 7. **Question aging** — questions older than 30 days that have accumulated 3+ supporting sources are candidates for promotion to brief.
 8. **Unresolved escalations** — `questions/ingest-*.md` pages older than 14 days waiting on the curator.
@@ -441,9 +441,9 @@ Output a lint report to a single page named `pulse/YYYY-MM-DD-lint.md` (lint rep
 - **Terse and concrete.** Prose over bullets unless the content is genuinely a list.
 - **Date claims.** "As of 2026-05-06, …". Anything that could go stale gets a date.
 - **Cite sources.** Reference source slugs in `sources:` frontmatter and inline where load-bearing: "Per `karpathy-llm-wiki`, …".
-- **Cross-link liberally.** Use `[[wikilinks]]` for any vault entity, concept, project, decision mentioned. Cross-references are half the value of the vault.
-- **Use slug form for `[[wikilinks]]`.** Always link to the kebab-case slug (`[[llm-wiki]]`), optionally with a display alias (`[[llm-wiki|LLM Wiki]]`) when capitalisation matters in prose. Never use the title form alone (`[[LLM Wiki]]`) — it relies on Obsidian's title-matching heuristics and is harder to grep.
-- **In `related:` frontmatter, use plain slugs.** Never `[[wikilink]]` syntax inside the YAML list — the brackets break the parser. Correct: `related: [fireflies, llm-wiki, standup]`. Incorrect: `related: [[fireflies]], [[llm-wiki]]`.
+- **Cross-link liberally.** Use `wikilinks` for any vault entity, concept, project, decision mentioned. Cross-references are half the value of the vault.
+- **Use slug form for `wikilinks`.** Always link to the kebab-case slug (`llm-wiki`), optionally with a display alias (`llm-wiki`) when capitalisation matters in prose. Never use the title form alone (`[[LLM Wiki]]`) — it relies on Obsidian's title-matching heuristics and is harder to grep.
+- **In `related:` frontmatter, use plain slugs.** Never `wikilink` syntax inside the YAML list — the brackets break the parser. Correct: `related: [fireflies, llm-wiki, standup]`. Incorrect: `related: [[fireflies]], llm-wiki`.
 - **Hedge appropriately.** Use `confidence` frontmatter and inline hedges ("likely", "reportedly", "unconfirmed") for vendor/pulse claims.
 - **Don't paraphrase to fill space.** A 3-sentence vendor page is fine if 3 sentences is what's known.
 - **Never quote sources at length.** Summarize. Brief direct quotes (under 15 words) only when wording matters.

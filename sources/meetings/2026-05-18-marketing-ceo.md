@@ -119,7 +119,6 @@ Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a t
 - Person: [[seymour]] — lawyer ccd on the Dril SOW work
 - Person: [[emma]] — team member joining 1st of July, relevant to training timeline
 - Vendor: [[keppel]] — client/partner taking on Adia-related work, cited as existing workload
-- Concept: [[batch-to-streaming-economy]] — Joyce's framing of Janus's core purpose
 
 ---
 

@@ -98,9 +98,6 @@ An ISO-implementation working session reviewing how the AI Operations department
 
 ## Related
 
-- Concept: [[iso-implementation]] — primary subject of the meeting
-- Concept: [[document-control-convention]] — main unresolved debate (A/M/E classification, versioning, naming)
-- Concept: [[janus-brain]] — vision of company-wide rolled-up Obsidian vaults discussed at length
 - Vendor: [[obsidian]] — core vault/memory layer, discussed materially
 - Vendor: [[claude-code]] — reads/writes the vault; central to workflow
 - Person: [[simon-tarskih]] — ISO programme facilitator whose 20-document requirements drive the template; sign-off pending

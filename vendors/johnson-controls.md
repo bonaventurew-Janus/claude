@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [oue-reit-introduction-july-26, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts]
+sources: [2026-06-10-druul-creative-presentation, oue-reit-introduction-july-26, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -15,6 +15,7 @@ confidence: 0.5
 
 ## Sources
 
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
 - [[bca-greenmark-2021-nrb-scoring-breakdown-2]] — `people/bonaventure-wong/sources/laptop/sheets/bca-greenmark-2021-nrb-scoring-breakdown-2.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`

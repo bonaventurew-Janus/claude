@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-03-nelsons-legal]
 related: [set-up-cayman-holdco-now, separate-entity-budgets, connect-foundation-to-opco]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Keeping OpCos in UAE preserves tax efficiency and substance on development since
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`

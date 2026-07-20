@@ -7,7 +7,7 @@ updated: 2026-06-15
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [finance-package-to-ceo]
+sources: [2026-06-15-catchup-grey-b, finance-package-to-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
 - [[finance-package-to-ceo]] — `people/bonaventure-wong/sources/laptop/pdfs/finance-package-to-ceo.md`

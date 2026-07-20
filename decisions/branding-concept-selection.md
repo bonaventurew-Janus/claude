@@ -8,8 +8,8 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [brand-identity-refresh, druul-creative]
+sources: [2026-06-11-branding-concept-discussion]
+related: [druul-creative]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Concept One better communicates Janus's core value proposition: simplifying comp
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`

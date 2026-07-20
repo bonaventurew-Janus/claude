@@ -11,7 +11,7 @@ status: active
 confidence: high
 captured_by: claude
 sources: [anthropic-singapore-office]
-related: [gic, anthropic-api, singapore-first-strategy, singapore-entity]
+related: [gic, anthropic-api]
 ---
 # Anthropic stands up a Singapore presence
 
@@ -21,7 +21,7 @@ Singapore's GIC ([[gic]]) is a major Anthropic backer — first invested Sept 20
 
 ## Why this matters to Office of CEO
 
-Janus's vendor stack is Anthropic-heavy ([[anthropic-api]], [[claude]], Claude Code / cowork power the Prime Radiant itself), and Janus's [[singapore-first-strategy]] / [[singapore-entity]] build-out shares the same geography. A local Anthropic presence is a watch-item on three fronts: (1) regional support/SLA and possible local commercial terms for our API spend; (2) a recruiting-market signal as frontier labs compete for Singapore AI talent; (3) the GIC linkage ties our primary AI vendor to Singapore's sovereign-wealth apparatus, relevant to any state-adjacent positioning.
+Janus's vendor stack is Anthropic-heavy ([[anthropic-api]], [[claude]], Claude Code / cowork power the Prime Radiant itself), and Janus's singapore-first-strategy / singapore-entity build-out shares the same geography. A local Anthropic presence is a watch-item on three fronts: (1) regional support/SLA and possible local commercial terms for our API spend; (2) a recruiting-market signal as frontier labs compete for Singapore AI talent; (3) the GIC linkage ties our primary AI vendor to Singapore's sovereign-wealth apparatus, relevant to any state-adjacent positioning.
 
 ## What to watch
 

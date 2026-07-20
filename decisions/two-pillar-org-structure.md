@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-two-pillar-organisational-strategy]
 related: [no-local-marketing-hire, sector-driven-commercial-directors]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Keeping local offices lean and focused avoids duplication of shared-service role
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

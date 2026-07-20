@@ -85,7 +85,6 @@ Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions
 
 - Vendor: [[druul-creative]] — agency whose two brand proposals are the primary subject of the meeting
 - Person: [[michael-bruck]] — Andrew walked Michael through Concept one; Michael likened it to Apple
-- Concept: [[brand-identity-refresh]] — overall subject is the Janus brand identity direction
 - Vendor: [[fireflies]] — referenced as a gradient styling example on screen
 
 ---

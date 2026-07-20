@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
-sources: []
-related: [ai-native-office, ai-native-office-hiring, candidate-evaluation-workflow, michael-bruck]
+sources: [2026-02-18-hiring-for-ai-native-office]
+related: [michael-bruck]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ A CS graduate will already have substantial coding experience from university, a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

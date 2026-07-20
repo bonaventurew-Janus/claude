@@ -16,14 +16,14 @@ category: docs
 extracted_with: pandoc
 extracted_at: '2026-07-09T13:04:29Z'
 language: en
-related: [asset-light-operations, noi-net-operating-income, real-asset-intelligence]
+related: []
 ---
 
 # PE Asset-Light KPI Drivers - Master Framework
 
 _Extracted from `Downloads/PE Asset-Light KPI Drivers - Master Framework.docx` on 2026-07-09._
 
-> Related: [[asset-light-operations]], [[noi-net-operating-income]], [[real-asset-intelligence]]
+> Related: asset-light-operations, noi-net-operating-income, real-asset-intelligence
 
 
 **ASSET-LIGHT REAL ESTATE MANAGEMENT**
@@ -905,4 +905,3 @@ Private Equity Investments in Asset-Light Real Estate Management”
 Financial Performance Guides, McKinsey, Software Equity Group, EY Exit
 
 Readiness Study, NAA, Goodwin PE Deal Database, BCG).*
-

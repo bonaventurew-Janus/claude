@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-04-21-marketing]
 related: [andrew-soane, drop-monitor-from-messaging]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure preferred A's 'sensing, reasoning' granularity over B's more softwar
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`

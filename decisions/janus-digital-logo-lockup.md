@@ -8,8 +8,8 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [corporate-identity, two-master-brand-designs]
+sources: [2026-06-17-druul-creative-work]
+related: [two-master-brand-designs]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Both reviewers were happy with the lockup; moving from 'Janus' to 'Janus Digital
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

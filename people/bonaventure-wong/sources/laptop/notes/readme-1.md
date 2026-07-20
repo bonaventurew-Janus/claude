@@ -17,7 +17,7 @@ extracted_at: '2026-06-24T13:03:44Z'
 language: en
 sensitivity_reason: "canonical public repo doc — README v2.1 for internal Janus HTML deck tooling bundle; brand rule against writing 'Private and confidential' is instructional copy, not a confidentiality marker"
 ---
-> **Related:** [[andrew-soane]], [[html-output-format]], [[corporate-identity]], [[google-shared-drive]], [[claude-projects]]
+> **Related:** [[andrew-soane]], html-output-format, corporate-identity, [[google-shared-drive]], [[claude-projects]]
 
 # README (1)
 

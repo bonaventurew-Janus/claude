@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-22-stanley]
 related: [use-safe-note-for-round, set-up-cayman-holdco-now, opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Ensures Dr. Jang is in structural legal control, gives investors a clear connect
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

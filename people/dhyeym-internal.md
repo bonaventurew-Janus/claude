@@ -32,4 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-  - Evidence: dees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-dxb-office]], [[dhyeym-internal]] **Duration:** 88 min **Fireflies:** [original meeting](https://app.firef
+  - Evidence: dees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyeym-internal]] **Duration:** 88 min **Fireflies:** [original meeting](https://app.firef

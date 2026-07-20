@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-12-marketing-ceo]
 related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
-sources: []
-related: [ai-encapsulated-standards, iso-compliance, iso-standard]
+sources: [2026-05-19-iso-discussion]
+related: [iso-compliance]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ The input/source/output is the reusable 'capsule' the skill must protect; activi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`

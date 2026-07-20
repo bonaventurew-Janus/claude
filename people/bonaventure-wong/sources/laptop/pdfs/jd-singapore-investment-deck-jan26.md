@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\jd-singapore-inve
 language: en
 sensitivity_reason: "Investor pitch deck for Singapore market entry — public-facing investment material with financial projections and market data; no personal or sensitive corporate governance data."
 ---
-> **Related:** [[keppel-poc]], [[janus-digital-singapore]], [[b2b2b]], [[physics-based-ai]], [[singapore-market-entry]], [[capital-raising]]
+> **Related:** [[keppel-poc]], [[janus-digital-singapore]], b2b2b, physics-based-ai, [[singapore-market-entry]], [[capital-raising]]
 
 # JD_Singapore_Investment_Deck_JAN26
 

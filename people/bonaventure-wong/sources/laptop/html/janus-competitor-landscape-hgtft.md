@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\janus-competitor-
 language: en
 sensitivity_reason: "Internal competitor-positioning slide deck for Janus Digital describing the HGTFT architecture and its market position; classifies public third-party competitors only, no deal economics or confidential financials."
 ---
-> **Related:** [[hgtft]], [[building-generative-operation-simulator]], [[physics-based-ai]], [[multiphysics-time-series-forecasting]], [[singapore-first-strategy]]
+> **Related:** hgtft, [[building-generative-operation-simulator]], physics-based-ai, [[multiphysics-time-series-forecasting]], singapore-first-strategy
 
 # janus-competitor-landscape-hgtft
 

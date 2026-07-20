@@ -91,7 +91,6 @@ Bonaventure and Jehad discussed Prime Radiant knowledge-base architecture, orpha
 - [[monday-com]] — Potential shared substrate for cross-departmental data sharing; alternative to direct Prime Radiant federation
 - [[slack]] — Potential UI component for cloud-hosted Prime Radiant; currently mentioned for team communication
 - [[hostinger]] — Current VPS provider for leave-request automation dev server; proposed for initial cloud-hosted Prime Radiant MVP
-- [[headless-obsidian]] — Technical approach for running Obsidian server-side without GUI for cloud deployment
 
 ## Topics
 
@@ -114,8 +113,6 @@ Bonaventure and Jehad discussed Prime Radiant knowledge-base architecture, orpha
 - Person: [[andrew-soane]] — using Janus-branded deck-generation skill; CRM vendor evaluation discussion deferred to him
 - Person: [[euclid-wong]] — IT-Ops; blocking on leave-request automation production verification; involved in server setup
 - Person: [[andrey-timokhov]] — IT-Ops; coordinating leave-request automation production deployment with Euclid
-- Concept: [[continual-learning-network-effect]] — strategic theme: knowledge base strengthens over time as client data and research loop back in; creates lock-in
-- Concept: [[ai-with-asset-managers]] — core REIT thesis: asset managers with AI will outcompete and acquire those without; tax margin erosion is key driver
 
 ---
 

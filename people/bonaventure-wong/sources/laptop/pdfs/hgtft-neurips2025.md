@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\hgtft-neurips2025
 language: en
 sensitivity_reason: "Technical/academic NeurIPS 2025 paper on HGTFT model architecture; no PII, no compensation, no corporate-governance content."
 ---
-> **Related:** [[htft-paper]], [[physics-first-model]], [[ai-for-the-physical-world]], [[world-model-evaluation]], [[digital-twin-bin-model]]
+> **Related:** htft-paper, physics-first-model, ai-for-the-physical-world, [[world-model-evaluation]], digital-twin-bin-model
 
 # HGTFT_NeurIPS2025
 

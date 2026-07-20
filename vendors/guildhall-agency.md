@@ -7,7 +7,7 @@ updated: 2026-03-12
 status: active
 confidence: low
 sources: []
-related: [guildhall, rnp-guildhall, rami-naim]
+related: [guildhall, rami-naim]
 audience: department
 captured_by: bonaventure-wong
 departments: []

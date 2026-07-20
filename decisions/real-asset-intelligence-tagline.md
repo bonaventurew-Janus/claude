@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-druul-creative-presentation]
 related: [druul-concept-1-creative-direction, druul-creative]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Druul argued that 'intelligence' carries more credibility with Janus's instituti
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

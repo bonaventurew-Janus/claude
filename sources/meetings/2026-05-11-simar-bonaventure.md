@@ -108,8 +108,6 @@ Bonaventure gave Simar (joining July 1st) a market-expansion and strategy update
 - Vendor: [[accor]] — named as a target corporate client in Singapore
 - Vendor: [[adia]] — cited as the kind of sovereign/asset manager Janus wants real-time data for
 - Vendor: [[brookfield]] — cited as example asset manager for real-time data ambition
-- Concept: [[ai-native-operations]] — core strategy: real-time compliance/governance via agentic AI
-- Concept: [[ai-as-a-service]] — packaging the AI engine for corporates (legal, media, compliance)
 
 ---
 

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-cou
 language: en
 sensitivity_reason: "Updated variant of generic role JD for public-facing hiring; no salary figures, no candidate PII, no confidential compensation data — adds fintech/financial-data emphasis to qualifications."
 ---
-> **Related:** [[b2b2b]], [[delta-profit-model]], [[hgtft]], [[digital-twin]], [[ai-native]], [[outcome-based-revenue]], [[proptech]], [[ipmvp]]
+> **Related:** b2b2b, delta-profit-model, hgtft, digital-twin, ai-native, outcome-based-revenue, proptech, [[ipmvp]]
 
 # Janus_Digital_Country_Head_of_Commercial_JD_Updated
 

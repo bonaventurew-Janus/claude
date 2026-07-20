@@ -10,7 +10,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 sources: [2026-adgm-financial-reporting-information-sheet]
-related: [adgm, market-by-market-spv, singapore-entity, hub-and-spoke-entity-structure]
+related: [adgm]
 departments: [office-of-ceo]
 ---
 # Clara Formations

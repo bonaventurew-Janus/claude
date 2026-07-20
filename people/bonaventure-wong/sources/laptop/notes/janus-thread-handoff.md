@@ -17,7 +17,7 @@ extracted_at: '2026-06-06T08:06:36Z'
 language: en
 sensitivity_reason: "Thread continuity document covering June 2026 operating agenda, POC programme, benchmarks, and positioning rules — standard department-visible work content."
 ---
-> **Related:** [[keppel]], [[adia]], [[delta-profit-model]], [[ipmvp]], [[reuben-brothers]], [[mission-plus]], [[singapore-launch]]
+> **Related:** [[keppel]], [[adia]], delta-profit-model, [[ipmvp]], [[reuben-brothers]], [[mission-plus]], [[singapore-launch]]
 
 # Janus_Thread_Handoff
 

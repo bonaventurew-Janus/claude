@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: []
-related: [local-currency-payroll, separate-entity-budgets, ann-greed]
+related: [separate-entity-budgets, ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -37,6 +37,5 @@ Funds take 1-3 days to clear through partner banks; paying Thursday mitigates we
 
 ## Related
 
-- Concept: [[local-currency-payroll]] — payroll process this timing decision supports
 - Decision: [[separate-entity-budgets]] — per-entity ledgers that salary timing feeds into
 - Person: [[ann-greed]] — Financial Controller responsible for executing salary runs

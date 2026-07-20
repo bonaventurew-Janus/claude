@@ -109,9 +109,6 @@ Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's conti
 - Vendor: [[keppel]] — Singapore operation (Keppel Core) supported on AWS; requested engineer training
 - Vendor: [[tsinghua-university]] — top AI talent source; company has four Tsinghua PhDs
 - Vendor: [[dwtc]] — UAE government body in initial model-sharing/grant discussions
-- Concept: [[uber-for-engineers]] — proposed on-demand outcome-based engineer marketplace
-- Concept: [[streaming-capital]] — strategic shift from proptech toward daily-payment streaming economy
-- Concept: [[digital-twin]] — maps building systems to auto-generate engineer work orders
 
 ---
 

@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Singapore Setup in a Box
 
 **Date:** 2026-06-04
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[ann-greed]], [[andrew-soane]], [[joyce-woo]], [[rosa-woo]], [[jdg-cr02]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[ann-greed]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[jdg-cr02]]
 **Duration:** 63 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KT0T054DPWE9PGXJ466PRH38)
 
@@ -128,8 +128,6 @@ Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through
 - Vendor: [[citadel]] — corporate services provider preparing the board resolution
 - Vendor: [[keppel]] — named as a client/strategic driver of market sequencing
 - Vendor: [[shangri-la]] — key-account target to meet in Singapore next week
-- Concept: [[cost-recovery-fee-model]] — floor-plus-delta billing model discussed at length
-- Concept: [[intra-group-data-transfer-agreement]] — legal document required for cross-border data handling
 
 ---
 

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-04-08-bonaventureahmed]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -16,3 +16,7 @@ confidence: 0.5
 Qwen is a large language model cited as one of the interchangeable models that Janus's AI platform could optimize around. In the [[2026-04-08-bonaventureahmed]] discussion with external AI advisor [[ahmed-tewfik]], Qwen came up alongside [[claude]] as an example of a swappable model in a deliberately model-agnostic platform design.
 
 The strategic framing, advised by Ahmed, is that the AI function should remain model-agnostic — swapping models per locale and cost while continuously improving — rather than committing to any single provider. [[amazon-bedrock]] was suggested as the mechanism for maintaining that swappable list of available models. Qwen is referenced as a candidate option within that approach; the sources say no more about it.
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`

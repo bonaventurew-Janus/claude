@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-entity, uk-expansion, uae-onshore-offshore, pause-uae-emphasize-singapore-uk, pause-uae-market, focus-markets-uk-singapore]
+sources: [2026-04-08-bonaventureahmed]
+related: [uk-expansion, pause-uae-emphasize-singapore-uk, pause-uae-market, focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Amid Middle East conflict, the market (not Janus) is not committed, so capital d
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`

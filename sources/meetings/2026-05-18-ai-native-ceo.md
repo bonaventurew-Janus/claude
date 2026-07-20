@@ -27,7 +27,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # AI Native - CEO
 
 **Date:** 2026-05-18
-**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[jehad-altoutou]], [[joyce-woo]], [[jdg-cr01-notetaker]]
+**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[jehad-altoutou]], [[joyce-woo]], [[jdg-cr01]]
 **Duration:** 60 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KRA6FQZ2WEX5WJ3EX1W3E3G8)
 
@@ -82,7 +82,7 @@ Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou)
 
 ## Blockers
 
-- ISO programme rollout is waiting on Simon's confirmation of the submitted processes before the skill can be released to everyone. (blocks: [[iso]]; owner: @simon-tarskih)
+- ISO programme rollout is waiting on Simon's confirmation of the submitted processes before the skill can be released to everyone. (blocks: iso; owner: @simon-tarskih)
 - Knowledge-base interconnection work is paused due to Obsidian's single-repo limitation and duplication concerns. (blocks: [[prime-radiant]]; owner: @michael-bruck)
 
 ## Tool mentions

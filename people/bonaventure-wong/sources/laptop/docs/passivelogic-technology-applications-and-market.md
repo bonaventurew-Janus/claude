@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\passivelogic-tech
 language: en
 sensitivity_reason: "Public third-party peer analysis of PassiveLogic (competitor in building autonomy); sourced entirely from public press releases, company website, and VC databases; no confidential Janus content."
 ---
-> **Related:** [[passive-logic]], [[digital-twin]], [[esg-sustainability-reporting]], [[physics-based-ai]], [[brookfield]], [[schneider]], [[singapore-first-strategy]]
+> **Related:** [[passive-logic]], digital-twin, esg-sustainability-reporting, physics-based-ai, [[brookfield]], [[schneider]], singapore-first-strategy
 
 # PassiveLogic_ Technology, Applications, and Market
 

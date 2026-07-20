@@ -15,7 +15,6 @@ This page currently has no incoming or outgoing graph links.
 
 ## System Candidates
 
-- [[concepts/singapore-reit-expansion]] — score 3; strong token overlap: energy, reit, research
 - [[people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — score 3; strong token overlap: energy, reit, research, spend
 - [[people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request]] — score 3; strong token overlap: energy, reit, research
 - [[people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — score 3; strong token overlap: reit, research, spend

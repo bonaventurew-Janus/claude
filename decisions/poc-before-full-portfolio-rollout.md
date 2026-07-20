@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: andrew-soane
-sources: []
-related: [poc-sequencing, poc-then-certification-model, reit-poc-lighthouse]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ No investor will commit to a full portfolio rollout without first seeing the pla
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

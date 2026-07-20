@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-it-meeting]
 related: [asus, dell, andrey-timokhov]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Laptop costs have risen 50% and vendor constraints are emerging. Having backup s
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

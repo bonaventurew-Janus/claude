@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
-sources: []
-related: [1password]
+sources: [2026-06-09-it-meeting]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Current 1Password adoption is low (some users never use it). Non-admin users can
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

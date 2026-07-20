@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
-sources: []
+sources: [2026-04-29-joyce-call]
 related: [capital-raising, singapore-market-launch]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Joyce wants to follow up herself to establish that she is officially on board an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

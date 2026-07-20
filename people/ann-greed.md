@@ -7,7 +7,7 @@ updated: 2026-06-03
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-09-it-meeting, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-06-09-it-meeting, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-knowledge-handover, janus-project-handover, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,9 +38,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: o fix inconsistent logo deployment. - @bonaventure-wong Onboard Andrew onto Airwallex via Ann Greed and confirm his London arrival date. - @team Sit down to define the marketing bu
 - [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
   - Evidence: /app.fireflies.ai/view/01KNKJGSPEKR2VBGZNNQXDCV2S) --- ## Summary Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense i
-- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-  - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-  - Evidence: * — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew** — CMO - **Ann Greed** — Financial Controller - **Ting Wen Wong** — Company Manager - **Will** — BD *
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
   - Evidence: Woo | Singapore CEO (40 yrs institutional capital; started May 2026) | | Andrew | CMO | | Ann Greed | Financial Controller | | Hamad Saeed Al Badi | Co-Founder | | Ting Wen Wong |
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+  - Evidence: * — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew** — CMO - **Ann Greed** — Financial Controller - **Ting Wen Wong** — Company Manager - **Will** — BD *
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*

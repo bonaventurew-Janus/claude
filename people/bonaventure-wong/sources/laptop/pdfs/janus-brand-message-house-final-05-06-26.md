@@ -17,7 +17,7 @@ extracted_at: '2026-06-19T13:01:59Z'
 language: en
 sensitivity_reason: "Approved internal brand document (marked 'strictly for internal circulation'); contains brand purpose, message house pillars and proof tier — standard dept-visible brand collateral, no credentials or deal economics."
 ---
-> **Related:** [[message-house]], [[brand-pillars-message-house]], [[human-amplifier]], [[outcome-based-revenue-model]], [[wanda-pilot]]
+> **Related:** message-house, [[brand-pillars-message-house]], human-amplifier, outcome-based-revenue-model, [[wanda-pilot]]
 
 # Janus_Brand-Message-House_Final_05.06.26
 
@@ -236,6 +236,3 @@ Questions?
 Andrew Soane, CMO: andrews@janusd.com
 
 � Copyright Janus Digital Global FZE, 2026
-
-
-

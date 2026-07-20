@@ -93,7 +93,6 @@ Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-da
 
 ## Tool mentions
 
-- [[dev-connect]] — Discussed as a potential foundation for IoT agent orchestration — managing sensor configuration, data provenance, and compliance governance on the fly
 
 ## Topics
 
@@ -124,9 +123,6 @@ Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-da
 - Person: [[euclid-wong]] — to be consulted with Roser about Keppel strategy
 - Person: [[joyce]] — Bonaventure's Singapore contact being connected to data-centre / MAS network; currently on holiday
 - Person: [[eugene]] — MAS contact that Joyce is being asked to reach out to
-- Concept: [[noi-net-operating-income]] — the key financial metric Janus's platform surfaces for REIT portfolio managers
-- Concept: [[reit-financial-intelligence]] — the core product proposition discussed throughout the meeting
-- Concept: [[agentic-iot-orchestration]] — longer-horizon product direction for managing IoT sensors at scale via agents
 
 ---
 

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [market-by-market-spv, per-market-equity-buckets, hub-and-spoke-entity-structure, singapore-entity, uk-expansion, emphasize-singapore-uk-pause-uae]
+sources: [2026-04-07-bonaventureahmed]
+related: [uk-expansion, emphasize-singapore-uk-pause-uae]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ Decentralizing per market insulates the business from cross-border political ris
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

@@ -108,10 +108,7 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 
 ## Tool mentions
 
-- [[forrester]] — analyst relations and market positioning strategy
-- [[gartner]] — analyst coverage and competitive benchmarking
 - [[fireflies]] — auto-transcript parsing competitive advantage
-- [[dubai-innovation-city]] — strategic partnership opportunity and regional hub positioning
 - [[jll-spark]] — real estate advisory and briefing resource
 
 ## Topics
@@ -134,9 +131,6 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 - Person: [[andrew-soane]] — Marketing lead driving strategy execution
 - Project: [[singapore-market-entry]] — primary focus of strategic planning meeting
 - Vendor: [[keppel]] — strategic anchor relationship but not exclusive path to market
-- Vendor: [[dubai-innovation-city]] — IC 2.0 partnership exploration for regional positioning
-- Concept: [[consultancy-model]] — investor brokering and partnership facilitation revenue stream
-- Concept: [[operator-targeting]] — hospitality, data centers, hospitals, commercial, manufacturing
 
 ---
 

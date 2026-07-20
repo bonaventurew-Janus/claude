@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [singapore-entity, uk-expansion, uae-onshore-offshore, emphasize-singapore-uk-pause-uae, pause-uae-market, pause-middle-east-focus-uk-singapore]
+sources: [2026-04-07-bonaventureahmed]
+related: [uk-expansion, emphasize-singapore-uk-pause-uae, pause-uae-market, pause-middle-east-focus-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ Following Middle East disruption, the market (not the company) is not committed,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

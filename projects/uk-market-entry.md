@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,8 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Sources
+
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`

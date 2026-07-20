@@ -17,7 +17,7 @@ extracted_at: '2026-06-08T02:05:03Z'
 language: en
 sensitivity_reason: "Claude skill/prompt template for generating Janus investment one-pagers; operational tooling with no personal data."
 ---
-> **Related:** [[investment-one-pager]], [[janus-brain]]
+> **Related:** [[investment-one-pager]], janus-brain
 
 # SKILL
 

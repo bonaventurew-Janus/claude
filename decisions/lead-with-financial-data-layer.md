@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: [andrew-builds-8-slide-investor-deck, messaging-framework-delivery, analyst-relations-strategy]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ No competitor — including Honeywell — is addressing the financial data audie
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

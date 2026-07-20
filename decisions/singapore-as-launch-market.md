@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-05-12-marketing-ceo]
 related: [2026-05-12-marketing-ceo, singapore-first-market, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Janus should be ahead of every market it enters to create buzz and substance for
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

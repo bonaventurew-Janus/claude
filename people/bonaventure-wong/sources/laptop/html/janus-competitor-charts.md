@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\html\_media\janus-competitor-
 language: en
 sensitivity_reason: "Public-facing Janus Digital competitor-landscape brand deck (positioning matrix, capability matrix, category map) covering publicly-known competitors; no deal economics, employee PII, or confidential corporate content."
 ---
-> **Related:** [[hgtft]], [[physics-based-ai]], [[generative-building-operation]], [[digital-twin]], [[honeywell]], [[azbil]], [[brainbox-ai]], [[siemens-simcenter]]
+> **Related:** hgtft, physics-based-ai, generative-building-operation, digital-twin, [[honeywell]], [[azbil]], [[brainbox-ai]], siemens-simcenter
 
 # janus-competitor-charts
 

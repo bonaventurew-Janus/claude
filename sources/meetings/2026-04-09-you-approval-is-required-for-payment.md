@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # You approval is required for payment
 
 **Date:** 2026-04-09
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[andrey-timokhov]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[andrey-timokhov]], [[jdg-cr02]]
 **Duration:** 20 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNRPH10THK24MG9G5TYP00F4)
 
@@ -44,13 +44,13 @@ A short procurement-approval discussion (largely between Bonaventure Wong and a 
 
 ## Action items
 
-- [ ] @jdg-cr02-dxb-office Provide concrete data-point references justifying that Singapore licensing is cheaper than local pricing. (raised by @bonaventure-wong)
-- [ ] @jdg-cr02-dxb-office Obtain two more RFQs (to reach the standard three) for both the Microsoft licenses and the laptops by tomorrow. (due: 2026-04-10; raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Provide concrete data-point references justifying that Singapore licensing is cheaper than local pricing. (raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Obtain two more RFQs (to reach the standard three) for both the Microsoft licenses and the laptops by tomorrow. (due: 2026-04-10; raised by @bonaventure-wong)
 
 ## 🎯 This week
 
 - @team Hold off the broader license purchase and sit down together tomorrow when Bonaventure is back to review the procurement properly. (raised by @bonaventure-wong)
-- @jdg-cr02-dxb-office Continue working with the vendor to see whether laptops can be supplied as OEM (with Windows Pro preloaded) for a cheaper bundle.
+- @jdg-cr02 Continue working with the vendor to see whether laptops can be supplied as OEM (with Windows Pro preloaded) for a cheaper bundle.
 
 ## 🏔️ Long horizon
 
@@ -59,10 +59,10 @@ A short procurement-approval discussion (largely between Bonaventure Wong and a 
 ## Findings
 
 - Each Microsoft license was quoted at about DH600, with the bulk total reaching roughly 10,000 (about $3,000 referenced against the license count). (stated by @bonaventure-wong; confidence: medium)
-- Buying licenses directly per-computer from the Microsoft Store would cost about 200 Singapore dollars each, roughly similar to the reseller bulk price. (stated by @jdg-cr02-dxb-office)
-- The Singapore price advantage over local pricing is only about 5-10%, not dramatically cheaper. (stated by @jdg-cr02-dxb-office)
-- The current order is for 15 licenses, against an expected ~10 people coming, implying roughly 20 seats overall. (stated by @jdg-cr02-dxb-office; confidence: medium)
-- Business-grade laptops come with Windows Pro by default, and OEM provisioning would be considerably cheaper than buying licenses separately. (stated by @jdg-cr02-dxb-office)
+- Buying licenses directly per-computer from the Microsoft Store would cost about 200 Singapore dollars each, roughly similar to the reseller bulk price. (stated by @jdg-cr02)
+- The Singapore price advantage over local pricing is only about 5-10%, not dramatically cheaper. (stated by @jdg-cr02)
+- The current order is for 15 licenses, against an expected ~10 people coming, implying roughly 20 seats overall. (stated by @jdg-cr02; confidence: medium)
+- Business-grade laptops come with Windows Pro by default, and OEM provisioning would be considerably cheaper than buying licenses separately. (stated by @jdg-cr02)
 
 ## Open questions
 
@@ -94,7 +94,6 @@ A short procurement-approval discussion (largely between Bonaventure Wong and a 
 
 - Person: [[bonaventure-wong]] — approver who must sign off on the payment and budget
 - Vendor: [[microsoft]] — license vendor; bulk order via official Microsoft reseller
-- Concept: [[rfq-three-quote-policy]] — Bonaventure's standard of three RFQs for every purchase
 
 ---
 

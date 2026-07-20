@@ -8,8 +8,8 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [agentic-ai, defer-major-infra-to-august]
+sources: [2026-06-17-druul-creative-work]
+related: [defer-major-infra-to-august]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ A leave-request app built by the AI office was a buggy pilot not built for produ
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

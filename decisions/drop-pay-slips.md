@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: ann-greed
-sources: []
+sources: [2026-05-19-finance]
 related: [2026-05-19-finance]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Pay slips aren't mandatory in the UAE, the look-and-feel was never cleaned up, a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

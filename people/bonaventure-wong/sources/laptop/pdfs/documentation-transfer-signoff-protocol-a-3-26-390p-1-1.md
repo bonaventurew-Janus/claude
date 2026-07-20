@@ -18,7 +18,7 @@ extraction_truncated: true
 language: en
 sensitivity_reason: "Operational SOP for documentation transfer between Persagy and Janus Digital; internal process document with named signatories, classified as department-visible."
 ---
-> **Related:** [[persegy]], [[iso-9001]]
+> **Related:** [[persegy]], iso-9001
 
 # Documentation_Transfer_SignOff_Protocol A-3.26(390P+)1 (1)
 

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-acc
 language: en
 sensitivity_reason: "Publicly-distributable job description for an Account Manager role; contains company overview and role requirements but no salary data or private information."
 ---
-> **Related:** [[janus]], [[b2b2b]], [[outcome-based-model]], [[ai-native-operations]], [[singapore-entity-setup]]
+> **Related:** [[janus]], b2b2b, outcome-based-model, ai-native-operations, [[singapore-entity-setup]]
 
 # Janus_Digital_Accountant_Manager_JD
 

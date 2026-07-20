@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\druul-creative-pr
 language: en
 sensitivity_reason: "Fireflies meeting transcript of a Druul Creative brand-presentation session for Janus Digital; entirely work content with no personal, HR, or financial detail."
 ---
-> **Related:** [[druul-creative]], [[druul-creative-brand-project]], [[brand-gap]], [[real-asset-intelligence]], [[brainbox-ai]], [[passive-logic]], [[bloomberg]], [[mas-singapore]]
+> **Related:** [[druul-creative]], [[druul-creative-brand-project]], brand-gap, real-asset-intelligence, [[brainbox-ai]], [[passive-logic]], [[bloomberg]], [[mas-singapore]]
 
 # Druul-Creative-presentation-7fa4679f-efc5
 

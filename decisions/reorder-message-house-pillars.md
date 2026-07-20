@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: joyce-woo
-sources: []
+sources: [2026-05-18-marketing-ceo]
 related: [2026-05-18-marketing-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Joyce wants the boardroom-level, real-time data intelligence narrative up front 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

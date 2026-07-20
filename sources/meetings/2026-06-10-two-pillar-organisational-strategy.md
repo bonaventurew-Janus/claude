@@ -100,15 +100,10 @@ Bonaventure and a second participant worked through the organisational architect
 
 ## Related
 
-- Concept: [[two-pillar-org-model]] — central framework of the entire meeting
-- Concept: [[uber-for-engineering]] — named strategic byproduct of the certification/commercial build-out
 - Person: [[steve-grey]] — potential hire for gamified e-learning platform; ex-EA/Tencent
 - Person: [[andrew-soane]] — mentioned by Speaker 1 as someone already briefed on the calendar / travel constraints
 - Vendor: [[tencent]] — Steve Grey's former employer; cited as benchmark for real-time data-driven iteration
 - Vendor: [[ea-games]] — Steve Grey's prior employer before Tencent
-- Concept: [[reit-financial-data-layer]] — identified as a separate client category from in-country operating asset clients
-- Concept: [[operating-vs-financial-data-split]] — architectural distinction introduced for data layer design
-- Concept: [[sector-driven-commercial]] — decision to organise commercial directors by sector rather than market generalists
 
 ---
 

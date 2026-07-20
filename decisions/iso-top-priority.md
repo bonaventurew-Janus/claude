@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
-related: [iso-implementation, iso-9001]
+sources: [2026-04-27-ai-native-ceo]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -35,3 +35,7 @@ ISO documentation is the premise for everything downstream (tooling choices, spe
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`

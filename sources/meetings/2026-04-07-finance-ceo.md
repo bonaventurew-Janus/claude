@@ -83,7 +83,6 @@ Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the
 
 - Vendor: [[xero]] — primary subject; finance system being configured
 - Vendor: [[airwallex]] — bank-feed source being connected to Xero
-- Concept: [[singapore-entity]] — discussed as possible recording entity pending tax advice
 
 ---
 

@@ -17,7 +17,7 @@ extracted_at: '2026-06-06T08:06:36Z'
 language: en
 sensitivity_reason: "Company knowledge transfer covering corporate structure, platform benchmarks, brand standards, stakeholders, and strategic state — standard department-visible work content."
 ---
-> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], [[wanda-group]], [[pag]], [[delta-profit-model]]
+> **Related:** [[adia]], [[keppel]], [[reuben-brothers]], [[pwc]], [[mission-plus]], [[wanda-group]], [[pag]], delta-profit-model
 
 # Janus_Project_Handover
 

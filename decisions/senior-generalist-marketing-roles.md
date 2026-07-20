@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
-related: [account-based-marketing, andrew-soane]
+sources: [2026-06-08-marketing-ceo]
+related: [andrew-soane]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -35,3 +35,7 @@ With a deliberately small team, Andrew argued for generalists who can run brand,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

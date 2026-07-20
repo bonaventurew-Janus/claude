@@ -110,9 +110,6 @@ Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopoliti
 - Vendor: [[accor]] — hospitality group whose chief strategist liked the 'Uber for engineers' concept
 - Vendor: [[reuben-brothers]] — UK family with the largest data centre; prospective investor and client
 - Vendor: [[honeywell]] — named as legacy single-hardware building-systems incumbent Janus unifies across
-- Concept: [[streaming-capital]] — strategic direction beyond proptech — daily-payment economies and capital re-engineering
-- Concept: [[uber-for-engineers]] — on-demand outcome-based engineer marketplace built on work-order liquidity
-- Concept: [[digital-twin]] — Janus building digital twin maps systems/relationships to auto-generate work orders
 - Project: [[thailand-tech-hub]] — contingency tech hub via nomad visa with UAE nexus
 
 ---

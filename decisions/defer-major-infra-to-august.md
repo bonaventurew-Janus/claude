@@ -8,7 +8,7 @@ departments: [office-of-ceo, it-ops]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-17-it-meeting]
 related: [cancel-personal-m365-licences, it-in-loop-for-ai-office-tools]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ He needs the CTO on board to architect and rebuild the platform/UI by year-end, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

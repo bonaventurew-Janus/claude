@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-10-strategic-planning-marketing-recruitment]
 related: [marketing-roles-expansion, messaging-framework-delivery]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Analyst credibility critical for operator confidence and market positioning; For
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

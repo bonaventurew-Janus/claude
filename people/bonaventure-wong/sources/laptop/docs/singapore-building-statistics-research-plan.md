@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\singapore-buildin
 language: en
 sensitivity_reason: "Public market research on Singapore building stock statistics (HDB, commercial, industrial) from government statutory boards and academic sources; no Janus confidential content."
 ---
-> **Related:** [[singapore-first-strategy]], [[esg-sustainability-reporting]], [[singapore-reit-expansion]], [[ipmvp]], [[digital-twin]]
+> **Related:** singapore-first-strategy, esg-sustainability-reporting, singapore-reit-expansion, [[ipmvp]], digital-twin
 
 # Singapore Building Statistics Research Plan
 
