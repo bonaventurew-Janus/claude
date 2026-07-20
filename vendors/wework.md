@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 confidence: low
-sources: [2026-06-17-it-meeting, 2026-06-10-two-pillar-organisational-strategy, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-it-meeting, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-10-wework-janus-google-meet, 2026-03-02-admin-support-meeting, 2026-03-05-singapore-meeting]
+sources: [2026-06-17-it-meeting, 2026-06-10-two-pillar-organisational-strategy, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-townhall, 2026-05-04-townhall, 2026-04-10-wework-janus-google-meet, 2026-03-05-singapore-meeting, 2026-03-02-admin-support-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,10 +33,10 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
 - [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

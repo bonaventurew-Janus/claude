@@ -7,7 +7,7 @@ updated: 2026-04-29
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-29-joyce-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+  - Evidence: rgely stabilized (two CTO candidates being finalized, legal/chief-AI-officer in progress, Lee Dunn agreeing to the R&D advisory board), and Joyce committed to sign and return her a

@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+  - Evidence: : [[temasek]] — mentioned as parent of Kepler, institutional client reference - Person: [[sharish]] — mentioned by Speaker 3 as a contact they were talking to about Bitdeer collabo

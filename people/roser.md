@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+  - Evidence: ted. Keppel's stalled progress was flagged as an open issue requiring a conversation with Roser and Euclid to determine next steps. Scale and IPO readiness within 12 months were id

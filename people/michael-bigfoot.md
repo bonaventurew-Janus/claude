@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: -wong) - [ ] @jdg-cr02 Prepare and finalize Capital Land POC extension deck; circulate to Michael Bigfoot (chairman) after completion. (raised by @bonaventure-wong) - [ ] @jdg-cr02
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: Simon are planned. Bonaventure is courting Steve Monaghan (Tokyo-based) as CFO and views Michael Bigfoot as a likely client and possible investor. The central focus was shifting at

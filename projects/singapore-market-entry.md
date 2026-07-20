@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-05-11-simar-bonaventure, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, bmc-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, janus-digital-singapore-investment-deck, company-setup-weekly-deck-pptx, janus-digital-chief-sales-officer-jd, janus-digital-singapore-country-ceo-job-description]
+sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-05-11-simar-bonaventure, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan, company-setup-weekly-deck-pptx]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,13 +41,13 @@ Project stub. Replace this notice with real content as the project develops.
 
 - [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[swot-janus-digital-in-the-singapore-market]] — `people/bonaventure-wong/sources/laptop/pdfs/swot-janus-digital-in-the-singapore-market.md`
 - [[vrio-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/vrio-janusd-sg.md`
-- [[bmc-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/bmc-janusd-sg.md`
 - [[pestel-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/pestel-janusd-sg.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
-- [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
-- [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
-- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
-- [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
+- [[bmc-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/bmc-janusd-sg.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
+- [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
+- [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
+- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
