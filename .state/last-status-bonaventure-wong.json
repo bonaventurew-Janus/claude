@@ -2,11 +2,11 @@
   "agent_ledger": {
     "by_agent": {
       "evolution": 104,
-      "graph-linker": 146,
+      "graph-linker": 147,
       "health-qa": 5,
       "meeting-intelligence": 62,
       "orchestrator": 146,
-      "remediation": 4,
+      "remediation": 5,
       "sensitivity-classifier": 25,
       "source-discovery": 176
     },
@@ -14,14 +14,14 @@
       "classification": 25,
       "evolution": 96,
       "fireflies": 47,
-      "graph": 146,
+      "graph": 147,
       "health": 5,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 249
+      "queue": 250
     },
-    "generated_at": "2026-07-20T13:37:32Z",
+    "generated_at": "2026-07-20T14:03:11Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -49,11 +49,11 @@
       },
       "graph": {
         "agent": "graph-linker",
-        "processed": 770,
+        "processed": 187,
         "reason": "backlink sources to entities",
-        "remaining": 144,
+        "remaining": 91,
         "status": "ok",
-        "ts": "2026-07-20T13:19:29Z"
+        "ts": "2026-07-20T14:02:53Z"
       },
       "health": {
         "agent": "health-qa",
@@ -88,12 +88,12 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "source-discovery",
+        "agent": "remediation",
         "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "status": "warn",
-        "ts": "2026-07-20T13:37:32Z"
+        "reason": "deterministic lint remediation",
+        "remaining": 0,
+        "status": "ok",
+        "ts": "2026-07-20T14:03:11Z"
       }
     },
     "recent_failures": [
@@ -352,7 +352,7 @@
         "ts": "2026-07-20T13:37:32Z"
       }
     ],
-    "records_considered": 668,
+    "records_considered": 670,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -375,11 +375,11 @@
     "issues_by_category_24h": {
       "classification": 2,
       "config": 0,
-      "extraction": 16,
+      "extraction": 17,
       "git": 0,
-      "lint": 39,
+      "lint": 47,
       "mcp": 0,
-      "other": 2,
+      "other": 3,
       "path": 0,
       "scope": 2,
       "security": 3,
@@ -531,7 +531,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 16,
-    "info": 43,
+    "info": 53,
     "warn": 5
   },
   "lint": {
@@ -662,34 +662,34 @@
   },
   "recent_issues": [
     {
-      "category": "classification",
-      "severity": "error",
-      "summary": "automated maintenance leaked confidential deal content to dept HEAD (pushed)"
+      "category": "lint",
+      "severity": "info",
+      "summary": "deterministic maintenance pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "deterministic maintenance pass completed"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "orphan curation archived 0; <person> 0; 0 need semantic review"
     },
     {
       "category": "extraction",
       "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "security",
-      "severity": "error",
-      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+      "summary": "5 meeting(s) need Fireflies speaker reconciliation"
     },
     {
       "category": "lint",
       "severity": "info",
-      "summary": "<person> escalation summary complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> QA pass complete"
+      "summary": "2 generic speaker/unknown person page(s) need identity resolution"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-07-20T13:19:27.078812+00:00",
+    "fireflies_last_fetched_at": "2026-07-20T14:02:51.648799+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-07-20T13:37:32.592679+00:00",
     "obsidian_last_walked_at": "2026-07-20T13:37:32.592679+00:00"
@@ -716,7 +716,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.14",
-  "snapshot_at": "2026-07-20T14:00:09Z",
+  "snapshot_at": "2026-07-20T14:03:14Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
