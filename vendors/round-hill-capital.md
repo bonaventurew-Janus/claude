@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-04-08-manchester-asset]
+sources: [2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-20-roundhill-proposal, 2026-04-08-manchester-asset, 2026-04-09-jll-ceo, 2026-03-25-rhc, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,9 +32,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`

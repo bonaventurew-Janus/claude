@@ -7,7 +7,7 @@ updated: 2026-06-04
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-04-singapore-setup-in-a-box, janus-digital-accountant-manager-jd, company-setup-weekly-deck-pptx]
+sources: [2026-06-04-singapore-setup-in-a-box, company-setup-weekly-deck-pptx, janus-digital-accountant-manager-jd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,5 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
 - [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
+- [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`

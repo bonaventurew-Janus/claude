@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-ai-native-ceo, readme, readme-1]
+sources: [2026-05-18-ai-native-ceo, readme-1, readme]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,5 +20,5 @@ As a result, the team decided to sync the knowledge base via [[github]] instead 
 ## Sources
 
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
 - [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
+- [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
