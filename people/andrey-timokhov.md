@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: []
+sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -30,3 +30,10 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 ## Related
 
 - Decision: [[self-host-signature-images]] — owns the migration away from Signature Hound
+
+## Sources
+
+- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
+  - Evidence: rket entry meeting with the Rubin brothers on March 8th Technology / AI Office (Rosa Wu, Andrey Timokhov) Rosa: Check and troubleshoot the Rixos data disconnect; investigate the un
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+  - Evidence: y and clean up orphaned attachments - [ ] @jehad-altoutou Coordinate with Euclid Wong and Andrey Timokhov to get leave-request automation service live on production (currently on H

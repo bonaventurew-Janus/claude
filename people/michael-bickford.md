@@ -7,7 +7,7 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-14-adia, 2026-05-11-simar-bonaventure, 2026-05-06-singapore, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
