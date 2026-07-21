@@ -3,7 +3,7 @@
     "by_agent": {
       "evolution": 104,
       "graph-linker": 148,
-      "health-qa": 6,
+      "health-qa": 7,
       "meeting-intelligence": 62,
       "orchestrator": 147,
       "remediation": 6,
@@ -15,13 +15,13 @@
       "evolution": 96,
       "fireflies": 47,
       "graph": 148,
-      "health": 6,
+      "health": 7,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
       "queue": 253
     },
-    "generated_at": "2026-07-21T08:16:16Z",
+    "generated_at": "2026-07-21T08:16:23Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -61,7 +61,7 @@
         "reason": "post-run QA gate",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-20T14:03:18Z"
+        "ts": "2026-07-21T08:16:23Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -352,20 +352,19 @@
         "ts": "2026-07-21T08:00:52Z"
       }
     ],
-    "records_considered": 675,
+    "records_considered": 676,
     "version": 1
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
   "escalation": {
     "active": true,
-    "generated_at": "2026-07-20T13:20:56Z",
+    "generated_at": "2026-07-21T08:16:23Z",
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
     "reasons": [
-      "5 recent error run issue(s)",
-      "20 QA error(s)",
-      "QA status is fail"
+      "4 recent error run issue(s)",
+      "12 lint error(s)"
     ],
     "severity": "error",
     "status": "active",
@@ -377,7 +376,7 @@
       "config": 0,
       "extraction": 14,
       "git": 0,
-      "lint": 45,
+      "lint": 48,
       "mcp": 0,
       "other": 2,
       "path": 0,
@@ -531,18 +530,38 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 13,
-    "info": 50,
+    "info": 53,
     "warn": 5
   },
   "lint": {
     "broken_wikilinks": 0,
-    "by_category": {},
-    "errors": 0,
-    "missing_frontmatter": 0,
+    "by_category": {
+      "required_fields": 8,
+      "type_set": 4
+    },
+    "errors": 12,
+    "missing_frontmatter": 8,
     "orphan_pages": 0,
-    "ran_at": "2026-07-20T13:20:55Z",
+    "ran_at": "2026-07-21T08:16:22Z",
     "stale_pages": 0,
-    "top_offenders": [],
+    "top_offenders": [
+      {
+        "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+        "issues": 3
+      },
+      {
+        "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+        "issues": 3
+      },
+      {
+        "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+        "issues": 3
+      },
+      {
+        "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in <file>.md",
+        "issues": 3
+      }
+    ],
     "version": 1,
     "warnings": 0
   },
@@ -555,7 +574,7 @@
       "info": 65,
       "warn": 0
     },
-    "ran_at": "2026-07-20T13:27:26Z",
+    "ran_at": "2026-07-21T08:16:23Z",
     "status": "pass",
     "summary": {
       "meeting_files": 92,
@@ -663,6 +682,21 @@
   "recent_issues": [
     {
       "category": "lint",
+      "severity": "info",
+      "summary": "<person> escalation summary complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> QA pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> lint pass complete"
+    },
+    {
+      "category": "lint",
       "severity": "warn",
       "summary": "deterministic maintenance pass had failing step(s)"
     },
@@ -670,21 +704,6 @@
       "category": "lint",
       "severity": "warn",
       "summary": "deterministic maintenance pass completed with 1 failing step(s)"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "orphan curation archived 0; <person> 0; 4 need semantic review"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "5 meeting(s) need Fireflies speaker reconciliation"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "2 generic speaker/unknown person page(s) need identity resolution"
     }
   ],
   "rescan": {
@@ -716,7 +735,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.1.21",
-  "snapshot_at": "2026-07-21T08:16:20Z",
+  "snapshot_at": "2026-07-21T08:16:23Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }

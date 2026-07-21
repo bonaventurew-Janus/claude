@@ -1,19 +1,112 @@
 {
   "version": 1,
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
-  "ran_at": "2026-07-20T13:20:55Z",
+  "ran_at": "2026-07-21T08:16:22Z",
   "stats": {
-    "errors": 0,
+    "errors": 12,
     "warnings": 0,
-    "total": 0
+    "total": 12
   },
-  "errors": 0,
+  "errors": 12,
   "warnings": 0,
   "orphan_pages": 0,
   "broken_wikilinks": 0,
-  "missing_frontmatter": 0,
+  "missing_frontmatter": 8,
   "stale_pages": 0,
-  "by_category": {},
-  "top_offenders": [],
-  "issues": []
+  "by_category": {
+    "type_set": 4,
+    "required_fields": 8
+  },
+  "top_offenders": [
+    {
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+      "issues": 3
+    },
+    {
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+      "issues": 3
+    },
+    {
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit <file>.md",
+      "issues": 3
+    },
+    {
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in <file>.md",
+      "issues": 3
+    }
+  ],
+  "issues": [
+    {
+      "severity": "error",
+      "check": "type_set",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 1.md",
+      "message": "frontmatter missing `type:`"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 1.md",
+      "message": "missing required `type:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 1.md",
+      "message": "missing required `slug:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "type_set",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 2.md",
+      "message": "frontmatter missing `type:`"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 2.md",
+      "message": "missing required `type:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 2.md",
+      "message": "missing required `slug:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "type_set",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 3.md",
+      "message": "frontmatter missing `type:`"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 3.md",
+      "message": "missing required `type:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit 3.md",
+      "message": "missing required `slug:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "type_set",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit.md",
+      "message": "frontmatter missing `type:`"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit.md",
+      "message": "missing required `type:` (for type `<unset>`)"
+    },
+    {
+      "severity": "error",
+      "check": "required_fields",
+      "file": "Clippings\\Claude to Revit \u2014 Talk to Claude, Build in Revit.md",
+      "message": "missing required `slug:` (for type `<unset>`)"
+    }
+  ]
 }
