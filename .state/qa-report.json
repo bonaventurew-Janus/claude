@@ -853,8 +853,8 @@
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
     }
   ],
-  "person": "bonaventure-wong",
-  "ran_at": "2026-07-20T14:03:18Z",
+  "person": "",
+  "ran_at": "2026-07-20T13:27:26Z",
   "status": "pass",
   "summary": {
     "meeting_files": 92,
