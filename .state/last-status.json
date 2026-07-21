@@ -2,26 +2,26 @@
   "agent_ledger": {
     "by_agent": {
       "evolution": 104,
-      "graph-linker": 146,
-      "health-qa": 5,
+      "graph-linker": 148,
+      "health-qa": 6,
       "meeting-intelligence": 62,
-      "orchestrator": 146,
-      "remediation": 4,
+      "orchestrator": 147,
+      "remediation": 6,
       "sensitivity-classifier": 25,
-      "source-discovery": 176
+      "source-discovery": 177
     },
     "by_scope": {
       "classification": 25,
       "evolution": 96,
       "fireflies": 47,
-      "graph": 146,
-      "health": 5,
+      "graph": 148,
+      "health": 6,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 249
+      "queue": 253
     },
-    "generated_at": "2026-07-20T13:37:32Z",
+    "generated_at": "2026-07-21T08:16:16Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -49,11 +49,11 @@
       },
       "graph": {
         "agent": "graph-linker",
-        "processed": 770,
+        "processed": 187,
         "reason": "backlink sources to entities",
-        "remaining": 144,
+        "remaining": 91,
         "status": "ok",
-        "ts": "2026-07-20T13:19:29Z"
+        "ts": "2026-07-21T08:15:55Z"
       },
       "health": {
         "agent": "health-qa",
@@ -61,7 +61,7 @@
         "reason": "post-run QA gate",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-20T13:27:26Z"
+        "ts": "2026-07-20T14:03:18Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -88,41 +88,15 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "source-discovery",
+        "agent": "remediation",
         "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "status": "warn",
-        "ts": "2026-07-20T13:37:32Z"
+        "reason": "deterministic lint remediation",
+        "remaining": 0,
+        "status": "ok",
+        "ts": "2026-07-21T08:16:16Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
-        "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-07-17T08:03:00Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -350,9 +324,35 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-07-20T13:37:32Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-07-21T08:00:52Z"
       }
     ],
-    "records_considered": 668,
+    "records_considered": 675,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -375,9 +375,9 @@
     "issues_by_category_24h": {
       "classification": 2,
       "config": 0,
-      "extraction": 16,
+      "extraction": 14,
       "git": 0,
-      "lint": 39,
+      "lint": 45,
       "mcp": 0,
       "other": 2,
       "path": 0,
@@ -385,9 +385,9 @@
       "security": 3,
       "subagent": 0
     },
-    "last_run_duration_seconds": 20215,
-    "last_run_finished_at": "2026-07-20T13:37:32Z",
-    "last_run_started_at": "2026-07-20T08:00:37Z",
+    "last_run_duration_seconds": 0,
+    "last_run_finished_at": "2026-07-21T08:00:52Z",
+    "last_run_started_at": "2026-07-21T08:00:52Z",
     "phases_completed": [
       "2.5"
     ],
@@ -396,7 +396,7 @@
     "top_issue_summaries": [
       {
         "category": "security",
-        "count": 20,
+        "count": 21,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -461,6 +461,12 @@
         "severity": "error"
       },
       {
+        "category": "classification",
+        "count": 1,
+        "redacted_summary": "automated maintenance re-leaked <person:114> evidence excerpts to dept HEAD (pushed)",
+        "severity": "error"
+      },
+      {
         "category": "git",
         "count": 1,
         "redacted_summary": "gh repo create failed for Janus-com/<person:1>",
@@ -507,12 +513,6 @@
         "count": 4,
         "redacted_summary": "meeting skipped: 2026-06-02-<person:9>",
         "severity": "warn"
-      },
-      {
-        "category": "extraction",
-        "count": 4,
-        "redacted_summary": "meeting skipped: 2026-06-03-<person:52>",
-        "severity": "warn"
       }
     ],
     "totals": {
@@ -530,8 +530,8 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 16,
-    "info": 43,
+    "error": 13,
+    "info": 50,
     "warn": 5
   },
   "lint": {
@@ -662,37 +662,37 @@
   },
   "recent_issues": [
     {
-      "category": "classification",
-      "severity": "error",
-      "summary": "automated maintenance leaked confidential deal content to dept HEAD (pushed)"
+      "category": "lint",
+      "severity": "warn",
+      "summary": "deterministic maintenance pass had failing step(s)"
+    },
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "deterministic maintenance pass completed with 1 failing step(s)"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "orphan curation archived 0; <person> 0; 4 need semantic review"
     },
     {
       "category": "extraction",
       "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "security",
-      "severity": "error",
-      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+      "summary": "5 meeting(s) need Fireflies speaker reconciliation"
     },
     {
       "category": "lint",
       "severity": "info",
-      "summary": "<person> escalation summary complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> QA pass complete"
+      "summary": "2 generic speaker/unknown person page(s) need identity resolution"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-07-20T13:19:27.078812+00:00",
+    "fireflies_last_fetched_at": "2026-07-21T08:15:52.130497+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-20T13:37:32.592679+00:00",
-    "obsidian_last_walked_at": "2026-07-20T13:37:32.592679+00:00"
+    "laptop_last_walked_at": "2026-07-21T08:00:52.264114+00:00",
+    "obsidian_last_walked_at": "2026-07-21T08:00:52.264114+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -715,8 +715,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.1.14",
-  "snapshot_at": "2026-07-20T14:00:09Z",
+  "skill_version": "v2.1.21",
+  "snapshot_at": "2026-07-21T08:16:20Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
