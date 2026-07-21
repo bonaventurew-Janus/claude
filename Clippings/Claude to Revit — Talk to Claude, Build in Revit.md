@@ -7,6 +7,7 @@ created: 2026-07-21
 description: "Describe a room, a building, or a full floor plan, and Claude places walls, doors, windows, and floors directly in your Revit project. Early access now open."
 tags:
   - "clippings"
+related: [vault-maintenance-review]
 ---
 [Back to Home](https://geopogo.com/)
 
@@ -123,3 +124,9 @@ Enter your purchase email and we'll look up your key instantly.
 Follow us
 
 [Already purchased? Get the latest update](https://geopogo.com/rnd/claude-to-revit/portal)
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit.md`
+
+Answer is required:

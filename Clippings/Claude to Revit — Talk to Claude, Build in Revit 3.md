@@ -7,6 +7,7 @@ created: 2026-07-21
 description: "Describe a room, a building, or a full floor plan, and Claude places walls, doors, windows, and floors directly in your Revit project. Early access now open."
 tags:
   - "clippings"
+related: [vault-maintenance-review]
 ---
 ## Snap a Photo.Get a 3D Building.
 
@@ -75,3 +76,9 @@ Download Geopogo for iOS and start turning buildings into 3D models in minutes.
 [Download on the App Store](https://apps.apple.com/us/app/geopogo/id1492590590)
 
 Free · In-app purchases available · iOS 16+
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit-3.md`
+
+Answer is required:
