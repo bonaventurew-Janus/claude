@@ -825,4 +825,4 @@ _Updated: 2026-07-16_
 - [2026-07-12](2026-07-12.md) — _Empty legacy placeholder retained for path stability._
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer
-- [welcome-to-oue-reit](Clippings/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
+- [welcome-to-oue-reit](inbox/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)
