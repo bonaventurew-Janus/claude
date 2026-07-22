@@ -8,8 +8,8 @@ authors: []
 captured_at: "2026-06-23T13:02:49Z"
 sensitivity: dept
 sensitivity_confidence: 0.6
-topics: []
-related: []
+topics: [mgx, dayone, data-centres, singapore, sovereign-wealth, ai-infrastructure]
+related: [mubadala, adia, adia-partnership, janus-real-asset-intelligence]
 swept_from: Abu Dhabi’s MGX weighs multibillion-dollar deal for Singapore-based data centre operator DayOne sources.md
 swept_at: "2026-06-23T13:02:49Z"
 slug: abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore

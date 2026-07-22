@@ -8,8 +8,8 @@ authors: []
 captured_at: "2026-06-23T13:02:49Z"
 sensitivity: dept
 sensitivity_confidence: 0.6
-topics: []
-related: []
+topics: [jane-street, ai-investing, anthropic, coreweave, quant-trading]
+related: [anthropic]
 swept_from: Secretive Wall Street Powerhouse Jane Street Seizes the AI Spotlight.md
 swept_at: "2026-06-23T13:02:49Z"
 slug: secretive-wall-street-powerhouse-jane-street-seizes-the-ai-s
