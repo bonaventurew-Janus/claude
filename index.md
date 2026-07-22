@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-16_
+_Updated: 2026-07-22_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -813,10 +813,14 @@ _Updated: 2026-07-16_
 - [ingest-2026-06-08-0802-new-person-dhyey-mehta](questions/ingest-2026-06-08-0802-new-person-dhyey-mehta.md) — Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who interviewed on 10 March 2026. Post-interview… [active]
 - [ingest-2026-06-08-0903-liu-ziyang-person-page](questions/ingest-2026-06-08-0903-liu-ziyang-person-page.md) — Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital… [active]
 - [ingest-2026-06-11-0800-jll-spark-new-entity](questions/ingest-2026-06-11-0800-jll-spark-new-entity.md) — Create a new vendor entity page at `vendors/jll-spark.md` for JLL Spark, described in the credentials deck as JLL's… [resolved]
+- [ingest-2026-07-22-1040-new-vendor-geopogo](questions/ingest-2026-07-22-1040-new-vendor-geopogo.md) — Create `vendors/geopogo.md` for the AEC/3D vendor shipping Claude→Revit / Claude→Unreal / Cities / iOS photo-to-3D. Tight match to Janus BIM/simulator bets… [active, high]
+- [ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre](questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md) — Create vendor pages for MGX, DayOne, GDS Holdings (Singapore data-centre cluster). MGX ties to the Mubadala/ADIA sovereign-wealth ecosystem Janus tracks… [active, medium]
 
 ## Pulse
 
 - [anthropic-singapore-office-signal](pulse/anthropic-singapore-office-signal.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
+- [2026-07-22-geopogo-claude-to-revit-ai-bim](pulse/2026-07-22-geopogo-claude-to-revit-ai-bim.md) — Geopogo ships an early-access Claude→Revit plugin (bundled MCP server, photo-to-BIM) plus Claude→Unreal, Cities, and iOS apps — a shipping AI-to-BIM workflow adjacent to Janus's simulator bets… [active, high]
+- [2026-07-22-mgx-dayone-singapore-datacentre](pulse/2026-07-22-mgx-dayone-singapore-datacentre.md) — Abu Dhabi's MGX (Mubadala + G42) weighs a multibillion-dollar bid for Singapore data-centre operator DayOne; sovereign-wealth capital moving into SE Asian digital infrastructure… [active, medium]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
 ## Other
@@ -825,4 +829,3 @@ _Updated: 2026-07-16_
 - [2026-07-12](2026-07-12.md) — _Empty legacy placeholder retained for path stability._
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer
-- [welcome-to-oue-reit](inbox/welcome-to-oue-reit.md) — [![](https://www.ouereit.com/images/Logo-White.png) ![](https://www.ouereit.com/images/Logo-RGB.png)](https://www.ouereit.com/)

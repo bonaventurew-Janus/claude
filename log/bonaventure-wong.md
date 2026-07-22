@@ -274,3 +274,12 @@ Obsidian embeds.
 - privacy: relocated re-extracted TAM revenue-model deck to private (orphan _media gate); stripped 6 dangling refs
 - meetings: 0 new (all silent/dup or already private); evolution scan ran (pulse private)
 - validation errors: 0
+
+## [2026-07-22 10:45] batch-ingest | inbox sweep (Geopogo x4, OUE REIT, MGX/DayOne, Jane Street, PAG docx) | 8 items
+- filed sources: sources/articles/geopogo-claude-to-revit.md, geopogo-claude-to-unreal.md, geopogo-cities-real-world-3d.md, geopogo-ios-photo-to-3d.md, welcome-to-oue-reit.md
+- enriched sources: abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore.md, secretive-wall-street-powerhouse-jane-street-seizes-the-ai-s.md (both swept 2026-06-23 but never synthesized — added topics/related)
+- created: pulse/2026-07-22-mgx-dayone-singapore-datacentre.md, pulse/2026-07-22-geopogo-claude-to-revit-ai-bim.md
+- updated: vendors/mubadala.md (MGX founding note), vendors/oue.md (OUE REIT AUM + Crowne Plaza Changi divestment)
+- escalated: questions/ingest-2026-07-22-1040-new-vendor-geopogo.md, questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md
+- skipped: "PAG Private Equity Research Outline.docx" — duplicate of already-ingested people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md (2026-06-22); moved to .processed, no new pages
+- notes: Jane Street judged low Janus-relevance (only tie is shared Anthropic vendor); source enriched, no pulse/vendor created. git push deferred — sandbox has no GitHub auth; Obsidian Git will sync.
