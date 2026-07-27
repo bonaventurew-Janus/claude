@@ -7,7 +7,7 @@ updated: 2026-05-05
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-16-ai-native-ceo, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

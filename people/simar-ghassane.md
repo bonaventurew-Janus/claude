@@ -7,7 +7,7 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-simar-bonaventure, 2026-04-08-clo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
