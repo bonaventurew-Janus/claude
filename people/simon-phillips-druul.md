@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-10-druul-creative-presentation, druul-creative-presentation-ce8ea09f-9bbf]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,8 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
-- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
