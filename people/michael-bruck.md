@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,18 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-  - Evidence: terials before broader rollout. (stated by @bonaventure-wong) - Dev Connect (mentioned by Michael Bruck) is of strategic interest for enabling IoT agents to manage sensor configura
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-  - Evidence: FQZ2WEX5WJ3EX1W3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through prog
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and Jehad built a prototyp
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: t the Round Hill project and platform walkthrough, then follow up to introduce himself to Michael Bruck. - @andrew-soane Create some firm brand/logo guidelines (dimensions, colour
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-  - Evidence: x) rather than a personal Claude account because project transfer is near-impossible, and Michael Bruck's team is building marketing skills/templates. They agreed UK and Singapore
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM5F6ZJK) --- ## Summary Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work:
