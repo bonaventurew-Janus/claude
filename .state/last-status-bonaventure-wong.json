@@ -2,26 +2,26 @@
   "agent_ledger": {
     "by_agent": {
       "evolution": 104,
-      "graph-linker": 149,
-      "health-qa": 8,
+      "graph-linker": 150,
+      "health-qa": 9,
       "meeting-intelligence": 62,
       "orchestrator": 147,
-      "remediation": 7,
+      "remediation": 8,
       "sensitivity-classifier": 25,
-      "source-discovery": 178
+      "source-discovery": 179
     },
     "by_scope": {
       "classification": 25,
       "evolution": 96,
       "fireflies": 47,
-      "graph": 149,
-      "health": 8,
+      "graph": 150,
+      "health": 9,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 255
+      "queue": 257
     },
-    "generated_at": "2026-07-27T05:56:41Z",
+    "generated_at": "2026-07-27T08:13:02Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -49,11 +49,11 @@
       },
       "graph": {
         "agent": "graph-linker",
-        "processed": 10,
+        "processed": 131,
         "reason": "backlink sources to entities",
         "remaining": 92,
         "status": "ok",
-        "ts": "2026-07-27T05:56:20Z"
+        "ts": "2026-07-27T08:12:42Z"
       },
       "health": {
         "agent": "health-qa",
@@ -61,7 +61,7 @@
         "reason": "post-run QA gate",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-27T05:56:41Z"
+        "ts": "2026-07-27T08:13:02Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -89,40 +89,14 @@
       },
       "queue": {
         "agent": "remediation",
-        "processed": 3,
+        "processed": 0,
         "reason": "deterministic lint remediation",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-27T05:56:39Z"
+        "ts": "2026-07-27T08:13:01Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
-        "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-07-18T13:05:46Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -350,16 +324,42 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-07-27T05:53:39Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-07-27T08:00:43Z"
       }
     ],
-    "records_considered": 680,
+    "records_considered": 684,
     "version": 1
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
   "escalation": {
     "active": true,
-    "generated_at": "2026-07-27T05:56:42Z",
+    "generated_at": "2026-07-27T08:13:06Z",
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
     "reasons": [
@@ -373,9 +373,9 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 3,
-      "extraction": 3,
+      "extraction": 4,
       "git": 0,
-      "lint": 12,
+      "lint": 23,
       "mcp": 2,
       "other": 3,
       "path": 0,
@@ -383,8 +383,8 @@
       "security": 3,
       "subagent": 0
     },
-    "last_run_duration_seconds": 184,
-    "last_run_finished_at": "2026-07-27T05:53:39Z",
+    "last_run_duration_seconds": 7808,
+    "last_run_finished_at": "2026-07-27T08:00:43Z",
     "last_run_started_at": "2026-07-27T05:50:35Z",
     "phases_completed": [
       "2.5"
@@ -531,8 +531,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 4,
-    "info": 21,
-    "warn": 1
+    "info": 31,
+    "warn": 3
   },
   "lint": {
     "broken_wikilinks": 0,
@@ -540,7 +540,7 @@
     "errors": 0,
     "missing_frontmatter": 0,
     "orphan_pages": 0,
-    "ran_at": "2026-07-27T05:56:40Z",
+    "ran_at": "2026-07-27T08:13:01Z",
     "stale_pages": 0,
     "top_offenders": [],
     "version": 1,
@@ -555,7 +555,7 @@
       "info": 65,
       "warn": 0
     },
-    "ran_at": "2026-07-27T05:56:41Z",
+    "ran_at": "2026-07-27T08:13:02Z",
     "status": "pass",
     "summary": {
       "meeting_files": 92,
@@ -662,34 +662,34 @@
   },
   "recent_issues": [
     {
-      "category": "extraction",
+      "category": "lint",
       "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "security",
-      "severity": "error",
-      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
-    },
-    {
-      "category": "other",
-      "severity": "info",
-      "summary": "<person>: all required checks passed"
-    },
-    {
-      "category": "other",
-      "severity": "error",
-      "summary": "<person>: 2 required check(s) failed"
+      "summary": "<person> escalation summary complete"
     },
     {
       "category": "lint",
       "severity": "info",
-      "summary": "<person> escalation summary complete"
+      "summary": "<person> QA pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "info",
+      "summary": "<person> lint pass complete"
+    },
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "deterministic maintenance pass had failing step(s)"
+    },
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "deterministic maintenance pass completed with 1 failing step(s)"
     }
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-07-27T05:56:16.754495+00:00",
+    "fireflies_last_fetched_at": "2026-07-27T08:12:39.496604+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
     "laptop_last_walked_at": "2026-07-27T08:00:43.292060+00:00",
     "obsidian_last_walked_at": "2026-07-27T08:00:43.292060+00:00"
@@ -716,7 +716,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.2.1",
-  "snapshot_at": "2026-07-27T08:00:43Z",
+  "snapshot_at": "2026-07-27T08:13:06Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }

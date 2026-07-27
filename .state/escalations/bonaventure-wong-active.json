@@ -6,7 +6,7 @@
       "by_category": {},
       "errors": 0,
       "orphan_pages": 0,
-      "ran_at": "2026-07-27T05:56:40Z",
+      "ran_at": "2026-07-27T08:13:01Z",
       "sample_issues": [],
       "top_offenders": [],
       "warnings": 0
@@ -323,7 +323,7 @@
           "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
         }
       ],
-      "ran_at": "2026-07-27T05:56:41Z",
+      "ran_at": "2026-07-27T08:13:02Z",
       "status": "pass",
       "summary": {
         "meeting_files": 92,
@@ -334,201 +334,6 @@
       }
     },
     "run_issues": [
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 12
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "12 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-21T08:16:10Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-21T08:16:10Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {
-          "candidates": 5
-        },
-        "details": "queue=.state/<file>.json",
-        "phase": "heal",
-        "script": "speaker-reconcile-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-07-21T08:16:11Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "archived": 0,
-          "auto_linked": 0,
-          "human_answers": 0,
-          "orphans_seen": 4,
-          "review": 4
-        },
-        "details": ".state/<file>.json",
-        "phase": "heal",
-        "script": "curate-orphans.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 4 need semantic review",
-        "ts": "2026-07-21T08:16:15Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "failures": 1,
-          "steps": 13
-        },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=1; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
-        "phase": "maintenance",
-        "script": "maintenance-pass.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass completed with 1 failing step(s)",
-        "ts": "2026-07-21T08:16:16Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "See C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance and .state/<file>.json. The run continues to lint/QA/escalation so admin can inspect exact failures.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass had failing step(s)",
-        "ts": "2026-07-21T08:16:16Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=1, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> lint pass complete",
-        "ts": "2026-07-21T08:16:22Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> QA pass complete",
-        "ts": "2026-07-21T08:16:23Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/escalations/",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> escalation summary complete",
-        "ts": "2026-07-21T08:16:23Z"
-      },
-      {
-        "category": "config",
-        "counts": {
-          "raw": "{rewrote_state:0,appended:12}"
-        },
-        "details": "rewrote=0, appended=12 in C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore; commit step failed",
-        "phase": "install",
-        "script": "migrate-dept-gitignore.ps1",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "<person> updated but git commit failed",
-        "ts": "2026-07-27T05:49:25Z"
-      },
-      {
-        "category": "config",
-        "counts": {},
-        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.commands exists",
-        "phase": "install",
-        "script": "migrate-add-commands-dir.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "commands dir already present — no-op",
-        "ts": "2026-07-27T05:49:25Z"
-      },
-      {
-        "category": "mcp",
-        "counts": {},
-        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
-        "phase": "phase-0",
-        "script": "register-headless-mcps.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
-        "ts": "2026-07-27T05:49:27Z"
-      },
-      {
-        "category": "security",
-        "counts": {},
-        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
-        "phase": "remote-command-queue",
-        "script": "_remote_command_queue.ps1",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
-        "ts": "2026-07-27T05:50:13Z"
-      },
-      {
-        "category": "mcp",
-        "counts": {},
-        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
-        "phase": "phase-0",
-        "script": "register-headless-mcps.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
-        "ts": "2026-07-27T05:50:48Z"
-      },
-      {
-        "category": "config",
-        "counts": {
-          "raw": "{missing:0,rewrote_state:0}"
-        },
-        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore checked against C:\\Users\\bonav\\.claude\\skills\\janus-brain\\templates\\<person>; .state/* already correct",
-        "phase": "install",
-        "script": "migrate-dept-gitignore.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> already up to date",
-        "ts": "2026-07-27T05:51:06Z"
-      },
-      {
-        "category": "security",
-        "counts": {},
-        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
-        "phase": "remote-command-queue",
-        "script": "_remote_command_queue.ps1",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
-        "ts": "2026-07-27T05:53:10Z"
-      },
       {
         "category": "extraction",
         "counts": {},
@@ -716,10 +521,209 @@
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
         "ts": "2026-07-27T05:56:41Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/escalations/",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> escalation summary complete",
+        "ts": "2026-07-27T05:56:42Z"
+      },
+      {
+        "category": "other",
+        "counts": {},
+        "details": "see C:\\Users\\bonav\\.config\\janus-brain\\<file>.log",
+        "phase": "phase-verify",
+        "script": "employee-verify.ps1",
+        "severity": "error",
+        "suggested_fix": "",
+        "summary": "<person>: 2 required check(s) failed",
+        "ts": "2026-07-27T05:57:35Z"
+      },
+      {
+        "category": "other",
+        "counts": {},
+        "details": "see C:\\Users\\bonav\\.config\\janus-brain\\<file>.log",
+        "phase": "phase-verify",
+        "script": "employee-verify.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person>: all required checks passed",
+        "ts": "2026-07-27T06:02:03Z"
+      },
+      {
+        "category": "security",
+        "counts": {},
+        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
+        "phase": "remote-command-queue",
+        "script": "_remote_command_queue.ps1",
+        "severity": "error",
+        "suggested_fix": "",
+        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
+        "ts": "2026-07-27T08:00:05Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "",
+        "phase": "phase-2.5",
+        "script": "build-enrollment-queue.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
+        "ts": "2026-07-27T08:00:43Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "orphan_entities": 92,
+          "total_entities": 685
+        },
+        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "92 entity pages have zero source backlinks",
+        "ts": "2026-07-27T08:12:42Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "updated": 131
+        },
+        "details": "",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "131 entity pages got refreshed Sources sections",
+        "ts": "2026-07-27T08:12:42Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 14,
+          "weak_stubs": 112
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "112 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-27T08:12:57Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 12
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "12 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-27T08:12:57Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-27T08:12:57Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {
+          "candidates": 5
+        },
+        "details": "queue=.state/<file>.json",
+        "phase": "heal",
+        "script": "speaker-reconcile-candidates.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
+        "ts": "2026-07-27T08:12:58Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "archived": 0,
+          "auto_linked": 0,
+          "human_answers": 0,
+          "orphans_seen": 0,
+          "review": 0
+        },
+        "details": ".state/<file>.json",
+        "phase": "heal",
+        "script": "curate-orphans.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
+        "ts": "2026-07-27T08:13:00Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "failures": 1,
+          "steps": 14
+        },
+        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=1; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
+        "phase": "maintenance",
+        "script": "maintenance-pass.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass completed with 1 failing step(s)",
+        "ts": "2026-07-27T08:13:01Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "See C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance and .state/<file>.json. The run continues to lint/QA/escalation so admin can inspect exact failures.",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass had failing step(s)",
+        "ts": "2026-07-27T08:13:01Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> lint pass complete",
+        "ts": "2026-07-27T08:13:02Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> QA pass complete",
+        "ts": "2026-07-27T08:13:02Z"
       }
     ]
   },
-  "generated_at": "2026-07-27T05:56:42Z",
+  "generated_at": "2026-07-27T08:13:06Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -732,8 +736,8 @@
   ],
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
   "severity": "error",
-  "skill_version": "unknown",
-  "snapshot_at": "2026-07-27T05:53:48Z",
+  "skill_version": "v2.2.1",
+  "snapshot_at": "2026-07-27T08:00:43Z",
   "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
@@ -753,14 +757,14 @@
     "recent_run_issue_counts": {
       "blocker": 0,
       "error": 2,
-      "info": 18,
-      "warn": 1
+      "info": 26,
+      "warn": 2
     },
     "run_issue_counts": {
       "blocker": 0,
       "error": 2,
-      "info": 25,
-      "warn": 3
+      "info": 26,
+      "warn": 2
     }
   },
   "version": 1
