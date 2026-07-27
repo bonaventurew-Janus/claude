@@ -1,7 +1,7 @@
 ---
 type: pulse
 title: MGX weighs a multibillion-dollar bid for Singapore data-centre operator DayOne
-slug: 2026-07-22-mgx-dayone-singapore-datacentre
+slug: mgx-dayone-singapore-datacentre
 created: 2026-07-22
 updated: 2026-07-22
 audience: department

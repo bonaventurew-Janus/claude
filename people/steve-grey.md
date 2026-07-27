@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+  - Evidence: a headcount and logistics challenge, with e-learning and gamification (a potential hire, Steve Grey, former Tencent/EA gaming executive) as the long-horizon upgrade path. WeWork wa

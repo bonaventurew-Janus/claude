@@ -60,3 +60,25 @@ people/*/.last-run-diagnostic-report.md
 # work items, not dept knowledge, and their titles/bodies name confidential
 # deals/counterparties + link private laptop sources — keep strictly local.
 /review/
+
+# --- SAFETY HOLD (Claude, 2026-07-27): loose confidential files dropped at the
+# vault ROOT bypass quarantine + sensitivity routing and would be auto-pushed to
+# the dept-visible repo by `git add -A` / the Obsidian Git 5-min plugin. Held
+# pending owner decision (share vs. route to private/). Not deleted. ---
+/janus-singapore-investor-deck-v22.html
+/janus-singapore-investor-deck-v22.pdf
+/todo-2026-07-27.pdf
+
+# --- migrate-dept-gitignore (2026-07-27T05:49:25Z): added 12 missing canonical line(s) ---
+.claude/
+!.state/last-status-*.json
+!.state/lint-report.json
+!.state/qa-report.json
+!.state/escalations/
+!.state/escalations/*.json
+!.state/command-results.jsonl
+.originals/
+.swept/
+credentials.yaml
+.config/janus-brain/credentials.yaml
+detected-desktop-mcps.json

@@ -1,7 +1,7 @@
 ---
 type: pulse
 title: Geopogo ships Claude→Revit — natural-language and photo-to-BIM
-slug: 2026-07-22-geopogo-claude-to-revit-ai-bim
+slug: geopogo-claude-to-revit-ai-bim
 created: 2026-07-22
 updated: 2026-07-22
 audience: department

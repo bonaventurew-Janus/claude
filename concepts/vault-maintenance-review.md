@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-07-21
+updated: 2026-07-27
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -19,11 +19,6 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 
 ## Pages awaiting evidence
 - [[2026-06-04]] - `review/orphans/2026-06-04.md`
-- [[inbox/Claude to Revit — Talk to Claude, Build in Revit 1]] - `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit-1.md`
-- [[inbox/Claude to Revit — Talk to Claude, Build in Revit 2]] - `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit-2.md`
-- [[inbox/Claude to Revit — Talk to Claude, Build in Revit 3]] - `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit-3.md`
-- [[inbox/Claude to Revit — Talk to Claude, Build in Revit]] - `review/orphans/clippings-claude-to-revit-talk-to-claude-build-in-revit.md`
-- [[inbox/welcome-to-oue-reit]] - `review/orphans/clippings-welcome-to-oue-reit.md`
 - [[concepts/engineer-light]] - `review/orphans/concepts-engineer-light.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`

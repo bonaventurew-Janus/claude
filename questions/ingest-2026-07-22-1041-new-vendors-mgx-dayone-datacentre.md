@@ -12,6 +12,7 @@ countries: [sg]
 confidence: medium
 sources: [abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]
 related: [mubadala, adia, janus-real-asset-intelligence]
+captured_by: claude
 ---
 # Proposed action: create `vendors/mgx.md`, `vendors/dayone.md`, `vendors/gds-holdings.md`
 

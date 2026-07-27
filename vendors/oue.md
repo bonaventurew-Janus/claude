@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, welcome-to-oue-reit]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: [oue-properties]
 audience: department
 captured_by: bonaventure-wong

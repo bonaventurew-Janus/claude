@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+  - Evidence: y @jehad-altoutou) ## 🎯 This week - @jehad-altoutou Continue iterative development with Lysander Rosa on data preparation for Prime Radiant knowledge-base ingestion - @bonaventure-

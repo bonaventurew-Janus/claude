@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-14-adia, 2026-02-06-pj-meeting, pag-private-equity-research-outline, abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]
+sources: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-14-adia, 2026-02-06-pj-meeting, pag-private-equity-research-outline]
 related: [adia]
 audience: department
 captured_by: bonaventure-wong
@@ -16,7 +16,7 @@ departments: []
 
 Vendor stub. Replace this notice with real content as you learn more.
 
-Abu Dhabi sovereign investor (~US$385B fund). As of 2026-06, a founding partner — alongside AI company G42 — of **MGX**, the Abu Dhabi AI investor exploring a multibillion-dollar acquisition of Singapore data-centre operator DayOne (see `abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore` and [[2026-07-22-mgx-dayone-singapore-datacentre]]). MGX sits under Sheikh Tahnoon bin Zayed Al Nahyan and targets US$100B+ across the AI chain. Same Abu Dhabi ecosystem as [[adia]].
+Abu Dhabi sovereign investor (~US$385B fund). As of 2026-06, a founding partner — alongside AI company G42 — of **MGX**, the Abu Dhabi AI investor exploring a multibillion-dollar acquisition of Singapore data-centre operator DayOne (see `abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore` and [[mgx-dayone-singapore-datacentre]]). MGX sits under Sheikh Tahnoon bin Zayed Al Nahyan and targets US$100B+ across the AI chain. Same Abu Dhabi ecosystem as [[adia]].
 
 ## Use cases
 

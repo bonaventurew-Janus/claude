@@ -11,6 +11,7 @@ departments: [office-of-ceo, engineering]
 confidence: high
 sources: [geopogo-claude-to-revit, geopogo-claude-to-unreal, geopogo-cities-real-world-3d, geopogo-ios-photo-to-3d]
 related: [building-generative-operation-simulator, keppel-bim-certification]
+captured_by: claude
 ---
 # Proposed action: create `vendors/geopogo.md`
 

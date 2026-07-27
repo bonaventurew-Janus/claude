@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]
+sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,5 @@ Internal Janus employee. Dubai-based EA referenced across interviews, townhalls,
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
+  - Evidence: ams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce recording acros

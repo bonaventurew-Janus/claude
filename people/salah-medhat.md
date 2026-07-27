@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
+  - Evidence: 7T) --- ## Summary Bonaventure Wong met with WeWork's Ganesh Rao and community manager Salah Medhat about diminished service levels at Janus's WeWork office during the current circ

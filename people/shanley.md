@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+  - Evidence: k / starting tomorrow. (raised by @bonaventure-wong) - @michael-bruck Meet tech recruiter Shanley, rescheduled to Friday, as an additional recruiting channel. ## 🏔️ Long horizon -
