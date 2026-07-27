@@ -3,105 +3,12 @@
   "dept": "office-of-ceo",
   "evidence": {
     "lint": {
-      "by_category": {
-        "required_fields": 8,
-        "type_set": 4
-      },
-      "errors": 12,
+      "by_category": {},
+      "errors": 0,
       "orphan_pages": 0,
-      "ran_at": "2026-07-21T08:16:22Z",
-      "sample_issues": [
-        {
-          "check": "type_set",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 1.md",
-          "message": "frontmatter missing `type:`",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 1.md",
-          "message": "missing required `type:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 1.md",
-          "message": "missing required `slug:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "type_set",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 2.md",
-          "message": "frontmatter missing `type:`",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 2.md",
-          "message": "missing required `type:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 2.md",
-          "message": "missing required `slug:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "type_set",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 3.md",
-          "message": "frontmatter missing `type:`",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 3.md",
-          "message": "missing required `type:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit 3.md",
-          "message": "missing required `slug:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "type_set",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit.md",
-          "message": "frontmatter missing `type:`",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit.md",
-          "message": "missing required `type:` (for type `<unset>`)",
-          "severity": "error"
-        },
-        {
-          "check": "required_fields",
-          "file": "Clippings/Claude to Revit — Talk to Claude, Build in Revit.md",
-          "message": "missing required `slug:` (for type `<unset>`)",
-          "severity": "error"
-        }
-      ],
-      "top_offenders": [
-        {
-          "file": "Clippings\\Claude to Revit — Talk to Claude, Build in Revit <file>.md",
-          "issues": 3
-        },
-        {
-          "file": "Clippings\\Claude to Revit — Talk to Claude, Build in Revit <file>.md",
-          "issues": 3
-        },
-        {
-          "file": "Clippings\\Claude to Revit — Talk to Claude, Build in Revit <file>.md",
-          "issues": 3
-        },
-        {
-          "file": "Clippings\\Claude to Revit — Talk to Claude, Build in <file>.md",
-          "issues": 3
-        }
-      ],
+      "ran_at": "2026-07-27T05:56:40Z",
+      "sample_issues": [],
+      "top_offenders": [],
       "warnings": 0
     },
     "paths": [
@@ -134,11 +41,7 @@
       ".state/meeting-digest/2026-04-20-roundhill-proposal.json",
       ".state/meeting-digest/2026-04-21-marketing.json",
       ".state/meeting-digest/2026-04-27-ai-native---ceo.json",
-      ".state/meeting-digest/2026-04-27-it-meeting.json",
-      "Clippings/Claude to Revit — Talk to Claude, Build in Revit 1.md",
-      "Clippings/Claude to Revit — Talk to Claude, Build in Revit 2.md",
-      "Clippings/Claude to Revit — Talk to Claude, Build in Revit 3.md",
-      "Clippings/Claude to Revit — Talk to Claude, Build in Revit.md"
+      ".state/meeting-digest/2026-04-27-it-meeting.json"
     ],
     "qa": {
       "auto_fixable": 65,
@@ -420,7 +323,7 @@
           "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
         }
       ],
-      "ran_at": "2026-07-21T08:16:23Z",
+      "ran_at": "2026-07-27T05:56:41Z",
       "status": "pass",
       "summary": {
         "meeting_files": 92,
@@ -431,282 +334,6 @@
       }
     },
     "run_issues": [
-      {
-        "category": "security",
-        "counts": {},
-        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
-        "phase": "remote-command-queue",
-        "script": "_remote_command_queue.ps1",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
-        "ts": "2026-07-20T13:37:17Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {},
-        "details": "",
-        "phase": "phase-2.5",
-        "script": "build-enrollment-queue.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-07-20T13:37:32Z"
-      },
-      {
-        "category": "classification",
-        "counts": {},
-        "details": "Today's headless fire: <file>.py embedded investor/deal/candidate evidence excerpts (SAFE-note amounts, ~<file>.5M, 10% equity, <person>, private p-to-j meeting citations) into 112+ dept people/*.md; <file>.py created 83 tracked review/orphans tickets naming confidential deals. Remediated in HEAD (stripped Sources blocks, untracked+gitignored <path-class:external> scrubbed <person>). Leak REMAINS in git history on origin (commits e961536/c570814/d12cde8). ROOT CAUSE: automated <person> runs the…",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "automated maintenance leaked confidential deal content to dept HEAD (pushed)",
-        "ts": "2026-07-20T13:56:33Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "orphan_entities": 91,
-          "total_entities": 684
-        },
-        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "91 entity pages have zero source backlinks",
-        "ts": "2026-07-20T14:02:53Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "updated": 187
-        },
-        "details": "",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "187 entity pages got refreshed Sources sections",
-        "ts": "2026-07-20T14:02:53Z"
-      },
-      {
-        "category": "other",
-        "counts": {
-          "people_with_matches": 91,
-          "updated": 111
-        },
-        "details": "Full report: .state/<file>.json",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "91 people page(s) have <person> source evidence",
-        "ts": "2026-07-20T14:03:08Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 20,
-          "weak_stubs": 113
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "113 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-20T14:03:08Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 12
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "12 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-20T14:03:08Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-20T14:03:08Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {
-          "candidates": 5
-        },
-        "details": "queue=.state/<file>.json",
-        "phase": "heal",
-        "script": "speaker-reconcile-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-07-20T14:03:08Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "archived": 0,
-          "auto_linked": 0,
-          "human_answers": 0,
-          "orphans_seen": 0,
-          "review": 0
-        },
-        "details": ".state/<file>.json",
-        "phase": "heal",
-        "script": "curate-orphans.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-07-20T14:03:10Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "failures": 0,
-          "steps": 12
-        },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
-        "phase": "maintenance",
-        "script": "maintenance-pass.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass completed",
-        "ts": "2026-07-20T14:03:11Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass complete",
-        "ts": "2026-07-20T14:03:11Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> lint pass complete",
-        "ts": "2026-07-20T14:03:17Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> QA pass complete",
-        "ts": "2026-07-20T14:03:18Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/escalations/",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> escalation summary complete",
-        "ts": "2026-07-20T14:03:18Z"
-      },
-      {
-        "category": "security",
-        "counts": {},
-        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
-        "phase": "remote-command-queue",
-        "script": "_remote_command_queue.ps1",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
-        "ts": "2026-07-21T08:00:12Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {},
-        "details": "",
-        "phase": "phase-2.5",
-        "script": "build-enrollment-queue.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-07-21T08:00:52Z"
-      },
-      {
-        "category": "classification",
-        "counts": {},
-        "details": "Fire after last clean baseline re-added <person> evidence blocks + a confidential <person> doc; remediated in HEAD (reverted entity pages to baseline, untracked stray to gitignored private). Leak remains in git history on origin (standing no-rewrite decision). ROOT CAUSE unchanged: <person> headless <person> runs <person>/backlink/<person> without the LLM privacy gate, then Obsidian <person> within ~5min. Recommend gating those scripts on source sensitivity OR pausing automated maintenance.",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "automated maintenance re-leaked <person> evidence excerpts to dept HEAD (pushed)",
-        "ts": "2026-07-21T08:14:31Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "orphan_entities": 91,
-          "total_entities": 684
-        },
-        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "91 entity pages have zero source backlinks",
-        "ts": "2026-07-21T08:15:55Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "updated": 187
-        },
-        "details": "",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "187 entity pages got refreshed Sources sections",
-        "ts": "2026-07-21T08:15:55Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 20,
-          "weak_stubs": 112
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "112 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-21T08:16:10Z"
-      },
       {
         "category": "lint",
         "counts": {
@@ -809,10 +436,290 @@
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
         "ts": "2026-07-21T08:16:23Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/escalations/",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> escalation summary complete",
+        "ts": "2026-07-21T08:16:23Z"
+      },
+      {
+        "category": "config",
+        "counts": {
+          "raw": "{rewrote_state:0,appended:12}"
+        },
+        "details": "rewrote=0, appended=12 in C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore; commit step failed",
+        "phase": "install",
+        "script": "migrate-dept-gitignore.ps1",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "<person> updated but git commit failed",
+        "ts": "2026-07-27T05:49:25Z"
+      },
+      {
+        "category": "config",
+        "counts": {},
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.commands exists",
+        "phase": "install",
+        "script": "migrate-add-commands-dir.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "commands dir already present — no-op",
+        "ts": "2026-07-27T05:49:25Z"
+      },
+      {
+        "category": "mcp",
+        "counts": {},
+        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
+        "phase": "phase-0",
+        "script": "register-headless-mcps.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
+        "ts": "2026-07-27T05:49:27Z"
+      },
+      {
+        "category": "security",
+        "counts": {},
+        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
+        "phase": "remote-command-queue",
+        "script": "_remote_command_queue.ps1",
+        "severity": "error",
+        "suggested_fix": "",
+        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
+        "ts": "2026-07-27T05:50:13Z"
+      },
+      {
+        "category": "mcp",
+        "counts": {},
+        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
+        "phase": "phase-0",
+        "script": "register-headless-mcps.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
+        "ts": "2026-07-27T05:50:48Z"
+      },
+      {
+        "category": "config",
+        "counts": {
+          "raw": "{missing:0,rewrote_state:0}"
+        },
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore checked against C:\\Users\\bonav\\.claude\\skills\\janus-brain\\templates\\<person>; .state/* already correct",
+        "phase": "install",
+        "script": "migrate-dept-gitignore.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> already up to date",
+        "ts": "2026-07-27T05:51:06Z"
+      },
+      {
+        "category": "security",
+        "counts": {},
+        "details": "Create .commands/<file>.txt with the admin's GitHub commit email.",
+        "phase": "remote-command-queue",
+        "script": "_remote_command_queue.ps1",
+        "severity": "error",
+        "suggested_fix": "",
+        "summary": "BLOCKED command 2026-07-09-114722-<person> — no <file>.txt in vault",
+        "ts": "2026-07-27T05:53:10Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "",
+        "phase": "phase-2.5",
+        "script": "build-enrollment-queue.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
+        "ts": "2026-07-27T05:53:39Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "orphan_entities": 92,
+          "total_entities": 685
+        },
+        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "92 entity pages have zero source backlinks",
+        "ts": "2026-07-27T05:56:20Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "updated": 10
+        },
+        "details": "",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "10 entity pages got refreshed Sources sections",
+        "ts": "2026-07-27T05:56:20Z"
+      },
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 91,
+          "updated": 111
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "91 people page(s) have <person> source evidence",
+        "ts": "2026-07-27T05:56:35Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 20,
+          "weak_stubs": 113
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "113 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-27T05:56:35Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 12
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "12 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-27T05:56:35Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-27T05:56:35Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {
+          "candidates": 5
+        },
+        "details": "queue=.state/<file>.json",
+        "phase": "heal",
+        "script": "speaker-reconcile-candidates.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
+        "ts": "2026-07-27T05:56:36Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "archived": 0,
+          "auto_linked": 0,
+          "human_answers": 0,
+          "orphans_seen": 0,
+          "review": 0
+        },
+        "details": ".state/<file>.json",
+        "phase": "heal",
+        "script": "curate-orphans.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
+        "ts": "2026-07-27T05:56:39Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "fields_backfilled": 3,
+          "files_changed": 3,
+          "links_left_for_human": 0,
+          "links_neutralized": 0,
+          "links_rewritten": 0,
+          "owner_skipped": 0,
+          "zero_byte_deleted": 0
+        },
+        "details": "",
+        "phase": "heal",
+        "script": "remediate-lint.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "remediated 3 mechanical lint issue(s)",
+        "ts": "2026-07-27T05:56:39Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "failures": 0,
+          "steps": 14
+        },
+        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
+        "phase": "maintenance",
+        "script": "maintenance-pass.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass completed",
+        "ts": "2026-07-27T05:56:39Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass complete",
+        "ts": "2026-07-27T05:56:40Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> lint pass complete",
+        "ts": "2026-07-27T05:56:40Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> QA pass complete",
+        "ts": "2026-07-27T05:56:41Z"
       }
     ]
   },
-  "generated_at": "2026-07-21T08:16:23Z",
+  "generated_at": "2026-07-27T05:56:42Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -821,18 +728,17 @@
     "redacted": true
   },
   "recommendations": [
-    "Run janus-brain heal, then inspect lint-report by category before pushing broad migrations.",
     "Inspect run-issues entries by phase/script; fix deterministic script failures before enrolling more users."
   ],
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
   "severity": "error",
-  "skill_version": "v2.1.21",
-  "snapshot_at": "2026-07-21T08:16:20Z",
+  "skill_version": "unknown",
+  "snapshot_at": "2026-07-27T05:53:48Z",
   "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
-    "lint_errors": 12,
+    "lint_errors": 0,
     "lint_warnings": 0,
     "qa_counts": {
       "blocker": 0,
@@ -842,20 +748,19 @@
     },
     "qa_status": "pass",
     "reasons": [
-      "4 recent error run issue(s)",
-      "12 lint error(s)"
+      "2 recent error run issue(s)"
     ],
     "recent_run_issue_counts": {
       "blocker": 0,
-      "error": 4,
-      "info": 24,
-      "warn": 2
+      "error": 2,
+      "info": 18,
+      "warn": 1
     },
     "run_issue_counts": {
       "blocker": 0,
-      "error": 4,
-      "info": 24,
-      "warn": 2
+      "error": 2,
+      "info": 25,
+      "warn": 3
     }
   },
   "version": 1
