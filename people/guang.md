@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-06-17-druul-creative-work, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-02-19-sweden-call, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,28 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+  - Evidence: (raised by @andrew-soane) - @bonaventure-wong Travel to Singapore Friday morning to meet Guang in person about introducing the other markets. - @team Get the investor's cap-table i
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: ue: 2026-06-13; raised by @bonaventure-wong) - [ ] @bonaventure-wong Reach out to NUS and Guang (introduce to NUS dean) for model benchmark university partnerships. - [ ] @bonavent
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+  - Evidence: f-of-concept is completed. He is closing a SAFE-note round targeted for end of June, with Guang (~USD 2.5M) and the Fu family / Dr. Fu (~USD 2.5M) committing, and three people alre
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+  - Evidence: arket. (owner: @bonaventure-wong; horizon: year) - Weave Janus's incoming investors (e.g. Guang, Dr. Fu) into the Singapore credibility story, with permission, in a non-salesy way.
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+  - Evidence: unch contact pitching central-bank data relevance, possible REIT collaborator - Person: [[guang]] — cap-table member who opens Singapore doors - Vendor: [[factset]] — discussed mat
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: s. (due: 2026-05-14) - [ ] @joyce-woo Send Bonaventure feedback on proposed dates for the Guang and Dr. Shu meetings this week. (raised by @bonaventure-wong) ## 🎯 This week - @team
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: raise ~$5M for ~10% equity of each local entity, starting with Singapore (live, investors Guang Ong and Christina Ong/Dr Fu) then UK next, targeting 10 countries by year-end and 60
+- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+  - Evidence: o debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore investor, Guang ('Guan'), who is interested and wants an active role rather than a passive stake. Gu
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+  - Evidence: prep. - @bonaventure-wong Finalize the legal company setup for Singapore so the investor Guang can be onboarded. ## 🏔️ Long horizon - Roll out Janus across ~10 pipeline countries,
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: y savings | ### June agenda rows (current) - **Week 1** — Fundraise: close on Dr. Fu and Guang; confirm timing; line up follow-on investors → *Term clarity; timing locked* - **Week
+- [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
+  - Evidence: 't you? **\ 29:59**\ Bonaventure Wong\ Friday morning I'm down to Singapore so that Guang and I will meet in person. He wants to start introducing the other markets and he wants
