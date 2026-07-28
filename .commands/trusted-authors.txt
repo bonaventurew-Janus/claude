@@ -1,0 +1,3 @@
+# janus-brain remote-command trusted authors (one git commit-email per line)
+# Admins whose signed commits to .commands/pending/ this machine will execute.
+jehada@janusd.io
