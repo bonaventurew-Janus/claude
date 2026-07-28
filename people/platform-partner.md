@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,10 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
-  - Evidence: es.ai/view/01KTR9GV8K2D04M8Q875D4C1W7) --- ## Summary Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer commercial representative (Speaker 2) to expl
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
-  - Evidence: detection request). (owner: @bonaventure-wong; horizon: year) - Position Janus as the OS/platform partner that licenses its 'AI native' capability and shares its model with governm

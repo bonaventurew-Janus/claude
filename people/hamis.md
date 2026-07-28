@@ -7,7 +7,7 @@ updated: 2026-06-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,8 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-  - Evidence: - [ ] @jdg-cr02 Wait until Thursday/Friday for Wanda/PHE response; if no answer, contact Hamis to escalate. (due: 2026-06-13; raised by @bonaventure-wong) - [ ] @bonaventure-wong R

@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [hr]
 status: active
 confidence: medium
-sources: [2026-06-16-ai-native-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,3 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-  - Evidence: (currently on Hostinger dev server; needs IT-Ops to bring up production instance) - [ ] @Mariam Mahmood Send recruiting requisition form to Bonaventure for JD approval (prerequisit
