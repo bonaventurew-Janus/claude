@@ -357,6 +357,10 @@
   },
   "autopilot_enabled": true,
   "autopilot_mode": "steady-state",
+  "claude_cli": {
+    "ok": true,
+    "version": "2.1.207 (Claude Code)"
+  },
   "escalation": {
     "active": true,
     "generated_at": "2026-07-28T08:08:02Z",
@@ -373,14 +377,14 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 5,
+      "extraction": 4,
       "git": 1,
-      "lint": 33,
+      "lint": 22,
       "mcp": 0,
-      "other": 2,
+      "other": 3,
       "path": 0,
       "scope": 0,
-      "security": 2,
+      "security": 1,
       "subagent": 0
     },
     "last_run_duration_seconds": 1,
@@ -528,9 +532,9 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 3,
-    "info": 38,
-    "warn": 2
+    "error": 2,
+    "info": 29,
+    "warn": 0
   },
   "lint": {
     "broken_wikilinks": 0,
@@ -660,6 +664,16 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "other",
+      "severity": "info",
+      "summary": "executed command 2026-07-09-114722-<person>"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -673,24 +687,31 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> QA pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
+  ],
+  "recent_log_tail": [
+    "[2026-07-28 12:08:03] snapshot committed",
+    "To https:<path-class:external>",
+    "   <file>.f8b2b0f  main -> main",
+    "[2026-07-28 12:08:05] snapshot pushed to remote",
+    "[2026-07-28 17:00:12] start: headless sync",
+    "[2026-07-28 17:00:15] <person>: converged on v2.7.0 (channel=stable)",
+    "[2026-07-28 17:00:15] <person>: re-exec with refreshed skill code",
+    "[2026-07-28 17:00:16] start: headless sync",
+    "[2026-07-28 17:00:16] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-07-28 17:00:18] running remote command queue worker",
+    "[2026-07-28 17:05:19] remote command queue worker exit=0",
+    "[2026-07-28 17:05:20] checking Claude CLI MCP/auth visibility",
+    "[2026-07-28 17:05:33] claude mcp list exit=0",
+    "[2026-07-28 17:05:44] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live)",
+    "[2026-07-28 17:05:44] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)"
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-28T08:07:35.167400+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-28T08:00:48.892658+00:00",
-    "obsidian_last_walked_at": "2026-07-28T08:00:48.892658+00:00"
+    "laptop_last_walked_at": "2026-07-28T13:05:44.468393+00:00",
+    "obsidian_last_walked_at": "2026-07-28T13:05:44.468393+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -713,8 +734,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.5.0",
-  "snapshot_at": "2026-07-28T08:08:02Z",
+  "skill_version": "v2.7.0",
+  "snapshot_at": "2026-07-28T13:05:44Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
