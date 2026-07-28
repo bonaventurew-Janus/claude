@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-02-09-christos-bonaventure]
+sources: [2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co-founder) sits on the Vatic Labs board (stated by @b

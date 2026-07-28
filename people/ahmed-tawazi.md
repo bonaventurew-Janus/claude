@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: icrosoft Global AI officer, ex-Citadel) sits on the board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co

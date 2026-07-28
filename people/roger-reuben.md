@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+  - Evidence: lly communication? (raised by @bonaventure-wong) - Will Roundhill/Michael and the Rubens (Roger Reuben) clients work together if both come on board? (raised by @bonaventure-wong) #

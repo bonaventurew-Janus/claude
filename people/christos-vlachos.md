@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+  - Evidence: H0DQV25N192J78ZNC66ZQFE) --- ## Summary Bonaventure (host, 'jdg-cr02 DXB Office') gave Christos Vlachos a wide-ranging update on his AI company and explored Greece as a future mark

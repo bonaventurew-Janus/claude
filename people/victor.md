@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+  - Evidence: o familiarize himself with the product and reconnect, and a visit to Dubai (ideally when 'Victor' is there) was floated. ## Action items - [ ] @christos-vlachos Familiarize himself
