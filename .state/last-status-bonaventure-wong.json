@@ -372,15 +372,15 @@
   "forensic_summary": {
     "issues_by_category_24h": {
       "classification": 0,
-      "config": 3,
-      "extraction": 6,
+      "config": 0,
+      "extraction": 4,
       "git": 0,
-      "lint": 34,
-      "mcp": 2,
-      "other": 4,
+      "lint": 22,
+      "mcp": 0,
+      "other": 1,
       "path": 0,
       "scope": 0,
-      "security": 4,
+      "security": 2,
       "subagent": 0
     },
     "last_run_duration_seconds": 25803,
@@ -393,10 +393,12 @@
       "2.5"
     ],
     "review_queue_depth": 0,
+    "slow_fire": true,
+    "slow_fire_seconds": 25803,
     "top_issue_summaries": [
       {
         "category": "security",
-        "count": 25,
+        "count": 26,
         "redacted_summary": "BLOCKED command 2026-07-09-114722-<person:103> \u2014 no <file>.txt in vault",
         "severity": "error"
       },
@@ -530,9 +532,9 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 5,
-    "info": 45,
-    "warn": 3
+    "error": 2,
+    "info": 25,
+    "warn": 2
   },
   "lint": {
     "broken_wikilinks": 0,
@@ -662,6 +664,16 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "security",
+      "severity": "error",
+      "summary": "BLOCKED command 2026-07-09-114722-<person> \u2014 no <file>.txt in vault"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -675,24 +687,14 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass completed"
     }
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-07-27T13:09:32.607990+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-27T13:00:38.751893+00:00",
-    "obsidian_last_walked_at": "2026-07-27T13:00:38.751893+00:00"
+    "laptop_last_walked_at": "2026-07-28T08:00:48.892658+00:00",
+    "obsidian_last_walked_at": "2026-07-28T08:00:48.892658+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -715,8 +717,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.3.1",
-  "snapshot_at": "2026-07-27T13:09:56Z",
+  "skill_version": "v2.5.0",
+  "snapshot_at": "2026-07-28T08:00:49Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
