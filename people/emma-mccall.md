@@ -7,7 +7,7 @@ updated: 2026-06-03
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-03-emma-mccall]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,8 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-  - Evidence: # Emma McCall - Head of Certification/Training **Date:** 2026-06-03 **Attendees:** [[rosa-wu]], [[mich

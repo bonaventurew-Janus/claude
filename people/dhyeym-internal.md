@@ -7,7 +7,7 @@ updated: 2026-06-17
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-17-it-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,8 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-  - Evidence: *Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyeym-internal]] **Duration:** 88 min **Fireflies:** [original meeting](https://app.firef
