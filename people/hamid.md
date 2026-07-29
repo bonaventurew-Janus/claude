@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-22-stanley, 2026-04-03-janus-intro, 2026-03-05-uk, 2026-02-19-sweden-call, 2026-02-09-christos-bonaventure]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,11 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
-- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`

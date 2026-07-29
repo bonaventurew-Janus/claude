@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-townhall, 2026-03-05-uk, 2026-02-06-pj-meeting]
+sources: []
 related: [round-hill-uk-poc, jamie-ruben]
 audience: department
 captured_by: bonaventure-wong
@@ -28,9 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - Project: [[round-hill-uk-poc]] — UK market POC linked to Jamie's investor group
 - Person: [[jamie-ruben]] — alternate spelling stub (possible duplicate)
-
-## Sources
-
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
