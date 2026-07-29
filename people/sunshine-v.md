@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]
+sources: []
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -31,9 +31,3 @@ Internal Janus employee. Dubai-based EA referenced across interviews, townhalls,
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

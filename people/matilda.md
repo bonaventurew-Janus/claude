@@ -7,7 +7,7 @@ updated: 2026-04-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-04-09-jll-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,7 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

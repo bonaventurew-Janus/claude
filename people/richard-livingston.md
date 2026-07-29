@@ -7,7 +7,7 @@ updated: 2026-03-05
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-05-05-singapore-market, 2026-03-05-uk]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,9 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
