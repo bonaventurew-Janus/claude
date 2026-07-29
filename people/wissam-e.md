@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: []
+sources: [2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,3 +30,9 @@ Internal Janus employee, Dubai-based. Hired via admin support process; has submi
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

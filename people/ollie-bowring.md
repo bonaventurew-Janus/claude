@@ -7,7 +7,7 @@ updated: 2026-03-25
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-03-25-rhc-janus, 2026-03-25-rhc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`

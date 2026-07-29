@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-19-iso-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
