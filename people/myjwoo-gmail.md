@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-townhall]
 related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -29,3 +29,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - Person: [[joyce-woo]] — likely the same person via personal Gmail alias
+
+## Sources
+
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
