@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+  - Evidence: liday (expected next week or week after). (due: 2026-06-22) - [ ] @bonaventure-wong Drive Michael Redrey to pursue his cousins' network in the Singapore/Malaysia region (hospitals,

@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: erson: [[emma]] — joining end of June; training to start once she is on board - Person: [[susie]] — role for which a replacement is still being sought - Project: [[iso-process-mapp

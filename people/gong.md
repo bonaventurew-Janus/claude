@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+  - Evidence: rather than as a Middle East company. (stated by @bonaventure-wong; confidence: medium) - Gong sits on the board of two Singapore REITs and offered to open doors, making Singapore

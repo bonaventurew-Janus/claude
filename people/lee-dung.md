@@ -31,5 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+  - Evidence: etitive differentiator alongside models ## Action items - [ ] @bonaventure-wong Contact Lee Dung to request introduction and discuss world-model evaluation framework and white pape
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+  - Evidence: re-wong) - Singapore is not a viable technical talent source per multiple advisors (incl. Lee Dung and local professors); visas for non-residents are very hard and cost of living i
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+  - Evidence: diction, hiring the ex-AWS head of training for MEA/Europe, and talent-pipeline help from Lee Dung (board contact) for AI research recruiting out of Tsinghua and a new Beijing grad

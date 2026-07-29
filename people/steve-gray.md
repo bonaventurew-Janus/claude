@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
+  - Evidence: fireflies.ai/view/01KTZ4N8Z7PZ7AACH9GEM5GQ1D) --- ## Summary Strategic discussion with Steve Gray (external tech/gaming expert) on Janus's AI-driven real estate optimization platfo

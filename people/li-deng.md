@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-christos-bonaventure]
+sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+  - Evidence: ogressively fine-tuned (stated by @bonaventure-wong; confidence: medium) - Key AI talent: Li Deng (former Microsoft Global AI officer, ex-Citadel) sits on the board; Bonaventure is
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: ategic investors. - Incoming AI talent: **Ahmed Altwazi** (ex-Apple, Chief AI Officer); **Li Deng** (ex-Microsoft, advisory) — announcement pending. --- ## 7. Platform architecture
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+  - Evidence: nt (announcement pending)** - **Ahmed Altwazi** — ex-Apple, incoming Chief AI Officer - **Li Deng** — ex-Microsoft, advisory board **External / advisory** - **Ned Lowe** — MISSION+
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+  - Evidence: review checkpoint. - **AI talent:** Ahmed Altwazi (ex-Apple, incoming Chief AI Officer); Li Deng (ex-Microsoft, advisory board) — public announcement pending readiness. - **UK whit

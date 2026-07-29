@@ -7,7 +7,7 @@ updated: 2026-03-05
 departments: []
 status: stub
 confidence: low
-sources: [2026-03-05-uk]
+sources: [2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+  - Evidence: he next market: he flies out March 19 to meet investors (Jamie Rubin, Richard Livingston, Duke of Westminster, plus Simon and David), the UK entity, domain and bank accounts are be
+- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+  - Evidence: private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us into that market with all the r

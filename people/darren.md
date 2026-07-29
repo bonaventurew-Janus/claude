@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+  - Evidence: ke-of-westminster]] — prospective UK-market investor for the March 19 meeting - Person: [[darren]] — mutual connection through whom the recruiters know Bonaventure - Vendor: [[vati
