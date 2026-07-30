@@ -6,7 +6,7 @@
       "by_category": {},
       "errors": 0,
       "orphan_pages": 0,
-      "ran_at": "2026-07-30T08:08:18Z",
+      "ran_at": "2026-07-30T13:14:01Z",
       "sample_issues": [],
       "top_offenders": [],
       "warnings": 0
@@ -323,7 +323,7 @@
           "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
         }
       ],
-      "ran_at": "2026-07-30T08:08:18Z",
+      "ran_at": "2026-07-30T13:14:01Z",
       "status": "pass",
       "summary": {
         "meeting_files": 92,
@@ -334,180 +334,6 @@
       }
     },
     "run_issues": [
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "See C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance and .state/<file>.json. The run continues to lint/QA/escalation so admin can inspect exact failures.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass had failing step(s)",
-        "ts": "2026-07-29T08:13:24Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> lint pass complete",
-        "ts": "2026-07-29T08:13:24Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> QA pass complete",
-        "ts": "2026-07-29T08:13:25Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/escalations/",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> escalation summary complete",
-        "ts": "2026-07-29T08:13:29Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {},
-        "details": "",
-        "phase": "phase-2.5",
-        "script": "build-enrollment-queue.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-07-29T13:00:42Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "orphan_entities": 92,
-          "total_entities": 685
-        },
-        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "92 entity pages have zero source backlinks",
-        "ts": "2026-07-29T13:12:05Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "updated": 131
-        },
-        "details": "",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "131 entity pages got refreshed Sources sections",
-        "ts": "2026-07-29T13:12:05Z"
-      },
-      {
-        "category": "other",
-        "counts": {
-          "people_with_matches": 91,
-          "updated": 111
-        },
-        "details": "Full report: .state/<file>.json",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "91 people page(s) have <person> source evidence",
-        "ts": "2026-07-29T13:12:21Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 113
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "113 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-07-29T13:12:21Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 12
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "12 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-07-29T13:12:21Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-07-29T13:12:21Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {
-          "candidates": 5
-        },
-        "details": "queue=.state/<file>.json",
-        "phase": "heal",
-        "script": "speaker-reconcile-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-07-29T13:12:21Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "failures": 1,
-          "steps": 15
-        },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=1; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
-        "phase": "maintenance",
-        "script": "maintenance-pass.py",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass completed with 1 failing step(s)",
-        "ts": "2026-07-29T13:12:23Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "See C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance and .state/<file>.json. The run continues to lint/QA/escalation so admin can inspect exact failures.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "warn",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass had failing step(s)",
-        "ts": "2026-07-29T13:12:23Z"
-      },
       {
         "category": "lint",
         "counts": {},
@@ -709,10 +535,190 @@
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
         "ts": "2026-07-30T08:08:19Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/escalations/",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> escalation summary complete",
+        "ts": "2026-07-30T08:08:23Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "",
+        "phase": "phase-2.5",
+        "script": "build-enrollment-queue.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
+        "ts": "2026-07-30T13:00:51Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "orphan_entities": 92,
+          "total_entities": 685
+        },
+        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "92 entity pages have zero source backlinks",
+        "ts": "2026-07-30T13:13:41Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "updated": 131
+        },
+        "details": "",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "131 entity pages got refreshed Sources sections",
+        "ts": "2026-07-30T13:13:41Z"
+      },
+      {
+        "category": "other",
+        "counts": {
+          "people_with_matches": 91,
+          "updated": 111
+        },
+        "details": "Full report: .state/<file>.json",
+        "phase": "phase-6.5",
+        "script": "link-people-evidence.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "91 people page(s) have <person> source evidence",
+        "ts": "2026-07-30T13:13:56Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "queued": 0,
+          "weak_stubs": 113
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "113 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-07-30T13:13:56Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "ambiguous_stubs": 12
+        },
+        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "12 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-07-30T13:13:56Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "generic_stubs": 2
+        },
+        "details": "",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
+        "ts": "2026-07-30T13:13:56Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {
+          "candidates": 5
+        },
+        "details": "queue=.state/<file>.json",
+        "phase": "heal",
+        "script": "speaker-reconcile-candidates.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "5 meeting(s) need Fireflies speaker reconciliation",
+        "ts": "2026-07-30T13:13:57Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "archived": 0,
+          "auto_linked": 0,
+          "human_answers": 0,
+          "orphans_seen": 0,
+          "review": 0
+        },
+        "details": ".state/<file>.json",
+        "phase": "heal",
+        "script": "curate-orphans.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
+        "ts": "2026-07-30T13:13:59Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "failures": 0,
+          "steps": 17
+        },
+        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
+        "phase": "maintenance",
+        "script": "maintenance-pass.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass completed",
+        "ts": "2026-07-30T13:14:00Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "deterministic maintenance pass complete",
+        "ts": "2026-07-30T13:14:00Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> lint pass complete",
+        "ts": "2026-07-30T13:14:01Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "exit=0, report at .state/<file>.json",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> QA pass complete",
+        "ts": "2026-07-30T13:14:01Z"
       }
     ]
   },
-  "generated_at": "2026-07-30T08:08:23Z",
+  "generated_at": "2026-07-30T13:14:06Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -724,9 +730,9 @@
     "No hard escalation remains; continue normal sync/heal monitoring."
   ],
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
-  "severity": "warn",
+  "severity": "info",
   "skill_version": "v2.9.2",
-  "snapshot_at": "2026-07-30T08:00:49Z",
+  "snapshot_at": "2026-07-30T08:08:23Z",
   "status": "resolved",
   "summary": {
     "active_run_issue_window_hours": 24,
@@ -745,13 +751,13 @@
       "blocker": 0,
       "error": 0,
       "info": 27,
-      "warn": 3
+      "warn": 0
     },
     "run_issue_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 27,
-      "warn": 3
+      "info": 30,
+      "warn": 0
     }
   },
   "version": 1

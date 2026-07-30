@@ -2,26 +2,26 @@
   "agent_ledger": {
     "by_agent": {
       "evolution": 104,
-      "graph-linker": 156,
-      "health-qa": 15,
+      "graph-linker": 157,
+      "health-qa": 16,
       "meeting-intelligence": 62,
       "orchestrator": 147,
-      "remediation": 14,
+      "remediation": 15,
       "sensitivity-classifier": 25,
-      "source-discovery": 185
+      "source-discovery": 186
     },
     "by_scope": {
       "classification": 25,
       "evolution": 96,
       "fireflies": 47,
-      "graph": 156,
-      "health": 15,
+      "graph": 157,
+      "health": 16,
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 269
+      "queue": 271
     },
-    "generated_at": "2026-07-30T08:08:18Z",
+    "generated_at": "2026-07-30T13:14:01Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -53,7 +53,7 @@
         "reason": "backlink sources to entities",
         "remaining": 92,
         "status": "ok",
-        "ts": "2026-07-30T08:07:57Z"
+        "ts": "2026-07-30T13:13:41Z"
       },
       "health": {
         "agent": "health-qa",
@@ -61,7 +61,7 @@
         "reason": "post-run QA gate",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-30T08:08:18Z"
+        "ts": "2026-07-30T13:14:01Z"
       },
       "inbox": {
         "agent": "source-discovery",
@@ -93,36 +93,10 @@
         "reason": "deterministic lint remediation",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-07-30T08:08:17Z"
+        "ts": "2026-07-30T13:14:00Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
-        "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-07-20T13:37:32Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -356,9 +330,35 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-07-30T08:00:49Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-07-30T13:00:51Z"
       }
     ],
-    "records_considered": 708,
+    "records_considered": 712,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -367,13 +367,36 @@
     "ok": true,
     "version": "2.1.207 (Claude Code)"
   },
+  "claude_log_tail": [
+    "`<path-class:external>` steady-state fire complete on the `office-of-ceo` vault. This is the documented <person> environment, so I ran the standing <person> procedure (diff against <person> baseline, revert the treadmill, quarantine new confidential content) and **deliberately did not run the <person> maintenance** \u2014 those scripts re-leak, and the privacy constraint overrides the autopilot \"run maintenance\" instruction.",
+    "",
+    "## What this fire found and fixed",
+    "",
+    "**Treadmill re-leak (reverted):** The 08:08 automated \"deterministic maintenance\" fire re-added `## Sources` + `Evidence:` blocks to **112 <person> `people/*.md`** (91 with acute <person> excerpts \u2014 <file>.md leaked SAFE-note ~USD <file>.5M each, ~$5M/10% equity, and cited the private p-to-j meeting). Reverted via `git checkout 545e967 -- people/*.md` \u2192 0 Sources/Evidence.",
+    "",
+    "**Two <person> leak vectors (first time seen):**",
+    "1. **`presentations/` deck sink** \u2014 `<person>` <person> standalone HTML/PDF decks into `presentations/` (a \"protected deliverable tree\") during sync, and it pulled ~24 **confidential investor decks + a REIT IC-dashboard screenshot** from `private/incoming/` into the tracked folder. An earlier session today added a `.gitignore` <person>; I verified it's effective (only `<file>.md` tracked, all decks confirmed ignored, 0 in HEAD). Flagged: the hold is <person>.",
+    "2. **`.state/<file>.json` `claude_log_tail`** \u2014 the health snapshot now embeds recent Claude session output, and the <person> regen captured a prior remediation session's own cleartext narration (Guang/SAFE-note/~$5M/10%). HEAD was clean; discarded the dirty <person> snapshots.",
+    "",
+    "**New confidential meetings (07-30) \u2192 private** (<person>, no `<person>`, 0 dept hits): `uk-market` (William Aitken/ACRS external \u2014 Grosvenor, Reuben Brothers, Round Hill, Crown Estate) and `<person>` (mobile recording \u2014 headcount/salary forecast). The 07-28 CTO + <person> meetings were already private.",
+    "",
+    "**Vetted & left <person>:** 11 new `sources/misc` markdown companions of <person> article PDFs (public research, BD decks, JD, Druul, Bitdeer). One judgment call flagged to you: `timeshapesmoney` is Steve Monaghan's <person> **unpublished draft book** (external IP, zero Janus-confidential content, PDF already <person>) \u2014 left dept but worth a re-share decision.",
+    "",
+    "## Final state",
+    "- **HEAD == origin @ 2489ecf**, working tree clean",
+    "- 0 <person> people Sources/Evidence, 0 private/.incoming/review tracked, <file>.md 0 private links, 0 confidential decks tracked",
+    "- Root strays = only the 2 <person> standing files (Bitdeer brief, Credentials deck)",
+    "- Laptop queue drained (0 pending)",
+    "",
+    "**Still outstanding for you (owner decisions):** the leak already lives in origin git history (standing no-rewrite decision); the <person> automated maintenance pass **will re-leak the <person> excerpts next fire** \u2014 the root cause is that pass running without the LLM privacy gate plus Obsidian's 5-min <person>. And the <person> ~190-file confidential backlog in `people/bonaventure-wong/sources/laptop/` persists (needs a dedicated <person> sweep)."
+  ],
   "escalation": {
     "active": false,
-    "generated_at": "2026-07-30T08:08:23Z",
+    "generated_at": "2026-07-30T13:14:06Z",
     "headline": "office-of-ceo/bonaventure-wong Janus Brain health escalation resolved",
     "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
     "reasons": [],
-    "severity": "warn",
+    "severity": "info",
     "status": "resolved",
     "version": 1
   },
@@ -381,9 +404,9 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 5,
+      "extraction": 4,
       "git": 0,
-      "lint": 32,
+      "lint": 22,
       "mcp": 0,
       "other": 2,
       "path": 0,
@@ -391,14 +414,16 @@
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 0,
-    "last_run_finished_at": "2026-07-30T08:00:49Z",
+    "last_run_duration_seconds": 18002,
+    "last_run_finished_at": "2026-07-30T13:00:51Z",
     "last_run_started_at": "2026-07-30T08:00:49Z",
     "phases_completed": [
       "2.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
+    "slow_fire": true,
+    "slow_fire_seconds": 18002,
     "top_issue_summaries": [
       {
         "category": "security",
@@ -537,8 +562,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 35,
-    "warn": 4
+    "info": 28,
+    "warn": 0
   },
   "lint": {
     "broken_wikilinks": 0,
@@ -546,7 +571,7 @@
     "errors": 0,
     "missing_frontmatter": 0,
     "orphan_pages": 0,
-    "ran_at": "2026-07-30T08:08:18Z",
+    "ran_at": "2026-07-30T13:14:01Z",
     "stale_pages": 0,
     "top_offenders": [],
     "version": 1,
@@ -561,7 +586,7 @@
       "info": 65,
       "warn": 0
     },
-    "ran_at": "2026-07-30T08:08:18Z",
+    "ran_at": "2026-07-30T13:14:01Z",
     "status": "pass",
     "summary": {
       "meeting_files": 92,
@@ -694,28 +719,28 @@
     }
   ],
   "recent_log_tail": [
-    "[2026-07-30 12:08:17] <file>.py exit=0",
-    "[2026-07-30 12:08:17] running <person> lint pass",
-    "[2026-07-30 12:08:18] <file>.py exit=0",
-    "[2026-07-30 12:08:18] running <person> QA pass",
-    "[2026-07-30 12:08:18] <file>.py exit=0",
-    "[main 91818bf] chore: deterministic maintenance 2026-07-30T08:08:20Z",
-    " 114 files changed, 997 insertions(+), 115 deletions(-)",
-    " create mode 100644 presentations/<file>.md",
-    "[2026-07-30 12:08:20] maintenance changes committed",
+    "[2026-07-30 17:13:36] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
+    "[2026-07-30 17:14:00] <file>.py exit=0",
+    "[2026-07-30 17:14:00] running <person> lint pass",
+    "[2026-07-30 17:14:01] <file>.py exit=0",
+    "[2026-07-30 17:14:01] running <person> QA pass",
+    "[2026-07-30 17:14:01] <file>.py exit=0",
+    "[main 488a4dc] chore: deterministic maintenance 2026-07-30T13:14:03Z",
+    " 112 files changed, 973 insertions(+), 114 deletions(-)",
+    "[2026-07-30 17:14:03] maintenance changes committed",
     "To https:<path-class:external>",
-    "   <file>.91818bf  main -> main",
-    "[2026-07-30 12:08:23] maintenance changes pushed to remote",
-    "[2026-07-30 12:08:23] writing admin escalation summary",
-    "[2026-07-30 12:08:23] <file>.py exit=0",
-    "[2026-07-30 12:08:23] publishing health snapshot deterministically"
+    "   <file>.488a4dc  main -> main",
+    "[2026-07-30 17:14:06] maintenance changes pushed to remote",
+    "[2026-07-30 17:14:06] writing admin escalation summary",
+    "[2026-07-30 17:14:06] <file>.py exit=0",
+    "[2026-07-30 17:14:06] publishing health snapshot deterministically"
   ],
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-07-30T08:07:48.832266+00:00",
+    "fireflies_last_fetched_at": "2026-07-30T13:13:36.484605+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-07-30T08:00:49.436411+00:00",
-    "obsidian_last_walked_at": "2026-07-30T08:00:49.436411+00:00"
+    "laptop_last_walked_at": "2026-07-30T13:00:51.076368+00:00",
+    "obsidian_last_walked_at": "2026-07-30T13:00:51.076368+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -738,8 +763,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.9.2",
-  "snapshot_at": "2026-07-30T08:08:23Z",
+  "skill_version": "v2.9.3",
+  "snapshot_at": "2026-07-30T13:14:06Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
