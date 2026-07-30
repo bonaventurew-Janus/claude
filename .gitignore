@@ -69,6 +69,13 @@ people/*/.last-run-diagnostic-report.md
 /janus-singapore-investor-deck-v22.pdf
 /todo-2026-07-27.pdf
 
+# --- SAFETY HOLD (Claude, 2026-07-30): an automated process is copying
+# confidential investor decks + IC dashboard material from private/incoming/
+# into the tracked presentations/ folder (19 files, 12:13-12:19 local). Held
+# from commit/push pending owner decision. Files NOT deleted or moved. ---
+/presentations/janus-*investor-deck*
+/presentations/janus-reit-ic-dashboard-screenshot.png
+
 # --- migrate-dept-gitignore (2026-07-27T05:49:25Z): added 12 missing canonical line(s) ---
 .claude/
 !.state/last-status-*.json
