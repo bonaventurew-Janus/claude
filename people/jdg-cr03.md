@@ -34,7 +34,3 @@ Conference room Fireflies calendar account (jdg-cr03@janusd.com). Companion to t
 
 - Person: [[jdg-cr02]] — companion conference room account
 - Person: [[jdg-cr02]] — related room account
-
-## Sources
-
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

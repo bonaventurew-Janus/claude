@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,14 +28,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
-  - Evidence: 0A1AZNGCVVP) --- ## Summary Bonaventure introduced Michael (AI-native team at DXB) and Jono Austin (Australian tech advisor) to collaborate on scaling the company's AI capabilities
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-  - Evidence: https://app.fireflies.ai/view/01KSHDRN2W5111G0QAY7BXCS0P) --- ## Summary CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month o
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-  - Evidence: -- ## Summary Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono Austin, a Singapore-based CTO with an AWS and financial-services background. Bonaventur
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: iting conversation between Bonaventure Wong (Janus global CEO, from a CTO background) and Jono Austin, an external CTO candidate, connected via Rishipal Singh at Mission Plus. Bona
