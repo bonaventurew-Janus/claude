@@ -7,7 +7,7 @@ updated: 2026-04-03
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+  - Evidence: working-capital investor per market. Meyer offered to make friendly introductions (JLL's Richard Bloxham, Accor strategy/Orient Express CEO, public REITs) and advised layering vert
