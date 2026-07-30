@@ -7,7 +7,7 @@ updated: 2026-06-16
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-16-ai-native-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,8 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-  - Evidence: y @jehad-altoutou) ## 🎯 This week - @jehad-altoutou Continue iterative development with Lysander Rosa on data preparation for Prime Radiant knowledge-base ingestion - @bonaventure-

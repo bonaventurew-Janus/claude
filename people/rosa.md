@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-15-catchup-grey-b, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-05-22-stanley, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-05-singapore-market, 2026-04-27-it-meeting, 2026-04-21-marketing, 2026-04-13-marketing, 2026-03-05-singapore-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,19 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
-- [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
