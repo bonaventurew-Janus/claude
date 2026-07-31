@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
+sources: [2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-13-ai-native-ceo]] — `sources/meetings/2026-07-13-ai-native-ceo.md`
+  - Evidence: # AI Native - CEO **Date:** 2026-07-13 **Attendees:** Jehad Altoutou, Bonaventure Wong **Duration:** 53 min **Fireflies:** [original meeting](https://app.fire
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
   - Evidence: M93GJ0) --- ## Summary Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, with Michael on the Dubai side) on Bonaventure's onboarding to the Prime Radi
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

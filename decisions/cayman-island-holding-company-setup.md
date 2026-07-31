@@ -1,0 +1,39 @@
+---
+sensitivity: dept
+type: decision
+title: Cayman Island Holding Company Setup
+slug: cayman-island-holding-company-setup
+created: 2026-06-09
+updated: 2026-06-09
+departments: [office-of-ceo]
+status: resolved
+owner: bonaventure-wong
+decided_by: bonaventure-wong
+sources: [2026-06-09-finance]
+related: []
+audience: department
+captured_by: bonaventure-wong
+confidence: high
+sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=unset"
+---
+# Cayman Island Holding Company Setup
+
+## Decision
+
+Establish Cayman Island holding company as IPO-preparation vehicle and consolidation point. All operational entities will link to this holding. ADGM holding will be allowed to lapse.
+
+## Why
+
+IPO structure simplification; investor clarity; consolidation point for group entities.
+
+## Evidence
+
+> Bonaventure Wong: Setting up Cayman island now, that will be our hopeful... Every company will link to that Cayman island... So I'll get rid of the ADGM Holding.
+
+## When
+
+2026-06-09 · meeting [[2026-06-09-finance]] · decided by [[bonaventure-wong]]
+
+## Implications
+
+- (to be populated by the owner)

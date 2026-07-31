@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -32,6 +32,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+  - Evidence: plicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer. ## Decisions -
+- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
+  - Evidence: ("crossing the T's") before scaling beyond one building. ## People / entities mentioned Joyce Woo, Guang (investor), Keppel (Urban Solutions; HDB cooling), Shangri La, Morgan Stanl
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
   - Evidence: p.fireflies.ai/view/01KT0T054DPWE9PGXJ466PRH38) --- ## Summary Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker fo
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-17-druul-creative-work, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-02-19-sweden-call, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
+sources: [2026-06-23-singapore-2, 2026-06-17-druul-creative-work, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-02-19-sweden-call, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
+  - Evidence: the Singapore go-to-market and the deck/financial model being prepared for the investor (Guang). Joyce explained the HDB route runs through **town councils**, which manage HDB bloc
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: (raised by @andrew-soane) - @bonaventure-wong Travel to Singapore Friday morning to meet Guang in person about introducing the other markets. - @team Get the investor's cap-table i
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

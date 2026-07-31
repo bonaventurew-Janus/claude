@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 related: [euclid-wong, rosa-wu, china-rd-team]
 ---
 # P To J Transition
@@ -21,3 +21,8 @@ The handover process from the previous CEO/leadership structure (Persegi era) to
 - Person: [[euclid-wong]] — key participant in transition planning
 - Person: [[rosa-wu]] — co-owner of technical transition workstreams
 - Project: [[china-rd-team]] — one of the transition workstreams
+
+## Sources
+
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

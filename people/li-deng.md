@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: Abu Dhabi, agentic-AI trading platform)** — Jehad sits on the board; chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTec
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
   - Evidence: ogressively fine-tuned (stated by @bonaventure-wong; confidence: medium) - Key AI talent: Li Deng (former Microsoft Global AI officer, ex-Citadel) sits on the board; Bonaventure is
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`

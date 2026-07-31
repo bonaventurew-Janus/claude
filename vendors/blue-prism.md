@@ -6,16 +6,13 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-related: [vault-maintenance-review]
+related: []
 ---
 # Blue Prism
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-blue-prism.md`
-
-Answer is required:
+- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

@@ -7,7 +7,7 @@ updated: 2026-05-12
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-18-ai-native-ceo]
+sources: [2026-05-12-finance, 2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

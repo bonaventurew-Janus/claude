@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [bonaventure-wong-bio]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 related: []
 ---
 # Morgan Stanley
@@ -18,3 +18,8 @@ Referenced in Bonaventure Wong's professional background as one of the tier-one 
 ## Related
 
 - Source: [[bonaventure-wong-bio]] — bio source mentioning Morgan Stanley context
+
+## Sources
+
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

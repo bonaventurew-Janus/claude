@@ -6,18 +6,15 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: []
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
-related: [vault-maintenance-review]
+related: []
 ---
 # Google Analytics
 
 Google Analytics is a web analytics platform for measuring website traffic and performance.
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-google-analytics.md`
-
-Answer is required:
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

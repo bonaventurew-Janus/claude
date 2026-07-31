@@ -7,7 +7,7 @@ updated: 2026-05-05
 departments: []
 status: stub
 confidence: low
-sources: [2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-05-06-singapore, 2026-05-05-singapore-market]
+sources: [2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-05-06-singapore, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
+  - Evidence: ), then loop Bonaventure in. - [ ] @joyce-woo Approach Dr. Fu's family (~US$1M) and reach Guan this weekend for a yes/no; keep Bonaventure updated. - [ ] @joyce-woo Source a Septem
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
   - Evidence: y share features that add value, at no cost. (stated by @joyce-woo; confidence: medium) - Guan, who sits on a REIT board and has a Beijing business, plans to show the white paper t
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

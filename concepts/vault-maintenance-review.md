@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-07-30
+updated: 2026-07-31
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -76,27 +76,12 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
 - [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
 - [[projects/adia-wanda-pitch]] - `review/orphans/projects-adia-wanda-pitch.md`
-- [[projects/company-budget-forecast]] - `review/orphans/projects-company-budget-forecast.md`
-- [[projects/janus-ai-global-expansion]] - `review/orphans/projects-janus-ai-global-expansion.md`
 - [[projects/keppel-key-account]] - `review/orphans/projects-keppel-key-account.md`
-- [[projects/round-hill-capital-pitch]] - `review/orphans/projects-round-hill-capital-pitch.md`
-- [[projects/vadec]] - `review/orphans/projects-vadec.md`
 - [[vendors/big-deer]] - `review/orphans/vendors-big-deer.md`
-- [[vendors/blue-prism]] - `review/orphans/vendors-blue-prism.md`
 - [[vendors/cordell]] - `review/orphans/vendors-cordell.md`
-- [[vendors/crystal-lagoons]] - `review/orphans/vendors-crystal-lagoons.md`
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
-- [[vendors/eastgate-capital]] - `review/orphans/vendors-eastgate-capital.md`
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`
-- [[vendors/global-switch]] - `review/orphans/vendors-global-switch.md`
-- [[vendors/google-analytics]] - `review/orphans/vendors-google-analytics.md`
 - [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
-- [[vendors/ignite-selection]] - `review/orphans/vendors-ignite-selection.md`
 - [[vendors/oue-properties]] - `review/orphans/vendors-oue-properties.md`
-- [[vendors/red-sand]] - `review/orphans/vendors-red-sand.md`
-- [[vendors/ruben-brothers]] - `review/orphans/vendors-ruben-brothers.md`
-- [[vendors/sharepoint]] - `review/orphans/vendors-sharepoint.md`
 - [[vendors/standard-chartered-bank]] - `review/orphans/vendors-standard-chartered-bank.md`
-- [[vendors/star-hill]] - `review/orphans/vendors-star-hill.md`
-- [[vendors/tolaram-group]] - `review/orphans/vendors-tolaram-group.md`
 - [[vendors/trafalgar-corporate]] - `review/orphans/vendors-trafalgar-corporate.md`

@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-02-19-sweden-call, documentation-transfer-signoff-protocol-a-3-26-390p-1-1, ai-ipo-comps-analysis-request, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
+sources: [2026-07-17-singapore-weekly-meeting, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-02-19-sweden-call, documentation-transfer-signoff-protocol-a-3-26-390p-1-1, ai-ipo-comps-analysis-request, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
+  - Evidence: (Dutch CIO of ADQ, now under a new Abu Dhabi sovereign fund managed by the Crown Prince); Charles facilitated an informal Bali meeting that went very well; George Taylor (IB) invol
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: ut we can prove it". Andrew's new PE fund is a parallel angle. Informal Bali meeting (via Charles, William) with the ex–Morgan Stanley PE head went well. (Jehad) - **Capital-raise
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
   - Evidence: ting Sweden on the table with Bjorn looking after it, and Bonaventure planning to engage 'Charles' to reach Swedish family offices (Wallenberg via EQT, H&M family). No firm commitm
 - [[documentation-transfer-signoff-protocol-a-3-26-390p-1-1]] — `people/bonaventure-wong/sources/laptop/pdfs/documentation-transfer-signoff-protocol-a-3-26-390p-1-1.md`

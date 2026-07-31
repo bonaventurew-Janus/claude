@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [sg-health-accident-insurance-final-recommendation-aia]
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, sg-health-accident-insurance-final-recommendation-aia]
 related: [hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, singapore-market-entry]
 audience: department
 captured_by: bonaventure-wong
@@ -45,4 +45,5 @@ As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Not
 
 ## Sources
 
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`

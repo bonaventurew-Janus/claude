@@ -6,8 +6,8 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: []
-related: [vault-maintenance-review]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -27,9 +27,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-global-switch.md`
-
-Answer is required:
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`

@@ -7,7 +7,7 @@ updated: 2026-04-27
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: [wanda-poc, wanda-pilot, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-02-06-pj-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

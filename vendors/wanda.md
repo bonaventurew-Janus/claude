@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-05-22-stanley, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, pag-private-equity-research-outline, press-release-dec-12-2023-final]
+sources: [2026-06-04-catch-up, 2026-05-22-stanley, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, pag-private-equity-research-outline, press-release-dec-12-2023-final]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[pag-private-equity-research-outline]] — `people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md`

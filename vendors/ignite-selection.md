@@ -6,8 +6,8 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: []
-related: [vault-maintenance-review]
+sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
@@ -27,9 +27,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-ignite-selection.md`
-
-Answer is required:
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

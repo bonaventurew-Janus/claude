@@ -7,8 +7,8 @@ updated: 2026-06-04
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
-related: [vault-maintenance-review]
+sources: [2026-06-04-catch-up-am]
+related: []
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -36,9 +36,6 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/projects-janus-ai-global-expansion.md`
-
-Answer is required:
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

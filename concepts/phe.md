@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 related: [wanda-portfolio, wanda-project, wanda-poc]
 ---
 # Phe
@@ -20,3 +20,8 @@ PHE (likely Wanda/PHE — the internal approver at the Wanda portfolio relations
 - Source: [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — meeting where Wanda/PHE proposal timing was discussed
 - Project: [[wanda-portfolio]] — the Wanda portfolio project awaiting PHE response
 - Project: [[wanda-project]] — broader Wanda engagement
+
+## Sources
+
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
