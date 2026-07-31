@@ -1,19 +1,455 @@
 {
   "version": 1,
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
-  "ran_at": "2026-07-30T13:14:01Z",
+  "ran_at": "2026-07-31T08:04:35Z",
   "stats": {
-    "errors": 0,
-    "warnings": 0,
-    "total": 0
+    "errors": 9,
+    "warnings": 59,
+    "total": 68
   },
-  "errors": 0,
-  "warnings": 0,
+  "errors": 9,
+  "warnings": 59,
   "orphan_pages": 0,
-  "broken_wikilinks": 0,
+  "broken_wikilinks": 56,
   "missing_frontmatter": 0,
   "stale_pages": 0,
-  "by_category": {},
-  "top_offenders": [],
-  "issues": []
+  "by_category": {
+    "audience_valid": 5,
+    "related_resolve": 2,
+    "wikilinks_resolve": 56,
+    "sources_resolve": 3,
+    "slug_unique": 2
+  },
+  "top_offenders": [
+    {
+      "file": "sources\\meetings\\<file>.md",
+      "issues": 6
+    },
+    {
+      "file": "sources\\meetings\\<file>.md",
+      "issues": 6
+    },
+    {
+      "file": "sources\\meetings\\<file>.md",
+      "issues": 5
+    },
+    {
+      "file": "sources\\meetings\\<file>.md",
+      "issues": 5
+    },
+    {
+      "file": "sources\\meetings\\<file>.md",
+      "issues": 4
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warn",
+      "check": "audience_valid",
+      "file": "sources\\meetings\\2026-07-13-ai-native-ceo.md",
+      "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)"
+    },
+    {
+      "severity": "warn",
+      "check": "audience_valid",
+      "file": "sources\\meetings\\2026-07-13-meeting-with-peter-bw.md",
+      "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)"
+    },
+    {
+      "severity": "warn",
+      "check": "audience_valid",
+      "file": "sources\\meetings\\2026-07-14-finance.md",
+      "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)"
+    },
+    {
+      "severity": "warn",
+      "check": "audience_valid",
+      "file": "sources\\meetings\\2026-07-16-recruitment-org-planning-and-strategy-lunch.md",
+      "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)"
+    },
+    {
+      "severity": "warn",
+      "check": "audience_valid",
+      "file": "sources\\meetings\\2026-07-17-singapore-weekly-meeting.md",
+      "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)"
+    },
+    {
+      "severity": "warn",
+      "check": "related_resolve",
+      "file": "decisions\\candidate-live-walkthrough-call.md",
+      "message": "`related:` entry `mathu` does not resolve to any vault file"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "decisions\\cayman-island-holding-company-setup.md",
+      "message": "broken wikilink `[[2026-06-09-finance]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "sources_resolve",
+      "file": "decisions\\cayman-island-holding-company-setup.md",
+      "message": "`sources:` entry `2026-06-09-finance` does not resolve to any vault file"
+    },
+    {
+      "severity": "warn",
+      "check": "related_resolve",
+      "file": "decisions\\keep-term-sheet-simple.md",
+      "message": "`related:` entry `2026-05-12-singapore-as-launch-market` does not resolve to any vault file"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "decisions\\present-900m-as-capital-uplift.md",
+      "message": "broken wikilink `[[2026-05-20-adia-wanda]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "decisions\\singapore-treasury-consolidation.md",
+      "message": "broken wikilink `[[2026-06-09-finance]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "sources_resolve",
+      "file": "decisions\\singapore-treasury-consolidation.md",
+      "message": "`sources:` entry `2026-06-09-finance` does not resolve to any vault file"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "decisions\\singapore-treasury-vehicle.md",
+      "message": "broken wikilink `[[2026-06-09-finance]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "decisions\\xero-entity-setup.md",
+      "message": "broken wikilink `[[2026-06-09-finance]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "sources_resolve",
+      "file": "decisions\\xero-entity-setup.md",
+      "message": "`sources:` entry `2026-06-09-finance` does not resolve to any vault file"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "people\\shanley.md",
+      "message": "broken wikilink `[[alastair-sinclair]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "error",
+      "check": "wikilinks_resolve",
+      "file": "people\\shanley.md",
+      "message": "broken wikilink `[[shanley-lucasash]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
+      "message": "broken wikilink `[[zaid-al-qaimi]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
+      "message": "broken wikilink `[[nikita-nelson]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
+      "message": "broken wikilink `[[sally-johns]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
+      "message": "broken wikilink `[[zaid-al-qaimi]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-01-uk-market.md",
+      "message": "broken wikilink `[[emily-fung]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-01-uk-market.md",
+      "message": "broken wikilink `[[jamie]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-01-uk-market.md",
+      "message": "broken wikilink `[[richard]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
+      "message": "broken wikilink `[[brian-mort]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
+      "message": "broken wikilink `[[emmanuel-ignite]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
+      "message": "broken wikilink `[[brian-mort]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md",
+      "message": "broken wikilink `[[sunshinev-janusd]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md",
+      "message": "broken wikilink `[[richard-candergroup]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-16-christos-janus.md",
+      "message": "broken wikilink `[[simon-ruben]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md",
+      "message": "broken wikilink `[[emmanuel-ignite-selection]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md",
+      "message": "broken wikilink `[[chris-cheng]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-27-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[mathu]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-27-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[michael-bidford]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-30-interview-for-the-role-of-cco-alastair.md",
+      "message": "broken wikilink `[[alastair-sinclair]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-30-interview-for-the-role-of-cco-alastair.md",
+      "message": "broken wikilink `[[shanley-lucasash]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-04-30-interview-for-the-role-of-cco-alastair.md",
+      "message": "broken wikilink `[[alastair-sinclair]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
+      "message": "broken wikilink `[[alwyn-zaw]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
+      "message": "broken wikilink `[[richard-candergroup]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
+      "message": "broken wikilink `[[alwyn-zaw]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-05-12-finance.md",
+      "message": "broken wikilink `[[simar]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up-am.md",
+      "message": "broken wikilink `[[steve-odd-world]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up-am.md",
+      "message": "broken wikilink `[[steve-odd-world]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up-am.md",
+      "message": "broken wikilink `[[ollama]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up-am.md",
+      "message": "broken wikilink `[[lee-deng]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up-am.md",
+      "message": "broken wikilink `[[lauren-lanning]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up.md",
+      "message": "broken wikilink `[[steve-gamedev]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up.md",
+      "message": "broken wikilink `[[ollama]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-04-catch-up.md",
+      "message": "broken wikilink `[[steve-gamedev]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[christophe-lai-wai]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[christophe-lai-wai]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[ai-agents-for-data-collection-and-service-delivery]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[slack-metadata-time-date-user-id-for-tool-evaluation]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[local-models-deployed-at-market-level-singapore-model-exampl]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
+      "message": "broken wikilink `[[knowledge-base-and-documentation-systems]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[2026-06-16-oue-delay-indonesia]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[eric-morgan-stanley]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[jonathan-starhill]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[wong-learn-kit]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[dr-zhang]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly-meeting.md",
+      "message": "broken wikilink `[[wonder-project]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly.md",
+      "message": "broken wikilink `[[2026-06-16-multi-channel-investor-strategy]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly.md",
+      "message": "broken wikilink `[[keppel-engagement]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly.md",
+      "message": "broken wikilink `[[michael-redray]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly.md",
+      "message": "broken wikilink `[[wong-lin-kit]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "warn",
+      "check": "wikilinks_resolve",
+      "file": "sources\\meetings\\2026-06-16-p-to-j-transition-ceo-weekly.md",
+      "message": "broken wikilink `[[margin-expansion-strategy]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+    },
+    {
+      "severity": "error",
+      "check": "slug_unique",
+      "file": "concepts\\p-to-j-transition.md",
+      "message": "slug `p-to-j-transition` used in 2 files: concepts\\p-to-j-transition.md, projects\\p-to-j-transition.md"
+    },
+    {
+      "severity": "error",
+      "check": "slug_unique",
+      "file": "projects\\p-to-j-transition.md",
+      "message": "slug `p-to-j-transition` used in 2 files: concepts\\p-to-j-transition.md, projects\\p-to-j-transition.md"
+    }
+  ]
 }

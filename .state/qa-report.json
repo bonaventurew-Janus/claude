@@ -1,12 +1,25 @@
 {
-  "auto_fixable": 65,
+  "auto_fixable": 69,
   "counts": {
     "blocker": 0,
     "error": 0,
     "info": 65,
-    "warn": 0
+    "warn": 4
   },
   "issues": [
+    {
+      "auto_fixable": true,
+      "category": "extraction",
+      "check": "meeting_semantic_name",
+      "evidence": {
+        "slug": "2026-06-23-singapore-2",
+        "title": "Singapore"
+      },
+      "file": "sources/meetings/2026-06-23-singapore-2.md",
+      "problem": "Meeting filename/title is weak or timestamp-like.",
+      "severity": "warn",
+      "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled."
+    },
     {
       "auto_fixable": true,
       "category": "extraction",
@@ -851,17 +864,53 @@
       "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
       "severity": "info",
       "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+    },
+    {
+      "auto_fixable": true,
+      "category": "lint",
+      "check": "source_meeting_slug_resolves",
+      "evidence": {
+        "source": "2026-06-09-finance"
+      },
+      "file": "decisions/cayman-island-holding-company-setup.md",
+      "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+      "severity": "warn",
+      "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun post-rename reference repair."
+    },
+    {
+      "auto_fixable": true,
+      "category": "lint",
+      "check": "source_meeting_slug_resolves",
+      "evidence": {
+        "source": "2026-06-09-finance"
+      },
+      "file": "decisions/singapore-treasury-consolidation.md",
+      "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+      "severity": "warn",
+      "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun post-rename reference repair."
+    },
+    {
+      "auto_fixable": true,
+      "category": "lint",
+      "check": "source_meeting_slug_resolves",
+      "evidence": {
+        "source": "2026-06-09-finance"
+      },
+      "file": "decisions/xero-entity-setup.md",
+      "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+      "severity": "warn",
+      "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun post-rename reference repair."
     }
   ],
   "person": "bonaventure-wong",
-  "ran_at": "2026-07-30T13:14:01Z",
-  "status": "pass",
+  "ran_at": "2026-07-31T08:04:36Z",
+  "status": "warn",
   "summary": {
-    "meeting_files": 92,
+    "meeting_files": 115,
     "meeting_manifests": 69,
-    "parsed_meetings": 89,
-    "source_refs_checked": 205,
-    "source_refs_unresolved": 0
+    "parsed_meetings": 110,
+    "source_refs_checked": 225,
+    "source_refs_unresolved": 3
   },
   "version": 1
 }
