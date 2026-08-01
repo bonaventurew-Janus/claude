@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-25-rhc]
+sources: [2026-04-01-uk-market]
 related: [joyce-woo, uk-expansion, bonaventure-wong, 2026-03-25-rhc]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ It is hard to onboard someone else to the level of understanding required, so th
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`

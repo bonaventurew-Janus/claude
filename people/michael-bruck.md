@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,10 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
-  - Evidence: phase and deliverables (due: 2026-06-16) - [ ] @bonaventure-wong Introduce Christophe to Michael Bruck (head of AI office) for scope refinement call (due: 2026-06-16) - [ ] @christ
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
   - Evidence: onvention/channel governance, and working alongside the sandboxed AI-native office led by Michael Bruck. Mohammad probed Slack's vision (communication vs. collaboration platform),
+- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+  - Evidence: phase and deliverables (due: 2026-06-16) - [ ] @bonaventure-wong Introduce Christophe to Michael Bruck (head of AI office) for scope refinement call (due: 2026-06-16) - [ ] @christ
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
   - Evidence: terials before broader rollout. (stated by @bonaventure-wong) - Dev Connect (mentioned by Michael Bruck) is of strategic interest for enabling IoT agents to manage sensor configura
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

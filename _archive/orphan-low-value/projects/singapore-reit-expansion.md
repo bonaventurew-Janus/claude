@@ -8,7 +8,7 @@ updated: 2026-06-16
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-16-p-to-j-transition-ceo-weekly]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
 
-## Sources
+---
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+Archived by orphan curator: isolated empty project stub

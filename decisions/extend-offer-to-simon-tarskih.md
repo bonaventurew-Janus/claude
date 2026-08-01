@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: [2026-03-27-tax-advice-janus-digital]
+sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
 related: [simon-tarskih, mariam-mahmood, bonaventure-wong, 2026-03-27-tax-advice-janus-digital]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `sources/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`

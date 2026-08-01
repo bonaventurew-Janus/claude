@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-06-15-catchup-grey-b, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-05-singapore-market, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-15-catchup-grey-b, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-05-singapore-market, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

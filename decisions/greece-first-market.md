@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-02-09-christos-bonaventure]
+sources: [2026-04-16-christos-janus]
 related: [christos-vlachos, 2026-02-09-christos-bonaventure]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Christos knows all the institutional and family-office players in Greece and is 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing-ceo]
+sources: [2026-05-12-finance]
 related: [global-recruitment-on-hold, hiring-strategy-per-market]
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,7 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 - Source: [[2026-05-12-marketing-ceo]] — meeting where this deferral was decided
 - Decision: [[global-recruitment-on-hold]] — later decision placing global recruitment on hold
 - Decision: [[hiring-strategy-per-market]] — subsequent per-market hiring strategy
+
+## Sources
+
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

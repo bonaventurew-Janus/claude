@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-12-singapore-ceo]
+sources: [2026-05-12-finance]
 related: [ann-greed, budget-tab-per-department, 2026-05-12-singapore-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Splitting into development versus working-capital buckets lets the team track ex
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

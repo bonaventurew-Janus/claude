@@ -7,7 +7,7 @@ updated: 2026-05-19
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-05-12-finance, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-04-townhall, 2026-05-05-singapore-market]
+sources: [2026-05-12-finance, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-04-townhall, 2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,9 +30,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

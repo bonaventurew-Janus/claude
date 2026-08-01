@@ -8,7 +8,7 @@ updated: 2026-06-04
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-06-04-catch-up-am, 2026-06-04-catch-up]
+sources: [2026-06-04-catch-up, 2026-06-04-catch-up-am]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,5 +41,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
 - [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

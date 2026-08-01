@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
-sources: [2026-04-27-ai-native-ceo]
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: [pm-workflow-agent]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
