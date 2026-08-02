@@ -377,7 +377,7 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 3,
+      "extraction": 4,
       "git": 0,
       "lint": 11,
       "mcp": 0,
@@ -533,7 +533,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 14,
+    "info": 15,
     "warn": 1
   },
   "lint": {
@@ -691,6 +691,11 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -709,36 +714,31 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
   ],
   "recent_log_tail": [
-    "[2026-08-01 17:09:32] incremental rescan exit=0",
-    "[2026-08-01 17:09:33] reparse cap: backlog=114 cap=5 (7-<person> <person> backfill)",
-    "[2026-08-01 17:09:33] <person> cap: backlog=118 cap=12 (dedicated <person> <person> backfill)",
-    "[2026-08-01 17:09:33] calling claude CLI",
-    "[2026-08-01 17:12:31] claude exit=0",
-    "[2026-08-01 17:12:31] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
-    "[2026-08-01 17:12:54] <file>.py exit=0",
-    "[2026-08-01 17:12:54] running <person> lint pass",
-    "[2026-08-01 17:12:55] <file>.py exit=1",
-    "[2026-08-01 17:12:55] running <person> QA pass",
-    "[2026-08-01 17:12:56] <file>.py exit=0",
-    "[2026-08-01 17:12:56] content publish blocked (realFailure=False lintCode=1 qaCode=0 blockers=0)",
-    "[2026-08-01 17:12:56] writing admin escalation summary",
-    "[2026-08-01 17:12:56] <file>.py exit=0",
-    "[2026-08-01 17:12:56] publishing health snapshot deterministically"
+    "[main c99d083] publish: health snapshot 2026-08-01T13:12:57Z",
+    " 5 files changed, 211 insertions(+), 230 deletions(-)",
+    "[2026-08-01 17:12:57] snapshot committed",
+    "To https:<path-class:external>",
+    "   <file>.c99d083  main -> main",
+    "[2026-08-01 17:12:59] snapshot pushed to remote",
+    "[2026-08-02 12:00:03] start: headless sync",
+    "[2026-08-02 12:00:05] <person>: converged on v2.10.1 (channel=stable)",
+    "[2026-08-02 12:00:05] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-08-02 12:00:06] running remote command queue worker",
+    "[2026-08-02 12:00:06] remote command queue worker exit=0",
+    "[2026-08-02 12:00:07] checking Claude CLI MCP/auth visibility",
+    "[2026-08-02 12:00:26] claude mcp list exit=0",
+    "[2026-08-02 12:00:45] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live)",
+    "[2026-08-02 12:00:45] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)"
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-08-01T13:12:31.815899+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-08-01T13:09:32.517490+00:00",
-    "obsidian_last_walked_at": "2026-08-01T13:09:32.517490+00:00"
+    "laptop_last_walked_at": "2026-08-02T08:00:45.601307+00:00",
+    "obsidian_last_walked_at": "2026-08-02T08:00:45.601307+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -762,7 +762,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.10.1",
-  "snapshot_at": "2026-08-01T13:12:56Z",
+  "snapshot_at": "2026-08-02T08:00:45Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
