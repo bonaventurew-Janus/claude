@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-04-27-it-meeting]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,8 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

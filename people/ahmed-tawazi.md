@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: []
 status: stub
 confidence: low
-sources: [2026-06-04-catch-up-am, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,10 +27,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
-  - Evidence: ssion (owner: @bonaventure-wong; horizon: quarter) - Recruit top-tier AI talent including Ahmed Tawazi (former Apple AI research head) and Lee Deng (former Microsoft/Citadel AI off
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: icrosoft Global AI officer, ex-Citadel) sits on the board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co
