@@ -7,7 +7,7 @@ updated: 2026-04-08
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-08-clo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+  - Evidence: 01KNNY2860YQG1T283NWHZ6A6W) --- ## Summary A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CLO hire) to reassess the business after roughly six weeks

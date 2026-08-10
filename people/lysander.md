@@ -7,7 +7,7 @@ updated: 2026-04-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,11 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

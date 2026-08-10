@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+  - Evidence: TX, FEMA) with Stanley/Dr. Jiang for an accuracy sanity-check before sending it onward to Nigam. - [ ] @stanley-wang Review the AI-generated technical explanation of the core techn

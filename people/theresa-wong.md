@@ -7,7 +7,7 @@ updated: 2026-06-04
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+  - Evidence: gap where she never received access. (raised by @joyce-woo) - [ ] @joyce-woo Reach out to Theresa Wong for HR/company-policy items to reflect in Singapore. (raised by @bonaventure-

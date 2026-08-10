@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: []
 status: stub
 confidence: low
-sources: []
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-10-two-pillar-organisational-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: ad of Global Facilities — Euclid** for now (Singapore-only). - **Chief Platform Officer — Steve Grey**, already "earned"/emailed; align timing this week. Will build a team and the
+- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+  - Evidence: a headcount and logistics challenge, with e-learning and gamification (a potential hire, Steve Grey, former Tencent/EA gaming executive) as the long-horizon upgrade path. WeWork wa
