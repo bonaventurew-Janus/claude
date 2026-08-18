@@ -283,3 +283,11 @@ Obsidian embeds.
 - escalated: questions/ingest-2026-07-22-1040-new-vendor-geopogo.md, questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md
 - skipped: "PAG Private Equity Research Outline.docx" — duplicate of already-ingested people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md (2026-06-22); moved to .processed, no new pages
 - notes: Jane Street judged low Janus-relevance (only tie is shared Anthropic vendor); source enriched, no pulse/vendor created. git push deferred — sandbox has no GitHub auth; Obsidian Git will sync.
+
+## [2026-08-18 12:55] build | monday.com COO Office rebuild | external-system
+- reset: deleted workspace "Management 1-1s" (7109300) + 10 boards / 160 items + 4 shadow subitem boards; also deleted orphan "Build Vibe app" (5098664292). "CEO 1:1 Meetings" (42 items) was already in trash from an earlier pass. Monday trash retains ~30 days (window closes ~2026-09-17).
+- built: workspace "COO Office" (7366997); 10 department boards + Singapore country board + country template, all board_kind=private, owners = bonaventure-wong + michael-bruck + jehad-altoutou; 24 filtered board views (Morning view / Blockers & risks per board); 2 dashboards (CEO Roll-up 12756939, Euclid combined 12756940); conventions item + update on all 12 boards
+- created: processes/monday-coo-office.md, processes/monday-coo-office-config.json, decisions/reset-monday-management-to-objective-boards.md
+- escalated: none
+- could not build: dashboard widget filters (monday API restricts create_widget's filter arg to board views) — 3 roll-up listviews need a one-time filter set in the UI; closed workspace kind (Enterprise-only on this Pro account) — board-level privacy used instead; 9 orphaned "Subitems of CEO 1:1 Meetings" boards refuse API deletion
+- notes: 2026-08-17 reset agreement with michael-bruck recorded from the CEO's direct account, not from a transcript — decision page attributes to bonaventure-wong rather than to speakers in the room. Country template objectives derived from 2026-06-04-singapore-setup-in-a-box + company-setup-weekly-deck-pptx. Objective content deliberately not populated beyond the Singapore skeleton.

@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-22_
+_Updated: 2026-08-18_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -791,6 +791,7 @@ _Updated: 2026-07-22_
 - [2026-06-17-janus-digital-logo-lockup](decisions/2026-06-17-janus-digital-logo-lockup.md) — Approve the redrawn 'Janus Digital' logo with the gold 'Making Real Asset Intelligence' strapline and trademark, subject to… [resolved, high]
 - [2026-06-17-no-petty-cash-weekly-requests](decisions/2026-06-17-no-petty-cash-weekly-requests.md) — Bonaventure rejected a pre-approved petty-cash card and ruled that minor purchases must be batched into a single weekly… [resolved, high]
 - [2026-06-17-two-master-brand-designs](decisions/2026-06-17-two-master-brand-designs.md) — Reduce the out-of-home/asset executions to a single white design and a single dark design as the master options… [resolved, high]
+- [reset-monday-management-to-objective-boards](decisions/reset-monday-management-to-objective-boards.md) — Delete the per-person 1-1 board system and rebuild the CEO's management surface as objective-based department boards in a new COO Office workspace, with a replicable country template [resolved, high]
 
 ## Lessons
 
@@ -822,6 +823,11 @@ _Updated: 2026-07-22_
 - [2026-07-22-geopogo-claude-to-revit-ai-bim](pulse/2026-07-22-geopogo-claude-to-revit-ai-bim.md) — Geopogo ships an early-access Claude→Revit plugin (bundled MCP server, photo-to-BIM) plus Claude→Unreal, Cities, and iOS apps — a shipping AI-to-BIM workflow adjacent to Janus's simulator bets… [active, high]
 - [2026-07-22-mgx-dayone-singapore-datacentre](pulse/2026-07-22-mgx-dayone-singapore-datacentre.md) — Abu Dhabi's MGX (Mubadala + G42) weighs a multibillion-dollar bid for Singapore data-centre operator DayOne; sovereign-wealth capital moving into SE Asian digital infrastructure… [active, medium]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
+
+## Processes
+
+- [meeting-task-intelligence-for-monday](processes/meeting-task-intelligence-for-monday.md) — Meeting action items are candidate records for Monday.com, not generic notes; rules for owner, Definition of Done and evidence [active]
+- [monday-coo-office](processes/monday-coo-office.md) — The CEO's objective-based management surface on Monday.com: department boards, the seven-column schema, the country template, privacy and the replication runbooks [active]
 
 ## Other
 
