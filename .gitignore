@@ -77,7 +77,14 @@ people/*/.last-run-diagnostic-report.md
 /presentations/janus-reit-ic-dashboard-screenshot.png
 
 # --- migrate-dept-gitignore (2026-07-27T05:49:25Z): added 12 missing canonical line(s) ---
-.claude/
+# .claude/ stays local (settings.local.json, caches, per-machine config), but the
+# coo-boards skill is a shared department asset and must travel with the vault so it
+# installs on pull. Git cannot re-include a path under an excluded parent, so the
+# directory is excluded by contents (.claude/*) with a narrow negation carved out.
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/coo-boards/
 !.state/last-status-*.json
 !.state/lint-report.json
 !.state/qa-report.json
@@ -90,7 +97,8 @@ credentials.yaml
 .config/janus-brain/credentials.yaml
 detected-desktop-mcps.json
 
-# coo-boards skill run state. The ledger is machine-local and regenerable from the
-# boards' `source` column; committing it would conflict on every scheduled run.
+# coo-boards skill run state. Machine-local and regenerable from the boards' `source`
+# column; committing it would conflict on every scheduled run. These sit after the
+# negation above so they still apply inside the re-included skill directory.
 .claude/skills/coo-boards/state/processed.json
 .claude/skills/coo-boards/state/config.local.json
