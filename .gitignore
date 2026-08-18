@@ -89,3 +89,8 @@ people/*/.last-run-diagnostic-report.md
 credentials.yaml
 .config/janus-brain/credentials.yaml
 detected-desktop-mcps.json
+
+# coo-boards skill run state. The ledger is machine-local and regenerable from the
+# boards' `source` column; committing it would conflict on every scheduled run.
+.claude/skills/coo-boards/state/processed.json
+.claude/skills/coo-boards/state/config.local.json
