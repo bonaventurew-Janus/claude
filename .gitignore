@@ -97,8 +97,7 @@ credentials.yaml
 .config/janus-brain/credentials.yaml
 detected-desktop-mcps.json
 
-# coo-boards skill run state. Machine-local and regenerable from the boards' `source`
-# column; committing it would conflict on every scheduled run. These sit after the
-# negation above so they still apply inside the re-included skill directory.
+# coo-boards skill run state. The ledger is machine-local and regenerable from the
+# boards' `source` column; committing it would conflict on every scheduled run.
 .claude/skills/coo-boards/state/processed.json
 .claude/skills/coo-boards/state/config.local.json
