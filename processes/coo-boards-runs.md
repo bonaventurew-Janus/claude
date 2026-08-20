@@ -22,6 +22,41 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-08-20 03:10] coo-boards | 43 meetings | seed applied
+
+The preview below, approved and written. 36 objectives created across ten department
+boards and 4 status changes on the Singapore skeleton; every item carries a one-line
+update naming what changed and the source meeting.
+
+- Office of CEO: +6 objectives
+- Finance: +4 objectives
+- HR & People: +5 objectives
+- Marketing: +3 objectives
+- IT & Ops: +3 objectives (Monday.com Pro seeded directly as Done)
+- AI Office: +3 objectives
+- Engineering & Platform: +5 objectives, Owner empty throughout
+- Training & Certification: +2 objectives
+- Delivery & PMO: +2 objectives
+- PJ Office: +3 objectives
+- Singapore: 4 status changes, 0 creates
+- new blockers: 8
+- waiting on you: Peter's engagement formalised (Office of CEO); Department budgets
+  finalised (Finance); Dubai lease exited or sublet (Finance); Entity incorporated (Singapore)
+- flagged for your call: unchanged from the preview entry below — the UK's three
+  incompatible readings, Joyce's possible move to Investor Relations, Head of ISO routed
+  to HR rather than Training, and the Singapore raise routed to Office of CEO
+- config drift: none. Verified again immediately before the first write. Post-write item
+  counts confirmed on all 12 boards; the Country Template and both dashboards untouched.
+- mode: unchanged. `state/config.local.json` remains `{"mode": "preview"}` — direct-write
+  and the daily schedule wait on a few clean runs, as asked.
+- ledger note: `state/processed.json` now holds 29 slugs — the 6 vault pages plus the 23
+  Fireflies-sourced meetings, recorded under the slug janus-brain will generate for them
+  so a later ingest does not re-add the same objectives. The ledger is gitignored machine
+  state, so a run on another machine starts empty and must rebuild from the `source`
+  column across the boards rather than reprocessing the corpus.
+
+---
+
 ## [2026-08-20 02:45] coo-boards | 43 meetings | preview (seed)
 
 Seed run over 1 Jul – 18 Aug 2026. Nothing written — preview only, awaiting approval.
