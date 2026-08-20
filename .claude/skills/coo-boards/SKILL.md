@@ -132,7 +132,10 @@ naming IT.
 ## Ownership
 
 `owner` defaults to the **head of the board** the objective lands on — see the config's
-`head` field per board. Set it to the CEO only when he explicitly takes something on
+`head` field per board. Where that head has no Monday account the config records
+`monday_user_id: null` — write the item with `owner` omitted rather than substituting
+someone else, and name the gap in the run summary. As of 2026-08-20 this affects
+Engineering & Platform (Jon Austin). Set it to the CEO only when he explicitly takes something on
 himself; he is the reader of these boards, not their default owner.
 
 Attribution deserves care here. The vault's rulebook (`CLAUDE.md` §5.1) warns that
@@ -152,6 +155,19 @@ should reason over.
 Reach for the Fireflies transcript only to resolve a specific ambiguity a summary leaves
 open — never as the primary read. Transcripts are long, noisy, and their speaker labels
 are untrustworthy.
+
+**The one documented exception — seeding across a vault gap.** The vault is only as current
+as the last `/janus-brain` ingest, and that runs on a laptop. If a seed or backfill window
+extends past the newest enriched page, read Fireflies *summaries* (not transcripts) for the
+uncovered stretch, and say so in the run summary naming the exact date range. This is a
+seeding affordance only: a routine scheduled run reads the vault and stops at whatever the
+vault holds, because a daily run silently substituting a weaker source is how provenance
+rots. Applied once, for the 18 Jul – 18 Aug 2026 gap, during the 2026-08-20 seed.
+
+Fireflies also emits recordings that carry no summary at all — typically 11–12 minute
+entries where processing never ran. Skip them and count them in the run summary; do not
+fall through to the transcript to rescue one. On the seed window that was 16 of 53
+otherwise-valid meetings, including the four 30–31 July budget sessions.
 
 Use the calendar only to cross-check who a meeting was actually with when the attendee list
 looks wrong or contains unresolved placeholder identities (the corpus contains entries like
