@@ -22,6 +22,46 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-08-24 11:35] coo-boards | rulings applied, mode switched, schedule created
+
+Not a meeting run. Three decisions from the CEO, applied.
+
+**UK ruling.** The UK office is open; POC sequencing is Singapore first, then UK. Two objectives
+added to Office of CEO (now 8 open, still inside the twelve budget):
+
+- *UK office open and operational* — Done. Recorded as Done deliberately: the thread had been
+  described four different ways between 3 and 20 Aug, and a Done row settles the record rather
+  than leaving the contradiction to resurface.
+- *UK lighthouse POC live* — Not started, sequenced behind Singapore. The sequencing note went in
+  the item update, not the Blocker column: nothing is blocking it, and a blocker on an unblocked
+  objective puts it on the blocker view under false pretences. (It was written into Blocker on the
+  first attempt and corrected within the same run.)
+
+The older contradictory UK statements are now settled and will not be re-flagged.
+
+**Mode.** `state/config.local.json` switched from `preview` to `direct-write` after two clean runs.
+
+**Schedule.** Routine `trig_01HLJcteuUWfj7b1EMYsCviG`, cron `40 17 * * 1-5`, fresh session per fire,
+push notification on. That is 18:40 London while the UK is on BST. **It will drift when the clocks
+go back on 2026-10-25** — from that date it fires at 17:40 London and the cron needs moving to
+`40 18 * * 1-5`. The Routine's own prompt tells each run to flag this once it has happened.
+
+**Open risk on the schedule — connectors.** This organisation cannot attach MCP connectors to
+Routines created through the API (`create_trigger` rejects the `connectors` parameter), and the
+platform warns that Routine sessions run without connector tools. If that warning holds, a
+scheduled run will have no monday.com tools and cannot write. The Routine's prompt therefore
+checks for those tools first and, if they are missing, writes nothing and records the fact. A test
+firing was made at 11:33Z to settle the question; its outcome is recorded in the entry above this
+one once known. If scheduled sessions genuinely cannot reach monday.com, the Routine must be
+recreated from the claude.ai Routines UI, where connectors can be attached.
+
+**Still unresolved:** the Country Template Subitems column. The question was put to the CEO and the
+answer returned addressed market sequencing instead, so nothing was changed. `subtasks_mm6b33hm`
+remains on the Country Template (5102452383) and every country board duplicated from it will
+inherit subitems.
+
+---
+
 ## [2026-08-24 10:45] coo-boards | 1 meeting | run 2, written
 
 First run on genuinely new vault material since the seed — `2026-08-20-keppel-janus-partnership-nda-poc`,

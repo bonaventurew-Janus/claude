@@ -304,3 +304,10 @@ Obsidian embeds.
 - created: none — the NDA names a document as its deliverable, so it belongs in the Keppel objective's blocker rather than as its own row
 - escalated: none
 - notes: run summary appended to processes/coo-boards-runs.md. Config re-verified clean before the write. Flagged rather than acted on: the meeting's "UK office now open, Malaysia next" is the newest data point in the contradictory UK thread but was stated to a prospective partner; and two AI research-board appointments the source itself marks unverified. Skill remains in preview mode.
+
+## [2026-08-24 11:35] coo-boards | rulings applied, mode switched, schedule created | external-system
+- updated: monday Office of CEO board — created "UK office open and operational" (Done) and "UK lighthouse POC live" (Not started, sequenced behind Singapore) per the CEO's ruling that the UK office is open and POC order is Singapore then UK
+- updated: .claude/skills/coo-boards/state/config.local.json — preview -> direct-write after two clean runs (gitignored, machine-local)
+- created: Routine trig_01HLJcteuUWfj7b1EMYsCviG, cron "40 17 * * 1-5", fresh session per fire — 18:40 London under BST
+- escalated: none
+- notes: cron will drift an hour when the UK clocks go back on 2026-10-25; needs moving to "40 18 * * 1-5". Open risk — this org cannot attach MCP connectors to API-created Routines, so a scheduled session may have no monday.com tools; a test firing at 11:33Z was made to settle it, and the Routine's prompt makes it write nothing if the tools are absent. Country Template Subitems column still unresolved.
