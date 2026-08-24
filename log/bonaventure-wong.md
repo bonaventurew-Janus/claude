@@ -291,3 +291,16 @@ Obsidian embeds.
 - escalated: none
 - could not build: dashboard widget filters (monday API restricts create_widget's filter arg to board views) — 3 roll-up listviews need a one-time filter set in the UI; closed workspace kind (Enterprise-only on this Pro account) — board-level privacy used instead; 9 orphaned "Subitems of CEO 1:1 Meetings" boards refuse API deletion
 - notes: 2026-08-17 reset agreement with michael-bruck recorded from the CEO's direct account, not from a transcript — decision page attributes to bonaventure-wong rather than to speakers in the room. Country template objectives derived from 2026-06-04-singapore-setup-in-a-box + company-setup-weekly-deck-pptx. Objective content deliberately not populated beyond the Singapore skeleton.
+
+## [2026-08-20 15:10] ingest | 2026-08-20-keppel-janus-partnership-nda-poc | meeting
+- filed source: sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md
+- updated: (none — digest-only filing per curator instruction; vendors/keppel.md and projects/keppel-poc.md flagged as stale stubs)
+- created: sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md
+- escalated: (none)
+- notes: Fireflies transcript with untagged speakers; attribution recorded as Janus side / Keppel side per §5.1 discipline. Keppel attendee addressed as "Brian" in transcript (unconfirmed). NDA two-track plan + POC extension sequencing captured.
+
+## [2026-08-24 10:45] coo-boards | 2026-08-20-keppel-janus-partnership-nda-poc | run 2
+- updated: monday Office of CEO board — "Keppel converted from POC to MSA + per-market SOW" (blocker narrowed to the NDA's two tracks, target 2026-08-28, now waiting on bonaventure-wong); "Peter's engagement formalised" (Blocked -> On track, blocker and waiting-on cleared)
+- created: none — the NDA names a document as its deliverable, so it belongs in the Keppel objective's blocker rather than as its own row
+- escalated: none
+- notes: run summary appended to processes/coo-boards-runs.md. Config re-verified clean before the write. Flagged rather than acted on: the meeting's "UK office now open, Malaysia next" is the newest data point in the contradictory UK thread but was stated to a prospective partner; and two AI research-board appointments the source itself marks unverified. Skill remains in preview mode.

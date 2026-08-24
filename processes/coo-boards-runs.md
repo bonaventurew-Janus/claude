@@ -22,6 +22,49 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-08-24 10:45] coo-boards | 1 meeting | run 2, written
+
+First run on genuinely new vault material since the seed — `2026-08-20-keppel-janus-partnership-nda-poc`,
+the only enriched page added since 17 Jul. Small by design: two status changes, no creates.
+
+- meetings processed: 2026-08-20-keppel-janus-partnership-nda-poc
+- Office of CEO: 2 status changes, 0 creates
+  - *Keppel converted from POC to MSA + per-market SOW* — stays Blocked, but the blocker is
+    narrowed from "extension letter and NDA not issued" to the NDA alone on two parallel tracks
+    (Keppel's amended version with Liang Kit; Keppel's own mutual Singapore-law NDA for Janus to
+    review and route to Peter). Target date set to 2026-08-28 from the stated intent to sign next
+    week. Now waiting on you, because the faster track is the Janus-side review.
+  - *Peter's engagement formalised* — Blocked to On track, blocker and waiting-on cleared. Peter is
+    named as Janus's legal officer and is being routed live contract work, so the gate this
+    objective named has lifted. Not marked Done: the source does not say the terms are executed.
+- new blockers: none. One blocker narrowed, one cleared.
+- waiting on you: Keppel converted from POC to MSA + per-market SOW (Office of CEO) — review
+  Keppel's mutual NDA and route it to Peter. Note that *Peter's engagement* left the waiting-on-you
+  list this run, so the count is unchanged at 4 overall but the composition changed.
+- skipped as task-level: the NDA itself. It is the single most consequential item in the meeting,
+  but it names a document as its deliverable, so it belongs in the Keppel objective's blocker rather
+  than as a row of its own. Also skipped: Green Mark Platinum certification and the energy baseline
+  at Keppel South Central (Keppel's outcome, gated on their occupancy passing 65%, and already the
+  stated purpose of the POC); the Keppel tech-architecture share and the European-arm question
+  (both Keppel-side follow-ups).
+- flagged for your call:
+  - **The UK question now has a newer data point, but I have not acted on it.** This meeting has the
+    Janus side stating "UK office now open — lighthouse presence in both regions. Malaysia next."
+    Dated 20 Aug, it is the most recent statement and appears to supersede the 10 Aug "closing UK
+    operations" reading. It was made to a prospective partner, so it may be positioning rather than
+    operational fact. Still no UK objective on any board pending your ruling.
+  - **Two AI research-board appointments** — Li Deng (described as ex-Microsoft AI, then Citadel) and
+    Ahmed (described as ex-Apple ML). The vault page marks both "as stated, unverified", so no HR
+    objective was created. Confirm and I will add them.
+- config drift: none. Board, group, column and status-label IDs re-verified before the write. Note
+  for future runs: the conventions items read `text: "Not started"` through the API but their raw
+  `value` is `null` — they are genuinely blank as designed. Do not "fix" them.
+- mode: unchanged, still `{"mode": "preview"}`. This is the second clean run.
+- vault: merged `origin/main` first. One conflict in `log/bonaventure-wong.md` — an append-only log
+  where both sides had added an entry; resolved by keeping both in date order, nothing discarded.
+
+---
+
 ## [2026-08-20 03:10] coo-boards | 43 meetings | seed applied
 
 The preview below, approved and written. 36 objectives created across ten department
