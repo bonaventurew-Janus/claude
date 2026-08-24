@@ -283,3 +283,10 @@ Obsidian embeds.
 - escalated: questions/ingest-2026-07-22-1040-new-vendor-geopogo.md, questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md
 - skipped: "PAG Private Equity Research Outline.docx" — duplicate of already-ingested people/bonaventure-wong/sources/laptop/docs/pag-private-equity-research-outline.md (2026-06-22); moved to .processed, no new pages
 - notes: Jane Street judged low Janus-relevance (only tie is shared Anthropic vendor); source enriched, no pulse/vendor created. git push deferred — sandbox has no GitHub auth; Obsidian Git will sync.
+
+## [2026-08-20 15:10] ingest | 2026-08-20-keppel-janus-partnership-nda-poc | meeting
+- filed source: sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md
+- updated: (none — digest-only filing per curator instruction; vendors/keppel.md and projects/keppel-poc.md flagged as stale stubs)
+- created: sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md
+- escalated: (none)
+- notes: Fireflies transcript with untagged speakers; attribution recorded as Janus side / Keppel side per §5.1 discipline. Keppel attendee addressed as "Brian" in transcript (unconfirmed). NDA two-track plan + POC extension sequencing captured.
