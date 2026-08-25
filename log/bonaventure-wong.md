@@ -311,3 +311,10 @@ Obsidian embeds.
 - created: Routine trig_01HLJcteuUWfj7b1EMYsCviG, cron "40 17 * * 1-5", fresh session per fire — 18:40 London under BST
 - escalated: none
 - notes: cron will drift an hour when the UK clocks go back on 2026-10-25; needs moving to "40 18 * * 1-5". Open risk — this org cannot attach MCP connectors to API-created Routines, so a scheduled session may have no monday.com tools; a test firing at 11:33Z was made to settle it, and the Routine's prompt makes it write nothing if the tools are absent. Country Template Subitems column still unresolved.
+
+## [2026-08-25 21:50] coo-boards | scheduled Routine disabled | external-system
+- disabled: Routine trig_01HLJcteuUWfj7b1EMYsCviG after two firings (2026-08-24 11:33Z test, 2026-08-25 17:40Z scheduled) produced no commits, no board writes and no run summary
+- root cause: the coo-boards skill and processes/monday-coo-office-config.json exist only on the unmerged branch claude/coo-office-monday-automation-6zoyww (PR #4). A Routine spawns a fresh session against the default branch, so every firing landed in a tree with no skill. Scheduling automation whose code was still in a draft PR was the error.
+- also unverified, both hidden behind that blocker: Routine sessions appear to get no git repository source attached, and this org cannot attach MCP connectors to API-created Routines (so no monday.com tools)
+- next: merge PR #4, then create the Routine from the claude.ai Routines UI where a repository and the monday.com connector can both be attached, then fire once by hand and confirm a commit plus a board write before trusting it
+- notes: boards untouched since the 2026-08-24 11:22Z manual run; both real runs stand; mode remains direct-write

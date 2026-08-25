@@ -22,6 +22,45 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-08-25 21:50] coo-boards | scheduled Routine DISABLED — it could never have worked
+
+Two firings, zero effect. The test firing at 2026-08-24 11:33Z and the first real scheduled
+firing at 2026-08-25 17:40Z both produced no commits, no board writes and no run summary.
+`main` is unchanged since `ea16b36`. The boards are untouched since the manual run at
+11:22Z on 24 Aug. Routine `trig_01HLJcteuUWfj7b1EMYsCviG` is now **disabled** so it stops
+firing into the void.
+
+**Root cause, and it was mine: the skill is not on `main`.** Everything a run needs —
+`.claude/skills/coo-boards/`, `processes/monday-coo-office-config.json`, this run log — exists
+only on the unmerged branch `claude/coo-office-monday-automation-6zoyww` (PR #4). A Routine
+spawns a fresh session against the default branch, so each firing arrived in a working tree
+with no skill, no config and no idea what it had been asked to do. Scheduling automation whose
+code is still sitting in a draft PR was the mistake; the schedule should have been the last
+step after merge, not a step before it.
+
+Two further obstacles sit behind that one, and both remain unverified because the first blocker
+stopped every run before they could be reached:
+
+1. **Repo source.** The fired session's `session_context` carried no `sources` entry, where an
+   ordinary session in this environment lists the vault repository. If Routine sessions genuinely
+   get no repository attached, merging alone will not fix this.
+2. **Connectors.** `create_trigger` rejects the `connectors` parameter for this organisation, and
+   the platform warns that Routines created through the API run without connector tools. Without
+   `mcp__monday_com__*` a run cannot write to the boards even with the skill in hand.
+
+**Recommended path, in order:** merge PR #4 so the skill reaches `main`; then create the Routine
+from the claude.ai Routines UI rather than the API, since that surface can attach both a
+repository and the monday.com connector; then fire it once by hand and confirm it produces a
+commit and a board write before trusting it. Until all three are true, the boards are maintained
+by asking for a run in a session that has the branch checked out — which is how both successful
+runs so far were done.
+
+**What is unaffected.** Both real runs stand: the 36-objective seed of 2026-08-20 and the Keppel
+run of 2026-08-24, plus the UK objectives added on the CEO's ruling. Nothing was written twice,
+nothing was lost, and `state/config.local.json` remains `direct-write`.
+
+---
+
 ## [2026-08-24 11:35] coo-boards | rulings applied, mode switched, schedule created
 
 Not a meeting run. Three decisions from the CEO, applied.
