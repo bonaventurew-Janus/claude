@@ -6,13 +6,13 @@ Source copy for the three A4 case-study leaflets (`janus-case-leaflet-01/02/03.p
 
 ---
 
-## Case Study 01 · Shopping Mall · Beijing, China
+## Case Study 01 · Shopping Mall · North Asia
 
 **Verified on a live asset**
 
 ### From operational gains to asset value in a 260,100 m² retail-led complex
 
-A city-centre destination of **260,100 m² under platform management**: shopping mall, Grade-A offices and a cinema, in trial operation since 28 November 2025. Every figure on this page is measured on site by the platform and cross-checked against the owner's own records — verified single-asset results, achieved while the system is still maturing.
+A city-centre destination of **260,100 m² under platform management**: shopping mall, Grade-A offices and a cinema, in trial operation since 28 November 2025. Every figure on this page is measured on site by the platform and cross-checked against the owner's own records — verified single-asset results, achieved while the system is still maturing — and the platform is currently rolling out to 500 malls across the owner’s portfolio.
 
 | Result | Detail |
 | --- | --- |
@@ -27,7 +27,7 @@ A city-centre destination of **260,100 m² under platform management**: shopping
 
 **What it is worth.** US$90–120K of annual run-rate savings (energy, labour and reporting combined; 12 of 20 monthly management reports generated automatically) → US$88K of verified recurring NOI uplift, attributable to the platform → US$1.3–1.5M of valuation impact, capitalised at a 6–7% cap rate.
 
-*Cap rate sources: JLL Asia Pacific Capital Trackers; Cushman & Wakefield and Colliers Greater China market outlooks. RMB converted at 6.7 to US$1 (25 August 2026). Operating data: the asset's trial-operation report, as of August 2026. Client identity withheld and interface captures masked; details available under NDA.*
+*Cap rate sources: JLL Asia Pacific Capital Trackers; Cushman & Wakefield and Colliers market outlooks. RMB converted at 6.7 to US$1 (25 August 2026). Operating data: the asset's trial-operation report, as of August 2026. Client identity withheld and interface captures masked; details available under NDA.*
 
 ---
 
@@ -56,7 +56,7 @@ A 33-storey mixed-use tower in Singapore — **60,387 m² of gross floor area**,
 
 ---
 
-## Case Study 03 · Five-Star Resort · Abu Dhabi, UAE
+## Case Study 03 · Five-Star Resort · Middle East
 
 **Verified on a live asset**
 
