@@ -6,8 +6,11 @@ created: 2026-06-05
 updated: 2026-06-05
 status: active
 confidence: low
-sources: [2026-06-05-stanley]
-related: []
+sources:
+  - 2026-06-05-stanley
+related:
+  - bonaventure-wong
+  - asset managment
 audience: department
 captured_by: bonaventure-wong
 departments: []
