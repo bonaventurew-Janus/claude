@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "beat_at": "2026-09-06T13:54:11Z",
+ "beat_at": "2026-09-06T14:54:12Z",
  "person": "bonaventure-wong",
  "host": "Janus-CEO",
  "platform": "Windows 11",
  "healthy": true,
  "sync": {
   "status": "fresh",
-  "last_status_age_hours": 0.88,
+  "last_status_age_hours": 1.88,
   "stale_threshold_hours": 26,
   "run_state": "none",
-  "lock_age_hours": 0.9,
+  "lock_age_hours": 1.9,
   "scheduler": "loaded"
  },
  "skill_version": "v2.11.20",
