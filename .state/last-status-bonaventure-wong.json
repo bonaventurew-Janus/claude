@@ -8,7 +8,7 @@
       "orchestrator": 147,
       "remediation": 24,
       "sensitivity-classifier": 25,
-      "source-discovery": 196
+      "source-discovery": 197
     },
     "by_scope": {
       "classification": 25,
@@ -19,9 +19,9 @@
       "inbox": 46,
       "laptop": 38,
       "meetings": 16,
-      "queue": 290
+      "queue": 291
     },
-    "generated_at": "2026-08-06T09:10:58Z",
+    "generated_at": "2026-08-06T13:22:43Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -88,39 +88,15 @@
         "ts": "2026-06-23T08:09:22Z"
       },
       "queue": {
-        "agent": "remediation",
+        "agent": "source-discovery",
         "processed": 0,
-        "reason": "deterministic lint remediation",
-        "remaining": 49,
-        "status": "ok",
-        "ts": "2026-08-06T09:10:56Z"
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "status": "warn",
+        "ts": "2026-08-06T13:22:43Z"
       }
     },
     "recent_failures": [
-      {
-        "agent": "health-qa",
-        "details": {
-          "auto_fixable": 69,
-          "counts": {
-            "blocker": 0,
-            "error": 0,
-            "info": 65,
-            "warn": 4
-          }
-        },
-        "failed": 0,
-        "found": 69,
-        "person": "bonaventure-wong",
-        "processed": 1,
-        "reason": "post-run QA gate",
-        "remaining": 4,
-        "run_id": "",
-        "scope": "health",
-        "since": null,
-        "skipped": 4,
-        "status": "warn",
-        "ts": "2026-08-02T13:04:40Z"
-      },
       {
         "agent": "source-discovery",
         "details": {
@@ -346,9 +322,35 @@
         "skipped": 4,
         "status": "warn",
         "ts": "2026-08-06T09:10:58Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-08-06T13:22:43Z"
       }
     ],
-    "records_considered": 749,
+    "records_considered": 750,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -373,24 +375,26 @@
     "issues_by_category_24h": {
       "classification": 0,
       "config": 0,
-      "extraction": 5,
+      "extraction": 0,
       "git": 0,
-      "lint": 11,
+      "lint": 0,
       "mcp": 0,
-      "other": 1,
+      "other": 0,
       "path": 0,
       "scope": 0,
       "security": 0,
       "subagent": 0
     },
-    "last_run_duration_seconds": 0,
-    "last_run_finished_at": "2026-08-06T09:02:19Z",
+    "last_run_duration_seconds": 15624,
+    "last_run_finished_at": "2026-08-06T13:22:43Z",
     "last_run_started_at": "2026-08-06T09:02:19Z",
     "phases_completed": [
       "2.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
+    "slow_fire": true,
+    "slow_fire_seconds": 15624,
     "top_issue_summaries": [
       {
         "category": "security",
@@ -529,150 +533,12 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 16,
-    "warn": 1
+    "info": 0,
+    "warn": 0
   },
-  "lint": {
-    "broken_wikilinks": 56,
-    "by_category": {
-      "audience_valid": 5,
-      "related_resolve": 2,
-      "slug_unique": 2,
-      "sources_resolve": 3,
-      "wikilinks_resolve": 56
-    },
-    "errors": 9,
-    "missing_frontmatter": 0,
-    "orphan_pages": 0,
-    "ran_at": "2026-08-06T09:10:56Z",
-    "stale_pages": 0,
-    "top_offenders": [
-      {
-        "file": "sources\\meetings\\<file>.md",
-        "issues": 6
-      },
-      {
-        "file": "sources\\meetings\\<file>.md",
-        "issues": 6
-      },
-      {
-        "file": "sources\\meetings\\<file>.md",
-        "issues": 5
-      },
-      {
-        "file": "sources\\meetings\\<file>.md",
-        "issues": 5
-      },
-      {
-        "file": "sources\\meetings\\<file>.md",
-        "issues": 4
-      }
-    ],
-    "version": 1,
-    "warnings": 59
-  },
+  "lint": null,
   "person_slug": "bonaventure-wong",
-  "qa": {
-    "auto_fixable": 69,
-    "counts": {
-      "blocker": 0,
-      "error": 0,
-      "info": 65,
-      "warn": 4
-    },
-    "ran_at": "2026-08-06T09:10:58Z",
-    "status": "warn",
-    "summary": {
-      "meeting_files": 115,
-      "meeting_manifests": 69,
-      "parsed_meetings": 110,
-      "source_refs_checked": 226,
-      "source_refs_unresolved": 3
-    },
-    "top_issues": [
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "meeting_semantic_name",
-        "file": "sources/meetings/2026-06-23-singapore-2.md",
-        "problem": "Meeting filename/title is weak or timestamp-like.",
-        "severity": "warn"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-06-pj-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-19-sweden-call.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-01-emergency-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      }
-    ],
-    "version": 1
-  },
+  "qa": null,
   "queue": {
     "by_kind": {
       "laptop_file": 2791
@@ -713,10 +579,6 @@
     }
   ],
   "recent_log_tail": [
-    "[main 865cfd4] publish: health snapshot 2026-08-06T09:10:58Z",
-    " 5 files changed, 203 insertions(+), 203 deletions(-)",
-    "[2026-08-06 10:10:58] snapshot committed",
-    "To https:<path-class:external>",
     "   <file>.865cfd4  main -> main",
     "[2026-08-06 10:11:00] snapshot pushed to remote",
     "[2026-08-06 14:22:14] start: headless sync",
@@ -727,7 +589,11 @@
     "[2026-08-06 14:22:19] checking Claude CLI MCP/auth visibility",
     "[2026-08-06 14:22:30] claude mcp list exit=0",
     "[2026-08-06 14:22:43] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live)",
-    "[2026-08-06 14:22:43] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)"
+    "[2026-08-06 14:22:43] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
+    "[2026-08-06 14:22:43] incremental rescan exit=0",
+    "[2026-08-06 14:22:43] reparse cap: backlog=114 cap=5 (7-<person> <person> backfill)",
+    "[2026-08-06 14:22:44] <person> cap: backlog=118 cap=12 (dedicated <person> <person> backfill)",
+    "[2026-08-06 14:22:44] calling claude CLI"
   ],
   "rescan": {
     "cold_start": false,
@@ -757,8 +623,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.10.1",
-  "snapshot_at": "2026-08-06T13:22:43Z",
+  "skill_version": "v2.11.20",
+  "snapshot_at": "2026-09-06T01:29:21Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
