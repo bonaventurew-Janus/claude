@@ -1,6 +1,6 @@
 # Wiki Index
 
-_Updated: 2026-07-22_
+_Updated: 2026-09-06_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
 
@@ -29,6 +29,7 @@ _Updated: 2026-07-22_
 - [asana](vendors/asana.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [asus](vendors/asus.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [attio](vendors/attio.md) — Attio is a CRM platform under evaluation by Janus as the customer-relationship system for the Janus Digital Singapore… [active, 0.5]
+- [availabilit](vendors/availabilit.md) — Availabilit Pte Ltd (UEN 201437306R) is the Singapore domain registrar for janusd.sg and janusd.com.sg, per a February 2… [active, high]
 - [avi-spl](vendors/avi-spl.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [aws](vendors/aws.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [azbil](vendors/azbil.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -36,7 +37,7 @@ _Updated: 2026-07-22_
 - [bamboohr](vendors/bamboohr.md) — BambooHR is an HRIS (HR information system) vendor. In Janus's HR tooling review, it came up as one… [active, 0.5]
 - [big-deer](vendors/big-deer.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [bitdeer](vendors/bitdeer.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [blackstone](vendors/blackstone.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [blackstone](vendors/blackstone.md) — Vendor stub. Replace this notice with real content as you learn more. [active, low]
 - [bloomberg](vendors/bloomberg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [blue-prism](vendors/blue-prism.md) —  [active, 0.5]
 - [bosch](vendors/bosch.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -44,6 +45,7 @@ _Updated: 2026-07-22_
 - [brainbox-ai](vendors/brainbox-ai.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [brookfield](vendors/brookfield.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [business-times](vendors/business-times.md) — Business Times is a Singapore business news outlet identified as a target media channel for Janus's [[singapore-launch]] marketing… [active, 0.5]
+- [cander](vendors/cander.md) — Cander is a recruitment / headhunting agency that presented candidate CVs to Janus Digital via Slack (candidate identiti… [active, medium]
 - [canva](vendors/canva.md) — Canva is a graphic design software platform. In the context of the [[singapore-launch]] marketing planning, Andrew Soane identified… [active, 0.5]
 - [capital-land](vendors/capital-land.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [capitaland](vendors/capitaland.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -64,6 +66,7 @@ _Updated: 2026-07-22_
 - [crystal-lagoons](vendors/crystal-lagoons.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [cursor](vendors/cursor.md) — Cursor is an AI-native coding tool. In Janus discussions it appears not as a vendor Janus uses, but… [active, 0.5]
 - [cursor-ide](vendors/cursor-ide.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [dayone](vendors/dayone.md) — DayOne is a Singapore-headquartered data-centre operator and developer, affiliated with China's gds-holdings, with sites… [active, medium]
 - [dbs](vendors/dbs.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [deel](vendors/deel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [dell](vendors/dell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -80,7 +83,7 @@ _Updated: 2026-07-22_
 - [ea-games](vendors/ea-games.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [eastgate-capital](vendors/eastgate-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [employment-hero](vendors/employment-hero.md) — It was named alongside other candidates — [[lano]] and [[bamboohr]] — for Theresa and Mariam to re-evaluate, with… [active, 0.5]
-- [eqt](vendors/eqt.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [eqt](vendors/eqt.md) — Vendor stub. Replace this notice with real content as you learn more. [active, low]
 - [eurodns](vendors/eurodns.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [excelion-capital](vendors/excelion-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [executive-centre](vendors/executive-centre.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -93,7 +96,9 @@ _Updated: 2026-07-22_
 - [fireflies](vendors/fireflies.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [forester](vendors/forester.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [funding-round](vendors/funding-round.md) — The funding round is Janus's active capital raise, which the team is working to accelerate. In the May… [active, 0.5]
+- [gds-holdings](vendors/gds-holdings.md) — GDS Holdings is a Chinese data-centre group and the parent affiliate of Singapore operator dayone. Only known to the vau… [active, low]
 - [gemini](vendors/gemini.md) — Gemini is Google's AI model/CLI used at Janus as a general-purpose research and summarization engine. It is treated… [active, 0.5]
+- [geopogo](vendors/geopogo.md) — Geopogo (Berkeley, CA) is an AEC / 3D tooling vendor shipping AI-to-BIM and photo-to-3D products. As of 2026-07-22 its l… [active, medium]
 - [gic](vendors/gic.md) — GIC is Singapore's sovereign wealth fund, managing the government's foreign reserves. Relevant to Janus as a Singapore institutional… [active, medium]
 - [github](vendors/github.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [global-switch](vendors/global-switch.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -121,7 +126,7 @@ _Updated: 2026-07-22_
 - [johnson-control](vendors/johnson-control.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [johnson-controls](vendors/johnson-controls.md) — - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md` [active, 0.5]
 - [kepler](vendors/kepler.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [keppel](vendors/keppel.md) — Vendor stub. Replace this notice with real content as you learn more. [active, low]
 - [keppel-reit](vendors/keppel-reit.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [kpmg](vendors/kpmg.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [lano](vendors/lano.md) — Lano is an HR/payroll vendor that came up in the 2026-05-19 HR Weekly sync as one of several… [active, 0.5]
@@ -138,8 +143,9 @@ _Updated: 2026-07-22_
 - [mas](vendors/mas.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [mas-singapore](vendors/mas-singapore.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [measurabl](vendors/measurabl.md) — Measurabl is referenced in Janus discussions as a competitor in the building/real-estate sustainability software space. In the [[2026-04-21-marketing]]… [active, 0.5]
-- [meos](vendors/meos.md) — MEOS is the current product name for a Janus offering. In the [[2026-05-12-marketing-ceo]] meeting, Bonaventure and Andrew decided… [active, 0.5]
+- [meos](vendors/meos.md) — MEOS is the current product name for a Janus offering. In the 2026-05-12-marketing-ceo meeting, Bonaventure and Andrew d… [active, 0.5]
 - [mermaid](vendors/mermaid.md) — Mermaid is a text-based diagramming language that lets diagrams and charts be described in plain text rather than… [active, 0.5]
+- [mgx](vendors/mgx.md) — MGX is an Abu Dhabi AI investment vehicle founded in 2024 by mubadala and G42, under the purview of Sheikh Tahnoon bin Z… [active, medium]
 - [microlabs](vendors/microlabs.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [microsoft](vendors/microsoft.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [microsoft-365](vendors/microsoft-365.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -169,10 +175,10 @@ _Updated: 2026-07-22_
 - [openai-codex](vendors/openai-codex.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [openclaw](vendors/openclaw.md) — OpenClaw is a software tool used at Janus that drives usage charges against [[claude]]. As of the April… [active, 0.5]
 - [orion-5](vendors/orion-5.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [oue](vendors/oue.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [oue](vendors/oue.md) — Vendor stub. Replace this notice with real content as you learn more. [active, low]
 - [oue-properties](vendors/oue-properties.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [pacific-alliance-group](vendors/pacific-alliance-group.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [pag](vendors/pag.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [pag](vendors/pag.md) — PAG is an Asia-Pacific private-equity / real-asset investor and, from Janus's side, a client prospect rather than a supp… [active, medium]
 - [palantir](vendors/palantir.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [passive-logic](vendors/passive-logic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [pathfin](vendors/pathfin.md) — PathFin is the Monetary Authority of Singapore's (MAS) UK-Singapore initiative for the application of AI in finance. Following… [active, 0.5]
@@ -189,6 +195,7 @@ _Updated: 2026-07-22_
 - [pwc](vendors/pwc.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [qwen](vendors/qwen.md) — Qwen is a large language model cited as one of the interchangeable models that Janus's AI platform could… [active, 0.5]
 - [radisson](vendors/radisson.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [randstad](vendors/randstad.md) — Randstad Pte. Limited is the Singapore recruitment agency that presented Edward Kee's CV to Janus Digital (contact: Amir… [active, high]
 - [raspberry-pi](vendors/raspberry-pi.md) — Raspberry Pi is a low-cost single-board computer commonly used for edge-compute and hobbyist/embedded AI projects [active, 0.5]
 - [red-sand](vendors/red-sand.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [reitas](vendors/reitas.md) — Reitas is the Real Estate Investment Trust Association of Singapore, an industry body for the Singapore REIT sector [active, 0.5]
@@ -196,7 +203,7 @@ _Updated: 2026-07-22_
 - [rexel](vendors/rexel.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [rich-source](vendors/rich-source.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [rixos](vendors/rixos.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [rixos-saadiyat-island](vendors/rixos-saadiyat-island.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
+- [rixos-saadiyat-island](vendors/rixos-saadiyat-island.md) — Vendor stub. Replace this notice with real content as you learn more. [active, low]
 - [rock-point](vendors/rock-point.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [round-hill](vendors/round-hill.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [round-hill-capital](vendors/round-hill-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -214,6 +221,7 @@ _Updated: 2026-07-22_
 - [sharepoint](vendors/sharepoint.md) — SharePoint is Microsoft's web-based collaboration and document-management platform. In the Janus context it came up as a candidate… [active, 0.5]
 - [siemens](vendors/siemens.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [signature-hound](vendors/signature-hound.md) — Signature Hound is an external email-signature management service that Janus previously used to host its email-signature images. At… [active, 0.5]
+- [skyvision-ai](vendors/skyvision-ai.md) — Skyvision AI Global FZE is a dwtc Free Zone company (licence L-3441). Shareholder and authorised signatory: Hamad Saeed … [active, medium]
 - [slack](vendors/slack.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [soc-2](vendors/soc-2.md) — SOC 2 is a security and compliance attestation standard for service organizations. In the context of Janus, it… [active, 0.5]
 - [standard-chartered-bank](vendors/standard-chartered-bank.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
@@ -491,6 +499,7 @@ _Updated: 2026-07-22_
 - [usage-based-pricing](concepts/usage-based-pricing.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [value-extraction-strategy](concepts/value-extraction-strategy.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [value-hypothesis-report](concepts/value-hypothesis-report.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
+- [vault-maintenance-review](concepts/vault-maintenance-review.md) — This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence. [active, high]
 - [vcc-variable-capital-company](concepts/vcc-variable-capital-company.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [vendor](concepts/vendor.md) — _Auto-stub created because another page linked to this slug._ [low]
 - [verified-data](concepts/verified-data.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
@@ -512,7 +521,7 @@ _Updated: 2026-07-22_
 - [ai-registry](projects/ai-registry.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [brand-pillars-message-house](projects/brand-pillars-message-house.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [capital-land-poc](projects/capital-land-poc.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [capital-raising](projects/capital-raising.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [capital-raising](projects/capital-raising.md) — Fund each local market entity through a local investor round, starting with Janus Digital Singapore, under a group struc… [active, medium]
 - [certification-programme](projects/certification-programme.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-rd-team](projects/china-rd-team.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [china-reits-benchmarking](projects/china-reits-benchmarking.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -524,7 +533,7 @@ _Updated: 2026-07-22_
 - [fairfax-proposal](projects/fairfax-proposal.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [global-expansion-2026](projects/global-expansion-2026.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [institutional-memory-wiki](projects/institutional-memory-wiki.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [investment-one-pager](projects/investment-one-pager.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [investment-one-pager](projects/investment-one-pager.md) — A per-country Regional Investment One-Pager for Janus Digital's fundraising: a strictly formatted, Word-ready page built… [active]
 - [iso-compliance](projects/iso-compliance.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-process-mapping](projects/iso-process-mapping.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [iso-process-standardization](projects/iso-process-standardization.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -533,11 +542,11 @@ _Updated: 2026-07-22_
 - [janus-ai-global-expansion](projects/janus-ai-global-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-brain-bootstrap](projects/janus-brain-bootstrap.md) — _Auto-stub created by `/janus-brain` extract-content. Replace this with a proper project page — owner, current focus, key decisions,… [active]
 - [janus-digital-rebrand](projects/janus-digital-rebrand.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [janus-digital-singapore](projects/janus-digital-singapore.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [janus-digital-singapore](projects/janus-digital-singapore.md) — Establish Janus Digital Singapore Pte. Ltd as the Asia-Pacific market entity: convert the Singapore proof of concept int… [active]
 - [janus-digital-website](projects/janus-digital-website.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-global-expansion](projects/janus-global-expansion.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-platform-reit](projects/janus-platform-reit.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [janus-real-asset-intelligence](projects/janus-real-asset-intelligence.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [janus-real-asset-intelligence](projects/janus-real-asset-intelligence.md) — "Real Asset Intelligence" is the category descriptor that sits under the Janus Digital™ wordmark — the brand concept dis… [active]
 - [janus-uk-market-entry](projects/janus-uk-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [janus-website](projects/janus-website.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [jll-technology-partnership](projects/jll-technology-partnership.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -547,8 +556,8 @@ _Updated: 2026-07-22_
 - [leave-request-automation](projects/leave-request-automation.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [manchester-asset](projects/manchester-asset.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [pm-workflow-agent](projects/pm-workflow-agent.md) — The PM Workflow Agent is a proposed internal tool to be built from Janus's finalised project-management workflow and… [active]
-- [prime-radiant](projects/prime-radiant.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [reit-commercialization](projects/reit-commercialization.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [prime-radiant](projects/prime-radiant.md) — Janus's institutional-memory system: a knowledge base that turns a firm's own work product into a queryable, compounding… [active]
+- [reit-commercialization](projects/reit-commercialization.md) — Commercialise Janus's operating-layer platform with listed REITs and real-estate fund managers — identified on 2026-06-1… [active]
 - [round-hill-capital-pitch](projects/round-hill-capital-pitch.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [round-hill-proposal](projects/round-hill-proposal.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [round-hill-uk-poc](projects/round-hill-uk-poc.md) — A proposed proof-of-concept engagement in the UK, originating from positive feedback by the chairman of [[round-hill-capital]], who wants… [active]
@@ -561,16 +570,16 @@ _Updated: 2026-07-22_
 - [singapore-market-entry](projects/singapore-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-market-launch](projects/singapore-market-launch.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [singapore-marketing-launch](projects/singapore-marketing-launch.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [singapore-white-paper](projects/singapore-white-paper.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [singapore-white-paper](projects/singapore-white-paper.md) — A Janus-authored thought-leadership white paper on what agentic AI means for owners of real assets, written to open boar… [active]
 - [sweden-market](projects/sweden-market.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [thailand-tech-hub](projects/thailand-tech-hub.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [town-hall-ai-showcase](projects/town-hall-ai-showcase.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [training-environment](projects/training-environment.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [training-modules](projects/training-modules.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [uk-market](projects/uk-market.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [uk-market-entry](projects/uk-market-entry.md) — Project stub. Replace this notice with real content as the project develops [active]
+- [uk-market-entry](projects/uk-market-entry.md) — Launch Janus Digital GB (Janus Digital Great Britain) as the UK market entity on the same model as Singapore: a local co… [active]
 - [vadec](projects/vadec.md) — Project stub. Replace this notice with real content as the project develops [active]
-- [wanda-pilot](projects/wanda-pilot.md) — The Wanda Pilot is Janus's deployment of its platform at [[wanda-group]], beginning with a pilot in a Beijing… [active]
+- [wanda-pilot](projects/wanda-pilot.md) — The Wanda Pilot is Janus's deployment of its platform at wanda-group, beginning with a pilot in a Beijing Wanda mall. As… [active]
 - [wanda-poc](projects/wanda-poc.md) — The Wanda POC refers to a proof-of-concept that [[wanda]] (referenced as a Beijing Mall POC) ran involving Persequor,… [active]
 - [wanda-portfolio](projects/wanda-portfolio.md) — Project stub. Replace this notice with real content as the project develops [active]
 - [wanda-project](projects/wanda-project.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -791,6 +800,7 @@ _Updated: 2026-07-22_
 - [2026-06-17-janus-digital-logo-lockup](decisions/2026-06-17-janus-digital-logo-lockup.md) — Approve the redrawn 'Janus Digital' logo with the gold 'Making Real Asset Intelligence' strapline and trademark, subject to… [resolved, high]
 - [2026-06-17-no-petty-cash-weekly-requests](decisions/2026-06-17-no-petty-cash-weekly-requests.md) — Bonaventure rejected a pre-approved petty-cash card and ruled that minor purchases must be batched into a single weekly… [resolved, high]
 - [2026-06-17-two-master-brand-designs](decisions/2026-06-17-two-master-brand-designs.md) — Reduce the out-of-home/asset executions to a single white design and a single dark design as the master options… [resolved, high]
+- [target-capital-owners-not-operators](decisions/target-capital-owners-not-operators.md) — Janus will focus its top-level conversations on capital owners (LPs, GPs, REITs, family offices) about AI in real assets… [resolved, high]
 
 ## Lessons
 
@@ -802,19 +812,21 @@ _Updated: 2026-07-22_
 
 - [ingest-2026-06-05-0515-new-entity-anthropic-company](questions/ingest-2026-06-05-0515-new-entity-anthropic-company.md) — Create a new vendor entity page `vendors/anthropic.md` representing Anthropic the company (org-level), distinct from the existing product-level pages… [resolved, medium]
 - [ingest-2026-06-06-0900-new-vendor-clara-formations](questions/ingest-2026-06-06-0900-new-vendor-clara-formations.md) — Clara Formations appears in the ingested ADGM SPV brochure as the Company Service Provider (CSP) used for ADGM… [resolved]
-- [ingest-2026-06-08-0600-new-person-emre-okay](questions/ingest-2026-06-08-0600-new-person-emre-okay.md) — Emre Okay appears as a CFO candidate sourced by Cordell Partners. CV and psychometric report both ingested. No… [active]
-- [ingest-2026-06-08-0601-new-person-alexandra-micu](questions/ingest-2026-06-08-0601-new-person-alexandra-micu.md) — Alexandra Micu appears as a Senior EA candidate. CV ingested. No `people/alexandra-micu.md` page exists. Propose creating a stub… [active]
-- [ingest-2026-06-08-0602-new-person-anita-van-der-merwe](questions/ingest-2026-06-08-0602-new-person-anita-van-der-merwe.md) — Anita van der Merwe appears as a Senior EA/PA candidate. CV ingested. No `people/anita-van-der-merwe.md` page exists. Propose creating… [active]
-- [ingest-2026-06-08-0607-new-vendor-skyvision-ai](questions/ingest-2026-06-08-0607-new-vendor-skyvision-ai.md) — Skyvision AI Global FZE is a DWTC Free Zone company (License L-3441), with Hamad Saeed Mohammed Albadi Aldhaheri… [active]
-- [ingest-2026-06-08-0800-new-vendor-cander](questions/ingest-2026-06-08-0800-new-vendor-cander.md) — Cander appears as a recruitment/headhunting agency that presented candidate CVs (names redacted — see `private/`) to Janus Digital… [active]
-- [ingest-2026-06-08-0801-availabilit-pte-ltd](questions/ingest-2026-06-08-0801-availabilit-pte-ltd.md) — Availabilit Pte Ltd (UEN 201437306R) appears as the Singapore domain registrar for janusd.sg and janusd.com.sg (Feb 2026 invoice).… [active]
+- [ingest-2026-06-08-0600-new-person-emre-okay](questions/ingest-2026-06-08-0600-new-person-emre-okay.md) — Emre Okay appears as a CFO candidate sourced by Cordell Partners. CV and psychometric report both ingested. No people/em… [resolved]
+- [ingest-2026-06-08-0601-new-person-alexandra-micu](questions/ingest-2026-06-08-0601-new-person-alexandra-micu.md) — Alexandra Micu appears as a Senior EA candidate. CV ingested. No people/alexandra-micu.md page exists. Propose creating … [resolved]
+- [ingest-2026-06-08-0602-new-person-anita-van-der-merwe](questions/ingest-2026-06-08-0602-new-person-anita-van-der-merwe.md) — Anita van der Merwe appears as a Senior EA/PA candidate. CV ingested. No people/anita-van-der-merwe.md page exists. Prop… [resolved]
+- [ingest-2026-06-08-0607-new-vendor-skyvision-ai](questions/ingest-2026-06-08-0607-new-vendor-skyvision-ai.md) — Skyvision AI Global FZE is a DWTC Free Zone company (License L-3441), with Hamad Saeed Mohammed Albadi Aldhaheri as shar… [resolved]
+- [ingest-2026-06-08-0800-new-vendor-cander](questions/ingest-2026-06-08-0800-new-vendor-cander.md) — Cander appears as a recruitment/headhunting agency that presented candidate CVs (names redacted — see private/) to Janus… [resolved]
+- [ingest-2026-06-08-0801-availabilit-pte-ltd](questions/ingest-2026-06-08-0801-availabilit-pte-ltd.md) — Availabilit Pte Ltd (UEN 201437306R) appears as the Singapore domain registrar for janusd.sg and janusd.com.sg (Feb 2026… [resolved]
 - [ingest-2026-06-08-0801-new-person-brian-mort](questions/ingest-2026-06-08-0801-new-person-brian-mort.md) —  [resolved]
-- [ingest-2026-06-08-0801-new-vendor-randstad](questions/ingest-2026-06-08-0801-new-vendor-randstad.md) — Randstad Pte. Limited appears as the Singapore-based recruitment agency that presented Edward Kee's CV to Janus Digital. Contact:… [active]
-- [ingest-2026-06-08-0802-new-person-dhyey-mehta](questions/ingest-2026-06-08-0802-new-person-dhyey-mehta.md) — Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who interviewed on 10 March 2026. Post-interview… [active]
-- [ingest-2026-06-08-0903-liu-ziyang-person-page](questions/ingest-2026-06-08-0903-liu-ziyang-person-page.md) — Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital… [active]
+- [ingest-2026-06-08-0801-new-vendor-randstad](questions/ingest-2026-06-08-0801-new-vendor-randstad.md) — Randstad Pte. Limited appears as the Singapore-based recruitment agency that presented Edward Kee's CV to Janus Digital.… [resolved]
+- [ingest-2026-06-08-0802-new-person-dhyey-mehta](questions/ingest-2026-06-08-0802-new-person-dhyey-mehta.md) — Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who interviewed on 10 March 2026. Post-interview sco… [resolved]
+- [ingest-2026-06-08-0903-liu-ziyang-person-page](questions/ingest-2026-06-08-0903-liu-ziyang-person-page.md) — Liu Ziyang (also written Ziyang Liu) was hired as Senior Project Manager (Global Delivery) at Janus Global Digital FZE e… [resolved]
 - [ingest-2026-06-11-0800-jll-spark-new-entity](questions/ingest-2026-06-11-0800-jll-spark-new-entity.md) — Create a new vendor entity page at `vendors/jll-spark.md` for JLL Spark, described in the credentials deck as JLL's… [resolved]
-- [ingest-2026-07-22-1040-new-vendor-geopogo](questions/ingest-2026-07-22-1040-new-vendor-geopogo.md) — Create `vendors/geopogo.md` for the AEC/3D vendor shipping Claude→Revit / Claude→Unreal / Cities / iOS photo-to-3D. Tight match to Janus BIM/simulator bets… [active, high]
-- [ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre](questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md) — Create vendor pages for MGX, DayOne, GDS Holdings (Singapore data-centre cluster). MGX ties to the Mubadala/ADIA sovereign-wealth ecosystem Janus tracks… [active, medium]
+- [ingest-2026-07-22-1040-new-vendor-geopogo](questions/ingest-2026-07-22-1040-new-vendor-geopogo.md) — Four inbox clips on 2026-07-22 all describe Geopogo (Berkeley, CA), an AEC/3D tooling vendor shipping AI-to-BIM and phot… [resolved, high]
+- [ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre](questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md) — The MGX/DayOne clip introduces three entities with no vault page: [resolved, medium]
+- [ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo](questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md) — KODE Labs (Detroit / Kosovo, founded 2017) sells KODE OS, a cloud-native independent data layer and building operating s… [active, medium]
+- [ingest-2026-09-06-1330-new-concepts-and-entities-from-gp-whitepaper-and-collateral](questions/ingest-2026-09-06-1330-new-concepts-and-entities-from-gp-whitepaper-and-collateral.md) — 1. concepts/assess-optimise-prove.md — the whitepaper's core framework: assess (centralise the holding's knowledge into … [active, medium]
 
 ## Pulse
 
@@ -823,9 +835,42 @@ _Updated: 2026-07-22_
 - [2026-07-22-mgx-dayone-singapore-datacentre](pulse/2026-07-22-mgx-dayone-singapore-datacentre.md) — Abu Dhabi's MGX (Mubadala + G42) weighs a multibillion-dollar bid for Singapore data-centre operator DayOne; sovereign-wealth capital moving into SE Asian digital infrastructure… [active, medium]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
+## People
+
+- [alexandra-micu](people/alexandra-micu.md) — Senior Executive Assistant candidate. 16+ years of C-suite EA experience; most recently Tonomus/NEOM (January 2023 to De… [active, medium]
+- [anita-van-der-merwe](people/anita-van-der-merwe.md) — Senior EA/PA candidate with 20+ years of experience; easyJet Engineering (remote EA, June 2025 to March 2026) and VistaJ… [active, medium]
+- [bonaventure-wong](people/bonaventure-wong.md) — Co-Founder and Global CEO of Janus Digital. Curator of the Office of CEO Prime Radiant (this vault) and the owner / deci… [active, high]
+- [dhyey-mehta](people/dhyey-mehta.md) — IT Support Specialist candidate for Janus Digital. [active, medium]
+- [emre-okay](people/emre-okay.md) — CFO candidate, sourced by cordell (Cordell Partners). Finance Leader (CFO-equivalent) at Amazon MENA (Payfort LLC). Harv… [active, medium]
+- [liu-ziyang](people/liu-ziyang.md) — Senior Project Manager (Global Delivery), Janus Global Digital FZE. Also written Ziyang Liu. [active, high]
+
 ## Other
 
 - [2026-06-04](2026-06-04.md) — _Empty legacy placeholder retained for path stability._
 - [2026-07-12](2026-07-12.md) — _Empty legacy placeholder retained for path stability._
 - [CHANGELOG](CHANGELOG.md) — Version history for the Janus-com Prime Radiant department template
 - [bonaventure-wong](log/bonaventure-wong.md) — Append-only. One person writes here (this file is your single-writer
+- [janus-cases](sources/misc/janus-cases.md) — > Binary twin: sources/misc/janus-cases.pptx (9.8 MB, 7 slides, (c) Janus Digital Global FZE 2026). Three case studies: …
+- [janus-client-intro-brochure](sources/misc/janus-client-intro-brochure.md) — Janus-authored four-page client brochure, Janus Digital Singapore Pte. Ltd branding, dated 2026 (file dated 2026-09-02).…
+- [janus-digital-case-study-01-retail-malls](sources/misc/janus-digital-case-study-01-retail-malls.md) — Janus-authored anonymised case study (markdown + PDF). A PAG-branded variant, PAGJanusDigitalCase01RetailMalls.pdf, was …
+- [janus-digital-case-study-02-offices](sources/misc/janus-digital-case-study-02-offices.md) — Janus-authored anonymised case study (markdown + PDF). A PAG-branded variant, PAGJanusDigitalCase02Offices.pdf, was prod…
+- [janus-digital-case-study-03-hotels-hospitality](sources/misc/janus-digital-case-study-03-hotels-hospitality.md) — Janus-authored anonymised case study (markdown + PDF). A PAG-branded variant, PAGJanusDigitalCase03HotelsHospitality.pdf…
+- [janus-digital-journey](sources/misc/janus-digital-journey.md) — Janus-authored client briefing (markdown + PDF) describing the engagement path: NDA → nominate asset → operating data → …
+- [janus-email-peter-fu-investment-poc](sources/misc/janus-email-peter-fu-investment-poc.md) — > Ingest note (2026-09-06): draft email by Bonaventure Wong dated 31 Aug 2026 to "Peter Fu" (external; Singapore-based a…
+- [janus-gp-ai-imperative-author-bios](sources/misc/janus-gp-ai-imperative-author-bios.md) — > Ingest note (2026-09-06). Revised 'About the authors' copy for the whitepaper (filename januswp3authorbios suggests a …
+- [janus-gp-ai-imperative-one-pager-aug-2026](sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md) — > Ingest note (2026-09-06). Executive one-page supplement to janus-gp-ai-imperative-whitepaper-aug-2026. Carries the v2 …
+- [janus-gp-ai-imperative-whitepaper-aug-2026](sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md) — Why fund managers must adopt AI inside their own organisation and across every portfolio company, and why every turnarou…
+- [janus-gp-ai-imperative-whitepaper-v2-redline](sources/misc/janus-gp-ai-imperative-whitepaper-v2-redline.md) — > Ingest note (2026-09-06). Redline of changes between the v1 manuscript (janus-gp-ai-imperative-whitepaper-aug-2026, PD…
+- [janus-oue-reit-value-brief-aug-2026](sources/misc/janus-oue-reit-value-brief-aug-2026.md) — > Binary twin: sources/misc/janus-oue-reit-value-brief-aug-2026.pdf. Two-page outcome-based / no-CapEx client brief. Con…
+- [janus-pag-client-brief-aug-2026](sources/misc/janus-pag-client-brief-aug-2026.md) — Janus-authored sales collateral (one-page brief, HTML + PDF), prepared for PAG. Latest of eleven iterations (v14, 2026-0…
+- [janus-pe-dashboard-mockups](sources/misc/janus-pe-dashboard-mockups.md) — What the file is. A self-contained 1.1 MB HTML bundle (file dated 16 Aug 2026) exported from a Claude Design canvas: a b…
+- [janus-prime-radiant-pe-re-funds-one-pager-v0-22](sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md) — > Ingest note (2026-09-06). Latest of two drafts that arrived together (v0.20, v0.22 — v0.20 moved to inbox/.processed/2…
+- [janus-prime-radiant-private-equity-one-pager-v0-24](sources/misc/janus-prime-radiant-private-equity-one-pager-v0-24.md) — > Ingest note (2026-09-06). Latest of three drafts that arrived together (v0.20-pe, v0.21, v0.24 — earlier versions move…
+- [janus-singapore-client-one-pager-aug-2026](sources/misc/janus-singapore-client-one-pager-aug-2026.md) — Janus-authored client one-pager (markdown + HTML + PDF). Latest of thirteen iterations (v2, 2026-08-30 → v13, 2026-09-01…
+- [janus-singapore-investor-deck-v21-with-cases](sources/misc/janus-singapore-investor-deck-v21-with-cases.md) — Janus-authored 24-slide investor deck (PDF). Cover dated June 2026; file dated 2026-08-20. Contains round terms, cap-tab…
+- [janus-singapore-investor-one-pager-aug-2026](sources/misc/janus-singapore-investor-one-pager-aug-2026.md) — Janus-authored investor one-pager (PDF). Self-described as a summary of the Singapore investor deck v21. Contains round …
+- [janus-uk-client-one-pager-aug-2026](sources/misc/janus-uk-client-one-pager-aug-2026.md) — Janus-authored client one-pager (markdown + HTML + PDF). Latest of eleven iterations (unversioned 2026-08-30 → v11, 2026…
+- [janus-uk-investor-one-pager-aug-2026](sources/misc/janus-uk-investor-one-pager-aug-2026.md) — One-page investor summary for the UK entity, "Janus Digital GB". Structurally a clone of the Singapore investor one-page…
+- [meos-green-mark-sle-evidence-mapping-ksc-poc](sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.md) — > Binary twin: sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.pdf (47 pages, 6.7 MB, screenshot-heavy). This …
+- [pe-market-statistics-verification-memo](sources/misc/pe-market-statistics-verification-memo.md) — > Ingest note (2026-09-06). Fact-check of 15 market statistics submitted for janus-gp-ai-imperative-whitepaper-aug-2026 …
+- [quadreal-kode-os-strategy-analysis](sources/articles/quadreal-kode-os-strategy-analysis.md) — > Ingest note (2026-09-06): External market/competitor analysis of KODE Labs' KODE OS deployed across QuadReal Property … [medium]

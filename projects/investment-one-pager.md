@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-02-18-hiring-for-ai-native-office, skill, janus-gp-ai-imperative-one-pager-aug-2026, janus-prime-radiant-private-equity-one-pager-v0-24, janus-prime-radiant-pe-re-funds-one-pager-v0-22]
+sources: [2026-02-18-hiring-for-ai-native-office, skill, janus-singapore-investor-one-pager-aug-2026, janus-uk-investor-one-pager-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026, janus-prime-radiant-private-equity-one-pager-v0-24, janus-prime-radiant-pe-re-funds-one-pager-v0-22]
 related: [capital-raising, global-expansion-2026, prime-radiant, singapore-white-paper]
 audience: department
 captured_by: bonaventure-wong
@@ -20,7 +20,8 @@ A per-country **Regional Investment One-Pager** for Janus Digital's fundraising:
 
 ## Status
 
-- **As of 2026-09-06 — no new evidence on the *investor* one-pager itself since 2026-02-18; status below is inherited.** Three *sales* one-pagers did land in August 2026 and are easy to confuse with this project, so they are recorded here for disambiguation only:
+- **As of 2026-09-06 — two current regional investor one-pagers exist**, both August 2026 summaries of the country investor decks: [[janus-singapore-investor-one-pager-aug-2026]] (US$5M SAFE, US$50M post-money, summary of deck v21) and [[janus-uk-investor-one-pager-aug-2026]] (£5M SAFE, £50M post-money, summary of deck v27). They follow the "Investor Summary" layout rather than the February masthead, so the template has evolved; the UK round is a currency-symbol swap of the Singapore terms (see [[capital-raising]]).
+- Three *sales* one-pagers did land in August 2026 and are easy to confuse with this project, so they are recorded here for disambiguation only:
   - [[janus-gp-ai-imperative-one-pager-aug-2026]] (26 Aug) — executive summary of the GP AI Imperative whitepaper, for general partners.
   - [[janus-prime-radiant-private-equity-one-pager-v0-24]] (28 Aug) — "Prime Radiant · For Private Equity" product one-pager, internal review copy.
   - [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] (28 Aug) — the PE & real-estate-funds variant of the same offer.
@@ -46,6 +47,8 @@ A per-country **Regional Investment One-Pager** for Janus Digital's fundraising:
 
 - [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
 - [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md` (the `janus-one-pager-generator` skill)
+- [[janus-singapore-investor-one-pager-aug-2026]] — `sources/misc/janus-singapore-investor-one-pager-aug-2026.md`
+- [[janus-uk-investor-one-pager-aug-2026]] — `sources/misc/janus-uk-investor-one-pager-aug-2026.md`
 - [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md` (disambiguation)
 - [[janus-prime-radiant-private-equity-one-pager-v0-24]] — `sources/misc/janus-prime-radiant-private-equity-one-pager-v0-24.md` (disambiguation)
 - [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] — `sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md` (disambiguation)
