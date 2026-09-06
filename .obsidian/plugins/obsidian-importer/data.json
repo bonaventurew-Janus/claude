@@ -9,4 +9,14 @@
         "path": ""
       },
       "duplicates": "update",
-      "saveSourceId": tru
+      "saveSourceId": true,
+      "template": "",
+      "titleTemplate": "{{title}}"
+    }
+  },
+  "onenoteAttachments": {},
+  "sourceFolders": {
+    "markdown": "C:\\Users\\bonav\\janus\\prime-radiant"
+  },
+  "lastSourceFolder": "C:\\Users\\bonav\\janus\\prime-radiant"
+}
