@@ -13,7 +13,8 @@ related:
   - asset managment
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments:
+  - shareholder
 ---
 # 71 Capital
 
