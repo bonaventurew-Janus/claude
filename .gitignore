@@ -51,7 +51,6 @@ people/*/.last-run-diagnostic-report.md
 *~
 
 # v0.3.6 migration: allow last-status.json health snapshot for fleet visibility
-!.state/last-status.json
 
 # Defensive: vault-root private/ must never be tracked (anomalous relocation target)
 /private/
@@ -86,8 +85,6 @@ people/*/.last-run-diagnostic-report.md
 .claude/skills/*
 !.claude/skills/coo-boards/
 !.state/last-status-*.json
-!.state/lint-report.json
-!.state/qa-report.json
 !.state/escalations/
 !.state/escalations/*.json
 !.state/command-results.jsonl
@@ -101,3 +98,11 @@ detected-desktop-mcps.json
 # boards' `source` column; committing it would conflict on every scheduled run.
 .claude/skills/coo-boards/state/processed.json
 .claude/skills/coo-boards/state/config.local.json
+
+# ── janus-brain canonical contract (added by admin-broadcast-gitignore-fix) ──
+# Fleet-visibility signals — these must reach GitHub or the dashboard
+# goes blind for this machine.
+!.state/watchdog-heartbeat.json
+
+# --- migrate-dept-gitignore (2026-09-06T01:29:30Z): added 1 missing canonical line(s) ---
+.obsidian/plugins/obsidian-git/data.json
