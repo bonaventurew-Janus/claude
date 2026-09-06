@@ -6,7 +6,7 @@ created: 2026-04-20
 updated: 2026-04-20
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-20-roundhill-proposal]
 related: []
 audience: department

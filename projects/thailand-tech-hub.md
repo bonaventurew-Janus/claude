@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-08-bonaventureahmed]
 related: []
 audience: department

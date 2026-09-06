@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-09-06
 status: active
 confidence: medium
-sources: [janus-pag-client-brief-aug-2026, janus-digital-case-study-01-retail-malls, janus-digital-journey, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
 related: [pacific-alliance-group, wanda, wanda-group, wanda-pilot, wanda-portfolio, janus-digital-singapore, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -39,9 +39,6 @@ PAG-branded variants of all three case studies (`PAG_JanusDigital_Case01/02/03`,
 
 ## Sources
 
-- [[janus-pag-client-brief-aug-2026]] — `sources/misc/janus-pag-client-brief-aug-2026.md` (v24 PDF alongside)
-- [[janus-digital-case-study-01-retail-malls]] — `sources/misc/janus-digital-case-study-01-retail-malls.md`
-- [[janus-digital-journey]] — `sources/misc/janus-digital-journey.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

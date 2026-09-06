@@ -10,7 +10,7 @@ sources: [2026-04-27-marketing-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Hotel 101
 

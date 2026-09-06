@@ -4,7 +4,7 @@ title: DXB Wework-8-CR02 (5) [Ideahub]
 slug: dxb-wework-cr02-ideahub
 created: 2026-04-06
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-03-05-singapore-meeting]

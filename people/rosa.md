@@ -4,7 +4,7 @@ title: Rosa
 slug: rosa
 created: 2026-05-22
 updated: 2026-05-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-12-finance, 2026-06-15-catchup-grey-b, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-05-22-stanley, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-05-singapore-market, 2026-04-27-it-meeting, 2026-04-21-marketing, 2026-04-13-marketing, 2026-03-05-singapore-meeting]

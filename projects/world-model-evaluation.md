@@ -6,7 +6,7 @@ created: 2026-06-05
 updated: 2026-06-14
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-05-stanley, hgtft-neurips2025]
 related: [building-generative-operation-simulator, multiphysics-time-series-forecasting]
 audience: department

@@ -4,10 +4,10 @@ title: andrews@janusd.com
 slug: andrew-soane
 created: 2026-06-04
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-marketing-strategy-2026, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-10-druul-creative-presentation, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-27-marketing-ceo, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-06-12-druul-proposals, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-marketing-strategy-2026, 2026-06-17-druul-creative-work, 2026-06-10-druul-creative-presentation, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-27-marketing-ceo, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,14 +32,14 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
+  - Evidence: /app.fireflies.ai/view/01KTX80PCC1472309YT21GT00T) --- ## Summary Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions submitted by the vendor Druul (a
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX) --- ## Summary Andrew Soane, an external CMO candidate sourced via the Guildhall recruiting agency, presente
 - [[janus-marketing-strategy-2026]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-marketing-strategy-2026.md`
   - Evidence: ts out the workspace, compliance, and travel infrastructure that supports that decision. Andrew Soane, CMO Bonaventure Wong, CEO � May 19, 2026 � For approval THE STRATEGIC DECISIO
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: /app.fireflies.ai/view/01KVAQR612AWVHJQARQY3QTZ8E) --- ## Summary Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work for Janus Digital. They agreed they
-- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
-  - Evidence: /app.fireflies.ai/view/01KTX80PCC1472309YT21GT00T) --- ## Summary Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions submitted by the vendor Druul (a
 - [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
   - Evidence: routes and their AI-powered competitive analysis tool (Brand Gap) to Bonaventure Wong and Andrew Soane. The session opened with Bonaventure sharing his founding journey and Janus D
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

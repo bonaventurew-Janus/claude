@@ -4,7 +4,7 @@ title: IoT/data-platform partner (Speaker 3)
 slug: platform-partner
 created: 2026-06-10
 updated: 2026-06-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing]

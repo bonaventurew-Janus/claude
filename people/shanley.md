@@ -4,7 +4,7 @@ title: Shanley
 slug: shanley
 created: 2026-02-18
 updated: 2026-02-18
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-30-interview-for-the-role-of-cco-alastair, 2026-02-18-hiring-for-ai-native-office]

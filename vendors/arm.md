@@ -10,7 +10,7 @@ sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-08-ai-native-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Arm
 

@@ -4,7 +4,7 @@ title: Simon Rubin
 slug: simon-rubin
 created: 2026-04-07
 updated: 2026-04-07
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-09-jll-ceo]

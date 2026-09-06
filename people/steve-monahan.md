@@ -4,7 +4,7 @@ title: Steve Monahan
 slug: steve-monahan
 created: 2026-05-05
 updated: 2026-05-05
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-05-singapore-market]

@@ -4,7 +4,7 @@ title: Bernard Vantage Point
 slug: bernard-vantage-point
 created: 2026-05-12
 updated: 2026-05-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

@@ -4,7 +4,7 @@ title: stanleyw@71capital.ae
 slug: stanley-wang
 created: 2026-02-06
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-05-stanley, 2026-02-06-pj-meeting, 2026-05-08-stanley-meeting]

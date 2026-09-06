@@ -6,7 +6,7 @@ created: 2026-06-12
 updated: 2026-06-12
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-12-druul-proposals-reit-bd, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-2]
 related: []
 audience: department

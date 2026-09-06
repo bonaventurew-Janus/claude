@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 confidence: high
 audience: department
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 countries: [sg]
 captured_by: claude
 sources: []

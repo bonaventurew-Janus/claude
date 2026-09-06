@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 confidence: medium
 audience: department
-departments: [office-of-ceo, hr]
+departments: [hr, office-of-ceo]
 captured_by: claude
 sources: []
 related: [cordell, ignite-selection, randstad, singapore-hiring]

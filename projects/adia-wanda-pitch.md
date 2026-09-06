@@ -6,7 +6,7 @@ created: 2026-05-20
 updated: 2026-05-20
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: []
 related: [vault-maintenance-review]
 audience: department

@@ -6,7 +6,7 @@ created: 2026-05-18
 updated: 2026-05-18
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-05-18-marketing-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26]
 related: []
 audience: department

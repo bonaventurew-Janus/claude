@@ -4,7 +4,7 @@ title: rnp@guildhall.agency
 slug: rami-naim
 created: 2026-03-12
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

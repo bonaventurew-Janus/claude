@@ -4,7 +4,7 @@ title: Produce CEO video interview series
 slug: video-content-series
 created: 2026-06-10
 updated: 2026-06-14
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

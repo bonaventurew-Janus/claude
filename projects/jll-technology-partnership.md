@@ -6,7 +6,7 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-09-jll-ceo]
 related: []
 audience: department

@@ -10,7 +10,7 @@ sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Red Sand
 

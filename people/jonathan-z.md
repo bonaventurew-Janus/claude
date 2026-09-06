@@ -4,7 +4,7 @@ title: jonathanz@janusd.com
 slug: jonathan-z
 created: 2026-05-04
 updated: 2026-05-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

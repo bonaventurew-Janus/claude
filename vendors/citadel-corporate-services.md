@@ -10,7 +10,7 @@ sources: [2026-03-05-singapore-meeting, 2026-01-30-janus-digital-singapore-cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Citadel Corporate Services
 

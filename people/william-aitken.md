@@ -4,7 +4,7 @@ title: William Aitken
 slug: william-aitken
 created: 2026-03-25
 updated: 2026-03-25
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-01-uk-market, 2026-03-25-rhc-janus, 2026-03-25-rhc]

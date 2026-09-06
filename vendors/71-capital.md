@@ -6,7 +6,7 @@ created: 2026-06-05
 updated: 2026-06-05
 status: active
 confidence: low
-sources:
+sources: [2026-06-05-stanley]
   - 2026-06-05-stanley
 related:
   - bonaventure-wong

@@ -4,7 +4,7 @@ title: jono@austin.tc
 slug: jono-austin
 created: 2026-05-26
 updated: 2026-05-26
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]

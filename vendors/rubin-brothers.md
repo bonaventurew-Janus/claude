@@ -10,7 +10,7 @@ sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 related: [jamie-rubin, simon-rubin, 2026-04-07-bonaventureahmed, 2026-04-09-jll-ceo]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Rubin Brothers
 

@@ -10,7 +10,7 @@ sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Adia
 

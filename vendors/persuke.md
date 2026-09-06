@@ -10,7 +10,7 @@ sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Persuke
 

@@ -4,7 +4,7 @@ title: No petty-cash card; weekly Friday purchase requests
 slug: no-petty-cash-weekly-requests
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong

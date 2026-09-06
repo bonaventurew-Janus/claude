@@ -15,4 +15,4 @@ Dhyey Mehta is an IT Support Specialist candidate for Janus Digital who intervie
 
 ## Resolution
 
-Resolved 2026-09-06 (batch resolution of aged escalations): created [[dhyey-mehta]] as proposed.
+Resolved 2026-09-06 (batch resolution of aged escalations): created [[dhyey-m]] as proposed.

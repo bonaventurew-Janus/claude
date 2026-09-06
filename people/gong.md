@@ -4,7 +4,7 @@ title: Gong
 slug: gong
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-11-simar-bonaventure]

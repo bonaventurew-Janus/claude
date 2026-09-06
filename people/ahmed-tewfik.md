@@ -4,7 +4,7 @@ title: Ahmed Tewfik
 slug: ahmed-tewfik
 created: 2026-04-07
 updated: 2026-04-07
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

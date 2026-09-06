@@ -10,7 +10,7 @@ audience: department
 departments: [office-of-ceo]
 countries: [sg]
 captured_by: claude
-sources: [abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]
+sources: []
 related: [mubadala, adia, dayone, gds-holdings, janus-real-asset-intelligence, mgx-dayone-singapore-datacentre]
 ---
 # MGX
@@ -22,7 +22,3 @@ As of 2026-07-22 (per `abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singap
 ## Relevance to Janus
 
 Extends the Abu Dhabi sovereign-capital cluster Janus already tracks ([[mubadala]], [[adia]]) into Singapore AI infrastructure, which intersects [[janus-real-asset-intelligence]] and the Singapore data-centre narrative. See [[mgx-dayone-singapore-datacentre]].
-
-## Sources
-
-- [[abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]] — `sources/articles/abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore.md`

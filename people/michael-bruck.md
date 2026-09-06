@@ -4,7 +4,7 @@ title: Michael Bruck
 slug: michael-bruck
 created: 2026-05-26
 updated: 2026-05-26
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]

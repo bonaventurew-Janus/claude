@@ -3,15 +3,16 @@ type: person
 title: Dhyey Mehta
 slug: dhyey-m
 created: 2026-05-19
-updated: 2026-06-08
+updated: 2026-09-06
 departments: [it-ops]
 status: active
 confidence: medium
 sources: []
-related: []
+related: [it-ops]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+aliases: [Dhyey Mehta, dhyey mehta, dhyey-mehta]
 ---
 # Dhyey Mehta
 

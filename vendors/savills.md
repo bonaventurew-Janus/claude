@@ -10,7 +10,7 @@ sources: [2026-04-03-janus-intro, janus-uk-onepager-feb-1826, janus-digital-uk-c
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Savills
 

@@ -4,7 +4,7 @@ title: Hire two senior marketing roles with C-suite capability
 slug: marketing-roles-expansion
 created: 2026-06-10
 updated: 2026-06-10
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

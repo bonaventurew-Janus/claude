@@ -4,7 +4,7 @@ title: Spike
 slug: spike
 created: 2026-05-12
 updated: 2026-05-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-12-finance, 2026-05-18-ai-native-ceo]

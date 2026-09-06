@@ -4,7 +4,7 @@ title: Steve
 slug: steve
 created: 2026-05-12
 updated: 2026-05-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-12-ai-native-ceo]

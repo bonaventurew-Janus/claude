@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-17-druul-creative-work, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, gm-sle-scorecard-rosa, jd-singapore-investment-deck-jan26, janus-digital-chief-commercial-officer-jd, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: []
 audience: department

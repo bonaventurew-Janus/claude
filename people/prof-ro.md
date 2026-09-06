@@ -4,7 +4,7 @@ title: Prof Ro
 slug: prof-ro
 created: 2026-04-29
 updated: 2026-04-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

@@ -10,7 +10,7 @@ sources: [2026-04-01-uk-market, 2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Vatic
 

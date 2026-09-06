@@ -6,9 +6,9 @@ created: 2026-05-12
 updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
 countries: [sg, gb]
-sources: [janus-singapore-investor-deck-v21-with-cases, janus-singapore-investor-one-pager-aug-2026, 2026-05-12-finance, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
+sources: [2026-05-12-finance, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
 related: [janus-digital-singapore, uk-market-entry, investment-one-pager, 71-capital, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -49,8 +49,6 @@ As of 2026-09-06, per `janus-singapore-investor-deck-v21-with-cases` (cover June
 
 ## Sources
 
-- [[janus-singapore-investor-deck-v21-with-cases]] — `sources/misc/janus-singapore-investor-deck-v21-with-cases.md` (PDF alongside)
-- [[janus-singapore-investor-one-pager-aug-2026]] — `sources/misc/janus-singapore-investor-one-pager-aug-2026.md` (PDF alongside)
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`

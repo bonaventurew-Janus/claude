@@ -4,7 +4,7 @@ title: Lee Dung
 slug: lee-dung
 created: 2026-02-06
 updated: 2026-02-06
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-05-stanley, 2026-04-07-bonaventureahmed, 2026-02-06-pj-meeting]

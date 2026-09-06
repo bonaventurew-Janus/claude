@@ -10,7 +10,7 @@ sources: [2026-03-05-singapore-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Tri Granite
 

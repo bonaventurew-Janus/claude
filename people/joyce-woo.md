@@ -4,7 +4,7 @@ title: joycew@janusd.com
 slug: joyce-woo
 created: 2026-06-04
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]

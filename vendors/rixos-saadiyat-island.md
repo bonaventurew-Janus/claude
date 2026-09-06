@@ -6,11 +6,11 @@ created: 2026-03-12
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-cases]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
 related: [rixos, meos-implementation-proposal-for-rixos-premium-saadiyat-island, rixos-software-platform-enhancements-functionality-and-expected-value, rixos-premium-accor-group-10-27-25, janus-oue-reit-value-brief-aug-2026]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Rixos Saadiyat Island
 
@@ -35,4 +35,3 @@ Per `janus-cases` (Aug 2026 case deck, Case 03), Rixos Premium Saadiyat Island (
 ## Sources
 
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
-- [[janus-cases]] — `sources/misc/janus-cases.md` (Aug 2026 case deck; pptx twin alongside; ingested 2026-09-06)

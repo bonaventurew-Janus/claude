@@ -4,7 +4,7 @@ title: Rose
 slug: rose
 created: 2026-04-27
 updated: 2026-04-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-17-it-meeting, 2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-energy-sector-breakdown, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, uk-energy-usage-breakdown-research, 20260613-external-draft-research-book-timeshapesmoney]

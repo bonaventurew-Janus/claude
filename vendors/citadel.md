@@ -10,7 +10,7 @@ sources: [2026-06-04-singapore-setup-in-a-box]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Citadel
 

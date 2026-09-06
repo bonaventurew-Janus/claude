@@ -10,7 +10,7 @@ sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Abu Dhabi Investment Authority
 

@@ -10,7 +10,7 @@ sources: [2026-06-05-stanley, 2026-04-07-bonaventureahmed, ai-ipo-comps-analysis
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Tsinghua University
 

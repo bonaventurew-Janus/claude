@@ -7,7 +7,7 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-02-06-pj-meeting, janus-brand-message-house-final-05-06-26, janus-cases]
+sources: [2026-02-06-pj-meeting, janus-brand-message-house-final-05-06-26]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -29,4 +29,3 @@ Per `janus-cases` (Aug 2026 case deck, Case 01), the Beijing Tongzhou Wanda Plaz
 
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
 - [[janus-brand-message-house-final-05-06-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-brand-message-house-final-05-06-26.md`
-- [[janus-cases]] — `sources/misc/janus-cases.md` (Aug 2026 case deck; pptx twin alongside; ingested 2026-09-06)

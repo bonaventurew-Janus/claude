@@ -4,7 +4,7 @@ title: Schedule Singapore trip for August 10
 slug: singapore-trip-aug10
 created: 2026-06-10
 updated: 2026-06-14
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

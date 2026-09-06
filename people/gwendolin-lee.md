@@ -4,7 +4,7 @@ title: Gwendolin Lee
 slug: gwendolin-lee
 created: 2026-01-30
 updated: 2026-01-30
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-01-30-janus-digital-singapore-cdd]

@@ -10,7 +10,7 @@ sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-bitdeer-ai-data-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Temasek
 

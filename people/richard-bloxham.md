@@ -4,7 +4,7 @@ title: Richard Bloxham
 slug: richard-bloxham
 created: 2026-04-03
 updated: 2026-04-03
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-03-janus-intro]

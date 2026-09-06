@@ -4,7 +4,7 @@ title: Jehad Altoutou
 slug: jehad-altoutou
 created: 2026-05-19
 updated: 2026-05-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]

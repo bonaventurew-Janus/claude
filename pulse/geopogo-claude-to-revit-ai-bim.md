@@ -5,7 +5,7 @@ slug: geopogo-claude-to-revit-ai-bim
 created: 2026-07-22
 updated: 2026-07-22
 audience: department
-departments: [office-of-ceo, engineering]
+departments: [engineering, office-of-ceo]
 status: active
 confidence: high
 captured_by: claude

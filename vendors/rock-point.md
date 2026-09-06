@@ -10,7 +10,7 @@ sources: [2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Rock Point
 

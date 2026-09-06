@@ -1,0 +1,70 @@
+# Prime Radiant vault lint — advisory health gate (audit 2026-07-03)
+#
+# Runs the schema + integrity linter on every push and writes a job summary
+# with error/warning counts and the worst offenders. It is INTENTIONALLY
+# non-blocking: the Obsidian Git community plugin pushes straight to `main`
+# every 5 minutes, so branch protection here would break every teammate's
+# live sync. This job is a visible dashboard, not a wall — it tells you when
+# a push made the vault measurably worse, without ever stopping a push.
+#
+# The linter is vendored at .github/scripts/lint-vault.py (stdlib-only, no
+# deps) and refreshed on every `/janus-brain sync` from the installed skill,
+# so CI always runs the same version the team runs locally.
+#
+# To promote this to a true gate once a vault is clean, add a PR-based
+# workflow on a protected branch and disable the plugin's direct-to-main
+# auto-push for that repo — do NOT flip `exit 0` below to a hard fail while
+# auto-sync is active.
+name: Prime Radiant lint
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run vault linter
+        run: |
+          if [ ! -f .github/scripts/lint-vault.py ]; then
+            echo "::warning::lint-vault.py not vendored — run /janus-brain sync to install it"
+            exit 0
+          fi
+          python3 .github/scripts/lint-vault.py --vault . --json > lint.json || true
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("lint.json"))
+          s = d["stats"]
+          import collections
+          by = collections.Counter((i["severity"], i["check"]) for i in d["issues"])
+          lines = [
+              f"# 🧠 Prime Radiant vault health",
+              "",
+              f"| | count |",
+              f"|---|---:|",
+              f"| **Errors** | {s['errors']} |",
+              f"| **Warnings** | {s['warnings']} |",
+              "",
+              "### Top checks",
+              "",
+              "| severity | check | count |",
+              "|---|---|---:|",
+          ]
+          for (sev, chk), n in sorted(by.items(), key=lambda x: -x[1])[:12]:
+              lines.append(f"| {sev} | `{chk}` | {n} |")
+          summary = "\n".join(lines)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "w") as f:
+              f.write(summary + "\n")
+          print(summary)
+          if s["errors"]:
+              print(f"::warning::vault has {s['errors']} lint error(s) — review with /janus-brain")
+          PY

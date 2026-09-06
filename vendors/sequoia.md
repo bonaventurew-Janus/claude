@@ -10,7 +10,7 @@ sources: [2026-06-04-catch-up, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Sequoia
 

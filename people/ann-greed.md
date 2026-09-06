@@ -4,10 +4,10 @@ title: Ann Greed
 slug: ann-greed
 created: 2026-06-03
 updated: 2026-06-03
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-12-finance, 2026-06-09-it-meeting, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-06-09-it-meeting, 2026-05-12-finance, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,10 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
 - [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
   - Evidence: ats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex boo
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

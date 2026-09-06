@@ -10,7 +10,7 @@ sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Lucena
 

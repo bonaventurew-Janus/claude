@@ -6,9 +6,9 @@ created: 2026-05-06
 updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 countries: [sg]
-sources: [2026-05-06-singapore, 2026-05-12-marketing-ceo, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-whitepaper-v2-redline, janus-gp-ai-imperative-author-bios, janus-gp-ai-imperative-one-pager-aug-2026, pe-market-statistics-verification-memo]
+sources: [2026-05-06-singapore]
 related: [target-capital-owners-not-operators, singapore-marketing-launch, white-paper-form, andrew-soane, joyce-woo, prime-radiant, janus-real-asset-intelligence, reit-commercialization]
 audience: department
 captured_by: bonaventure-wong
@@ -49,9 +49,3 @@ Private equity has a third value lever alongside financial engineering and opera
 ## Sources
 
 - [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md` (PDF twin alongside)
-- [[janus-gp-ai-imperative-whitepaper-v2-redline]] — `sources/misc/janus-gp-ai-imperative-whitepaper-v2-redline.md`
-- [[janus-gp-ai-imperative-author-bios]] — `sources/misc/janus-gp-ai-imperative-author-bios.md`
-- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md` (PDF twin alongside)
-- [[pe-market-statistics-verification-memo]] — `sources/misc/pe-market-statistics-verification-memo.md`

@@ -6,11 +6,11 @@ created: 2026-02-19
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-02-19-sweden-call, janus-gp-ai-imperative-whitepaper-aug-2026]
+sources: [2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Eqt
 
@@ -31,4 +31,3 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`

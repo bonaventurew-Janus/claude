@@ -4,7 +4,7 @@ title: Jonathan
 slug: jonathan
 created: 2026-04-27
 updated: 2026-04-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-04-27-it-meeting]

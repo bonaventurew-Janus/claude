@@ -4,7 +4,7 @@ title: Simplify to one light and one dark master design
 slug: two-master-brand-designs
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

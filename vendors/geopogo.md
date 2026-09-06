@@ -7,9 +7,9 @@ updated: 2026-09-06
 status: active
 confidence: medium
 audience: department
-departments: [office-of-ceo, engineering]
+departments: [engineering, office-of-ceo]
 captured_by: claude
-sources: [geopogo-claude-to-revit, geopogo-claude-to-unreal, geopogo-cities-real-world-3d, geopogo-ios-photo-to-3d]
+sources: []
 related: [building-generative-operation-simulator, keppel-bim-certification, anthropic, geopogo-claude-to-revit-ai-bim]
 ---
 # Geopogo
@@ -23,10 +23,3 @@ Closest shipping external instance of the natural-language-to-BIM workflow adjac
 ## Status
 
 - As of 2026-09-06: watch-list only. No evaluation, procurement, or contact.
-
-## Sources
-
-- [[geopogo-claude-to-revit]] — `sources/articles/geopogo-claude-to-revit.md`
-- [[geopogo-claude-to-unreal]] — `sources/articles/geopogo-claude-to-unreal.md`
-- [[geopogo-cities-real-world-3d]] — `sources/articles/geopogo-cities-real-world-3d.md`
-- [[geopogo-ios-photo-to-3d]] — `sources/articles/geopogo-ios-photo-to-3d.md`

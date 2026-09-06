@@ -4,7 +4,7 @@ title: Defer major infrastructure decision to August
 slug: defer-major-infra-to-august
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

@@ -4,7 +4,7 @@ title: Ahmed
 slug: ahmed
 created: 2026-02-06
 updated: 2026-02-06
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-02-06-pj-meeting]

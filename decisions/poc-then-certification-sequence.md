@@ -5,7 +5,7 @@ title: Shift from certification-first to balanced POC-then-certification approac
 slug: poc-then-certification-sequence
 created: 2026-06-16
 updated: 2026-06-16
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

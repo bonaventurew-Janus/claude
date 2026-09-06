@@ -4,7 +4,7 @@ title: Michael Bigfoot
 slug: michael-bigfoot
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-townhall]

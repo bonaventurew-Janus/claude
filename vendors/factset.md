@@ -10,7 +10,7 @@ sources: [2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Factset
 

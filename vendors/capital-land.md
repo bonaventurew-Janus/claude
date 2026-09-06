@@ -10,7 +10,7 @@ sources: [2026-05-22-stanley, 2026-05-12-singapore-ceo, 2026-05-12-marketing-ceo
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Capital Land
 

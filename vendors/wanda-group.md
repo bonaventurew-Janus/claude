@@ -10,7 +10,7 @@ sources: [2026-02-06-pj-meeting, janus-project-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Wanda Group
 

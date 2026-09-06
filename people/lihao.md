@@ -4,7 +4,7 @@ title: Lihao
 slug: lihao
 created: 2026-05-22
 updated: 2026-05-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-22-stanley, 2026-04-09-jll-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]

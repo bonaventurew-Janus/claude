@@ -6,11 +6,11 @@ created: 2026-05-22
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-17-druul-creative-work, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-stanley, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, janus-digital-singapore-investment-deck, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, ai-marketing-strategy-for-cmo, janus-cases, meos-green-mark-sle-evidence-mapping-ksc-poc, janus-email-peter-fu-investment-poc]
+sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-17-druul-creative-work, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-stanley, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, janus-digital-singapore-investment-deck, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, ai-marketing-strategy-for-cmo]
 related: [keppel-poc, keppel-bim-certification, keppel-key-account, meos]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Keppel
 
@@ -36,6 +36,7 @@ In the `janus-email-peter-fu-investment-poc` draft (31 Aug 2026), Bonaventure de
 
 ## Sources
 
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
@@ -49,7 +50,6 @@ In the `janus-email-peter-fu-investment-poc` draft (31 Aug 2026), Bonaventure de
 - [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
@@ -86,6 +86,3 @@ In the `janus-email-peter-fu-investment-poc` draft (31 Aug 2026), Bonaventure de
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]] — `people/bonaventure-wong/sources/laptop/pdfs/feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25.md`
 - [[ai-marketing-strategy-for-cmo]] — `people/bonaventure-wong/sources/laptop/pdfs/ai-marketing-strategy-for-cmo.md`
-- [[janus-cases]] — `sources/misc/janus-cases.md` (Aug 2026 case deck, Case 02 Keppel South Central; ingested 2026-09-06)
-- [[meos-green-mark-sle-evidence-mapping-ksc-poc]] — `sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.md` (KSC PoC Green Mark SLE evidence pack, 25 Aug 2026)
-- [[janus-email-peter-fu-investment-poc]] — `sources/misc/janus-email-peter-fu-investment-poc.md` (31 Aug 2026 draft; Keppel site-as-lab / JV mention)

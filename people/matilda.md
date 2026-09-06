@@ -4,7 +4,7 @@ title: Matilda
 slug: matilda
 created: 2026-04-09
 updated: 2026-04-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-09-jll-ceo]

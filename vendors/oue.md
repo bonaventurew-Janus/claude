@@ -6,11 +6,11 @@ created: 2026-06-10
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, janus-oue-reit-value-brief-aug-2026, janus-cases]
+sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: [oue-properties, keppel, meos, joyce-woo, janus-digital-singapore, wanda-pilot, rixos-saadiyat-island]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Oue
 
@@ -45,5 +45,3 @@ Proof points cited are the three Aug 2026 cases: Beijing Tongzhou Wanda Plaza ([
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`
-- [[janus-oue-reit-value-brief-aug-2026]] — `sources/misc/janus-oue-reit-value-brief-aug-2026.md` (PDF twin alongside; ingested 2026-09-06)
-- [[janus-cases]] — `sources/misc/janus-cases.md` (Aug 2026 case deck cited as proof points in the OUE brief)

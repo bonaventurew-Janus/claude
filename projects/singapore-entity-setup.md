@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-04-singapore-setup-in-a-box, janus-digital-accountant-manager-jd, company-setup-weekly-deck-pptx]
 related: []
 audience: department

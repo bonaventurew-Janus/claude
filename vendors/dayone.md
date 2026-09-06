@@ -10,7 +10,7 @@ audience: department
 departments: [office-of-ceo]
 countries: [sg]
 captured_by: claude
-sources: [abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]
+sources: []
 related: [mgx, gds-holdings, janus-real-asset-intelligence, mgx-dayone-singapore-datacentre]
 ---
 # DayOne
@@ -20,7 +20,3 @@ DayOne is a Singapore-headquartered data-centre operator and developer, affiliat
 ## Relevance to Janus
 
 A first-class node for the Singapore data-centre / real-asset intelligence narrative ([[janus-real-asset-intelligence]]). Watch-list only as of 2026-09-06.
-
-## Sources
-
-- [[abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore]] — `sources/articles/abu-dhabis-mgx-weighs-multibillion-dollar-deal-for-singapore.md`

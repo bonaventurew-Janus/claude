@@ -10,7 +10,7 @@ sources: [2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Hostinger
 

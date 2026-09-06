@@ -4,7 +4,7 @@ title: Tom France
 slug: tom-france
 created: 2026-03-25
 updated: 2026-03-25
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-25-rhc-janus, 2026-03-25-rhc]

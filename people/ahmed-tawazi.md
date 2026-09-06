@@ -4,7 +4,7 @@ title: Ahmed Tawazi
 slug: ahmed-tawazi
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-04-catch-up-am, 2026-05-11-meetingdiscussion-with-jon-austin-online]

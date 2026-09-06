@@ -6,7 +6,7 @@ fireflies_id: 01KXDD1CYMB3N0DMYHC0MMQ8FM
 duration_min: 19
 attendees: [bonaventure-wong, jdg-cr01]
 audience: department
-dept_scope: [office-of-ceo, it-ops]
+dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 sensitivity_confidence: 0.9
 sensitivity_reason: "Routine internal IT-operations meeting — SaaS budgets, Wi-Fi, hardware procurement, tool licensing, onboarding automation. No PII, no deal/investor content."

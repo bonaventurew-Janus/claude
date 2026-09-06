@@ -4,7 +4,7 @@ title: Alexander
 slug: alexander
 created: 2026-06-08
 updated: 2026-06-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-08-ai-native-ceo, hgtft-neurips2025]

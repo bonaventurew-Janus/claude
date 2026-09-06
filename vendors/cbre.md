@@ -10,7 +10,7 @@ sources: [2026-04-20-roundhill-proposal, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Cbre
 

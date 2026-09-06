@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [gb]
-sources: [janus-uk-client-one-pager-aug-2026, janus-uk-investor-one-pager-aug-2026, janus-singapore-investor-deck-v21-with-cases, janus-digital-journey, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+sources: [2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
 related: [janus-uk-market-entry, uk-market, janus-digital-singapore, capital-raising, william-aitken]
 audience: department
 captured_by: bonaventure-wong
@@ -48,9 +48,5 @@ As of 2026-09-06, per `janus-uk-client-one-pager-aug-2026` (v11, 2026-09-01) and
 
 ## Sources
 
-- [[janus-uk-client-one-pager-aug-2026]] — `sources/misc/janus-uk-client-one-pager-aug-2026.md` (v11 PDF alongside)
-- [[janus-uk-investor-one-pager-aug-2026]] — `sources/misc/janus-uk-investor-one-pager-aug-2026.md` (PDF alongside)
-- [[janus-singapore-investor-deck-v21-with-cases]] — `sources/misc/janus-singapore-investor-deck-v21-with-cases.md` (corporate structure slide names Janus Digital GB)
-- [[janus-digital-journey]] — `sources/misc/janus-digital-journey.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`

@@ -4,7 +4,7 @@ title: Salah Medhat
 slug: salah-medhat
 created: 2026-04-10
 updated: 2026-04-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-10-wework-janus-google-meet]

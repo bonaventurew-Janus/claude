@@ -4,7 +4,7 @@ title: Approve third LogMeIn Resolve licence for Singapore
 slug: approve-third-logmein-licence
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong

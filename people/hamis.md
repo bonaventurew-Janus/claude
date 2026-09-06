@@ -4,7 +4,7 @@ title: Hamis
 slug: hamis
 created: 2026-06-09
 updated: 2026-06-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]

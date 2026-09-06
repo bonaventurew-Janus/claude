@@ -4,7 +4,7 @@ title: Establish proactive analyst relations with Forrester and Gartner
 slug: analyst-relations-strategy
 created: 2026-06-10
 updated: 2026-06-10
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

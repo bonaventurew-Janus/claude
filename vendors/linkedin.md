@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-05-04-townhall, 2026-04-13-marketing]
+sources: [2026-06-12-druul-proposals-reit-bd, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-08-marketing-ceo, 2026-05-04-townhall, 2026-04-13-marketing]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,8 +21,8 @@ LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recr
 
 ## Sources
 
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

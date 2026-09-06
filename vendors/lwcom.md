@@ -10,7 +10,7 @@ sources: [2026-05-14-m365-licenses-invoice-approval-request]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Lwcom
 

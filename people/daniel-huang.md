@@ -4,7 +4,7 @@ title: Daniel Huang
 slug: daniel-huang
 created: 2026-01-30
 updated: 2026-01-30
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

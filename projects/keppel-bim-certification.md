@@ -6,7 +6,7 @@ created: 2026-06-08
 updated: 2026-06-08
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-08-ai-native-ceo, meeting-agenda-janus-and-keppel-1]
 related: []
 audience: department

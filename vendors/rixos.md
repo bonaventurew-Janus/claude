@@ -10,7 +10,7 @@ sources: [2026-02-19-sweden-call, 03-11-ai-driven-business-optimisation-a-deep-d
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Rixos
 

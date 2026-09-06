@@ -4,7 +4,7 @@ title: Jamie Rubin
 slug: jamie-rubin
 created: 2026-02-06
 updated: 2026-02-06
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-11-townhall, 2026-03-05-uk, 2026-02-06-pj-meeting]

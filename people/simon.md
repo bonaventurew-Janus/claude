@@ -4,7 +4,7 @@ title: Simon
 slug: simon
 created: 2026-04-01
 updated: 2026-04-01
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-01-uk-market, 2026-06-08-ai-native-ceo]

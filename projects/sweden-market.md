@@ -6,7 +6,7 @@ created: 2026-02-19
 updated: 2026-02-19
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-02-19-sweden-call]
 related: []
 audience: department

@@ -4,7 +4,7 @@ title: Richard Livingston
 slug: richard-livingston
 created: 2026-03-05
 updated: 2026-03-05
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-16-christos-janus, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-11-simar-bonaventure, 2026-05-05-singapore-market, 2026-04-13-marketing, 2026-03-05-uk]

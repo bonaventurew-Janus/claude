@@ -4,7 +4,7 @@ title: bjornniclas@protonmail.com
 slug: bjorn-niclas
 created: 2026-02-19
 updated: 2026-02-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-02-19-sweden-call]

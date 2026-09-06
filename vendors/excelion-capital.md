@@ -10,7 +10,7 @@ sources: [2026-04-21-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Excelion Capital
 

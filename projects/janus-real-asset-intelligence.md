@@ -6,8 +6,8 @@ created: 2026-06-11
 updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: [office-of-ceo, marketing]
-sources: [2026-06-11-branding-concept-discussion, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026, janus-pe-dashboard-mockups, janus-gp-ai-imperative-author-bios]
+departments: [marketing, office-of-ceo]
+sources: [2026-06-11-branding-concept-discussion]
 related: [janus-digital-rebrand, brand-pillars-message-house, druul-rebranding, singapore-white-paper, prime-radiant, reit-commercialization, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
@@ -43,7 +43,3 @@ captured_by: bonaventure-wong
 ## Sources
 
 - [[2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`
-- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
-- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md`
-- [[janus-gp-ai-imperative-author-bios]] — `sources/misc/janus-gp-ai-imperative-author-bios.md`
-- [[janus-pe-dashboard-mockups]] — `sources/misc/janus-pe-dashboard-mockups.md` (HTML twin alongside)

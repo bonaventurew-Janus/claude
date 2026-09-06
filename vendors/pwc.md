@@ -10,7 +10,7 @@ sources: [2026-06-03-nelsons-legal, janus-project-handover, janus-knowledge-hand
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Pwc
 

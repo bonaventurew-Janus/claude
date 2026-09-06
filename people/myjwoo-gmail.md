@@ -4,7 +4,7 @@ title: myjwoo@gmail.com
 slug: myjwoo-gmail
 created: 2026-05-18
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

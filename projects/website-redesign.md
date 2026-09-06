@@ -6,7 +6,7 @@ created: 2026-05-18
 updated: 2026-05-18
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-05-18-ai-native-ceo, druul-creative-topics]
 related: []
 audience: department

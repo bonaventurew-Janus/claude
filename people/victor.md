@@ -4,7 +4,7 @@ title: Victor
 slug: victor
 created: 2026-02-09
 updated: 2026-02-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-02-09-christos-bonaventure]

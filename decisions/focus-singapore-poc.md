@@ -4,7 +4,7 @@ title: Focus all building optimization POC efforts on Singapore market
 slug: focus-singapore-poc
 created: 2026-06-12
 updated: 2026-06-14
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

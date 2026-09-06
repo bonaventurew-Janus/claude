@@ -4,7 +4,7 @@ title: Steve Monaghan
 slug: steve-monaghan
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-11-townhall, 20260613-external-draft-research-book-timeshapesmoney]

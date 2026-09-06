@@ -10,7 +10,7 @@ sources: [2026-04-08-clo-discussion, oue-reit-introduction-july-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Brainbox
 

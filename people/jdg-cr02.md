@@ -4,7 +4,7 @@ title: jdg-cr02@janusd.com
 slug: jdg-cr02
 created: 2026-06-04
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-03-janus-intro]

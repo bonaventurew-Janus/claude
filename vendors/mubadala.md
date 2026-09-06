@@ -10,7 +10,7 @@ sources: [2026-06-05-stanley, 2026-05-22-stanley, 2026-05-14-adia, 2026-02-06-pj
 related: [adia]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Mubadala
 

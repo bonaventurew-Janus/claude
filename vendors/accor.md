@@ -10,7 +10,7 @@ sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-in
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Accor
 

@@ -10,7 +10,7 @@ sources: [2026-06-10-bitdeer-ai-data-centre-conversion, ai-ipo-comps-analysis-re
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Nvidia
 

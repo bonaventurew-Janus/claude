@@ -4,7 +4,7 @@ title: Incoming Cto
 slug: incoming-cto
 created: 2026-06-10
 updated: 2026-06-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-10-janus-obsidian-ai-architecture]

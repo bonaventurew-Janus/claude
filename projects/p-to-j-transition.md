@@ -7,7 +7,7 @@ created: 2026-06-16
 updated: 2026-06-16
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
 related: []
 audience: department

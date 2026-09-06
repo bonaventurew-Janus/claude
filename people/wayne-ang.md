@@ -4,7 +4,7 @@ title: waynewx.biz@gmail.com
 slug: wayne-ang
 created: 2026-04-21
 updated: 2026-04-21
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]

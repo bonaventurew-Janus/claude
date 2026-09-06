@@ -4,7 +4,7 @@ title: Richard Reuben
 slug: richard-reuben
 created: 2026-03-20
 updated: 2026-03-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

@@ -4,7 +4,7 @@ title: Li Dung
 slug: li-dung
 created: 2026-02-19
 updated: 2026-02-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, 2026-02-19-sweden-call, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]

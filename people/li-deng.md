@@ -4,7 +4,7 @@ title: Li Deng
 slug: li-deng
 created: 2026-02-09
 updated: 2026-02-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]

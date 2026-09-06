@@ -10,7 +10,7 @@ sources: [2026-06-03-nelsons-legal, 2026-03-27-tax-advice-janus-digital, 2026-ad
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Adgm
 

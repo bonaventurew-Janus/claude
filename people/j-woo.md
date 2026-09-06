@@ -4,7 +4,7 @@ title: J Woo
 slug: j-woo
 created: 2026-01-30
 updated: 2026-01-30
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-05-singapore-meeting]

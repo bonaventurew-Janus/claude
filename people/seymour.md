@@ -4,7 +4,7 @@ title: Seymour
 slug: seymour
 created: 2026-05-18
 updated: 2026-05-18
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-18-marketing-ceo]

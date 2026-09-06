@@ -10,7 +10,7 @@ sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Star Hill Global Capital
 

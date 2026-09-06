@@ -10,7 +10,7 @@ sources: [2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-21-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Roundhill Capital
 

@@ -6,7 +6,7 @@ created: 2026-06-09
 updated: 2026-06-09
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, capitaland-singapore-ai-buildings]
 related: []
 audience: department

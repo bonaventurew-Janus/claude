@@ -10,7 +10,7 @@ sources: [2026-06-10-druul-creative-presentation, 2026-05-12-ai-native-ceo, druu
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Bloomberg
 

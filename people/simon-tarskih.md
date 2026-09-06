@@ -4,7 +4,7 @@ title: Simon Tarskih
 slug: simon-tarskih
 created: 2026-06-04
 updated: 2026-06-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]

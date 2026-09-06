@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing-ceo, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026]
+sources: [2026-05-12-marketing-ceo]
 related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia, singapore-white-paper, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,3 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 ## Sources
 
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
-- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md`

@@ -10,7 +10,7 @@ sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
 related: [patrimium-boardroom]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Patrimium Mfo
 

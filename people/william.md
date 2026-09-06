@@ -4,7 +4,7 @@ title: William
 slug: william
 created: 2026-02-19
 updated: 2026-02-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-13-marketing, 2026-04-08-clo-discussion, 2026-03-05-singapore-meeting, 2026-02-19-sweden-call]

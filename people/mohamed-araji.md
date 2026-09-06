@@ -4,7 +4,7 @@ title: Mohamed W Araji
 slug: mohamed-araji
 created: 2026-03-27
 updated: 2026-03-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-27-tax-advice-janus-digital]

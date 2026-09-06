@@ -4,7 +4,7 @@ title: Li Hao
 slug: li-hao
 created: 2026-04-27
 updated: 2026-04-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-27-marketing-ceo]

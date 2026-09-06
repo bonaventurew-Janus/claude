@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, janus-thread-handoff]
 related: []
 audience: department

@@ -4,7 +4,7 @@ title: Terence Corp
 slug: terence-corp
 created: 2026-04-29
 updated: 2026-04-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-29-joyce-call]

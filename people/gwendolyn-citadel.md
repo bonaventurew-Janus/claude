@@ -4,7 +4,7 @@ title: Gwendolyn Citadel
 slug: gwendolyn-citadel
 created: 2026-06-04
 updated: 2026-06-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

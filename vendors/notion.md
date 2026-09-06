@@ -10,7 +10,7 @@ sources: [2026-05-08-iso-implentation, 2026-03-12-andrew-x-bonaventure-cmo-prese
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Notion
 

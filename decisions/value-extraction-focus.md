@@ -5,7 +5,7 @@ title: Shift value proposition from savings optimization to value extraction
 slug: value-extraction-focus
 created: 2026-06-16
 updated: 2026-06-16
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

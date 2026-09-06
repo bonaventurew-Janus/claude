@@ -4,7 +4,7 @@ title: Lee Howe
 slug: lee-howe
 created: 2026-05-14
 updated: 2026-05-14
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-14-adia]

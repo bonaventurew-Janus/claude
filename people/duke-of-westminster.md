@@ -4,7 +4,7 @@ title: Duke Of Westminster
 slug: duke-of-westminster
 created: 2026-03-05
 updated: 2026-03-05
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]

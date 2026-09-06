@@ -4,7 +4,7 @@ title: "Select Concept 1 (inverted black-to-white) for Druul branding, with modi
 slug: druul-design-concept-one
 created: 2026-06-12
 updated: 2026-06-14
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

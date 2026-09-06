@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
-sources: [janus-singapore-client-one-pager-aug-2026, janus-client-intro-brochure, janus-digital-case-study-02-offices, janus-singapore-investor-deck-v21-with-cases, janus-singapore-investor-one-pager-aug-2026, janus-digital-journey, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
+sources: [jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
 related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -47,12 +47,6 @@ As of 2026-09-06, per the August 2026 collateral set (`janus-singapore-client-on
 
 ## Sources
 
-- [[janus-singapore-client-one-pager-aug-2026]] — `sources/misc/janus-singapore-client-one-pager-aug-2026.md`
-- [[janus-client-intro-brochure]] — `sources/misc/janus-client-intro-brochure.md`
-- [[janus-digital-case-study-02-offices]] — `sources/misc/janus-digital-case-study-02-offices.md`
-- [[janus-singapore-investor-deck-v21-with-cases]] — `sources/misc/janus-singapore-investor-deck-v21-with-cases.md`
-- [[janus-singapore-investor-one-pager-aug-2026]] — `sources/misc/janus-singapore-investor-one-pager-aug-2026.md`
-- [[janus-digital-journey]] — `sources/misc/janus-digital-journey.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`

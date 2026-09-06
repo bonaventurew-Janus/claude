@@ -6,11 +6,11 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-07-13-it-meeting, 2026-05-19-it-meeting]
+sources: [2026-07-13-it-meeting, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-05-19-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Zendesk
 
@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
 - [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
 - [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

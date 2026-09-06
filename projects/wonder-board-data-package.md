@@ -6,7 +6,7 @@ created: 2026-05-14
 updated: 2026-05-14
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-05-14-adia]
 related: []
 audience: department

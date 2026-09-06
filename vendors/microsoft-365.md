@@ -10,7 +10,7 @@ sources: [2026-06-17-it-meeting, 2026-06-09-it-meeting, 2026-05-19-it-meeting, 2
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Microsoft 365
 

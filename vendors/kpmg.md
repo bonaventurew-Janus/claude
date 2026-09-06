@@ -10,7 +10,7 @@ sources: [2026-05-12-finance, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-ne
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Kpmg
 

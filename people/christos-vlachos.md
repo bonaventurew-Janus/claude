@@ -4,7 +4,7 @@ title: Christos Vlachos
 slug: christos-vlachos
 created: 2026-02-09
 updated: 2026-02-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-16-christos-janus, 2026-02-09-christos-bonaventure]

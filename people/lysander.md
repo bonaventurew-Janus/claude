@@ -4,7 +4,7 @@ title: Lysander
 slug: lysander
 created: 2026-04-06
 updated: 2026-04-06
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo]

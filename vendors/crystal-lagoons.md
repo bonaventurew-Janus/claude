@@ -10,7 +10,7 @@ sources: [2026-04-30-interview-for-the-role-of-cco-alastair]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Crystal Lagoons
 

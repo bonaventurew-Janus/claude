@@ -6,7 +6,7 @@ created: 2026-06-15
 updated: 2026-06-15
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-15-catchup-grey-b, finance-package-to-ceo]
 related: []
 audience: department

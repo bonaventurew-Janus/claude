@@ -4,7 +4,7 @@ title: Guan
 slug: guan
 created: 2026-05-05
 updated: 2026-05-05
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-05-06-singapore, 2026-05-05-singapore-market]

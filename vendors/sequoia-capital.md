@@ -10,7 +10,7 @@ sources: [2026-06-04-catch-up-am]
 related: [sequoia, 2026-02-09-christos-bonaventure]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Sequoia Capital
 

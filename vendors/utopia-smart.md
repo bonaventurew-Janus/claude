@@ -10,7 +10,7 @@ sources: [2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Utopia Smart
 

@@ -10,7 +10,7 @@ sources: [2026-06-10-druul-creative-presentation, janus-competitor-charts, druul
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Brainbox Ai
 

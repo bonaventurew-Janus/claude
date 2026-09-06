@@ -4,7 +4,7 @@ title: Lysander Rosa
 slug: lysander-rosa
 created: 2026-06-16
 updated: 2026-06-16
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-16-ai-native-ceo]

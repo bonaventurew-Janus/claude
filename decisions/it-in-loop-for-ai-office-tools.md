@@ -4,7 +4,7 @@ title: Route AI-office tool requests through IT
 slug: it-in-loop-for-ai-office-tools
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

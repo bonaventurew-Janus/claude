@@ -10,7 +10,7 @@ sources: [2026-04-13-marketing, 2026-04-08-bonaventureahmed, janus-thread-handof
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Reuben Brothers
 

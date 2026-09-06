@@ -4,7 +4,7 @@ title: Dr Fu
 slug: dr-fu
 created: 2026-05-22
 updated: 2026-05-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-23-singapore-2, 2026-05-11-meetingdiscussion-with-jon-austin-online]

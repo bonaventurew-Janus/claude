@@ -4,7 +4,7 @@ title: Simon Phillips
 slug: simon-phillips-druul
 created: 2026-06-10
 updated: 2026-06-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-10-druul-creative-presentation, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5]

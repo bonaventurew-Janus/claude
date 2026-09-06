@@ -7,7 +7,7 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-12-marketing-ceo, meos-green-mark-sle-evidence-mapping-ksc-poc, janus-cases, janus-oue-reit-value-brief-aug-2026]
+sources: [2026-05-12-marketing-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -28,6 +28,3 @@ Naming note: as of Aug 2026 the internal evidence pack still uses the MEOS name;
 ## Sources
 
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[meos-green-mark-sle-evidence-mapping-ksc-poc]] — `sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.md` (47-page PDF twin alongside; ingested 2026-09-06)
-- [[janus-cases]] — `sources/misc/janus-cases.md` (Aug 2026 case deck; pptx twin alongside)
-- [[janus-oue-reit-value-brief-aug-2026]] — `sources/misc/janus-oue-reit-value-brief-aug-2026.md`

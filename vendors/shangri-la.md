@@ -10,7 +10,7 @@ sources: [2026-06-12-druul-proposals-reit-bd, 2026-06-10-janus-obsidian-ai-archi
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Shangri La
 

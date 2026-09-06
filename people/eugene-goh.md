@@ -4,7 +4,7 @@ title: Eugene Goh
 slug: eugene-goh
 created: 2026-04-29
 updated: 2026-04-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-29-joyce-call, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]

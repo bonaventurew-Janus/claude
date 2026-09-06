@@ -4,7 +4,7 @@ title: Pm Lawrence Wong
 slug: pm-lawrence-wong
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

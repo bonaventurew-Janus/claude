@@ -4,7 +4,7 @@ title: euclidw@janusd.com
 slug: euclid-wong
 created: 2026-06-04
 updated: 2026-06-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]

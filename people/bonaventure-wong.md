@@ -9,7 +9,7 @@ confidence: high
 audience: department
 departments: [office-of-ceo]
 captured_by: claude
-sources: []
+sources: [2026-07-13-it-meeting, 2026-06-12-druul-proposals, 2026-06-10-strategic-planning-marketing-recruitment, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-12-finance, 2026-04-16-christos-janus, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-04-01-uk-market, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-07-13-ai-native-ceo, janus-marketing-strategy-2026, cto-jd-janus-digital-docx, janus-digital-slack-community-manager-jd-1, janus-digital-senior-devops-engineer-jd, janus-digital-human-resource-manager-jd, janus-digital-head-of-infrastructure-jd, janus-digital-bim-modeler-digital-twin-specialist-jd, 2026-06-17-druul-creative-work, 2026-06-10-druul-creative-presentation, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-06-08-marketing-ceo, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-nelsons-legal, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-stanley, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-22-jng-yeau-gid, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-10-wework-janus-google-meet, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-clo-discussion, 2026-04-07-finance-ceo]
 related: [office-of-ceo, prime-radiant, janus-brain-bootstrap]
 ---
 # Bonaventure Wong
@@ -25,3 +25,106 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
 - [[office-of-ceo]] — department entity
 - [[prime-radiant]] — the vault programme
 - [[janus-brain-bootstrap]] — enrollment tooling
+
+## Sources
+
+- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+  - Evidence: # IT Meeting (2026-07-13) _Weekly IT/tooling operations sync. Attendees: Bonaventure Wong, IT (jdg-cr01 DXB office). Summary-derived digest; raw transcript in [Fireflies](https://
+- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KTX80PCC1472309YT21GT00T) --- ## Summary Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions submitted by
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+  - Evidence: d financial institution scope (due: 2026-06-12; raised by @bonaventure-wong) - [ ] @Team (Bonaventure Wong & Speaker 2) Activate Singapore networks independently of Joyce (bankers,
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+  - Evidence: idate sourced via the Guildhall recruiting agency, presented a marketing strategy deck to Bonaventure Wong covering five briefed questions: a 30/60/90-day plan, brand-name disambig
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+  - Evidence: ps://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing on its structure:
+- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KPAEW9SZR5QS8SQS07T67965) --- ## Summary Bonaventure Wong briefed Christos Vlachos on Janus's market-expansion model: per-market joint
+- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
+  - Evidence: flies.ai/view/01KNRD5VP2K259RSHGXGFJJE64) --- ## Summary First-round interview between Bonaventure Wong (Janus CEO) and Mohammad Shahbaz Alam, a Hyderabad-based candidate with ~7 y
+- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KN3T9KSCSP9TTS9J3H20AY2W) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed the plan to stand up the UK as Ja
+- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `sources/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KMMGMAMDX0X1GY0FHS8A94HW) --- ## Summary Bonaventure Wong walked Simon Tarskih (an ISO/management-system candidate) through the compan
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KV7D8ZMEM5K2S1HNE70SFDCD) --- ## Summary Bonaventure Wong briefed the Dubai delivery team on the Singapore and Malaysia market pipelin
+- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+  - Evidence: # Call with Christophe Wai / Bonaventure Wong **Date:** 2026-06-09 **Attendees:** [[bonaventure-wong]], [[christophe-lai-wai]], [[mich
+- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
+  - Evidence: ment Manager role with candidate Alwyn Zaw, conducted by the Janus interviewer (organizer Bonaventure Wong). The interviewer pitched Janus as a physics-based AI model for the physi
+- [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`
+  - Evidence: s.ai/view/01KNNQ7JZP2H40S5MQ6SJNHAT7) --- ## Summary First-round CCO interview between Bonaventure Wong (CEO) and external candidate Brian Mort, with recruiter Emmanuel of Ignite S
+- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
+  - Evidence: # Call: Bonaventure Wong / Zaid Al-Qaimi **Date:** 2026-03-05 **Attendees:** [[bonaventure-wong]], [[zaid-al-qaim
+- [[2026-07-13-ai-native-ceo]] — `sources/meetings/2026-07-13-ai-native-ceo.md`
+  - Evidence: # AI Native - CEO **Date:** 2026-07-13 **Attendees:** Jehad Altoutou, Bonaventure Wong **Duration:** 53 min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KW
+- [[janus-marketing-strategy-2026]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-marketing-strategy-2026.md`
+  - Evidence: e, compliance, and travel infrastructure that supports that decision. Andrew Soane, CMO Bonaventure Wong, CEO � May 19, 2026 � For approval THE STRATEGIC DECISION Why Bangalore, no
+- [[cto-jd-janus-digital-docx]] — `people/bonaventure-wong/sources/laptop/pdfs/cto-jd-janus-digital-docx.md`
+  - Evidence: assets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise a mature,
+- [[janus-digital-slack-community-manager-jd-1]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-slack-community-manager-jd-1.md`
+  - Evidence: ets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise our Intellige
+- [[janus-digital-senior-devops-engineer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-devops-engineer-jd.md`
+  - Evidence: ets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise our Intellige
+- [[janus-digital-human-resource-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-human-resource-manager-jd.md`
+  - Evidence: ets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise our Intellige
+- [[janus-digital-head-of-infrastructure-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-infrastructure-jd.md`
+  - Evidence: ets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise our Intellige
+- [[janus-digital-bim-modeler-digital-twin-specialist-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-bim-modeler-digital-twin-specialist-jd.md`
+  - Evidence: ets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and internationalise our Intellige
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KVAQR612AWVHJQARQY3QTZ8E) --- ## Summary Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work for Janus Digit
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
+  - Evidence: d two creative brand routes and their AI-powered competitive analysis tool (Brand Gap) to Bonaventure Wong and Andrew Soane. The session opened with Bonaventure sharing his foundin
+- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KTR9GV8K2D04M8Q875D4C1W7) --- ## Summary Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer commercial r
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+  - Evidence: //app.fireflies.ai/view/01KT112VSY384TG31YRZEZ5JXX) --- ## Summary Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 'the rubber hits the road' — buil
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+  - Evidence: p.fireflies.ai/view/01KT080DKD04SW4S0PGRM93GJ0) --- ## Summary Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, with Michael on the Dubai side) on Bo
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KT0T054DPWE9PGXJ466PRH38) --- ## Summary Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup i
+- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KT1RPA9SKP2P46VRCT12526A) --- ## Summary Bonaventure Wong met with Joss Morris of Nelsons Legal (an external Cayman law firm affiliate
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+  - Evidence: es.ai/view/01KSHDRN2W5111G0QAY7BXCS0P) --- ## Summary CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month one for listening/di
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KS746C6BZ8QV77PPJ082KKA6) --- ## Summary Bonaventure Wong updated his technical co-founder (Dr. Jang / 'Stanley', from 71capital.ae) o
+- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+  - Evidence: RYYRMD2BGZ0TJW2DMX0N84Q) --- ## Summary Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono Austin, a Singapore-based CTO with an AWS and financial-servi
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
+  - Evidence: iew/01KS70TP1FADFKXFW69PBFW37R) --- ## Summary Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message house' document. They agreed the V3 multi-layer structur
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: p.fireflies.ai/view/01KRASZT5SZ4FRDBCBS9HGJR7J) --- ## Summary Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition. On ISO, Rosa has comple
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
+  - Evidence: https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex bookkeeping setup
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+  - Evidence: Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Prime Radiant knowledge p
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KRCW77WP7HX4W8C6NTZFX9R8) --- ## Summary Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: p.fireflies.ai/view/01KRAT9620Y3BWCXHF6MP6TQ6Z) --- ## Summary Company townhall led by Bonaventure Wong covering business development and the internal AI 'brain' initiative. On BD:
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: /view/01KR3X8QDX53S0DQ7WM9NR8SW9) --- ## Summary Intro/recruiting conversation between Bonaventure Wong (Janus global CEO, from a CTO background) and Jono Austin, an external CTO c
+- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+  - Evidence: ://app.fireflies.ai/view/01KQWCYVEM4HXCEWSCQJKSJJM8) --- ## Summary Joyce Woo debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore investor, Guang ('Guan')
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+  - Evidence: es.ai/view/01KQ64A3FVTA1M46E9A5BD266D) --- ## Summary Company townhall led by the CEO (Bonaventure Wong, speaking via the DXB conference room device) covering the Singapore market
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQTN68WRDP3A688DDTMJGZDZ) --- ## Summary Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+  - Evidence: Dubai and meet Bonaventure in person on Monday to go through the open items together. - @Bonaventure Wong and Andrew Soane Sit down together next Monday to decide CRM direction (li
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQBWM6N1Z2BVRQ0XK16W79RN) --- ## Summary Bonaventure Wong briefed Joyce Woo (joining the company full-time the following Monday, movin
+- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KPK30SSVRFRPT6MGWS9BZ1N9) --- ## Summary Bonaventure Wong and Andrew Soane (about a week into the marketing role) worked through brand
+- [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KNR8T83DT9PVK5JHS476ZK7T) --- ## Summary Bonaventure Wong met with WeWork's Ganesh Rao and community manager Salah Medhat about dimini
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+  - Evidence: ai/view/01KP2MQ2QPS99XHMD08995HFE8) --- ## Summary Onboarding and strategy 1:1 between Bonaventure Wong (CEO/CFO) and Andrew Soane, the newly joined marketing lead. Bonaventure wal
+- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+  - Evidence: 4MG9G5TYP00F4) --- ## Summary A short procurement-approval discussion (largely between Bonaventure Wong and a Dubai-office participant) about buying Microsoft Office/Windows licens
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+  - Evidence: pp.fireflies.ai/view/01KNNY2860YQG1T283NWHZ6A6W) --- ## Summary A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CLO hire) to reassess the business aft
+- [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KNKJGSPEKR2VBGZNNQXDCV2S) --- ## Summary Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex ba

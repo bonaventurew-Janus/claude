@@ -4,7 +4,7 @@ title: Dr John
 slug: dr-john
 created: 2026-05-19
 updated: 2026-05-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: []

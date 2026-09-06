@@ -4,7 +4,7 @@ title: Steve Gray
 slug: steve-gray
 created: 2026-06-15
 updated: 2026-06-15
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-15-catchup-grey-b]

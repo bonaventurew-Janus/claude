@@ -4,7 +4,7 @@ title: DXB Wework-8-CR01 (5) [Ideahub]
 slug: dxb-wework-cr01
 created: 2026-04-27
 updated: 2026-07-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-04-townhall, 2026-04-27-it-meeting, 2026-03-02-admin-support-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]

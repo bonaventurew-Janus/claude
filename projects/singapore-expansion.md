@@ -6,7 +6,7 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-03-05-singapore-meeting, janus-digital-singapore-country-ceo-job-description]
 related: []
 audience: department

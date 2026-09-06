@@ -10,7 +10,7 @@ sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-hand
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Mission Plus
 

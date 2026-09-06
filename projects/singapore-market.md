@@ -6,7 +6,7 @@ created: 2026-04-01
 updated: 2026-04-01
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-01-uk-market, 2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: []
 audience: department

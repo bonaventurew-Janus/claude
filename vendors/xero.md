@@ -10,7 +10,7 @@ sources: [2026-05-12-finance, 2026-04-09-interview-for-the-role-of-slack-communi
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Xero
 

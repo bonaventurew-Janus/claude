@@ -4,7 +4,7 @@ title: Wong Liang
 slug: wong-liang
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-june-25, janus-keppel-agenda]

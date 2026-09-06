@@ -10,7 +10,7 @@ sources: [2026-05-01-interview-for-the-role-of-associate-investment-manager-a]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Tolaram Group
 

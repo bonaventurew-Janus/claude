@@ -10,7 +10,7 @@ sources: [2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Dwtc
 

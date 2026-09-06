@@ -4,7 +4,7 @@ title: Ann
 slug: ann
 created: 2026-06-08
 updated: 2026-06-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-08-marketing-ceo]

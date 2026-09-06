@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-02-18-hiring-for-ai-native-office, skill, janus-singapore-investor-one-pager-aug-2026, janus-uk-investor-one-pager-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026, janus-prime-radiant-private-equity-one-pager-v0-24, janus-prime-radiant-pe-re-funds-one-pager-v0-22]
+sources: [2026-02-18-hiring-for-ai-native-office, skill]
 related: [capital-raising, global-expansion-2026, prime-radiant, singapore-white-paper]
 audience: department
 captured_by: bonaventure-wong
@@ -46,9 +46,4 @@ A per-country **Regional Investment One-Pager** for Janus Digital's fundraising:
 ## Sources
 
 - [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
-- [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md` (the `janus-one-pager-generator` skill)
-- [[janus-singapore-investor-one-pager-aug-2026]] — `sources/misc/janus-singapore-investor-one-pager-aug-2026.md`
-- [[janus-uk-investor-one-pager-aug-2026]] — `sources/misc/janus-uk-investor-one-pager-aug-2026.md`
-- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md` (disambiguation)
-- [[janus-prime-radiant-private-equity-one-pager-v0-24]] — `sources/misc/janus-prime-radiant-private-equity-one-pager-v0-24.md` (disambiguation)
-- [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] — `sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md` (disambiguation)
+- [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`

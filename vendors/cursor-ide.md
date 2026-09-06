@@ -10,7 +10,7 @@ sources: [2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-02-18-hiring-for-ai-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Cursor Ide
 

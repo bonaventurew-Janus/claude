@@ -6,8 +6,8 @@ created: 2026-05-12
 updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: [office-of-ceo, ai-office]
-sources: [2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, janus-prime-radiant-private-equity-one-pager-v0-24, janus-prime-radiant-pe-re-funds-one-pager-v0-22, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026]
+departments: [ai-office, office-of-ceo]
+sources: [2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
 related: [institutional-memory-wiki, janus-brain-bootstrap, department-federation, ai-native-saas-product, singapore-white-paper, janus-real-asset-intelligence, jehad-altoutou]
 audience: department
 captured_by: bonaventure-wong
@@ -49,7 +49,3 @@ Janus's institutional-memory system: a knowledge base that turns a firm's own wo
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[janus-prime-radiant-private-equity-one-pager-v0-24]] — `sources/misc/janus-prime-radiant-private-equity-one-pager-v0-24.md` (PDF twin alongside)
-- [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] — `sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md` (PDF twin alongside)
-- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
-- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md`

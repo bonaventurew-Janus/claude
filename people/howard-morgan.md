@@ -4,7 +4,7 @@ title: Howard Morgan
 slug: howard-morgan
 created: 2026-02-09
 updated: 2026-02-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-01-uk-market, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-05-11-meetingdiscussion-with-jon-austin-online]

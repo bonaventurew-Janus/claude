@@ -10,7 +10,7 @@ sources: [2026-05-08-iso-implentation, 2026-06-04-catch-up, 2026-06-16-ai-native
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Claude Code
 

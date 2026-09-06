@@ -4,7 +4,7 @@ title: rishipal.singh@mission.plus
 slug: rishipal-singh
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-11-meetingdiscussion-with-jon-austin-online]

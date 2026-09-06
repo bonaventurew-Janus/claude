@@ -4,7 +4,7 @@ title: "Move M365 onto company tenant, cancel personal-card licences"
 slug: cancel-personal-m365-licences
 created: 2026-06-17
 updated: 2026-06-14
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov

@@ -4,7 +4,7 @@ title: jmorris@nelsonslegal.com
 slug: joss-morris
 created: 2026-06-03
 updated: 2026-06-03
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-03-nelsons-legal]

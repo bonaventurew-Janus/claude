@@ -4,7 +4,7 @@ title: Tim Weston
 slug: tim-weston
 created: 2026-03-20
 updated: 2026-03-20
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]

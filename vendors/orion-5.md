@@ -10,7 +10,7 @@ sources: [2026-05-12-singapore-ceo, 2026-05-04-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Orion 5
 

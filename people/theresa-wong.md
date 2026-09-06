@@ -4,7 +4,7 @@ title: Theresa Wong
 slug: theresa-wong
 created: 2026-06-04
 updated: 2026-06-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-05-12-singapore-ceo]

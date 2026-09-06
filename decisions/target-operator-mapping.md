@@ -4,7 +4,7 @@ title: Map 3+ target operators across multiple sectors
 slug: target-operator-mapping
 created: 2026-06-10
 updated: 2026-06-14
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

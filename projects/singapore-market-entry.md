@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-06-10-strategic-planning-marketing-recruitment, 2026-05-11-simar-bonaventure, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan, company-setup-weekly-deck-pptx]
 related: []
 audience: department

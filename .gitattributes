@@ -1,0 +1,14 @@
+# Prime Radiant merge policy (audit 2026-07-03 — multi-writer lock fix)
+#
+# Append-only and machine-regenerated files auto-combine both sides on merge
+# instead of raising a conflict. Without this, two teammates whose Obsidian
+# Git plugins push within the same 5-minute window collide on log.md /
+# index.md, git refuses the merge, and the plugin surfaces it as "vault
+# locked / cannot sync". `merge=union` takes the union of both sides' lines.
+#
+# - log.md   is strictly append-only  → union is exact, never loses an entry.
+# - index.md is regenerated wholesale by ingest-to-radiant.py → union may
+#   duplicate a few lines on a race, but the next enrichment run rewrites it
+#   clean. The point is to never *lock*; correctness heals on the next pass.
+log.md   merge=union
+index.md merge=union

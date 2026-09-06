@@ -6,7 +6,7 @@ created: 2026-04-21
 updated: 2026-04-21
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-21-marketing, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department

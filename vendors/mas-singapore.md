@@ -10,7 +10,7 @@ sources: [2026-05-22-stanley, strategic-analysis-of-singapore-s-total-final-ener
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Mas Singapore
 

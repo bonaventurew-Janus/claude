@@ -10,7 +10,7 @@ sources: [2026-05-11-simar-bonaventure, passivelogic-technology-applications-and
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Brookfield
 

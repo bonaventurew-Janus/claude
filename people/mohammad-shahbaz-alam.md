@@ -4,7 +4,7 @@ title: shahzan.ec@gmail.com
 slug: mohammad-shahbaz-alam
 created: 2026-04-09
 updated: 2026-04-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]

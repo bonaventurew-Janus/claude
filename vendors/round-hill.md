@@ -10,7 +10,7 @@ sources: [2026-05-05-singapore-market]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Round Hill
 

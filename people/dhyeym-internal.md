@@ -4,7 +4,7 @@ title: dhyeym
 slug: dhyeym-internal
 created: 2026-06-17
 updated: 2026-06-17
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 sources: [2026-06-17-it-meeting]

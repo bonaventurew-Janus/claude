@@ -10,7 +10,7 @@ sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-04-29-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Capitaland
 

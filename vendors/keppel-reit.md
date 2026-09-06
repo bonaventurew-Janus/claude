@@ -10,7 +10,7 @@ sources: [2026-06-12-druul-proposals-reit-bd]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Keppel Reit
 
