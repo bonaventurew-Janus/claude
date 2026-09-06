@@ -3,42 +3,47 @@ type: project
 title: Reit Commercialization
 slug: reit-commercialization
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-06-16-ai-native-ceo, oue-reit-introduction-july-26, sgreit-starhill-global-reit-real-time-financial-data-flow-de]
-related: []
+departments: [office-of-ceo]
+sources: [2026-06-16-ai-native-ceo, oue-reit-introduction-july-26, sgreit-starhill-global-reit-real-time-financial-data-flow-de, janus-gp-ai-imperative-whitepaper-aug-2026, janus-prime-radiant-pe-re-funds-one-pager-v0-22, janus-pe-dashboard-mockups]
+related: [janus-platform-reit, china-reits-benchmarking, keppel-reit, oue, star-hill-global-capital, singapore-white-paper, prime-radiant, janus-real-asset-intelligence]
 audience: department
 captured_by: bonaventure-wong
 ---
 # Reit Commercialization
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
-
-## Key decisions
-
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+Commercialise Janus's operating-layer platform with listed REITs and real-estate fund managers — identified on 2026-06-16 as a high-margin opportunity ("asset managers with AI will outcompete those without"), with AI-driven dynamic pricing and asset simulation as the wedge ([[2026-06-16-ai-native-ceo]]). Early Singapore conversations: [[oue]] (July 2026 introduction) and Starhill Global REIT real-time financial data flow.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- **As of 2026-09-06 — the August 2026 whitepaper supplies the REIT-facing argument.** *The General Partner's AI Imperative* ([[janus-gp-ai-imperative-whitepaper-aug-2026]]) is framed for private equity but explicitly extends its pressures to "core and core-plus funds, listed REITs, and the asset management arms of institutions investing sovereign and pension capital," and instructs: "where this paper says exit, read the liquidity event in whatever form a given mandate takes." For perpetual and listed vehicles the pressure "arrives as valuation, refinancing terms and distribution cover." REITs are listed first among Janus's client types in the paper's boilerplate. The asset-level KPI set the paper says a manager must compute — NOI, occupancy, tenant performance, lifespan, debt-service coverage, "growing NOI hard enough to compress the effective capitalisation rate" — is the REIT vocabulary, and the "streaming data makes streaming capital" thesis (a fund's data cadence sets its capital cadence) speaks directly to the real-time-financial-data-flow conversation already open with Starhill.
+- **Companion collateral.** The PE & real-estate-funds variant of the Prime Radiant one-pager ([[janus-prime-radiant-pe-re-funds-one-pager-v0-22]], 28 Aug, internal review copy) addresses real-estate fund managers' deal record (broker packs, rent-growth line, exit yield, asset plan). The dashboard mockups ([[janus-pe-dashboard-mockups]]) show an LP-reporting pack and a live "value created, capitalised at a 6.25% cap rate" counter — the demo shape for a REIT board.
+- **As of 2026-06-16** — strategic focus declared; dynamic pricing and asset simulation named as the AI wedge; no REIT deployment recorded yet.
+
+## Key decisions
+
+- (none recorded)
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Does the REIT track need its own one-pager variant (listed-vehicle language: distribution cover, valuation, refinancing) rather than the PE-RE funds page?
+- Which of the whitepaper's outcome tiles has been verified on a REIT-owned asset in Singapore?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-platform-reit]], [[china-reits-benchmarking]] — adjacent REIT work.
+- [[singapore-white-paper]] — the thought-leadership vehicle.
+- [[prime-radiant]] — the second-mandate product.
 
 ## Sources
 
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
 - [[sgreit-starhill-global-reit-real-time-financial-data-flow-de]] — `people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de.md`
+- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
+- [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] — `sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md`
+- [[janus-pe-dashboard-mockups]] — `sources/misc/janus-pe-dashboard-mockups.md`

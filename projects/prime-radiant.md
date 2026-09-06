@@ -3,39 +3,45 @@ type: project
 title: Prime Radiant
 slug: prime-radiant
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
-related: []
+departments: [office-of-ceo, ai-office]
+sources: [2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, janus-prime-radiant-private-equity-one-pager-v0-24, janus-prime-radiant-pe-re-funds-one-pager-v0-22, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026]
+related: [institutional-memory-wiki, janus-brain-bootstrap, department-federation, ai-native-saas-product, singapore-white-paper, janus-real-asset-intelligence, jehad-altoutou]
 audience: department
 captured_by: bonaventure-wong
 ---
 # Prime Radiant
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
-
-## Key decisions
-
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+Janus's institutional-memory system: a knowledge base that turns a firm's own work product into a queryable, compounding account of what it concluded and why. Internally it is this vault pattern (see `CLAUDE.md`) — per-department Obsidian/git instances federated through `entities/departments/`, being evolved from single-user laptop Obsidian toward a cloud-hosted, multi-department service with APIs and a continual-learning loop ([[2026-06-16-ai-native-ceo]], owner [[jehad-altoutou]]). Externally — as of August 2026 — it is being packaged as a product for private-equity and real-estate funds.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- **As of 2026-09-06 — external offer drafted, not yet cleared for circulation.** Two one-pager drafts dated 28 Aug 2026 package Prime Radiant for fund managers under the headline "Two hundred deals. One question.": [[janus-prime-radiant-private-equity-one-pager-v0-24]] (PE) and [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] (PE & real-estate funds). Both are marked "Internal review copy · Not cleared for circulation". Three earlier drafts (v0.20-pe, v0.21; v0.20) arrived in the same batch and were retired unfiled.
+- **The offer as drafted.** A firm files a decade of judgement by transaction — screening memos, IC papers, QoE, expert-call notes, pass rationales — and can answer anything about one deal but nothing across two hundred. Prime Radiant is "a layer above the record, not another copy of it": documents stay where they are as sources; it builds and maintains a structured account of how the firm thinks (what was concluded and why, which assumptions carried the decision, what would have changed the committee's mind). Four moments where it pays: the first look at a teaser, committee week, year five of a hold, and the LP questionnaire (demonstrable pass discipline, substantiated proprietary deal flow, an AI strategy "in production rather than on a slide"). Explicit exclusions: it does not originate, score deals or predict returns; pipeline, CRM and monitoring systems remain systems of record. Confidentiality is the design constraint: built from the firm's own work product, no standing cross-deal index of data-room contents (return-or-destroy and NDA AI clauses forbid it), retrieval respects entitlements and information barriers, banking-grade vault in the client's environment, nothing trains on client data, deletion provable deal by deal, plain files with a swappable model underneath — "never hostage to any vendor's pricing, policy or availability. Including ours." Credibility claim: the same knowledge-graph architecture that lets AI understand buildings across 10,000+ building datasets in 253 cities, moved across — "We built it for ourselves first and still run on it."
+- **Positioning against the whitepaper.** [[janus-gp-ai-imperative-whitepaper-aug-2026]] names two mandates for GPs — drive AI through every asset held, and apply it inside the firm. The PE-RE one-pager closes with "Prime Radiant is the second mandate"; the operating-layer platform is the first. Both one-pagers reuse the whitepaper's v2 "five structural pressures" stat strip (6.6 yrs / 32,000 / $3.8tn / 21% / $1.3tn).
+- **PE vs PE-RE variants.** v0.24 (PE) is the tighter page. v0.22 (PE-RE) adds real-estate underwriting vocabulary — broker packs, rent-growth line, exit yield, asset plan, "core real estate holds longer still" — and the direct line "the platform that reads the operating layer of buildings now reads the firm's record of buying, holding and selling them."
+- **As of 2026-06-16** — internal focus on knowledge-base architecture, orphaned-attachment cleanup, cloud migration roadmap (laptop Obsidian → VPS/AWS), data-sovereignty and UI questions open ([[2026-06-16-ai-native-ceo]]).
+
+## Key decisions
+
+- [[prime-radiant-cloud-migration]] — migrate from laptop-based to cloud VPS infrastructure (raised 2026-06-16).
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Who signs off the one-pagers for circulation, and which draft (PE or PE-RE) leads?
+- Commercial model for the external offer is not stated in either draft (the operating-layer platform is outcome-based; Prime Radiant's pricing is silent).
+- "Deletion is provable deal by deal" and "vault in your environment" are product commitments the internal instance does not yet demonstrate (still laptop/git-based as of June) — what is the delivery architecture behind the promise?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[institutional-memory-wiki]], [[janus-brain-bootstrap]], [[department-federation]] — the internal build.
+- [[ai-native-saas-product]] — the productisation track.
+- [[singapore-white-paper]] — the whitepaper family this offer is attached to.
+- [[janus-real-asset-intelligence]] — the operating-layer platform (the whitepaper's first mandate).
 
 ## Sources
 
@@ -43,3 +49,7 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[janus-prime-radiant-private-equity-one-pager-v0-24]] — `sources/misc/janus-prime-radiant-private-equity-one-pager-v0-24.md` (PDF twin alongside)
+- [[janus-prime-radiant-pe-re-funds-one-pager-v0-22]] — `sources/misc/janus-prime-radiant-pe-re-funds-one-pager-v0-22.md` (PDF twin alongside)
+- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
+- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md`

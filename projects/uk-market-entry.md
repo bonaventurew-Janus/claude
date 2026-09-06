@@ -1,43 +1,56 @@
 ---
 type: project
-title: Uk Market Entry
+title: UK Market Entry
 slug: uk-market-entry
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
-related: []
+departments: [office-of-ceo]
+countries: [gb]
+sources: [janus-uk-client-one-pager-aug-2026, janus-uk-investor-one-pager-aug-2026, janus-singapore-investor-deck-v21-with-cases, janus-digital-journey, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+related: [janus-uk-market-entry, uk-market, janus-digital-singapore, capital-raising, william-aitken]
 audience: department
 captured_by: bonaventure-wong
 ---
-# Uk Market Entry
-
-Project stub. Replace this notice with real content as the project develops.
+# UK Market Entry
 
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
-
-## Key decisions
-
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+Launch Janus Digital GB (Janus Digital Great Britain) as the UK market entity on the same model as Singapore: a local company under the Cayman holding company, a local investor alongside 71 Capital Management and a local ESOP, and the same outcome-based, no-CapEx offer to owners of offices, malls, hotels and operating assets.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+As of 2026-09-06, per `janus-uk-client-one-pager-aug-2026` (v11, 2026-09-01) and the Singapore deck's corporate-structure slide:
+
+- **Stage:** pre-revenue "launching in the UK" (the stated triad is live in the Middle East, piloting in Singapore, launching in the UK). No UK asset or client is named in any collateral.
+- **Front person:** [[william-aitken]], titled "UK Advisor", is the UK contact on the client one-pager alongside [[bonaventure-wong]]; no UK CEO is named.
+- **Collateral:** the UK client one-pager is a clone of the Singapore one (same offer, same metrics: 24,960 decisions/day, 14-day deployment, ~29% energy savings, 30/70 value split implied by "earns only on the additional value it delivers"). The only UK-specific edits are the entity name, the contact, and anonymising the three case studies to region (North Asia mall, Southeast Asia office, Middle East resort) rather than city. Iterated from an unversioned draft (2026-08-30) to v11 (2026-09-01) in lockstep with the Singapore and PAG documents.
+- **Regulatory hooks** in the client one-pager are generic (ISSB, TCFD, SFDR, CSRD disclosure, covenant reporting). The investor one-pager does add UK-specific framing: MEES EPC B by 2031 and legally binding Net Zero 2050, against 1,656,000 non-domestic buildings and ~£36B/yr building electricity spend.
+- **Investor side (as of 2026-08-28, per `janus-uk-investor-one-pager-aug-2026`, summary of UK investor deck v27):** £5M SAFE round, 100,000 new shares at £50, £50M post-money over 1,000,000 shares, £1M minimum ticket (20,000 shares), under the Cayman "Janus Digital Global" holding vehicle. William Aitken is titled Chief Executive, Janus Digital GB on this document (versus "UK Advisor" on the client one-pager). Use of funds: UK launch working capital and key accounts, local team backed by the UAE operations centre, government-agency engagement and ESG positioning. The round is a currency-symbol swap of the Singapore round (US$50/share, US$50M post-money), so the two are not equal in value; whether that is deliberate is open.
+
+## Key decisions
+
+- (none filed; the entity structure — Janus Digital GB under Janus Digital Global (Cayman) with local investor + 71 Capital + local ESOP — is presented as settled in the investor deck)
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Who leads the UK entity operationally, and is William Aitken's advisor role formalised?
+- Which UK asset becomes the nominated proof-of-concept building (the "journey" model requires one)?
+- UK investor round: commitments and status. Terms are recorded above; no investor is named in the collateral.
+- William Aitken's title differs between the client one-pager ("UK Advisor") and the investor one-pager ("Chief Executive, Janus Digital GB"). Which is current?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-uk-market-entry]], [[uk-market]] — overlapping UK pages (candidates for consolidation into this hub)
+- [[janus-digital-singapore]] — template market entity
+- [[capital-raising]] — group fundraising
 
 ## Sources
 
+- [[janus-uk-client-one-pager-aug-2026]] — `sources/misc/janus-uk-client-one-pager-aug-2026.md` (v11 PDF alongside)
+- [[janus-uk-investor-one-pager-aug-2026]] — `sources/misc/janus-uk-investor-one-pager-aug-2026.md` (PDF alongside)
+- [[janus-singapore-investor-deck-v21-with-cases]] — `sources/misc/janus-singapore-investor-deck-v21-with-cases.md` (corporate structure slide names Janus Digital GB)
+- [[janus-digital-journey]] — `sources/misc/janus-digital-journey.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`

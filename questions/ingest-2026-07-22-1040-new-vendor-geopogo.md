@@ -3,8 +3,8 @@ type: question
 title: "Create a vendor page for Geopogo (Claude→Revit / Unreal / Cities / iOS)?"
 slug: ingest-2026-07-22-1040-new-vendor-geopogo
 created: 2026-07-22
-updated: 2026-07-22
-status: active
+updated: 2026-09-06
+status: resolved
 owner: bonaventure-wong
 audience: department
 departments: [office-of-ceo, engineering]
@@ -29,3 +29,7 @@ Create `vendors/geopogo.md`, `confidence: medium`, `departments: [office-of-ceo,
 
 - Leave as source + pulse only (no vendor page). Weaker — a vendor this adjacent to Janus's core work merits a durable entity page for future eval/procurement.
 - Create as a single vendor page (recommended) vs. one page per product. Single page; the products are one vendor's line-up.
+
+## Resolution
+
+Resolved 2026-09-06: created [[geopogo]] as a single vendor page, `confidence: medium`, per the recommendation.

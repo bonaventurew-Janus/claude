@@ -7,6 +7,7 @@ created: 2026-08-17
 description:
 tags:
   - "clippings"
+related: [vault-maintenance-review]
 ---
 ## Your smart building operating system
 
@@ -195,3 +196,9 @@ Enjoy the full functionality of KODE OS in the palm of your hand, ensuring seaml
 [Request a demo](https://kodelabs.com/request-a-demo/)
 
 ![](https://kodelabs.com/wp-content/uploads/2025/07/Banner-Stats-Updated-1024x602.png)
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/clippings-home.md`
+
+Answer is required:

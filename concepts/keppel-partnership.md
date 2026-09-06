@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-05-12-marketing-ceo, 2026-04-29-joyce-call]
+sources: [2026-08-20-keppel-janus-partnership-nda-poc]
 related: [keppel, keppel-relationship, keppel-poc]
 ---
 # Keppel Partnership
@@ -20,3 +20,7 @@ Janus's commercial relationship with Keppel Corporation as an anchor Singapore c
 - Vendor: [[keppel]] — Keppel entity page
 - Concept: [[keppel-relationship]] — related concept covering the relationship dynamics
 - Project: [[keppel-poc]] — the active POC project with Keppel
+
+## Sources
+
+- [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`

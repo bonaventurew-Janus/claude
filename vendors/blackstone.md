@@ -3,10 +3,10 @@ type: vendor
 title: Blackstone
 slug: blackstone
 created: 2026-04-03
-updated: 2026-04-03
+updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-04-03-janus-intro]
+sources: [2026-04-03-janus-intro, janus-gp-ai-imperative-whitepaper-aug-2026]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -26,8 +26,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- **As of 2026-09-06 — cited as the flagship case study in Janus's August 2026 whitepaper.** [[janus-gp-ai-imperative-whitepaper-aug-2026]] §7 uses Blackstone's Hilton take-private (2007, $26bn, ~78% leverage; ~70% write-down in the crisis; 2013 re-listing; 2018 exit at ~$14bn profit and a little over 3x) as proof that returns had to be "operated into existence" — assess / optimise / prove executed at human speed on monthly data over eleven years. §4.1 also cites Blackstone's AI pipeline screening (since at least 2021; 50+ data scientists working with 70+ portfolio companies) as evidence the internal-AI mandate is settled. Both references are drawn from public sources (Bloomberg; Blackstone's own publications) and the paper's disclaimer states no commercial relationship is implied — keep that distinction if this page later records a live conversation.
 
 ## Sources
 
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`

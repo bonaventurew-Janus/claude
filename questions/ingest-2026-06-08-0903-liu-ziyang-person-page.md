@@ -3,8 +3,8 @@ type: question
 slug: ingest-2026-06-08-0903-liu-ziyang-person-page
 title: Create people page for Liu Ziyang / Ziyang Liu (Senior Project Manager Global Delivery, hired Feb 2026)
 created: 2026-06-08
-updated: 2026-06-08
-status: active
+updated: 2026-09-06
+status: resolved
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
@@ -20,3 +20,7 @@ Key facts:
 - Contract term: 2-year fixed (auto-renewing)
 - Prior address: B25, Bainong R&D Apartment, Xili Street, Nanshan District, Shenzhen, Guangdong, China
 - Relocated from Beijing to Dubai on employment commencement
+
+## Resolution
+
+Resolved 2026-09-06 (batch resolution of aged escalations): created [[liu-ziyang]] as proposed; salary and address kept out of the shared page.

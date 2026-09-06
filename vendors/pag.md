@@ -1,35 +1,47 @@
 ---
 type: vendor
-title: Pag
+title: PAG
 slug: pag
 created: 2026-02-06
-updated: 2026-02-06
+updated: 2026-09-06
 status: active
-confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
-related: []
+confidence: medium
+sources: [janus-pag-client-brief-aug-2026, janus-digital-case-study-01-retail-malls, janus-digital-journey, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
+related: [pacific-alliance-group, wanda, wanda-group, wanda-pilot, wanda-portfolio, janus-digital-singapore, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
-# Pag
+# PAG
 
-Vendor stub. Replace this notice with real content as you learn more.
+PAG is an Asia-Pacific private-equity / real-asset investor and, from Janus's side, a **client prospect rather than a supplier** — it sits in `vendors/` for want of a client-entity home (see [[pacific-alliance-group]], a likely duplicate stub for the same firm). As of 2026-09-06 the relationship is a portfolio-scale sales pursuit anchored on a live Janus deployment inside a PAG-linked mall estate.
 
-## Use cases
+## The engagement (per the August 2026 client brief)
 
-- (To be populated — which Janus projects use this vendor and how)
+Per `janus-pag-client-brief-aug-2026` (v24, finalised 2026-09-01 after eleven iterations from 2026-08-30), Janus pitches PAG as an owner whose portfolio already hosts the platform:
+
+- **Live proof inside the PAG book.** Beijing Tongzhou Wanda Plaza (220,000 m²) has been in live trial operation since 2025-11-28, running on top of incumbent systems with no rip-and-replace. Claimed results: 10% additional energy savings on an already-optimised baseline; US$88K verified NOI uplift and US$1.3–1.5M valuation impact at a 6–7% cap rate; incident response cut from ~15 minutes to under 60 seconds with 99% fault detection; autonomous plant control running unmanned at two plazas. This is the anonymised asset behind [[janus-digital-case-study-01-retail-malls]] and the [[wanda-pilot]].
+- **The scale ask.** "One plaza today; one data model that runs every asset the same way, across the 496-mall Newland estate and the wider PAG book." The brief maps the platform onto five PAG strategy lines: income-led Japan (NOI growth over yield compression), value-add repositioning (14-day deployment mid-hold, no CapEx), retail at platform scale, hotels and operating assets (savings verified against the utility bill, whoever operates), and exit and disclosure (audit-grade data for a REIT exit, refinancing or GRESB submission).
+- **Commercial model.** No licence fee, no hardware, no capital outlay; Janus earns only on additional, independently verified value. The brief does not state the split; sibling collateral (`janus-digital-journey`) puts it at 30% Janus / 70% owner, per asset.
+- **Supporting proof points** offered alongside retail: a Grade-A Singapore office tower (96.8 kWh/m²·yr EUI, ~16% under the Green Mark SLE cap) and an Abu Dhabi beachfront resort (US$395K/yr saved, −27% energy, 1.5-year payback).
+- **Owner of the relationship on paper:** the brief's sole named contact is [[joyce-woo]] (CEO, Janus Digital Singapore), and it is issued under Janus Digital Global Singapore — i.e. the PAG pursuit is being run out of [[janus-digital-singapore]].
+
+PAG-branded variants of all three case studies (`PAG_JanusDigital_Case01/02/03`, 2026-08-30) were produced for this pursuit; their substance matches the generic case studies.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- As of 2026-09-06: active pursuit; collateral finalised 2026-09-01. No signed portfolio agreement is recorded in the vault. Outcome of the brief (meeting held, response) is not yet captured — see earlier meeting sources below for the relationship history.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Confidence on the deal facts is `medium`: the figures are Janus's own collateral claims ("Tongzhou figures verified on the live deployment"), not third-party confirmed.
+- Entity-hygiene: `pag` and `pacific-alliance-group` should probably merge (high-stakes; not done here).
 
 ## Sources
 
+- [[janus-pag-client-brief-aug-2026]] — `sources/misc/janus-pag-client-brief-aug-2026.md` (v24 PDF alongside)
+- [[janus-digital-case-study-01-retail-malls]] — `sources/misc/janus-digital-case-study-01-retail-malls.md`
+- [[janus-digital-journey]] — `sources/misc/janus-digital-journey.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
