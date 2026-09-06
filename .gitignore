@@ -92,3 +92,6 @@ detected-desktop-mcps.json
 # Fleet-visibility signals — these must reach GitHub or the dashboard
 # goes blind for this machine.
 !.state/watchdog-heartbeat.json
+
+# --- migrate-dept-gitignore (2026-09-06T01:29:30Z): added 1 missing canonical line(s) ---
+.obsidian/plugins/obsidian-git/data.json
