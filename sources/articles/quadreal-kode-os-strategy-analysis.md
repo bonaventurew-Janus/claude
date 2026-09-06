@@ -1,3 +1,24 @@
+---
+type: source
+source_type: article
+slug: quadreal-kode-os-strategy-analysis
+title: "Decoupling the Built Environment: QuadReal's Portfolio-Wide Digital Strategy and KODE OS"
+created: 2026-09-06
+captured_by: bonaventure-wong
+audience: department
+sensitivity: dept
+confidence: medium
+original_path: "QuadReal KODE OS Strategy Analysis.md"
+original_size: 42475
+source_sha256: ea5143556a1d23480a2ae29c781b752b0e1b37c0371fffb9e2e1ba6def980d06
+derived: true
+extracted_with: none (native markdown; frontmatter prepended)
+related: [meos, keppel, palantir]
+tags: [competitor-intel, building-operating-system, independent-data-layer]
+---
+
+> **Ingest note (2026-09-06):** External market/competitor analysis of KODE Labs' KODE OS deployed across QuadReal Property Group's ~60-property portfolio. Generated research report (42 cited web sources, cited inline by number). Read as competitor intel for Janus's own building-OS positioning: KODE OS is a cloud-native Independent Data Layer (Google Cloud + MongoDB Atlas, 150+ protocols, Google/Brick/Haystack ontology), $38M raised (Series A $8M 2022 / Series B $30M 2024), claims 0% churn, <12-month payback, 15-30% energy savings, FedRAMP High via Palantir FedStart (Aug 2026, 150 GSA buildings). No page yet exists for QuadReal or KODE Labs in this vault.
+
 # **Decoupling the Built Environment: An Exhaustive Analysis of QuadReal's Portfolio-Wide Digital Strategy and Integration Scalability with KODE OS**
 
 ## **The Macroeconomic Imperative for Smart Building Operating Systems**
