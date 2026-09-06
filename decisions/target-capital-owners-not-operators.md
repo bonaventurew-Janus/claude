@@ -3,13 +3,13 @@ type: decision
 title: "Position Janus at the capital/board level, not the operator level"
 slug: target-capital-owners-not-operators
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-09-06
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing-ceo]
-related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia]
+sources: [2026-05-12-marketing-ceo, janus-gp-ai-imperative-whitepaper-aug-2026, janus-gp-ai-imperative-one-pager-aug-2026]
+related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia, singapore-white-paper, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -34,8 +34,10 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 
 ## Implications
 
-- (to be populated by the owner)
+- **As of 2026-09-06 — the positioning held through to publication.** The white paper this decision anchored on shipped in August 2026 as *The General Partner's AI Imperative* ([[janus-gp-ai-imperative-whitepaper-aug-2026]]), addressed in its foreword "to the general partners, operating partners and limited partners who allocate the world's capital" — no operator-level pitch. Its companion pieces follow the same line: an executive one-pager for GPs ([[janus-gp-ai-imperative-one-pager-aug-2026]]) and two Prime Radiant one-pagers for PE and PE-RE fund managers ([[prime-radiant]]). Whether the published paper is the Singapore white paper referred to here, or a globalised successor, is not confirmed by the sources — see [[singapore-white-paper]].
 
 ## Sources
 
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[janus-gp-ai-imperative-whitepaper-aug-2026]] — `sources/misc/janus-gp-ai-imperative-whitepaper-aug-2026.md`
+- [[janus-gp-ai-imperative-one-pager-aug-2026]] — `sources/misc/janus-gp-ai-imperative-one-pager-aug-2026.md`
