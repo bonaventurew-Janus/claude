@@ -22,6 +22,53 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-09-06 02:05] coo-boards | 0 meetings | direct-write
+
+Quiet run. No board changes, and that is the correct outcome — the vault has gained no new
+enriched meeting page since `2026-08-20-keppel-janus-partnership-nda-poc`, which run 2
+already processed.
+
+- meetings processed: none new
+- boards changed: none
+- new blockers: none
+- waiting on you: unchanged at 4 — Keppel converted from POC to MSA + per-market SOW
+  (Office of CEO); Department budgets finalised (Finance); Dubai lease exited or sublet
+  (Finance); Entity incorporated (Singapore)
+- skipped as task-level: none — nothing reached the filter
+- config drift: none new. All 12 boards, both group schemas, all 8 column IDs and all 5
+  status labels re-verified against the live workspace. The Country Template
+  (`5102452383`) still carries its `subtasks_mm6b33hm` Subitems column — reported every
+  run until you rule on it.
+- flagged for your call: the vault gap, below.
+
+**Ledger housekeeping — 108 pre-seed meetings recorded as out of scope.** The scanner was
+returning every vault meeting page from January to June 2026 as an unprocessed candidate on
+every run, because it has no way to know you set the seed depth at 1 July ("old objectives
+are stale"). All 108 are now recorded with outcome `skipped` and that reason, so genuinely
+new pages stop being buried under them. Nothing was written to monday.com, and deleting
+those ledger entries is all it takes if you ever want the older corpus swept in after all.
+After the sweep the scanner returns 0 outstanding candidates, which is the true state.
+
+**The vault is 17 days behind, and this is now the binding constraint.** Newest enriched
+page is 2026-08-20; today is 2026-09-06. Fireflies holds at least 50 recordings between
+24 Aug and 4 Sep — six on 24 Aug, five on 25th, six on 26th, six on 27th, one on 28th, six
+on 31st, thirteen on 1 Sep, four on 2nd, two on 3rd, one on 4th (the query capped at 50, so
+there may be more). None of it can reach the boards until `/janus-brain` ingests it on your
+machine.
+
+I did **not** read those Fireflies summaries into the boards. The seed-gap exception in this
+skill is deliberately scoped to seeding and backfilling, precisely so a routine run cannot
+quietly downgrade its own source. If you want that fortnight swept in from Fireflies
+summaries as a one-off backfill — the same way the original 18 Jul – 18 Aug gap was handled —
+say so and I will, naming the date range in the summary. Otherwise running `/janus-brain`
+locally puts the daily runs back on the stronger source.
+
+**Still true from the last run:** the daily Routine cannot work until PR #4 merges, because
+the skill exists only on that branch and a Routine starts a fresh session from `main`.
+Routine `trig_01HLJcteuUWfj7b1EMYsCviG` remains disabled.
+
+---
+
 ## [2026-08-25 21:50] coo-boards | scheduled Routine DISABLED — it could never have worked
 
 Two firings, zero effect. The test firing at 2026-08-24 11:33Z and the first real scheduled

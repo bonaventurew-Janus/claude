@@ -318,3 +318,9 @@ Obsidian embeds.
 - also unverified, both hidden behind that blocker: Routine sessions appear to get no git repository source attached, and this org cannot attach MCP connectors to API-created Routines (so no monday.com tools)
 - next: merge PR #4, then create the Routine from the claude.ai Routines UI where a repository and the monday.com connector can both be attached, then fire once by hand and confirm a commit plus a board write before trusting it
 - notes: boards untouched since the 2026-08-24 11:22Z manual run; both real runs stand; mode remains direct-write
+
+## [2026-09-06 02:05] coo-boards | no new meetings | run
+- updated: none — no enriched meeting page in the vault newer than 2026-08-20-keppel-janus-partnership-nda-poc, which was already processed
+- created: none
+- escalated: none
+- notes: config re-verified clean against the live workspace before any write was considered. Ledger housekeeping — 108 vault meeting pages predating the CEO's 2026-07-01 seed depth recorded as out of scope so they stop resurfacing as candidates on every run; scanner now returns 0 outstanding, which is the true state. Vault is 17 days stale: Fireflies holds 50+ recordings between 24 Aug and 4 Sep with no enriched pages for them. Not read into the boards — the skill's Fireflies exception is scoped to seeding/backfill, not routine runs. Country Template Subitems column still unresolved. Daily Routine still disabled pending the PR #4 merge.
