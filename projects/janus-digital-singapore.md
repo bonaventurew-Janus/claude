@@ -8,8 +8,8 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
-sources: [jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
-related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo]
+sources: [janus-digital-csuite-introduction-sept-2026, janus-digital-poc-journey-one-pager-sept-2026, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-03-kuo-international-second-meeting, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
+related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo, poc-journey, oue, keppel, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -29,13 +29,29 @@ As of 2026-09-06, per the August 2026 collateral set (`janus-singapore-client-on
 - **Market framing used:** 129,590 buildings, ~US$9.0B/yr building electricity, SG Green Plan 2030, BCA Green Mark and the Energy Conservation Act as regulatory tailwinds.
 - **Funding:** US$5M SAFE round for the Singapore entity in market (terms on [[capital-raising]]); use of funds names "existing Singapore key accounts", local team build backed by the UAE operations centre, and government-agency / ESG positioning.
 
+## September 2026 update
+
+Two prospect meetings on 2026-09-03 ([[oue]] and Kuo International) plus the September collateral refresh move several things from inference to record:
+
+- **Leadership titles settled.** `janus-digital-csuite-introduction-sept-2026` carries [[joyce-woo]] as **Chief Executive, Janus Digital Singapore** and [[bonaventure-wong]] as **Co-founder and Global Chief Executive**. The vault had been rendering Joyce's title four different ways.
+- **The team is 7, going to 12** — all delivery, no back office; development sits in Dubai. Stated to OUE on 2026-09-03.
+- **The commercial model is now written down end to end.** See [[poc-journey]]: nine steps NDA-to-roll-out, four acceptance gates inside deployment, a POC costing Janus US$290k–350k and the client nothing, then **US$12,000 per building per month** plus the 30/70 split, under two separate contracts. The US$12k monthly COGS-recovery fee had not previously appeared in any vault source; the 30/70 split had.
+- **Pipeline as stated by Janus:** "four already on the way, three more on the way", with OUE positioned as a hoped-for fourth. Two of the four are identifiable ([[keppel]] and [[wanda-pilot]] is not Singapore); the rest are not named in any vault source. A further claim made to Kuo — that **a private equity fund with ~US$20bn of Singapore property has awarded Janus a POC**, with another at ~US$6bn in play — is uncorroborated and escalated.
+- **Company claim set refreshed** (C-suite deck): 15+ years of foundational R&D, 76 granted patents, US$100M+ invested, 10,000+ building datasets, 253 cities, 24,960 operating decisions a day on one Grade A tower, 1,920 whole-building strategies modelled every 24 hours with 96 presented.
+- **Certification is being pushed toward government recognition** in Singapore rather than Janus-issued only ([[certification-programme]]).
+- **Keppel conversion gate is occupancy.** The KSC POC converts to a paying customer at 65% occupancy — now stated in print on `janus-digital-case-study-02-offices-v3`. See [[keppel]].
+- **Next market is Malaysia**; the public ambition is 10 countries by mid-2027, possibly 15 (the January framing was 10 markets by end-2026 — the target has slipped a half-year and the vault should stop quoting the older figure).
+
 ## Key decisions
 
 - (none filed yet from this collateral; the 30/70 value-share model and Cayman-holdco-over-local-entity structure are stated as settled in the deck and journey briefing — candidates for retroactive decision records)
+- The nine-step POC journey and its economics are now documented as a process rather than a decision: [[poc-journey]]
 
 ## Open questions
 
-- Which Singapore accounts are the "existing key accounts" the round funds? Not named in collateral.
+- Which Singapore accounts are the "existing key accounts" the round funds? Not named in collateral, and the 2026-09-03 "four on the way, three more" framing does not name them either.
+- Who is the ~US$20bn Singapore-property private equity fund said to have awarded a POC? If real, it is the largest logo in the book and nothing else in the vault records it.
+- The POC economics assume the client eventually pays US$12,000/month "forever". Whether that is contractually indefinite is undocumented.
 - Green Mark certification outcome by March 2027 is the gating proof for the office case.
 
 ## Related projects
@@ -47,6 +63,10 @@ As of 2026-09-06, per the August 2026 collateral set (`janus-singapore-client-on
 
 ## Sources
 
+- [[janus-digital-csuite-introduction-sept-2026]] — `sources/misc/janus-digital-csuite-introduction-sept-2026.md`
+- [[janus-digital-poc-journey-one-pager-sept-2026]] — `sources/misc/janus-digital-poc-journey-one-pager-sept-2026.md`
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
+- [[2026-09-03-kuo-international-second-meeting]] — `sources/meetings/2026-09-03-kuo-international-second-meeting.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`

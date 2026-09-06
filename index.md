@@ -513,6 +513,11 @@ _Updated: 2026-09-06_
 - [wtc-landlord](concepts/wtc-landlord.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 - [x-platform](concepts/x-platform.md) — Concept stub. Replace this notice with a real definition once the idea crystallises [low]
 
+## Processes
+
+- [meeting-task-intelligence-for-monday](processes/meeting-task-intelligence-for-monday.md) — When a meeting action item becomes a Monday.com record: specific action, real owner, useful outcome, enough evidence. [active]
+- [poc-journey](processes/poc-journey.md) — The nine-step Janus Digital POC motion, NDA to roll-out, with the four acceptance gates, the benchmark rules and the full economics (Janus funds the POC; US$12k/month + 30/70 after). [active, high]
+
 ## Projects
 
 - [adia-wanda-pitch](projects/adia-wanda-pitch.md) — Project stub. Replace this notice with real content as the project develops [active]
@@ -826,6 +831,7 @@ _Updated: 2026-09-06_
 - [ingest-2026-07-22-1040-new-vendor-geopogo](questions/ingest-2026-07-22-1040-new-vendor-geopogo.md) — Four inbox clips on 2026-07-22 all describe Geopogo (Berkeley, CA), an AEC/3D tooling vendor shipping AI-to-BIM and phot… [resolved, high]
 - [ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre](questions/ingest-2026-07-22-1041-new-vendors-mgx-dayone-datacentre.md) — The MGX/DayOne clip introduces three entities with no vault page: [resolved, medium]
 - [ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo](questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md) — KODE Labs (Detroit / Kosovo, founded 2017) sells KODE OS, a cloud-native independent data layer and building operating s… [active, medium]
+- [ingest-2026-09-06-1700-oue-kuo-people-and-pipeline-claims](questions/ingest-2026-09-06-1700-oue-kuo-people-and-pipeline-claims.md) — Three OUE contacts known only by first name; an unverified claim of a POC awarded by a ~US$20bn Singapore-property PE fund; sensitivity of the IC terminal demo; and the Kuo entity page now better supported. [active, medium]
 - [ingest-2026-09-06-1330-new-concepts-and-entities-from-gp-whitepaper-and-collateral](questions/ingest-2026-09-06-1330-new-concepts-and-entities-from-gp-whitepaper-and-collateral.md) — 1. concepts/assess-optimise-prove.md — the whitepaper's core framework: assess (centralise the holding's knowledge into … [active, medium]
 
 ## Pulse
@@ -833,6 +839,7 @@ _Updated: 2026-09-06_
 - [anthropic-singapore-office-signal](pulse/anthropic-singapore-office-signal.md) — As of 2026-06-04, Anthropic posted four Singapore-based roles — APAC head of accounting (reporting into the Dublin international-accounting… [active, high]
 - [2026-07-22-geopogo-claude-to-revit-ai-bim](pulse/2026-07-22-geopogo-claude-to-revit-ai-bim.md) — Geopogo ships an early-access Claude→Revit plugin (bundled MCP server, photo-to-BIM) plus Claude→Unreal, Cities, and iOS apps — a shipping AI-to-BIM workflow adjacent to Janus's simulator bets… [active, high]
 - [2026-07-22-mgx-dayone-singapore-datacentre](pulse/2026-07-22-mgx-dayone-singapore-datacentre.md) — Abu Dhabi's MGX (Mubadala + G42) weighs a multibillion-dollar bid for Singapore data-centre operator DayOne; sovereign-wealth capital moving into SE Asian digital infrastructure… [active, medium]
+- [2026-09-03-poc-economics-stated-in-full-to-two-prospects](pulse/2026-09-03-poc-economics-stated-in-full-to-two-prospects.md) — Two Singapore prospect meetings two hours apart, the full POC economics said out loud in both, and the same pitch landing very differently depending on who owns the asset economics. [high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
 ## People
@@ -874,3 +881,12 @@ _Updated: 2026-09-06_
 - [meos-green-mark-sle-evidence-mapping-ksc-poc](sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.md) — > Binary twin: sources/misc/meos-green-mark-sle-evidence-mapping-ksc-poc.pdf (47 pages, 6.7 MB, screenshot-heavy). This …
 - [pe-market-statistics-verification-memo](sources/misc/pe-market-statistics-verification-memo.md) — > Ingest note (2026-09-06). Fact-check of 15 market statistics submitted for janus-gp-ai-imperative-whitepaper-aug-2026 …
 - [quadreal-kode-os-strategy-analysis](sources/articles/quadreal-kode-os-strategy-analysis.md) — > Ingest note (2026-09-06): External market/competitor analysis of KODE Labs' KODE OS deployed across QuadReal Property … [medium]
+- [2026-09-03-kuo-international-second-meeting](sources/meetings/2026-09-03-kuo-international-second-meeting.md) — Second Janus–Kuo meeting: Kuo's implementation team pushes back on the outcome model (tenants pay the power, no execution layer, sub-scale plant); hotels and Australian student housing emerge as the POC candidates.
+- [2026-09-03-oue-janus-platform-pitch-poc-terms](sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md) — OUE pitch: live Keppel demo, the nine-step POC journey, and the full commercial terms stated out loud for the first time in any vault source.
+- [ai-for-architecture-contract-bidding](sources/articles/ai-for-architecture-contract-bidding.md) — Deep-research report on AI in AEC bidding: the binding constraint on win rates is missing pre-bid context, not design capability. [medium]
+- [janus-digital-case-study-01-retail-malls-v3](sources/misc/janus-digital-case-study-01-retail-malls-v3.md) — v3.0 (Sep 2026) of the retail case; redesigned as a data-found / fixed / proved grid. Supersedes the Aug edition.
+- [janus-digital-case-study-02-offices-v3](sources/misc/janus-digital-case-study-02-offices-v3.md) — v3.0 (Sep 2026) of the office case; states in print that the POC converts to a paying customer at 65% occupancy.
+- [janus-digital-case-study-03-hotels-hospitality-v3](sources/misc/janus-digital-case-study-03-hotels-hospitality-v3.md) — v3.0 (Sep 2026) of the resort case; the district-cooling capacity charge fixed since 2023 at a level the asset does not use.
+- [janus-digital-csuite-introduction-sept-2026](sources/misc/janus-digital-csuite-introduction-sept-2026.md) — Four-page board/executive briefing, Sep 2026. Confirms Joyce Woo as Chief Executive Janus Digital Singapore and Bonaventure Wong as Co-founder and Global Chief Executive.
+- [janus-digital-poc-journey-one-pager-sept-2026](sources/misc/janus-digital-poc-journey-one-pager-sept-2026.md) — The canonical written POC model: nine steps, four gates, US$290–350k borne by Janus, US$12k/month plus 70/30 after roll-out.
+- [janus-portfolio-ic-terminal-demo-sept-2026](sources/misc/janus-portfolio-ic-terminal-demo-sept-2026.md) — Bloomberg-styled investment-committee terminal demo across 500 plazas, built for PAG. Marked Confidential — sensitivity flagged for the curator.

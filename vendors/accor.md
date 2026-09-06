@@ -3,11 +3,11 @@ type: vendor
 title: Accor
 slug: accor
 created: 2026-02-19
-updated: 2026-02-19
+updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-11-simar-bonaventure, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call]
-related: []
+sources: [2026-09-03-kuo-international-second-meeting, 2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-11-simar-bonaventure, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call]
+related: [rixos-saadiyat-island, janus-digital-case-study-03-hotels-hospitality-v3, poc-journey]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -15,6 +15,12 @@ departments: [office-of-ceo]
 # Accor
 
 Vendor stub. Replace this notice with real content as you learn more.
+
+## Status as of 2026-09-03
+
+In the Kuo International meeting (`2026-09-03-kuo-international-second-meeting`), the Janus side answered a direct question about hotel-brand relationships: **Accor is the live one**; Radisson and Marriott have not been approached, with a disruption in Dubai cited as having derailed an earlier attempt. Confidence: the claim is clear in the transcript but the speaker is unnamed (untagged Fireflies transcript) and the depth of the Accor relationship is not stated.
+
+A separate, corroborating detail from the same source: on at least one hotel engagement the asset owner wanted the platform in and Accor agreed but committed no resource until the POC proved out — which is why Janus is able to run a POC end to end on its own engineers. See [[poc-journey]].
 
 ## Use cases
 

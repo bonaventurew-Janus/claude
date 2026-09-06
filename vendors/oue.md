@@ -5,9 +5,9 @@ slug: oue
 created: 2026-06-10
 updated: 2026-09-06
 status: active
-confidence: low
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
-related: [oue-properties, keppel, meos, joyce-woo, janus-digital-singapore, wanda-pilot, rixos-saadiyat-island]
+confidence: medium
+sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+related: [oue-properties, keppel, meos, poc-journey, jll, joyce-woo, janus-digital-singapore, wanda-pilot, rixos-saadiyat-island]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -26,6 +26,16 @@ The brief is asset-specific: One Raffles Place / OUE Bayfront / OUE Downtown (Gr
 
 Proof points cited are the three Aug 2026 cases: Beijing Tongzhou Wanda Plaza ([[wanda-pilot]]), Keppel South Central ([[keppel]]) and Rixos Premium Saadiyat Island ([[rixos-saadiyat-island]]); see [[janus-cases]]. The brief does not state where the OUE conversation stands; the `janus-email-peter-fu-investment-poc` draft (31 Aug 2026) refers only generically to "live discussions with several Singapore REITs".
 
+## First working meeting — 3 September 2026
+
+Per `2026-09-03-oue-janus-platform-pitch-poc-terms`: Janus's global CEO and Singapore CEO pitched OUE in person at OUE's office, introduced through a mutual contact ("Michael", met in Dubai; identity unconfirmed). The August value brief above was the written approach; this was the first recorded conversation. OUE fielded a group spanning commercial-property operations (**Sharon**), business and process transformation (**Su Tang**, recently joined) and business development (**Jordan**) — surnames and exact titles unconfirmed; see the escalation `ingest-2026-09-06-1700-oue-kuo-people-and-pipeline-claims`.
+
+**What OUE disclosed about the portfolio.** Named in the room: OUE Bayfront, OUE Downtown (mixed development), Hilton Singapore Orchard with Mandarin Gallery retail, Crowne Plaza, an upcoming "T2", and assets in China — mostly mixed-use rather than standalone commercial. (The Crowne Plaza reference is not reconciled with the June 2026 Crowne Plaza Changi Airport divestment recorded above.) Building management is **outsourced to a third party** rendered "jl" in the transcript, plausibly [[jll]] but unconfirmed. All Singapore buildings are running Green Mark certification aiming at **Platinum** — OUE Downtown already submitted, Hilton works ongoing and not yet submitted — and OUE has recently moved onto **district cooling**. OUE does **not** use digital twins today; they wanted to and judged the challenge too high. Their stated pain is retrofitting sensors into existing buildings for Green Mark compliance. A "maturity assessment" AI-transformation programme is under way internally, which Janus offered to join.
+
+**What Janus put on the table.** The nine-step [[poc-journey]] and, unusually, the full commercial terms said out loud: Janus funds a three-month Singapore POC at ~US$350k of its own cost, then US$12,000 per building per month plus a 30% share of verified value after roll-out, under two separate contracts, with no commitment on either side before the proposal step. The demo ran off the live [[keppel-poc]] deployment. OUE's questions were procurement-shaped — implementation methodology, who does the on-site discovery, chiller optimisation, who pays for sensors, when the $12k starts, cloud architecture — and the meeting closed with OUE asking for time and Janus asking for one nominated building.
+
+**Where it sits in the pipeline.** Janus framed its Singapore book as "four already on the way, three more on the way" and said it hoped OUE would be the fourth. No decision was taken.
+
 ## Use cases
 
 - (To be populated — which Janus projects use this vendor and how)
@@ -40,6 +50,7 @@ Proof points cited are the three Aug 2026 cases: Beijing Tongzhou Wanda Plaza ([
 
 ## Sources
 
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
