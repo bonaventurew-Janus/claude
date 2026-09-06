@@ -22,6 +22,71 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-09-06 02:10] coo-boards | 15 meetings | direct-write (Fireflies backfill)
+
+You asked me to run `/janus-brain`. It is not installed in this environment — not in the local
+skills, not in the synced claude.ai skills, and a search returns nothing. That matches its design:
+`CLAUDE.md` places it on each contributor's own machine, running twice daily via launchd or Task
+Scheduler over Fireflies, Obsidian and laptop content. Only you can run it. So I did the part I
+could — the one-off Fireflies backfill offered in the previous entry, covering **21 Aug – 6 Sep**.
+
+This is the documented seed-gap exception used a second time, deliberately and named here. The
+vault still has no enriched page after 2026-08-20; running `/janus-brain` locally remains the way
+to put daily runs back on the stronger source.
+
+- meetings processed: 15 of 35 Fireflies entries in the window
+- Office of CEO: 5 status changes
+- Marketing: +2 objectives, 1 status change (and a rename)
+- HR & People: 1 completion, 1 status change
+- AI Office: +1 objective, 2 status changes
+- Engineering & Platform: 2 status changes
+- Training & Certification: 1 status change
+- Delivery & PMO: +1 objective
+- Singapore: 4 status changes
+- Finance, IT & Ops, PJ Office: no change — nothing in the window met the bar for them
+- completed: **Chief Platform Officer in seat** — Steve is onboarding against project scope and
+  tracking to 80% autonomy by October; the 1 September start held.
+- new blockers: BIM throughput (~1 model/month against 4+ October POCs); Singaporean digital
+  engineers unfillable; CRM Gmail/Slack sync broken; sales collateral late; payroll tax-rate
+  sourcing.
+- waiting on you: now 4 — **Meeting-to-Monday objective automation** (AI Office; stage-two Monday
+  setup parked until you resume it after travel — new this run); Department budgets finalised
+  (Finance); Dubai lease exited or sublet (Finance); Entity incorporated (Singapore).
+  **Keppel left the waiting-on-you list**: the NDA cleared, four more POCs are running, and what
+  remains is a 60% occupancy threshold with nobody to chase.
+- skipped as task-level: ~120 — one-pagers, questionnaires, venue bookings, NDA circulation,
+  interview scheduling, CRM data hygiene, cost spreadsheets.
+- skipped as unusable: 20 of 35 — 14 recordings with no Fireflies summary (several CTO updates,
+  Finance, Singapore update, Round table list) and 6 untitled ambient captures.
+
+**Two answers that resolve standing flags.**
+
+*Joyce is moving to Investor Relations* — confirmed in the 1 Sep finance review, targeting Malaysia
+and follow-on markets, with a Singapore CEO candidate identified. This has been an open question
+since 20 Aug. Singapore's *Country head appointed* moved to On track accordingly. **It also means
+the config's `head` for the Singapore board — still Joyce — will need changing once a Singapore CEO
+is in seat.** I have not changed it: a candidate under consideration is not an appointment.
+
+*The 17 September roundtable has moved to about 1 October*, deliberately avoiding the Formula One
+crowds. The date was inside the objective's own name, so the item was renamed to *Investor
+roundtable delivered* and re-dated rather than left advertising a date that had moved.
+
+**Flagged rather than guessed.**
+
+- **POC commercial terms contradict each other in the same week.** 1 Sep marketing: the company
+  funds the POC with no recovery fee. 1 Sep P-to-J: a ~USD 15,000 recovery fee, break-even at 5–10
+  buildings per market. Both are 1 September. *First revenue booked* moved to On track but carries
+  no target date, because inventing one on top of contradictory terms would create a false
+  past-due.
+- **Morgan Stanley / Endura is described as a secured partnership** but the record is a meeting
+  summary, not a signed MOU. Left On track rather than Done.
+- **The in-house HR platform's product name** is rendered several different ways across the
+  records. The objective is named descriptively instead of by an unverified product name.
+- config drift: none new. Re-verified before the first write. The Country Template
+  (`5102452383`) still carries its `subtasks_mm6b33hm` Subitems column — unresolved since 20 Aug.
+
+---
+
 ## [2026-09-06 02:05] coo-boards | 0 meetings | direct-write
 
 Quiet run. No board changes, and that is the correct outcome — the vault has gained no new
