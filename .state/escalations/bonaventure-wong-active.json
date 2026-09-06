@@ -5,15 +5,193 @@
     "lint": {
       "by_category": {
         "audience_valid": 5,
+        "frontmatter_present": 26,
         "related_resolve": 2,
+        "required_fields": 2,
         "slug_unique": 2,
+        "source_immutability": 1,
         "sources_resolve": 3,
+        "type_set": 1,
         "wikilinks_resolve": 56
       },
-      "errors": 9,
+      "errors": 38,
       "orphan_pages": 0,
-      "ran_at": "2026-08-06T09:10:56Z",
+      "ran_at": "2026-09-06T04:07:12Z",
       "sample_issues": [
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/Janus Whitepaper - GP AI Imperative v2 Redline.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-prime-radiant-pe-re-funds-one-pager-draft-v0-20.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-prime-radiant-pe-re-funds-one-pager-draft-v0-22.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-20-pe.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-21.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-24.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-singapore-client-one-pager-aug-2026-v10.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-singapore-client-one-pager-aug-2026-v11.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-singapore-client-one-pager-aug-2026-v12.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-singapore-client-one-pager-aug-2026-v13.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-singapore-client-one-pager-aug-2026-v9.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-uk-client-one-pager-aug-2026-v10.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-uk-client-one-pager-aug-2026-v11.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-uk-client-one-pager-aug-2026-v7.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-uk-client-one-pager-aug-2026-v8.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-uk-client-one-pager-aug-2026-v9.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/janus-whitepaper-redline.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/JanusDigital_CaseStudy_01_Retail_Malls.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/JanusDigital_CaseStudy_02_Offices.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/JanusDigital_CaseStudy_03_Hotels_Hospitality.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/JanusDigital_GP_AI_Imperative_OnePager_Aug26.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/JanusDigital_Journey.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/januswp3authorbios (1).md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/QuadReal KODE OS Strategy Analysis.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "inbox/Verification Memo_ Private Equity Market Statistics for Janus Di (1).md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "frontmatter_present",
+          "file": "presentations/janus-singapore-investor-one-pager.md",
+          "message": "no frontmatter (missing leading '---' block)",
+          "severity": "error"
+        },
+        {
+          "check": "type_set",
+          "file": "Clippings/Home.md",
+          "message": "frontmatter missing `type:`",
+          "severity": "error"
+        },
+        {
+          "check": "required_fields",
+          "file": "Clippings/Home.md",
+          "message": "missing required `type:` (for type `<unset>`)",
+          "severity": "error"
+        },
+        {
+          "check": "required_fields",
+          "file": "Clippings/Home.md",
+          "message": "missing required `slug:` (for type `<unset>`)",
+          "severity": "error"
+        },
         {
           "check": "audience_valid",
           "file": "sources/meetings/2026-07-13-ai-native-ceo.md",
@@ -42,6 +220,12 @@
           "check": "audience_valid",
           "file": "sources/meetings/2026-07-17-singapore-weekly-meeting.md",
           "message": "audience `private` not in allowed forms (personal | department | org | ceo-only | departments:X,Y)",
+          "severity": "warn"
+        },
+        {
+          "check": "source_immutability",
+          "file": "sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md",
+          "message": "file in `sources/` has `updated:` — sources should be frozen at capture time",
           "severity": "warn"
         },
         {
@@ -133,186 +317,6 @@
           "file": "sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
           "message": "broken wikilink `[[sally-johns]]` — no note resolves to it (by slug, filename, or alias)",
           "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
-          "message": "broken wikilink `[[zaid-al-qaimi]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-01-uk-market.md",
-          "message": "broken wikilink `[[emily-fung]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-01-uk-market.md",
-          "message": "broken wikilink `[[jamie]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-01-uk-market.md",
-          "message": "broken wikilink `[[richard]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
-          "message": "broken wikilink `[[brian-mort]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
-          "message": "broken wikilink `[[emmanuel-ignite]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
-          "message": "broken wikilink `[[brian-mort]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md",
-          "message": "broken wikilink `[[sunshinev-janusd]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md",
-          "message": "broken wikilink `[[richard-candergroup]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-16-christos-janus.md",
-          "message": "broken wikilink `[[simon-ruben]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md",
-          "message": "broken wikilink `[[emmanuel-ignite-selection]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md",
-          "message": "broken wikilink `[[chris-cheng]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md",
-          "message": "broken wikilink `[[mathu]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md",
-          "message": "broken wikilink `[[michael-bidford]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md",
-          "message": "broken wikilink `[[alastair-sinclair]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md",
-          "message": "broken wikilink `[[shanley-lucasash]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md",
-          "message": "broken wikilink `[[alastair-sinclair]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
-          "message": "broken wikilink `[[alwyn-zaw]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
-          "message": "broken wikilink `[[richard-candergroup]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
-          "message": "broken wikilink `[[alwyn-zaw]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-05-12-finance.md",
-          "message": "broken wikilink `[[simar]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up-am.md",
-          "message": "broken wikilink `[[steve-odd-world]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up-am.md",
-          "message": "broken wikilink `[[steve-odd-world]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up-am.md",
-          "message": "broken wikilink `[[ollama]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up-am.md",
-          "message": "broken wikilink `[[lee-deng]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up-am.md",
-          "message": "broken wikilink `[[lauren-lanning]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up.md",
-          "message": "broken wikilink `[[steve-gamedev]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up.md",
-          "message": "broken wikilink `[[ollama]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-04-catch-up.md",
-          "message": "broken wikilink `[[steve-gamedev]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md",
-          "message": "broken wikilink `[[christophe-lai-wai]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "warn"
         }
       ],
       "top_offenders": [
@@ -337,7 +341,7 @@
           "issues": 4
         }
       ],
-      "warnings": 59
+      "warnings": 60
     },
     "paths": [
       "sources/meetings/2026-06-23-singapore-2.md",
@@ -370,11 +374,39 @@
       ".state/meeting-digest/2026-04-20-roundhill-proposal.json",
       ".state/meeting-digest/2026-04-21-marketing.json",
       ".state/meeting-digest/2026-04-27-ai-native---ceo.json",
+      "inbox/Janus Whitepaper - GP AI Imperative v2 Redline.md",
+      "inbox/janus-prime-radiant-pe-re-funds-one-pager-draft-v0-20.md",
+      "inbox/janus-prime-radiant-pe-re-funds-one-pager-draft-v0-22.md",
+      "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-20-pe.md",
+      "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-21.md",
+      "inbox/janus-prime-radiant-private-equity-one-pager-draft-v0-24.md",
+      "inbox/janus-singapore-client-one-pager-aug-2026-v10.md",
+      "inbox/janus-singapore-client-one-pager-aug-2026-v11.md",
+      "inbox/janus-singapore-client-one-pager-aug-2026-v12.md",
+      "inbox/janus-singapore-client-one-pager-aug-2026-v13.md",
+      "inbox/janus-singapore-client-one-pager-aug-2026-v9.md",
+      "inbox/janus-uk-client-one-pager-aug-2026-v10.md",
+      "inbox/janus-uk-client-one-pager-aug-2026-v11.md",
+      "inbox/janus-uk-client-one-pager-aug-2026-v7.md",
+      "inbox/janus-uk-client-one-pager-aug-2026-v8.md",
+      "inbox/janus-uk-client-one-pager-aug-2026-v9.md",
+      "inbox/janus-whitepaper-redline.md",
+      "inbox/JanusDigital_CaseStudy_01_Retail_Malls.md",
+      "inbox/JanusDigital_CaseStudy_02_Offices.md",
+      "inbox/JanusDigital_CaseStudy_03_Hotels_Hospitality.md",
+      "inbox/JanusDigital_GP_AI_Imperative_OnePager_Aug26.md",
+      "inbox/JanusDigital_Journey.md",
+      "inbox/januswp3authorbios (1).md",
+      "inbox/QuadReal KODE OS Strategy Analysis.md",
+      "inbox/Verification Memo_ Private Equity Market Statistics for Janus Di (1).md",
+      "presentations/janus-singapore-investor-one-pager.md",
+      "Clippings/Home.md",
       "sources/meetings/2026-07-13-ai-native-ceo.md",
       "sources/meetings/2026-07-13-meeting-with-peter-bw.md",
       "sources/meetings/2026-07-14-finance.md",
       "sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md",
       "sources/meetings/2026-07-17-singapore-weekly-meeting.md",
+      "sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md",
       "decisions/candidate-live-walkthrough-call.md",
       "decisions/cayman-island-holding-company-setup.md",
       "decisions/keep-term-sheet-simple.md",
@@ -383,19 +415,7 @@
       "decisions/singapore-treasury-vehicle.md",
       "decisions/xero-entity-setup.md",
       "people/shanley.md",
-      "sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md",
-      "sources/meetings/2026-04-01-uk-market.md",
-      "sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md",
-      "sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md",
-      "sources/meetings/2026-04-16-christos-janus.md",
-      "sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md",
-      "sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md",
-      "sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md",
-      "sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md",
-      "sources/meetings/2026-05-12-finance.md",
-      "sources/meetings/2026-06-04-catch-up-am.md",
-      "sources/meetings/2026-06-04-catch-up.md",
-      "sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md"
+      "sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md"
     ],
     "qa": {
       "auto_fixable": 69,
@@ -677,164 +697,17 @@
           "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
         }
       ],
-      "ran_at": "2026-08-06T09:10:58Z",
+      "ran_at": "2026-09-06T04:07:13Z",
       "status": "warn",
       "summary": {
-        "meeting_files": 115,
+        "meeting_files": 116,
         "meeting_manifests": 69,
         "parsed_meetings": 110,
-        "source_refs_checked": 226,
+        "source_refs_checked": 227,
         "source_refs_unresolved": 3
       }
     },
     "run_issues": [
-      {
-        "category": "extraction",
-        "counts": {},
-        "details": "",
-        "phase": "phase-2.5",
-        "script": "build-enrollment-queue.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-08-05T08:03:51Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "orphan_entities": 62,
-          "total_entities": 718
-        },
-        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "62 entity pages have zero source backlinks",
-        "ts": "2026-08-05T08:12:05Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "updated": 137
-        },
-        "details": "",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "137 entity pages got refreshed Sources sections",
-        "ts": "2026-08-05T08:12:05Z"
-      },
-      {
-        "category": "other",
-        "counts": {
-          "people_with_matches": 94,
-          "updated": 115
-        },
-        "details": "Full report: .state/<file>.json",
-        "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "94 people page(s) have <person> source evidence",
-        "ts": "2026-08-05T08:12:31Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 118
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "118 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-08-05T08:12:31Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 12
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "12 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-08-05T08:12:31Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-08-05T08:12:31Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {
-          "candidates": 6
-        },
-        "details": "queue=.state/<file>.json",
-        "phase": "heal",
-        "script": "speaker-reconcile-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "6 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-08-05T08:12:31Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "archived": 0,
-          "auto_linked": 0,
-          "human_answers": 0,
-          "orphans_seen": 0,
-          "review": 0
-        },
-        "details": ".state/<file>.json",
-        "phase": "heal",
-        "script": "curate-orphans.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-08-05T08:12:34Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "failures": 0,
-          "steps": 17
-        },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
-        "phase": "maintenance",
-        "script": "maintenance-pass.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass completed",
-        "ts": "2026-08-05T08:12:35Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass complete",
-        "ts": "2026-08-05T08:12:35Z"
-      },
       {
         "category": "lint",
         "counts": {},
@@ -844,7 +717,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> lint pass complete",
-        "ts": "2026-08-05T08:12:35Z"
+        "ts": "2026-08-06T09:10:56Z"
       },
       {
         "category": "extraction",
@@ -855,7 +728,7 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-08-05T08:12:37Z"
+        "ts": "2026-08-06T09:10:58Z"
       },
       {
         "category": "lint",
@@ -866,7 +739,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
-        "ts": "2026-08-05T08:12:37Z"
+        "ts": "2026-08-06T09:10:58Z"
       },
       {
         "category": "lint",
@@ -877,7 +750,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> escalation summary complete",
-        "ts": "2026-08-05T08:12:37Z"
+        "ts": "2026-08-06T09:10:58Z"
       },
       {
         "category": "extraction",
@@ -888,7 +761,77 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-08-05T13:27:44Z"
+        "ts": "2026-08-06T13:22:43Z"
+      },
+      {
+        "category": "config",
+        "counts": {
+          "raw": "{rewrote_state:0,appended:1}"
+        },
+        "details": "rewrote=0, appended=1 in C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore",
+        "phase": "install",
+        "script": "migrate-dept-gitignore.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> migrated and committed",
+        "ts": "2026-09-06T01:29:33Z"
+      },
+      {
+        "category": "config",
+        "counts": {},
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.commands exists",
+        "phase": "install",
+        "script": "migrate-add-commands-dir.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "commands dir already present — no-op",
+        "ts": "2026-09-06T01:29:33Z"
+      },
+      {
+        "category": "config",
+        "counts": {
+          "raw": "{missing:0,rewrote_state:0,stripped:0}"
+        },
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore checked against C:\\Users\\bonav\\.claude\\skills\\janus-brain\\templates\\<person>; .state/* already correct",
+        "phase": "install",
+        "script": "migrate-dept-gitignore.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> already up to date",
+        "ts": "2026-09-06T01:39:06Z"
+      },
+      {
+        "category": "config",
+        "counts": {},
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.commands exists",
+        "phase": "install",
+        "script": "migrate-add-commands-dir.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "commands dir already present — no-op",
+        "ts": "2026-09-06T01:39:07Z"
+      },
+      {
+        "category": "mcp",
+        "counts": {},
+        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
+        "phase": "phase-0",
+        "script": "register-headless-mcps.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
+        "ts": "2026-09-06T01:39:08Z"
+      },
+      {
+        "category": "other",
+        "counts": {},
+        "details": "scope=bonaventure-wong status=ok duration=<file>.2878389s author=<email>",
+        "phase": "remote-command-queue",
+        "script": "_remote_command_queue.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "executed command 2026-08-27-060007-<person>",
+        "ts": "2026-09-06T01:39:38Z"
       },
       {
         "category": "extraction",
@@ -899,12 +842,69 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-08-06T09:02:19Z"
+        "ts": "2026-09-06T01:40:06Z"
+      },
+      {
+        "category": "config",
+        "counts": {
+          "raw": "{missing:0,rewrote_state:0,stripped:0}"
+        },
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.gitignore checked against C:\\Users\\bonav\\.claude\\skills\\janus-brain\\templates\\<person>; .state/* already correct",
+        "phase": "install",
+        "script": "migrate-dept-gitignore.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "<person> already up to date",
+        "ts": "2026-09-06T01:43:00Z"
+      },
+      {
+        "category": "config",
+        "counts": {},
+        "details": "C:\\Users\\bonav\\janus\\prime-radiant\\.commands exists",
+        "phase": "install",
+        "script": "migrate-add-commands-dir.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "commands dir already present — no-op",
+        "ts": "2026-09-06T01:43:00Z"
+      },
+      {
+        "category": "mcp",
+        "counts": {},
+        "details": "open detection found 0 Desktop MCPs and <file>.yaml has 0 entries",
+        "phase": "phase-0",
+        "script": "register-headless-mcps.ps1",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "no MCP services configured — only laptop walk + Obsidian ingest will run.",
+        "ts": "2026-09-06T01:43:01Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "",
+        "phase": "phase-2.5",
+        "script": "build-enrollment-queue.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
+        "ts": "2026-09-06T01:43:52Z"
+      },
+      {
+        "category": "extraction",
+        "counts": {},
+        "details": "",
+        "phase": "phase-2.5",
+        "script": "build-enrollment-queue.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
+        "ts": "2026-09-06T04:00:41Z"
       },
       {
         "category": "lint",
         "counts": {
-          "orphan_entities": 62,
+          "orphan_entities": 61,
           "total_entities": 718
         },
         "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
@@ -912,21 +912,21 @@
         "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "62 entity pages have zero source backlinks",
-        "ts": "2026-08-06T09:10:37Z"
+        "summary": "61 entity pages have zero source backlinks",
+        "ts": "2026-09-06T04:06:52Z"
       },
       {
         "category": "lint",
         "counts": {
-          "updated": 137
+          "updated": 129
         },
         "details": "",
         "phase": "phase-6.5",
         "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "137 entity pages got refreshed Sources sections",
-        "ts": "2026-08-06T09:10:37Z"
+        "summary": "129 entity pages got refreshed Sources sections",
+        "ts": "2026-09-06T04:06:52Z"
       },
       {
         "category": "other",
@@ -940,7 +940,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "94 people page(s) have <person> source evidence",
-        "ts": "2026-08-06T09:10:52Z"
+        "ts": "2026-09-06T04:07:08Z"
       },
       {
         "category": "lint",
@@ -954,7 +954,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "118 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-08-06T09:10:52Z"
+        "ts": "2026-09-06T04:07:08Z"
       },
       {
         "category": "lint",
@@ -967,7 +967,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "12 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-08-06T09:10:52Z"
+        "ts": "2026-09-06T04:07:08Z"
       },
       {
         "category": "lint",
@@ -980,7 +980,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-08-06T09:10:52Z"
+        "ts": "2026-09-06T04:07:08Z"
       },
       {
         "category": "extraction",
@@ -993,7 +993,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "6 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-08-06T09:10:53Z"
+        "ts": "2026-09-06T04:07:08Z"
       },
       {
         "category": "lint",
@@ -1001,30 +1001,30 @@
           "archived": 0,
           "auto_linked": 0,
           "human_answers": 0,
-          "orphans_seen": 0,
-          "review": 0
+          "orphans_seen": 1,
+          "review": 1
         },
         "details": ".state/<file>.json",
         "phase": "heal",
         "script": "curate-orphans.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-08-06T09:10:55Z"
+        "summary": "orphan curation archived 0; <person> 0; 1 need semantic review",
+        "ts": "2026-09-06T04:07:11Z"
       },
       {
         "category": "lint",
         "counts": {
           "failures": 0,
-          "steps": 17
+          "steps": 18
         },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
+        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
         "phase": "maintenance",
         "script": "maintenance-pass.py",
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass completed",
-        "ts": "2026-08-06T09:10:56Z"
+        "ts": "2026-09-06T04:07:11Z"
       },
       {
         "category": "lint",
@@ -1035,7 +1035,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass complete",
-        "ts": "2026-08-06T09:10:56Z"
+        "ts": "2026-09-06T04:07:12Z"
       },
       {
         "category": "lint",
@@ -1046,7 +1046,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> lint pass complete",
-        "ts": "2026-08-06T09:10:56Z"
+        "ts": "2026-09-06T04:07:12Z"
       },
       {
         "category": "extraction",
@@ -1057,7 +1057,7 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-08-06T09:10:58Z"
+        "ts": "2026-09-06T04:07:13Z"
       },
       {
         "category": "lint",
@@ -1068,11 +1068,11 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
-        "ts": "2026-08-06T09:10:58Z"
+        "ts": "2026-09-06T04:07:13Z"
       }
     ]
   },
-  "generated_at": "2026-08-06T09:10:58Z",
+  "generated_at": "2026-09-06T04:07:14Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -1086,14 +1086,14 @@
   ],
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
   "severity": "error",
-  "skill_version": "v2.10.1",
-  "snapshot_at": "2026-08-05T08:12:37Z",
+  "skill_version": "v2.11.20",
+  "snapshot_at": "2026-09-06T04:00:41Z",
   "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
-    "lint_errors": 9,
-    "lint_warnings": 59,
+    "lint_errors": 38,
+    "lint_warnings": 60,
     "qa_counts": {
       "blocker": 0,
       "error": 0,
@@ -1102,12 +1102,12 @@
     },
     "qa_status": "warn",
     "reasons": [
-      "9 lint error(s)"
+      "38 lint error(s)"
     ],
     "recent_run_issue_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 14,
+      "info": 24,
       "warn": 1
     },
     "run_issue_counts": {
