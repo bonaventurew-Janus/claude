@@ -9,11 +9,14 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/JanusDigital_CaseStudy_02_Offices.md
+pdf_twin: janus-digital-case-study-02-offices.pdf
+pdf_size: 641368
+pdf_sha256: 0688b2940b524ea9eb5f5c61eb2598e87f457e8b0430a6e1864c50f836c49e6f
 derived: true
 derived_from: JanusDigital_CaseStudy_02_Offices.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)
 version_family: single version; a PAG-branded variant (PAG_JanusDigital_Case02_Offices.pdf) exists with the same substance
-related: [janus-digital-singapore, keppel-poc]
+related: [janus-digital-singapore]
 ---
 
 *Janus-authored anonymised case study (markdown + PDF). A PAG-branded variant, `PAG_JanusDigital_Case02_Offices.pdf`, was produced for the PAG engagement; its text is the same case with minor wording expansions (no PAG-specific data), so it is not filed separately — it lives in `inbox/.processed/2026-09/`. Content below is the authored markdown, verbatim. Image placeholders (`*.jpg`) refer to screenshots embedded in the PDF.*

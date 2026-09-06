@@ -9,6 +9,9 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/janus-pag-client-brief-aug-2026-v24.pdf
+pdf_twin: janus-pag-client-brief-aug-2026.pdf
+pdf_size: 339647
+pdf_sha256: 02a263f76a6495070345d19391c0a9020d4e8f606059fb12cbf0c519851e9e60
 derived: true
 derived_from: janus-pag-client-brief-aug-2026-v24.pdf
 extracted_with: pdftotext

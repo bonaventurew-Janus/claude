@@ -9,11 +9,14 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/JanusDigital_CaseStudy_03_Hotels_Hospitality.md
+pdf_twin: janus-digital-case-study-03-hotels-hospitality.pdf
+pdf_size: 695052
+pdf_sha256: 454bf20802cd6fb3a10f4fcf13902821566d706a2094a67a9992f8a356dbf8c6
 derived: true
 derived_from: JanusDigital_CaseStudy_03_Hotels_Hospitality.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)
 version_family: single version; a PAG-branded variant (PAG_JanusDigital_Case03_Hotels_Hospitality.pdf) exists with the same substance
-related: [rixos-saadiyat-island]
+related: []
 ---
 
 *Janus-authored anonymised case study (markdown + PDF). A PAG-branded variant, `PAG_JanusDigital_Case03_Hotels_Hospitality.pdf`, was produced for the PAG engagement; its text is the same case with minor wording expansions (no PAG-specific data), so it is not filed separately — it lives in `inbox/.processed/2026-09/`. Content below is the authored markdown, verbatim. Image placeholders (`*.jpg`) refer to screenshots embedded in the PDF.*

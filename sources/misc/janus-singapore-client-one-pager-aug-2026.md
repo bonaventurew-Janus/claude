@@ -9,6 +9,9 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/janus-singapore-client-one-pager-aug-2026-v13.md
+pdf_twin: janus-singapore-client-one-pager-aug-2026.pdf
+pdf_size: 339115
+pdf_sha256: 9a1c271eb7ecc543e684e5e82120ef6bc05e1984bd8ad3797d5684c9011b3454
 derived: true
 derived_from: janus-singapore-client-one-pager-aug-2026-v13.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)

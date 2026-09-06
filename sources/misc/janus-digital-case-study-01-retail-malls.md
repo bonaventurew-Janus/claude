@@ -9,6 +9,9 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/JanusDigital_CaseStudy_01_Retail_Malls.md
+pdf_twin: janus-digital-case-study-01-retail-malls.pdf
+pdf_size: 560048
+pdf_sha256: 4a15bbae9694d049947eee17c4951ea2a22ba8195569747e1cbb9c0ff0fdeaf9
 derived: true
 derived_from: JanusDigital_CaseStudy_01_Retail_Malls.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)

@@ -3,42 +3,54 @@ type: project
 title: Capital Raising
 slug: capital-raising
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-09-06
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-05-12-finance, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
-related: []
+departments: [office-of-ceo, finance]
+countries: [sg, gb]
+sources: [janus-singapore-investor-deck-v21-with-cases, janus-singapore-investor-one-pager-aug-2026, 2026-05-12-finance, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
+related: [janus-digital-singapore, uk-market-entry, investment-one-pager, 71-capital, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
+confidence: medium
 ---
 # Capital Raising
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
-
-## Key decisions
-
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+Fund each local market entity through a local investor round, starting with Janus Digital Singapore, under a group structure where Janus Digital Global (Cayman Islands) is the holding and eventual listing vehicle and each market company is owned by the Cayman parent, a local investor, 71 Capital Management and a local ESOP.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+As of 2026-09-06, per `janus-singapore-investor-deck-v21-with-cases` (cover June 2026, file 2026-08-20) and `janus-singapore-investor-one-pager-aug-2026`:
+
+- **Instrument and terms (Singapore round):** simple SAFE note; US$50M post-money over 1,000,000 shares → US$50 per share; target US$5M (100,000 new shares); minimum ticket US$500K (10,000 shares). *Commercially sensitive — flagged.*
+- **Use of funds:** working capital for existing Singapore key accounts; local team build backed by the UAE operations centre; government-agency engagement and ESG positioning.
+- **Pitch structure:** product (one platform over existing systems, autonomous operation, audit-grade NOI) → economics (~29% energy savings, 30% Janus / 70% owner split on verified savings; worked example US$1M bill → US$203K kept by owner, US$3.4M value at 6% cap) → three anonymised case studies (Beijing mall, Singapore office, Abu Dhabi resort) → competitor map (Janus and PassiveLogic in "generative building operation", vs BMS incumbents, HVAC optimisers, CAE simulators, horizontal AI) → Singapore market sizing (129,590 buildings, US$9.0B/yr electricity pool + US$3.12B/yr per-building recovery-fee pool = US$3.90B at full capture) → returns.
+- **Return illustration in the deck:** revenue at 10–50% market share (US$0.39B–1.95B) multiplied by AI-IPO price/sales comps (30× / 104× / 427×) over 1,000,000 shares; headline "at 30% share and 104×, each US$50 share is worth about US$121,680 (2,434×); a US$5M stake becomes about US$12.2B." Labelled illustrative, not a forecast, but note that the recovery-fee pool assumes US$10K/US$15K/US$5K monthly fees per industrial/commercial/home building — an assumption, not observed pricing.
+- **Progression:** the vault holds January 2026 versions of the Singapore deck (`jd-singapore-investment-deck-jan26`, `jd-singapore-investment-deck-16-jan`); v21 adds the case studies and the REIT IC-dashboard slides. The one-pager (August 2026) is a summary of v21. A UK investor one-pager (2026-08-28) is in `inbox/`, not yet ingested.
+- **Named people:** [[joyce-woo]] (CEO, Janus Digital Singapore; ex Merrill Lynch, OCBC, Citi, UBS, Bank of Singapore; founder of MAS-licensed Jachin Capital) leads the Singapore raise with [[bonaventure-wong]].
+
+## Key decisions
+
+- (none filed; the SAFE structure, US$50M post-money and Cayman holdco design are presented as settled — candidates for decision records with `decided_by` confirmed by the curator)
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Commitments received against the US$5M target, and closing timeline — not stated in collateral.
+- Whether the UK round mirrors the Singapore terms (pending ingest of the UK investor one-pager).
+- The deck's "$100M+ invested to date" claim — source and composition are not documented in the vault.
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-digital-singapore]] — the entity being funded
+- [[uk-market-entry]] — next market round
+- [[investment-one-pager]] — earlier one-pager work
 
 ## Sources
 
+- [[janus-singapore-investor-deck-v21-with-cases]] — `sources/misc/janus-singapore-investor-deck-v21-with-cases.md` (PDF alongside)
+- [[janus-singapore-investor-one-pager-aug-2026]] — `sources/misc/janus-singapore-investor-one-pager-aug-2026.md` (PDF alongside)
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`

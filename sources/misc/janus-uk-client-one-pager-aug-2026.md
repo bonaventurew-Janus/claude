@@ -9,6 +9,9 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/janus-uk-client-one-pager-aug-2026-v11.md
+pdf_twin: janus-uk-client-one-pager-aug-2026.pdf
+pdf_size: 339143
+pdf_sha256: 3c8ca36f74198776f0add6a713b2080694d5ed35ee54b1962798baf18f50ca35
 derived: true
 derived_from: janus-uk-client-one-pager-aug-2026-v11.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)

@@ -9,6 +9,9 @@ audience: department
 sensitivity: dept
 sensitivity_confidence: 0.8
 original_path: inbox/JanusDigital_Journey.md
+pdf_twin: janus-digital-journey.pdf
+pdf_size: 179861
+pdf_sha256: 7d0526767c83d4f43d32c616fcb0dd3bebc21c7c1ef428d12b7b54ebaa083662
 derived: true
 derived_from: JanusDigital_Journey.md
 extracted_with: authored-markdown (inbox .md twin of the PDF; PDF copied alongside)
