@@ -1,3 +1,25 @@
+---
+type: source
+source_type: article
+slug: ai-for-architecture-contract-bidding
+title: "Strategic Integration of AI in Architectural Consultancies: Overcoming Data Deficits to Maximize Contract Win Rates"
+created: 2026-09-06
+captured_by: bonaventure-wong
+audience: department
+sensitivity: dept
+sensitivity_confidence: 0.9
+departments: [office-of-ceo]
+confidence: medium
+original_path: inbox/AI for Architecture Contract Bidding.md
+derived: false
+extracted_with: authored-markdown (deep-research report, 40 web citations retained inline)
+related: [meos, janus-real-asset-intelligence, keppel-bim-certification]
+---
+
+*Long-form AI research report (author/tool unattributed in the file; structure and citation style are those of a Gemini/LLM deep-research run). Retained verbatim below, including the numbered source list. Figures are the report's own and are not independently verified by Janus. Adjacent to Janus's business rather than about it: the subject is AEC consultancies winning bids, but the underlying thesis — that the binding constraint is missing pre-bid context, not design capability — is the same context-deficit argument Janus makes about building operations.*
+
+---
+
 # **Strategic Integration of Artificial Intelligence in Architectural Consultancies: Overcoming Data Deficits to Maximize Contract Win Rates**
 
 ## **Introduction: The Structural Data Deficit in Architectural Bidding**
