@@ -361,6 +361,49 @@
     "ok": true,
     "version": "2.1.263 (Claude Code)"
   },
+  "connectors": {
+    "connected": [
+      "claude.ai Docusign",
+      "claude.ai Gmail",
+      "claude.ai Google Calendar",
+      "claude.ai Google Drive",
+      "claude.ai Slack",
+      "claude.ai Spotify",
+      "claude.ai Tripadvisor",
+      "claude.ai Twenty",
+      "claude.ai Xero",
+      "claude.ai monday.com",
+      "claude.ai remarkdown",
+      "janus-fireflies"
+    ],
+    "error": null,
+    "failed": [],
+    "needs_auth": [
+      "claude.ai Airwallex Developer",
+      "claude.ai Asana",
+      "claude.ai Asana (2)",
+      "claude.ai Canva",
+      "claude.ai Figma",
+      "claude.ai Linear",
+      "claude.ai Microsoft 365",
+      "claude.ai Notion",
+      "claude.ai Webflow",
+      "claude.ai webflow-beta"
+    ],
+    "ok": true,
+    "required": [
+      "fireflies",
+      "monday"
+    ],
+    "required_ok": [
+      "fireflies",
+      "monday"
+    ],
+    "required_unregistered": [],
+    "required_unusable": [],
+    "total": 22,
+    "unknown": []
+  },
   "escalation": {
     "active": true,
     "generated_at": "2026-09-07T08:09:18Z",
@@ -376,11 +419,11 @@
   "forensic_summary": {
     "issues_by_category_24h": {
       "classification": 0,
-      "config": 3,
-      "extraction": 9,
+      "config": 0,
+      "extraction": 6,
       "git": 0,
-      "lint": 30,
-      "mcp": 3,
+      "lint": 21,
+      "mcp": 0,
       "other": 3,
       "path": 0,
       "scope": 0,
@@ -533,8 +576,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 43,
-    "warn": 5
+    "info": 28,
+    "warn": 2
   },
   "lint": {
     "broken_wikilinks": 57,
@@ -695,6 +738,16 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "other",
+      "severity": "info",
+      "summary": "executed command 2026-09-07-090133-<person>"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -708,42 +761,38 @@
       "category": "extraction",
       "severity": "warn",
       "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
   ],
   "recent_log_tail": [
-    "[2026-09-07 12:00:41] reparse cap: backlog=114 cap=5 (7-<person> <person> backfill)",
-    "[2026-09-07 12:00:41] re-QA revise cap: backlog=2 cap=2 (dedicated 7-<person> revise/<person> drain)",
-    "[2026-09-07 12:00:41] <person> cap: backlog=116 cap=12 (dedicated <person> <person> backfill)",
-    "[2026-09-07 12:00:41] calling claude CLI",
-    "[2026-09-07 12:08:50] claude exit=0",
-    "[2026-09-07 12:08:51] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
-    "[2026-09-07 12:09:16] <file>.py exit=0",
-    "[2026-09-07 12:09:16] running <person> lint pass",
-    "[2026-09-07 12:09:17] <file>.py exit=1",
-    "[2026-09-07 12:09:17] running <person> QA pass",
-    "[2026-09-07 12:09:18] <file>.py exit=0",
-    "[2026-09-07 12:09:18] content publish blocked (realFailure=False lintCode=1 qaCode=0 blockers=0)",
-    "[2026-09-07 12:09:18] writing admin escalation summary",
-    "[2026-09-07 12:09:18] <file>.py exit=0",
-    "[2026-09-07 12:09:19] publishing health snapshot deterministically"
+    "[2026-09-07 17:00:04] start: headless sync",
+    "[2026-09-07 17:00:04] <person> <person>: <person> is <person> (autoSaveInterval=5)",
+    "[2026-09-07 17:00:04] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-07 17:00:06] <person>: converged on v2.11.27 (channel=stable)",
+    "[2026-09-07 17:00:06] <person>: re-exec with refreshed skill code",
+    "[2026-09-07 17:00:08] start: headless sync",
+    "[2026-09-07 17:00:08] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-07 17:00:08] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-09-07 17:00:09] running remote command queue worker",
+    "[2026-09-07 17:00:32] remote command queue worker exit=0",
+    "[2026-09-07 17:00:32] checking Claude CLI MCP/auth visibility",
+    "[2026-09-07 17:00:44] claude mcp list exit=0",
+    "[2026-09-07 17:01:14] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live, horizon=365d)",
+    "[2026-09-07 17:01:14] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
+    "[2026-09-07 17:01:14] rescan interpreter: C:\\Users\\bonav\\AppData\\Local\\Programs\\Python\\Python312\\<file>.exe"
   ],
+  "remediation": {
+    "auto_fixed_24h": 0,
+    "published_at": "2026-09-07T08:09:18Z",
+    "top_unfixed": "",
+    "unfixed_24h": 0
+  },
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-09-07T08:08:51.091497+00:00",
     "inbox_last_swept_at": "2026-09-07T08:08:54.000843+00:00",
-    "inbox_pending": 0,
-    "laptop_last_walked_at": "2026-09-07T08:00:40.738936+00:00",
-    "obsidian_last_walked_at": "2026-09-07T08:00:40.738936+00:00"
+    "inbox_pending": 6,
+    "laptop_last_walked_at": "2026-09-07T13:01:14.400856+00:00",
+    "obsidian_last_walked_at": "2026-09-07T13:01:14.400856+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -766,8 +815,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.11.22",
-  "snapshot_at": "2026-09-07T08:09:19Z",
+  "skill_version": "v2.11.27",
+  "snapshot_at": "2026-09-07T13:01:14Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
