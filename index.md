@@ -1,5 +1,6 @@
 # Wiki Index
 
+_Updated: 2026-08-18_
 _Updated: 2026-09-06_
 
 > Content catalog. One line per page, grouped by category. See `CLAUDE.md` for the schema.
@@ -805,6 +806,7 @@ _Updated: 2026-09-06_
 - [2026-06-17-janus-digital-logo-lockup](decisions/2026-06-17-janus-digital-logo-lockup.md) — Approve the redrawn 'Janus Digital' logo with the gold 'Making Real Asset Intelligence' strapline and trademark, subject to… [resolved, high]
 - [2026-06-17-no-petty-cash-weekly-requests](decisions/2026-06-17-no-petty-cash-weekly-requests.md) — Bonaventure rejected a pre-approved petty-cash card and ruled that minor purchases must be batched into a single weekly… [resolved, high]
 - [2026-06-17-two-master-brand-designs](decisions/2026-06-17-two-master-brand-designs.md) — Reduce the out-of-home/asset executions to a single white design and a single dark design as the master options… [resolved, high]
+- [reset-monday-management-to-objective-boards](decisions/reset-monday-management-to-objective-boards.md) — Delete the per-person 1-1 board system and rebuild the CEO's management surface as objective-based department boards in a new COO Office workspace, with a replicable country template [resolved, high]
 - [target-capital-owners-not-operators](decisions/target-capital-owners-not-operators.md) — Janus will focus its top-level conversations on capital owners (LPs, GPs, REITs, family offices) about AI in real assets… [resolved, high]
 
 ## Lessons
@@ -842,6 +844,10 @@ _Updated: 2026-09-06_
 - [2026-09-03-poc-economics-stated-in-full-to-two-prospects](pulse/2026-09-03-poc-economics-stated-in-full-to-two-prospects.md) — Two Singapore prospect meetings two hours apart, the full POC economics said out loud in both, and the same pitch landing very differently depending on who owns the asset economics. [high]
 - [2026-06-16-lint](pulse/2026-06-16-lint.md) — First recorded lint pass (no prior `lint` line in `log.md`). Scope: 904 dept-shared content pages across `decisions/` (187),… [high]
 
+## Processes
+
+- [meeting-task-intelligence-for-monday](processes/meeting-task-intelligence-for-monday.md) — Meeting action items are candidate records for Monday.com, not generic notes; rules for owner, Definition of Done and evidence [active]
+- [monday-coo-office](processes/monday-coo-office.md) — The CEO's objective-based management surface on Monday.com: department boards, the seven-column schema, the country template, privacy and the replication runbooks [active]
 ## People
 
 - [alexandra-micu](people/alexandra-micu.md) — Senior Executive Assistant candidate. 16+ years of C-suite EA experience; most recently Tonomus/NEOM (January 2023 to De… [active, medium]

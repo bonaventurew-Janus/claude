@@ -1,0 +1,310 @@
+{
+  "$comment": "Machine-readable config for the COO Office objective-management system on monday.com. Built 2026-08-18. The rebuilt management skill embeds this file. Companion prose: processes/monday-coo-office.md",
+  "schema_version": 1,
+  "generated_at": "2026-08-18",
+  "account": {
+    "slug": "janusd",
+    "base_url": "https://janusd.monday.com",
+    "tier": "pro"
+  },
+  "workspace": {
+    "id": "7366997",
+    "name": "COO Office",
+    "kind": "open",
+    "url": "https://janusd.monday.com/workspaces/7366997",
+    "kind_note": "Requested kind was 'closed'; monday.com rejected it with USER_UNAUTHORIZED because closed/private workspaces are an Enterprise feature and this account is Pro. Privacy is enforced at board level instead - every board is board_kind=private."
+  },
+  "owning_group": [
+    { "monday_user_id": "105722431", "name": "Bonaventure Wong", "email": "bonaventurew@janusd.com", "vault_slug": "bonaventure-wong", "role": "CEO / system owner" },
+    { "monday_user_id": "110189754", "name": "Michael Bruck", "email": "michaelb@janusd.com", "vault_slug": "michael-bruck", "role": "Head of AI Office" },
+    { "monday_user_id": "110189759", "name": "Jehad Altoutou", "email": "jehada@janusd.com", "vault_slug": "jehad-altoutou", "role": "AI Office" }
+  ],
+  "agent_write_user": {
+    "monday_user_id": "105722431",
+    "note": "All programmatic writes currently authenticate as Bonaventure Wong via the monday_com MCP server. A dedicated service user would be cleaner - see open_items in processes/monday-coo-office.md."
+  },
+  "column_schema": {
+    "$comment": "Identical column IDs on every board in this system - boards were duplicated from one configured master, which preserves column and group IDs. One payload shape writes to any board.",
+    "columns": [
+      { "id": "name", "title": "Name", "type": "name", "write": "item name; the objective, phrased so it has a yes/no answer" },
+      { "id": "obj_status", "title": "Status", "type": "status", "write": "{\"obj_status\":{\"label\":\"On track\"}}" },
+      { "id": "owner", "title": "Owner", "type": "people", "write": "{\"owner\":{\"personsAndTeams\":[{\"id\":105721661,\"kind\":\"person\"}]}}" },
+      { "id": "target_date", "title": "Target date", "type": "date", "write": "{\"target_date\":{\"date\":\"2026-09-30\"}}" },
+      { "id": "blocker", "title": "Blocker", "type": "long_text", "write": "{\"blocker\":{\"text\":\"Waiting on the Citadel board resolution before Joyce can sign.\"}}" },
+      { "id": "waiting_on", "title": "Waiting on", "type": "people", "write": "{\"waiting_on\":{\"personsAndTeams\":[{\"id\":105722431,\"kind\":\"person\"}]}}" },
+      { "id": "last_updated", "title": "Last updated", "type": "last_updated", "write": "NEVER - maintained automatically by monday.com" },
+      { "id": "source", "title": "Source", "type": "text", "write": "{\"source\":\"2026-08-17-monday-reset\"} - vault meeting slug or Fireflies ID" }
+    ],
+    "status_labels": {
+      "$comment": "Label ID determines the colour from monday's fixed palette; labels_colors is ignored on create_column. These five IDs were chosen for their colours. Use the label TEXT for writes and the label ID for view/widget filters.",
+      "Not started": { "id": 5, "position": 0, "colour": "#c4c4c4", "colour_name": "grey", "is_done": false },
+      "On track":    { "id": 7, "position": 1, "colour": "#579bfc", "colour_name": "bright-blue", "is_done": false },
+      "At risk":     { "id": 0, "position": 2, "colour": "#fdab3d", "colour_name": "orange", "is_done": false },
+      "Blocked":     { "id": 2, "position": 3, "colour": "#df2f4a", "colour_name": "red-shadow", "is_done": false },
+      "Done":        { "id": 1, "position": 4, "colour": "#00c875", "colour_name": "green-shadow", "is_done": true }
+    },
+    "open_status_ids": [5, 7, 0, 2],
+    "closed_status_ids": [1],
+    "blocked_status_ids": [0, 2],
+    "column_order": ["name", "obj_status", "owner", "target_date", "blocker", "waiting_on", "last_updated", "source"],
+    "reserved_id_note": "The ID 'status' is burned on every board in this system: a first-pass status column was created and deleted, and monday.com reserves deleted column IDs. Always use 'obj_status'."
+  },
+  "group_schema": {
+    "department_boards": [
+      { "id": "topics", "title": "Objectives", "write": true },
+      { "id": "group_mm6bh6fm", "title": "Board conventions", "write": false, "note": "Holds exactly one item: the conventions record. Its Status is deliberately blank so it counts as neither open nor closed. Do not write objectives here." }
+    ],
+    "country_boards": [
+      { "id": "topics", "title": "Entity & Legal", "write": true },
+      { "id": "group_mm6br1ac", "title": "Finance & Banking", "write": true },
+      { "id": "group_mm6bqb8q", "title": "Office & IT", "write": true },
+      { "id": "group_mm6bxt6e", "title": "People", "write": true },
+      { "id": "group_mm6bx47c", "title": "Go-to-market", "write": true },
+      { "id": "group_mm6bh6fm", "title": "Board conventions", "write": false }
+    ]
+  },
+  "department_boards": [
+    {
+      "board_id": "5102452124", "name": "Office of CEO", "vault_department_slug": "office-of-ceo",
+      "head": { "name": "Bonaventure Wong", "monday_user_id": "105722431", "vault_slug": "bonaventure-wong" },
+      "conventions_item_id": "3169700440",
+      "views": { "morning": "55938395", "blockers": "55938397" },
+      "url": "https://janusd.monday.com/boards/5102452124",
+      "scope": "Company strategy, fundraising and investor relations, partnerships, legal, executive hiring. Holds Legal / BD / Partnerships / ISO objectives until those functions get boards of their own."
+    },
+    {
+      "board_id": "5102452265", "name": "Finance", "vault_department_slug": "finance",
+      "head": { "name": "Ann Greed", "monday_user_id": "106675790", "vault_slug": "ann-greed" },
+      "conventions_item_id": "3169711493",
+      "views": { "morning": "55937754", "blockers": "55938394" },
+      "url": "https://janusd.monday.com/boards/5102452265",
+      "scope": "Close and reporting, cash and treasury, budget, FP&A and controls."
+    },
+    {
+      "board_id": "5102452283", "name": "HR & People", "vault_department_slug": "hr",
+      "head": { "name": "Theresa Wong", "monday_user_id": "106675792", "vault_slug": "theresa-wong" },
+      "conventions_item_id": "3169711497",
+      "views": { "morning": "55938399", "blockers": "55938400" },
+      "url": "https://janusd.monday.com/boards/5102452283",
+      "scope": "Hiring and recruitment, onboarding and people ops, policy, payroll and compliance."
+    },
+    {
+      "board_id": "5102452297", "name": "Marketing", "vault_department_slug": "marketing",
+      "head": { "name": "Andrew Soane", "monday_user_id": "105721663", "vault_slug": "andrew-soane" },
+      "conventions_item_id": "3169711499",
+      "views": { "morning": "55938402", "blockers": "55938406" },
+      "url": "https://janusd.monday.com/boards/5102452297",
+      "scope": "Brand and content, campaigns and demand generation, web, digital and agencies."
+    },
+    {
+      "board_id": "5102452328", "name": "IT & Ops", "vault_department_slug": "it-ops",
+      "head": { "name": "Euclid Wong", "monday_user_id": "105721661", "vault_slug": "euclid-wong" },
+      "conventions_item_id": "3169724050",
+      "views": { "morning": "55938419", "blockers": "55938420" },
+      "url": "https://janusd.monday.com/boards/5102452328",
+      "scope": "Infrastructure and cloud spend, endpoints and licensing, tooling, office and entity operational setup.",
+      "rolls_up_to": "euclid_combined"
+    },
+    {
+      "board_id": "5102452335", "name": "AI Office", "vault_department_slug": "ai-office",
+      "head": { "name": "Michael Bruck", "monday_user_id": "110189754", "vault_slug": "michael-bruck" },
+      "conventions_item_id": "3169724051",
+      "views": { "morning": "55938422", "blockers": "55938424" },
+      "url": "https://janusd.monday.com/boards/5102452335",
+      "scope": "Internal AI capability, the Prime Radiant knowledge platform, agent tooling, cross-department AI enablement."
+    },
+    {
+      "board_id": "5102452339", "name": "Engineering & Platform", "vault_department_slug": "engineering",
+      "head": { "name": "Jon Austin", "monday_user_id": null, "vault_slug": "jono-austin" },
+      "conventions_item_id": "3169724052",
+      "views": { "morning": "55938425", "blockers": "55938427" },
+      "url": "https://janusd.monday.com/boards/5102452339",
+      "scope": "Platform delivery, architecture, product engineering.",
+      "head_access_gap": "Jon Austin has no monday.com account on this workspace, so no head-subscriber was added. Add him as a board subscriber once his account exists, then set monday_user_id here."
+    },
+    {
+      "board_id": "5102452359", "name": "Training & Certification", "vault_department_slug": "training",
+      "head": { "name": "Emma McCall", "monday_user_id": "107488101", "vault_slug": "emma-mccall" },
+      "conventions_item_id": "3169723732",
+      "views": { "morning": "55938429", "blockers": "55938432" },
+      "url": "https://janusd.monday.com/boards/5102452359",
+      "scope": "Certification programme, training modules and environment. Also carries ISO programme objectives until ISO earns its own board."
+    },
+    {
+      "board_id": "5102452362", "name": "Delivery & PMO", "vault_department_slug": "pm",
+      "head": { "name": "Lysander Liu", "monday_user_id": "100964918", "vault_slug": "lysander-l" },
+      "conventions_item_id": "3169723739",
+      "views": { "morning": "55938448", "blockers": "55938450" },
+      "url": "https://janusd.monday.com/boards/5102452362",
+      "scope": "Client delivery, project governance, PMO standards."
+    },
+    {
+      "board_id": "5102452366", "name": "PJ Office — Persagy to Janus Transition", "vault_department_slug": "office-of-ceo",
+      "head": { "name": "Euclid Wong", "monday_user_id": "105721661", "vault_slug": "euclid-wong" },
+      "additional_subscribers": [{ "name": "Rosa Wu", "monday_user_id": "105721665", "vault_slug": "rosa-wu" }],
+      "conventions_item_id": "3169715024",
+      "views": { "morning": "55938452", "blockers": "55938454" },
+      "url": "https://janusd.monday.com/boards/5102452366",
+      "scope": "Source code and migration, engineering secondment, cross-company coordination.",
+      "rolls_up_to": "euclid_combined"
+    }
+  ],
+  "country_boards": [
+    {
+      "board_id": "5102452466", "name": "Singapore", "country_code": "sg",
+      "head": { "name": "Joyce Woo", "monday_user_id": "106564441", "vault_slug": "joyce-woo", "title": "Janus Digital Singapore CEO" },
+      "conventions_item_id": "3169715530",
+      "views": { "morning": "55938456", "blockers": "55938457" },
+      "url": "https://janusd.monday.com/boards/5102452466",
+      "spawned_from_template": "5102452383",
+      "state": "skeleton - 23 objectives at Not started, no owners or target dates set yet"
+    }
+  ],
+  "country_template": {
+    "board_id": "5102452383",
+    "name": "Country Template · Setup in a Box",
+    "url": "https://janusd.monday.com/boards/5102452383",
+    "conventions_item_id": "3169699341",
+    "views": { "morning": "55938458", "blockers": "55938460" },
+    "replication": {
+      "method": "duplicate_board",
+      "mutation": "mutation { duplicate_board(board_id: \"5102452383\", duplicate_type: duplicate_board_with_pulses, board_name: \"<Country>\", workspace_id: 7366997, keep_subscribers: true) { board { id } } }",
+      "preserves": ["column IDs", "group IDs", "status labels and colours", "the 23 objectives", "the conventions item", "board_kind=private", "owners"],
+      "after_duplicating": [
+        "update_board description to the country",
+        "add_subscribers_to_board for the country head",
+        "add the new board_id to the CEO Roll-up dashboard",
+        "set target dates and owners per objective",
+        "append the new board to country_boards in this file"
+      ],
+      "note": "This is a plain private board used as a mold, not a monday.com 'board template' object - the API cannot create account-level board templates, so there is no template_id. Duplication is the replication mechanism and it is lossless for everything the skill depends on."
+    },
+    "objectives": {
+      "topics": [
+        "Entity incorporated",
+        "Registered address in place",
+        "Local signing authority granted (board resolution)",
+        "Core contract templates localised (NDA, employment, client agreement)",
+        "Data protection compliance live (DPO named, privacy policy published)"
+      ],
+      "group_mm6br1ac": [
+        "Bank account open and operational",
+        "Tax registrations complete",
+        "Accounting system live",
+        "Payroll and statutory contributions running",
+        "Spending matrix approved and cards issued"
+      ],
+      "group_mm6bqb8q": [
+        "Physical office secured",
+        "Local domain and email live",
+        "Cloud and data residency configured",
+        "Laptops and endpoints deployed"
+      ],
+      "group_mm6bxt6e": [
+        "Country head appointed",
+        "Key hires in seat",
+        "Work passes and visas approved",
+        "Local HR policy pack adopted"
+      ],
+      "group_mm6bx47c": [
+        "Local pricing set",
+        "Market collateral localised",
+        "First qualified pipeline",
+        "First revenue booked",
+        "Launch and PR executed"
+      ]
+    },
+    "derived_from": [
+      "sources/meetings/2026-06-04-singapore-setup-in-a-box.md",
+      "people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md"
+    ]
+  },
+  "dashboards": [
+    {
+      "dashboard_id": "12756939",
+      "name": "CEO Roll-up — all departments",
+      "kind": "PRIVATE",
+      "audience": "Bonaventure Wong + owning group",
+      "board_ids": ["5102452124", "5102452265", "5102452283", "5102452297", "5102452328", "5102452335", "5102452339", "5102452359", "5102452362", "5102452366", "5102452466"],
+      "widgets": [
+        { "widget_id": "175423579", "kind": "CHART", "name": "Open vs closed per department", "filtered": true, "how": "stacked column, x-axis = board, stacked by Status. Needs no filter - it is complete as built." },
+        { "widget_id": "175423606", "kind": "BATTERY", "name": "Progress to Done — all departments", "filtered": true, "how": "done_text=Done, scoped to objective groups only so conventions items are excluded." },
+        { "widget_id": "175423664", "kind": "LISTVIEW", "name": "Blockers across all boards", "filtered": false, "manual_filter_required": "Status is any of Blocked, At risk" },
+        { "widget_id": "175423678", "kind": "LISTVIEW", "name": "Waiting on me", "filtered": false, "manual_filter_required": "Waiting on is Bonaventure Wong" },
+        { "widget_id": "175423694", "kind": "LISTVIEW", "name": "Past due", "filtered": false, "manual_filter_required": "Target date is in the past AND Status is not Done" }
+      ]
+    },
+    {
+      "dashboard_id": "12756940",
+      "name": "Euclid — combined view (IT & Ops + PJ Office)",
+      "kind": "PRIVATE",
+      "audience": "Euclid Wong + owning group",
+      "purpose": "The single-person roll-up required when one head runs more than one department. Objectives stay on the department boards; this only reads them.",
+      "board_ids": ["5102452328", "5102452366"],
+      "widgets": [
+        { "widget_id": "175423956", "kind": "CHART", "name": "Open vs closed — IT & Ops and PJ Office", "filtered": true },
+        { "widget_id": "175423723", "kind": "LISTVIEW", "name": "Euclid — open objectives and blockers across both boards", "filtered": false, "manual_filter_required": "Status is any of Not started, On track, At risk, Blocked" }
+      ],
+      "access_note": "Euclid is not yet a subscriber on this dashboard - add him so it appears in his sidebar."
+    }
+  ],
+  "per_head_morning_views": {
+    "$comment": "Implemented as filtered BOARD VIEWS rather than dashboards. monday.com's API cannot filter dashboard widgets (create_widget's filter argument is documented 'WORKS ONLY IN BOARD VIEWS'), but board views filter correctly. Each head opens their own board; privacy already scopes them to it.",
+    "views_per_board": [
+      { "key": "morning", "name": "Morning view — open objectives", "filter": "obj_status any_of [5,7,0,2]", "sort": "target_date asc", "note": "Overdue floats to the top because the sort is ascending on target date." },
+      { "key": "blockers", "name": "Blockers & risks", "filter": "obj_status any_of [0,2]", "sort": "target_date asc" }
+    ],
+    "euclid": "Uses dashboard 12756940 instead, because his objectives span two boards.",
+    "bonus": "monday.com's built-in My Work surface already gives every head their own objectives across boards, because Owner is a people column. No build needed."
+  },
+  "conventions_item": {
+    "name": "Conventions — view-only board, objectives only. Do not edit by hand.",
+    "group_id": "group_mm6bh6fm",
+    "status": null,
+    "status_note": "Deliberately blank so the item counts as neither open nor closed in any status filter or chart.",
+    "body_location": "posted as an item update on each board's conventions item",
+    "version": "v1 — 2026-08-18"
+  },
+  "reset_record": {
+    "date": "2026-08-18",
+    "deleted_workspace": { "id": "7109300", "name": "Management 1-1s" },
+    "deleted_boards": [
+      { "id": "5100676902", "name": "1-1 · Jon Austin", "items": 25 },
+      { "id": "5100676894", "name": "1-1 · Ann Greed", "items": 22 },
+      { "id": "5100676901", "name": "1-1 · Andrew Soane", "items": 21 },
+      { "id": "5100676691", "name": "1-1 · Michael Bruck", "items": 20 },
+      { "id": "5100676899", "name": "1-1 · Joyce Woo", "items": 20 },
+      { "id": "5100676895", "name": "1-1 · Theresa Wong", "items": 18 },
+      { "id": "5100824326", "name": "1-1 · PJ Office", "items": 15 },
+      { "id": "5100676891", "name": "1-1 · Euclid Wong", "items": 10 },
+      { "id": "5100676904", "name": "1-1 · Emma McCall", "items": 9 },
+      { "id": "5100676779", "name": "Build Vibe app", "items": 0 },
+      { "id": "5098664292", "name": "Build Vibe app (Main workspace)", "items": 0 }
+    ],
+    "deleted_items_total": 160,
+    "already_deleted_before_this_pass": { "id": "5100634969", "name": "CEO 1:1 Meetings", "items": 42 },
+    "recovery": "monday.com trash retains deleted boards ~30 days (Admin > Trash). Restore the workspace before restoring boards into it. Window closes approximately 2026-09-17.",
+    "could_not_delete": {
+      "board_ids": ["5100635516", "5100635517", "5100635519", "5100635520", "5100635521", "5100635522", "5100635523", "5100635524", "5100635526"],
+      "name": "Subitems of CEO 1:1 Meetings",
+      "items": 0,
+      "reason": "delete_board returns INTERNAL_SERVER_ERROR / DOWNSTREAM_SERVICE_ERROR for orphaned system subitem boards whose parent board is already deleted. Normal boards delete fine - Build Vibe app in the same call succeeded. Needs manual deletion in the monday.com UI, or can be left as harmless residue in Main workspace."
+    }
+  },
+  "known_api_limits": [
+    "Closed/private workspaces require Enterprise; this Pro account can only create open workspaces. Board-level privacy is the enforcement point.",
+    "Dashboard widgets cannot be filtered via the API - create_widget's filter argument is documented 'WORKS ONLY IN BOARD VIEWS'. Three roll-up listview widgets need their filter set once in the UI; their names state the filter to apply.",
+    "There is no update_widget mutation - change a widget by delete_widget then create_widget.",
+    "labels_colors is ignored on create_column for status columns; the label ID selects the colour from a fixed palette (0 orange, 1 green, 2 red, 3 dark blue, 4 purple, 5 grey, 6 dark green, 7 bright blue, 9 yellow, 15 lime, 16 turquoise, 17 mid grey, 18 brown, 19 dark orange).",
+    "Deleted column IDs stay reserved on the board and cannot be reused.",
+    "Column order cannot be set via the API after creation; set column_order per board view instead.",
+    "The MCP create_widget and create_dashboard tools HTML-escape '&' in names. Use raw GraphQL (all_monday_api) for names containing '&', and pass widget settings as a JSON object, not a JSON string.",
+    "view-only is a convention, not a monday.com permission. A board subscriber with edit rights can still edit. The conventions item states the rule; the enforcement is that only agents write."
+  ],
+  "not_built_deliberately": [
+    "Objective content beyond the Singapore skeleton - arrives via the rebuilt skill and CEO review meetings.",
+    "Budget layer on the department boards - deferred until Steve (CFO side) and John are onboard.",
+    "KPI alerts and proactive suggestions - part of the skill rebuild, which must run on a schedule rather than manually.",
+    "Cross-board dependency (board_relation) columns for interdependencies - interdependencies are named in the Blocker text for now. Revisit once real objectives exist to link."
+  ]
+}
