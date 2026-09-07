@@ -1,5 +1,5 @@
 ---
-type: vendor
+type: Customer
 title: Oue Properties
 slug: oue-properties
 created: 2026-06-16
@@ -7,10 +7,11 @@ updated: 2026-06-16
 status: active
 confidence: low
 sources: []
-related: [vault-maintenance-review]
+related:
+  - vault-maintenance-review
 audience: department
 captured_by: bonaventure-wong
-departments: [office-of-ceo]
+departments: []
 ---
 # Oue Properties
 
