@@ -7,14 +7,10 @@ updated: 2026-06-05
 status: active
 confidence: low
 sources: [2026-06-05-stanley]
-  - 2026-06-05-stanley
-related:
-  - bonaventure-wong
-  - asset managment
+related: []
 audience: department
 captured_by: bonaventure-wong
-departments:
-  - shareholder
+departments: []
 ---
 # 71 Capital
 

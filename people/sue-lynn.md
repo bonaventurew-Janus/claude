@@ -4,7 +4,7 @@ title: Sue Lynn
 slug: sue-lynn
 created: 2026-05-12
 updated: 2026-05-12
-departments: [office-of-ceo]
+departments: []
 status: stub
 confidence: low
 sources: []
