@@ -1,7 +1,7 @@
 ---
 type: pulse
 title: POC economics stated in full to two Singapore prospects on the same day
-slug: 2026-09-03-poc-economics-stated-in-full-to-two-prospects
+slug: poc-economics-stated-in-full-to-two-prospects
 created: 2026-09-06
 updated: 2026-09-06
 audience: department
@@ -12,7 +12,6 @@ captured_by: claude
 sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-03-kuo-international-second-meeting, janus-digital-poc-journey-one-pager-sept-2026]
 related: [poc-journey, oue, keppel, janus-digital-singapore, joyce-woo]
 ---
-
 # POC economics stated in full to two Singapore prospects on the same day
 
 On 3 September 2026 Janus ran two prospect meetings in Singapore within two hours of each other — [[oue]] at 09:19 and Kuo International at 11:14 — and in both stated the commercial model out loud rather than deferring it. Combined with the September one-pager (`janus-digital-poc-journey-one-pager-sept-2026`), this is the first time the full economics are legible in the vault:

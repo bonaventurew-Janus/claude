@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-13-marketing, 2026-09-03-oue-janus-platform-pitch-poc-terms]
+sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-13-marketing]
 captured_by: bonaventure-wong
 status: active
 updated: 2026-09-06
@@ -27,5 +27,5 @@ This sharpens rather than reverses the April 2026 positioning above. The public 
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`

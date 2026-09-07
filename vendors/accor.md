@@ -6,7 +6,7 @@ created: 2026-02-19
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-09-03-kuo-international-second-meeting, 2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-11-simar-bonaventure, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call]
+sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-11-simar-bonaventure, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc-janus, 2026-03-25-rhc, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-02-19-sweden-call]
 related: [rixos-saadiyat-island, janus-digital-case-study-03-hotels-hospitality-v3, poc-journey]
 audience: department
 captured_by: bonaventure-wong

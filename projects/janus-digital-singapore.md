@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
-sources: [janus-digital-csuite-introduction-sept-2026, janus-digital-poc-journey-one-pager-sept-2026, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-03-kuo-international-second-meeting, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
+sources: [jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
 related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo, poc-journey, oue, keppel, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -63,10 +63,6 @@ Two prospect meetings on 2026-09-03 ([[oue]] and Kuo International) plus the Sep
 
 ## Sources
 
-- [[janus-digital-csuite-introduction-sept-2026]] — `sources/misc/janus-digital-csuite-introduction-sept-2026.md`
-- [[janus-digital-poc-journey-one-pager-sept-2026]] — `sources/misc/janus-digital-poc-journey-one-pager-sept-2026.md`
-- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
-- [[2026-09-03-kuo-international-second-meeting]] — `sources/meetings/2026-09-03-kuo-international-second-meeting.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`

@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: The AI that runs real buildings
+source_url: 
+authors: []
+captured_at: "2026-09-07T08:08:53Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-uk-client-one-pager-aug-2026-v13.md
+swept_at: "2026-09-07T08:08:53Z"
+---
+
 # The AI that runs real buildings
 
 **Janus Digital GB · Client Summary · August 2026**

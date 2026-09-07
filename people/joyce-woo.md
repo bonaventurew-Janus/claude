@@ -7,7 +7,7 @@ updated: 2026-09-06
 departments: [office-of-ceo]
 status: active
 confidence: high
-sources: [janus-digital-csuite-introduction-sept-2026, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-03-kuo-international-second-meeting, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: [janus-digital-singapore, oue, keppel, poc-journey, bonaventure-wong, certification-programme]
 audience: department
 captured_by: bonaventure-wong

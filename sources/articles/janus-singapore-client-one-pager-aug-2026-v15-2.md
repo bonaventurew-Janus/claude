@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-singapore-client-one-pager-aug-2026-v15
+source_url: 
+authors: []
+captured_at: "2026-09-07T08:08:53Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-singapore-client-one-pager-aug-2026-v15.md
+swept_at: "2026-09-07T08:08:53Z"
+---
+
+# janus-singapore-client-one-pager-aug-2026-v15
+
 |The AI that runs real buildings piloting in Singapore, launching in the UK. POWERED B Y JANUS DIGITAL|JANUS DIGITAL SINGAPORE · CLIENT SUMMARY · AUGUST 2026|||Janus Digital unifies all assets’ existing systems into one platform, runs the day-to-day operation autonomously, and turns the building’s operating data into live, audit-grade financial data the owner can act on. People keep the big decisions; the platform handles the rest. Live in the Middle East,||Real-time micro-adjustments, second by second; behind that, the platform models the whole building continuously.||||REAL ASSET INTELLIGENCE OUTCOME-BASED · NO CAPEX|
 |---|---|---|---|---|---|---|---|---|---|---|
 |24,960 Operating decisions a day, one every 3.5 seconds||||1,920 Whole-building strategies modelled every 24 hours, 96 presented||||<5 min||Alarm response, down from one to three hours|

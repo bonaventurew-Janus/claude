@@ -11,7 +11,7 @@ captured_by: claude
 departments: [office-of-ceo]
 countries: [sg]
 confidence: high
-sources: [janus-digital-poc-journey-one-pager-sept-2026, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-03-kuo-international-second-meeting, janus-digital-csuite-introduction-sept-2026]
+sources: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 related: [keppel-poc, oue, janus-digital-singapore, meos, certification-programme, capital-land-poc, round-hill-uk-poc]
 ---
 
@@ -96,3 +96,7 @@ The 70/30 split only has meaning against an agreed baseline, and in practice the
 - The written model has no stated treatment of a **material occupancy or use change** mid-term. Raised by a prospect on 2026-09-03 and answered only by pointing back at the benchmark process.
 - The US$12,000/month is described as running "forever". Whether that is contractually indefinite or subject to review is not documented anywhere in the vault.
 - Whether the POC contract and roll-out contract templates exist in final form is not recorded here.
+
+## Sources
+
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`

@@ -1,8 +1,26 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-uk-client-one-pager-aug-2026-v13
+source_url: 
+authors: []
+captured_at: "2026-09-07T08:08:53Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-uk-client-one-pager-aug-2026-v13.html
+swept_at: "2026-09-07T08:08:53Z"
+---
+
+# janus-uk-client-one-pager-aug-2026-v13
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Janus Digital — PAG client brief, August 2026</title>
+<title>Janus Digital GB — client summary, August 2026</title>
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
@@ -10,7 +28,7 @@
   body { font-family: Poppins, Arial, sans-serif; font-size: 8.7px; line-height: 12px;
          color: #2a3342; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; }
-  .inner { zoom: 0.914; padding: 22.0px 37.2px 0 37.2px; }
+  .inner { zoom: 0.994; padding: 20.2px 34.2px 0 34.2px; }
   b, strong { color: #17376e; font-weight: 700; }
   p { margin: 0; }
 
@@ -85,12 +103,12 @@
   table.map tr:last-child td { border-bottom: none; }
 
   /* worked example */
-  .flow { display: flex; align-items: stretch; margin-top: 5px; }
+  .flow { display: flex; align-items: stretch; margin-top: 5.5px; }
   .flow .card { flex: 1; min-width: 0; background: #f7f9fc; border: 1px solid #e3e7ee;
                 border-radius: 7px; padding: 7px 11px 8px; }
   .flow .card .n { font-size: 14.7px; line-height: 16px; font-weight: 700; color: #17376e; }
   .flow .card.green .n { color: #2e9e4f; }
-  .flow .card .d { margin-top: 2.5px; color: #6b7688; font-size: 8.8px; line-height: 10.6px; }
+  .flow .card .d { margin-top: 3px; color: #6b7688; font-size: 8.9px; line-height: 11px; }
   .flow .arrow { width: 34px; flex: none; text-align: center; color: #9aa7b4; font-size: 15px; padding-top: 20px; }
 
   /* trust */
@@ -124,13 +142,8 @@
   .footer .bottom .l b { color: #fff; }
   .footer .bottom .r { color: #a9b6ca; font-size: 8.8px; line-height: 13px; text-align: right;
                        white-space: nowrap; }
-
-  .kicker { color: #f2a33c; font-weight: 700; letter-spacing: 1.6px; font-size: 9px; margin-top: 4px; }
-  ul.arrows { list-style: none; margin: 4px 0 0; padding: 0; }
-  ul.arrows li { position: relative; padding-left: 12px; margin-top: 3px; }
-  ul.arrows li:before { content: "\25B8"; position: absolute; left: 0; top: -0.3px; color: #f2a33c; font-size: 9.5px; }
-  .plain { margin-top: 5px; }
-</style></head>
+</style>
+</head>
 <body>
 <div class="page">
   <div class="inner">
@@ -142,14 +155,13 @@
     <div class="rule"></div>
 
     <div class="meta">
-      <div class="who"><span>JANUS DIGITAL</span> &middot; PREPARED FOR PAG &middot; AUGUST 2026</div>
+      <div class="who"><span>JANUS DIGITAL GB</span> &middot; CLIENT SUMMARY &middot; AUGUST 2026</div>
       <div class="pill">OUTCOME-BASED &middot; NO CAPEX</div>
     </div>
 
-    <h1>The AI that runs real assets, proven in your portfolio</h1>
-    <div class="kicker">BUILT FOR OPERATORS OF REAL ASSETS</div>
+    <h1>The AI that runs real buildings</h1>
 
-    <p class="intro">Janus Digital unifies all assets&rsquo; existing systems into one platform, runs the day-to-day operation autonomously, and turns operating data into live, audit-grade financial data the owner can act on. People keep the big decisions; the platform handles the rest. It is already live inside your portfolio, and deployed across 10+ asset classes, including offices, malls, hotels, logistics and data centres.</p>
+    <p class="intro">Janus Digital unifies all assets&rsquo; existing systems into one platform, runs the day-to-day operation autonomously, and turns the building&rsquo;s operating data into live, audit-grade financial data the owner can act on. People keep the big decisions; the platform handles the rest. Live in the Middle East, piloting in Singapore, launching in the UK.</p>
 
     <div class="btsc">
       <div class="lead"><span class="lbl">POWERED BY JANUS DIGITAL</span> &nbsp;Real-time micro-adjustments, second by second; behind that, the platform models the whole building continuously.</div>
@@ -179,17 +191,8 @@
     <div class="cols">
       <div class="col">
         <div class="sec">
-          <h2><span class="num">01</span> &nbsp;PROVEN IN YOUR OWN PORTFOLIO</h2>
-          <div class="box">
-            Beijing Tongzhou Wanda Plaza (220,000 m&sup2;), in live trial operation since 28 November 2025, running on top of the incumbent systems with no rip-and-replace:
-            <ul class="arrows">
-              <li><b>10% additional energy savings</b> on an already-optimised baseline, while the system is still maturing.</li>
-              <li><b>US$88K verified NOI uplift;</b> US$1.3&ndash;1.5M valuation impact on this single asset at a 6&ndash;7% cap rate.</li>
-              <li><b>Incident response cut from ~15 minutes to under 60 seconds,</b> with 99% system fault detection.</li>
-              <li><b>Autonomous plant control running unmanned</b> at two plazas today.</li>
-            </ul>
-            <div class="plain">One plaza today; one data model that runs every asset the same way, across the 496-mall Newland estate and the wider PAG book.</div>
-          </div>
+          <h2><span class="num">01</span> &nbsp;HOW IT WORKS</h2>
+          <div class="box"><b>Four steps, no rip-and-replace.</b> The platform reads the meters, sensors and systems you already have; predicts and acts, ranking issues by impact; verifies every figure against the utility bill, with an unbroken audit log; and rolls up to live NOI and a portfolio view owners can trust. Additive to what you already run.</div>
         </div>
 
         <div class="sec">
@@ -221,40 +224,41 @@
           <div class="step">
             <div class="badge b4">4</div>
             <div><div class="t">THE OWNER&rsquo;S VIEW</div>
-              <div class="b">A portfolio roll-up your IC, LPs, lenders and auditors can rely on. The same trail feeds GRESB scoring and ISSB, TCFD, SFDR and CSRD disclosure: no separate ESG workstream.</div></div>
+              <div class="b">A portfolio roll-up your board, IC, lenders and auditors can rely on. The same trail feeds ISSB, TCFD, SFDR and CSRD disclosure: no separate ESG workstream.</div></div>
           </div>
         </div>
       </div>
 
       <div class="col">
         <div class="sec">
-          <h2><span class="num">04</span> &nbsp;WHERE IT LANDS ACROSS YOUR STRATEGY</h2>
+          <h2><span class="num">04</span> &nbsp;PROVENANCE &mdash; TRACED TO SOURCE</h2>
           <table class="map">
-            <tr><td class="k">Income-led Japan</td><td class="v">With rate normalisation, returns come from NOI growth, not yield compression. The platform converts operating performance into <b>verified NOI</b>, asset by asset.</td></tr>
-            <tr><td class="k">Value-add repositioning</td><td class="v">Energy and rating uplift on ageing towers <b>without hardware overhauls</b>: deployed in 14 days, mid-hold, no CapEx drag on the business plan.</td></tr>
-            <tr><td class="k">Retail at platform scale</td><td class="v">Proven at one plaza; the platform runs every mall the same way, and scattered operating knowledge becomes a <b>durable data asset</b>.</td></tr>
-            <tr><td class="k">Hotels &amp; operating assets</td><td class="v">Savings verified at property level against the utility bill itself, across hotels, logistics and data centres, <b>whoever operates</b>.</td></tr>
-            <tr><td class="k">Exit &amp; disclosure</td><td class="v">Audit-grade operating data at securitisation grade: the evidence base a <b>REIT exit</b>, a refinancing or a GRESB submission needs.</td></tr>
+            <tr><td class="k">Energy &amp; plant meters</td><td class="v">meter <i>&rarr;</i> mass-energy balance <i>&rarr;</i> NOI</td></tr>
+            <tr><td class="k">Building systems (BMS/HVAC)</td><td class="v">system data <i>&rarr;</i> optimisation <i>&rarr;</i> OpEx</td></tr>
+            <tr><td class="k">Sensor network</td><td class="v">sensor <i>&rarr;</i> risk detection <i>&rarr;</i> maintenance</td></tr>
+            <tr><td class="k">Utility bills</td><td class="v">provider <i>&rarr;</i> reconciliation <i>&rarr;</i> verified savings</td></tr>
+            <tr><td class="k">Audit log</td><td class="v">full data flow captured as evidence, open to your team at any time</td></tr>
           </table>
+          <div class="box orange"><b>Continuous drift monitoring.</b> Sub-meter sums are checked against the main meter and the utility bill; any slippage flags a leak or fault and re-verifies the baseline. The figures stand on the audit trail, not on our word.</div>
         </div>
 
         <div class="sec">
-          <h2><span class="num">05</span> &nbsp;VERIFIED, AND REPORTED AUTOMATICALLY</h2>
-          <div class="box orange"><b>Continuous drift monitoring.</b> Sub-meter sums are checked against the main meter and the utility bill; any slippage flags a leak or fault and re-verifies the baseline. The full data flow is captured in an audit log, open to your team at any time. The figures stand on the audit trail, not on our word.</div>
+          <h2><span class="num">05</span> &nbsp;REPORTING, AUTOMATED</h2>
           <div class="box blue"><b>90% reduction in time-to-report.</b> Reporting fully automated: 900+ hours a year of manual adjustment eliminated in our flagship pilot, every number reconciled before it reaches the board pack.</div>
         </div>
 
         <div class="sec">
-          <h2><span class="num">06</span> &nbsp;PROVEN ON LIVE ASSETS, BEYOND RETAIL</h2>
-          <div class="box green"><b>Grade-A office tower, Singapore (60,387 m&sup2;):</b> 96.8 kWh/m&sup2;&middot;yr adjusted EUI, about 16% under the Green Mark SLE cap; alarm response under 5 minutes.</div>
-          <div class="box green"><b>Beachfront resort, Abu Dhabi (84,511 m&sup2;):</b> US$395K saved a year, &minus;27% energy, 1.5-year payback, reconciled within &plusmn;5% of the owner&rsquo;s own bills.</div>
+          <h2><span class="num">06</span> &nbsp;PROVEN ON LIVE ASSETS</h2>
+          <div class="box green"><b>Flagship mall complex, North Asia (260,100 m&sup2;):</b> 10% energy savings on an already-optimised baseline, US$88K verified NOI uplift, US$1.3&ndash;1.5M valuation impact, repair response cut from ~15 minutes to under 60 seconds.</div>
+          <div class="box green"><b>Grade-A office tower, Southeast Asia (60,387 m&sup2;):</b> 96.8 kWh/m&sup2;&middot;yr adjusted EUI, about 16% under the local green-building energy cap; 35 of 37 platform-relevant points deliverable; alarm response under 5 minutes.</div>
+          <div class="box green"><b>Beachfront resort, Middle East (84,511 m&sup2;):</b> US$395K saved a year, &minus;27% energy, 1.5-year payback, reconciled within &plusmn;5% of the owner&rsquo;s own bills.</div>
         </div>
       </div>
     </div>
 
-    <div class="contact-foot"><b>Contact:</b> Joyce Woo, CEO, Janus Digital Singapore</div>
+    <div class="contact-foot"><b>Contact:</b> William Aitken, UK Advisor &nbsp;&middot;&nbsp; Bonaventure Wong, Co-founder and Global CEO</div>
 
-    <div class="foot-note">Prepared for PAG, August 2026 &middot; Tongzhou figures verified on the live deployment; other case figures verified on live, anonymised assets.</div>
+    <div class="foot-note">Client summary of the UK deck, August 2026 &middot; case figures verified on live, anonymised assets.</div>
   </div>
 
   <div class="footer">
@@ -272,7 +276,7 @@
     <div class="hrf"></div>
     <div class="bottom">
       <div class="l"><b>Janus Digital is the agentic AI platform that runs the world&rsquo;s real assets.</b></div>
-      <div class="r">Private &amp; confidential &middot; &copy; Janus Digital Global Singapore, 2026</div>
+      <div class="r">Private &amp; confidential &middot; &copy; Janus Digital Great Britain, 2026</div>
     </div>
   </div>
 </div>
