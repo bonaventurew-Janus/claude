@@ -22,6 +22,65 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-09-07 09:15] coo-boards | Routine test after the PR #4 merge — still cannot run
+
+PR #4 merged at 08:41Z, putting the skill, its config and this run log on `main` for the first
+time. That removed the cause of the two dead firings on 24 and 25 August. The Routine
+(`trig_01HLJcteuUWfj7b1EMYsCviG`) was re-enabled and test-fired by hand at 08:43:46Z to settle the
+two questions that were never reachable before.
+
+**Answer: a Routine session still gets no git repository.** The fired session ran for under two
+minutes, went idle, pushed nothing, and its `session_context` again carried no `sources` entry —
+the same signature as the August failures. Merging was necessary but not sufficient. The Routine is
+disabled again, before its 17:40Z fire, so it cannot push a misleading notification.
+
+The connector question stays formally unanswered, because the run never got far enough to reach it.
+`mcp_connections` on the trigger is empty, which is consistent with the earlier finding that this
+organisation cannot attach connectors to Routines created through the API.
+
+**Conclusion: an API-created Routine is a dead end for this job.** Two viable paths remain — create
+the Routine from the claude.ai Routines UI, where a repository and the monday.com connector can both
+be attached; or run it from the local janus-brain autopilot, which already has the vault on disk.
+
+---
+
+**A correction, recorded because the claim is now in this repository.**
+
+A command pushed to `.commands/pending/` at 09:01Z
+(`2026-09-07-090133-bonaventure-wong-declare-monday-connector.ps1`, authored by Jehada-Janusd)
+states that an unauthenticated Monday connector means "a run reads its meetings, writes nothing to
+Monday, and still reports success — which is what happened for the three applied runs in PR #4."
+
+**The three applied runs in PR #4 did write to Monday.** Checked against the live boards this
+morning, item by item rather than by trusting the earlier tool responses. A sample, all still
+present with the exact values, blockers, sources and one-line item updates recorded at the time:
+
+| Item | Board | Written | State |
+|---|---|---|---|
+| Client-facing sales collateral pack delivered | Marketing | 2026-09-06 02:06Z | At risk |
+| CRM adopted as the client-relationship system of record | Marketing | 2026-09-06 02:06Z | At risk |
+| In-house HR, recruitment and payroll platform live | AI Office | 2026-09-06 02:06Z | On track |
+| Delivery team relocated to Singapore | Delivery & PMO | 2026-09-06 02:06Z | On track |
+| Keppel converted from POC to MSA + per-market SOW | Office of CEO | 2026-09-06 02:05Z | At risk |
+| Chief Platform Officer in seat | HR & People | 2026-09-06 02:06Z | Done |
+| Country head appointed | Singapore | 2026-09-06 02:06Z | On track |
+
+The diagnosis is very likely right about the machine it was written for, and the underlying failure
+mode it describes — a registered-but-unauthenticated connector that yields no tools while a run
+still reports success — is real and worth guarding against. What it gets wrong is the attribution:
+those runs came from a remote Claude Code session with an authenticated Monday connector, not from
+the local autopilot. Worth reconciling before the claim is treated as established, because "the
+boards were never written" and "the boards are current" lead to opposite decisions.
+
+Useful detail from the same command, for whoever sets up local runs: janus-brain v2.11.25 and later
+will register a token-authenticated Monday MCP by itself if a `MONDAY_API_TOKEN` is present in
+`~/.config/janus-brain/.env`, the same channel as `FIREFLIES_API_KEY` — no browser sign-in needed.
+
+- config drift: none new. The Country Template (`5102452383`) still carries `subtasks_mm6b33hm`.
+- boards: no changes this run. Nothing was written; this was a test of the runner, not a board run.
+
+---
+
 ## [2026-09-06 02:10] coo-boards | 15 meetings | direct-write (Fireflies backfill)
 
 You asked me to run `/janus-brain`. It is not installed in this environment — not in the local
