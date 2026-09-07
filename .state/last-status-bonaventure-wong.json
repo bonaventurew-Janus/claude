@@ -376,12 +376,12 @@
   "forensic_summary": {
     "issues_by_category_24h": {
       "classification": 0,
-      "config": 9,
-      "extraction": 11,
+      "config": 3,
+      "extraction": 7,
       "git": 0,
-      "lint": 29,
-      "mcp": 5,
-      "other": 4,
+      "lint": 18,
+      "mcp": 3,
+      "other": 2,
       "path": 0,
       "scope": 0,
       "security": 0,
@@ -535,8 +535,8 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 0,
-    "info": 53,
-    "warn": 5
+    "info": 29,
+    "warn": 4
   },
   "lint": {
     "broken_wikilinks": 57,
@@ -688,7 +688,7 @@
       "laptop_file": 2791
     },
     "done": 927,
-    "drained_at": "2026-07-16T08:05:10.049855+00:00",
+    "drained_at": null,
     "est_days_to_drain": 0.0,
     "failed": 0,
     "in_progress": 0,
@@ -696,6 +696,11 @@
     "skipped": 1864
   },
   "recent_issues": [
+    {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
     {
       "category": "lint",
       "severity": "info",
@@ -715,36 +720,32 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
   ],
   "recent_log_tail": [
-    "[2026-09-06 17:00:49] calling claude CLI",
-    "[2026-09-06 17:00:53] claude exit=1",
-    "[2026-09-06 17:00:53] WARN: claude usage/session limit reached \u2014 slice only PARTIALLY ingested this fire; see C:\\Users\\bonav\\.config\\janus-brain\\<file>.claude",
-    "[2026-09-06 17:00:53] degraded fire (claude -p sync failed (exit=1)): running native heal floor -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.heal",
-    "[2026-09-06 17:01:07] degraded fire: claude CLI unavailable \u2014 ran native heal floor (<file>.sh exit=0, log: C:\\Users\\bonav\\.config\\janus-brain\\<file>.heal)",
-    "[2026-09-06 17:01:07] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
-    "[2026-09-06 17:01:30] <file>.py exit=0",
-    "[2026-09-06 17:01:30] running <person> lint pass",
-    "[2026-09-06 17:01:30] <file>.py exit=1",
-    "[2026-09-06 17:01:30] running <person> QA pass",
-    "[2026-09-06 17:01:32] <file>.py exit=0",
-    "[2026-09-06 17:01:32] content publish blocked (realFailure=True lintCode=1 qaCode=0 blockers=0)",
-    "[2026-09-06 17:01:32] writing admin escalation summary",
-    "[2026-09-06 17:01:32] <file>.py exit=0",
-    "[2026-09-06 17:01:32] publishing health snapshot deterministically"
+    "[2026-09-07 12:00:05] start: headless sync",
+    "[2026-09-07 12:00:05] <person> <person>: <person> is <person> (autoSaveInterval=5)",
+    "[2026-09-07 12:00:05] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-07 12:00:08] <person>: converged on v2.11.22 (channel=stable)",
+    "[2026-09-07 12:00:08] <person>: re-exec with refreshed skill code",
+    "[2026-09-07 12:00:08] start: headless sync",
+    "[2026-09-07 12:00:08] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-07 12:00:08] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-09-07 12:00:09] running remote command queue worker",
+    "[2026-09-07 12:00:10] remote command queue worker exit=0",
+    "[2026-09-07 12:00:10] checking Claude CLI MCP/auth visibility",
+    "[2026-09-07 12:00:26] claude mcp list exit=0",
+    "[2026-09-07 12:00:40] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live, horizon=365d)",
+    "[2026-09-07 12:00:40] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
+    "[2026-09-07 12:00:40] rescan interpreter: C:\\Users\\bonav\\AppData\\Local\\Programs\\Python\\Python312\\<file>.exe"
   ],
   "rescan": {
     "cold_start": false,
     "fireflies_last_fetched_at": "2026-09-06T04:06:49.101007+00:00",
     "inbox_last_swept_at": "2026-06-14T13:30:00+00:00",
-    "laptop_last_walked_at": "2026-09-06T13:00:48.305669+00:00",
-    "obsidian_last_walked_at": "2026-09-06T13:00:48.305669+00:00"
+    "inbox_pending": 8,
+    "laptop_last_walked_at": "2026-09-07T08:00:40.738936+00:00",
+    "obsidian_last_walked_at": "2026-09-07T08:00:40.738936+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -767,8 +768,8 @@
     "scope_locked": true,
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
-  "skill_version": "v2.11.20",
-  "snapshot_at": "2026-09-06T13:01:32Z",
+  "skill_version": "v2.11.22",
+  "snapshot_at": "2026-09-07T08:00:40Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
