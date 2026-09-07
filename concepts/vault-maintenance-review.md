@@ -18,7 +18,6 @@ tags: [vault-maintenance, orphan-review, qa]
 This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence.
 
 ## Pages awaiting evidence
-- [[2026-06-04]] - `review/orphans/2026-06-04.md`
 - [[Clippings/Home]] - `review/orphans/clippings-home.md`
 - [[concepts/engineer-light]] - `review/orphans/concepts-engineer-light.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
@@ -73,11 +72,8 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/pdfs/jd-solution-architect]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-solution-architect.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/malaysia-vs-thailand-quick-comparison]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-malaysia-vs-thailand-quick-comparison.md`
 - [[people/bonaventure-wong/sources/laptop/sheets/quotation-topersagy-2servers-202601222324]] - `review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md`
-- [[people/bonaventure-wong/sources/laptop/slides/autonomous-intelligence-for-real-assets]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-autonomous-intelligence-for-real-assets.md`
 - [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
 - [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
-- [[projects/adia-wanda-pitch]] - `review/orphans/projects-adia-wanda-pitch.md`
-- [[projects/keppel-key-account]] - `review/orphans/projects-keppel-key-account.md`
 - [[vendors/big-deer]] - `review/orphans/vendors-big-deer.md`
 - [[vendors/cordell]] - `review/orphans/vendors-cordell.md`
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`

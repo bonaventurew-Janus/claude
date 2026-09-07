@@ -4,6 +4,8 @@ status: open
 target: vendors/ruben-brothers.md
 reason: needs semantic enrichment or real source links
 created: 2026-07-20
+swept: true
+swept_to: sources\articles\orphan-review-ruben-brothers.md
 ---
 # Orphan Review: Ruben Brothers
 

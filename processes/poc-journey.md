@@ -14,7 +14,6 @@ confidence: high
 sources: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 related: [keppel-poc, oue, janus-digital-singapore, meos, certification-programme, capital-land-poc, round-hill-uk-poc]
 ---
-
 # Janus Digital POC journey (NDA to roll-out, nine steps)
 
 The standard sales-to-delivery motion for a Janus Digital proof of concept, as written in `janus-digital-poc-journey-one-pager-sept-2026` (Sep 2026) and as delivered verbally to two prospects on 3 September 2026 ([[oue]] and Kuo International). Both tellings agree; the one-pager is the authoritative artefact and the transcripts are the corroboration.

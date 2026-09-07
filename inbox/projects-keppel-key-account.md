@@ -4,11 +4,11 @@ status: open
 target: projects/keppel-key-account.md
 reason: needs semantic enrichment or real source links
 created: 2026-07-20
-countries:
-  - Singapore
-tags:
-departments:
-  - Commercial
+countries: 
+tags: 
+departments: 
+swept: true
+swept_to: sources\articles\orphan-review-keppel-key-account.md
 ---
 # Orphan Review: Keppel Key Account
 

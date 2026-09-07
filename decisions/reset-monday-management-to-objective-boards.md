@@ -80,7 +80,3 @@ to specific speakers in the room.
 - Legal, BD & Partnerships and ISO were considered as boards and deferred — no
   head is in seat and on Monday yet, so their objectives sit on Office of CEO
   and Training & Certification respectively.
-
-## Sources
-
-- No meeting source. Recorded from the CEO's direct instruction on 2026-08-18.

@@ -4,10 +4,12 @@ status: open
 target: Clippings/Claude to Revit — Talk to Claude, Build in Revit.md
 reason: needs semantic enrichment or real source links
 created: 2026-07-21
+swept: true
+swept_to: sources\articles\orphan-review-claude-to-revit-talk-to-claude-build-in-revit-2.md
 ---
 # Orphan Review: Claude to Revit — Talk to Claude, Build in Revit
 
-Target: [[inbox/Claude to Revit — Talk to Claude, Build in Revit]]
+Target: `inbox/Claude to Revit — Talk to Claude, Build in Revit`
 
 ## Why This Needs Review
 
