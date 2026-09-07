@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "beat_at": "2026-09-07T06:54:12Z",
+ "beat_at": "2026-09-07T07:54:12Z",
  "person": "bonaventure-wong",
  "host": "Janus-CEO",
  "platform": "Windows 11",
  "healthy": true,
  "sync": {
   "status": "fresh",
-  "last_status_age_hours": 17.88,
+  "last_status_age_hours": 18.88,
   "stale_threshold_hours": 26,
   "run_state": "none",
-  "lock_age_hours": 17.9,
+  "lock_age_hours": 18.9,
   "scheduler": "loaded"
  },
  "skill_version": "v2.11.20",
  "self_update": {
   "installed": "v2.11.20",
-  "target": "v2.11.20",
+  "target": "v2.11.22",
   "channel": "stable",
   "blocked_reason": null,
   "auto_update": true,
   "opted_out": false,
   "fetch_error": null,
   "bootstrap_dir": "C:\\Users\\bonav\\Documents\\janus-brain-bootstrap",
-  "version_lag": null
+  "version_lag": "v2.11.20 -> v2.11.22"
  },
  "watchdog": {
   "action": "none",
