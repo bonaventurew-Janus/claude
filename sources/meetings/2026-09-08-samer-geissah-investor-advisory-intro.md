@@ -115,7 +115,6 @@ Bonaventure Wong reconnected with Samer Geissah - a contact of 21 years, now Chi
 ## Tool mentions
 
 - [[obsidian]] — knowledge-graph tool both sides use; Samer showed his personal vault and Bonaventure described an enterprise-level compartmentalised version
-- [[hermes]] — coding-agent wrapper Samer runs behind his Android personal-assistant app
 - [[deepseek]] — one of the eastern models in Samer's multi-provider stack behind Hermes
 - [[glm]] — one of the eastern models in Samer's multi-provider stack behind Hermes
 - [[aws]] — cloud platform for the UAE tech hub's English-language transformation of the platform away from China-based providers

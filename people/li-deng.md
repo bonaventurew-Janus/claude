@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-christos-bonaventure]
+sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,17 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
+  - Evidence: -officer figure formerly of Microsoft, then Citadel (rendered "Lee D" here; recorded as **Li Deng** in `2026-08-20-keppel-janus-partnership-nda-poc` — same claim, still unverified)
+- [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`
+  - Evidence: of London; operators needing to exit). - AI leadership additions (as stated, unverified): Li Deng — described as former Microsoft global AI leader, then Citadel — joining the resea
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: Abu Dhabi, agentic-AI trading platform)** — Jehad sits on the board; chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTec
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+  - Evidence: ogressively fine-tuned (stated by @bonaventure-wong; confidence: medium) - Key AI talent: Li Deng (former Microsoft Global AI officer, ex-Citadel) sits on the board; Bonaventure is
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: ategic investors. - Incoming AI talent: **Ahmed Altwazi** (ex-Apple, Chief AI Officer); **Li Deng** (ex-Microsoft, advisory) — announcement pending. --- ## 7. Platform architecture
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+  - Evidence: nt (announcement pending)** - **Ahmed Altwazi** — ex-Apple, incoming Chief AI Officer - **Li Deng** — ex-Microsoft, advisory board **External / advisory** - **Ned Lowe** — MISSION+
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+  - Evidence: review checkpoint. - **AI talent:** Ahmed Altwazi (ex-Apple, incoming Chief AI Officer); Li Deng (ex-Microsoft, advisory board) — public announcement pending readiness. - **UK whit

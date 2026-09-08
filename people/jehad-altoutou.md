@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-12-finance, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-04-08-clo-discussion, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-08-iso-implentation, 2026-06-17-druul-creative-work, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-03-emma-mccall, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion, 2026-05-18-ai-native-ceo, 2026-05-05-singapore-market, 2026-04-06-ai-native-ceo]
+sources: [2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,23 +38,16 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
 ## Sources
 
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+  - Evidence: s: tax brackets, Accessify, authoritative source, MOHRE, payroll compliance - Evidence: Jehad Altoutou: So we need to rely on one source that he recommends. - [ ] @jehad-altoutou F
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+  - Evidence: s://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+  - Evidence: y so they are ready for tomorrow's panel. - @HR recruitment team (Mikel and Matthews with Jehad Altoutou) Design reusable assessment checkpoints - automated or test-based - that ca
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+  - Evidence: ides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the Keppel POC recordin
+- [[2026-07-13-ai-native-ceo]] — `sources/meetings/2026-07-13-ai-native-ceo.md`
+  - Evidence: # AI Native - CEO **Date:** 2026-07-13 **Attendees:** Jehad Altoutou, Bonaventure Wong **Duration:** 53 min **Fireflies:** [original meeting](https://app.fire
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+  - Evidence: M93GJ0) --- ## Summary Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, with Michael on the Dubai side) on Bonaventure's onboarding to the Prime Radi
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+  - Evidence: 3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Pri

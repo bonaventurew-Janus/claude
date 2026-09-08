@@ -87,3 +87,7 @@ Generated from queue failures and run issues. Automatic actions still follow the
   - Recommendation: Needs review; no safe automatic fix matched.
 - **manual / privacy-review** - 4 published decision pages cite a source meeting that exists only in gitignored private/
   - Recommendation: Needs curator review before promotion or sharing.
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

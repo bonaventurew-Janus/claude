@@ -38,7 +38,7 @@ transcript_unavailable: true
 
 ## Decisions
 
-(populated by meeting parser — list of `[[decision-slug]]` with one-line description)
+(populated by meeting parser — list of `decision-slug` with one-line description)
 
 ## Action items
 
@@ -86,4 +86,3 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M1B6YHW3H90H7ZKGJG
 ## Transcript Status
 
 This meeting has no transcript available in Fireflies, so Janus Brain cannot produce a reliable meeting digest from it. The meeting was checked and skipped instead of being retried indefinitely.
-
