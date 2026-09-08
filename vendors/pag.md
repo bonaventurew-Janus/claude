@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-09-06
 status: active
 confidence: medium
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, 2026-02-06-pj-meeting, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
 related: [pacific-alliance-group, wanda, wanda-group, wanda-pilot, wanda-portfolio, janus-digital-singapore, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,8 @@ PAG-branded variants of all three case studies (`PAG_JanusDigital_Case01/02/03`,
 
 ## Sources
 
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

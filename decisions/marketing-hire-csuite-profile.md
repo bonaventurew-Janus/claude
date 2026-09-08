@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ Janus is selling alert systems and AI-driven operational intelligence to asset o
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

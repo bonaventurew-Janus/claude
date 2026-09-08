@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-27-it-meeting, 2026-02-06-pj-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,3 +29,14 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`

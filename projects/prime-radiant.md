@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [ai-office, office-of-ceo]
-sources: [2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo]
 related: [institutional-memory-wiki, janus-brain-bootstrap, department-federation, ai-native-saas-product, singapore-white-paper, janus-real-asset-intelligence, jehad-altoutou]
 audience: department
 captured_by: bonaventure-wong
@@ -45,6 +45,8 @@ Janus's institutional-memory system: a knowledge base that turns a firm's own wo
 
 ## Sources
 
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

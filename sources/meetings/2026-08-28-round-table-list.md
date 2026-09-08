@@ -13,6 +13,9 @@ audience: department
 departments: [office-of-ceo]
 sensitivity: dept
 sensitivity_confidence: 0.8
+parser_version: 5
+parsed_at: 2026-09-08T08:24:52Z
+transcript_unavailable: true
 ---
 
 # Round table list

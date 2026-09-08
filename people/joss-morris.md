@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
-  - Evidence: fireflies.ai/view/01KT1RPA9SKP2P46VRCT12526A) --- ## Summary Bonaventure Wong met with Joss Morris of Nelsons Legal (an external Cayman law firm affiliated with Trafalgar) to scope

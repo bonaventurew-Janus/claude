@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, 2026-02-19-sweden-call, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
+sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, 2026-03-05-uk, 2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,11 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-  - Evidence: ; risk of indefinite engagement as benchmarking exercise. (stated by @bonaventure-wong) - Li Dung unavailable for model benchmark university partnership (next four weeks busy). (st
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
-  - Evidence: our Tsinghua PhDs. (stated by @bonaventure-wong) - Singapore's AI talent pool is weak per Li Dung's recruiting trip; even local professors said quality talent is not findable there
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-  - Evidence: the 10-account free limit) and is likely to wind down. (stated by @bjorn-niclas) - Hired Li Dung (former Microsoft / Citadel AI officer) to help build the model team and recruit to
-- [[feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]] — `people/bonaventure-wong/sources/laptop/pdfs/feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25.md`
-  - Evidence: uilding up a team. But in my other company, the head of AI, the chief AI officer there is Li Dung. L I D E N G. He was the former AI officer for Microsoft Global. Speaker 3 - 45:34

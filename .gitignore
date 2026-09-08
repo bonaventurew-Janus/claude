@@ -144,3 +144,10 @@ detected-desktop-mcps.json
 # Canonical destination for confidential artifacts routed out of the visible
 # tree. Directory-scoped by design: no filename can escape it.
 /_confidential/
+
+# Root-level _media/ (Claude, 2026-09-08). The quarantine rule above only covers
+# people/*/.incoming/, so extraction media dumped at the VAULT ROOT bypassed it
+# entirely. Three empty orphan stubs reached origin this way; their filenames
+# alone disclose a named employee's signed employment contract and signed Keppel
+# legal agreements. Directory-anchored so no filename can escape.
+/_media/

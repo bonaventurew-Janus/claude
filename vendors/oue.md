@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-09-06
 status: active
 confidence: medium
-sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, oue-reit-introduction-july-26, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: [oue-properties, keppel, meos, poc-journey, jll, joyce-woo, janus-digital-singapore, wanda-pilot, rixos-saadiyat-island]
 audience: department
 captured_by: bonaventure-wong
@@ -50,6 +50,10 @@ Per `2026-09-03-oue-janus-platform-pitch-poc-terms`: Janus's global CEO and Sing
 
 ## Sources
 
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

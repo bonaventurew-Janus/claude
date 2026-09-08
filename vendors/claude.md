@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-druul-creative-work, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-11-simar-bonaventure, 2026-05-11-townhall, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd-3, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-competitor-charts, janus-digital-chief-legal-officer-jd, janus-clo-job-description]
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-27-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-druul-creative-work, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-11-simar-bonaventure, 2026-05-11-townhall, 2026-04-27-marketing-ceo, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-02-19-sweden-call, 2026-02-18-hiring-for-ai-native-office, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd-3, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-competitor-charts, janus-digital-chief-legal-officer-jd, janus-clo-job-description]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,6 +21,8 @@ Janus deliberately stays model-agnostic, continuously benchmarking Claude agains
 
 ## Sources
 
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

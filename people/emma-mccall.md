@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-  - Evidence: # Emma McCall - Head of Certification/Training **Date:** 2026-06-03 **Attendees:** [[rosa-wu]], [[mich

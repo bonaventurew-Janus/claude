@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-15-catchup-grey-b]
+sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
-  - Evidence: fireflies.ai/view/01KTZ4N8Z7PZ7AACH9GEM5GQ1D) --- ## Summary Strategic discussion with Steve Gray (external tech/gaming expert) on Janus's AI-driven real estate optimization platfo

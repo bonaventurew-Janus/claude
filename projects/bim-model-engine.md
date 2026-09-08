@@ -1,0 +1,42 @@
+---
+type: project
+title: Bim Model Engine
+slug: bim-model-engine
+created: 2026-08-13
+updated: 2026-08-13
+status: active
+owner: bonaventure-wong
+departments: []
+sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+related: []
+audience: department
+captured_by: bonaventure-wong
+---
+# Bim Model Engine
+
+Project stub. Replace this notice with real content as the project develops.
+
+## Goal
+
+(What outcome does this project drive? One paragraph.)
+
+## Key decisions
+
+(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+
+## Status
+
+- (planning | active | on-hold | shipped | archived) — current snapshot
+- (Recent milestones, blockers)
+
+## Open questions
+
+- (Things the owner needs to resolve.)
+
+## Related projects
+
+- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+## Sources
+
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

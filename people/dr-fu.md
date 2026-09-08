@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-23-singapore-2, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-05-22-stanley, 2026-05-12-singapore-ceo, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
-  - Evidence: view (then on to the investor). - [ ] @bonaventure-wong Week of 5 July in Singapore: meet Dr Fu, and (via Andrew's intro) Morgan Stanley Real Estate; chase JLL, Shangri La, RAD/Acc
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: f each local entity, starting with Singapore (live, investors Guang Ong and Christina Ong/Dr Fu) then UK next, targeting 10 countries by year-end and 60 countries / $5-10B ARR in ~
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

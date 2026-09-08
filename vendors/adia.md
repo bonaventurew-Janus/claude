@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-05-stanley, 2026-06-03-nelsons-legal, 2026-05-22-stanley, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-09-jll-ceo, 2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital, 2026-02-09-christos-bonaventure, 2026-02-06-pj-meeting, janus-thread-handoff, janus-project-handover, janus-knowledge-handover, pag-private-equity-research-outline]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-05-stanley, 2026-06-03-nelsons-legal, 2026-05-22-stanley, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-14-adia, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-09-jll-ceo, 2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital, 2026-02-09-christos-bonaventure, 2026-02-06-pj-meeting, janus-thread-handoff, janus-project-handover, janus-knowledge-handover, pag-private-equity-research-outline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

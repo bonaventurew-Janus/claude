@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-05-22-stanley, 2026-05-12-singapore-ceo, 2026-05-12-marketing-ceo, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-05-22-stanley, 2026-05-12-singapore-ceo, 2026-05-12-marketing-ceo, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

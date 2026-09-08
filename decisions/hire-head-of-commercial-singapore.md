@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-18-marketing-ceo, country-head-of-commercial-jd]
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: [2026-05-18-marketing-ceo, singapore-first-recruitment-strategy, hold-global-recruitment-focus-singapore, singapore-hiring, lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 - The role was scoped in an updated JD (2026-06-09, [[country-head-of-commercial-jd]]): titled **Country Head of Commercial**, unifying BD, Sales and RevOps under a single in-market mandate, profit-contribution accountable, reporting solid-line to the Country CEO and functional-line to the global CCO.
 - The JD frames the profile as financial-data / fintech leadership (~15 years), reinforcing [[lead-with-financial-data-layer]].
 - Tracked under [[singapore-hiring]].
+
+## Sources
+
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
