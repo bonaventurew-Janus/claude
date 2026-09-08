@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

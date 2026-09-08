@@ -6,7 +6,7 @@ created: 2026-06-11
 updated: 2026-06-11
 status: active
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

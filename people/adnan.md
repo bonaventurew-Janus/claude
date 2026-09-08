@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
-  - Evidence: Pass setup needed for bank account opening), and recruitment via Cary Consulting (contact Adnan) for the SG team. Bonaventure noted a Financial Controller candidate (ex-PwC, Irish,

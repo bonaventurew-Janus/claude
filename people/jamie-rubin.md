@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-townhall, 2026-03-05-uk, 2026-02-06-pj-meeting]
+sources: [2026-05-11-townhall, 2026-02-06-pj-meeting, 2026-03-05-uk]
 related: [round-hill-uk-poc, jamie-ruben]
 audience: department
 captured_by: bonaventure-wong
@@ -32,8 +32,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: so it is gated on either investment or UK funding/opening; a June meeting and a day with Jamie Rubin and Simon are planned. Bonaventure is courting Steve Monaghan (Tokyo-based) as
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-  - Evidence: no further dilution. The UK is the next market: he flies out March 19 to meet investors (Jamie Rubin, Richard Livingston, Duke of Westminster, plus Simon and David), the UK entity,
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
-  - Evidence: onts: an Oman royal-family investment/expansion meeting that afternoon, a UK meeting with Jamie Rubin on 8 March, a Singapore investor closing toward a ~10% stake / Series B (~200M
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

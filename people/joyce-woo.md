@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: high
-sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover, 2026-06-12-druul-proposals-reit-bd, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-12-finance, 2026-04-01-uk-market, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-19-finance, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-05-04-townhall, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-19-finance, 2026-05-12-finance, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-04-01-uk-market, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-06-23-singapore-2, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-06-singapore, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, 2026-04-03-janus-intro]
 related: [janus-digital-singapore, oue, keppel, poc-journey, bonaventure-wong, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -36,39 +36,48 @@ Named as the OUE REIT contact on the August 2026 client brief (`janus-oue-reit-v
 
 ## Sources
 
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-  - Evidence: ner reasoning: Phrased as a restated ask ('I asked you to locate the research paper') and Joyce Woo is the only distinctly labelled speaker who responds immediately afterwards. Med
-- [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
-  - Evidence: this call: it was a 25-minute Google Meet between Janus Digital's Bonaventure Wong (with Joyce Woo also on the invite) and Michael Riady, an Indonesia-based real-estate and AI inve
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-  - Evidence: plicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer. ## Decisions -
-- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
-  - Evidence: ("crossing the T's") before scaling beyond one building. ## People / entities mentioned Joyce Woo, Guang (investor), Keppel (Urban Solutions; HDB cooling), Shangri La, Morgan Stanl
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-  - Evidence: p.fireflies.ai/view/01KT0T054DPWE9PGXJ466PRH38) --- ## Summary Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker fo
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
-  - Evidence: ps://app.fireflies.ai/view/01KRADPYH078H71X4JB4BW33Q2) --- ## Summary Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a three-pillar 'message house' co
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-  - Evidence: he AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Prime Radiant knowledge platform. Four priority tracks w
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
-  - Evidence: /app.fireflies.ai/view/01KRCW77WP7HX4W8C6NTZFX9R8) --- ## Summary Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip arriving 18 May, agre
+- [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: investor. The central focus was shifting attention to Singapore as the first market, with Joyce Woo given ownership of the company 'setup in the box' (templates, NDA, Asana) on the
-- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQWCYVEM4HXCEWSCQJKSJJM8) --- ## Summary Joyce Woo debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore inves
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-  - Evidence: He confirmed Singapore is the current 100%-focus market while the UK launch is deferred. Joyce Woo, the new Singapore hire, stated her preference to use WeWork (leveraging consolid
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
+- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
+- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-  - Evidence: /app.fireflies.ai/view/01KQTN68WRDP3A688DDTMJGZDZ) --- ## Summary Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Sin
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-  - Evidence: .fireflies.ai/view/01KQBWM6N1Z2BVRQ0XK16W79RN) --- ## Summary Bonaventure Wong briefed Joyce Woo (joining the company full-time the following Monday, moving from her prior sharehol
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: h from sister company Persegi to Janus. They agreed marketing's first focus is Singapore (Joyce Woo joins 4 May), with branding/logo guidelines, social account ownership, a messagi
-- [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
-  - Evidence: EXT STEPS For questions and further discussion Joyce Woo CEO Singapore +65 9739 9118 joycew@janusd.com www.janusd.sg Bonaventure Wong Global CEO & Co-Founder +971 55 889 9168 bonav
-- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-  - Evidence: ; "micro-adjusts" not "monitors and optimises." --- ## 6. Key people / stakeholders - **Joyce Woo** — Singapore CEO (40 yrs institutional capital; started May 2026). *Leads all Jun
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-  - Evidence: **Bonaventure Wong** — Co-Founder & Global CEO - **Hamad Saeed Al Badi** — Co-Founder - **Joyce Woo** — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew**
-- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
-  - Evidence: rified outcomes.** --- ## 5. Key Colleagues & Stakeholders | Name | Role | |---|---| | Joyce Woo | Singapore CEO (40 yrs institutional capital; started May 2026) | | Andrew | CMO |
+- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`

@@ -7,7 +7,7 @@ updated: 2026-06-03
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-03-emma-mccall]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-06-03-emma-mccall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-  - Evidence: # Emma McCall - Head of Certification/Training **Date:** 2026-06-03 **Attendees:** [[rosa-wu]], [[mich

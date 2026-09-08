@@ -14,6 +14,13 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
+transcript_status: unavailable
+transcript_checked_at: "2026-09-08T13:19:26Z"
+meeting_qa_status: skipped_no_transcript
+meeting_qa_note: Fireflies recorded but produced no transcript (no speakers, no sentences)
+parser_version: 5
+parsed_at: 2026-09-08T13:19:53Z
+transcript_unavailable: true
 ---
 
 # Marketing -CEO
@@ -75,3 +82,8 @@ task_tracker: none
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M1AJ19KG73XMTFQVABW5BRX9)
+
+## Transcript Status
+
+This meeting has no transcript available in Fireflies, so Janus Brain cannot produce a reliable meeting digest from it. The meeting was checked and skipped instead of being retried indefinitely.
+

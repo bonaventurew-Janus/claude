@@ -6,7 +6,7 @@ created: 2026-05-04
 updated: 2026-05-04
 status: active
 confidence: low
-sources: [2026-05-12-singapore-ceo, 2026-05-04-townhall]
+sources: [2026-05-04-townhall, 2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`

@@ -7,13 +7,12 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-09-it-meeting, 2026-05-12-finance, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-19-finance, 2026-05-12-finance, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-nelsons-legal, 2026-05-18-marketing-ceo, 2026-05-12-singapore-ceo, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, 2026-03-27-tax-advice-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-08
 ---
-
 # Ann Greed
 
 ## Role
@@ -40,19 +39,22 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
-  - Evidence: ats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex boo
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: o fix inconsistent logo deployment. - @bonaventure-wong Onboard Andrew onto Airwallex via Ann Greed and confirm his London arrival date. - @team Sit down to define the marketing bu
 - [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
-  - Evidence: /app.fireflies.ai/view/01KNKJGSPEKR2VBGZNNQXDCV2S) --- ## Summary Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense i
-- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-  - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-  - Evidence: * — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew** — CMO - **Ann Greed** — Financial Controller - **Ting Wen Wong** — Company Manager - **Will** — BD *
-- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
-  - Evidence: Woo | Singapore CEO (40 yrs institutional capital; started May 2026) | | Andrew | CMO | | Ann Greed | Financial Controller | | Hamad Saeed Al Badi | Co-Founder | | Ting Wen Wong |
+- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`

@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,9 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-  - Evidence: tasks: keppel-bim-certification, keppel-poc - Dedupe search terms: BIM, POC buildings, Steve Gray, five buildings, Keppel - Evidence: jdg-cr03 DXB Office: Steve, I have five buildi
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: side the PJ team's dual-side support as the structural constraint - hence the push to get Steve Gray to roughly 80% self-sufficiency before the team relocates to Singapore in Octob
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
-  - Evidence: fireflies.ai/view/01KTZ4N8Z7PZ7AACH9GEM5GQ1D) --- ## Summary Strategic discussion with Steve Gray (external tech/gaming expert) on Janus's AI-driven real estate optimization platfo

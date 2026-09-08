@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [finance, office-of-ceo]
 countries: [sg, gb]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-12-finance, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
+sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-12-finance, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
 related: [janus-digital-singapore, uk-market-entry, investment-one-pager, 71-capital, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -49,9 +49,10 @@ As of 2026-09-06, per `janus-singapore-investor-deck-v21-with-cases` (cover June
 
 ## Sources
 
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`

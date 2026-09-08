@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-  - Evidence: ng), the existing internal CV/JD engine, and the job descriptions built with Rosa Wu that Matt is also using for the Singapore hires. Blocked on agreeing an acceptable fit-score th

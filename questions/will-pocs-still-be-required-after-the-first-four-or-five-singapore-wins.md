@@ -1,0 +1,39 @@
+---
+type: question
+title: "Will POCs still be required after the first four or five Singapore wins, once Ja"
+slug: will-pocs-still-be-required-after-the-first-four-or-five-singapore-wins
+created: 2026-09-01
+status: open
+audience: department
+captured_at: "2026-09-08T13:19:53.737843+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-09-01-south-point-poc-collateral-review]
+related: []
+---
+
+# Will POCs still be required after the first four or five Singapore wins, once Janus has momentum and credibility?
+
+## Context
+
+Bonaventure noted that global brands will likely always need a POC in either Singapore or London, but that within Singapore itself accumulated credibility might let Janus move straight to rollout. He carved out Pacific infrastructure and data centres as likely exceptions. Each POC is fully self-funded by Janus against a headcount-constrained delivery team, so the point at which POCs become optional directly determines sales cost, how fast the ten-buildings-by-March target can be hit, and whether the POC journey asset stays the central marketing deliverable.
+
+## Why This Matters
+
+Each POC is fully self-funded by Janus against a headcount-constrained delivery team, so the point at which POCs become optional directly determines sales cost, how fast the ten-buildings-by-March target can be hit, and whether the POC journey asset stays the central marketing deliverable.
+
+## Evidence
+
+> Bonaventure Wong: I don't know yet that if the POC will stop in Singapore after the four or five
+
+## Expected Answer
+
+Evidence from the first four or five Singapore POCs on whether prospects accepted reference cases in place of their own pilot, plus a decision on the qualifying threshold for skipping a POC.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-09-01-south-point-poc-collateral-review]]

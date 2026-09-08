@@ -7,7 +7,7 @@ updated: 2026-04-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-06-ai-native-ceo]
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
