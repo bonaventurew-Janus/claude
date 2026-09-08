@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Monday forum splits into a monthly town hall and a weekly C-suite session
 
 ## Decision

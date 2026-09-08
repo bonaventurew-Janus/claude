@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+  - Evidence: trategy call between Bonaventure Wong (Janus principal, speaking from the DXB office) and Bjorn Niclas, a prospective lead for the Sweden market. Bonaventure walked through the Jan

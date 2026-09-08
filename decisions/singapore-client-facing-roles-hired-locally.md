@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Client-facing Singapore roles must be local; technical delivery may be fly-in
 
 ## Decision

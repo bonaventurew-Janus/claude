@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+  - Evidence: g tracks (PM, Solution Delivery Consultant, Deployment Engineer) at roughly 85% complete: Lysander Liu owes back-ported format changes for the PM and SDC tracks by Tuesday 18 Augus

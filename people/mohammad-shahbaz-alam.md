@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
+  - Evidence: GFJJE64) --- ## Summary First-round interview between Bonaventure Wong (Janus CEO) and Mohammad Shahbaz Alam, a Hyderabad-based candidate with ~7 years of Slack experience, for a S

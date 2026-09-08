@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Present Janus as a standalone national entity in every market, independently audited
 
 ## Decision

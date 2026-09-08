@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus funds the proof of concept rather than billing the client
 
 ## Decision

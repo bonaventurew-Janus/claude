@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keep the marketing pipeline moving instead of pausing for a re-spec
 
 ## Decision

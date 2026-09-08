@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Add a live do-the-work AI assessment as a final interview stage
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Route the Keppel rollout through one Urban Solutions joint platform contract
 
 ## Decision

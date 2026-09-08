@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Five POCs per market, converted to revenue, as the country KPI
 
 ## Decision

@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+  - Evidence: to a shared enterprise knowledge graph with role-based permissions, to be wrapped by the incoming CTO. The conversation covered agent-as-a-service as a near-term product direction,

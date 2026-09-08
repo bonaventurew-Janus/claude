@@ -11,13 +11,13 @@
         "required_fields": 14,
         "slug_unique": 2,
         "source_immutability": 3,
-        "sources_resolve": 4,
+        "sources_resolve": 3,
         "type_set": 7,
-        "wikilinks_resolve": 57
+        "wikilinks_resolve": 132
       },
-      "errors": 21,
+      "errors": 54,
       "orphan_pages": 0,
-      "ran_at": "2026-09-07T13:05:23Z",
+      "ran_at": "2026-09-08T08:28:38Z",
       "sample_issues": [
         {
           "check": "frontmatter_present",
@@ -248,12 +248,6 @@
           "severity": "error"
         },
         {
-          "check": "sources_resolve",
-          "file": "decisions/cayman-island-holding-company-setup.md",
-          "message": "`sources:` entry `2026-06-09-finance` does not resolve to any vault file",
-          "severity": "warn"
-        },
-        {
           "check": "related_resolve",
           "file": "decisions/keep-term-sheet-simple.md",
           "message": "`related:` entry `2026-05-12-singapore-as-launch-market` does not resolve to any vault file",
@@ -302,28 +296,42 @@
           "severity": "error"
         },
         {
+          "check": "wikilinks_resolve",
+          "file": "people/david-brueckmann.md",
+          "message": "broken wikilink `[[Bonaventurew]]` — no note resolves to it (by slug, filename, or alias)",
+          "severity": "error"
+        },
+        {
+          "check": "wikilinks_resolve",
+          "file": "people/david-brueckmann.md",
+          "message": "broken wikilink `[[William Aitken]]` — no note resolves to it (by slug, filename, or alias)",
+          "severity": "error"
+        },
+        {
+          "check": "wikilinks_resolve",
+          "file": "people/david-brueckmann.md",
+          "message": "broken wikilink `[[David Brueckmann]]` — no note resolves to it (by slug, filename, or alias)",
+          "severity": "error"
+        },
+        {
           "check": "related_resolve",
           "file": "people/dhyey-m.md",
           "message": "`related:` entry `it-ops` does not resolve to any vault file",
           "severity": "warn"
-        },
-        {
-          "check": "related_resolve",
-          "file": "people/liu-ziyang.md",
-          "message": "`related:` entry `pm` does not resolve to any vault file",
-          "severity": "warn"
-        },
-        {
-          "check": "wikilinks_resolve",
-          "file": "people/shanley.md",
-          "message": "broken wikilink `[[alastair-sinclair]]` — no note resolves to it (by slug, filename, or alias)",
-          "severity": "error"
         }
       ],
       "top_offenders": [
         {
           "file": "sources\\meetings\\<file>.md",
-          "issues": 6
+          "issues": 10
+        },
+        {
+          "file": "people\\<file>.md",
+          "issues": 8
+        },
+        {
+          "file": "sources\\meetings\\<file>.md",
+          "issues": 8
         },
         {
           "file": "sources\\meetings\\<file>.md",
@@ -331,18 +339,10 @@
         },
         {
           "file": "sources\\meetings\\<file>.md",
-          "issues": 5
-        },
-        {
-          "file": "sources\\meetings\\<file>.md",
-          "issues": 5
-        },
-        {
-          "file": "sources\\meetings\\<file>.md",
-          "issues": 4
+          "issues": 6
         }
       ],
-      "warnings": 82
+      "warnings": 123
     },
     "paths": [
       "sources/meetings/2026-06-23-singapore-2.md",
@@ -405,17 +405,16 @@
       "decisions/singapore-treasury-vehicle.md",
       "decisions/xero-entity-setup.md",
       "people/bonaventure-wong.md",
-      "people/dhyey-m.md",
-      "people/liu-ziyang.md",
-      "people/shanley.md"
+      "people/david-brueckmann.md",
+      "people/dhyey-m.md"
     ],
     "qa": {
-      "auto_fixable": 69,
+      "auto_fixable": 73,
       "counts": {
         "blocker": 0,
         "error": 0,
-        "info": 65,
-        "warn": 4
+        "info": 70,
+        "warn": 3
       },
       "issues": [
         {
@@ -689,149 +688,163 @@
           "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
         }
       ],
-      "ran_at": "2026-09-07T13:05:24Z",
+      "ran_at": "2026-09-08T08:28:39Z",
       "status": "warn",
       "summary": {
-        "meeting_files": 117,
-        "meeting_manifests": 69,
-        "parsed_meetings": 109,
-        "source_refs_checked": 230,
-        "source_refs_unresolved": 3
+        "meeting_files": 127,
+        "meeting_manifests": 79,
+        "parsed_meetings": 119,
+        "source_refs_checked": 274,
+        "source_refs_unresolved": 2
       }
     },
     "run_issues": [
       {
-        "category": "other",
-        "counts": {
-          "people_with_matches": 95,
-          "updated": 116
-        },
-        "details": "Full report: .state/<file>.json",
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
         "phase": "phase-6.5",
-        "script": "link-people-evidence.py",
+        "script": "ensure-wikilink-stubs.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "95 people page(s) have <person> source evidence",
-        "ts": "2026-09-07T08:09:12Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "queued": 0,
-          "weak_stubs": 116
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "116 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-09-07T08:09:12Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "review_merge_candidates": 1
-        },
-        "details": "Review .state/<file>.json before applying --merge mappings.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "1 reviewed person merge candidate(s)",
-        "ts": "2026-09-07T08:09:12Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "ambiguous_stubs": 13
-        },
-        "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "13 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-09-07T08:09:12Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "generic_stubs": 2
-        },
-        "details": "",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-09-07T08:09:12Z"
-      },
-      {
-        "category": "extraction",
-        "counts": {
-          "candidates": 7
-        },
-        "details": "queue=.state/<file>.json",
-        "phase": "heal",
-        "script": "speaker-reconcile-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "7 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-09-07T08:09:13Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "archived": 0,
-          "auto_linked": 0,
-          "human_answers": 0,
-          "orphans_seen": 0,
-          "review": 0
-        },
-        "details": ".state/<file>.json",
-        "phase": "heal",
-        "script": "curate-orphans.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-09-07T08:09:15Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "failures": 0,
-          "steps": 19
-        },
-        "details": "<person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0. Full report: .state/<file>.json",
-        "phase": "maintenance",
-        "script": "maintenance-pass.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "deterministic maintenance pass completed",
-        "ts": "2026-09-07T08:09:16Z"
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
       },
       {
         "category": "lint",
         "counts": {},
-        "details": "Applied local maintenance repairs before <person> lint/QA. See .state/<file>.json.",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "deterministic maintenance pass complete",
-        "ts": "2026-09-07T08:09:16Z"
+        "summary": "unresolved wikilink left for QA: simar",
+        "ts": "2026-09-08T08:25:07Z"
       },
       {
         "category": "lint",
         "counts": {},
-        "details": "exit=1, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "<person> lint pass complete",
-        "ts": "2026-09-07T08:09:17Z"
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "concept <person> creation disabled; concept pages require <person> evidence",
+        "phase": "phase-6.5",
+        "script": "ensure-wikilink-stubs.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-08T08:25:07Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "errors": 19,
+          "total": 142,
+          "warnings": 123
+        },
+        "details": "",
+        "phase": "phase-8",
+        "script": "lint-vault.py",
+        "severity": "warn",
+        "suggested_fix": "",
+        "summary": "lint: errors=19 warnings=123",
+        "ts": "2026-09-08T08:25:13Z"
       },
       {
         "category": "extraction",
@@ -842,106 +855,73 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-09-07T08:09:18Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/<file>.json",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> QA pass complete",
-        "ts": "2026-09-07T08:09:18Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "exit=0, report at .state/escalations/",
-        "phase": "auto-sync",
-        "script": "headless-sync.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "<person> escalation summary complete",
-        "ts": "2026-09-07T08:09:19Z"
-      },
-      {
-        "category": "other",
-        "counts": {},
-        "details": "scope=bonaventure-wong status=ok duration=<file>.3982644s author=<email>",
-        "phase": "remote-command-queue",
-        "script": "_remote_command_queue.ps1",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "executed command 2026-09-07-090133-<person>",
-        "ts": "2026-09-07T13:00:31Z"
+        "ts": "2026-09-08T08:25:14Z"
       },
       {
         "category": "extraction",
         "counts": {},
-        "details": "",
-        "phase": "phase-2.5",
-        "script": "build-enrollment-queue.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)",
-        "ts": "2026-09-07T13:01:14Z"
+        "details": "file=sources/meetings/<file>.md; evidence={\"title\": \"Singapore\", \"slug\": \"2026-06-23-singapore-2\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "warn",
+        "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
+        "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
+        "ts": "2026-09-08T08:26:40Z"
       },
       {
         "category": "lint",
         "counts": {
-          "orphan_entities": 76,
-          "total_entities": 735
+          "orphan_entities": 70,
+          "total_entities": 773
         },
         "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
         "phase": "phase-6.5",
         "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "76 entity pages have zero source backlinks",
-        "ts": "2026-09-07T13:05:01Z"
+        "summary": "70 entity pages have zero source backlinks",
+        "ts": "2026-09-08T08:28:12Z"
       },
       {
         "category": "lint",
         "counts": {
-          "updated": 128
+          "updated": 11
         },
         "details": "",
         "phase": "phase-6.5",
         "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "128 entity pages got refreshed Sources sections",
-        "ts": "2026-09-07T13:05:01Z"
+        "summary": "11 entity pages got refreshed Sources sections",
+        "ts": "2026-09-08T08:28:12Z"
       },
       {
         "category": "other",
         "counts": {
-          "people_with_matches": 95,
-          "updated": 116
+          "people_with_matches": 108,
+          "updated": 131
         },
         "details": "Full report: .state/<file>.json",
         "phase": "phase-6.5",
         "script": "link-people-evidence.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "95 people page(s) have <person> source evidence",
-        "ts": "2026-09-07T13:05:18Z"
+        "summary": "108 people page(s) have <person> source evidence",
+        "ts": "2026-09-08T08:28:32Z"
       },
       {
         "category": "lint",
         "counts": {
           "queued": 0,
-          "weak_stubs": 116
+          "weak_stubs": 131
         },
         "details": "",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "116 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-09-07T13:05:18Z"
+        "summary": "131 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-09-08T08:28:32Z"
       },
       {
         "category": "lint",
@@ -954,20 +934,20 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "1 reviewed person merge candidate(s)",
-        "ts": "2026-09-07T13:05:18Z"
+        "ts": "2026-09-08T08:28:32Z"
       },
       {
         "category": "lint",
         "counts": {
-          "ambiguous_stubs": 13
+          "ambiguous_stubs": 14
         },
         "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "13 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-09-07T13:05:18Z"
+        "summary": "14 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-09-08T08:28:32Z"
       },
       {
         "category": "lint",
@@ -980,20 +960,20 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-09-07T13:05:18Z"
+        "ts": "2026-09-08T08:28:32Z"
       },
       {
         "category": "extraction",
         "counts": {
-          "candidates": 7
+          "candidates": 8
         },
         "details": "queue=.state/<file>.json",
         "phase": "heal",
         "script": "speaker-reconcile-candidates.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "7 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-09-07T13:05:18Z"
+        "summary": "8 meeting(s) need Fireflies speaker reconciliation",
+        "ts": "2026-09-08T08:28:33Z"
       },
       {
         "category": "lint",
@@ -1010,26 +990,26 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-09-07T13:05:21Z"
+        "ts": "2026-09-08T08:28:36Z"
       },
       {
         "category": "lint",
         "counts": {
-          "fields_backfilled": 3,
-          "files_changed": 7,
-          "links_left_for_human": 50,
-          "links_neutralized": 4,
+          "fields_backfilled": 0,
+          "files_changed": 1,
+          "links_left_for_human": 124,
+          "links_neutralized": 0,
           "links_rewritten": 0,
           "owner_skipped": 0,
-          "zero_byte_deleted": 3
+          "zero_byte_deleted": 1
         },
         "details": "",
         "phase": "heal",
         "script": "remediate-lint.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "remediated 10 mechanical lint issue(s)",
-        "ts": "2026-09-07T13:05:22Z"
+        "summary": "remediated 1 mechanical lint issue(s)",
+        "ts": "2026-09-08T08:28:37Z"
       },
       {
         "category": "lint",
@@ -1043,7 +1023,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass completed",
-        "ts": "2026-09-07T13:05:22Z"
+        "ts": "2026-09-08T08:28:37Z"
       },
       {
         "category": "lint",
@@ -1054,7 +1034,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass complete",
-        "ts": "2026-09-07T13:05:22Z"
+        "ts": "2026-09-08T08:28:37Z"
       },
       {
         "category": "lint",
@@ -1065,7 +1045,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> lint pass complete",
-        "ts": "2026-09-07T13:05:23Z"
+        "ts": "2026-09-08T08:28:38Z"
       },
       {
         "category": "extraction",
@@ -1076,7 +1056,7 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-09-07T13:05:24Z"
+        "ts": "2026-09-08T08:28:39Z"
       },
       {
         "category": "lint",
@@ -1087,11 +1067,11 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
-        "ts": "2026-09-07T13:05:25Z"
+        "ts": "2026-09-08T08:28:39Z"
       }
     ]
   },
-  "generated_at": "2026-09-07T13:05:25Z",
+  "generated_at": "2026-09-08T08:28:40Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -1108,14 +1088,25 @@
     "auto_fixed_count": 0,
     "unfixed": [
       {
+        "category": "lint",
+        "how_fixed": "not fixed automatically",
+        "how_found": "<file>.py during phase phase-8",
+        "plan": "needs admin triage",
+        "resolution": "unfixed",
+        "severity": "warn",
+        "touches": [],
+        "ts": "2026-09-08T08:25:13Z",
+        "what": "lint: errors=19 warnings=123"
+      },
+      {
         "category": "extraction",
         "how_fixed": "not fixed automatically",
-        "how_found": "post-run-qa.py during phase phase-7.7",
+        "how_found": "<file>.py during phase <file>.7",
         "plan": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "resolution": "unfixed",
         "severity": "warn",
         "touches": [],
-        "ts": "2026-09-07T08:09:18Z",
+        "ts": "2026-09-08T08:25:14Z",
         "what": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
       },
       {
@@ -1126,50 +1117,61 @@
         "resolution": "unfixed",
         "severity": "warn",
         "touches": [],
-        "ts": "2026-09-07T13:05:24Z",
+        "ts": "2026-09-08T08:26:40Z",
+        "what": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
+      },
+      {
+        "category": "extraction",
+        "how_fixed": "not fixed automatically",
+        "how_found": "<file>.py during phase <file>.7",
+        "plan": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
+        "resolution": "unfixed",
+        "severity": "warn",
+        "touches": [],
+        "ts": "2026-09-08T08:28:39Z",
         "what": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
       }
     ],
-    "unfixed_count": 2,
+    "unfixed_count": 4,
     "window_hours": 24
   },
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
   "severity": "error",
   "skill_version": "v2.11.27",
-  "snapshot_at": "2026-09-07T13:01:14Z",
+  "snapshot_at": "2026-09-08T08:00:50Z",
   "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
-    "lint_errors": 21,
-    "lint_warnings": 82,
+    "lint_errors": 54,
+    "lint_warnings": 123,
     "qa_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 65,
-      "warn": 4
+      "info": 70,
+      "warn": 3
     },
     "qa_status": "warn",
     "reasons": [
-      "21 lint error(s)"
+      "54 lint error(s)"
     ],
     "recent_run_issue_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 28,
-      "warn": 2
+      "info": 26,
+      "warn": 4
     },
     "run_issue_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 28,
-      "warn": 2
+      "info": 26,
+      "warn": 4
     },
     "unfixed_run_issue_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 28,
-      "warn": 2
+      "info": 26,
+      "warn": 4
     }
   },
   "version": 2

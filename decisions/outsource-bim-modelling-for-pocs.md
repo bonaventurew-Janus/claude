@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Outsource POC BIM modelling rather than build it in-house
 
 ## Decision

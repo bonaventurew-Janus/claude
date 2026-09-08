@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Close the current training version and rebuild training inside Prime Radiant
 
 ## Decision

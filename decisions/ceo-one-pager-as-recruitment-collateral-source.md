@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # CEO one-pager becomes the source content for recruitment collateral
 
 ## Decision
