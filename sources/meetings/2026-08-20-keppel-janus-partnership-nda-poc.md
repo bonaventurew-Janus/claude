@@ -16,6 +16,9 @@ task_tracker: none
 parser_version: hand
 parsed_at: 2026-08-20
 related: [keppel, keppel-poc, keppel-partnership, keppel-full-decoupling-frank-disclosure, keppel-bim-certification]
+fireflies_id: 01M0EXYDAXJEW49T1B54GB4ERB
+fireflies_url: https://app.fireflies.ai/view/01M0EXYDAXJEW49T1B54GB4ERB
+fireflies_id_source: matched 2026-09-08 by content (Keppel POC, Greenmark Platinum, SG/VN/UK expansion) against Fireflies title 'Aug 20, 02:32 PM'
 ---
 
 # Keppel × Janus — partnership direction, NDA, POC extension
