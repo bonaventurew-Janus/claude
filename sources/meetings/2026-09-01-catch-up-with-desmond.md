@@ -1,0 +1,26 @@
+---
+type: source
+source_type: meeting
+title: "catch up with Desmond"
+slug: 2026-09-01-catch-up-with-desmond
+created: 2026-09-01
+captured_by: bonaventure-wong
+fireflies_id: 01M0Z5FHTQWNTQYKJ5RQ9Q0ASV
+fireflies_url: https://app.fireflies.ai/view/01M0Z5FHTQWNTQYKJ5RQ9Q0ASV
+attendees: [Bonaventurew]
+duration_min: 12
+audience: department
+departments: [office-of-ceo]
+sensitivity: dept
+sensitivity_confidence: 0.8
+---
+
+# catch up with Desmond
+
+**Date:** 2026-09-01
+**Attendees:** Bonaventurew
+**Duration:** 12 min
+
+## Transcript
+
+[View in Fireflies](https://app.fireflies.ai/view/01M0Z5FHTQWNTQYKJ5RQ9Q0ASV)
