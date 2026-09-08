@@ -739,6 +739,11 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -757,29 +762,24 @@
       "category": "lint",
       "severity": "info",
       "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
   ],
   "recent_log_tail": [
-    "[2026-09-07 17:01:27] reparse cap: backlog=113 cap=5 (7-<person> <person> backfill)",
-    "[2026-09-07 17:01:27] re-QA revise cap: backlog=2 cap=2 (dedicated 7-<person> revise/<person> drain)",
-    "[2026-09-07 17:01:28] <person> cap: backlog=116 cap=12 (dedicated <person> <person> backfill)",
-    "[2026-09-07 17:01:28] calling claude CLI",
-    "[2026-09-07 17:04:55] claude exit=0",
-    "[2026-09-07 17:04:55] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
-    "[2026-09-07 17:05:22] <file>.py exit=0",
-    "[2026-09-07 17:05:22] running <person> lint pass",
-    "[2026-09-07 17:05:23] <file>.py exit=1",
-    "[2026-09-07 17:05:23] running <person> QA pass",
-    "[2026-09-07 17:05:24] <file>.py exit=0",
-    "[2026-09-07 17:05:25] content publish blocked (realFailure=False lintCode=1 qaCode=0 blockers=0)",
-    "[2026-09-07 17:05:25] writing admin escalation summary",
-    "[2026-09-07 17:05:25] <file>.py exit=0",
-    "[2026-09-07 17:05:25] publishing health snapshot deterministically"
+    "C:\\Users\\bonav\\janus\\prime-radiant\\.state\\<file>.json",
+    "[2026-09-07 17:05:39] <file>.py exit=0",
+    "[2026-09-07 17:05:39] <person>: snapshot written; Obsidian Git will commit + push it",
+    "[2026-09-08 12:00:04] start: headless sync",
+    "[2026-09-08 12:00:05] <person> <person>: <person> is <person> (autoSaveInterval=5)",
+    "[2026-09-08 12:00:05] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-08 12:00:06] <person>: converged on v2.11.27 (channel=stable)",
+    "[2026-09-08 12:00:06] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-09-08 12:00:08] running remote command queue worker",
+    "[2026-09-08 12:00:08] remote command queue worker exit=0",
+    "[2026-09-08 12:00:09] checking Claude CLI MCP/auth visibility",
+    "[2026-09-08 12:00:27] claude mcp list exit=0",
+    "[2026-09-08 12:00:50] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live, horizon=365d)",
+    "[2026-09-08 12:00:50] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
+    "[2026-09-08 12:00:50] rescan interpreter: C:\\Users\\bonav\\AppData\\Local\\Programs\\Python\\Python312\\<file>.exe"
   ],
   "remediation": {
     "auto_fixed_24h": 0,
@@ -792,8 +792,8 @@
     "fireflies_last_fetched_at": "2026-09-07T13:04:55.903207+00:00",
     "inbox_last_swept_at": "2026-09-07T13:04:58.496487+00:00",
     "inbox_pending": 6,
-    "laptop_last_walked_at": "2026-09-07T13:01:14.400856+00:00",
-    "obsidian_last_walked_at": "2026-09-07T13:01:14.400856+00:00"
+    "laptop_last_walked_at": "2026-09-08T08:00:50.389524+00:00",
+    "obsidian_last_walked_at": "2026-09-08T08:00:50.389524+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -817,7 +817,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.11.27",
-  "snapshot_at": "2026-09-07T13:05:25Z",
+  "snapshot_at": "2026-09-08T08:00:50Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }
