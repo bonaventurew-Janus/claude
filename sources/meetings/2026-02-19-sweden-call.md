@@ -110,7 +110,7 @@ A 1:1 strategy call between Bonaventure Wong (Janus principal, speaking from the
 - Vendor: [[accor]] — named as an operator that manages buildings and IoT
 - Vendor: [[eqt]] — private equity route Bonaventure cited to reach the Wallenberg family
 - Person: [[hamid]] — Janus chairman managing 30-60 country boards; CFO at the ADIA-owned asset manager
-- Person: [[joyce]] — incoming Singapore CEO, joining in May
+- Person: [[joyce-woo]] — incoming Singapore CEO, joining in May
 - Person: [[william]] — incoming UK CEO with tax-residency rotation constraints
 - Person: [[charles]] — contact Bonaventure will engage to reach Swedish investors
 - Person: [[guang]] — Singapore investor to be onboarded once the legal entity is set up

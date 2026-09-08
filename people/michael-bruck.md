@@ -3,7 +3,7 @@ type: person
 title: Michael Bruck
 slug: michael-bruck
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,30 @@ sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-08
 ---
-# Michael Bruck
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Michael Bruck
 
 ## Role
 
-(Title, team, primary department.)
+Michael Bruck heads Janus's AI Office (also referred to as the "AI-native office" / "AI Office team"), based out of the Dubai co-working room. He reports into [[bonaventure-wong]] (CEO) through a recurring "AI Native - CEO" review cadence and works day-to-day alongside [[jehad-altoutou]].
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Michael built and runs the foundational AI-native operating stack for Janus: a Google plus Anthropic core, n8n for workflow automation, and NeMo Guardrails/"Nemo Claw" for enterprise agents ([[n8n-and-nemo-claw-for-automation-and-agents]]), plus the AI tool registry and a standup-to-Linear/Notion logging loop. He and Jehad are the lead builders of the [[prime-radiant]] knowledge-base platform, including the decision to sync it via GitHub rather than Google Shared Drive ([[github-synced-knowledge-base]]), the later cloud migration off laptop-based storage ([[prime-radiant-cloud-migration]]), and the decision to deprioritise Notion once meeting capture moved into Prime Radiant ([[deprecate-notion]]). His team owns onboarding new departments onto Prime Radiant - he personally set up [[andrew-soane]]'s knowledge base for the marketing function and built the AI-brain prototype used as an early marketing-content-automation test case. As training content moves out of the wind-down "Emma era" system, Michael is taking ownership of building a new Prime Radiant training mode, starting with the BIM section ([[move-training-material-into-prime-radiant]]), and his team supports the certification/learning-tracks work (feeding prompt guidance for the PM/Solution Delivery/Deployment Engineer tracks) alongside [[emma-mccall]] and [[rosa-wu]]. He is also involved in the ISO process-documentation programme ([[iso-process-documentation-pilot]], [[reit-focus-strategy]]) and coordinates with [[euclid-wong]] and [[andrey-timokhov]] on IT/ops items such as bringing the leave-request-automation service to production ([[leave-request-automation]]). He advised prospective consultant [[christophe-lai-wai]]'s scope-refinement call on ISO/data-sovereignty consulting, and flagged the "Dev Connect" platform as a strategic interest for IoT-agent sensor configuration during a Lippo Group pipeline discussion. Michael was on the emergency continuity call during the March 2026 regional crisis and endorsed Singapore as the continuity base ([[singapore-continuity-base-ceo-continuity]]).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] - CEO; weekly AI-native review counterpart
+- [[jehad-altoutou]] - closest working partner in the AI Office
+- [[prime-radiant]] - knowledge-base platform Michael and Jehad built and run
+- [[andrew-soane]] - marketing lead whose Prime Radiant onboarding and AI skills Michael built
+- [[emma-mccall]], [[rosa-wu]] - certification/training content that feeds into Prime Radiant under Michael's team
+- [[euclid-wong]], [[andrey-timokhov]] - coordination on leave-request-automation and IT-ops
+- [[leave-request-automation]] - production deployment Michael's team coordinates
+- [[christophe-lai-wai]] - prospective ISO/data-sovereignty consultant Michael was introduced to for scope refinement
+- [[n8n-and-nemo-claw-for-automation-and-agents]], [[github-synced-knowledge-base]], [[prime-radiant-cloud-migration]], [[deprecate-notion]] - key infrastructure decisions he drove
 
 ## Sources
 

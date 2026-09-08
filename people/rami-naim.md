@@ -12,7 +12,8 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
-aliases: [rnp@guildhall.agency, rnp guildhall, rnp-guildhall]---
+aliases: [rnp@guildhall.agency, rnp guildhall, rnp-guildhall]
+---
 # Rami Naim
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 

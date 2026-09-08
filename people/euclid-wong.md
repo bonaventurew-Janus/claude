@@ -3,7 +3,7 @@ type: person
 title: Euclid Wong
 slug: euclid-wong
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,21 +13,27 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 aliases: [euclidw@janusd.com]
+stub_filled_at: 2026-09-08
 ---
+
 # Euclid Wong
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+Euclid Wong is a Dubai-based internal team member at Janus, working closely with [[rosa-wu]] on the Persagy-to-Janus transition (the two are frequently listed together on the shared jdg-cr02 Dubai conference-room account). His precise title is not stated anywhere in the available sources.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alongside [[bonaventure-wong]] and Rosa Wu, exploring ADIA-level support for the Wanda engagement ([[adia-wanda-pitch]]). He is a regular participant in the weekly "P to J Transition" CEO sync covering the Singapore POC pipeline and delivery capacity ([[p-to-j-transition]]), and in the 2026-09-07 CEO roundtable on POC strategy and the knowledge-bank direction, where hotel logistics for a Dubai gathering (headcount and stay length) were circulated to him and Bonaventure - suggesting he also handles some Dubai-side event/operational logistics. Separately, [[jehad-altoutou]] was tasked with coordinating with Euclid and [[andrey-timokhov]] to get the leave-request-automation service live on production ([[leave-request-automation]]), indicating Euclid has some IT/ops touchpoint on that project, though the division of responsibility versus Andrey is not detailed in the sources.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[rosa-wu]] - closest working counterpart on the P-to-J transition and shared Dubai-room presence
+- [[bonaventure-wong]] - CEO; weekly transition sync and ADIA call
+- [[p-to-j-transition]] - transition project he participates in
+- [[adia-wanda-pitch]] - ADIA introductory call he attended
+- [[andrey-timokhov]], [[jehad-altoutou]] - coordination on leave-request-automation
+- [[leave-request-automation]] - production deployment he is coordinated into
 
 ## Sources
 

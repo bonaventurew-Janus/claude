@@ -101,7 +101,7 @@ Bonaventure gave Simar (joining July 1st) a market-expansion and strategy update
 - Person: [[michael-bickford]] — head of 50B-pound UK real estate fund; potential personal investor and POC
 - Person: [[richard-livingston]] — UK investor refocused to UK-first rather than all of Europe
 - Person: [[william]] — runs Janus IR for Europe; advising on Reuben brothers
-- Person: [[joyce]] — taking on the Singapore market; to be supported on the ground
+- Person: [[joyce-woo]] — taking on the Singapore market; to be supported on the ground
 - Person: [[gong]] — on the board of two Singapore REITs; offering to open doors
 - Person: [[pm-lawrence-wong]] — Singapore PM whose energy + AI-workforce agenda aligns with Janus strategy
 - Vendor: [[keppel]] — named as a target corporate client in Singapore

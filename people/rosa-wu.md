@@ -3,7 +3,7 @@ type: person
 title: Rosa Wu
 slug: rosa-wu
 created: 2026-05-19
-updated: 2026-07-20
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,21 +13,30 @@ audience: department
 captured_by: bonaventure-wong
 person_status: internal
 aliases: [rosaw@janusd.com, rosa w, rosa woo, rosa wong, rosa-w, rosa-woo, rosa-wong]
+stub_filled_at: 2026-09-08
 ---
+
 # Rosa Wu
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+Rosa Wu is a Dubai-based internal operations/delivery lead at Janus, working alongside [[euclid-wong]] (the two often share the jdg-cr02 conference-room account in meetings). Her exact title is not stated in the sources, but she functions as the operational owner of the Persagy-to-Janus ("P to J") technical and process transition and, more recently, of the Singapore proof-of-concept pipeline, reporting into [[bonaventure-wong]] via a recurring weekly sync.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Since at least February 2026 Rosa has co-owned splitting the P-to-J handover workload with Euclid Wong - one track for product/platform/code, another for training, documentation and project-delivery workflows ([[p-to-j-transition]]). She has led ISO process-mapping and documentation work, converting written workflows into input/output/activity flowcharts under Bonaventure's direction and working with [[simon-tarskih]] on the AI-native pass ([[iso-process-mapping]], [[iso-start-with-one-sample-flow]], [[defer-simon-iso-mapping]]). She authored the Fairfax proposal draft and worked the Wanda/Beijing Mall POC materials, pushing back on an overly abstract deck from Dr. Jiang/Dr. John ([[fairfax-proposal]], [[wanda-poc]], [[hold-wanda-deck-rework]]). She attended the initial ADIA/Lei Hao introductory call (22 April 2026) alongside Bonaventure and Euclid Wong to explore ADIA-level support for the Wanda engagement ([[adia-wanda-pitch]]). On the training/certification side, Rosa presented [[emma-mccall]]'s AI-enhanced certification strategy and, per an August 2026 sync, was tapped to mine Keppel POC recordings with the AI Office for content-versus-domain gaps ([[learning-tracks-certification-programme]], [[certification-branding-shift]]). As of the 2026-09-01 weekly, she was running the compressed Dubai-room sync covering the Singapore POC pipeline (four active counterparties: South Point, OUE, PHE, Keppel) and the P-to-J handover, with training material moving into [[prime-radiant]] under [[michael-bruck]]. She is also a listed signatory on the Persagy-to-Janus documentation transfer sign-off protocol.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] - CEO; weekly transition/pipeline sync counterpart
+- [[euclid-wong]] - shares the P-to-J transition workload and the jdg-cr02 Dubai room
+- [[p-to-j-transition]] - the Persagy-to-Janus handover project she co-owns
+- [[iso-process-mapping]] - ISO documentation work she leads
+- [[fairfax-proposal]], [[wanda-poc]], [[adia-wanda-pitch]] - commercial proposals and POCs she has worked on
+- [[emma-mccall]] - certification/training strategy Rosa presented and supports
+- [[simon-tarskih]] - ISO AI-native process pass collaborator
+- [[michael-bruck]] - training content now moving into Prime Radiant under his team
+- [[singapore-market-entry]] - broader Singapore transition context her recent work sits within
 
 ## Sources
 

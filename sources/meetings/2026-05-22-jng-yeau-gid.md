@@ -95,7 +95,7 @@ Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message hou
 ## Related
 
 - Vendor: [[salesforce]] — cited as the model-house structural example
-- Person: [[joyce]] — owns the market-entry checklist and operating-model setup; non-attendee
+- Person: [[joyce-woo]] — owns the market-entry checklist and operating-model setup; non-attendee
 - Person: [[keppel]] — Singapore relationship to leverage for recruitment and market entry
 
 ---

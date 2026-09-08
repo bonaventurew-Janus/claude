@@ -3,7 +3,7 @@ type: person
 title: Theresa Wong
 slug: theresa-wong
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,28 @@ sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-13-emm
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-08
 ---
-# Theresa Wong
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Theresa Wong
 
 ## Role
 
-(Title, team, primary department.)
+HR lead at Janus. The 2026-05-12 Singapore-CEO meeting names her as the person Joyce Woo should contact for HR and company-policy items to reflect in the new Singapore entity, and the 2026-08-13 Emma sync calls out HR (Theresa Wong) by name as the owner of the internal CV/JD matching engine.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal teammate on the HR/talent side. As of 2026-09-02, Theresa participated in a recruitment and hiring-bar review with Bonaventure Wong, alongside two non-roster internal staff (Mikel and Matthews) who share a Dubai office device; the meeting covered stale candidate-facing collateral, a re-specification of the Head of Marketing ("number two") hire toward commercial/investor collateral, a new live do-the-work AI assessment stage for candidates, and Workable application-form changes to screen for AI-tool usage. One action item from that meeting assigns Theresa to complete the review of recruitment deliverables, SLA and policy pack. She is also HR's escalation path on payroll process: the 2026-05-19 finance meeting names her regarding who produces pay slips, in the context of the decision to drop pay slips and instead build an automated, ISO-compliant payroll cross-check between HR and Finance. On the systems side, HR's internal CV/JD matching engine (which Theresa owns) is being evaluated as a tool to rank Keppel's own staff against the Project Manager / Solution Delivery Consultant / Deployment Engineer role personas for internal redeployment, as part of the [[learning-tracks-certification-programme]] Emma is building — Emma explicitly names HR (Theresa Wong) and the existing internal CV/JD engine as a dependency for that evaluation.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[learning-tracks-certification-programme]] — her HR CV/JD matching engine is being evaluated for Keppel-facing persona scoring
+- [[keppel-poc]] — the certification/redeployment use case that would consume her HR engine
+- [[workable]] — the applicant tracking system whose application-form and screening questions were discussed at the recruitment review she attended
+- [[mikel]] — recruiting-side colleague in the same HR/talent review
+- [[matthews]] — recruiting-side colleague in the same HR/talent review
+- [[mariam-mahmood]] — named alongside her as a modifier of the shared recruitment documents
+- [[joyce-woo]] — was directed to contact Theresa for HR/company-policy items for the Singapore entity
 
 ## Sources
 

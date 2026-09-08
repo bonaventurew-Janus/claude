@@ -3,16 +3,16 @@ type: person
 title: Joyce Woo
 slug: joyce-woo
 created: 2026-06-04
-updated: 2026-09-06
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: high
-sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-23-singapore-2, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-05-06-singapore, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-13-marketing, oue-reit-introduction-july-26, janus-thread-handoff, janus-project-handover, janus-knowledge-handover, 2026-06-12-druul-proposals-reit-bd, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-12-finance, 2026-04-01-uk-market, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-19-finance, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-02-19-sweden-call, 2026-02-06-pj-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
 related: [janus-digital-singapore, oue, keppel, poc-journey, bonaventure-wong, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu]
+aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu, Joyce, joyce]
 ---
 # Joyce Woo
 

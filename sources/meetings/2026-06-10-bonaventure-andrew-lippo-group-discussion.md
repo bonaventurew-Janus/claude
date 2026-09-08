@@ -121,7 +121,7 @@ Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-da
 - Person: [[michael-redrey]] — being directed by Bonaventure to pursue cousins' network in Singapore/Malaysia (hospitals, hospitality, healthcare)
 - Person: [[roser]] — to be consulted with Euclid about Keppel next-steps strategy
 - Person: [[euclid-wong]] — to be consulted with Roser about Keppel strategy
-- Person: [[joyce]] — Bonaventure's Singapore contact being connected to data-centre / MAS network; currently on holiday
+- Person: [[joyce-woo]] — Bonaventure's Singapore contact being connected to data-centre / MAS network; currently on holiday
 - Person: [[eugene]] — MAS contact that Joyce is being asked to reach out to
 
 ---

@@ -3,7 +3,7 @@ type: person
 title: Jehad Altoutou
 slug: jehad-altoutou
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,30 @@ sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-13-emm
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-08
 ---
-# Jehad Altoutou
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Jehad Altoutou
 
 ## Role
 
-(Title, team, primary department.)
+Member of the Janus AI Office, working alongside [[michael-bruck]] as a recurring counterpart in the weekly "AI Native - CEO" working sessions with Bonaventure Wong. Across these sessions Jehad is consistently on the delivery side of [[prime-radiant]], the internal knowledge-graph/vault platform — he is the one explaining ingest mechanics, tooling boundaries and rollout sequencing to Bonaventure, which is consistent with him owning the day-to-day build of that programme.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Wong and Joyce Woo through [[prime-radiant]] progress: moving the knowledge base from Google Shared Drive to a GitHub-synced Obsidian setup, onboarding Marketing (Andrew Soane) and Project Management, and deprecating Notion. On 2026-06-08 he explained the vault's twice-daily ingest batches, the Questions/lint mechanism, and the difference between Claude Chat, Cowork and Code access levels while onboarding Bonaventure directly; that session also covered the [[keppel-bim-certification]] strategy (Janus builds the 3D/BIM model, Keppel connects existing Azbil sensors) and the [[lucena]] client onboarding, which Jehad was tasked with progressing. On 2026-07-13, working one-on-one with Bonaventure, he drove adoption of Monday.com as the team's task tracker (with Prime Radiant/Obsidian kept as the separate learning/knowledge layer) and reviewed the live AI-enriched recruiting CRM. He also recurs as the Prime Radiant-side counterpart for prompt guidance on Emma's learning-track content: as of 2026-08-13, once Lysander Liu's and Spike's deployment-role learning tracks are finished, they go to Michael Bruck and Jehad for guidance on how the tracks should be prompted once uploaded. Separately, on the HR/recruiting side, the 2026-09-02 hiring-bar review names him (with Mikel and Matthews) as part of the team designing reusable, automated assessment checkpoints to replace traditional candidate presentations across open roles.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[prime-radiant]] — recurring co-owner of the knowledge-graph platform build and onboarding
+- [[michael-bruck]] — closest recurring AI Office counterpart across the weekly working sessions
+- [[keppel-bim-certification]] — strategy session participant on Keppel's BIM/digital-twin certification
+- [[keppel-poc]] — Keppel POC content and Prime Radiant prompt guidance work ties back here
+- [[learning-tracks-certification-programme]] — receives Emma's PM/SDC/DE track content for Prime Radiant prompt guidance
+- [[lucena]] — client onboarding he was tasked with driving
+- [[theresa-wong]] — HR counterpart on recruiting-process changes
+- [[live-ai-tool-assessment-final-interview-stage]] — decision he helped shape with Mikel and Matthews on assessment checkpoints
+- [[defer-monday-integration]] / later Monday.com adoption — task-tracking tooling decisions he drove
 
 ## Sources
 

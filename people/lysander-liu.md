@@ -3,12 +3,12 @@ type: person
 title: Lysander Liu
 slug: lysander-liu
 created: 2026-08-13
-updated: 2026-08-13
+updated: 2026-09-08
 departments: []
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [lysanderl@janusd.com, lysander l, lysander-l]
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department

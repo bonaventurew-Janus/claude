@@ -100,7 +100,7 @@ Bonaventure discussed a productive week of REIT business development in Singapor
 - Vendor: [[shangri-la]] — Hospitality/real estate partner under discussion; awaiting feedback for official meeting
 - Vendor: [[palantir]] — Competitive positioning benchmark for Janus Digital's real asset intelligence platform
 - Project: [[druul-rebranding]] — Design and branding proposal under review; logo, design system, and positioning
-- Person: [[joyce]] — Team member being onboarded to LinkedIn profile this week
+- Person: [[joyce-woo]] — Team member being onboarded to LinkedIn profile this week
 
 ---
 
