@@ -1,6 +1,6 @@
 ---
 type: person
-title: shahzan.ec@gmail.com
+title: Mohammad Shahbaz Alam
 slug: mohammad-shahbaz-alam
 created: 2026-04-09
 updated: 2026-04-09
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [shahzan.ec@gmail.com]
 ---
-# shahzan.ec@gmail.com
-
+# Mohammad Shahbaz Alam
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

@@ -1,6 +1,6 @@
 ---
 type: person
-title: rishipal.singh@mission.plus
+title: Rishipal Singh
 slug: rishipal-singh
 created: 2026-05-11
 updated: 2026-05-11
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [rishipal.singh@mission.plus]
 ---
-# rishipal.singh@mission.plus
-
+# Rishipal Singh
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

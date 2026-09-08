@@ -1,6 +1,6 @@
 ---
 type: person
-title: bjornniclas@protonmail.com
+title: Bjorn Niclas
 slug: bjorn-niclas
 created: 2026-02-19
 updated: 2026-02-19
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [bjornniclas@protonmail.com]
 ---
-# bjornniclas@protonmail.com
-
+# Bjorn Niclas
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

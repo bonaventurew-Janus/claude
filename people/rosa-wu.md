@@ -1,6 +1,6 @@
 ---
 type: person
-title: rosaw@janusd.com
+title: Rosa Wu
 slug: rosa-wu
 created: 2026-05-19
 updated: 2026-07-20
@@ -14,8 +14,7 @@ captured_by: bonaventure-wong
 person_status: internal
 aliases: [rosaw@janusd.com, rosa w, rosa woo, rosa wong, rosa-w, rosa-woo, rosa-wong]
 ---
-# rosaw@janusd.com
-
+# Rosa Wu
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

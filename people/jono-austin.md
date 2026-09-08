@@ -1,6 +1,6 @@
 ---
 type: person
-title: jono@austin.tc
+title: Jono Austin
 slug: jono-austin
 created: 2026-05-26
 updated: 2026-05-26
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [jono@austin.tc]
 ---
-# jono@austin.tc
-
+# Jono Austin
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

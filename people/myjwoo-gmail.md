@@ -12,10 +12,8 @@ related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
-aliases: [myjwoo@gmail.com, myj woo, myj-woo]
----
+aliases: [myjwoo@gmail.com, myj woo, myj-woo]---
 # myjwoo@gmail.com
-
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

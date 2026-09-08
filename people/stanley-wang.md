@@ -1,6 +1,6 @@
 ---
 type: person
-title: stanleyw@71capital.ae
+title: Stanley Wang
 slug: stanley-wang
 created: 2026-02-06
 updated: 2026-07-20
@@ -12,10 +12,8 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
-aliases: [stanleyw@71capital.ae, stanley jang, stanley-jang]
----
-# stanleyw@71capital.ae
-
+aliases: [stanleyw@71capital.ae, stanley jang, stanley-jang]---
+# Stanley Wang
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

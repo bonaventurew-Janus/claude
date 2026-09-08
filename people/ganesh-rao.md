@@ -1,6 +1,6 @@
 ---
 type: person
-title: ganesh.rao@wework.com
+title: Ganesh Rao
 slug: ganesh-rao
 created: 2026-04-10
 updated: 2026-04-10
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [ganesh.rao@wework.com]
 ---
-# ganesh.rao@wework.com
-
+# Ganesh Rao
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

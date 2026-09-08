@@ -1,6 +1,6 @@
 ---
 type: person
-title: waynewx.biz@gmail.com
+title: Wayne Ang
 slug: wayne-ang
 created: 2026-04-21
 updated: 2026-04-21
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [waynewx.biz@gmail.com]
 ---
-# waynewx.biz@gmail.com
-
+# Wayne Ang
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

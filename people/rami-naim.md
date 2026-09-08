@@ -1,6 +1,6 @@
 ---
 type: person
-title: rnp@guildhall.agency
+title: Rami Naim
 slug: rami-naim
 created: 2026-03-12
 updated: 2026-07-20
@@ -12,10 +12,8 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
-aliases: [rnp@guildhall.agency, rnp guildhall, rnp-guildhall]
----
-# rnp@guildhall.agency
-
+aliases: [rnp@guildhall.agency, rnp guildhall, rnp-guildhall]---
+# Rami Naim
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

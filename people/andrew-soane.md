@@ -1,6 +1,6 @@
 ---
 type: person
-title: andrews@janusd.com
+title: Andrew Soane
 slug: andrew-soane
 created: 2026-06-04
 updated: 2026-07-20
@@ -12,10 +12,8 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo]
----
-# andrews@janusd.com
-
+aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo, andrews@janusd.com]---
+# Andrew Soane
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

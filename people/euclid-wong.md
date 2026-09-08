@@ -1,6 +1,6 @@
 ---
 type: person
-title: euclidw@janusd.com
+title: Euclid Wong
 slug: euclid-wong
 created: 2026-06-04
 updated: 2026-06-04
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+aliases: [euclidw@janusd.com]
 ---
-# euclidw@janusd.com
-
+# Euclid Wong
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

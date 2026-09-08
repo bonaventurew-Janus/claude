@@ -14,6 +14,8 @@ sensitivity_confidence: 0.8
 departments: [office-of-ceo]
 countries: [sg]
 task_tracker: none
+fireflies_id: 01M1JVANG8308CGZPTXZEQ44R9
+fireflies_url: https://app.fireflies.ai/view/01M1JVANG8308CGZPTXZEQ44R9
 parser_version: hand
 parsed_at: 2026-09-06
 original_path: inbox/OIUE Aug meeting.md
