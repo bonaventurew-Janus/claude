@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: them, so finance cannot progress entity-level bookkeeping alone. (stated by @ann-greed) - John Austin continues on the Mission Plus arrangement with no employment contract until he
-- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
-  - Evidence: f Marketing Growth — Andrew** is on it (working). - **Head of IT admin — on hold.** CTO **John Austin** ("jono", Australia) is covering Singapore and will likely be converted; he d

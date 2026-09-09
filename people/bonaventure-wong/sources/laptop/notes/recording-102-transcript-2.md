@@ -17,7 +17,6 @@ extracted_at: '2026-06-17T09:04:17Z'
 language: en
 sensitivity_reason: "Duplicate extraction of same transcript; identical content discussing Janus decentralized AI strategy; no individual PII or confidential financial data."
 related: ["recording-102-transcript"]
-
 ---
 > **Related:** localization-strategy, federation-of-models
 

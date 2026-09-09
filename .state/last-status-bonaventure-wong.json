@@ -9,7 +9,7 @@
       "orchestrator": 147,
       "remediation": 33,
       "sensitivity-classifier": 25,
-      "source-discovery": 210
+      "source-discovery": 211
     },
     "by_scope": {
       "classification": 25,
@@ -21,10 +21,10 @@
       "laptop": 38,
       "lint": 2,
       "meetings": 19,
-      "queue": 306,
+      "queue": 307,
       "remediation": 1
     },
-    "generated_at": "2026-09-08T13:24:14Z",
+    "generated_at": "2026-09-09T08:01:12Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -104,7 +104,7 @@
         "reason": "incremental queue build",
         "remaining": 2791,
         "status": "warn",
-        "ts": "2026-09-08T13:01:04Z"
+        "ts": "2026-09-09T08:01:12Z"
       },
       "remediation": {
         "agent": "remediation",
@@ -116,32 +116,6 @@
       }
     },
     "recent_failures": [
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
-        "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-09-07T13:01:27Z"
-      },
       {
         "agent": "health-qa",
         "details": {
@@ -372,9 +346,35 @@
         "skipped": 3,
         "status": "warn",
         "ts": "2026-09-08T13:24:14Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-09-09T08:01:12Z"
       }
     ],
-    "records_considered": 803,
+    "records_considered": 804,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -443,7 +443,7 @@
     "issues_by_category_24h": {
       "classification": 2,
       "config": 0,
-      "extraction": 43,
+      "extraction": 44,
       "git": 0,
       "lint": 341,
       "mcp": 1,
@@ -453,16 +453,14 @@
       "security": 1,
       "subagent": 1
     },
-    "last_run_duration_seconds": 18014,
-    "last_run_finished_at": "2026-09-08T13:01:04Z",
-    "last_run_started_at": "2026-09-08T08:00:50Z",
+    "last_run_duration_seconds": 14,
+    "last_run_finished_at": "2026-09-09T08:01:12Z",
+    "last_run_started_at": "2026-09-09T08:00:58Z",
     "phases_completed": [
       "2.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
-    "slow_fire": true,
-    "slow_fire_seconds": 18014,
     "top_issue_summaries": [
       {
         "category": "security",
@@ -601,7 +599,7 @@
   "issue_counts_24h": {
     "blocker": 0,
     "error": 6,
-    "info": 369,
+    "info": 370,
     "warn": 18
   },
   "lint": {
@@ -764,6 +762,16 @@
   },
   "recent_issues": [
     {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
+      "category": "extraction",
+      "severity": "info",
+      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
+    },
+    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -777,34 +785,24 @@
       "category": "extraction",
       "severity": "warn",
       "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "<person> lint pass complete"
-    },
-    {
-      "category": "lint",
-      "severity": "info",
-      "summary": "deterministic maintenance pass complete"
     }
   ],
   "recent_log_tail": [
-    "[2026-09-08 17:01:05] reparse cap: backlog=114 cap=5 (7-<person> <person> backfill)",
-    "[2026-09-08 17:01:05] re-QA revise cap: backlog=2 cap=2 (dedicated 7-<person> revise/<person> drain)",
-    "[2026-09-08 17:01:05] <person> cap: backlog=131 cap=12 (dedicated <person> <person> backfill)",
-    "[2026-09-08 17:01:05] calling claude CLI",
-    "[2026-09-08 17:23:38] claude exit=0",
-    "[2026-09-08 17:23:39] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
-    "[2026-09-08 17:24:11] <file>.py exit=0",
-    "[2026-09-08 17:24:11] running <person> lint pass",
-    "[2026-09-08 17:24:12] <file>.py exit=1",
-    "[2026-09-08 17:24:12] running <person> QA pass",
-    "[2026-09-08 17:24:14] <file>.py exit=0",
-    "[2026-09-08 17:24:14] content publish blocked (realFailure=False lintCode=1 qaCode=0 blockers=0)",
-    "[2026-09-08 17:24:14] writing admin escalation summary",
-    "[2026-09-08 17:24:14] <file>.py exit=0",
-    "[2026-09-08 17:24:14] publishing health snapshot deterministically"
+    "[2026-09-09 12:00:07] start: headless sync",
+    "[2026-09-09 12:00:07] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
+    "[2026-09-09 12:00:07] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
+    "[2026-09-09 12:00:09] running remote command queue worker",
+    "[2026-09-09 12:00:09] remote command queue worker exit=0",
+    "[2026-09-09 12:00:10] checking Claude CLI MCP/auth visibility",
+    "[2026-09-09 12:00:26] claude mcp list exit=0",
+    "[2026-09-09 12:00:58] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live, horizon=365d)",
+    "[2026-09-09 12:00:58] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
+    "[2026-09-09 12:00:58] rescan interpreter: C:\\Users\\bonav\\AppData\\Local\\Programs\\Python\\Python312\\<file>.exe",
+    "[2026-09-09 12:01:12] incremental rescan exit=0",
+    "[2026-09-09 12:01:13] reparse cap: backlog=115 cap=5 (7-<person> <person> backfill)",
+    "[2026-09-09 12:01:13] re-QA revise cap: backlog=2 cap=2 (dedicated 7-<person> revise/<person> drain)",
+    "[2026-09-09 12:01:13] <person> cap: backlog=138 cap=12 (dedicated <person> <person> backfill)",
+    "[2026-09-09 12:01:13] calling claude CLI"
   ],
   "remediation": {
     "auto_fixed_24h": 0,
@@ -817,8 +815,8 @@
     "fireflies_last_fetched_at": "2026-09-08T13:23:39.011913+00:00",
     "inbox_last_swept_at": "2026-09-08T13:23:40.961871+00:00",
     "inbox_pending": 0,
-    "laptop_last_walked_at": "2026-09-08T13:00:49.941957+00:00",
-    "obsidian_last_walked_at": "2026-09-08T13:00:49.941957+00:00"
+    "laptop_last_walked_at": "2026-09-09T08:03:56.272803+00:00",
+    "obsidian_last_walked_at": "2026-09-09T08:03:56.272803+00:00"
   },
   "scope_in_use": {
     "categories": [
@@ -842,7 +840,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.12.1",
-  "snapshot_at": "2026-09-08T13:24:15Z",
+  "snapshot_at": "2026-09-09T08:03:56Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }

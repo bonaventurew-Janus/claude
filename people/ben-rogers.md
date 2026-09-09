@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-  - Evidence: iled capital-raise and German-market materials, and Brueckmann to make two introductions, Ben Rogers (Permira's AI expert, close to Envy and Westbridge) and Christian Ulbrich (West

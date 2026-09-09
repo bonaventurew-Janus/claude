@@ -6,7 +6,7 @@ created: 2026-02-06
 updated: 2026-09-06
 status: active
 confidence: medium
-sources: [2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-02-06-pj-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
+sources: [2026-09-09-pag-singapore-poc-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-02-06-pj-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-05-14-adia, 2026-04-09-jll-ceo, janus-project-handover, pag-private-equity-research-outline, press-release-dec-12-2023-final]
 related: [pacific-alliance-group, wanda, wanda-group, wanda-pilot, wanda-portfolio, janus-digital-singapore, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ PAG-branded variants of all three case studies (`PAG_JanusDigital_Case01/02/03`,
 
 ## Sources
 
+- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

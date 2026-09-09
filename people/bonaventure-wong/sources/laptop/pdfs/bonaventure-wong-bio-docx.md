@@ -17,7 +17,6 @@ extracted_at: "2026-06-04T12:52:17Z"
 language: en
 sensitivity_reason: "Professional biography of Bonaventure Wong (Co-Founder & Global CEO) — public-facing content with no sensitive personal data."
 related: ["bonaventure-wong-bio"]
-
 ---
 
 # Bonaventure_Wong_Bio.docx

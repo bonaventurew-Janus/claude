@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,15 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
-  - Evidence: terms: Bronte, deterministic last mile, Michael Bruck, architecture pattern - Evidence: Jon Austin: they are 100 deterministic and they don't use AI to calculate the result basical
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: //app.fireflies.ai/view/01M0Z5FHS7261NEDWAHD855XH7) --- ## Summary Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable. Four POCs are locked - Keppel,
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-  - Evidence: idw]], [[Theresaw]], [[Michaelb]], [[Bonaventurew]], [[Steveg]], [[Joycew]], [[Rosaw]], [[Jona]], [[Andrews]], [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[euclid-wong
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-  - Evidence: # 90-day plan presentation - Jon Austin **Date:** 2026-05-26 **Attendees:** [[mariam-mahmood]], [[jono-austin]] **Duration:** 62
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-  - Evidence: # Discussion/Meeting with Jon Austin (11am SG time) **Date:** 2026-05-22 **Attendees:** [[bonaventure-wong]], [[mariam-mahmoo
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: # Meeting/Discussion with Jon Austin - (Online) **Date:** 2026-05-11 **Attendees:** [[bonaventure-wong]], [[mariam-mahmood]],

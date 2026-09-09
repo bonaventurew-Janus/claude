@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-06-pj-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-05-stanley, 2026-05-08-stanley-meeting]
+sources: [2026-05-22-stanley, 2026-02-06-pj-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,11 +31,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
-  - Evidence: mary Janus (Dubai side, led by the speaker Stanley addresses as 'Michael') and Persige's Stanley Wang / Dr. Jiang synced on the Wanda (Wonda) pilot and the broader go-to-market wit
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: luation or investors. - Definition of done: Introduction made between George Taylor and Stanley Wang or another named Persegi lead in Beijing, with an introductory call scheduled o
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
-  - Evidence: rticularly around a potential Wonder/PAG investment deal requiring regulatory engagement. Stanley Wang shared progress on a China REITs benchmarking initiative with Tsinghua Univer
-- [[2026-05-08-stanley-meeting]] — `sources/meetings/2026-05-08-stanley-meeting.md`
-  - Evidence: # Stanley meeting **Date:** 2026-05-08 **Attendees:** bonaventurew@janusd.com, stanleyw@71capital.ae **Duration:** 16 min **Fireflies:** [original meeting](https://meet.google.com/

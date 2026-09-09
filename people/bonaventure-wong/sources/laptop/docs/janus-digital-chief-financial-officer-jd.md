@@ -19,7 +19,6 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chi
 language: en
 sensitivity_reason: "Chief Financial Officer job description — public-facing hiring document."
 related: ["janus-digital-job-description-project-handoff"]
-
 ---
 
 # Janus_Digital_Chief_Financial_Officer_JD

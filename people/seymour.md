@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
-  - Evidence: cer - Person: [[ann-greed]] — Andrew had a budget session with Anne on Friday - Person: [[seymour]] — lawyer ccd on the Dril SOW work - Person: [[emma]] — team member joining 1st o
