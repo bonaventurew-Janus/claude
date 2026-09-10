@@ -13,11 +13,11 @@
         "source_immutability": 3,
         "sources_resolve": 3,
         "type_set": 2,
-        "wikilinks_resolve": 188
+        "wikilinks_resolve": 191
       },
       "errors": 65,
       "orphan_pages": 0,
-      "ran_at": "2026-09-08T13:24:12Z",
+      "ran_at": "2026-09-09T08:25:21Z",
       "sample_issues": [
         {
           "check": "frontmatter_present",
@@ -342,39 +342,12 @@
           "issues": 8
         }
       ],
-      "warnings": 155
+      "warnings": 158
     },
     "paths": [
       "sources/meetings/2026-06-23-singapore-2.md",
-      ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
-      ".state/meeting-digest/2026-02-06-pj-meeting.json",
-      ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
-      ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
-      ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
-      ".state/meeting-digest/2026-02-19-sweden-call.json",
-      ".state/meeting-digest/2026-03-01-emergency-meeting.json",
-      ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
-      ".state/meeting-digest/2026-03-05-singapore-meeting.json",
-      ".state/meeting-digest/2026-03-05-uk.json",
-      ".state/meeting-digest/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.json",
-      ".state/meeting-digest/2026-03-25-rhc-janus.json",
-      ".state/meeting-digest/2026-03-25-rhc.json",
-      ".state/meeting-digest/2026-03-27-tax-advice---janus-digital.json",
-      ".state/meeting-digest/2026-04-03-janus-intro.json",
-      ".state/meeting-digest/2026-04-06-ai-native---ceo.json",
-      ".state/meeting-digest/2026-04-07-bonaventureahmed.json",
-      ".state/meeting-digest/2026-04-07-finance-ceo.json",
-      ".state/meeting-digest/2026-04-08-bonaventureahmed.json",
-      ".state/meeting-digest/2026-04-08-clo-discussion.json",
-      ".state/meeting-digest/2026-04-08-manchester-asset.json",
-      ".state/meeting-digest/2026-04-08-you-approval-is-required-for-payment.json",
-      ".state/meeting-digest/2026-04-09-jll-ceo.json",
-      ".state/meeting-digest/2026-04-09-you-approval-is-required-for-payment.json",
-      ".state/meeting-digest/2026-04-10-wework-janus-google-meet.json",
-      ".state/meeting-digest/2026-04-13-marketing.json",
-      ".state/meeting-digest/2026-04-20-roundhill-proposal.json",
-      ".state/meeting-digest/2026-04-21-marketing.json",
-      ".state/meeting-digest/2026-04-27-ai-native---ceo.json",
+      "decisions/singapore-treasury-consolidation.md",
+      "decisions/xero-entity-setup.md",
       "janus-architect-subscription-structure.md",
       "Claude outputs/keppel-dashboard-design-brief.md",
       "presentations/janus-singapore-investor-one-pager.md",
@@ -395,9 +368,7 @@
       "decisions/cayman-island-holding-company-setup.md",
       "decisions/keep-term-sheet-simple.md",
       "decisions/present-900m-as-capital-uplift.md",
-      "decisions/singapore-treasury-consolidation.md",
       "decisions/singapore-treasury-vehicle.md",
-      "decisions/xero-entity-setup.md",
       "lessons/positioning-vocabulary-from-buyer-comprehension.md",
       "lessons/reconcile-proof-points-against-live-asset-data.md",
       "people/bonaventure-wong.md",
@@ -409,11 +380,11 @@
       "people/jon-austin.md"
     ],
     "qa": {
-      "auto_fixable": 73,
+      "auto_fixable": 3,
       "counts": {
         "blocker": 0,
         "error": 0,
-        "info": 70,
+        "info": 0,
         "warn": 3
       },
       "issues": [
@@ -428,273 +399,30 @@
         },
         {
           "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+          "category": "lint",
+          "check": "source_meeting_slug_resolves",
+          "file": "decisions/singapore-treasury-consolidation.md",
+          "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+          "severity": "warn",
+          "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun post-rename reference repair."
         },
         {
           "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-02-06-pj-meeting.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-02-19-sweden-call.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-01-emergency-meeting.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-05-uk.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-20-bonaventurewjanusdcom---fri-20-mar-2026-092250-gmt---untitle.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-25-rhc-janus.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-25-rhc.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-03-27-tax-advice---janus-digital.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-03-janus-intro.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-06-ai-native---ceo.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-07-bonaventureahmed.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-07-finance-ceo.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-08-bonaventureahmed.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-08-clo-discussion.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-08-manchester-asset.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-08-you-approval-is-required-for-payment.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-09-jll-ceo.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-09-you-approval-is-required-for-payment.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-10-wework-janus-google-meet.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-13-marketing.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-20-roundhill-proposal.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-21-marketing.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
-        },
-        {
-          "auto_fixable": true,
-          "category": "extraction",
-          "check": "manifest_meeting_file_renamed",
-          "file": ".state/meeting-digest/2026-04-27-ai-native---ceo.json",
-          "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-          "severity": "info",
-          "suggested_fix": "No urgent action; future applier runs recover by fireflies_id. Optionally update manifest meeting_file during cleanup."
+          "category": "lint",
+          "check": "source_meeting_slug_resolves",
+          "file": "decisions/xero-entity-setup.md",
+          "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+          "severity": "warn",
+          "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun post-rename reference repair."
         }
       ],
-      "ran_at": "2026-09-08T13:24:14Z",
+      "ran_at": "2026-09-09T08:25:22Z",
       "status": "warn",
       "summary": {
-        "meeting_files": 141,
-        "meeting_manifests": 79,
-        "parsed_meetings": 133,
-        "source_refs_checked": 352,
+        "meeting_files": 142,
+        "meeting_manifests": 80,
+        "parsed_meetings": 134,
+        "source_refs_checked": 364,
         "source_refs_unresolved": 2
       }
     },
@@ -707,8 +435,8 @@
         "script": "ensure-wikilink-stubs.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "unresolved wikilink left for QA: simar",
-        "ts": "2026-09-08T13:20:37Z"
+        "summary": "unresolved wikilink left for QA: <person>",
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -719,7 +447,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -730,7 +458,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -741,7 +469,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -752,7 +480,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -763,7 +491,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -774,7 +502,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -785,7 +513,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -796,7 +524,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
@@ -807,55 +535,49 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "concept <person> creation disabled; concept pages require <person> evidence",
-        "phase": "phase-6.5",
-        "script": "ensure-wikilink-stubs.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "concept <person> creation disabled; concept pages require <person> evidence",
-        "phase": "phase-6.5",
-        "script": "ensure-wikilink-stubs.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
-      },
-      {
-        "category": "lint",
-        "counts": {},
-        "details": "concept <person> creation disabled; concept pages require <person> evidence",
-        "phase": "phase-6.5",
-        "script": "ensure-wikilink-stubs.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "unresolved wikilink left for QA: <person>",
-        "ts": "2026-09-08T13:20:37Z"
+        "ts": "2026-09-09T08:21:57Z"
       },
       {
         "category": "lint",
         "counts": {
-          "errors": 65,
-          "total": 225,
-          "warnings": 160
+          "orphan_entities": 73,
+          "total_entities": 838
+        },
+        "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "73 entity pages have zero source backlinks",
+        "ts": "2026-09-09T08:21:58Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "updated": 144
+        },
+        "details": "",
+        "phase": "phase-6.5",
+        "script": "backlink-sources-to-entities.py",
+        "severity": "info",
+        "suggested_fix": "",
+        "summary": "144 entity pages got refreshed Sources sections",
+        "ts": "2026-09-09T08:21:58Z"
+      },
+      {
+        "category": "lint",
+        "counts": {
+          "errors": 20,
+          "total": 181,
+          "warnings": 161
         },
         "details": "",
         "phase": "phase-8",
         "script": "lint-vault.py",
         "severity": "warn",
         "suggested_fix": "",
-        "summary": "lint: errors=65 warnings=160",
-        "ts": "2026-09-08T13:20:37Z"
+        "summary": "lint: errors=20 warnings=161",
+        "ts": "2026-09-09T08:21:58Z"
       },
       {
         "category": "extraction",
@@ -866,108 +588,84 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-09-08T13:20:45Z"
+        "ts": "2026-09-09T08:21:59Z"
       },
       {
         "category": "lint",
-        "counts": {
-          "dangling_decision_pages": 4,
-          "private_copies_of_source": 4,
-          "tracked_and_published": 4
-        },
-        "details": "decisions/<file>.md, decisions/<file>.md, decisions/<file>.md and decisions/<file>.md all list source '2026-06-09-finance'. That meeting exists ONLY at people/bonaventure-wong/private/meetings/<file>.md (plus 3 <person> copies), which is gitignored. All four decision pages ARE tracked and pushed, so every teammate reads a <person> decision whose cited evidence they cannot open, and <file>.py cannot fix it because no canonical target exists. This is concrete downstream damage from the <person> i…",
+        "counts": {},
+        "details": "file=decisions/<file>.md; evidence={\"source\": \"2026-06-09-finance\"}",
         "phase": "phase-7.7",
         "script": "post-run-qa.py",
-        "severity": "error",
-        "suggested_fix": "",
-        "summary": "4 published decision pages cite a source meeting that exists only in gitignored private/",
-        "ts": "2026-09-08T13:21:14Z"
+        "severity": "warn",
+        "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "ts": "2026-09-09T08:21:59Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "file=decisions/<file>.md; evidence={\"source\": \"2026-06-09-finance\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "warn",
+        "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "ts": "2026-09-09T08:21:59Z"
       },
       {
         "category": "lint",
         "counts": {
-          "decision_edge_gaps": 25,
-          "empty_stubs": 25,
-          "open_questions": 25,
-          "orphans": 3,
-          "source_reingest": 25,
-          "weak_sources": 25
-        },
-        "details": "pulse\\<file>.md",
-        "phase": "phase-8",
-        "script": "evolution-candidates.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "128 evolution candidates found",
-        "ts": "2026-09-08T13:21:15Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "orphan_entities": 70,
-          "total_entities": 831
+          "orphan_entities": 73,
+          "total_entities": 838
         },
         "details": "No source under people/*<path-class:sources> or sources/meetings references them via wikilink.",
         "phase": "phase-6.5",
         "script": "backlink-sources-to-entities.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "70 entity pages have zero source backlinks",
-        "ts": "2026-09-08T13:23:44Z"
-      },
-      {
-        "category": "lint",
-        "counts": {
-          "updated": 170
-        },
-        "details": "",
-        "phase": "phase-6.5",
-        "script": "backlink-sources-to-entities.py",
-        "severity": "info",
-        "suggested_fix": "",
-        "summary": "170 entity pages got refreshed Sources sections",
-        "ts": "2026-09-08T13:23:44Z"
+        "summary": "73 entity pages have zero source backlinks",
+        "ts": "2026-09-09T08:24:56Z"
       },
       {
         "category": "other",
         "counts": {
-          "people_with_matches": 116,
-          "updated": 140
+          "people_with_matches": 117,
+          "updated": 141
         },
         "details": "Full report: .state/<file>.json",
         "phase": "phase-6.5",
         "script": "link-people-evidence.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "116 people page(s) have <person> source evidence",
-        "ts": "2026-09-08T13:24:05Z"
+        "summary": "117 people page(s) have <person> source evidence",
+        "ts": "2026-09-09T08:25:16Z"
       },
       {
         "category": "lint",
         "counts": {
           "queued": 20,
-          "weak_stubs": 138
+          "weak_stubs": 139
         },
         "details": "",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "138 person stub(s) have enough source evidence for enrichment",
-        "ts": "2026-09-08T13:24:05Z"
+        "summary": "139 person stub(s) have enough source evidence for enrichment",
+        "ts": "2026-09-09T08:25:16Z"
       },
       {
         "category": "lint",
         "counts": {
-          "ambiguous_stubs": 17
+          "ambiguous_stubs": 18
         },
         "details": "Single-token people stubs can be duplicate or ambiguous; add alias/full name or merge them before <person>.",
         "phase": "phase-6.6",
         "script": "people-intelligence-audit.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "17 <person> person stub(s) need identity review before enrichment",
-        "ts": "2026-09-08T13:24:05Z"
+        "summary": "18 <person> person stub(s) need identity review before enrichment",
+        "ts": "2026-09-09T08:25:16Z"
       },
       {
         "category": "lint",
@@ -980,7 +678,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "2 generic speaker/unknown person page(s) need identity resolution",
-        "ts": "2026-09-08T13:24:05Z"
+        "ts": "2026-09-09T08:25:16Z"
       },
       {
         "category": "extraction",
@@ -993,24 +691,24 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "10 meeting(s) need Fireflies speaker reconciliation",
-        "ts": "2026-09-08T13:24:06Z"
+        "ts": "2026-09-09T08:25:17Z"
       },
       {
         "category": "lint",
         "counts": {
-          "archived": 0,
+          "archived": 1,
           "auto_linked": 0,
           "human_answers": 0,
-          "orphans_seen": 0,
-          "review": 0
+          "orphans_seen": 2,
+          "review": 1
         },
         "details": ".state/<file>.json",
         "phase": "heal",
         "script": "curate-orphans.py",
         "severity": "info",
         "suggested_fix": "",
-        "summary": "orphan curation archived 0; <person> 0; 0 need semantic review",
-        "ts": "2026-09-08T13:24:09Z"
+        "summary": "orphan curation archived 1; <person> 0; 1 need semantic review",
+        "ts": "2026-09-09T08:25:20Z"
       },
       {
         "category": "lint",
@@ -1024,7 +722,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass completed",
-        "ts": "2026-09-08T13:24:11Z"
+        "ts": "2026-09-09T08:25:21Z"
       },
       {
         "category": "lint",
@@ -1035,7 +733,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "deterministic maintenance pass complete",
-        "ts": "2026-09-08T13:24:11Z"
+        "ts": "2026-09-09T08:25:21Z"
       },
       {
         "category": "lint",
@@ -1046,7 +744,7 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> lint pass complete",
-        "ts": "2026-09-08T13:24:12Z"
+        "ts": "2026-09-09T08:25:21Z"
       },
       {
         "category": "extraction",
@@ -1057,7 +755,29 @@
         "severity": "warn",
         "suggested_fix": "Rerun meeting parser/applier with canonical_title/canonical_slug naming enabled.",
         "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-        "ts": "2026-09-08T13:24:14Z"
+        "ts": "2026-09-09T08:25:22Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "file=decisions/<file>.md; evidence={\"source\": \"2026-06-09-finance\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "warn",
+        "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "ts": "2026-09-09T08:25:22Z"
+      },
+      {
+        "category": "lint",
+        "counts": {},
+        "details": "file=decisions/<file>.md; evidence={\"source\": \"2026-06-09-finance\"}",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "warn",
+        "suggested_fix": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "ts": "2026-09-09T08:25:22Z"
       },
       {
         "category": "lint",
@@ -1068,11 +788,11 @@
         "severity": "info",
         "suggested_fix": "",
         "summary": "<person> QA pass complete",
-        "ts": "2026-09-08T13:24:14Z"
+        "ts": "2026-09-09T08:25:22Z"
       }
     ]
   },
-  "generated_at": "2026-09-08T13:24:14Z",
+  "generated_at": "2026-09-09T08:25:22Z",
   "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
   "person": "bonaventure-wong",
   "privacy": {
@@ -1082,8 +802,7 @@
   },
   "recommendations": [
     "Run janus-brain heal, then inspect lint-report by category before pushing broad migrations.",
-    "Run post-run QA self-heal once; redispatch parser only for malformed/empty meeting manifests.",
-    "Inspect run-issues entries by phase/script; fix deterministic script failures before enrolling more users."
+    "Run post-run QA self-heal once; redispatch parser only for malformed/empty meeting manifests."
   ],
   "remediation": {
     "auto_fixed": [],
@@ -1097,8 +816,8 @@
         "resolution": "unfixed",
         "severity": "warn",
         "touches": [],
-        "ts": "2026-09-08T13:20:37Z",
-        "what": "lint: errors=65 warnings=160"
+        "ts": "2026-09-09T08:21:58Z",
+        "what": "lint: errors=20 warnings=161"
       },
       {
         "category": "extraction",
@@ -1108,19 +827,30 @@
         "resolution": "unfixed",
         "severity": "warn",
         "touches": [],
-        "ts": "2026-09-08T13:20:45Z",
+        "ts": "2026-09-09T08:21:59Z",
         "what": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
       },
       {
         "category": "lint",
         "how_fixed": "not fixed automatically",
         "how_found": "<file>.py during phase <file>.7",
-        "plan": "needs admin triage",
+        "plan": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
         "resolution": "unfixed",
-        "severity": "error",
+        "severity": "warn",
         "touches": [],
-        "ts": "2026-09-08T13:21:14Z",
-        "what": "4 published decision pages cite a source meeting that exists only in gitignored private/"
+        "ts": "2026-09-09T08:21:59Z",
+        "what": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
+      },
+      {
+        "category": "lint",
+        "how_fixed": "not fixed automatically",
+        "how_found": "<file>.py during phase <file>.7",
+        "plan": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "resolution": "unfixed",
+        "severity": "warn",
+        "touches": [],
+        "ts": "2026-09-09T08:21:59Z",
+        "what": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
       },
       {
         "category": "extraction",
@@ -1130,51 +860,72 @@
         "resolution": "unfixed",
         "severity": "warn",
         "touches": [],
-        "ts": "2026-09-08T13:24:14Z",
+        "ts": "2026-09-09T08:25:22Z",
         "what": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
+      },
+      {
+        "category": "lint",
+        "how_fixed": "not fixed automatically",
+        "how_found": "<file>.py during phase <file>.7",
+        "plan": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "resolution": "unfixed",
+        "severity": "warn",
+        "touches": [],
+        "ts": "2026-09-09T08:25:22Z",
+        "what": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
+      },
+      {
+        "category": "lint",
+        "how_fixed": "not fixed automatically",
+        "how_found": "<file>.py during phase <file>.7",
+        "plan": "Rewrite the source slug to the current canonical meeting slug or rerun <person> reference repair.",
+        "resolution": "unfixed",
+        "severity": "warn",
+        "touches": [],
+        "ts": "2026-09-09T08:25:22Z",
+        "what": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
       }
     ],
-    "unfixed_count": 4,
+    "unfixed_count": 7,
     "window_hours": 24
   },
   "repo": "Janus-com/janus-prime-radiant-office-of-ceo",
   "severity": "error",
   "skill_version": "v2.12.1",
-  "snapshot_at": "2026-09-08T13:00:50Z",
+  "snapshot_at": "2026-09-09T08:03:56Z",
   "status": "active",
   "summary": {
     "active_run_issue_window_hours": 24,
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "lint_errors": 65,
-    "lint_warnings": 155,
+    "lint_warnings": 158,
     "qa_counts": {
       "blocker": 0,
       "error": 0,
-      "info": 70,
+      "info": 0,
       "warn": 3
     },
     "qa_status": "warn",
     "reasons": [
-      "1 unfixed error run issue(s)",
       "65 lint error(s)"
     ],
     "recent_run_issue_counts": {
       "blocker": 0,
-      "error": 1,
-      "info": 26,
-      "warn": 3
+      "error": 0,
+      "info": 23,
+      "warn": 7
     },
     "run_issue_counts": {
       "blocker": 0,
-      "error": 1,
-      "info": 26,
-      "warn": 3
+      "error": 0,
+      "info": 23,
+      "warn": 7
     },
     "unfixed_run_issue_counts": {
       "blocker": 0,
-      "error": 1,
-      "info": 26,
-      "warn": 3
+      "error": 0,
+      "info": 23,
+      "warn": 7
     }
   },
   "version": 2

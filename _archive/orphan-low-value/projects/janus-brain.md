@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+---
+
+Archived by orphan curator: isolated empty project stub

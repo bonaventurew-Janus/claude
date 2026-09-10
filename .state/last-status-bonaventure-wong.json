@@ -1,30 +1,30 @@
 {
   "agent_ledger": {
     "by_agent": {
-      "evolution": 105,
-      "graph-linker": 180,
-      "health-qa": 34,
-      "inbox-triage": 2,
-      "meeting-intelligence": 67,
-      "orchestrator": 147,
-      "remediation": 33,
+      "evolution": 106,
+      "graph-linker": 186,
+      "health-qa": 37,
+      "inbox-triage": 3,
+      "meeting-intelligence": 68,
+      "orchestrator": 148,
+      "remediation": 35,
       "sensitivity-classifier": 25,
-      "source-discovery": 211
+      "source-discovery": 212
     },
     "by_scope": {
       "classification": 25,
-      "evolution": 97,
+      "evolution": 98,
       "fireflies": 49,
-      "graph": 180,
-      "health": 34,
-      "inbox": 52,
+      "graph": 186,
+      "health": 37,
+      "inbox": 53,
       "laptop": 38,
-      "lint": 2,
-      "meetings": 19,
-      "queue": 307,
+      "lint": 4,
+      "meetings": 20,
+      "queue": 309,
       "remediation": 1
     },
-    "generated_at": "2026-09-09T08:01:12Z",
+    "generated_at": "2026-09-09T08:25:22Z",
     "last_by_scope": {
       "classification": {
         "agent": "sensitivity-classifier",
@@ -36,11 +36,11 @@
       },
       "evolution": {
         "agent": "evolution",
-        "processed": 1488,
+        "processed": 1507,
         "reason": "evolution candidate scan",
-        "remaining": 128,
+        "remaining": 130,
         "status": "ok",
-        "ts": "2026-09-08T13:21:15Z"
+        "ts": "2026-09-09T08:15:35Z"
       },
       "fireflies": {
         "agent": "meeting-intelligence",
@@ -52,11 +52,11 @@
       },
       "graph": {
         "agent": "graph-linker",
-        "processed": 170,
+        "processed": 0,
         "reason": "backlink sources to entities",
-        "remaining": 70,
+        "remaining": 73,
         "status": "ok",
-        "ts": "2026-09-08T13:23:44Z"
+        "ts": "2026-09-09T08:24:56Z"
       },
       "health": {
         "agent": "health-qa",
@@ -64,7 +64,7 @@
         "reason": "post-run QA gate",
         "remaining": 3,
         "status": "warn",
-        "ts": "2026-09-08T13:24:14Z"
+        "ts": "2026-09-09T08:25:22Z"
       },
       "inbox": {
         "agent": "inbox-triage",
@@ -72,7 +72,7 @@
         "reason": "inbox sweep",
         "remaining": 0,
         "status": "ok",
-        "ts": "2026-09-08T13:23:41Z"
+        "ts": "2026-09-09T08:24:54Z"
       },
       "laptop": {
         "agent": "orchestrator",
@@ -86,25 +86,25 @@
         "agent": "remediation",
         "processed": 0,
         "reason": "deterministic lint remediation",
-        "remaining": 179,
+        "remaining": 182,
         "status": "ok",
-        "ts": "2026-09-08T13:24:11Z"
+        "ts": "2026-09-09T08:25:21Z"
       },
       "meetings": {
         "agent": "meeting-intelligence",
-        "processed": 10,
+        "processed": 73,
         "reason": "apply meeting digests",
-        "remaining": 4,
-        "status": "ok",
-        "ts": "2026-09-08T13:19:58Z"
+        "remaining": 5,
+        "status": "warn",
+        "ts": "2026-09-09T08:13:54Z"
       },
       "queue": {
-        "agent": "source-discovery",
+        "agent": "orchestrator",
         "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "status": "warn",
-        "ts": "2026-09-09T08:01:12Z"
+        "reason": "normal: queue drained",
+        "remaining": 0,
+        "status": "ok",
+        "ts": "2026-09-09T08:04:12Z"
       },
       "remediation": {
         "agent": "remediation",
@@ -116,139 +116,6 @@
       }
     },
     "recent_failures": [
-      {
-        "agent": "health-qa",
-        "details": {
-          "auto_fixable": 69,
-          "counts": {
-            "blocker": 0,
-            "error": 0,
-            "info": 65,
-            "warn": 4
-          }
-        },
-        "failed": 0,
-        "found": 69,
-        "person": "bonaventure-wong",
-        "processed": 1,
-        "reason": "post-run QA gate",
-        "remaining": 4,
-        "run_id": "",
-        "scope": "health",
-        "since": null,
-        "skipped": 4,
-        "status": "warn",
-        "ts": "2026-09-07T13:05:24Z"
-      },
-      {
-        "agent": "source-discovery",
-        "details": {
-          "advanced_timestamps": [
-            "laptop",
-            "obsidian"
-          ],
-          "by_kind": {},
-          "cold_start": false,
-          "partial_scopes": [
-            "fireflies"
-          ]
-        },
-        "failed": 1,
-        "found": 0,
-        "person": "bonaventure-wong",
-        "processed": 0,
-        "reason": "incremental queue build",
-        "remaining": 2791,
-        "run_id": "",
-        "scope": "queue",
-        "since": null,
-        "skipped": 0,
-        "status": "warn",
-        "ts": "2026-09-08T08:01:07Z"
-      },
-      {
-        "agent": "meeting-intelligence",
-        "details": {
-          "counts": {
-            "blockers_skipped_low_value": 15,
-            "blockers_wrote": 0,
-            "decisions_skipped_exists": 0,
-            "decisions_skipped_invalid": 0,
-            "decisions_wrote": 18,
-            "errors": 1,
-            "findings_wrote": 55,
-            "manifest_repoint_errors": 0,
-            "manifests_repointed": 0,
-            "meetings_skipped_error": 0,
-            "meetings_skipped_parsed": 0,
-            "meetings_skipped_reason": 2,
-            "meetings_wrote": 6,
-            "stubs_skipped_exists": 0,
-            "stubs_skipped_invalid": 0,
-            "stubs_wrote": 6
-          }
-        },
-        "failed": 1,
-        "found": 9,
-        "person": "bonaventure-wong",
-        "processed": 6,
-        "reason": "apply meeting digests",
-        "remaining": 2,
-        "run_id": "",
-        "scope": "meetings",
-        "since": null,
-        "skipped": 2,
-        "status": "warn",
-        "ts": "2026-09-08T08:23:52Z"
-      },
-      {
-        "agent": "health-qa",
-        "details": {
-          "auto_fixable": 73,
-          "counts": {
-            "blocker": 0,
-            "error": 0,
-            "info": 70,
-            "warn": 3
-          }
-        },
-        "failed": 0,
-        "found": 73,
-        "person": "bonaventure-wong",
-        "processed": 1,
-        "reason": "post-run QA gate",
-        "remaining": 3,
-        "run_id": "",
-        "scope": "health",
-        "since": null,
-        "skipped": 3,
-        "status": "warn",
-        "ts": "2026-09-08T08:25:14Z"
-      },
-      {
-        "agent": "health-qa",
-        "details": {
-          "auto_fixable": 73,
-          "counts": {
-            "blocker": 0,
-            "error": 0,
-            "info": 70,
-            "warn": 3
-          }
-        },
-        "failed": 0,
-        "found": 73,
-        "person": "bonaventure-wong",
-        "processed": 1,
-        "reason": "post-run QA gate",
-        "remaining": 3,
-        "run_id": "",
-        "scope": "health",
-        "since": null,
-        "skipped": 3,
-        "status": "warn",
-        "ts": "2026-09-08T08:26:40Z"
-      },
       {
         "agent": "health-qa",
         "details": {
@@ -372,9 +239,156 @@
         "skipped": 0,
         "status": "warn",
         "ts": "2026-09-09T08:01:12Z"
+      },
+      {
+        "agent": "source-discovery",
+        "details": {
+          "advanced_timestamps": [
+            "laptop",
+            "obsidian"
+          ],
+          "by_kind": {},
+          "cold_start": false,
+          "partial_scopes": [
+            "fireflies"
+          ]
+        },
+        "failed": 1,
+        "found": 0,
+        "person": "bonaventure-wong",
+        "processed": 0,
+        "reason": "incremental queue build",
+        "remaining": 2791,
+        "run_id": "",
+        "scope": "queue",
+        "since": null,
+        "skipped": 0,
+        "status": "warn",
+        "ts": "2026-09-09T08:04:12Z"
+      },
+      {
+        "agent": "meeting-intelligence",
+        "details": {
+          "counts": {
+            "blockers_skipped_low_value": 89,
+            "blockers_wrote": 0,
+            "decisions_skipped_exists": 61,
+            "decisions_skipped_invalid": 0,
+            "decisions_skipped_low_value": 106,
+            "decisions_wrote": 3,
+            "errors": 2,
+            "findings_skipped_low_value": 447,
+            "findings_wrote": 6,
+            "manifest_repoint_errors": 0,
+            "manifests_repointed": 1,
+            "meetings_skipped_error": 0,
+            "meetings_skipped_parsed": 7,
+            "meetings_skipped_reason": 5,
+            "meetings_wrote": 66,
+            "questions_skipped_exists": 23,
+            "questions_skipped_low_value": 190,
+            "questions_wrote": 3,
+            "related_skipped_concept_review": 136,
+            "related_skipped_exists": 373,
+            "related_skipped_exists_identity": 298,
+            "related_skipped_owner_self": 6,
+            "related_wrote": 4,
+            "stubs_skipped_exists": 0,
+            "stubs_skipped_exists_identity": 206,
+            "stubs_skipped_invalid": 0,
+            "stubs_skipped_owner_self": 71,
+            "stubs_wrote": 1,
+            "unavailable_skipped_already_stamped": 2,
+            "unavailable_skipped_error": 3
+          }
+        },
+        "failed": 2,
+        "found": 80,
+        "person": "bonaventure-wong",
+        "processed": 73,
+        "reason": "apply meeting digests",
+        "remaining": 5,
+        "run_id": "",
+        "scope": "meetings",
+        "since": null,
+        "skipped": 5,
+        "status": "warn",
+        "ts": "2026-09-09T08:13:54Z"
+      },
+      {
+        "agent": "health-qa",
+        "details": {
+          "auto_fixable": 3,
+          "counts": {
+            "blocker": 0,
+            "error": 0,
+            "info": 0,
+            "warn": 3
+          }
+        },
+        "failed": 0,
+        "found": 3,
+        "person": "bonaventure-wong",
+        "processed": 1,
+        "reason": "post-run QA gate",
+        "remaining": 3,
+        "run_id": "",
+        "scope": "health",
+        "since": null,
+        "skipped": 3,
+        "status": "warn",
+        "ts": "2026-09-09T08:17:09Z"
+      },
+      {
+        "agent": "health-qa",
+        "details": {
+          "auto_fixable": 3,
+          "counts": {
+            "blocker": 0,
+            "error": 0,
+            "info": 0,
+            "warn": 3
+          }
+        },
+        "failed": 0,
+        "found": 3,
+        "person": "bonaventure-wong",
+        "processed": 1,
+        "reason": "post-run QA gate",
+        "remaining": 3,
+        "run_id": "",
+        "scope": "health",
+        "since": null,
+        "skipped": 3,
+        "status": "warn",
+        "ts": "2026-09-09T08:21:59Z"
+      },
+      {
+        "agent": "health-qa",
+        "details": {
+          "auto_fixable": 3,
+          "counts": {
+            "blocker": 0,
+            "error": 0,
+            "info": 0,
+            "warn": 3
+          }
+        },
+        "failed": 0,
+        "found": 3,
+        "person": "bonaventure-wong",
+        "processed": 1,
+        "reason": "post-run QA gate",
+        "remaining": 3,
+        "run_id": "",
+        "scope": "health",
+        "since": null,
+        "skipped": 3,
+        "status": "warn",
+        "ts": "2026-09-09T08:25:22Z"
       }
     ],
-    "records_considered": 804,
+    "records_considered": 820,
     "version": 1
   },
   "autopilot_enabled": true,
@@ -428,11 +442,10 @@
   },
   "escalation": {
     "active": true,
-    "generated_at": "2026-09-08T13:24:14Z",
+    "generated_at": "2026-09-09T08:25:22Z",
     "headline": "office-of-ceo/bonaventure-wong has unresolved Janus Brain health issues",
     "issue_key": "Janus-com/janus-prime-radiant-office-of-ceo:bonaventure-wong:janus-brain-health",
     "reasons": [
-      "1 unfixed error run issue(s)",
       "65 lint error(s)"
     ],
     "severity": "error",
@@ -443,21 +456,22 @@
     "issues_by_category_24h": {
       "classification": 2,
       "config": 0,
-      "extraction": 44,
+      "extraction": 108,
       "git": 0,
-      "lint": 341,
+      "lint": 1086,
       "mcp": 1,
-      "other": 4,
+      "other": 7,
       "path": 0,
       "scope": 0,
-      "security": 1,
-      "subagent": 1
+      "security": 0,
+      "subagent": 9
     },
-    "last_run_duration_seconds": 14,
-    "last_run_finished_at": "2026-09-09T08:01:12Z",
+    "last_run_duration_seconds": 194,
+    "last_run_finished_at": "2026-09-09T08:04:12Z",
     "last_run_started_at": "2026-09-09T08:00:58Z",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "review_queue_depth": 0,
@@ -476,7 +490,7 @@
       },
       {
         "category": "subagent",
-        "count": 10,
+        "count": 12,
         "redacted_summary": "meeting subagent reported errors: <file>.json",
         "severity": "error"
       },
@@ -598,12 +612,12 @@
   },
   "issue_counts_24h": {
     "blocker": 0,
-    "error": 6,
-    "info": 370,
-    "warn": 18
+    "error": 2,
+    "info": 483,
+    "warn": 15
   },
   "lint": {
-    "broken_wikilinks": 188,
+    "broken_wikilinks": 191,
     "by_category": {
       "audience_valid": 5,
       "folder_type_match": 1,
@@ -614,12 +628,12 @@
       "source_immutability": 3,
       "sources_resolve": 3,
       "type_set": 2,
-      "wikilinks_resolve": 188
+      "wikilinks_resolve": 191
     },
     "errors": 65,
     "missing_frontmatter": 8,
     "orphan_pages": 0,
-    "ran_at": "2026-09-08T13:24:12Z",
+    "ran_at": "2026-09-09T08:25:21Z",
     "stale_pages": 0,
     "top_offenders": [
       {
@@ -644,24 +658,24 @@
       }
     ],
     "version": 1,
-    "warnings": 155
+    "warnings": 158
   },
   "person_slug": "bonaventure-wong",
   "qa": {
-    "auto_fixable": 73,
+    "auto_fixable": 3,
     "counts": {
       "blocker": 0,
       "error": 0,
-      "info": 70,
+      "info": 0,
       "warn": 3
     },
-    "ran_at": "2026-09-08T13:24:14Z",
+    "ran_at": "2026-09-09T08:25:22Z",
     "status": "warn",
     "summary": {
-      "meeting_files": 141,
-      "meeting_manifests": 79,
-      "parsed_meetings": 133,
-      "source_refs_checked": 352,
+      "meeting_files": 142,
+      "meeting_manifests": 80,
+      "parsed_meetings": 134,
+      "source_refs_checked": 364,
       "source_refs_unresolved": 2
     },
     "top_issues": [
@@ -675,75 +689,19 @@
       },
       {
         "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-01-30-janus-digital-singapore---cdd.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
+        "category": "lint",
+        "check": "source_meeting_slug_resolves",
+        "file": "decisions/singapore-treasury-consolidation.md",
+        "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "severity": "warn"
       },
       {
         "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-06-pj-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-09-christos---bonaventure.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-17-p-to-j-transition-ceo-weekly-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-18-hiring-for-ai-native-office.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-02-19-sweden-call.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-01-emergency-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-02-admin-support-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
-      },
-      {
-        "auto_fixable": true,
-        "category": "extraction",
-        "check": "manifest_meeting_file_renamed",
-        "file": ".state/meeting-digest/2026-03-05-singapore-meeting.json",
-        "problem": "Manifest meeting_file points at an old path, but current canonical was found by fireflies_id.",
-        "severity": "info"
+        "category": "lint",
+        "check": "source_meeting_slug_resolves",
+        "file": "decisions/xero-entity-setup.md",
+        "problem": "Frontmatter source references missing meeting slug: 2026-06-09-finance",
+        "severity": "warn"
       }
     ],
     "version": 1
@@ -762,16 +720,6 @@
   },
   "recent_issues": [
     {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
-      "category": "extraction",
-      "severity": "info",
-      "summary": "incremental rescan: +0 laptop, +0 fireflies, +0 obsidian, +0 inbox (advanced scopes: laptop,obsidian)"
-    },
-    {
       "category": "lint",
       "severity": "info",
       "summary": "<person> escalation summary complete"
@@ -782,38 +730,48 @@
       "summary": "<person> QA pass complete"
     },
     {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
+    },
+    {
+      "category": "lint",
+      "severity": "warn",
+      "summary": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance"
+    },
+    {
       "category": "extraction",
       "severity": "warn",
       "summary": "QA meeting_semantic_name: Meeting filename/title is weak or <person>."
     }
   ],
   "recent_log_tail": [
-    "[2026-09-09 12:00:07] start: headless sync",
-    "[2026-09-09 12:00:07] <person> mode ON: janus-brain will NOT commit/push; Obsidian Git is the sole publisher",
-    "[2026-09-09 12:00:07] detected JB_PERSON=bonaventure-wong from vault people/ subtree",
-    "[2026-09-09 12:00:09] running remote command queue worker",
-    "[2026-09-09 12:00:09] remote command queue worker exit=0",
-    "[2026-09-09 12:00:10] checking Claude CLI MCP/auth visibility",
-    "[2026-09-09 12:00:26] claude mcp list exit=0",
-    "[2026-09-09 12:00:58] fireflies intake mode=mcp (using whatever Fireflies MCP connection is live, horizon=365d)",
-    "[2026-09-09 12:00:58] incremental rescan starting (vault=C:\\Users\\bonav\\janus\\prime-radiant)",
-    "[2026-09-09 12:00:58] rescan interpreter: C:\\Users\\bonav\\AppData\\Local\\Programs\\Python\\Python312\\<file>.exe",
-    "[2026-09-09 12:01:12] incremental rescan exit=0",
     "[2026-09-09 12:01:13] reparse cap: backlog=115 cap=5 (7-<person> <person> backfill)",
     "[2026-09-09 12:01:13] re-QA revise cap: backlog=2 cap=2 (dedicated 7-<person> revise/<person> drain)",
     "[2026-09-09 12:01:13] <person> cap: backlog=138 cap=12 (dedicated <person> <person> backfill)",
-    "[2026-09-09 12:01:13] calling claude CLI"
+    "[2026-09-09 12:01:13] calling claude CLI",
+    "[2026-09-09 12:24:53] claude exit=0",
+    "[2026-09-09 12:24:53] running deterministic maintenance pass -> C:\\Users\\bonav\\.config\\janus-brain\\<file>.log.maintenance",
+    "[2026-09-09 12:25:21] <file>.py exit=0",
+    "[2026-09-09 12:25:21] running <person> lint pass",
+    "[2026-09-09 12:25:21] <file>.py exit=1",
+    "[2026-09-09 12:25:21] running <person> QA pass",
+    "[2026-09-09 12:25:22] <file>.py exit=0",
+    "[2026-09-09 12:25:22] content publish blocked (realFailure=False lintCode=1 qaCode=0 blockers=0)",
+    "[2026-09-09 12:25:22] writing admin escalation summary",
+    "[2026-09-09 12:25:22] <file>.py exit=0",
+    "[2026-09-09 12:25:22] publishing health snapshot deterministically"
   ],
   "remediation": {
     "auto_fixed_24h": 0,
-    "published_at": "2026-09-08T13:24:14Z",
-    "top_unfixed": "QA meeting_semantic_name: Meeting filename/title is weak or <person>.",
-    "unfixed_24h": 4
+    "published_at": "2026-09-09T08:25:22Z",
+    "top_unfixed": "QA source_meeting_slug_resolves: Frontmatter source references missing meeting slug: 2026-06-09-finance",
+    "unfixed_24h": 7
   },
   "rescan": {
     "cold_start": false,
-    "fireflies_last_fetched_at": "2026-09-08T13:23:39.011913+00:00",
-    "inbox_last_swept_at": "2026-09-08T13:23:40.961871+00:00",
+    "fireflies_last_fetched_at": "2026-09-09T08:24:53.262884+00:00",
+    "inbox_last_swept_at": "2026-09-09T08:24:54.818971+00:00",
     "inbox_pending": 0,
     "laptop_last_walked_at": "2026-09-09T08:03:56.272803+00:00",
     "obsidian_last_walked_at": "2026-09-09T08:03:56.272803+00:00"
@@ -840,7 +798,7 @@
     "scope_locked_reason": "Owner Bonaventure Wong explicitly authorized full-home parse + push to office-of-ceo repo (informed of 5 readers), 2026-06-04."
   },
   "skill_version": "v2.12.1",
-  "snapshot_at": "2026-09-09T08:03:56Z",
+  "snapshot_at": "2026-09-09T08:25:23Z",
   "vault": "C:\\Users\\bonav\\janus\\prime-radiant",
   "version": 1
 }

@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-09-08
+updated: 2026-09-09
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -77,6 +77,7 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[vendors/big-deer]] - `review/orphans/vendors-big-deer.md`
 - [[vendors/cordell]] - `review/orphans/vendors-cordell.md`
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
+- [[vendors/dubai-innovation-city]] - `review/orphans/vendors-dubai-innovation-city.md`
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`
 - [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
 - [[vendors/oue-properties]] - `review/orphans/vendors-oue-properties.md`

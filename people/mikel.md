@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+  - Evidence: view **Date:** 2026-09-02 **Attendees:** [[Matthews]], [[Theresaw]], [[Bonaventurew]], [[Mikel]], [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]] **Duration:** 81 m

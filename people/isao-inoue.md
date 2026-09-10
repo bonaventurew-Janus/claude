@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
+  - Evidence: external AI-adoption seminar in Singapore hosted by SoftBank / SB Telecom Singapore, with Isao Inoue introducing SoftBank's ambition to be the world's number one artificial-super-i
