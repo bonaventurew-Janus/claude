@@ -8,6 +8,8 @@ updated: 2026-09-06
 captured_by: bonaventure-wong
 attendees: []
 duration_min: 68
+fireflies_id: 01M1K1W92ZSEXHZY2BSQYBBRQ9
+fireflies_url: https://app.fireflies.ai/view/01M1K1W92ZSEXHZY2BSQYBBRQ9
 audience: department
 sensitivity: dept
 sensitivity_confidence: 0.7
