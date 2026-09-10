@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+  - Evidence: Emma Sync: Learning Tracks and UK Investor Readout **Date:** 2026-08-13 **Attendees:** [[Emmam]], [[Bonaventurew]], [[Jdg-Cr01]], [[bonaventure-wong]], [[emma-m]], [[jdg-cr01-dxb-o

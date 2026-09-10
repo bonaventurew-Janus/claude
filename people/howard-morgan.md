@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-01-uk-market, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-02-09-christos-bonaventure]
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-04-01-uk-market, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,11 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTech / Medallion founder). Advisory board forming to build the Janus mod
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+  - Evidence: ing. (stated by @bonaventure-wong; confidence: medium) - Vatic is strategically valuable (Howard Morgan, Renaissance Technologies co-founder, calls it 'Rentech 2.0') but constraine
 - [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+  - Evidence: ion ARR goal, family-office-led capital raising per market, and a notable board including Howard Morgan and a former Microsoft/Citadel chief AI officer. Alwyn introduced himself as
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co-founder) sits on the Vatic Labs board (stated by @b
