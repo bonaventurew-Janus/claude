@@ -4,12 +4,12 @@ title: Lysander Liu
 slug: lysander-liu
 created: 2026-08-13
 updated: 2026-09-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: [lysanderl@janusd.com, lysander l, lysander-l]
-sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+sources: [2026-08-31-ai-native-ceo, 2026-05-11-townhall, 2026-05-04-townhall, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-  - Evidence: g tracks (PM, Solution Delivery Consultant, Deployment Engineer) at roughly 85% complete: Lysander Liu owes back-ported format changes for the PM and SDC tracks by Tuesday 18 Augus

@@ -4,7 +4,7 @@ title: Kara Lee
 slug: kara-lee
 created: 2026-08-12
 updated: 2026-08-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: ent have stayed quiet about Persegi. Concrete next steps: George will convene a call with Kara Lee, his head of real estate and hotels, to map Asian family-office candidates, and B

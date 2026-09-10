@@ -4,12 +4,12 @@ title: Elton Pag
 slug: elton-pag
 created: 2026-09-08
 updated: 2026-09-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-08-pag-real-assets-ai-platform-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`

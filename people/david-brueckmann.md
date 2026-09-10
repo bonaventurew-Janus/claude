@@ -4,7 +4,7 @@ title: David Brueckmann
 slug: david-brueckmann
 created: 2026-08-10
 updated: 2026-08-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-  - Evidence: m Intro Call **Date:** 2026-08-10 **Attendees:** [[Bonaventurew]], [[William Aitken]], [[David Brueckmann]], [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]] **Durati

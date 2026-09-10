@@ -4,12 +4,12 @@ title: Andrew Mtr
 slug: andrew-mtr
 created: 2026-08-24
 updated: 2026-08-24
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-08-24-ceo-knowledge-platform-commercialization]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

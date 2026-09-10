@@ -9,7 +9,7 @@ fireflies_id: 01KXMR9YXS2Z7GXHWASZGB0179
 fireflies_url: https://app.fireflies.ai/view/01KXMR9YXS2Z7GXHWASZGB0179
 attendees: [Bonaventure Wong, Joyce Woo]
 duration_min: 36
-audience: private
+audience: department
 sensitivity: dept
 sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=confidential"
 task_tracker: none

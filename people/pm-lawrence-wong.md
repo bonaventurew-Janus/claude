@@ -4,10 +4,10 @@ title: Pm Lawrence Wong
 slug: pm-lawrence-wong
 created: 2026-05-11
 updated: 2026-05-11
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-11-simar-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -27,3 +27,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`

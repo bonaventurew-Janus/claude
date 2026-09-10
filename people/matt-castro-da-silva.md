@@ -4,7 +4,7 @@ title: Matt Castro Da Silva
 slug: matt-castro-da-silva
 created: 2026-09-01
 updated: 2026-09-01
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: in a year ## Action items - [ ] @jon-austin Slack Bonaventure and Theresa to close off Matt Castro da Silva AI-hiring request (due: 2026-09-01) - Why: Matt Castro da Silva requeste

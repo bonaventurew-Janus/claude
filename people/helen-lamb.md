@@ -4,7 +4,7 @@ title: Helen Lamb
 slug: helen-lamb
 created: 2026-09-01
 updated: 2026-09-01
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: ancially driven by LP returns rather than operating capability - Vendor: [[lend-lease]] — Helen Lamb's long-time employer; owns Singapore and UK assets relevant to the next market

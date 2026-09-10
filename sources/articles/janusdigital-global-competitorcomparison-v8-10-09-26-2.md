@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: JanusDigital_Global_CompetitorComparison_v8_10.09.26
+source_url: "https://brainboxai.com\""
+authors: []
+captured_at: "2026-09-10T15:30:49Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: JanusDigital_Global_CompetitorComparison_v8_10.09.26.html
+swept_at: "2026-09-10T15:30:49Z"
+---
+
+# JanusDigital_Global_CompetitorComparison_v8_10.09.26
+
 <!DOCTYPE html><html><head><meta charset='utf-8'><style>
 @page { size: A4 landscape; margin: 0; }
 * { box-sizing: border-box; }

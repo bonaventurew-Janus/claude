@@ -4,7 +4,7 @@ title: Christian Ulbrich
 slug: christian-ulbrich
 created: 2026-08-10
 updated: 2026-08-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-  - Evidence: ake two introductions, Ben Rogers (Permira's AI expert, close to Envy and Westbridge) and Christian Ulbrich (Westbridge chairman, formerly acting CEO of Jones Lang LaSalle), with a

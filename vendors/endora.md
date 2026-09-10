@@ -10,7 +10,7 @@ sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Endora
 

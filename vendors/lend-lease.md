@@ -10,7 +10,7 @@ sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Lend Lease
 

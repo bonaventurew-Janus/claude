@@ -4,7 +4,7 @@ title: "Share Janus's own POC process with prospects before an NDA is in place"
 slug: share-poc-process-material-before-nda
 created: 2026-09-09
 updated: 2026-09-09
-departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

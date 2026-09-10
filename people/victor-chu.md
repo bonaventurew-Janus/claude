@@ -4,12 +4,12 @@ title: Victor Chu
 slug: victor-chu
 created: 2026-08-12
 updated: 2026-08-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-ai-native-ceo]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-  - Evidence: e agent has started rewriting his author bio and drafting an unrelated follow-up email to Victor Chu, with no one holding remote access to fix it. The next 30 days are reserved for
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

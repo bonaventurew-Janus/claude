@@ -4,7 +4,7 @@ title: Minette
 slug: minette
 created: 2026-08-12
 updated: 2026-08-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: nus Valuation and IPO Discussion **Date:** 2026-08-12 **Attendees:** [[Bonaventurew]], [[Minette]], [[Waitken]], [[George Taylor]], [[Francisca Lau]], [[william aitken]], [[bonaven

@@ -6,7 +6,7 @@ created: 2026-08-13
 updated: 2026-08-13
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department

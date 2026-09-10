@@ -10,7 +10,7 @@ sources: [2026-08-31-ai-native-ceo, 2026-09-02-hr-recruitment-collateral-hiring-
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Workable
 

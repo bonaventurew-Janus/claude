@@ -10,7 +10,7 @@ sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Emirates Nbd
 

@@ -11,7 +11,7 @@ related:
   - vault-maintenance-review
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Oue Properties
 

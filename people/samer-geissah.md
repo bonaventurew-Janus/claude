@@ -4,7 +4,7 @@ title: Samer Geissah
 slug: samer-geissah
 created: 2026-09-08
 updated: 2026-09-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
-  - Evidence: # Samer Geissah Investor and Advisory Intro **Date:** 2026-09-08 **Attendees:** [[Bonaventurew]], [[jdg-

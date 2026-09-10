@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-18-ai-native-ceo, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-09-01-south-point-poc-collateral-review, 2026-06-17-druul-creative-work, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-05-04-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-08-marketing-ceo, 2026-05-12-finance, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-04-01-uk-market, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-04-27-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-it-meeting, 2026-06-12-druul-proposals, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-06-16-ai-native-ceo, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-emma-mccall, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion, 2026-05-18-marketing-ceo, 2026-05-18-ai-native-ceo, 2026-05-14-adia, 2026-05-05-singapore-market, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,37 +37,53 @@ Michael built and runs the foundational AI-native operating stack for Janus: a G
 
 ## Sources
 
+- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
-  - Evidence: fter London; she meets Joyce Woo in the interim. Product-wise, Bonaventure pushed back on Michael Bruck's call for a provider database as system of record, arguing regulators inspe
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: idence: Ann Greed: I need to book them all to the proper entity. - [ ] @ann-greed Approve Michael Bruck's reimbursement claim (due: 2026-09-02; raised by @bonaventure-wong) - Why:
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: the AI hiring input; request closed. - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester). - Owner reasoning: First-pers
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-  - Evidence: ] @jehad-altoutou Agree authoritative tax and labour-regulation sources per country with Michael Bruck - Why: Tax calculators disagree by demographic category; Accessify cannot be
 - [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
-  - Evidence: named owner. ## 🎯 This week - @team Raise the meshed-versus-vector memory question with Michael Bruck and set its priority, having seen how the enterprise AI vendors at the seminar
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-  - Evidence: - Depends / related: Depends on Bonaventure's review and input from Steve (incoming) and Michael Bruck; related to the relationship-manager policy decision. - Owner reasoning: Dire
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-  - Evidence: i/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant knowledge system be
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and Jehad built a prototyp
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-  - Evidence: terials before broader rollout. (stated by @bonaventure-wong) - Dev Connect (mentioned by Michael Bruck) is of strategic interest for enabling IoT agents to manage sensor configura
+- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: mma-era training version is being closed out and training moves into Prime Radiant, where Michael Bruck will build a new training mode and take the BIM section first because it is
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-  - Evidence: ls and template guides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the K
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
-  - Evidence: onvention/channel governance, and working alongside the sandboxed AI-native office led by Michael Bruck. Mohammad probed Slack's vision (communication vs. collaboration platform),
 - [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
-  - Evidence: phase and deliverables (due: 2026-06-16) - [ ] @bonaventure-wong Introduce Christophe to Michael Bruck (head of AI office) for scope refinement call (due: 2026-06-16) - [ ] @christ
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
+- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-  - Evidence: FQZ2WEX5WJ3EX1W3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through prog
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: t the Round Hill project and platform walkthrough, then follow up to introduce himself to Michael Bruck. - @andrew-soane Create some firm brand/logo guidelines (dimensions, colour
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-  - Evidence: x) rather than a personal Claude account because project transfer is near-impossible, and Michael Bruck's team is building marketing skills/templates. They agreed UK and Singapore
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM5F6ZJK) --- ## Summary Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work:

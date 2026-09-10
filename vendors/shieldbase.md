@@ -10,7 +10,7 @@ sources: [2026-08-27-softbank-shieldbase-ai-adoption-seminar]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Shieldbase
 

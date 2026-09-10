@@ -10,7 +10,7 @@ sources: [2026-09-01-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # South Point
 

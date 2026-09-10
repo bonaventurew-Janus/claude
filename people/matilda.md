@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-  - Evidence: ogy-partner client - Vendor: [[rock-point]] — US-centric real estate fund; in contact via Matilda - Vendor: [[round-hill-capital]] — Manchester property fund; Michael Bickford inte

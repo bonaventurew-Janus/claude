@@ -10,7 +10,7 @@ sources: [2026-09-08-samer-geissah-investor-advisory-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Telus
 

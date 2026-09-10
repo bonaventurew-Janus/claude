@@ -4,7 +4,7 @@ title: Elton
 slug: elton
 created: 2026-09-09
 updated: 2026-09-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

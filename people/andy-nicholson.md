@@ -4,12 +4,12 @@ title: Anicholson
 slug: andy-nicholson
 created: 2026-09-08
 updated: 2026-09-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-08-janus-digital-sg]
+sources: [2026-09-08-pag-real-assets-ai-platform-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
-  - Evidence: tion call between Janus Digital (Bonaventure Wong, Joyce Woo) and PAG's real assets team (Andy Nicholson plus his colleague Elton) about deploying Janus Digital's physics-based bui
-- [[2026-09-08-janus-digital-sg]] — `sources/meetings/2026-09-08-janus-digital-sg.md`
-  - Evidence: Date:** 2026-09-08 **Attendees:** Andrew Soane, Bonaventurew, Joycew, Rosaw, Aadisusanto, Anicholson, Eli **Duration:** 15 min ## Transcript [View in Fireflies](https://app.firefli

@@ -4,7 +4,7 @@ title: Helen
 slug: helen
 created: 2026-09-08
 updated: 2026-09-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
