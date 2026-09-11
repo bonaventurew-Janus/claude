@@ -5,7 +5,7 @@ title: "Emma Sync: Learning Tracks and UK Investor Readout"
 slug: 2026-08-13-emma-sync-learning-tracks-uk-investor-readout
 created: 2026-08-13
 captured_by: bonaventure-wong
-attendees: [Emmam, Bonaventurew, Jdg-Cr01, bonaventure-wong, emma-m, jdg-cr01-dxb-office]
+attendees: [Jdg-Cr01, bonaventure-wong, emma-m, jdg-cr01-dxb-office]
 duration_min: 56
 fireflies_id: 01KZV8HTNA8TDMMB23DE898Y5Z
 audience: ceo-only
@@ -26,7 +26,7 @@ original_title: Emma
 # Emma Sync: Learning Tracks and UK Investor Readout
 
 **Date:** 2026-08-13
-**Attendees:** [[emma-m]], [[bonaventure-wong]], [[jdg-cr01]], [[bonaventure-wong]], [[emma-m]], [[jdg-cr01-dxb-office]]
+**Attendees:** [[Jdg-Cr01]], [[bonaventure-wong]], [[emma-m]], [[jdg-cr01-dxb-office]]
 **Duration:** 56 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z)
 

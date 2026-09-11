@@ -5,7 +5,7 @@ title: South Point POC Collateral and Positioning Review
 slug: 2026-09-01-south-point-poc-collateral-review
 created: 2026-09-01
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Andrews, jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
+attendees: [jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
 duration_min: 89
 fireflies_id: 01M0SFWGDBJQAXT1TB4F0DA27W
 audience: department
@@ -26,7 +26,7 @@ original_title: Marketing -CEO
 # South Point POC Collateral and Positioning Review
 
 **Date:** 2026-09-01
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 89 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W)
 

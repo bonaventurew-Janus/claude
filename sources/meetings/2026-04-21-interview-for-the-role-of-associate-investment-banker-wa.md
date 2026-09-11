@@ -5,7 +5,7 @@ title: Interview - For the role of Associate Investment Banker - Wayne (online)
 slug: 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa
 created: 2026-04-21
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, bonaventure-wong, mariam-mahmood, sunshine-v, wayne-ang, emmanuel-ignite-selection]
+attendees: [bonaventure-wong, mariam-mahmood, sunshine-v, wayne-ang, emmanuel-ignite-selection]
 duration_min: 69
 fireflies_id: 01KPG3VN7GMM0Y2SV48HHAVN5P
 audience: department
@@ -26,7 +26,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 # Interview - For the role of Associate Investment Banker - Wayne (online)
 
 **Date:** 2026-04-21
-**Attendees:** [[bonaventure-wong]], [[bonaventure-wong]], [[mariam-mahmood]], [[sunshine-v]], [[wayne-ang]], [[emmanuel-ignite-selection]]
+**Attendees:** [[bonaventure-wong]], [[mariam-mahmood]], [[sunshine-v]], [[wayne-ang]], [[emmanuel-ignite-selection]]
 **Duration:** 69 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPG3VN7GMM0Y2SV48HHAVN5P)
 

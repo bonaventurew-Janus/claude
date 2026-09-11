@@ -5,7 +5,7 @@ title: PAG Real Assets AI Platform Intro
 slug: 2026-09-08-pag-real-assets-ai-platform-intro
 created: 2026-09-08
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Joycew, Anicholson, bonaventure-wong, joyce-woo, andy-nicholson]
+attendees: [Anicholson, bonaventure-wong, joyce-woo, andy-nicholson]
 duration_min: 82
 fireflies_id: 01M1ZX8B6D0S7RW5QTD0CJNYXX
 audience: department
@@ -26,7 +26,7 @@ original_title: New meeting link
 # PAG Real Assets AI Platform Intro
 
 **Date:** 2026-09-08
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]], [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]]
+**Attendees:** [[Anicholson]], [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]]
 **Duration:** 82 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1ZX8B6D0S7RW5QTD0CJNYXX)
 

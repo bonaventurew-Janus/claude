@@ -5,7 +5,7 @@ title: SoftBank Shieldbase AI Adoption Seminar
 slug: 2026-08-27-softbank-shieldbase-ai-adoption-seminar
 created: 2026-08-27
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, bonaventure-wong]
+attendees: [bonaventure-wong]
 duration_min: 159
 fireflies_id: 01M1128C6WZGR7WSJPFXKYD50M
 audience: department
@@ -26,7 +26,7 @@ original_title: "Aug 27, 03:34 PM"
 # SoftBank Shieldbase AI Adoption Seminar
 
 **Date:** 2026-08-27
-**Attendees:** [[bonaventure-wong]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]]
 **Duration:** 159 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1128C6WZGR7WSJPFXKYD50M)
 

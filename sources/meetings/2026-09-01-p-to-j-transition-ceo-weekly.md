@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly
 slug: 2026-09-01-p-to-j-transition-ceo-weekly
 created: 2026-09-01
 captured_by: bonaventure-wong
-attendees: [Euclidw, Bonaventurew, Rosaw, Jdg-Cr02, bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02]
+attendees: [bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02]
 duration_min: 31
 fireflies_id: 01M0TQ39C5DWYGEHKYXE2D18KY
 audience: ceo-only
@@ -28,7 +28,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 # P to J Transition CEO Weekly
 
 **Date:** 2026-09-01
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]]
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]]
 **Duration:** 31 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0TQ39C5DWYGEHKYXE2D18KY)
 

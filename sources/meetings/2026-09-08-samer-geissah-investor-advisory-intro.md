@@ -5,7 +5,7 @@ title: Samer Geissah Investor and Advisory Intro
 slug: 2026-09-08-samer-geissah-investor-advisory-intro
 created: 2026-09-08
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, jdg-cr02@janusd.com, bonaventure-wong, samer-geissah]
+attendees: [jdg-cr02@janusd.com, bonaventure-wong, samer-geissah]
 duration_min: 57
 fireflies_id: 01M20EAW03TYKQAMSHS1YYPDTF
 audience: ceo-only
@@ -26,7 +26,7 @@ original_title: Sameer Geissah VC
 # Samer Geissah Investor and Advisory Intro
 
 **Date:** 2026-09-08
-**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[bonaventure-wong]], [[samer-geissah]]
+**Attendees:** [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[samer-geissah]]
 **Duration:** 57 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M20EAW03TYKQAMSHS1YYPDTF)
 

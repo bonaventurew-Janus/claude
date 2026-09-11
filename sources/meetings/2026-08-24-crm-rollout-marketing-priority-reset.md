@@ -5,7 +5,7 @@ title: CRM Rollout and Marketing Priority Reset
 slug: 2026-08-24-crm-rollout-marketing-priority-reset
 created: 2026-08-24
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Andrews, jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
+attendees: [jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
 duration_min: 80
 fireflies_id: 01M06GGER5QJBAPSQ44CPZMPGW
 audience: ceo-only
@@ -26,7 +26,7 @@ original_title: Marketing -CEO
 # CRM Rollout and Marketing Priority Reset
 
 **Date:** 2026-08-24
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 80 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW)
 

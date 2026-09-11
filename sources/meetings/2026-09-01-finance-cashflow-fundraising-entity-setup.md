@@ -5,7 +5,7 @@ title: "Finance: Cash Flow, Fundraising and Entity Setup"
 slug: 2026-09-01-finance-cashflow-fundraising-entity-setup
 created: 2026-09-01
 captured_by: bonaventure-wong
-attendees: [Anng, Bonaventurew, bonaventure-wong, ann-greed]
+attendees: [bonaventure-wong, ann-greed]
 duration_min: 54
 fireflies_id: 01M0VPEJZEP0CGK31PQAVFSDXN
 audience: department
@@ -26,7 +26,7 @@ original_title: Finance
 # Finance: Cash Flow, Fundraising and Entity Setup
 
 **Date:** 2026-09-01
-**Attendees:** [[Anng]], [[bonaventure-wong]], [[bonaventure-wong]], [[ann-greed]]
+**Attendees:** [[bonaventure-wong]], [[ann-greed]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN)
 

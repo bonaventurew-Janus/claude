@@ -5,7 +5,7 @@ title: Michael Riady Intro Call - OUE REIT and Indonesia
 slug: 2026-08-25-michael-riady-oue-reit-indonesia-intro
 created: 2026-08-25
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Joycew, Mriady, bonaventure-wong, joyce-woo, michael-riady]
+attendees: [Mriady, bonaventure-wong, joyce-woo, michael-riady]
 duration_min: 25
 fireflies_id: 01M0RYT03JN6XYWJ30NZ0QRDZ6
 audience: ceo-only
@@ -28,7 +28,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 # Michael Riady Intro Call - OUE REIT and Indonesia
 
 **Date:** 2026-08-25
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[Mriady]], [[bonaventure-wong]], [[joyce-woo]], [[michael-riady]]
+**Attendees:** [[Mriady]], [[bonaventure-wong]], [[joyce-woo]], [[michael-riady]]
 **Duration:** 25 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0RYT03JN6XYWJ30NZ0QRDZ6)
 

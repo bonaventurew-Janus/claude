@@ -5,7 +5,7 @@ title: Singapore meeting
 slug: 2026-03-05-singapore-meeting
 created: 2026-03-05
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, j-woo, dxb-wework-8-cr02-room, bonaventure-wong]
+attendees: [bonaventure-wong, j-woo, dxb-wework-8-cr02-room]
 duration_min: 40
 fireflies_id: 01KJVZ586XGZ5BQT66M8W4NH5J
 audience: department
@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Singapore meeting
 
 **Date:** 2026-03-05
-**Attendees:** [[bonaventure-wong]], [[j-woo]], [[dxb-wework-cr02-ideahub]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]], [[j-woo]], [[dxb-wework-8-cr02-room]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J)
 

@@ -5,7 +5,7 @@ title: Andrew x Bonaventure - CMO Presentation - Google Meet
 slug: 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet
 created: 2026-03-12
 captured_by: bonaventure-wong
-attendees: [theresa-wong, bonaventure-wong, mariam-mahmood, rami-naim, andrew-soane-cmo, andrew-soane-cmo]
+attendees: [theresa-wong, bonaventure-wong, mariam-mahmood, rami-naim, andrew-soane-cmo]
 duration_min: 64
 fireflies_id: 01KKE29WQEPYXXYH3NZST3A4YX
 audience: department
@@ -26,7 +26,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 # Andrew x Bonaventure - CMO Presentation - Google Meet
 
 **Date:** 2026-03-12
-**Attendees:** [[theresa-wong]], [[bonaventure-wong]], [[mariam-mahmood]], [[rami-naim]], [[andrew-soane-cmo]], [[andrew-soane-cmo]]
+**Attendees:** [[theresa-wong]], [[bonaventure-wong]], [[mariam-mahmood]], [[rami-naim]], [[andrew-soane-cmo]]
 **Duration:** 64 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX)
 

@@ -3,7 +3,7 @@ type: person
 title: Francisca Lau
 slug: francisca-lau
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-11
 ---
-# Francisca Lau
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Francisca Lau
 
 ## Role
 
-(Title, team, primary department.)
+Attendee of a 2026-08-12 valuation/IPO discussion between Janus and [[morgan-stanley]]. No title is stated in the source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Listed alongside [[george-taylor]] (Morgan Stanley's head of investment banking) under the meeting's [[morgan-stanley]] vendor entry, which suggests she is likely part of the Morgan Stanley team on that call — the source does not, however, state her employer or title explicitly.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Not described in the source. No statements, positions, or actions are attributed to her directly beyond attending the meeting.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External contact via a Morgan Stanley introduction call (brokered by [[william-aitken]] of ACRS Capital) that covered Janus's valuation, capital-raising strategy, and IPO roadmap, alongside discussion of [[persegi]] (the sister company) and various client/partner relationships ([[keppel]], [[oue]], [[lippo-group]], [[tencent]], [[sequoia]]).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[morgan-stanley]] — vendor she is associated with in the source
+- [[george-taylor]] — Morgan Stanley colleague on the same call
+- [[william-aitken]] — brokered the introduction
 
 ## Sources
 

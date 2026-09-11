@@ -5,7 +5,7 @@ title: "CTO Update: Singapore POCs and BIM Strategy"
 slug: 2026-09-01-cto-update-singapore-poc-bim-strategy
 created: 2026-09-01
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Jona, bonaventure-wong, jon-austin]
+attendees: [bonaventure-wong, jon-austin]
 duration_min: 49
 fireflies_id: 01M0Z5FHS7261NEDWAHD855XH7
 audience: ceo-only
@@ -28,7 +28,7 @@ child_meetings: [2026-08-25-cto-update]
 # CTO Update: Singapore POCs and BIM Strategy
 
 **Date:** 2026-09-01
-**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jon-austin]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0Z5FHS7261NEDWAHD855XH7)
 

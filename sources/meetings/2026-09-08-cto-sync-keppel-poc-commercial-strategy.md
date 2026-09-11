@@ -5,7 +5,7 @@ title: "CTO Sync: Keppel POC and Commercial Strategy"
 slug: 2026-09-08-cto-sync-keppel-poc-commercial-strategy
 created: 2026-09-08
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Jona, bonaventure-wong, jono-austin]
+attendees: [Jona, bonaventure-wong, jono-austin]
 duration_min: 46
 fireflies_id: 01M1GGVD04AHPRM3T6AGFP34X1
 audience: ceo-only
@@ -29,7 +29,7 @@ child_meetings: [2026-09-01-cto-update]
 # CTO Sync: Keppel POC and Commercial Strategy
 
 **Date:** 2026-09-08
-**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[bonaventure-wong]], [[jono-austin]]
+**Attendees:** [[Jona]], [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 46 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1GGVD04AHPRM3T6AGFP34X1)
 

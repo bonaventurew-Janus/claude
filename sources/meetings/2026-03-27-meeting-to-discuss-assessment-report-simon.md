@@ -5,7 +5,7 @@ title: "Meeting: To discuss Assessment Report - Simon"
 slug: 2026-03-27-meeting-to-discuss-assessment-report-simon
 created: 2026-03-27
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, bonaventure-wong, simon-tarskih, mariam-mahmood, sunshine-v, rnp-guildhall]
+attendees: [bonaventure-wong, simon-tarskih, mariam-mahmood, sunshine-v, rnp-guildhall]
 duration_min: 28
 fireflies_id: 01KMMGMAMDX0X1GY0FHS8A94HW
 audience: department
@@ -26,7 +26,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 # Meeting: To discuss Assessment Report - Simon
 
 **Date:** 2026-03-27
-**Attendees:** [[bonaventure-wong]], [[bonaventure-wong]], [[simon-tarskih]], [[mariam-mahmood]], [[sunshine-v]], [[rnp-guildhall]]
+**Attendees:** [[bonaventure-wong]], [[simon-tarskih]], [[mariam-mahmood]], [[sunshine-v]], [[rnp-guildhall]]
 **Duration:** 28 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KMMGMAMDX0X1GY0FHS8A94HW)
 

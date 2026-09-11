@@ -3,7 +3,7 @@ type: person
 title: George Taylor
 slug: george-taylor
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,37 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-11
 ---
+
 # George Taylor
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+Head of investment banking at [[morgan-stanley]], per the 2026-08-12 source. Referred to in the 2026-07-17 source shorthand simply as "George Taylor (IB)".
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[morgan-stanley]]. External advisor/banker, not a Janus employee — introduced to Bonaventure Wong by [[william-aitken]] (ACRS Capital).
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+On 2026-08-12, George Taylor ran a 77-minute call testing how Janus should be valued and what its capital-raising/IPO roadmap should look like. His consistent pushback: pre-revenue deep tech is hard to value, investors will ask whether Janus genuinely owns a foundation model versus being an AI-enabled service provider to property managers, and investors will be skeptical of technological independence from China on a ten-engineer team. His main recommendation was that Janus secure an anchor strategic shareholder or customer-side underwriter, most obviously [[keppel]]. He committed to convening a call with Kara Lee (his head of real estate and hotels at Morgan Stanley) to map Asian family-office investor candidates, asked to be personally introduced to [[persegi]]'s Beijing leadership, and expressed interest in Morgan Stanley advising on Persegi's planned Hong Kong IPO. Earlier, the 2026-07-17 source places him in the institutional/PE channel: "George Taylor (IB) involved" alongside Andrew's PE firm's interest in an MOU with Janus as technology partner, William's introduction of Andrew to Yap (ADQ) in Bali, and Charles' informal Bali meeting.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External advisor: Morgan Stanley banker evaluating and advising on Janus's valuation, capital-raising and IPO roadmap, and a conduit into Morgan Stanley's Asian family-office and real-estate/hotel investor network.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[morgan-stanley]] — the bank he leads investment banking for and Janus's counterparty on valuation/IPO advice
+- [[william-aitken]] — brokered the introduction between Bonaventure Wong and George Taylor
+- [[kara-lee]] — George Taylor's head of real estate and hotels at Morgan Stanley, the agreed next-step contact for Asian family offices
+- [[persegi]] — the Chinese sister company George Taylor asked to be connected to in Beijing and whose planned Hong Kong IPO he is interested in
+- [[stanley-wang]] — the Beijing-side Persegi contact Bonaventure planned to connect him with
+- [[keppel]] — the anchor-shareholder candidate George Taylor pressed Janus to secure
 
 ## Sources
 

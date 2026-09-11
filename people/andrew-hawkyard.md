@@ -3,7 +3,7 @@ type: person
 title: Andrew Hawkyard
 slug: andrew-hawkyard
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-09-11
 departments: []
 status: stub
 confidence: low
@@ -13,30 +13,36 @@ sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-08-26-ceo-marketing-
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-11
 ---
+
 # Andrew Hawkyard
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+Exact title is not stated in the sources. He is described as the principal driving [[endura]]'s AI strategy and as "the Morgan Stanley private equity contact" — i.e. the person leading Endura's side of the Janus partnership and its LP outreach.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[endura]], a Morgan Stanley private equity vehicle. As of 2026-08-26, Janus has been selected as Endura's technology partner, with Andrew Hawkyard as the point of contact taking the Janus AI white paper to LPs.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-08-26, Andrew Hawkyard has agreed to make Janus Digital the technology partner delivering Endura's AI strategy and is carrying the Janus AI white paper to LPs in Taiwan, Korea and Thailand (per the 2026-08-27 source, also pitching Morgan Stanley LP contacts across those markets plus the Middle East). He frames Janus's differentiator as the memory layer rather than the model itself, contrasting it with [[palantir]] and [[anthropic]], which in his view build models but have not solved memory. He is also a tier-one invitee for Janus Digital's inaugural Singapore AI roundtable (moved to 1 October 2026), with his attendance still to be confirmed by Bonaventure as of 2026-08-27; the roundtable date was partly constrained by his daughter's 19 September move to Dubai.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External partner-turned-advocate: Endura's AI-strategy delivery partner and an LP-facing validator for Janus's investment-committee narrative, plus a tier-one guest for the Singapore client roundtable.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[endura]] — the Morgan Stanley private equity vehicle whose AI strategy Janus is delivering, with Hawkyard as the named contact
+- [[morgan-stanley]] — parent context for the Endura vehicle and the LP roadshow
+- [[michael-bruck]] — asked by Bonaventure to help Andrew (Soane) technically on the commercialisation Hawkyard's white paper feeds into
+- [[palantir]] — named by Hawkyard as a model-focused competitor that has not solved memory
+- [[anthropic]] — named alongside Palantir in the same comparison
 
 ## Sources
 

@@ -5,7 +5,7 @@ title: HR Recruitment Collateral and Hiring Bar Review
 slug: 2026-09-02-hr-recruitment-collateral-hiring-bar-review
 created: 2026-09-02
 captured_by: bonaventure-wong
-attendees: [Matthews, Theresaw, Bonaventurew, Mikel, bonaventure-wong, theresa-wong, matthews, mikel]
+attendees: [bonaventure-wong, theresa-wong, matthews, mikel]
 duration_min: 81
 fireflies_id: 01M1G0CNM0B0G057B52NWAJ67J
 audience: department
@@ -26,7 +26,7 @@ original_title: HR meeting
 # HR Recruitment Collateral and Hiring Bar Review
 
 **Date:** 2026-09-02
-**Attendees:** [[matthews]], [[theresa-wong]], [[bonaventure-wong]], [[mike-l]], [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]]
+**Attendees:** [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]]
 **Duration:** 81 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1G0CNM0B0G057B52NWAJ67J)
 

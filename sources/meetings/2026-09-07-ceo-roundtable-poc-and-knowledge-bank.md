@@ -5,7 +5,7 @@ title: "CEO Roundtable: POC Strategy and Knowledge Bank"
 slug: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 created: 2026-09-07
 captured_by: bonaventure-wong
-attendees: [Euclidw, Theresaw, Michaelb, Bonaventurew, Steveg, Joycew, Rosaw, Jona, Andrews, bonaventure-wong, joyce-woo, michael-bruck, euclid-wong, theresa-wong, rosa-wu, andrew-soane, steve-gray, jono-austin]
+attendees: [Jona, bonaventure-wong, joyce-woo, michael-bruck, euclid-wong, theresa-wong, rosa-wu, andrew-soane, steve-gray, jono-austin]
 duration_min: 123
 fireflies_id: 01M1QXDANVN4GME4VVYG8BT554
 audience: ceo-only
@@ -28,7 +28,7 @@ child_meetings: [2026-08-20-keppel-janus-partnership-nda-poc, 2026-09-03-oue-jan
 # CEO Roundtable: POC Strategy and Knowledge Bank
 
 **Date:** 2026-09-07
-**Attendees:** [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[Steveg]], [[joyce-woo]], [[rosa-wu]], [[jon-austin]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[andrew-soane]], [[steve-gray]], [[jono-austin]]
+**Attendees:** [[Jona]], [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[andrew-soane]], [[steve-gray]], [[jono-austin]]
 **Duration:** 123 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1QXDANVN4GME4VVYG8BT554)
 

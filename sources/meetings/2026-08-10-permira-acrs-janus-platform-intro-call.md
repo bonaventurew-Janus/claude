@@ -5,7 +5,7 @@ title: Permira / ACRS Janus Platform Intro Call
 slug: 2026-08-10-permira-acrs-janus-platform-intro-call
 created: 2026-08-10
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, William Aitken, David Brueckmann, bonaventure-wong, william-aitken, david-brueckmann]
+attendees: [bonaventure-wong, william-aitken, david-brueckmann]
 duration_min: 54
 fireflies_id: 01KZGM9Z5D9HK1VHA7GFEGKHES
 audience: ceo-only
@@ -26,7 +26,7 @@ original_title: "Conference Call David Brückmann (Permira) <> William Aitken, B
 # Permira / ACRS Janus Platform Intro Call
 
 **Date:** 2026-08-10
-**Attendees:** [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]], [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]]
+**Attendees:** [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZGM9Z5D9HK1VHA7GFEGKHES)
 

@@ -5,7 +5,7 @@ title: CEO Knowledge Platform Commercialization Strategy
 slug: 2026-08-24-ceo-knowledge-platform-commercialization
 created: 2026-08-24
 captured_by: bonaventure-wong
-attendees: [Michaelb, Bonaventurew, Jehada, bonaventure-wong, jehad-altoutou, michael-bruck]
+attendees: [bonaventure-wong, jehad-altoutou, michael-bruck]
 duration_min: 57
 fireflies_id: 01M0SGGWKGSGZ19TZ32FM94D3F
 audience: department
@@ -26,7 +26,7 @@ original_title: AI Native - CEO
 # CEO Knowledge Platform Commercialization Strategy
 
 **Date:** 2026-08-24
-**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[Jehada]], [[bonaventure-wong]], [[jehad-altoutou]], [[michael-bruck]]
+**Attendees:** [[bonaventure-wong]], [[jehad-altoutou]], [[michael-bruck]]
 **Duration:** 57 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F)
 

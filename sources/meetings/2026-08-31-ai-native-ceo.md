@@ -5,7 +5,7 @@ title: AI Native CEO Strategy Session
 slug: 2026-08-31-ai-native-ceo
 created: 2026-08-31
 captured_by: bonaventure-wong
-attendees: [Michaelb, Bonaventurew, Jehada, michael-bruck, bonaventure-wong, jehad-altoutou]
+attendees: [michael-bruck, bonaventure-wong, jehad-altoutou]
 duration_min: 68
 fireflies_id: 01M0RHDY33869VFZ24WRD2GFY8
 audience: department
@@ -26,7 +26,7 @@ original_title: AI Native - CEO
 # AI Native CEO Strategy Session
 
 **Date:** 2026-08-31
-**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[Jehada]], [[michael-bruck]], [[bonaventure-wong]], [[jehad-altoutou]]
+**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[jehad-altoutou]]
 **Duration:** 68 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0RHDY33869VFZ24WRD2GFY8)
 

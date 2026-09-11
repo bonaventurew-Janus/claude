@@ -5,7 +5,7 @@ title: Morgan Stanley Janus Valuation and IPO Discussion
 slug: 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion
 created: 2026-08-12
 captured_by: bonaventure-wong
-attendees: [Bonaventurew, Minette, Waitken, George Taylor, Francisca Lau, william aitken, bonaventure-wong, minette, william-aitken, george-taylor, francisca-lau]
+attendees: [Waitken, bonaventure-wong, minette, william-aitken, george-taylor, francisca-lau]
 duration_min: 77
 fireflies_id: 01KZSQK371D0ZGSSSWT3SPZBMD
 audience: ceo-only
@@ -26,7 +26,7 @@ original_title: Meeting with George and Bonaventure
 # Morgan Stanley Janus Valuation and IPO Discussion
 
 **Date:** 2026-08-12
-**Attendees:** [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]], [[william-aitken]], [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]]
+**Attendees:** [[Waitken]], [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]]
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZSQK371D0ZGSSSWT3SPZBMD)
 

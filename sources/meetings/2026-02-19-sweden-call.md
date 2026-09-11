@@ -5,7 +5,7 @@ title: Sweden call
 slug: 2026-02-19-sweden-call
 created: 2026-02-19
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, bonaventure-wong, bonaventure-wong, bjorn-niclas]
+attendees: [bonaventure-wong, bjorn-niclas]
 duration_min: 60
 fireflies_id: 01KHT09VFZGDK15DRT0GSSMBHW
 audience: ceo-only
@@ -29,7 +29,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # Sweden call
 
 **Date:** 2026-02-19
-**Attendees:** [[bonaventure-wong]], [[bonaventure-wong]], [[bonaventure-wong]], [[bjorn-niclas]]
+**Attendees:** [[bonaventure-wong]], [[bjorn-niclas]]
 **Duration:** 60 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KHT09VFZGDK15DRT0GSSMBHW)
 

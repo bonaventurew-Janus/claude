@@ -5,7 +5,7 @@ title: WeWork / Janus _ Google Meet
 slug: 2026-04-10-wework-janus-google-meet
 created: 2026-04-10
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, salah-medhat, ganesh-rao, bonaventure-wong]
+attendees: [bonaventure-wong, salah-medhat, ganesh-rao]
 duration_min: 13
 fireflies_id: 01KNR8T83DT9PVK5JHS476ZK7T
 audience: department
@@ -28,7 +28,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 # WeWork / Janus _ Google Meet
 
 **Date:** 2026-04-10
-**Attendees:** [[bonaventure-wong]], [[salah-medhat]], [[ganesh-rao]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]], [[salah-medhat]], [[ganesh-rao]]
 **Duration:** 13 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNR8T83DT9PVK5JHS476ZK7T)
 
