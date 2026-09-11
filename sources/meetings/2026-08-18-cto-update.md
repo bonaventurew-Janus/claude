@@ -7,8 +7,8 @@ created: 2026-08-18
 captured_by: bonaventure-wong
 fireflies_id: 01KZVAPB4E0C8NVHHK16F7YSE6
 fireflies_url: https://app.fireflies.ai/view/01KZVAPB4E0C8NVHHK16F7YSE6
-attendees: [37]
-duration_min: Bonaventure Wong, Jon Austin
+attendees: [Bonaventure Wong, Jon Austin]
+duration_min: 37
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -22,7 +22,7 @@ recovery_reason: "Present in Fireflies with a full transcript but never ingested
 
 **Date:** 2026-08-18
 **Attendees:** [[bonaventure-wong]], [[jon-austin]]
-**Duration:** Bonaventure Wong, Jon Austin min
+**Duration:** 37 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZVAPB4E0C8NVHHK16F7YSE6)
 
 ---

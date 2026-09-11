@@ -7,7 +7,7 @@ updated: 2026-06-16
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-24-ceo-knowledge-platform-commercialization]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -45,8 +45,8 @@ Answer is required:
 
 ## Sources
 
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

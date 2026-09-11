@@ -26,7 +26,7 @@ original_title: PJ-Platform Design (call abandoned — key attendee absent)
 # PJ-Platform Design (Call Abandoned)
 
 **Date:** 2026-09-11
-**Attendees:** [[Michael Brooke]], [[michael-bruck]], [[rosa-wu]], [[euclid-wong]], [[steve-gray]], [[bonaventure-wong]]
+**Attendees:** Michael Brooke, [[michael-bruck]], [[rosa-wu]], [[euclid-wong]], [[steve-gray]], [[bonaventure-wong]]
 **Duration:** 8 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M283M4ASVXV3DMNVBVT94VMB)
 

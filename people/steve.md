@@ -7,7 +7,7 @@ updated: 2026-05-12
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-ai-native-ceo, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-ai-native-ceo]
+sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,10 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

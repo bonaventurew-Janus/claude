@@ -6,7 +6,7 @@ created: 2026-06-09
 updated: 2026-06-09
 status: active
 confidence: low
-sources: []
+sources: [2026-06-09-finance]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-standard-chartered-bank.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

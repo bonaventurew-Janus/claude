@@ -7,7 +7,7 @@ updated: 2026-06-17
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work]
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

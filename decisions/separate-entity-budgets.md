@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-finance]
 related: [budget-review-process, hiring-strategy-per-market, opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,7 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 
 - Decision: [[budget-review-process]] — enforcement mechanism for these separate budgets
 - Decision: [[opco-revenue-rolls-up-to-cayman]] — structural context: OpCos retained in UAE, revenue rolls to Cayman
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

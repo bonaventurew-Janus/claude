@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-05-11-townhall, 2026-05-04-townhall, 2026-03-02-admin-support-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,5 +33,8 @@ Internal Janus employee, Dubai-based. Hired via admin support process; has submi
 
 ## Sources
 
-- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
-  - Evidence: installation teams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`

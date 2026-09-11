@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-09-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ IPO structure simplification; investor clarity; consolidation point for group en
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

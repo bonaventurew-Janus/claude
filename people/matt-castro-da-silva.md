@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: in a year ## Action items - [ ] @jon-austin Slack Bonaventure and Theresa to close off Matt Castro da Silva AI-hiring request (due: 2026-09-01) - Why: Matt Castro da Silva requeste

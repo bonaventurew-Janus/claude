@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,5 +41,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

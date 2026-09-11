@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-finance]
 related: [separate-entity-budgets, focus-singapore-primary-market]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,7 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 
 - Decision: [[focus-singapore-primary-market]] — earlier decision establishing Singapore priority
 - Decision: [[separate-entity-budgets]] — per-entity financial structure that this hiring approach serves
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

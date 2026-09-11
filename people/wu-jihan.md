@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
-  - Evidence: d guest lists before any invitations are issued. - @Bonaventure Wong / Joyce Woo Approach Wu Jihan of Bitdeer with an invitation, pitched as a chance to put his AI data-centre stor

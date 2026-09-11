@@ -37,3 +37,7 @@ Treasury management efficiency; tax optimization; centralized cash positioning.
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

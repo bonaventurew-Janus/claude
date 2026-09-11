@@ -26,7 +26,7 @@ original_title: Emma
 # Emma Sync: Learning Tracks and UK Investor Readout
 
 **Date:** 2026-08-13
-**Attendees:** [[Jdg-Cr01]], [[bonaventure-wong]], [[emma-m]], [[jdg-cr01-dxb-office]]
+**Attendees:** [[Jdg-Cr01]], [[bonaventure-wong]], [[emma-m]], jdg-cr01-dxb-office
 **Duration:** 56 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z)
 

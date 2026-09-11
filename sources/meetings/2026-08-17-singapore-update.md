@@ -7,8 +7,8 @@ created: 2026-08-17
 captured_by: bonaventure-wong
 fireflies_id: 01KZNAPAQEWT35Q3S3TH66E1QY
 fireflies_url: https://app.fireflies.ai/view/01KZNAPAQEWT35Q3S3TH66E1QY
-attendees: [55]
-duration_min: Bonaventure Wong, Joyce Woo
+attendees: [Bonaventure Wong, Joyce Woo]
+duration_min: 55
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -22,7 +22,7 @@ recovery_reason: "Present in Fireflies with a full transcript but never ingested
 
 **Date:** 2026-08-17
 **Attendees:** [[bonaventure-wong]], [[joyce-woo]]
-**Duration:** Bonaventure Wong, Joyce Woo min
+**Duration:** 55 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZNAPAQEWT35Q3S3TH66E1QY)
 
 ---

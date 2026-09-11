@@ -36,3 +36,7 @@ Airwallex cannot connect to the account and, although Xero could, Bonaventure ju
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

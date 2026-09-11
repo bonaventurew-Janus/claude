@@ -36,3 +36,7 @@ Andrew read the six criteria back from Bonaventure's arguments and Bonaventure a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

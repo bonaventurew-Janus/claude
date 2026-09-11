@@ -26,7 +26,7 @@ original_title: Meeting with George and Bonaventure
 # Morgan Stanley Janus Valuation and IPO Discussion
 
 **Date:** 2026-08-12
-**Attendees:** [[Waitken]], [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]]
+**Attendees:** Waitken, [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]]
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZSQK371D0ZGSSSWT3SPZBMD)
 

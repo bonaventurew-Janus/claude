@@ -28,7 +28,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 # Michael Riady Intro Call - OUE REIT and Indonesia
 
 **Date:** 2026-08-25
-**Attendees:** [[Mriady]], [[bonaventure-wong]], [[joyce-woo]], [[michael-riady]]
+**Attendees:** Mriady, [[bonaventure-wong]], [[joyce-woo]], [[michael-riady]]
 **Duration:** 25 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0RYT03JN6XYWJ30NZ0QRDZ6)
 

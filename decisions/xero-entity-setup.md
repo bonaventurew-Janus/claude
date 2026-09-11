@@ -37,3 +37,7 @@ Phased approach to entity management; focus on active operational entities.
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

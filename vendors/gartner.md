@@ -6,13 +6,12 @@ created: 2026-09-11
 updated: 2026-09-11
 status: active
 confidence: low
-sources: []
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: []
 ---
-
 # Gartner
 
 Vendor stub. Replace this notice with real content as you learn more.
@@ -31,9 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-09-11-marketing-competitive-analysis-criteria-format]] on 2026-09-11._
-_Mention context:_ magic quadrant referenced as the target visual format
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

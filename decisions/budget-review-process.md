@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-finance]
 related: [separate-entity-budgets, budget-first-sheet]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,7 @@ Current spending is fragmented across departments with no budget coordination. T
 
 - Decision: [[separate-entity-budgets]] — companion decision on separate ledgers
 - Decision: [[budget-first-sheet]] — per-seat cost model driving the budget calculation
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

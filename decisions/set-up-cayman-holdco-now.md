@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-03-nelsons-legal]
+sources: [2026-06-09-finance, 2026-06-03-nelsons-legal]
 related: [opco-revenue-rolls-up-to-cayman, use-safe-note-for-round, connect-foundation-to-opco, consultancy-entity-structure]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ KPMG advised that Cayman is the right base for an exit/IPO into major stock exch
 
 ## Sources
 
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
 - [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`

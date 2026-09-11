@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-06-09-finance]
 related: [separate-entity-budgets, ann-greed]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,7 @@ Funds take 1-3 days to clear through partner banks; paying Thursday mitigates we
 
 - Decision: [[separate-entity-budgets]] — per-entity ledgers that salary timing feeds into
 - Person: [[ann-greed]] — Financial Controller responsible for executing salary runs
+
+## Sources
+
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
