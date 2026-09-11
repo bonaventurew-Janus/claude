@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
 related: []
 ---
 # Morgan Stanley
@@ -21,9 +21,9 @@ Referenced in Bonaventure Wong's professional background as one of the tier-one 
 
 ## Sources
 
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`

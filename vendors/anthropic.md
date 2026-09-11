@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-31-ai-native-ceo, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-11-meeting-discussion-with-jon, ai-ipo-comps-analysis-request]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-31-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, ai-ipo-comps-analysis-request]
 related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic]
 departments: [office-of-ceo]
 ---
@@ -33,9 +33,9 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 
 ## Sources
 
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

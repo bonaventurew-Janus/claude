@@ -10,7 +10,7 @@ sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Equinox
 

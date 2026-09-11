@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Build the competitive analysis on six differentiation criteria
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Drop the platform-style feature grid for competitor comparison
 
 ## Decision

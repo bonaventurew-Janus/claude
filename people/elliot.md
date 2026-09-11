@@ -4,7 +4,7 @@ title: Elliot
 slug: elliot
 created: 2026-08-24
 updated: 2026-08-24
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: nd whose founder Hugh offered a small starter POC), Pinnacle (700,000 properties, founder Elliot), a 3bn-pound build-to-rent fund wanting a POC, and re-openings at Knight Frank and

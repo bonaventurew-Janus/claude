@@ -4,7 +4,7 @@ title: Ryan Tan
 slug: ryan-tan
 created: 2026-08-27
 updated: 2026-08-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: generate additional tier-one candidates, and find another route into Temasek Trust after Ryan Tan's non-response. ## 🏔️ Long horizon - Position Janus Digital as the technology part

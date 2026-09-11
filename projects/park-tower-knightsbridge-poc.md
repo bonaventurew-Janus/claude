@@ -6,7 +6,7 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department

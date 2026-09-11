@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
-sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-27-singapore-investor-pitch-referral-intro, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
+sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, janus-digital-chief-commercial-officer-jd, 2026-01-30-janus-digital-singapore-cdd]
 related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo, poc-journey, oue, keppel, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -63,11 +63,11 @@ Two prospect meetings on 2026-09-03 ([[oue]] and Kuo International) plus the Sep
 
 ## Sources
 
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[janus-digital-uae-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uae-country-ceo-job-description.md`

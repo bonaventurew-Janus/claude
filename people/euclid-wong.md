@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-04-09-jll-ceo, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-09-pag-singapore-poc-next-steps, 2026-05-04-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-12-finance, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-16-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-emma-mccall, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-14-adia, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-03-02-admin-support-meeting, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-manchester-asset, 2026-04-08-you-approval-is-required-for-payment]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,49 +36,27 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 
 ## Sources
 
-- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
-- [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
-- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+  - Evidence: - Depends / related: Depends on in-person availability of Steve, Michael Bruck, Emma and Euclid Wong next week. Requested by Bonaventure on Monday 2026-08-24. - Owner reasoning: An
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: inition of done: Intro email sent to every UK counterpart met on the trip and shared with Euclid Wong, Rosa Wu and Andrew Soane. - Depends / related: Depends on the CEO's UK contac
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: with their teams booked. - Depends / related: Depends on Rosa Wu and the delivery team, Euclid Wong for on-site support, and UK visas. - Owner reasoning: First-person commitment by
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+  - Evidence: rmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning: Direct delegation
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+  - Evidence: us hotels for the confirmed headcount and stay length, circulated to Bonaventure Wong and Euclid Wong. - Depends / related: Blocked on confirmed headcount (indicated as three to fo
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+  - Evidence: ummary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J
+- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+  - Evidence: approved by Bonaventure for client-facing use. - Depends / related: Depends on Rosa Wu, Euclid Wong and John; explicitly must not use the China cost basis. - Owner reasoning: Andre
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: hts, cards or accounts are issued or transferred. - Depends / related: Uses the current Euclid Wong to Michael Bruck approver transfer as the pilot case; depends on HR producing th
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+  - Evidence: n Bonaventure's account connections, Google Workspace and Slack integrations, and IT-Ops (Euclid Wong). - Owner reasoning: First-person commitment: Andrew named this as the first o
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: is a flat ~US$10,000 per month for everything including six training environments, which Euclid Wong agreed to allocate at roughly US$2,000 per POC on an assumption of five Singapo
+- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
+  - Evidence: ao -- China team, ADIA. Sits on the Wanda board. Bonaventure Walt (Global CEO), Rosa Wu, Euclid Wong (Dubai) Initial introduction; explore ADIA-level support for the Wanda engageme
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
-- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
-- [[2026-04-08-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-08-you-approval-is-required-for-payment.md`
+  - Evidence: base to identify and clean up orphaned attachments - [ ] @jehad-altoutou Coordinate with Euclid Wong and Andrey Timokhov to get leave-request automation service live on production

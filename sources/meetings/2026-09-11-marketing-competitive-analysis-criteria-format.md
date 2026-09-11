@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane]
 duration_min: 39
 fireflies_id: 01M27YQ2JRZDRXR4B9GV9JMB9R
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T13:37:05Z"
@@ -120,7 +120,6 @@ Bonaventure and Andrew worked line by line through the competitor comparison And
 - [[honeywell]] — named as an incumbent ecosystem a client may already be running
 - [[johnson-controls]] — example of the multi-platform problem a portfolio owner faces without an agnostic layer
 - [[jll]] — cited as an example of third-party self-reported data that undermines provenance
-- [[gartner]] — magic quadrant cited as the visual format clients already understand
 - [[chatgpt]] — Astra used by Andrew for competitor research and named as tooling for BIM model building
 - [[claude]] — named alongside ChatGPT as the tooling a BIM modeller should be given rather than building manually
 - [[fireflies]] — proposed as the capture route for commercial feedback instead of a written questionnaire
@@ -155,7 +154,6 @@ Bonaventure and Andrew worked line by line through the competitor comparison And
 - Vendor: [[pj-group]] — meeting cited as the failure case where the financial discussion was never reached
 - Vendor: [[chatgpt]] — Astra used for competitor research and proposed as BIM build tooling
 - Vendor: [[claude]] — named as BIM build tooling alongside ChatGPT
-- Vendor: [[gartner]] — magic quadrant referenced as the target visual format
 - Person: [[joyce-woo]] — cited on BIM positioning and on the POC asset-selection stall
 - Person: [[rosa-wu]] — named as needing the differentiation language and as learning the business side of the marketing work
 - Person: [[michael-bruck]] — brought into the BIM modelling meeting to supply the AI tooling rather than let the modeller build manually

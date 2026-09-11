@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,4 +32,4 @@ Status: limited source material as of 2026-09-11. The only two mentions are an a
 ## Sources
 
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: liday (expected next week or week after). (due: 2026-06-22) - [ ] @bonaventure-wong Drive Michael Redrey to pursue his cousins' network in the Singapore/Malaysia region (hospitals,

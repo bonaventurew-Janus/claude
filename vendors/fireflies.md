@@ -6,7 +6,7 @@ created: 2026-01-30
 updated: 2026-01-30
 status: active
 confidence: low
-sources: [2026-09-11-pj-platform-design-call-abandoned, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-12-druul-proposals, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-04-29-joyce-call, 2026-04-06-ai-native-ceo, 2026-02-09-christos-bonaventure, 2026-01-30-janus-digital-singapore-cdd, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-12-druul-proposals, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-04-29-joyce-call, 2026-04-06-ai-native-ceo, 2026-02-09-christos-bonaventure, 2026-01-30-janus-digital-singapore-cdd, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,9 +30,10 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
@@ -40,7 +41,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

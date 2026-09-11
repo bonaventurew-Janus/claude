@@ -6,7 +6,7 @@ created: 2026-08-25
 updated: 2026-08-25
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-25-pag-private-equity-intro-real-estate-fit]
 related: []
 audience: department

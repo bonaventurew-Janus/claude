@@ -17,3 +17,4 @@ _Auto-stub: referenced by meetings and people pages. Awaiting evidence-backed fi
 ## Sources
 
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+  - Evidence: one market after Singapore, with Singapore funded by ~GBP 5M from two investors (Wong and Emily Fung) that Joyce sourced, and Singapore's CEO starting May 4th. Bonaventure framed e

@@ -7,7 +7,7 @@ updated: 2026-06-17
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-17-it-meeting]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-17-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,4 +31,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: ]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@jan
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: ]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@jan
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+  - Evidence: *Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyeym-internal]] **Duration:** 88 min **Fireflies:** [original meeting](https://app.firef

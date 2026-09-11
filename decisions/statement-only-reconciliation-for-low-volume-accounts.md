@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Reconcile low-volume bank and CPF accounts from statements, not bank feeds
 
 ## Decision

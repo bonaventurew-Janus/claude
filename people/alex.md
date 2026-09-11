@@ -4,7 +4,7 @@ title: Alex (Speaker 2)
 slug: alex
 created: 2026-08-27
 updated: 2026-08-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

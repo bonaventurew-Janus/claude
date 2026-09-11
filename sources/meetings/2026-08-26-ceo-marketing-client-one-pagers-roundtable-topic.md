@@ -9,8 +9,8 @@ attendees: [jdg-cr02@janusd.com, andrews@janusd.com, bonaventure-wong, andrew-so
 duration_min: 44
 fireflies_id: 01M0YP93W1S7GJ2K9462C6R5V5
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:22Z"
