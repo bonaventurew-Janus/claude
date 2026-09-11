@@ -7,7 +7,7 @@ updated: 2026-05-12
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-27-certification-programme-ceo-sync, 2026-05-12-finance, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-18-ai-native-ceo]
+sources: [2026-08-27-certification-programme-ceo-sync, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-finance, 2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

@@ -200,7 +200,6 @@ Company-wide townhall run from Singapore by the CEO, with the Dubai office joini
 - Vendor: [[knight-frank]] — one consultancy candidate surfaced for Head of Commercial but was not interested
 - Vendor: [[adia]] — named as a major LP in PAG
 - Vendor: [[mubadala]] — named as a major LP in PAG
-- Vendor: [[monetary-authority-of-singapore]] — a MAS representative is attending the 1 October roundtable on data flow and provenance for REITs
 - Person: [[michael-riady]] — Riady family principal behind OUE and Lippo; messaged about meeting in two weeks and the Bayfront POC
 - Person: [[john-austin]] — second-stage interviewer for the Dubai AI developer role and the infrastructure and security contact for Prime Radiant cloud hosting
 - Person: [[steve]] — new joiner building out the BIM business, welcomed on the call, to get shared Prime Radiant access and three days with the CEO in Dubai

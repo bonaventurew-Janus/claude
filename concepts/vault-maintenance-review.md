@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-09-10
+updated: 2026-09-11
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -18,7 +18,9 @@ tags: [vault-maintenance, orphan-review, qa]
 This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence.
 
 ## Pages awaiting evidence
+- [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
 - [[Clippings/Home]] - `review/orphans/clippings-home.md`
+- [[briefs/janus-architect-subscription-structure]] - `review/orphans/briefs-janus-architect-subscription-structure.md`
 - [[concepts/engineer-light]] - `review/orphans/concepts-engineer-light.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
@@ -74,12 +76,12 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/sheets/quotation-topersagy-2servers-202601222324]] - `review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md`
 - [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
 - [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
+- [[presentations/janus-singapore-investor-one-pager]] - `review/orphans/presentations-janus-singapore-investor-one-pager.md`
 - [[vendors/big-deer]] - `review/orphans/vendors-big-deer.md`
 - [[vendors/cordell]] - `review/orphans/vendors-cordell.md`
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
 - [[vendors/dubai-innovation-city]] - `review/orphans/vendors-dubai-innovation-city.md`
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`
 - [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
-- [[vendors/oue-properties]] - `review/orphans/vendors-oue-properties.md`
 - [[vendors/standard-chartered-bank]] - `review/orphans/vendors-standard-chartered-bank.md`
 - [[vendors/trafalgar-corporate]] - `review/orphans/vendors-trafalgar-corporate.md`

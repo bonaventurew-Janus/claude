@@ -442,7 +442,7 @@ Output a lint report to a single page named `pulse/YYYY-MM-DD-lint.md` (lint rep
 - **Date claims.** "As of 2026-05-06, …". Anything that could go stale gets a date.
 - **Cite sources.** Reference source slugs in `sources:` frontmatter and inline where load-bearing: "Per `karpathy-llm-wiki`, …".
 - **Cross-link liberally.** Use `wikilinks` for any vault entity, concept, project, decision mentioned. Cross-references are half the value of the vault.
-- **Use slug form for `wikilinks`.** Always link to the kebab-case slug (`llm-wiki`), optionally with a display alias (`llm-wiki`) when capitalisation matters in prose. Never use the title form alone (`[[llm-wiki]]`) — it relies on Obsidian's title-matching heuristics and is harder to grep.
+- **Use slug form for `wikilinks`.** Always link to the kebab-case slug (`llm-wiki`), optionally with a display alias (`llm-wiki`) when capitalisation matters in prose. Never use the title form alone (`llm-wiki`) — it relies on Obsidian's title-matching heuristics and is harder to grep.
 - **In `related:` frontmatter, use plain slugs.** Never `wikilink` syntax inside the YAML list — the brackets break the parser. Correct: `related: [fireflies, llm-wiki, standup]`. Incorrect: `related: [[fireflies]], llm-wiki`.
 - **Hedge appropriately.** Use `confidence` frontmatter and inline hedges ("likely", "reportedly", "unconfirmed") for vendor/pulse claims.
 - **Don't paraphrase to fill space.** A 3-sentence vendor page is fine if 3 sentences is what's known.

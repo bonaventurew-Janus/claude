@@ -1,3 +1,16 @@
+---
+type: brief
+title: Janus Digital for Architects — Subscription Structure
+slug: janus-architect-subscription-structure
+created: 2026-09-06
+updated: 2026-09-11
+audience: department
+sensitivity: dept
+captured_by: bonaventure-wong
+departments: [office-of-ceo]
+topics: [architects, subscription model, product packaging, saas]
+related: [vault-maintenance-review]
+---
 # Janus Digital for Architects
 ## A subscription model structured on topics where the Janus asset base is genuinely differentiated
 
@@ -147,3 +160,9 @@ Topic 5, the handover twin and the predicted-versus-measured record. Enterprise 
 ## 7. The one-sentence proposition
 
 **Janus Digital for Architects turns the operating performance of 10,000 real buildings into evidence an architect can put on the table at the first client meeting — so the pitch stops being about how the building will look and starts being about what it will cost to own.**
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/briefs-janus-architect-subscription-structure.md`
+
+Answer is required:

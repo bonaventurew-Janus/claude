@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+  - Evidence: ## Related - Vendor: [[morgan-stanley]] — George Taylor, head of investment banking, and Francisca Lau attended; the counterparty asked to advise on valuation, investors and IPO ro

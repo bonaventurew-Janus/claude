@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+  - Evidence: Valuation and IPO Discussion **Date:** 2026-08-12 **Attendees:** [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]], [[william-aitken]], [[

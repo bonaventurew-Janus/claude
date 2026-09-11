@@ -7,7 +7,7 @@ updated: 2026-09-06
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-19-it-meeting]
+sources: []
 related: [it-ops]
 audience: department
 captured_by: bonaventure-wong
@@ -30,9 +30,3 @@ Internal Janus employee, Dubai-based. Went through structured assessment includi
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

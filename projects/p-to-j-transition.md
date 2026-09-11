@@ -8,7 +8,7 @@ updated: 2026-09-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-27-certification-programme-ceo-sync, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
 related: [euclid-wong, rosa-wu, china-rd-team]
 audience: department
 captured_by: bonaventure-wong
@@ -46,7 +46,7 @@ Complete the transition from the previous Persegi-era leadership and technical s
 
 ## Sources
 
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`

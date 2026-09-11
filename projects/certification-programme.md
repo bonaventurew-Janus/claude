@@ -7,7 +7,7 @@ updated: 2026-06-10
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-27-certification-programme-ceo-sync, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-31-ai-native-ceo, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-10-janus-obsidian-ai-architecture]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-31-ai-native-ceo, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-27-certification-programme-ceo-sync, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-06-10-janus-obsidian-ai-architecture]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,9 +40,9 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

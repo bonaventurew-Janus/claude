@@ -7,7 +7,7 @@ updated: 2026-08-13
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-31-ai-native-ceo, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,8 +40,8 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

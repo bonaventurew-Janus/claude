@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-09-pag-singapore-poc-next-steps, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-04-08-clo-discussion, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-15-catchup-grey-b, 2026-05-05-singapore-market, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-04-08-clo-discussion, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-06-15-catchup-grey-b, 2026-05-05-singapore-market, 2026-04-21-marketing, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-03-janus-intro, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,19 +30,19 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
-- [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
 - [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`

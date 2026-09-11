@@ -11,7 +11,7 @@ captured_by: claude
 departments: [office-of-ceo]
 countries: [sg]
 confidence: high
-sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-25-michael-riady-oue-reit-indonesia-intro]
+sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-09-03-oue-janus-platform-pitch-poc-terms]
 related: [keppel-poc, oue, janus-digital-singapore, meos, certification-programme, capital-land-poc, round-hill-uk-poc]
 ---
 # Janus Digital POC journey (NDA to roll-out, nine steps)
@@ -98,5 +98,5 @@ The 70/30 split only has meaning against an agreed baseline, and in practice the
 
 ## Sources
 
-- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
+- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
