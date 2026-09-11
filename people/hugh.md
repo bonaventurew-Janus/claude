@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,7 +40,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: e facility management, the leasing agent for Keppel South Central - Vendor: [[equinix]] — Hugh wants to meet with his team during the London trip, possibly starting with a school i
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: luation, CEO back mid-September), Equinox (a 30bn-pound infrastructure fund whose founder Hugh offered a small starter POC), Pinnacle (700,000 properties, founder Elliot), a 3bn-po

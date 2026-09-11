@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Source Head of Commercial from transformation consultancies, not building-OEM sales
 
 ## Decision

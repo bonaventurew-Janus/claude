@@ -28,7 +28,7 @@ parent_meeting: 2026-08-24-crm-rollout-marketing-priority-reset
 # CEO/Marketing: Client One-Pagers and Roundtable Topic
 
 **Date:** 2026-08-26
-**Attendees:** [[jdg-cr02@janusd.com]], [[andrews@janusd.com]], [[bonaventure-wong]], [[andrew-soane]]
+**Attendees:** [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[andrew-soane]]
 **Duration:** 44 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0YP93W1S7GJ2K9462C6R5V5)
 

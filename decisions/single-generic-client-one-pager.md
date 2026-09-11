@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # One generic client one-pager instead of split owner/operator suites
 
 ## Decision

@@ -1,7 +1,7 @@
 ---
 type: concept
 title: P To J Transition
-slug: p-to-j-transition
+slug: p-to-j-transition-archived-concept
 created: 2026-06-22
 updated: 2026-06-24
 audience: department
@@ -10,8 +10,10 @@ confidence: low
 auto_stub: true
 sources: [2026-08-27-certification-programme-ceo-sync, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
 related: [euclid-wong, rosa-wu, china-rd-team]
+archived_reason: "duplicate slug of projects/p-to-j-transition.md; content merged there 2026-09-11"
+archived_at: 2026-09-11
 ---
-# P To J Transition
+# P To J Transition (archived duplicate)
 
 The handover process from the previous CEO/leadership structure (Persegi era) to Janus, covering technical, operational, and organizational workstreams. Weekly CEO meetings tracked progress from February 2026 onward.
 

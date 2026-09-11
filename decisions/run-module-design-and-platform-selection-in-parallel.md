@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Module Design and Delivery Platform Progress in Parallel
 
 ## Decision

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Position the offering as a live BIM covering design, construction and upgrade
 
 ## Decision

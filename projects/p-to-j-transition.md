@@ -4,23 +4,23 @@ type: project
 title: P To J Transition
 slug: p-to-j-transition
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-09-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 sources: [2026-08-27-certification-programme-ceo-sync, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [euclid-wong, rosa-wu, china-rd-team]
 audience: department
 captured_by: bonaventure-wong
 sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=unset"
 ---
 # P To J Transition
 
-Project stub. Replace this notice with real content as the project develops.
+The handover process from the previous CEO/leadership structure (Persegi era) to Janus, covering technical, operational and organisational workstreams. Weekly CEO meetings have tracked progress from February 2026 onward.
 
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Complete the transition from the previous Persegi-era leadership and technical structure to Janus, moving code, libraries, delivery ownership and organisational responsibility across without interrupting client delivery.
 
 ## Key decisions
 
@@ -28,8 +28,8 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- active — as of 2026-09-01, tracked through the weekly P-to-J transition CEO meeting.
+- As of 2026-08-27, a target was set to decouple the PJ team from the knowledge base by early next year to free resources for the BIM track and Singapore support.
 
 ## Open questions
 
@@ -37,7 +37,12 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[china-rd-team]] — one of the transition workstreams
+
+## Related people
+
+- [[euclid-wong]] — key participant in transition planning
+- [[rosa-wu]] — co-owner of technical transition workstreams
 
 ## Sources
 

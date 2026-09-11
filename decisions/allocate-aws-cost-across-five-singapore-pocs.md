@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Allocate AWS cost across an assumed five Singapore POCs
 
 ## Decision

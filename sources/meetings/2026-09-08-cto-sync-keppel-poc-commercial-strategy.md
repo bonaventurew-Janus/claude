@@ -29,7 +29,7 @@ child_meetings: [2026-09-01-cto-update]
 # CTO Sync: Keppel POC and Commercial Strategy
 
 **Date:** 2026-09-08
-**Attendees:** [[Bonaventurew]], [[Jona]], [[bonaventure-wong]], [[jono-austin]]
+**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[bonaventure-wong]], [[jono-austin]]
 **Duration:** 46 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1GGVD04AHPRM3T6AGFP34X1)
 

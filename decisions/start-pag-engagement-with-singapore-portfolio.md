@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Start the PAG engagement with Singapore assets only
 
 ## Decision

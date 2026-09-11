@@ -26,7 +26,7 @@ original_title: Marketing -CEO
 # CRM Rollout and Marketing Priority Reset
 
 **Date:** 2026-08-24
-**Attendees:** [[Bonaventurew]], [[Andrews]], [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 80 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW)
 

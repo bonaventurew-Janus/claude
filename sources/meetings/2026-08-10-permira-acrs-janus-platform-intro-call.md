@@ -26,7 +26,7 @@ original_title: "Conference Call David Brückmann (Permira) <> William Aitken, B
 # Permira / ACRS Janus Platform Intro Call
 
 **Date:** 2026-08-10
-**Attendees:** [[Bonaventurew]], [[William Aitken]], [[David Brueckmann]], [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]]
+**Attendees:** [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]], [[bonaventure-wong]], [[william-aitken]], [[david-brueckmann]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZGM9Z5D9HK1VHA7GFEGKHES)
 

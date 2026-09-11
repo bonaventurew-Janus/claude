@@ -42,6 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: ews@janusd.com]], [[dhyeym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: ews@janusd.com]], [[dhyeym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [

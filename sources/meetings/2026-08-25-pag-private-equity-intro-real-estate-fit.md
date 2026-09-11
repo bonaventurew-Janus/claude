@@ -28,7 +28,7 @@ child_meetings: [2026-09-08-pag-real-assets-ai-platform-intro]
 # PAG Private Equity Intro and Real Estate Fit
 
 **Date:** 2026-08-25
-**Attendees:** [[joycew@janusd.com]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-pag]]
+**Attendees:** [[joyce-woo]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-pag]]
 **Duration:** 41 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VHYZQGCJ5HK936F32YBKN3)
 

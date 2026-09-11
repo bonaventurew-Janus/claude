@@ -28,7 +28,7 @@ child_meetings: [2026-08-25-cto-update]
 # CTO Update: Singapore POCs and BIM Strategy
 
 **Date:** 2026-09-01
-**Attendees:** [[Bonaventurew]], [[Jona]], [[bonaventure-wong]], [[jon-austin]]
+**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[bonaventure-wong]], [[jon-austin]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0Z5FHS7261NEDWAHD855XH7)
 

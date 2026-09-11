@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Stop paying for LinkedIn job posts and use free LinkedIn jobs
 
 ## Decision

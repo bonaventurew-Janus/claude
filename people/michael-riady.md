@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
-  - Evidence: # Michael Riady Intro Call - OUE REIT and Indonesia **Date:** 2026-08-25 **Attendees:** [[Bonaventurew]]
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

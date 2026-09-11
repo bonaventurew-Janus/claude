@@ -26,7 +26,7 @@ original_title: "Aug 27, 03:34 PM"
 # SoftBank Shieldbase AI Adoption Seminar
 
 **Date:** 2026-08-27
-**Attendees:** [[Bonaventurew]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]], [[bonaventure-wong]]
 **Duration:** 159 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1128C6WZGR7WSJPFXKYD50M)
 

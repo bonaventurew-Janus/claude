@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Sign the NDA before nominating a POC building
 
 ## Decision

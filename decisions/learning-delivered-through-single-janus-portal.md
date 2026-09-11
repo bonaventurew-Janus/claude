@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Learning and Certification Delivered Through the Single Janus Portal
 
 ## Decision

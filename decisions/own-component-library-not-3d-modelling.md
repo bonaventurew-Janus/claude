@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Own the component library and data dictionary, not the 3D modelling
 
 ## Decision

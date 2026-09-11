@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-09-pag-singapore-poc-next-steps, 2026-04-03-janus-intro]
+sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-09-09-pag-singapore-poc-next-steps, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-marketing-ceo, 2026-02-06-pj-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-iso-discussion, 2026-05-18-marketing-ceo, 2026-04-09-you-approval-is-required-for-payment, 2026-04-03-janus-intro, 2026-03-25-rhc, 2026-03-02-admin-support-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-you-approval-is-required-for-payment]
 related: [jdg-cr02, jdg-cr02-dxb-office, jdg-cr02-dxb-room]
 audience: department
 captured_by: bonaventure-wong
@@ -32,7 +32,24 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-  - Evidence: ly not a person). But the existing people/jdg-cr02.md page describes a named individual, 'M Meyer,' an Italian real-estate/investment-banking contact from an unrelated 2026-04-03 m
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
+- [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
-  - Evidence: 2BRJCGGV8H06) --- ## Summary Introductory networking call between Bonaventure Wong and M Meyer, an Italian real-estate / investment-banking executive connected through Hamid's wife
+- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-08-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-08-you-approval-is-required-for-payment.md`

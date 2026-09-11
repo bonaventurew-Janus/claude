@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-08-iso-implentation, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-04-20-roundhill-proposal, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-manchester-asset]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,40 +40,32 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 ## Sources
 
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
-  - Evidence: tisation alongside the BIM model engine work. - Owner reasoning: The CEO named 'rosaw' (Rosa Wu) as the person who would share the Brixos case study, then closed the loop with 'let
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
-  - Evidence: ps://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43) --- ## Summary Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client questionnaire that A
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[sunshinev@janusd.com]], [[wissame@janusd.com]
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
-  - Evidence: cs still undefined. Andrew brought hard performance numbers from a 90-minute session with Rosa Wu on the 33-floor, 60,000 m2 Singapore asset (25,000 operating decisions per day, 1,
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[sunshinev@janusd.com]], [[wissame@janusd.com]
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
-  - Evidence: hases and the client resources required at each — plus a client-facing questionnaire that Rosa Wu is already drafting and that Andrew must translate into short, sectioned, client-f
+- [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-  - Evidence: eed with Rosa and the PJ team, ready for marketing use. - Depends / related: Depends on Rosa Wu and the PJ team; related to Keppel/PAG POC delivery and the sensor recommendation ap
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-  - Evidence: contacts and notes from about 22 client meetings. His request for extra CRM licences for Rosa Wu and a second IT-Ops user was refused: Bonaventure will not expand seats until his o
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQRS78WAYFYRRERT8Z32VFMN) --- ## Summary Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal draft is done an
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: --- ## Summary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, th
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-  - Evidence: toutou for prompt guidance. Bonaventure asked Emma to mine the Keppel POC recordings with Rosa Wu for content-versus-domain gaps ahead of his Keppel meeting, and to test HR's CV/JD
-- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
-  - Evidence: for UK market entry meeting with the Rubin brothers on March 8th Technology / AI Office (Rosa Wu, Andrey Timokhov) Rosa: Check and troubleshoot the Rixos data disconnect; investiga
-- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
-  - Evidence: 26 Lei Hao -- China team, ADIA. Sits on the Wanda board. Bonaventure Walt (Global CEO), Rosa Wu, Euclid Wong (Dubai) Initial introduction; explore ADIA-level support for the Wanda
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KT3MHHN0DR5KSNZMEGTB5AD9) --- ## Summary Rosa Wu presents Emma McCall's certification and training strategy to empower field engineers
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
-  - Evidence: 1KRASZT5SZ4FRDBCBS9HGJR7J) --- ## Summary Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition. On ISO, Rosa has completed an initial proces
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
-  - Evidence: onday-not-friday]] — Send the package Monday morning, not Friday ## Action items - [ ] @Rosa Wu / Andrew Soane Run all of Persegi's material (English and Chinese) through Gemini an
+- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
-  - Evidence: s management and at the top of HR hiring rethink - Person: [[rosa-wu]] — listed attendee (rosaw@janusd.com), did not speak --- ## Transcript Raw transcript stays in Fireflies — fet
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
-  - Evidence: ://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPTK3BR44) --- ## Summary Bonaventure walked Rosa Wu (and Euclid) through how to split the technical-transition workload ahead of an in-pe
-- [[documentation-transfer-signoff-protocol-a-3-26-390p-1-1]] — `people/bonaventure-wong/sources/laptop/pdfs/documentation-transfer-signoff-protocol-a-3-26-390p-1-1.md`
-  - Evidence: y (Final) Name / Position Dr. Jiang Jiang Entity Persagy Yang Yong Persagy Rosa Wu Janus Digital Bonaventure Wong Janus Digital Action Final authorisation of o
+- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`

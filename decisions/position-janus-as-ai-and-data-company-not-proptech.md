@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Position Janus as an AI and data company, not prop-tech
 
 ## Decision

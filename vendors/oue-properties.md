@@ -1,5 +1,5 @@
 ---
-type: Customer
+type: vendor
 title: Oue Properties
 slug: oue-properties
 created: 2026-06-16

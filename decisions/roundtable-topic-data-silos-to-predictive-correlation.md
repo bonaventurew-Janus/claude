@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep the data-silo to predictive-correlation roundtable topic
 
 ## Decision

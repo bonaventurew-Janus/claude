@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus recommends retrofit but does not deliver it inside the POC
 
 ## Decision

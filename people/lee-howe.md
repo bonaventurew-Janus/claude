@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
-  - Evidence: day or Tuesday (Bonaventure is in Singapore the whole week) to finalize before sending to Lee Howe on Monday. ## Decisions - [[do-not-alter-persegi-deck]] — Leave Persegi's operato

@@ -28,7 +28,7 @@ parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 # CEO Platform Review: BIM Productisation Strategy
 
 **Date:** 2026-09-08
-**Attendees:** [[euclidw@janusd.com]], [[bonaventurew@janusd.com]], [[michaelb@janusd.com]], [[lysanderl@janusd.com]], [[andrews@janusd.com]], [[jona@janusd.com]], [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-liu]], [[andrew-soane]], [[jono-austin]], [[steve-gamedev]]
+**Attendees:** [[euclid-wong]], [[bonaventurew@janusd.com]], [[michaelb@janusd.com]], [[lysander-liu]], [[andrew-soane]], [[jona@janusd.com]], [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-liu]], [[andrew-soane]], [[jono-austin]], [[steve-gamedev]]
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2032S4ZK8VZXEHW0G45XFP9)
 

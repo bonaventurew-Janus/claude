@@ -28,7 +28,7 @@ child_meetings: [2026-08-28-round-table-list]
 # Singapore AI Roundtable Planning
 
 **Date:** 2026-08-27
-**Attendees:** [[bonaventurew@janusd.com]], [[joycew@janusd.com]], [[jdg-cr02@janusd.com]], [[andrews@janusd.com]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
+**Attendees:** [[bonaventurew@janusd.com]], [[joyce-woo]], [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S)
 
@@ -119,8 +119,8 @@ Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural
 
 ## Blockers
 
-- The roundtable date cannot be locked until Andrew confirms 1 October works around his daughter's 19 September relocation to Dubai; he had already moved that once for the original date. (blocks: [[singapore-ai-roundtable-planning]]; owner: @andrew-soane)
-- Changing the date voids the existing venue arrangement, so invitations cannot go out until the venue re-confirms availability for the new dates. (blocks: [[singapore-ai-roundtable-planning]]; owner: @andrew-soane)
+- The roundtable date cannot be locked until Andrew confirms 1 October works around his daughter's 19 September relocation to Dubai; he had already moved that once for the original date. (blocks: [[2026-08-27-singapore-ai-roundtable-planning]]; owner: @andrew-soane)
+- Changing the date voids the existing venue arrangement, so invitations cannot go out until the venue re-confirms availability for the new dates. (blocks: [[2026-08-27-singapore-ai-roundtable-planning]]; owner: @andrew-soane)
 - Fireflies merged Bonaventure Wong's and Joyce Woo's utterances under a single speaker label, so ownership of the guest-list and outreach actions cannot be attributed reliably until the speaker vocabulary is cleaned up in Fireflies. (owner: @bonaventure-wong)
 
 ## Topics

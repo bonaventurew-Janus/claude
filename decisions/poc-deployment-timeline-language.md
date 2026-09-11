@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Collateral says as little as 14 days, typically a month
 
 ## Decision

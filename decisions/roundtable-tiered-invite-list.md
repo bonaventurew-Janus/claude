@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Build the roundtable invite list in three tiers
 
 ## Decision

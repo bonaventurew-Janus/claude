@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus gets input into which asset is selected for a free POC
 
 ## Decision

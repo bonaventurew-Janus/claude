@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: eym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [[euclid-wong]], [[there
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: eym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [[jdg-cr03]], [[euclid-w

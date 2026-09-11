@@ -26,7 +26,7 @@ original_title: New meeting link
 # PAG Real Assets AI Platform Intro
 
 **Date:** 2026-09-08
-**Attendees:** [[Bonaventurew]], [[Joycew]], [[Anicholson]], [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]], [[bonaventure-wong]], [[joyce-woo]], [[andy-nicholson]]
 **Duration:** 82 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1ZX8B6D0S7RW5QTD0CJNYXX)
 

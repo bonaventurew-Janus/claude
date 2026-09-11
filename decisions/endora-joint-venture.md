@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Joint Venture Agreed with Endora
 
 ## Decision

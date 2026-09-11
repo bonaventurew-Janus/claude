@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Lead investor referrals with a service engagement, then invite equity
 
 ## Decision

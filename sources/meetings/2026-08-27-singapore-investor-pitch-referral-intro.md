@@ -26,7 +26,7 @@ original_title: "Aug 27, 10:15 AM"
 # Singapore Investor Pitch and Referral Intro
 
 **Date:** 2026-08-27
-**Attendees:** [[joycew@janusd.com]], [[joyce-woo]], [[bonaventure-wong]], [[alex]]
+**Attendees:** [[joyce-woo]], [[joyce-woo]], [[bonaventure-wong]], [[alex]]
 **Duration:** 45 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B)
 

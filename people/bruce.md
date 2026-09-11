@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-  - Evidence: ong; source of the Hollywood BIM distinction and a possible BIM-side resource - Person: [[bruce]] — cited as the eidetic-recall benchmark the system aims to give everyone - Concept

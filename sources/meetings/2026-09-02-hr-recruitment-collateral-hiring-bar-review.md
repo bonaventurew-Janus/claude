@@ -26,7 +26,7 @@ original_title: HR meeting
 # HR Recruitment Collateral and Hiring Bar Review
 
 **Date:** 2026-09-02
-**Attendees:** [[Matthews]], [[Theresaw]], [[Bonaventurew]], [[Mikel]], [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]]
+**Attendees:** [[matthews]], [[theresa-wong]], [[bonaventure-wong]], [[mike-l]], [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]]
 **Duration:** 81 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1G0CNM0B0G057B52NWAJ67J)
 

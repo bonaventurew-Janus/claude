@@ -28,7 +28,7 @@ parent_meeting: 2026-09-01-south-point-poc-collateral-review
 # POC Journey, Costing and Questionnaire Review
 
 **Date:** 2026-09-02
-**Attendees:** [[jdg-cr01@janusd.com]], [[andrews@janusd.com]], [[rosa-wu]], [[andrew-soane]]
+**Attendees:** [[jdg-cr01]], [[andrew-soane]], [[rosa-wu]], [[andrew-soane]]
 **Duration:** 36 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43)
 

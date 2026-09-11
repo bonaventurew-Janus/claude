@@ -28,7 +28,7 @@ child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 # P to J Transition CEO Weekly
 
 **Date:** 2026-09-01
-**Attendees:** [[Euclidw]], [[Bonaventurew]], [[Rosaw]], [[Jdg-Cr02]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]]
 **Duration:** 31 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0TQ39C5DWYGEHKYXE2D18KY)
 

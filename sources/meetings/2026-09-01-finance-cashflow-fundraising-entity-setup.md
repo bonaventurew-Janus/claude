@@ -26,7 +26,7 @@ original_title: Finance
 # Finance: Cash Flow, Fundraising and Entity Setup
 
 **Date:** 2026-09-01
-**Attendees:** [[Anng]], [[Bonaventurew]], [[bonaventure-wong]], [[ann-greed]]
+**Attendees:** [[Anng]], [[bonaventure-wong]], [[bonaventure-wong]], [[ann-greed]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN)
 

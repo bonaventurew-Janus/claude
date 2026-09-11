@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keep the 1 October roundtable a general industry conversation
 
 ## Decision

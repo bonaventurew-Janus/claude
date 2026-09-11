@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Position every POC as the client's POC, not Janus's
 
 ## Decision

@@ -26,7 +26,7 @@ original_title: AI Native - CEO
 # CEO Knowledge Platform Commercialization Strategy
 
 **Date:** 2026-08-24
-**Attendees:** [[Michaelb]], [[Bonaventurew]], [[Jehada]], [[bonaventure-wong]], [[jehad-altoutou]], [[michael-bruck]]
+**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[Jehada]], [[bonaventure-wong]], [[jehad-altoutou]], [[michael-bruck]]
 **Duration:** 57 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F)
 

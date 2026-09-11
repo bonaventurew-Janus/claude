@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-17-singapore-weekly-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,7 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
-  - Evidence: d by the Crown Prince); Charles facilitated an informal Bali meeting that went very well; George Taylor (IB) involved. Next targets: Brookfield and other infrastructure/real-estate
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: ussion **Date:** 2026-08-12 **Attendees:** [[Bonaventurew]], [[Minette]], [[Waitken]], [[George Taylor]], [[Francisca Lau]], [[william aitken]], [[bonaventure-wong]], [[minette]],

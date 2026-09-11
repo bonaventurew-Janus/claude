@@ -26,7 +26,7 @@ original_title: Sameer Geissah VC
 # Samer Geissah Investor and Advisory Intro
 
 **Date:** 2026-09-08
-**Attendees:** [[Bonaventurew]], [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[samer-geissah]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[bonaventure-wong]], [[samer-geissah]]
 **Duration:** 57 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M20EAW03TYKQAMSHS1YYPDTF)
 
