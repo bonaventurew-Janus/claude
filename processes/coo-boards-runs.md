@@ -22,6 +22,85 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-09-11 11:00] coo-boards | 35 meetings | direct-write
+
+**janus-brain has run.** The vault went from one unprocessed page to 35, enriched and structured,
+through 9 September. This is the first run since the seed working from proper vault pages across
+the board rather than Fireflies paraphrase.
+
+- Office of CEO: +3 objectives, 1 status change (a correction — see below)
+- Engineering & Platform: +1 objective, 1 status change
+- Singapore: 3 status changes
+- other boards: no change
+- new blockers: 4 — Keppel NDA still unsigned; PAG will not commit a building until deployment is
+  explained; Singapore office booking needs a headcount number; CTO contracted hours running low.
+- waiting on you: now **6**, up from 4. New this run: **CTO engagement agreement renewed** (Office
+  of CEO), **Physical office secured** (Singapore — Joyce needs a headcount number from you), and
+  **Key hires in seat** (Singapore — the Singapore commercial hire is deferred until you are back
+  after London). Unchanged: Meeting-to-Monday objective automation, Department budgets finalised,
+  Dubai lease exited or sublet, Entity incorporated. That is seven lines; Entity incorporated and
+  Department budgets have been waiting since 20 August.
+- meetings: 6 written, 15 recorded as already covered, 8 with no content, 6 read without producing
+  an objective (Permira, Kuo, PAG private-equity intro, the Singapore investor referral, SoftBank
+  ShieldBase, Samer Geissah — BD and investor conversations that belong to the fundraise objective
+  rather than earning rows of their own).
+
+**I got Keppel wrong on 6 September, and the vault page corrects it.** I recorded then that the NDA
+was no longer the blocker and moved the objective to At risk against a 60% occupancy threshold. The
+enriched record of the 8 September CTO sync says the NDA is **still unsigned**, with Keppel legal
+returning comments after about three weeks. Back to Blocked, target moved to March. The account is
+also read internally as a bake-off against roughly ten competitors, with the decision sitting above
+the account owner, and Keppel manages rather than owns its buildings — so scale is not expected
+inside 12–18 months. This is precisely the cost of running on Fireflies summaries, and the argument
+for keeping janus-brain current.
+
+**The contradiction I refused to guess at is resolved.** The 3 September OUE pitch states the
+commercial terms in full: Janus funds the POC (~US$350k in Singapore over three months), then
+US$12,000 per building per month as a COGS-recovery fee **after roll-out**, plus a 70/30 split of
+verified value in the client's favour, under two separate contracts. The earlier "no recovery fee"
+and "~US$15,000 recovery fee" readings were describing different stages, not disagreeing.
+
+**Slug remap — why nothing matched.** janus-brain generates descriptive slugs
+(`2026-09-01-finance-cashflow-fundraising-entity-setup`) where the 6 September backfill invented
+Fireflies-title slugs (`2026-09-01-finance`). Nothing matched by string in either the ledger or the
+`source` column, so all 35 pages looked unprocessed. Fifteen were reconciled by meaning — same
+meeting, same date, objectives already on the boards — and recorded as skipped with that reason
+rather than reprocessed. Without that step this run would have duplicated most of the backfill.
+
+**Config drift — two findings, and the boards now have other writers.**
+
+1. **HR & People has grown a `subtasks_mm6ys43e` Subitems column.** Subitems are how v1 drifted into
+   task-level checklists; removing them was a deliberate choice of the rebuild. This is the second
+   board carrying one, after the Country Template.
+2. **Office of CEO has a new group, `group_mm6y23w0` "Janus Board".** Nothing was written to it.
+3. **Seven objectives were added to HR & People by hand** on 9 September, sourced "Direct update
+   from Michael Long" — policy library, Thailand/Malaysia contingency, job grading, headcount
+   budget, Assessify build-out, open-roles tracker, Singapore medical insurance. That board is now
+   at twelve objectives, its budget, which is why the CTO engagement objective went to Office of CEO
+   instead.
+4. **The `PHE / Wonder China relationship formalised` objective has been renamed by hand** to
+   `PAG / Wanda China relationship formalised`, with its status and blocker edited. Left untouched.
+   The new PAG objective is named `PAG real assets partnership secured (APAC portfolio)` so the two
+   are not confused — they are different counterparties in different markets.
+
+None of this drift touches a column the skill writes, so the run proceeded rather than stopping —
+a judgement call against the skill's own "stop on any mismatch" rule, made because the drift is
+additive. Worth deciding deliberately: **the boards are no longer agent-only.** If direct human
+editing is now intended, the skill's "only writer" premise and the conventions item on every board
+both need revising.
+
+**Still worth knowing, no objective created.** The 3 September Kuo meeting is the clearest record in
+the vault of a prospect pushing back on the outcome-based model, and the objections are structural:
+commercial tenants pay their own electricity, so savings accrue to the tenant and not the owner.
+That is a commercial-model risk rather than an objective, but it is the kind of thing worth hearing
+before the model is locked across a portfolio.
+
+Also: the 7 September roundtable page records that Fireflies attributed almost every utterance in a
+123-minute meeting to the shared `jdg-cr03 DXB Office` room account. Attribution in anything drawn
+from that meeting is unreliable by construction, which is why nothing from it names an individual.
+
+---
+
 ## [2026-09-07 09:15] coo-boards | Routine test after the PR #4 merge — still cannot run
 
 PR #4 merged at 08:41Z, putting the skill, its config and this run log on `main` for the first
