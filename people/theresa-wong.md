@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-singapore-ceo]
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,13 +38,17 @@ Internal teammate on the HR/talent side. As of 2026-09-02, Theresa participated 
 
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
   - Evidence: NWAJ67J) --- ## Summary Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all sharing one Dubai ro
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: nfirming Jon takes the AI hiring input; request closed. - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester). - Owner re
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
   - Evidence: ated to match. - Depends / related: HR owner not named in the transcript - confirm with Theresa Wong or Mariam Mahmood. Related to the approvals policy Michael is drafting. - Owner
+- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+  - Evidence: nfirming Jon takes the AI hiring input; request closed. - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester). - Owner re
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
   - Evidence: in Accessify. - Depends / related: Depends on Michael Bruck's process documentation and Theresa Wong's HR review. - Owner reasoning: Direct delegation from the speaker running the
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
   - Evidence: posing it to Keppel against the PM/SDC/DE personas. - Depends / related: Depends on HR (Theresa Wong), the existing internal CV/JD engine, and the job descriptions built with Rosa
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: gapore Pipeline and Global Hiring **Date:** 2026-08-31 **Attendees:** [[euclid-wong]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: Pipeline and Hiring **Date:** 2026-08-24 **Attendees:** [[jdg-cr03]], [[euclid-wong]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
   - Evidence: gap where she never received access. (raised by @joyce-woo) - [ ] @joyce-woo Reach out to Theresa Wong for HR/company-policy items to reflect in Singapore. (raised by @bonaventure-

@@ -41,4 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
-  - Evidence: # Michael Riady Intro Call - OUE REIT and Indonesia **Date:** 2026-08-25 **Attendees:** [[bonaventure-wo
+  - Evidence: # Michael Riady Intro Call - OUE REIT and Indonesia **Date:** 2026-08-25 **Attendees:** [[Mriady]], [[bo

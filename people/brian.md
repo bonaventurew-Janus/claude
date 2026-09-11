@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,10 +49,10 @@ External, client-side contact at Keppel, which the group treats as the anchor ac
   - Evidence: is called Coley Wu - [ ] @joyce-woo Obtain and circulate Keppel legal's NDA comments from Brian (raised by @bonaventure-wong) - Why: Keppel is the anchor name for the Singapore pro
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
   - Evidence: replacement hiring handed to HR; that thread is kept meeting-local. The internal NDA from Brian is still outstanding and gates POC starts. ## Decisions - [[hold-uk-poc-until-london
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: ving on the 27th to own the platform front end and the BIM disruption mandate - Person: [[brian]] — Keppel counterpart who will open up their internal detail once the NDA is signed
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
   - Evidence: s must come from commercial-team and CEO relationships; Keppel is the live example, where Brian said knowledge capture is exactly what they are looking for and asked to sign an NDA
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: ving on the 27th to own the platform front end and the BIM disruption mandate - Person: [[brian]] — Keppel counterpart who will open up their internal detail once the NDA is signed
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`
   - Evidence: ) by internal consistency, not to named individuals. The Keppel attendee is addressed as "Brian" once in the transcript (by his own legal officer, reported speech) — treat as a hin
 - [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`

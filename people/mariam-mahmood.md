@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [hr]
 status: active
 confidence: medium
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-16-ai-native-ceo]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-16-ai-native-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,5 +36,11 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
   - Evidence: - Depends / related: HR owner not named in the transcript - confirm with Theresa Wong or Mariam Mahmood. Related to the approvals policy Michael is drafting. - Owner reasoning: Bon
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: same@janusd.com]], [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], [[dhye
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: d.com]], [[wissame@janusd.com]], [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], [[dhye
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
   - Evidence: (currently on Hostinger dev server; needs IT-Ops to bring up production instance) - [ ] @Mariam Mahmood Send recruiting requisition form to Bonaventure for JD approval (prerequisit
+- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+  - Evidence: connected Bonaventure and Jono - Person: [[mariam-mahmood]] — internal HR; meeting host (mariamm@janusd.com) - Vendor: [[keppel]] — running two autonomous POCs with Janus at Keppel

@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-04-27-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-08-janus-digital-sg, 2026-06-12-druul-proposals, janus-marketing-strategy-2026, 2026-06-10-druul-creative-presentation, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-09-jll-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-04-27-marketing-ceo, 2026-09-08-janus-digital-sg, 2026-06-12-druul-proposals, janus-marketing-strategy-2026, 2026-06-10-druul-creative-presentation, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-21-marketing, 2026-04-13-marketing, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,32 +40,38 @@ Andrew owns brand strategy and messaging for Janus: the three-pillar "message ho
 
 ## Sources
 
-- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
-  - Evidence: ies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S) --- ## Summary Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
+  - Evidence: dupe search terms: competitive analysis, competitor comparison, differentiation criteria, Andrew Soane, one-pager - Evidence: Andrew Soane: I'd like just a couple of days over the
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
   - Evidence: - Depends / related: Needs the list of staff going on client premises, brand input from Andrew Soane, and POC start dates. Owner not formally assigned in the meeting - confirm with
-- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43) --- ## Summary Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client que
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-  - Evidence: approved for external use, and LinkedIn creatives built by Matthews are still waiting on Andrew Soane's sign-off. The team specified what it actually needs - a 90-second company vi
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: e refresh (deprioritised) - Dedupe search terms: sales material, collateral, poc pitch, andrew soane, marketing deliverable - Evidence: Bonaventure Wong: I said stop doing the webs
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
   - Evidence: pe search terms: POC pricing, Singapore pricing, BIM modelling cost, balance sheet value, Andrew Soane - Evidence: Bonaventure Wong: What is the cost of a poc but with Singapore pr
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
   - Evidence: /app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W) --- ## Summary Bonaventure Wong and Andrew Soane worked through the marketing control sheet ahead of Bonaventure's Thursday meeti
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+  - Evidence: approved for external use, and LinkedIn creatives built by Matthews are still waiting on Andrew Soane's sign-off. The team specified what it actually needs - a 90-second company vi
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: e refresh (deprioritised) - Dedupe search terms: sales material, collateral, poc pitch, andrew soane, marketing deliverable - Evidence: Bonaventure Wong: I said stop doing the webs
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+  - Evidence: /app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW) --- ## Summary Bonaventure Wong and Andrew Soane held an 80-minute CEO/marketing 1:1 covering the state of the CRM and a hard res
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+  - Evidence: in that email. ## 🎯 This week - @AI office Take the Marketing Company Registry idea to Andrew Soane: mirror the AI tool registry so any company mentioned in a conversation is auto-
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+  - Evidence: //app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJY7BC3D) --- ## Summary Bonaventure briefed Andrew Soane (incoming marketing lead) on the commercial pipeline and Andrew's onboarding. Th
+- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX) --- ## Summary Andrew Soane, an external CMO candidate sourced via the Guildhall recruiting agency, presente
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: able. - Depends / related: Depends on the marketing owner (transcript ambiguous between Andrew Soane and Andrey Timokhov) and on venue availability for 1 October. - Owner reasoning
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: ies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S) --- ## Summary Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43) --- ## Summary Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client que
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
   - Evidence: /app.fireflies.ai/view/01M0YP93W1S7GJ2K9462C6R5V5) --- ## Summary Bonaventure Wong and Andrew Soane (dialling in from the Dubai office room account) held a 44-minute CEO/marketing
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
   - Evidence: Altoutou, now a continuing weekly series, and split the programme into three workstreams: Andrew Soane repurposing marketing assets for the company-introduction level, Emma storybo
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: ail sent to every UK counterpart met on the trip and shared with Euclid Wong, Rosa Wu and Andrew Soane. - Depends / related: Depends on the CEO's UK contact list; related to the ND
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-  - Evidence: in that email. ## 🎯 This week - @AI office Take the Marketing Company Registry idea to Andrew Soane: mirror the AI tool registry so any company mentioned in a conversation is auto-
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-  - Evidence: /app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW) --- ## Summary Bonaventure Wong and Andrew Soane held an 80-minute CEO/marketing 1:1 covering the state of the CRM and a hard res
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
   - Evidence: nd.md - Reinforcing evidence for the already-open question: people/andrew-soane.md lists 'andrews@janusd.com' as a confirmed real alias of the internal CMO, and this meeting's own
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
@@ -76,8 +82,6 @@ Andrew owns brand strategy and messaging for Janus: the three-pillar "message ho
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KS70TP1FADFKXFW69PBFW37R) --- ## Summary Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message house' document.
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
   - Evidence: enture in person on Monday to go through the open items together. - @Bonaventure Wong and Andrew Soane Sit down together next Monday to decide CRM direction (likely no traditional
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX) --- ## Summary Andrew Soane, an external CMO candidate sourced via the Guildhall recruiting agency, presente
 - [[2026-09-08-janus-digital-sg]] — `sources/meetings/2026-09-08-janus-digital-sg.md`
   - Evidence: # Janus Digtial SG **Date:** 2026-09-08 **Attendees:** Andrew Soane, Bonaventurew, Joycew, Rosaw, Aadisusanto, Anicholson, Eli **Duration:** 15 min ## Trans
 - [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
@@ -94,8 +98,6 @@ Andrew owns brand strategy and messaging for Janus: the three-pillar "message ho
   - Evidence: /app.fireflies.ai/view/01KPK30SSVRFRPT6MGWS9BZ1N9) --- ## Summary Bonaventure Wong and Andrew Soane (about a week into the marketing role) worked through brand and messaging positi
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
   - Evidence: FE8) --- ## Summary Onboarding and strategy 1:1 between Bonaventure Wong (CEO/CFO) and Andrew Soane, the newly joined marketing lead. Bonaventure walked through the go-to-market th
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-  - Evidence: //app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJY7BC3D) --- ## Summary Bonaventure briefed Andrew Soane (incoming marketing lead) on the commercial pipeline and Andrew's onboarding. Th
 - [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
   - Evidence: this guide wins until v2.0 ships. For questions: Andrew Soane, Chief Marketing Officer andrews@janusd.com � Copyright Janus Digital Global FZE, 2026 Page 3 of 12 At a glance (the o
 - [[janus-brand-message-house-final-05-06-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-brand-message-house-final-05-06-26.md`

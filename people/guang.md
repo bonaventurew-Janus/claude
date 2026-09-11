@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-06-17-druul-creative-work, 2026-05-11-townhall, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-02-19-sweden-call, 2026-06-23-singapore-2, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
+sources: [2026-05-11-townhall, 2026-02-19-sweden-call, 2026-08-27-singapore-ai-roundtable-planning, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-23-singapore-2, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,20 +30,20 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: s. (due: 2026-05-14) - [ ] @joyce-woo Send Bonaventure feedback on proposed dates for the Guang and Dr. Shu meetings this week. (raised by @bonaventure-wong) ## 🎯 This week - @team
+- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+  - Evidence: prep. - @bonaventure-wong Finalize the legal company setup for Singapore so the investor Guang can be onboarded. ## 🏔️ Long horizon - Roll out Janus across ~10 pipeline countries,
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
   - Evidence: hard capacity of roughly 12 guest seats plus four Janus attendees, with PAG, Keppel, OUE, Guang and Andrew Hawkyard of Endura as tier one; whether to allow plus-ones at all was lef
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: (raised by @andrew-soane) - @bonaventure-wong Travel to Singapore Friday morning to meet Guang in person about introducing the other markets. - @team Get the investor's cap-table i
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: s. (due: 2026-05-14) - [ ] @joyce-woo Send Bonaventure feedback on proposed dates for the Guang and Dr. Shu meetings this week. (raised by @bonaventure-wong) ## 🎯 This week - @team
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
   - Evidence: f-of-concept is completed. He is closing a SAFE-note round targeted for end of June, with Guang (~USD 2.5M) and the Fu family / Dr. Fu (~USD 2.5M) committing, and three people alre
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
   - Evidence: arket. (owner: @bonaventure-wong; horizon: year) - Weave Janus's incoming investors (e.g. Guang, Dr. Fu) into the Singapore credibility story, with permission, in a non-salesy way.
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
   - Evidence: unch contact pitching central-bank data relevance, possible REIT collaborator - Person: [[guang]] — cap-table member who opens Singapore doors - Vendor: [[factset]] — discussed mat
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-  - Evidence: prep. - @bonaventure-wong Finalize the legal company setup for Singapore so the investor Guang can be onboarded. ## 🏔️ Long horizon - Roll out Janus across ~10 pipeline countries,
 - [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
   - Evidence: the Singapore go-to-market and the deck/financial model being prepared for the investor (Guang). Joyce explained the HDB route runs through **town councils**, which manage HDB bloc
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

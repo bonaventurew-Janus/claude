@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-08-11-finance, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,8 +40,14 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
 
 ## Sources
 
+- [[2026-08-11-finance]] — `sources/meetings/2026-08-11-finance.md`
+  - Evidence: -08-11 **Attendees:** [[bonaventure-wong]], [[ann-greed]] **Duration:** Bonaventure Wong, Ann Greed min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZR0SRJJG4
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
   - Evidence: /app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN) --- ## Summary Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: reyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], [[dhyeym@janusd.com]], [[matth
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: d.com]], [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], [[dhyeym@janusd.com]], [[matth
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex boo
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
