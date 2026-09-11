@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-08-20-keppel-janus-partnership-nda-poc]
+sources: [2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-27-certification-programme-ceo-sync, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-20-keppel-janus-partnership-nda-poc]
 related: [keppel, keppel-relationship, keppel-poc]
 ---
 # Keppel Partnership
@@ -23,4 +23,7 @@ Janus's commercial relationship with Keppel Corporation as an anchor Singapore c
 
 ## Sources
 
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`

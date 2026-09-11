@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-03-janus-intro]
+sources: [2026-09-09-pag-singapore-poc-next-steps, 2026-04-03-janus-intro]
 related: [jdg-cr02, jdg-cr02-dxb-office, jdg-cr02-dxb-room]
 audience: department
 captured_by: bonaventure-wong
@@ -32,5 +32,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
+  - Evidence: ly not a person). But the existing people/jdg-cr02.md page describes a named individual, 'M Meyer,' an Italian real-estate/investment-banking contact from an unrelated 2026-04-03 m
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
   - Evidence: 2BRJCGGV8H06) --- ## Summary Introductory networking call between Bonaventure Wong and M Meyer, an Italian real-estate / investment-banking executive connected through Hamid's wife

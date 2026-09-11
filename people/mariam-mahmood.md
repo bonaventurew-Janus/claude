@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [hr]
 status: active
 confidence: medium
-sources: [2026-06-16-ai-native-ceo]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,5 +33,7 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 
 ## Sources
 
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: - Depends / related: HR owner not named in the transcript - confirm with Theresa Wong or Mariam Mahmood. Related to the approvals policy Michael is drafting. - Owner reasoning: Bon
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
   - Evidence: (currently on Hostinger dev server; needs IT-Ops to bring up production instance) - [ ] @Mariam Mahmood Send recruiting requisition form to Bonaventure for JD approval (prerequisit

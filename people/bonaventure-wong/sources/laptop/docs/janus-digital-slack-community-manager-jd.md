@@ -18,7 +18,6 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-slack-community-manager-jd'
 language: en
 related: ["janus-digital-slack-community-manager-jd-1"]
-
 ---
 
 # Janus_Digital_Slack_Community_Manager_JD

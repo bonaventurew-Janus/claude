@@ -6,7 +6,7 @@ created: 2026-04-27
 updated: 2026-04-27
 status: active
 confidence: low
-sources: [2026-04-27-ai-native-ceo, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting]
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-27-ai-native-ceo, 2026-06-17-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

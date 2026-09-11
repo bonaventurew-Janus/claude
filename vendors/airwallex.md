@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 confidence: low
-sources: [2026-04-27-ai-native-ceo, 2026-06-17-it-meeting, 2026-05-12-finance, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-emma-mccall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-iso-discussion, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-04-townhall, 2026-05-05-singapore-market, 2026-04-27-marketing-ceo, 2026-04-13-marketing, 2026-04-07-finance-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-04-townhall, 2026-05-19-finance, 2026-05-12-finance, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-06-17-it-meeting, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-04-singapore-setup-in-a-box, 2026-06-03-emma-mccall, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-iso-discussion, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-05-singapore-market, 2026-04-13-marketing, 2026-04-07-finance-ceo, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,21 +30,24 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
-- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

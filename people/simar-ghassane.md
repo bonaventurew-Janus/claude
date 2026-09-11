@@ -1,6 +1,6 @@
 ---
 type: person
-title: simar20@gmail.com
+title: Simar Ghassane
 slug: simar-ghassane
 created: 2026-04-08
 updated: 2026-04-08
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [simar20@gmail.com]
 ---
-# simar20@gmail.com
-
+# Simar Ghassane
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

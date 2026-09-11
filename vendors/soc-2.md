@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-26-90-day-plan-presentation-jon-austin]
+sources: [2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-26-90-day-plan-presentation-jon-austin]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,5 @@ It sits within a broader security and data-sovereignty strategy where Janus aims
 
 ## Sources
 
+- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

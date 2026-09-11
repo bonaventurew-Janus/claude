@@ -1,6 +1,6 @@
 ---
 type: person
-title: jmorris@nelsonslegal.com
+title: Joss Morris
 slug: joss-morris
 created: 2026-06-03
 updated: 2026-06-03
@@ -12,9 +12,9 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+aliases: [jmorris@nelsonslegal.com]
 ---
-# jmorris@nelsonslegal.com
-
+# Joss Morris
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role

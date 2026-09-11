@@ -106,3 +106,48 @@ detected-desktop-mcps.json
 
 # --- migrate-dept-gitignore (2026-09-06T01:29:30Z): added 1 missing canonical line(s) ---
 .obsidian/plugins/obsidian-git/data.json
+
+# --- SAFETY HOLD (Claude, 2026-09-08): DIRECTORY-ANCHORED, replaces the
+# name-glob holds above that kept being escaped by new filenames (the
+# 2026-07-27 root hold listed files by name, so every fresh drop leaked; the
+# 2026-07-30 hold said "investor-deck" so "investor-one-pager" walked past it).
+# Loose binaries at the vault ROOT bypass quarantine + sensitivity routing and
+# are auto-pushed by the Obsidian Git 5-min `add -A` (isomorphic-git, so native
+# pre-commit hooks never fire). Root is not a canonical content folder: nothing
+# belongs here but markdown + repo config. Held, NOT deleted — all files remain
+# on disk, and their derived .md knowledge stays dept-visible in sources/misc/.
+/*.pdf
+/*.docx
+/*.doc
+/*.pptx
+/*.ppt
+/*.xlsx
+/*.xls
+/*.html
+/*.htm
+/*.m4a
+/*.mp3
+/*.mp4
+/*.wav
+/*.png
+/*.jpg
+/*.jpeg
+/*.zip
+
+# Investor collateral in presentations/ — widened from the 2026-07-30
+# "janus-*investor-deck*" glob to the whole artifact family (deck, one-pager,
+# summary, term sheet) so a rename cannot escape the hold again.
+/presentations/*investor*
+/presentations/*term-sheet*
+/presentations/*one-pager*
+
+# Canonical destination for confidential artifacts routed out of the visible
+# tree. Directory-scoped by design: no filename can escape it.
+/_confidential/
+
+# Root-level _media/ (Claude, 2026-09-08). The quarantine rule above only covers
+# people/*/.incoming/, so extraction media dumped at the VAULT ROOT bypassed it
+# entirely. Three empty orphan stubs reached origin this way; their filenames
+# alone disclose a named employee's signed employment contract and signed Keppel
+# legal agreements. Directory-anchored so no filename can escape.
+/_media/

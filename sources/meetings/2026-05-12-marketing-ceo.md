@@ -107,7 +107,7 @@ Bonaventure and Andrew aligned on a go-to-market strategy for Janus in real esta
 
 ## Related
 
-- Person: [[joyce]] — fund-level commercial lead positioned for board conversations; recipient of white paper and invite
+- Person: [[joyce-woo]] — fund-level commercial lead positioned for board conversations; recipient of white paper and invite
 - Person: [[rosa]] — running the Keppel workshop and digesting the Persegian/Wonda ADIA materials
 - Person: [[michael-bruck]] — working on the brain product and proposed a single naming convention
 - Person: [[jehad-altoutou]] — named the product 'Nami'

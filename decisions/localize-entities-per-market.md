@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-07-bonaventureahmed]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-07-bonaventureahmed]
 related: [uk-expansion, emphasize-singapore-uk-pause-uae]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Decentralizing per market insulates the business from cross-border political ris
 
 ## Sources
 
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

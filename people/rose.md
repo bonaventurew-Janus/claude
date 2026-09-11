@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-17-it-meeting, 2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-energy-sector-breakdown, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, uk-energy-usage-breakdown-research, 20260613-external-draft-research-book-timeshapesmoney]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo, 2026-06-17-it-meeting, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-energy-sector-breakdown, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, uk-energy-usage-breakdown-research, 20260613-external-draft-research-book-timeshapesmoney]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,12 +30,14 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-  - Evidence: a prototype, not production-ready. (stated by @andrey-timokhov) - Microlabs laptop price rose from 5k to ~6-7k and still ships with Windows Home; alternate vendor Almond quoted Exp
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: g-cr02 DXB Office**: So I'll send that to you once I've updated it with all my notes from Rose's conversation. - [ ] @andrew-soane Send revised roundtable topic to Bonaventure for
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: the PAG deck. (raised by @andrew-soane) ## 🎯 This week - @andrew-soane Spend time with Rose tomorrow helping with the Keppel deck ahead of the 25th call. - @team Start building the
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
   - Evidence: t - Person: [[simon-tarskih]] — ISO lead for the AI-native automation project - Person: [[rose]] — aligning Keppel branding/marketing materials with Andrew - Person: [[li-hao]] — A
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+  - Evidence: a prototype, not production-ready. (stated by @andrey-timokhov) - Microlabs laptop price rose from 5k to ~6-7k and still ships with Windows Home; alternate vendor Almond quoted Exp
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
   - Evidence: ibits continuous, dynamic shifts in supply and absorption. In Q1 2023, total office stock rose by 14,000 square meters (sqm), pushing the island-wide vacancy rate to 11.2%.30 By th
 - [[singapore-energy-sector-breakdown]] — `people/bonaventure-wong/sources/laptop/docs/singapore-energy-sector-breakdown.md`

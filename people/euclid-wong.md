@@ -1,36 +1,59 @@
 ---
 type: person
-title: euclidw@janusd.com
+title: Euclid Wong
 slug: euclid-wong
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
+sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-crm-rollout-marketing-priority-reset, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+aliases: [euclidw@janusd.com]
+stub_filled_at: 2026-09-08
 ---
-# euclidw@janusd.com
-
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Euclid Wong
 
 ## Role
 
-(Title, team, primary department.)
+Euclid Wong is a Dubai-based internal team member at Janus, working closely with [[rosa-wu]] on the Persagy-to-Janus transition (the two are frequently listed together on the shared jdg-cr02 Dubai conference-room account). His precise title is not stated anywhere in the available sources.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alongside [[bonaventure-wong]] and Rosa Wu, exploring ADIA-level support for the Wanda engagement ([[adia-wanda-pitch]]). He is a regular participant in the weekly "P to J Transition" CEO sync covering the Singapore POC pipeline and delivery capacity ([[p-to-j-transition]]), and in the 2026-09-07 CEO roundtable on POC strategy and the knowledge-bank direction, where hotel logistics for a Dubai gathering (headcount and stay length) were circulated to him and Bonaventure - suggesting he also handles some Dubai-side event/operational logistics. Separately, [[jehad-altoutou]] was tasked with coordinating with Euclid and [[andrey-timokhov]] to get the leave-request-automation service live on production ([[leave-request-automation]]), indicating Euclid has some IT/ops touchpoint on that project, though the division of responsibility versus Andrey is not detailed in the sources.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[rosa-wu]] - closest working counterpart on the P-to-J transition and shared Dubai-room presence
+- [[bonaventure-wong]] - CEO; weekly transition sync and ADIA call
+- [[p-to-j-transition]] - transition project he participates in
+- [[adia-wanda-pitch]] - ADIA introductory call he attended
+- [[andrey-timokhov]], [[jehad-altoutou]] - coordination on leave-request-automation
+- [[leave-request-automation]] - production deployment he is coordinated into
 
 ## Sources
 
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+  - Evidence: us hotels for the confirmed headcount and stay length, circulated to Bonaventure Wong and Euclid Wong. - Depends / related: Blocked on confirmed headcount (indicated as three to fo
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: is a flat ~US$10,000 per month for everything including six training environments, which Euclid Wong agreed to allocate at roughly US$2,000 per POC on an assumption of five Singapo
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: hts, cards or accounts are issued or transferred. - Depends / related: Uses the current Euclid Wong to Michael Bruck approver transfer as the pilot case; depends on HR producing th
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+  - Evidence: ummary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J
+- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+  - Evidence: approved by Bonaventure for client-facing use. - Depends / related: Depends on Rosa Wu, Euclid Wong and John; explicitly must not use the China cost basis. - Owner reasoning: Andre
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: with their teams booked. - Depends / related: Depends on Rosa Wu and the delivery team, Euclid Wong for on-site support, and UK visas. - Owner reasoning: First-person commitment by
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: - Depends / related: Depends on in-person availability of Steve, Michael Bruck, Emma and Euclid Wong next week. Requested by Bonaventure on Monday 2026-08-24. - Owner reasoning: An
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: inition of done: Intro email sent to every UK counterpart met on the trip and shared with Euclid Wong, Rosa Wu and Andrew Soane. - Depends / related: Depends on the CEO's UK contac
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+  - Evidence: n Bonaventure's account connections, Google Workspace and Slack integrations, and IT-Ops (Euclid Wong). - Owner reasoning: First-person commitment: Andrew named this as the first o
 - [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
   - Evidence: ao -- China team, ADIA. Sits on the Wanda board. Bonaventure Walt (Global CEO), Rosa Wu, Euclid Wong (Dubai) Initial introduction; explore ADIA-level support for the Wanda engageme
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

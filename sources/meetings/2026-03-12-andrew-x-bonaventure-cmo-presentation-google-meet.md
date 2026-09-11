@@ -98,7 +98,7 @@ Andrew Soane, an external CMO candidate sourced via the Guildhall recruiting age
 
 - Person: [[rami-naim]] — Guildhall recruiter who set up the CMO candidate process
 - Person: [[andrew-soane-cmo]] — external CMO candidate presenting the strategy
-- Person: [[joyce]] — named as the Singapore CEO of Janus
+- Person: [[joyce-woo]] — named as the Singapore CEO of Janus
 - Vendor: [[guildhall-agency]] — recruiting agency sourcing the CMO candidate
 - Vendor: [[demandlogic]] — named as a Tier 2 closest competitor, UK-based
 - Vendor: [[passive-logic]] — named as the most closely aligned competitor, recently funded by Johnson Controls

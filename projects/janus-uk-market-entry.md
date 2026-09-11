@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-03-05-uk]
+sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

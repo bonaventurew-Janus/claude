@@ -1,3 +1,16 @@
+---
+type: brief
+title: Design Brief — Keppel FY2025 Performance Dashboard
+slug: keppel-dashboard-design-brief
+created: 2026-09-06
+updated: 2026-09-11
+audience: department
+sensitivity: dept
+captured_by: bonaventure-wong
+departments: [office-of-ceo]
+topics: [keppel, dashboard, reporting, design brief]
+related: [vault-maintenance-review]
+---
 # Design Brief — Keppel FY2025 Performance Dashboard
 
 **Prepared by:** Janus Digital · **Date:** 6 Sep 2026 · **Version:** 1.0
@@ -78,3 +91,9 @@ Janus Digital brand, applied as chrome only — never as data colour.
 ## 9. Out of scope
 
 Live market-data feeds, building-level Janus telemetry, and any Keppel-branded treatment (this is Janus-compiled, not a Keppel document).
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
+
+Answer is required:

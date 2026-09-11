@@ -3,43 +3,80 @@ type: person
 title: Michael Bruck
 slug: michael-bruck
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-11-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-18-ai-native-ceo, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-08
 ---
 # Michael Bruck
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Michael Bruck heads Janus's AI Office (also referred to as the "AI-native office" / "AI Office team"), based out of the Dubai co-working room. He reports into [[bonaventure-wong]] (CEO) through a recurring "AI Native - CEO" review cadence and works day-to-day alongside [[jehad-altoutou]].
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Michael built and runs the foundational AI-native operating stack for Janus: a Google plus Anthropic core, n8n for workflow automation, and NeMo Guardrails/"Nemo Claw" for enterprise agents ([[n8n-and-nemo-claw-for-automation-and-agents]]), plus the AI tool registry and a standup-to-Linear/Notion logging loop. He and Jehad are the lead builders of the [[prime-radiant]] knowledge-base platform, including the decision to sync it via GitHub rather than Google Shared Drive ([[github-synced-knowledge-base]]), the later cloud migration off laptop-based storage ([[prime-radiant-cloud-migration]]), and the decision to deprioritise Notion once meeting capture moved into Prime Radiant ([[deprecate-notion]]). His team owns onboarding new departments onto Prime Radiant - he personally set up [[andrew-soane]]'s knowledge base for the marketing function and built the AI-brain prototype used as an early marketing-content-automation test case. As training content moves out of the wind-down "Emma era" system, Michael is taking ownership of building a new Prime Radiant training mode, starting with the BIM section ([[move-training-material-into-prime-radiant]]), and his team supports the certification/learning-tracks work (feeding prompt guidance for the PM/Solution Delivery/Deployment Engineer tracks) alongside [[emma-mccall]] and [[rosa-wu]]. He is also involved in the ISO process-documentation programme ([[iso-process-documentation-pilot]], [[reit-focus-strategy]]) and coordinates with [[euclid-wong]] and [[andrey-timokhov]] on IT/ops items such as bringing the leave-request-automation service to production ([[leave-request-automation]]). He advised prospective consultant [[christophe-lai-wai]]'s scope-refinement call on ISO/data-sovereignty consulting, and flagged the "Dev Connect" platform as a strategic interest for IoT-agent sensor configuration during a Lippo Group pipeline discussion. Michael was on the emergency continuity call during the March 2026 regional crisis and endorsed Singapore as the continuity base ([[singapore-continuity-base-ceo-continuity]]).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] - CEO; weekly AI-native review counterpart
+- [[jehad-altoutou]] - closest working partner in the AI Office
+- [[prime-radiant]] - knowledge-base platform Michael and Jehad built and run
+- [[andrew-soane]] - marketing lead whose Prime Radiant onboarding and AI skills Michael built
+- [[emma-mccall]], [[rosa-wu]] - certification/training content that feeds into Prime Radiant under Michael's team
+- [[euclid-wong]], [[andrey-timokhov]] - coordination on leave-request-automation and IT-ops
+- [[leave-request-automation]] - production deployment Michael's team coordinates
+- [[christophe-lai-wai]] - prospective ISO/data-sovereignty consultant Michael was introduced to for scope refinement
+- [[n8n-and-nemo-claw-for-automation-and-agents]], [[github-synced-knowledge-base]], [[prime-radiant-cloud-migration]], [[deprecate-notion]] - key infrastructure decisions he drove
 
 ## Sources
 
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: owledge' framing. They locked a run of show in which the CEO gives a five-minute welcome, Michael Bruck takes a 5-10 minute subject-matter-expert slot with no Q&A, and Andrew and J
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: to operations - and Janus is to be sold as a data/knowledge company rather than proptech. Michael Bruck challenged whether a BIM is only a point-in-time snapshot, and Jono Austin p
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+  - Evidence: fter London; she meets Joyce Woo in the interim. Product-wise, Bonaventure pushed back on Michael Bruck's call for a provider database as system of record, arguing regulators inspe
+- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+  - Evidence: the AI hiring input; request closed. - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester). - Owner reasoning: First-pers
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: idence: Ann Greed: I need to book them all to the proper entity. - [ ] @ann-greed Approve Michael Bruck's reimbursement claim (due: 2026-09-02; raised by @bonaventure-wong) - Why:
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+  - Evidence: mma-era training version is being closed out and training moves into Prime Radiant, where Michael Bruck will build a new training mode and take the BIM section first because it is
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: cross Dubai, Singapore and the UK where Singapore visa constraints are the binding limit. Michael Bruck reported Prime Radiant rolling out per department and an accidental weekend
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+  - Evidence: ] @jehad-altoutou Agree authoritative tax and labour-regulation sources per country with Michael Bruck - Why: Tax calculators disagree by demographic category; Accessify cannot be
+- [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
+  - Evidence: named owner. ## 🎯 This week - @team Raise the meshed-versus-vector memory question with Michael Bruck and set its priority, having seen how the enterprise AI vendors at the seminar
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: ds on Bonaventure's content sign-off, Rosa Wu's building data and Green Mark package, and Michael Bruck's technical support on document production. Part of the client leave-behind
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+  - Evidence: first SME knowledge-map session held the previous day with Euclid, Rosa, Lysander, Spike, Michael Bruck and Jehad Altoutou, now a continuing weekly series, and split the programme
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: but we're siloed' - which the CEO tied to the bank-vault knowledge product and handed to Michael Bruck to work out how Janus capitalizes it. The UK read-out covered a Park Tower Kn
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+  - Evidence: i/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant knowledge system be
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+  - Evidence: - Depends / related: Depends on Bonaventure's review and input from Steve (incoming) and Michael Bruck; related to the relationship-manager policy decision. - Owner reasoning: Dire
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+  - Evidence: ls and template guides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the K
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and Jehad built a prototyp
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+  - Evidence: terials before broader rollout. (stated by @bonaventure-wong) - Dev Connect (mentioned by Michael Bruck) is of strategic interest for enabling IoT agents to manage sensor configura
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
   - Evidence: onvention/channel governance, and working alongside the sandboxed AI-native office led by Michael Bruck. Mohammad probed Slack's vision (communication vs. collaboration platform),
 - [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
   - Evidence: phase and deliverables (due: 2026-06-16) - [ ] @bonaventure-wong Introduce Christophe to Michael Bruck (head of AI office) for scope refinement call (due: 2026-06-16) - [ ] @christ
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-  - Evidence: terials before broader rollout. (stated by @bonaventure-wong) - Dev Connect (mentioned by Michael Bruck) is of strategic interest for enabling IoT agents to manage sensor configura
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
   - Evidence: FQZ2WEX5WJ3EX1W3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through prog
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and Jehad built a prototyp
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
   - Evidence: t the Round Hill project and platform walkthrough, then follow up to introduce himself to Michael Bruck. - @andrew-soane Create some firm brand/logo guidelines (dimensions, colour
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

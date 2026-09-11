@@ -3,39 +3,50 @@ type: person
 title: Ann Greed
 slug: ann-greed
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-09-it-meeting, 2026-05-12-finance, 2026-05-19-finance, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-08
 ---
 # Ann Greed
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Financial Controller at Janus. Internal handover notes (`janus-thread-handoff`, `janus-project-handover`, `janus-knowledge-handover`) list her by that title, reporting into the CEO/CFO function alongside the rest of the core leadership roster (Joyce Woo as Singapore CEO, Andrew as CMO, Ting Wen Wong as Company Manager).
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Ann is an internal teammate and the operational owner of Janus's finance stack. As of 2026-04-07, Bonaventure Wong upgraded her account to a finance role in Xero so she could complete the Airwallex bank-feed and expense-integration setup herself ([[ann-greed-finance-role-access]], [[ann-owns-xero-connection]]). Through May 2026 she ran the [[xero]] month-end close, reconciled banks, and worked with Bonaventure to structure the company [[company-budget-forecast]] as one tab per department (HQ & corporate, marketing, finance, legal & compliance, training & certification, the AI office, technology, PJ office, HR, plus per-country Singapore/UK tabs). She also owns [[capital-raising]] bookkeeping mechanics — e.g. splitting the UK GBP 5M raise into development/R&D and working-capital buckets — and runs the salary batch transfer, including paying staff with local bank accounts (Euclid Wong, Michael Bruck) in local currency to cut conversion fees. In the 2026-05-19 finance session she and Bonaventure disabled automatic bill import from [[xero]] into [[airwallex]] after it created spurious payment dues, and agreed to restructure accounting so each market (Global, Singapore, Japan, UK) is its own entity rolling up to one consolidated trial balance, staying on Xero rather than adding manual finance headcount. She is also the point of contact for other departments' vendor and licensing approvals: in the 2026-06-09 IT meeting, Bonaventure directed IT to route Microsoft 365 licensing approval through Ann in Finance rather than CEO sign-off ([[m365-approval-to-ann]]), because IT's budget and actuals were out of sync. She onboarded marketing lead Andrew Soane onto [[airwallex]] and reviews the marketing budget with him. Other named outstanding items she owns include chasing the [[wework]] office invoice, the [[kpmg]] NDA logistics, and allocating the Singapore [[aws]] cost with a 90/10 split.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[company-budget-forecast]] — she authors and structures the company-wide budget/forecast workbook
+- [[capital-raising]] — books and structures the Singapore and UK capital raises
+- [[xero]] — runs the accounting close and entity/trial-balance structure
+- [[airwallex]] — owns the bank-feed and bill-import configuration and troubleshooting
+- [[m365-approval-to-ann]] — Microsoft 365 licensing approval routed through her
+- [[ann-greed-finance-role-access]] — decision granting her finance-role access in Xero
+- [[ann-owns-xero-connection]] — decision assigning her ownership of the Xero/Airwallex connection
+- [[andrew-soane]] — she onboarded him to Airwallex and reviews the marketing budget with him
+- [[wework]] — chases the office invoice and its charges
+- [[kpmg]] — coordinates the NDA process
+- [[aws]] — allocates Singapore cloud cost split
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
-  - Evidence: ats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: /app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN) --- ## Summary Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex boo
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+  - Evidence: ats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
   - Evidence: o fix inconsistent logo deployment. - @bonaventure-wong Onboard Andrew onto Airwallex via Ann Greed and confirm his London arrival date. - @team Sit down to define the marketing bu
 - [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`

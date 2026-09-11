@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02-dxb
 decided_by: bonaventure-wong
-sources: []
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: [mathu]
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ The candidate could have used AI to produce the 17-page written answers; the liv
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

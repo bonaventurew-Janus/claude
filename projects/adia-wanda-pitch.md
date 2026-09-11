@@ -7,7 +7,7 @@ updated: 2026-05-20
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: []
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/projects-adia-wanda-pitch.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

@@ -97,7 +97,7 @@ Andrew raised four concerns about Bonaventure's V3 brand/messaging document. The
 
 ## Related
 
-- Person: [[joyce]] — given ownership of the company-set-up-in-a-box checklist and a fortnightly cadence with Andrew
+- Person: [[joyce-woo]] — given ownership of the company-set-up-in-a-box checklist and a fortnightly cadence with Andrew
 - Vendor: [[keppel]] — Singapore relationship to be leveraged for recruitment
 - Vendor: [[salesforce]] — used as the reference example for a simple brand message house
 

@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-26-90-day-plan-presentation-jon-austin, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,9 +31,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
 - [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
 - [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`

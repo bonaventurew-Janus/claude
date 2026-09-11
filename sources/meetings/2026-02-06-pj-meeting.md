@@ -115,7 +115,7 @@ Janus (Dubai side, led by the speaker Stanley addresses as 'Michael') and Persig
 - Vendor: [[tsinghua]] — cited as number-one AI talent source for recruiting
 - Person: [[stanley-wang]] — external counterparty reporting the Wanda pilot results
 - Person: [[dr-jiang]] — referenced as 'Dr. Jiang/Dr. Jack' on the Persige/Wanda engineering side
-- Person: [[joyce]] — negotiating the Singapore investor percentage; attending early-March workshop
+- Person: [[joyce-woo]] — negotiating the Singapore investor percentage; attending early-March workshop
 - Person: [[euclid-wong]] — named to support the early-March operation workshop
 - Person: [[lee-dung]] — board contact offering AI research recruiting help and connections
 - Person: [[ahmed]] — to be transitioned in ~6 months; Lee Dung to help him understand the work

@@ -18,7 +18,6 @@ language: unknown
 needs_translation: true
 sensitivity_reason: "PDF extraction produced no body content and language is unknown; likely a strategic presentation but content is unreadable — low confidence, routed to private pending translation."
 related: ["adia-strategic-pivot-2"]
-
 ---
 
 # ADIA Strategic Pivot

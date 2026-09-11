@@ -113,7 +113,7 @@ Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 w
 - Person: [[simon-tarskih]] — ISO skill build and evaluation call owner
 - Person: [[euclid-wong]] — consulted on rolling out to support staff with Rosa's team
 - Person: [[ann-greed]] — cited as a potential 1:1 shared-directory partner for the CEO
-- Person: [[joyce]] — mentioned as CEO for Singapore who needs cross-region access
+- Person: [[joyce-woo]] — mentioned as CEO for Singapore who needs cross-region access
 - Person: [[emma]] — incoming head of training whose docs make training the first rollout target
 - Person: [[rosa]] — team identified as good fit for combined ISO + brain rollout
 - Person: [[vivian-balakrishnan]] — Singapore Foreign Minister with personal LLM wiki, potential government advocate

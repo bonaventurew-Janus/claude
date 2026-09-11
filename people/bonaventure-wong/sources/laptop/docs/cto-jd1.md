@@ -19,7 +19,6 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\cto-jd1'
 language: en
 sensitivity_reason: "Chief Technology Officer job description — internal hiring document, shareable with department."
 related: ["cto-jd1"]
-
 ---
 
 # CTO JD1

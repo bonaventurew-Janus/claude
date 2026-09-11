@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-03-25-rhc-janus]
+sources: [2026-08-10-permira-acrs-janus-platform-intro-call, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
 - [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`

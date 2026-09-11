@@ -100,7 +100,7 @@ Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal dra
 - Vendor: [[keppel]] — Regional CEO interested in promoting Janus/Persequor to headquarters
 - Project: [[fairfax-proposal]] — draft proposal completed and follow-up questions to be sent
 - Project: [[iso-workflow]] — macro flowchart and translated knowledge base submitted for ISO mapping
-- Person: [[joyce]] — incoming new CEO being introduced via marketing push
+- Person: [[joyce-woo]] — incoming new CEO being introduced via marketing push
 - Person: [[lihao]] — audience for the summary deck to sit on top of the POC pack
 - Person: [[dr-jiang]] — owns the Wanda POC source materials Rosa needs to obtain
 - Person: [[andrew-soane]] — Fairfax proposal to be delivered to Andrew

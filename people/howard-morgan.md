@@ -3,38 +3,39 @@ type: person
 title: Howard Morgan
 slug: howard-morgan
 created: 2026-02-09
-updated: 2026-02-09
+updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-01-uk-market, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-04-01-uk-market, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-11
 ---
 # Howard Morgan
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+External board member and investor contact — not a Janus employee. Co-founder of Renaissance Technologies (RenTech) and its Medallion fund.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Howard Morgan is external to Janus. He sits on the board of [[vatic-labs]], an Abu Dhabi-based agentic-AI trading platform, alongside chief AI officer [[li-deng]] (ex-Microsoft global chief AI, ex-Citadel) and board member [[jehad-altoutou]] (per the 2026-07-16 recruitment/org-planning lunch). As of 2026-04-01, meeting notes describe him calling Vatic "Rentech 2.0" and viewing it as strategically valuable, though constrained by limited scalability and a cap table impaired after more than a decade of building (confidence: medium). His seat on the Vatic Labs board has also come up internally as a marker of the venture's caliber — referenced during a 2026-05-11 discussion with [[jon-austin]] about key AI talent and hiring, and again during a 2026-05-01 interview for an associate investment manager role, where a candidate cited a notable board "including Howard Morgan and a former Microsoft/Citadel chief AI officer" as evidence of a venture's standing.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[vatic-labs]] — board member
+- [[li-deng]] — fellow Vatic Labs board member, chief AI officer
+- [[jehad-altoutou]] — fellow Vatic Labs board member
 
 ## Sources
 
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTech / Medallion founder). Advisory board forming to build the Janus mod
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
   - Evidence: ing. (stated by @bonaventure-wong; confidence: medium) - Vatic is strategically valuable (Howard Morgan, Renaissance Technologies co-founder, calls it 'Rentech 2.0') but constraine
 - [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
   - Evidence: ion ARR goal, family-office-led capital raising per market, and a notable board including Howard Morgan and a former Microsoft/Citadel chief AI officer. Alwyn introduced himself as
-- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
-  - Evidence: chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTech / Medallion founder). Advisory board forming to build the Janus mod
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
   - Evidence: board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co-founder) sits on the Vatic Labs board (stated by @b

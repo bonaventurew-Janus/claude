@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,8 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: / related: Depends on the marketing owner (transcript ambiguous between Andrew Soane and Andrey Timokhov) and on venue availability for 1 October. - Owner reasoning: Direct delegat
 - [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
   - Evidence: rket entry meeting with the Rubin brothers on March 8th Technology / AI Office (Rosa Wu, Andrey Timokhov) Rosa: Check and troubleshoot the Rixos data disconnect; investigate the un
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

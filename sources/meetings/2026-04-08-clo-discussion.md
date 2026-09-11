@@ -96,7 +96,7 @@ A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CL
 - Person: [[theresa-wong]] — Simar will return the employment contract to Theresa
 - Person: [[michael-bruck]] — named as helping bridge the AI-agent / behavioural-change effort
 - Person: [[jehad-altoutou]] — named (as 'Jihad') joining the AI-native office
-- Person: [[joyce]] — Singapore CEO; candidate to move into investor relations
+- Person: [[joyce-woo]] — Singapore CEO; candidate to move into investor relations
 - Person: [[william]] — running the UK/Europe market; candidate for the global side
 - Vendor: [[keppel]] — key account leading the Singapore market
 - Vendor: [[capital-land]] — target client in the Singapore network effect

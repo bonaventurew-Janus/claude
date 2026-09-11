@@ -90,7 +90,7 @@ Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 
 ## Related
 
 - Person: [[ann]] — Andrew to walk through the marketing budget with Ann tomorrow/Wednesday
-- Person: [[joyce]] — leadership figure who needs a built-up LinkedIn presence for executive positioning
+- Person: [[joyce-woo]] — leadership figure who needs a built-up LinkedIn presence for executive positioning
 - Person: [[michael-bruck]] — named as one of those who must play a part in executive positioning
 - Vendor: [[jll]] — Verify/JLL document on Google Drive flagged for re-check
 

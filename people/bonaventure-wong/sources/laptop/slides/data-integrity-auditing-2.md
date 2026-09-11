@@ -17,7 +17,6 @@ extracted_at: '2026-06-17T09:04:17Z'
 language: en
 sensitivity_reason: "Duplicate extraction of data integrity slide deck; identical content; no PII, credentials, or confidential financials."
 related: ["data-integrity-auditing"]
-
 ---
 > **Related:** real-time-audit, verified-data
 

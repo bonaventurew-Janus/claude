@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,6 +19,11 @@ Second, it serves as a project/task tracking tool connected to the AI-native kno
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
@@ -28,5 +33,3 @@ Second, it serves as a project/task tracking tool connected to the AI-native kno
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`

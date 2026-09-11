@@ -3,7 +3,7 @@ type: person
 title: Wong Liang
 slug: wong-liang
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,22 @@ sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-j
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-11
 ---
 # Wong Liang
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Wong Liang — the Janus-Keppel meeting agenda documents give his full name as Wong Liang Kit, with the title President, China and CEO, Keppel Urban Solutions. In the 2026-05-11 Janus CEO weekly meeting he is referred to as Keppel's Regional CEO (also described as Asia Regional CEO).
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+External contact — an executive at [[keppel]] (Keppel Urban Solutions), not a Janus employee. As of 2026-05-11, per a report from Sammy in the Janus CEO weekly meeting, Wong Liang is keen to promote Janus/Persequor into Keppel headquarters. In the same meeting, it was noted (stated by Rosa Wu) that Wong Liang is interested in Persequor and wants to introduce/promote Janus to Keppel headquarters, but cannot personally vouch for the Janus-Persequor link because he views them as two separate companies; that note also references an earlier Singapore capital investment in Persequor that was rejected over a UN/Hamilton-Dr. arrangement. Separately, the group noted Janus has other paths into Keppel via the marketing push introducing Joyce as the new CEO and the funding round closing by end of month, and discussed potentially folding the Keppel/Wong Liang relationship into investor conversations. The Janus-Keppel meeting agenda documents frame a first introduction meeting between Bonaventure Wong (Co-Founder and Global CEO, Janus Digital) and Wong Liang Kit.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]] — Wong Liang's organization (Keppel Urban Solutions).
+- [[bonaventure-wong]] — Janus counterpart in the planned first-introduction meeting with Wong Liang Kit.
 
 ## Sources
 

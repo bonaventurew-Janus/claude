@@ -118,7 +118,7 @@ Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and ag
 - Vendor: [[hotel-101]] — prefabricated hotel brand under Dragon Investments, prospective client
 - Person: [[michael-bruck]] — investor whose confirmation gates Roundhill; to be excluded from CRM sit-down
 - Person: [[william]] — co-engages investors with Bonaventure; holds Philippines real estate network
-- Person: [[joyce]] — joining May 4 to spearhead Singapore and Malaysia/Australia/Indonesia expansion
+- Person: [[joyce-woo]] — joining May 4 to spearhead Singapore and Malaysia/Australia/Indonesia expansion
 - Person: [[ann-greed]] — finance; must receive RFQ docs and process agency payment
 - Person: [[simon-tarskih]] — ISO lead for the AI-native automation project
 - Person: [[rose]] — aligning Keppel branding/marketing materials with Andrew
