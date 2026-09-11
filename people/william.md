@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-02-19-sweden-call, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-04-13-marketing, 2026-03-05-singapore-meeting]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-08-clo-discussion, 2026-02-19-sweden-call, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-04-13-marketing, 2026-03-05-singapore-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`

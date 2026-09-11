@@ -6,7 +6,7 @@ created: 2026-04-03
 updated: 2026-04-03
 status: active
 confidence: low
-sources: [2026-09-01-south-point-poc-collateral-review, 2026-09-09-pag-singapore-poc-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-20-roundhill-proposal, 2026-04-03-janus-intro]
+sources: [2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-09-09-pag-singapore-poc-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-20-roundhill-proposal, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`

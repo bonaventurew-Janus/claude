@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-27-singapore-investor-pitch-referral-intro, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,7 @@ Attempting to band-aid the relationship risks compliance and legal failure given
 
 ## Sources
 
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

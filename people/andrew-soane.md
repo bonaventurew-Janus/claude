@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-south-point-poc-collateral-review, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-04-27-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-08-janus-digital-sg, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-12-druul-proposals, janus-marketing-strategy-2026, 2026-06-10-druul-creative-presentation, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-27-certification-programme-ceo-sync, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-04-27-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-08-janus-digital-sg, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-12-druul-proposals, janus-marketing-strategy-2026, 2026-06-10-druul-creative-presentation, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,20 @@ Andrew owns brand strategy and messaging for Janus: the three-pillar "message ho
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: .com]], [[bonaventurew@janusd.com]], [[michaelb@janusd.com]], [[lysanderl@janusd.com]], [[andrews@janusd.com]], [[jona@janusd.com]], [[bonaventure-wong]], [[euclid-wong]], [[michae
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: and Questionnaire Review **Date:** 2026-09-02 **Attendees:** [[jdg-cr01@janusd.com]], [[andrews@janusd.com]], [[rosa-wu]], [[andrew-soane]] **Duration:** 36 min **Fireflies:** [ori
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: -cr03@janusd.com]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrews@janusd.com]], [[dhyeym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]]
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: tendees:** [[bonaventurew@janusd.com]], [[joycew@janusd.com]], [[jdg-cr02@janusd.com]], [[andrews@janusd.com]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+  - Evidence: Altoutou, now a continuing weekly series, and split the programme into three workstreams: Andrew Soane repurposing marketing assets for the company-introduction level, Emma storybo
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: gers and Roundtable Topic **Date:** 2026-08-26 **Attendees:** [[jdg-cr02@janusd.com]], [[andrews@janusd.com]], [[bonaventure-wong]], [[andrew-soane]] **Duration:** 44 min **Firefli
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: pikez@janusd.com]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrews@janusd.com]], [[dhyeym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]]
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
   - Evidence: /app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W) --- ## Summary Bonaventure Wong and Andrew Soane worked through the marketing control sheet ahead of Bonaventure's Thursday meeti
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

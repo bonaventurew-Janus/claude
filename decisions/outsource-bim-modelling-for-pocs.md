@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-01-p-to-j-transition-ceo-weekly]
+sources: [2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-01-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ The Dubai side cannot produce a new building model in time for the next POC star
 
 ## Sources
 
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

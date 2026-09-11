@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-13-marketing]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-13-marketing]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,6 +21,7 @@ LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recr
 
 ## Sources
 
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`

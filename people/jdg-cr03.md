@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-04-townhall]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-04-townhall]
 related: [jdg-cr02]
 audience: department
 captured_by: bonaventure-wong
@@ -37,4 +37,5 @@ Conference room Fireflies calendar account (jdg-cr03@janusd.com). Companion to t
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

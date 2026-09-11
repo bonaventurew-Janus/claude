@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-08-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-08-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,6 +19,7 @@ In the [[iso-process-mapping]] effort, Google Drive serves as the documentation 
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

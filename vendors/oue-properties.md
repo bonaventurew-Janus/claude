@@ -6,7 +6,7 @@ created: 2026-06-16
 updated: 2026-06-16
 status: active
 confidence: low
-sources: []
+sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
 related:
   - vault-maintenance-review
 audience: department
@@ -34,3 +34,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-oue-properties.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

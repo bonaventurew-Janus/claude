@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,16 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: # CEO Platform Review: BIM Productisation Strategy **Date:** 2026-09-08 **Attendees:** [[euclidw@janusd.com]], [[bonaventurew@janusd.com]], [[michaelb@janusd.com]], [[lysanderl@jan
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: is a flat ~US$10,000 per month for everything including six training environments, which Euclid Wong agreed to allocate at roughly US$2,000 per POC on an assumption of five Singapo
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: ny Townhall - Singapore Pipeline and Global Hiring **Date:** 2026-08-31 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janu
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: - Depends / related: Depends on in-person availability of Steve, Michael Bruck, Emma and Euclid Wong next week. Requested by Bonaventure on Monday 2026-08-24. - Owner reasoning: An
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: n, UK Pipeline and Hiring **Date:** 2026-08-24 **Attendees:** [[jdg-cr03@janusd.com]], [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janu
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
   - Evidence: approved by Bonaventure for client-facing use. - Depends / related: Depends on Rosa Wu, Euclid Wong and John; explicitly must not use the China cost basis. - Owner reasoning: Andre
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

@@ -7,7 +7,7 @@ updated: 2026-03-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: on building, and has repeatedly raised geopolitical sensitivity - Vendor: [[grosvenor]] — Duke of Westminster estate has asked Janus back to discuss a POC - Vendor: [[jll]] — globa
 - [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
   - Evidence: June operational readiness) is courted by the Reuben brothers, Richard Livingston and the Duke of Westminster. No raise is planned at the UAE HoldCo level. Zaid agreed to review ma
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`

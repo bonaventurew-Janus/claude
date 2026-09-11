@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-south-point-poc-collateral-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,16 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: tisation alongside the BIM model engine work. - Owner reasoning: The CEO named 'rosaw' (Rosa Wu) as the person who would share the Brixos case study, then closed the loop with 'let
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+  - Evidence: ps://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43) --- ## Summary Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client questionnaire that A
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[sunshinev@janusd.com]], [[wissame@janusd.com]
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: cs still undefined. Andrew brought hard performance numbers from a 90-minute session with Rosa Wu on the 33-floor, 60,000 m2 Singapore asset (25,000 operating decisions per day, 1,
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[sunshinev@janusd.com]], [[wissame@janusd.com]
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
   - Evidence: hases and the client resources required at each — plus a client-facing questionnaire that Rosa Wu is already drafting and that Andrew must translate into short, sectioned, client-f
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

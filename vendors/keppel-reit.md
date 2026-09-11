@@ -6,7 +6,7 @@ created: 2026-06-12
 updated: 2026-06-12
 status: active
 confidence: low
-sources: [2026-06-12-druul-proposals-reit-bd, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+sources: [2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-12-druul-proposals-reit-bd, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`

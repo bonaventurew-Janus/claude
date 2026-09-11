@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-18-ai-native-ceo, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-27-certification-programme-ceo-sync, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-18-ai-native-ceo, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,18 @@ Michael built and runs the foundational AI-native operating stack for Janus: a G
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: to operations - and Janus is to be sold as a data/knowledge company rather than proptech. Michael Bruck challenged whether a BIM is only a point-in-time snapshot, and Jono Austin p
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: cross Dubai, Singapore and the UK where Singapore visa constraints are the binding limit. Michael Bruck reported Prime Radiant rolling out per department and an accidental weekend
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: owledge' framing. They locked a run of show in which the CEO gives a five-minute welcome, Michael Bruck takes a 5-10 minute subject-matter-expert slot with no Q&A, and Andrew and J
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+  - Evidence: first SME knowledge-map session held the previous day with Euclid, Rosa, Lysander, Spike, Michael Bruck and Jehad Altoutou, now a continuing weekly series, and split the programme
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: ds on Bonaventure's content sign-off, Rosa Wu's building data and Green Mark package, and Michael Bruck's technical support on document production. Part of the client leave-behind
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: but we're siloed' - which the CEO tied to the bank-vault knowledge product and handed to Michael Bruck to work out how Janus capitalizes it. The UK read-out covered a Park Tower Kn
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
   - Evidence: fter London; she meets Joyce Woo in the interim. Product-wise, Bonaventure pushed back on Michael Bruck's call for a provider database as system of record, arguing regulators inspe
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

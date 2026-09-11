@@ -7,7 +7,7 @@ updated: 2026-05-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: an proptech. Michael Bruck challenged whether a BIM is only a point-in-time snapshot, and Jono Austin pressed the two unresolved commercial questions: what makes an asset owner inv
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: pends / related: Depends on Bonaventure's judgement on cloud and compliance claims and on Jono Austin's cloud input once he joins. Related to the message house and positioning voca
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
   - Evidence: /app.fireflies.ai/view/01M1GGVD04AHPRM3T6AGFP34X1) --- ## Summary Bonaventure Wong and Jono Austin ran their recurring CTO sync across the Keppel engagement, the Singapore commerci
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

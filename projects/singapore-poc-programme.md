@@ -7,7 +7,7 @@ updated: 2026-09-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
+sources: [2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

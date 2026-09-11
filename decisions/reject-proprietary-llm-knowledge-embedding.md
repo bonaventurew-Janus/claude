@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
-sources: [2026-08-24-ceo-knowledge-platform-commercialization]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Embedding knowledge into vendor-controlled small LLMs is the stickiest option bu
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

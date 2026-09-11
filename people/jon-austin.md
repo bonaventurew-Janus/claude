@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: anusd.com]], [[michaelb@janusd.com]], [[lysanderl@janusd.com]], [[andrews@janusd.com]], [[jona@janusd.com]], [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-li
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: ewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [[euclid-wong]], [[theresa-wong]], [[michael-bruc
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: ewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[mikel@janusd.com]], [[jdg-cr03]], [[euclid-wong]], [[theresa-wong]],
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
   - Evidence: terms: Bronte, deterministic last mile, Michael Bruck, architecture pattern - Evidence: Jon Austin: they are 100 deterministic and they don't use AI to calculate the result basical
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

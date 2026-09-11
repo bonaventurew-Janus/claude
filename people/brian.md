@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: ving on the 27th to own the platform front end and the BIM disruption mandate - Person: [[brian]] — Keppel counterpart who will open up their internal detail once the NDA is signed
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
   - Evidence: ial candidate introduced by Jono; scoped to Singapore, meeting Joyce Woo next - Person: [[brian]] — named as not having flagged that the real-estate CEO must make the Keppel decisi
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo, 2026-06-17-it-meeting, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-energy-sector-breakdown, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, uk-energy-usage-breakdown-research, 20260613-external-draft-research-book-timeshapesmoney]
+sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-04-27-marketing-ceo, 2026-06-17-it-meeting, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, singapore-energy-sector-breakdown, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, uk-energy-usage-breakdown-research, 20260613-external-draft-research-book-timeshapesmoney]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: g-cr02 DXB Office**: So I'll send that to you once I've updated it with all my notes from Rose's conversation. - [ ] @andrew-soane Send revised roundtable topic to Bonaventure for
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: the PAG deck. (raised by @andrew-soane) ## 🎯 This week - @andrew-soane Spend time with Rose tomorrow helping with the Keppel deck ahead of the 25th call. - @team Start building the
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`

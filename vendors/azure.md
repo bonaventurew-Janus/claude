@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-05-uk]
+sources: [2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-05-uk]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,5 +19,6 @@ Azure appears as a cloud option for certain markets rather than the primary plat
 
 ## Sources
 
+- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
