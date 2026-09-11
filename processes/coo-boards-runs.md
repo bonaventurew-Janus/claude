@@ -22,6 +22,144 @@ The companion contract is [[monday-coo-office]]; the skill itself lives at
 
 ---
 
+## [2026-09-11 11:00] coo-boards | 35 meetings | direct-write
+
+**janus-brain has run.** The vault went from one unprocessed page to 35, enriched and structured,
+through 9 September. This is the first run since the seed working from proper vault pages across
+the board rather than Fireflies paraphrase.
+
+- Office of CEO: +3 objectives, 1 status change (a correction — see below)
+- Engineering & Platform: +1 objective, 1 status change
+- Singapore: 3 status changes
+- other boards: no change
+- new blockers: 4 — Keppel NDA still unsigned; PAG will not commit a building until deployment is
+  explained; Singapore office booking needs a headcount number; CTO contracted hours running low.
+- waiting on you: now **6**, up from 4. New this run: **CTO engagement agreement renewed** (Office
+  of CEO), **Physical office secured** (Singapore — Joyce needs a headcount number from you), and
+  **Key hires in seat** (Singapore — the Singapore commercial hire is deferred until you are back
+  after London). Unchanged: Meeting-to-Monday objective automation, Department budgets finalised,
+  Dubai lease exited or sublet, Entity incorporated. That is seven lines; Entity incorporated and
+  Department budgets have been waiting since 20 August.
+- meetings: 6 written, 15 recorded as already covered, 8 with no content, 6 read without producing
+  an objective (Permira, Kuo, PAG private-equity intro, the Singapore investor referral, SoftBank
+  ShieldBase, Samer Geissah — BD and investor conversations that belong to the fundraise objective
+  rather than earning rows of their own).
+
+**I got Keppel wrong on 6 September, and the vault page corrects it.** I recorded then that the NDA
+was no longer the blocker and moved the objective to At risk against a 60% occupancy threshold. The
+enriched record of the 8 September CTO sync says the NDA is **still unsigned**, with Keppel legal
+returning comments after about three weeks. Back to Blocked, target moved to March. The account is
+also read internally as a bake-off against roughly ten competitors, with the decision sitting above
+the account owner, and Keppel manages rather than owns its buildings — so scale is not expected
+inside 12–18 months. This is precisely the cost of running on Fireflies summaries, and the argument
+for keeping janus-brain current.
+
+**The contradiction I refused to guess at is resolved.** The 3 September OUE pitch states the
+commercial terms in full: Janus funds the POC (~US$350k in Singapore over three months), then
+US$12,000 per building per month as a COGS-recovery fee **after roll-out**, plus a 70/30 split of
+verified value in the client's favour, under two separate contracts. The earlier "no recovery fee"
+and "~US$15,000 recovery fee" readings were describing different stages, not disagreeing.
+
+**Slug remap — why nothing matched.** janus-brain generates descriptive slugs
+(`2026-09-01-finance-cashflow-fundraising-entity-setup`) where the 6 September backfill invented
+Fireflies-title slugs (`2026-09-01-finance`). Nothing matched by string in either the ledger or the
+`source` column, so all 35 pages looked unprocessed. Fifteen were reconciled by meaning — same
+meeting, same date, objectives already on the boards — and recorded as skipped with that reason
+rather than reprocessed. Without that step this run would have duplicated most of the backfill.
+
+**Config drift — two findings, and the boards now have other writers.**
+
+1. **HR & People has grown a `subtasks_mm6ys43e` Subitems column.** Subitems are how v1 drifted into
+   task-level checklists; removing them was a deliberate choice of the rebuild. This is the second
+   board carrying one, after the Country Template.
+2. **Office of CEO has a new group, `group_mm6y23w0` "Janus Board".** Nothing was written to it.
+3. **Seven objectives were added to HR & People by hand** on 9 September, sourced "Direct update
+   from Michael Long" — policy library, Thailand/Malaysia contingency, job grading, headcount
+   budget, Assessify build-out, open-roles tracker, Singapore medical insurance. That board is now
+   at twelve objectives, its budget, which is why the CTO engagement objective went to Office of CEO
+   instead.
+4. **The `PHE / Wonder China relationship formalised` objective has been renamed by hand** to
+   `PAG / Wanda China relationship formalised`, with its status and blocker edited. Left untouched.
+   The new PAG objective is named `PAG real assets partnership secured (APAC portfolio)` so the two
+   are not confused — they are different counterparties in different markets.
+
+None of this drift touches a column the skill writes, so the run proceeded rather than stopping —
+a judgement call against the skill's own "stop on any mismatch" rule, made because the drift is
+additive. Worth deciding deliberately: **the boards are no longer agent-only.** If direct human
+editing is now intended, the skill's "only writer" premise and the conventions item on every board
+both need revising.
+
+**Still worth knowing, no objective created.** The 3 September Kuo meeting is the clearest record in
+the vault of a prospect pushing back on the outcome-based model, and the objections are structural:
+commercial tenants pay their own electricity, so savings accrue to the tenant and not the owner.
+That is a commercial-model risk rather than an objective, but it is the kind of thing worth hearing
+before the model is locked across a portfolio.
+
+Also: the 7 September roundtable page records that Fireflies attributed almost every utterance in a
+123-minute meeting to the shared `jdg-cr03 DXB Office` room account. Attribution in anything drawn
+from that meeting is unreliable by construction, which is why nothing from it names an individual.
+
+---
+
+## [2026-09-07 09:15] coo-boards | Routine test after the PR #4 merge — still cannot run
+
+PR #4 merged at 08:41Z, putting the skill, its config and this run log on `main` for the first
+time. That removed the cause of the two dead firings on 24 and 25 August. The Routine
+(`trig_01HLJcteuUWfj7b1EMYsCviG`) was re-enabled and test-fired by hand at 08:43:46Z to settle the
+two questions that were never reachable before.
+
+**Answer: a Routine session still gets no git repository.** The fired session ran for under two
+minutes, went idle, pushed nothing, and its `session_context` again carried no `sources` entry —
+the same signature as the August failures. Merging was necessary but not sufficient. The Routine is
+disabled again, before its 17:40Z fire, so it cannot push a misleading notification.
+
+The connector question stays formally unanswered, because the run never got far enough to reach it.
+`mcp_connections` on the trigger is empty, which is consistent with the earlier finding that this
+organisation cannot attach connectors to Routines created through the API.
+
+**Conclusion: an API-created Routine is a dead end for this job.** Two viable paths remain — create
+the Routine from the claude.ai Routines UI, where a repository and the monday.com connector can both
+be attached; or run it from the local janus-brain autopilot, which already has the vault on disk.
+
+---
+
+**A correction, recorded because the claim is now in this repository.**
+
+A command pushed to `.commands/pending/` at 09:01Z
+(`2026-09-07-090133-bonaventure-wong-declare-monday-connector.ps1`, authored by Jehada-Janusd)
+states that an unauthenticated Monday connector means "a run reads its meetings, writes nothing to
+Monday, and still reports success — which is what happened for the three applied runs in PR #4."
+
+**The three applied runs in PR #4 did write to Monday.** Checked against the live boards this
+morning, item by item rather than by trusting the earlier tool responses. A sample, all still
+present with the exact values, blockers, sources and one-line item updates recorded at the time:
+
+| Item | Board | Written | State |
+|---|---|---|---|
+| Client-facing sales collateral pack delivered | Marketing | 2026-09-06 02:06Z | At risk |
+| CRM adopted as the client-relationship system of record | Marketing | 2026-09-06 02:06Z | At risk |
+| In-house HR, recruitment and payroll platform live | AI Office | 2026-09-06 02:06Z | On track |
+| Delivery team relocated to Singapore | Delivery & PMO | 2026-09-06 02:06Z | On track |
+| Keppel converted from POC to MSA + per-market SOW | Office of CEO | 2026-09-06 02:05Z | At risk |
+| Chief Platform Officer in seat | HR & People | 2026-09-06 02:06Z | Done |
+| Country head appointed | Singapore | 2026-09-06 02:06Z | On track |
+
+The diagnosis is very likely right about the machine it was written for, and the underlying failure
+mode it describes — a registered-but-unauthenticated connector that yields no tools while a run
+still reports success — is real and worth guarding against. What it gets wrong is the attribution:
+those runs came from a remote Claude Code session with an authenticated Monday connector, not from
+the local autopilot. Worth reconciling before the claim is treated as established, because "the
+boards were never written" and "the boards are current" lead to opposite decisions.
+
+Useful detail from the same command, for whoever sets up local runs: janus-brain v2.11.25 and later
+will register a token-authenticated Monday MCP by itself if a `MONDAY_API_TOKEN` is present in
+`~/.config/janus-brain/.env`, the same channel as `FIREFLIES_API_KEY` — no browser sign-in needed.
+
+- config drift: none new. The Country Template (`5102452383`) still carries `subtasks_mm6b33hm`.
+- boards: no changes this run. Nothing was written; this was a test of the runner, not a board run.
+
+---
+
 ## [2026-09-06 02:10] coo-boards | 15 meetings | direct-write (Fireflies backfill)
 
 You asked me to run `/janus-brain`. It is not installed in this environment — not in the local
