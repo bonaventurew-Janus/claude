@@ -5,7 +5,7 @@ slug: duke-of-westminster
 created: 2026-03-05
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []

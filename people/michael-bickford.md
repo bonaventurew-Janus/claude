@@ -5,7 +5,7 @@ slug: michael-bickford
 created: 2026-04-08
 updated: 2026-09-09
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-05-06-singapore, 2026-04-09-jll-ceo, 2026-04-08-manchester-asset]
 related: []

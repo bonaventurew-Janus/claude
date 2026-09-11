@@ -2,6 +2,7 @@
 type: person
 title: Mariam Mahmood
 slug: mariam-mahmood
+aliases: [mariamm@janusd.com]
 created: 2026-05-26
 updated: 2026-06-08
 departments: [hr]

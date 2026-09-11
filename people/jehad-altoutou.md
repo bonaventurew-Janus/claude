@@ -2,10 +2,11 @@
 type: person
 title: Jehad Altoutou
 slug: jehad-altoutou
+aliases: [jehada@janusd.com]
 created: 2026-05-19
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-ai-native-ceo, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
 related: []

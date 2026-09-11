@@ -5,7 +5,7 @@ slug: ollie-bowring
 created: 2026-03-25
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-03-25-rhc-janus, 2026-03-25-rhc]
 related: []

@@ -5,7 +5,7 @@ slug: christos-vlachos
 created: 2026-02-09
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-04-16-christos-janus, 2026-02-09-christos-bonaventure]
 related: []

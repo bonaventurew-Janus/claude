@@ -5,7 +5,7 @@ slug: christina-ong
 created: 2026-04-21
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-04-01-uk-market, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: [keppel-poc]

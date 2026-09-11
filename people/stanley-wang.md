@@ -5,7 +5,7 @@ slug: stanley-wang
 created: 2026-02-06
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-06-pj-meeting, 2026-06-05-stanley, 2026-05-08-stanley-meeting]
 related: []

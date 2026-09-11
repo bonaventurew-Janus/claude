@@ -5,7 +5,7 @@ slug: brian
 created: 2026-09-07
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 identity_confidence: low
 aliases: []

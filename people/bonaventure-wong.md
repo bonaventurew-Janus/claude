@@ -2,6 +2,7 @@
 type: person
 title: Bonaventure Wong
 slug: bonaventure-wong
+aliases: [bonaventurew@janusd.com]
 created: 2026-09-06
 updated: 2026-09-06
 status: active

@@ -5,7 +5,7 @@ slug: andrew-soane
 created: 2026-06-04
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-06-08-marketing-ceo, 2026-05-22-jng-yeau-gid, 2026-04-27-marketing-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-09-08-janus-digital-sg, 2026-06-12-druul-proposals, janus-marketing-strategy-2026, 2026-06-10-druul-creative-presentation, 2026-05-18-marketing-ceo, 2026-05-14-adia, 2026-04-21-marketing, 2026-04-13-marketing, 2026-04-09-jll-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, skill-3, skill-2, readme, readme-1, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []

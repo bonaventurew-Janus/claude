@@ -5,7 +5,7 @@ slug: rosa-wu
 created: 2026-05-19
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-ai-native-ceo, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
 related: []

@@ -5,7 +5,7 @@ slug: stuart-anthony
 created: 2026-06-10
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-06-10-druul-creative-presentation, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5]
 related: []

@@ -2,10 +2,11 @@
 type: person
 title: Theresa Wong
 slug: theresa-wong
+aliases: [theresaw@janusd.com]
 created: 2026-06-04
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-singapore-ceo]
 related: []

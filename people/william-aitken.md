@@ -5,7 +5,7 @@ slug: william-aitken
 created: 2026-03-25
 updated: 2026-09-09
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-08-10-permira-acrs-janus-platform-intro-call, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-01-uk-market, 2026-03-25-rhc-janus, 2026-03-25-rhc]
 related: []

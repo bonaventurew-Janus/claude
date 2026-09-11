@@ -5,7 +5,7 @@ slug: hamid
 created: 2026-05-22
 updated: 2026-09-11
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-02-19-sweden-call, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-intro, 2026-03-05-uk, 2026-02-09-christos-bonaventure, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
 related: []

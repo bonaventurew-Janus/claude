@@ -2,10 +2,11 @@
 type: person
 title: Michael Bruck
 slug: michael-bruck
+aliases: [michaelb@janusd.com]
 created: 2026-05-26
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-08-27-singapore-ai-roundtable-planning, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-ai-native-ceo, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-certification-programme-ceo-sync, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-11-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-05-18-ai-native-ceo, 2026-04-13-marketing, 2026-04-09-jll-ceo, 2026-04-06-ai-native-ceo]
 related: []

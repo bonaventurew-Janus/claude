@@ -2,10 +2,11 @@
 type: person
 title: Ann Greed
 slug: ann-greed
+aliases: [anng@janusd.com]
 created: 2026-06-03
 updated: 2026-09-08
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
