@@ -6,7 +6,7 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

@@ -7,7 +7,7 @@ updated: 2026-08-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

@@ -6,7 +6,7 @@ created: 2026-02-18
 updated: 2026-02-18
 status: active
 confidence: low
-sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-08-iso-implentation, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-18-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-03-05-uk, 2026-02-18-hiring-for-ai-native-office, 2026-02-09-christos-bonaventure]
+sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-08-iso-implentation, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-18-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-03-05-uk, 2026-02-18-hiring-for-ai-native-office, 2026-02-09-christos-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

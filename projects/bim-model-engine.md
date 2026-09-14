@@ -7,7 +7,7 @@ updated: 2026-08-13
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-27-singapore-investor-pitch-referral-intro]
+sources: [2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-27-singapore-investor-pitch-referral-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

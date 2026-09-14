@@ -6,7 +6,7 @@ created: 2026-09-11
 updated: 2026-09-11
 status: active
 confidence: low
-sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

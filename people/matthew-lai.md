@@ -42,6 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: --- ## Summary Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew Lai'), with the Dubai office joining on one room device. The commercial core was Kepp
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: terms: roundtable venue, Singapore roundtable, Joyce Woo, 1 October kickoff - Evidence: Matthew Lai: Joyce has got the list that it will forward to you, andreyt. - [ ] @bonaventure

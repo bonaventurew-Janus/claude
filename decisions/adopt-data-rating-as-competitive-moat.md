@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
-sources: [2026-06-05-stanley]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,6 @@ Data quality directly impacts model output ('junk in, junk out'). By owning both
 
 ## Sources
 
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

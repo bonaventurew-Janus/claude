@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,13 +31,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: s wedge is LP pressure on GPs' AI strategy, which Mubadala confirmed it expects. Incoming Steve Gray (arriving the 27th) will own the platform front end and disrupt BIM, claiming a
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
-  - Evidence: rcial role before any regional discussion ## Action items - [ ] @bonaventure-wong Brief Steve Gray on the commercial-side roadmap (due: 2026-09-08) - Why: Commercial strategy is be
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-  - Evidence: tasks: keppel-bim-certification, keppel-poc - Dedupe search terms: BIM, POC buildings, Steve Gray, five buildings, Keppel - Evidence: jdg-cr03 DXB Office: Steve, I have five buildi
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: side the PJ team's dual-side support as the structural constraint - hence the push to get Steve Gray to roughly 80% self-sufficiency before the team relocates to Singapore in Octob
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
-  - Evidence: fireflies.ai/view/01KTZ4N8Z7PZ7AACH9GEM5GQ1D) --- ## Summary Strategic discussion with Steve Gray (external tech/gaming expert) on Janus's AI-driven real estate optimization platfo

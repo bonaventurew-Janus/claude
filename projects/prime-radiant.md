@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [ai-office, office-of-ceo]
-sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-12-ai-native-ceo, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-12-ai-native-ceo, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo]
 related: [institutional-memory-wiki, janus-brain-bootstrap, department-federation, ai-native-saas-product, singapore-white-paper, janus-real-asset-intelligence, jehad-altoutou]
 audience: department
 captured_by: bonaventure-wong
@@ -45,6 +45,12 @@ Janus's institutional-memory system: a knowledge base that turns a firm's own wo
 
 ## Sources
 
+- [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
+- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

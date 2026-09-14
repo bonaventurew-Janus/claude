@@ -6,7 +6,7 @@ created: 2026-04-03
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-03-janus-intro]
+sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-03-janus-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`

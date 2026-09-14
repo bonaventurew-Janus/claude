@@ -31,4 +31,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-  - Evidence: to sign and return her agreement by Saturday and follow up with funding contacts (Dr. Fu, Veronica/Terence Corp) once officially onboard. ## Decisions - [[one-client-at-a-time]] —

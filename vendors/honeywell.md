@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-druul-creative-presentation, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-05-singapore-market, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, janus-competitor-charts, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-druul-creative-presentation, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-05-singapore-market, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, janus-competitor-charts, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-uk-onepager-feb-1826, janus-digital-uk-country-ceo-job-description]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`

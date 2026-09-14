@@ -6,7 +6,7 @@ created: 2026-02-19
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-02-19-sweden-call]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-02-19-sweden-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`

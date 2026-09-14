@@ -6,7 +6,7 @@ created: 2026-09-11
 updated: 2026-09-11
 status: active
 confidence: low
-sources: []
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-gartner.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-01-south-point-poc-collateral-review]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-01-south-point-poc-collateral-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Every POC runs entirely on Janus resources and Bonaventure has no headcount to s
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`

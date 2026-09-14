@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [gb]
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+sources: [2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
 related: [janus-uk-market-entry, uk-market, janus-digital-singapore, capital-raising, william-aitken]
 audience: department
 captured_by: bonaventure-wong
@@ -48,6 +48,8 @@ As of 2026-09-06, per `janus-uk-client-one-pager-aug-2026` (v11, 2026-09-01) and
 
 ## Sources
 
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`

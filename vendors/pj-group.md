@@ -6,7 +6,7 @@ created: 2026-08-13
 updated: 2026-08-13
 status: active
 confidence: low
-sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

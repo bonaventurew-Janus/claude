@@ -7,7 +7,7 @@ updated: 2026-05-12
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-12-ai-native-ceo]
+sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-05-12-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

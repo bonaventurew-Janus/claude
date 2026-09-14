@@ -1,0 +1,39 @@
+---
+type: question
+title: In which jurisdiction should the company holding the employee share option pool
+slug: in-which-jurisdiction-should-the-company-holding-the-employee-share-opti
+created: 2026-07-10
+status: open
+audience: department
+captured_at: "2026-09-14T13:45:43.410244+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-07-10-finance-budget-entity-structure-review]
+related: []
+---
+
+# In which jurisdiction should the company holding the employee share option pool be incorporated, UAE or BVI?
+
+## Context
+
+The ESOP will hold options over holding company stock in a separate vehicle with the pool pre-allocated. Ann suggested reusing the existing Cayman provider for speed, but KYC is company-specific rather than jurisdiction-specific, so the reuse benefit is limited. The jurisdiction determines how employees across ten or more markets are taxed on grants and exercises, how quickly the vehicle can be stood up, and whether it survives an eventual IPO structure.
+
+## Why This Matters
+
+The jurisdiction determines how employees across ten or more markets are taxed on grants and exercises, how quickly the vehicle can be stood up, and whether it survives an eventual IPO structure.
+
+## Evidence
+
+> Bonaventure Wong: I mean, is UAE okay?
+
+## Expected Answer
+
+A comparison of UAE versus BVI on employee tax treatment, setup time, cost and IPO compatibility, ending in a jurisdiction decision.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-07-10-finance-budget-entity-structure-review]]

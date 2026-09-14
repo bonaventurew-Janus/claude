@@ -7,7 +7,7 @@ updated: 2026-09-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,8 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

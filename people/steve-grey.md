@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-10-two-pillar-organisational-strategy]
+sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-finance-budget-entity-structure-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-06-10-two-pillar-organisational-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,9 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: he end of the week. BIM remains the acknowledged bottleneck at about one model per month; Steve Grey is expected up and running by end of September, and Jon pushed to stop treating
-- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
-  - Evidence: ad of Global Facilities — Euclid** for now (Singapore-only). - **Chief Platform Officer — Steve Grey**, already "earned"/emailed; align timing this week. Will build a team and the
 - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
-  - Evidence: a headcount and logistics challenge, with e-learning and gamification (a potential hire, Steve Grey, former Tencent/EA gaming executive) as the long-horizon upgrade path. WeWork wa

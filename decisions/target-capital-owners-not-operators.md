@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-05-12-marketing-ceo]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-05-12-marketing-ceo]
 related: [andrew-soane, joyce-woo, 2026-05-12-marketing-ceo, adia, singapore-white-paper, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Selling is the job of the on-the-ground execution team, not Bonaventure, Andrew,
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

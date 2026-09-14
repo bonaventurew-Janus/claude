@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-jll-ceo]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-04-09-jll-ceo]
 related: [uk-expansion, emphasize-singapore-uk-pause-uae, singapore-first-market-focus, pause-uae-market-redeploy-capital]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Janus is moving one market at a time to avoid being flooded; UK and Singapore ar
 
 ## Sources
 
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

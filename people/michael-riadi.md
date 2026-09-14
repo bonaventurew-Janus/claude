@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,8 +37,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: Janus will prove itself on before any Indonesian partnership - Vendor: [[lippo-group]] — Michael Riadi's group; Bonaventure was warned off doing business with them for Indonesia -
