@@ -151,3 +151,9 @@ detected-desktop-mcps.json
 # alone disclose a named employee's signed employment contract and signed Keppel
 # legal agreements. Directory-anchored so no filename can escape.
 /_media/
+
+# --- migrate-dept-gitignore (2026-09-14T13:50:08Z): added 4 missing canonical line(s) ---
+.claude/
+!.state/diagnostics-*.json
+!.state/command-status-*.json
+.state/command-results.jsonl
