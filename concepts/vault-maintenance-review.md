@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-09-11
+updated: 2026-09-14
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -82,7 +82,6 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
 - [[vendors/dubai-innovation-city]] - `review/orphans/vendors-dubai-innovation-city.md`
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`
-- [[vendors/gartner]] - `review/orphans/vendors-gartner.md`
 - [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
 - [[vendors/monetary-authority-of-singapore]] - `review/orphans/vendors-monetary-authority-of-singapore.md`
 - [[vendors/trafalgar-corporate]] - `review/orphans/vendors-trafalgar-corporate.md`

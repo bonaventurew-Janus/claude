@@ -125,7 +125,6 @@ Bonaventure and Andrew walked line by line through the competitor comparison And
 - [[siemens]] — named in the competitor set for the per-competitor one-pager example
 - [[demandlogic]] — named in the competitor set for the per-competitor one-pager example
 - [[passive-logic]] — named in the competitor set for the per-competitor one-pager example
-- [[gartner]] — magic-quadrant format cited as the reference shape for the positioning graph
 - [[jll]] — cited as third-party self-reported data that undermines provenance
 - [[chatgpt]] — Astra used by Andrew for competitor research and named as BIM build tooling
 - [[fireflies]] — proposed as the capture route for commercial feedback instead of a written questionnaire
@@ -158,7 +157,6 @@ Bonaventure and Andrew walked line by line through the competitor comparison And
 - Vendor: [[demandlogic]] — named in the competitor set for the one-pager example
 - Vendor: [[passive-logic]] — named in the competitor set for the one-pager example
 - Vendor: [[codelabs]] — primary worked-example competitor; the transcript also renders the name as Codex and code Labs
-- Vendor: [[gartner]] — magic-quadrant format cited as the reference shape for the positioning graph
 - Vendor: [[jll]] — cited as third-party self-reported data in the provenance argument
 - Vendor: [[kings-cross]] — prospect that had pigeonholed Janus against a competitor and concluded the competitor was behind
 - Vendor: [[pj-group]] — meeting cited as the failure case where the financial discussion was never reached

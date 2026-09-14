@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+  - Evidence: : [[temasek]] — mentioned as parent of Kepler, institutional client reference - Person: [[sharish]] — mentioned by Speaker 3 as a contact they were talking to about Bitdeer collabo

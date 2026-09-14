@@ -32,6 +32,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+  - Evidence: ent round - targeting completion next month - and choose between a single large investor (Jamie Rubin) and a syndicate that also brings continental European reach. (owner: @bonaven
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: so it is gated on either investment or UK funding/opening; a June meeting and a day with Jamie Rubin and Simon are planned. Bonaventure is courting Steve Monaghan (Tokyo-based) as
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+  - Evidence: onts: an Oman royal-family investment/expansion meeting that afternoon, a UK meeting with Jamie Rubin on 8 March, a Singapore investor closing toward a ~10% stake / Series B (~200M
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+  - Evidence: no further dilution. The UK is the next market: he flies out March 19 to meet investors (Jamie Rubin, Richard Livingston, Duke of Westminster, plus Simon and David), the UK entity,

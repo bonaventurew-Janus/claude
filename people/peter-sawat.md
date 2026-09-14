@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+  - Evidence: ands, the ESOP jurisdiction, the shares-versus-cash treatment of the 400,000, and whether Peter Sawat joins as full-time General Counsel or part-time with equity. ## Decisions - [[

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-14-ceo-roundtable]
+sources: [2026-09-14-ceo-roundtable, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+  - Evidence: er to run the European market for investor relations and business development - Person: [[marcus]] — counterparty for the UK tower POC, away the week of this meeting - Person: [[kh
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+  - Evidence: ek. ## 🎯 This week - @bonaventure-wong Bonaventure wants to be on next week's call with Marcus, Amir's contact. - @George Taylor George Taylor will think about further potential st

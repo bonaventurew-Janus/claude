@@ -1,0 +1,255 @@
+{
+  "enrichment": {
+    "archived": 0,
+    "audit_ran_at": "2026-09-14T13:50:00Z",
+    "fill_manifests_written": 33,
+    "frozen_as_hand_edited": 10,
+    "never_dispatched": 216,
+    "queued_last_run": 20,
+    "still_template_like": 219,
+    "stub_pages_total": 229,
+    "weak_stubs_never_filled": 123,
+    "weak_stubs_with_sources": 135
+  },
+  "failures": {
+    "by_severity": {
+      "error": 5,
+      "info": 337,
+      "warn": 8
+    },
+    "groups": [
+      {
+        "category": "extraction",
+        "count": 2,
+        "details": "<redacted>",
+        "first": "2026-09-14T13:47:41Z",
+        "last": "2026-09-14T13:47:41Z",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "QA manifest_action_items_applied: Meeting page has fewer action items than its parser manifest."
+      },
+      {
+        "category": "extraction",
+        "count": 2,
+        "details": "<redacted>",
+        "first": "2026-09-14T13:47:41Z",
+        "last": "2026-09-14T13:47:41Z",
+        "phase": "phase-7.7",
+        "script": "post-run-qa.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "QA manifest_decisions_persisted: One or more manifest decisions were not persisted as decisions/*.md."
+      },
+      {
+        "category": "mcp",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-14T13:31:40Z",
+        "last": "2026-09-14T13:31:40Z",
+        "phase": "phase-3",
+        "script": "orchestrator",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "full-horizon reconciliation: 68 distinct transcribed Fireflies meetings absent from vault (2026-06-16..2026-09-14)"
+      }
+    ],
+    "issues_in_window": 350,
+    "window_hours": 24
+  },
+  "generated_at": "2026-09-14T13:50:11Z",
+  "lint": {
+    "available": true,
+    "errors": 78,
+    "issue_rows": 323,
+    "orphan_pages": 0,
+    "ran_at": "2026-09-14T13:50:07Z",
+    "rules": [
+      {
+        "count": 304,
+        "errors": 78,
+        "examples": [
+          {
+            "file": "people/<file>.md",
+            "message": "broken wikilink `[[sunshinev@janusd.com]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+          },
+          {
+            "file": "people/<file>.md",
+            "message": "broken wikilink `[[sunshinev@janusd.com]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+          }
+        ],
+        "rule": "wikilinks_resolve",
+        "warnings": 226,
+        "worst_files": [
+          {
+            "file": "sources/meetings/<file>.md",
+            "issues": 226
+          },
+          {
+            "file": "people/<file>.md",
+            "issues": 78
+          }
+        ]
+      },
+      {
+        "count": 15,
+        "errors": 0,
+        "examples": [
+          {
+            "file": "decisions/<file>.md",
+            "message": "`related:` entry `mathu` does not resolve to any vault file"
+          },
+          {
+            "file": "decisions/<file>.md",
+            "message": "`related:` entry `2026-05-12-singapore-as-launch-market` does not resolve to any vault file"
+          }
+        ],
+        "rule": "related_resolve",
+        "warnings": 15,
+        "worst_files": [
+          {
+            "file": "sources/meetings/<file>.md",
+            "issues": 8
+          },
+          {
+            "file": "lessons/<file>.md",
+            "issues": 3
+          },
+          {
+            "file": "decisions/<file>.md",
+            "issues": 2
+          },
+          {
+            "file": "people/<file>.md",
+            "issues": 2
+          }
+        ]
+      },
+      {
+        "count": 3,
+        "errors": 0,
+        "examples": [
+          {
+            "file": "sources/meetings/<file>.md",
+            "message": "file in `sources/` has `updated:` \u2014 sources should be frozen at capture time"
+          },
+          {
+            "file": "sources/meetings/<file>.md",
+            "message": "file in `sources/` has `updated:` \u2014 sources should be frozen at capture time"
+          }
+        ],
+        "rule": "source_immutability",
+        "warnings": 3,
+        "worst_files": [
+          {
+            "file": "sources/meetings/<file>.md",
+            "issues": 3
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "errors": 0,
+        "examples": [
+          {
+            "file": "questions/<file>.md",
+            "message": "`sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file"
+          }
+        ],
+        "rule": "sources_resolve",
+        "warnings": 1,
+        "worst_files": [
+          {
+            "file": "questions/<file>.md",
+            "issues": 1
+          }
+        ]
+      }
+    ],
+    "top_offenders": [
+      {
+        "file": "sources/meetings/<file>.md",
+        "issues": 23
+      },
+      {
+        "file": "sources/meetings/<file>.md",
+        "issues": 21
+      },
+      {
+        "file": "people/<file>.md",
+        "issues": 18
+      },
+      {
+        "file": "people/<file>.md",
+        "issues": 18
+      },
+      {
+        "file": "people/<file>.md",
+        "issues": 12
+      }
+    ],
+    "warnings": 245
+  },
+  "qa": {
+    "available": true,
+    "by_check": [
+      {
+        "check": "manifest_meeting_file_renamed",
+        "count": 3,
+        "examples": [
+          ".state/meeting-digest/<file>.md",
+          ".state/meeting-digest/<file>.md",
+          ".state/meeting-digest/<file>.md"
+        ]
+      },
+      {
+        "check": "meeting_semantic_name",
+        "count": 1,
+        "examples": [
+          "sources/meetings/<file>.md"
+        ]
+      }
+    ],
+    "counts": {
+      "blocker": 0,
+      "error": 0,
+      "info": 3,
+      "warn": 1
+    },
+    "ran_at": "2026-09-14T13:50:07Z",
+    "status": "warn"
+  },
+  "queue": {
+    "by_state": {
+      "done": 927,
+      "skipped": 1864
+    },
+    "failure_reasons": [],
+    "total": 2791
+  },
+  "redacted": true,
+  "run": {
+    "autopilot_mode": "steady-state",
+    "host": "Janus-CEO",
+    "last_run_duration_seconds": 16864,
+    "last_run_finished_at": "2026-09-14T08:28:57Z",
+    "last_run_started_at": "2026-09-14T03:47:53Z",
+    "person": "bonaventure-wong",
+    "phases_completed": [
+      "2.5"
+    ],
+    "phases_failed": [],
+    "runtime_protection": {
+      "enforcement": "warn",
+      "protected": false,
+      "reason": "runtime-windows-acl-unprotected"
+    },
+    "skill_version": "v2.15.0",
+    "slow_fire": true,
+    "snapshot_at": "2026-09-14T13:28:43Z",
+    "watchdog_beat_at": "2026-09-14T13:28:14Z"
+  },
+  "schema": 1,
+  "vault": "<redacted>"
+}

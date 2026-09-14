@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-05-11-townhall, 2026-05-04-townhall, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-09-it-meeting, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-06-ai-native-ceo, 2026-04-08-you-approval-is-required-for-payment]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-09-finance, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -34,19 +34,13 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]],
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+  - Evidence: ayment purpose confirmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning
+- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
+  - Evidence: rket entry meeting with the Rubin brothers on March 8th Technology / AI Office (Rosa Wu, Andrey Timokhov) Rosa: Check and troubleshoot the Rixos data disconnect; investigate the un
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-- [[2026-04-08-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-08-you-approval-is-required-for-payment.md`
+  - Evidence: y and clean up orphaned attachments - [ ] @jehad-altoutou Coordinate with Euclid Wong and Andrey Timokhov to get leave-request automation service live on production (currently on H

@@ -10,7 +10,7 @@ departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm,
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]
-related: [keppel-master-contract-per-market-sows, rixos, data-provenance]
+related: [keppel-master-contract-per-market-sows, rixos]
 confidence: high
 ---
 

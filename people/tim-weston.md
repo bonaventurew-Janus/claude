@@ -34,3 +34,4 @@ External prospect contact, not a Janus employee. Received a cold introductory pi
 ## Sources
 
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+  - Evidence: O of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a real-estate/technical contact evaluating it on behalf of Richard (of LNR/Reu
