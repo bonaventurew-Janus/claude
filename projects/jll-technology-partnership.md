@@ -7,7 +7,7 @@ updated: 2026-04-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-09-jll-ceo]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

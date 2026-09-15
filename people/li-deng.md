@@ -7,7 +7,7 @@ updated: 2026-02-09
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+  - Evidence: - The last open C-suite seat is AI-model research; Bonaventure intends to land it through Li Deng, Ahmed and Sivan in order to attract physicists and Olympiad-level researchers. (o
 - [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
   - Evidence: Abu Dhabi, agentic-AI trading platform)** — Jehad sits on the board; chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTec
 - [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`

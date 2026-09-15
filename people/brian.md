@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, hgtft-neurips2025, oue-reit-singapore-real-estate-analysis, coo-responsibilities-for-agentic-ai]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,6 +43,8 @@ External, client-side contact at Keppel, which the group treats as the anchor ac
 
 ## Sources
 
+- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+  - Evidence: ] — named as the relationship owner who needs to get along with the Singapore counterpart Brian - Decision: [[anonymous-case-study-wonder]] — Bonaventure proposed the same anonymis
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
   - Evidence: s, confirm Gabriel's continued interest, and brief Winston at Genting. ## Decisions - [[brian-nda-scope-amendment]] — Amend the Brian NDA to drop financials and add the Janus digit
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

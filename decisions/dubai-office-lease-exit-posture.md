@@ -8,7 +8,7 @@ departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm,
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-08-11-finance-dubai-lease-exit-payroll-release]
+sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ The lease was committed before the market turned and the space has never been us
 
 ## Sources
 
+- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`

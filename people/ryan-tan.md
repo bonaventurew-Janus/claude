@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-27-singapore-ai-roundtable-planning]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-27-singapore-ai-roundtable-planning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: ursuing Malaysia; a September Singapore trip covers Keppel, Temasek and Temasek Trust via Ryan Tan's innovation fund plus an OUE meeting on 25 August, ahead of a 17 September round
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
   - Evidence: generate additional tier-one candidates, and find another route into Temasek Trust after Ryan Tan's non-response. ## 🏔️ Long horizon - Position Janus Digital as the technology part

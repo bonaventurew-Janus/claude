@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: ann-greed
-sources: [2026-05-19-finance]
+sources: [2026-08-04-finance-entity-structure-funding-review, 2026-05-19-finance]
 related: [airwallex, xero]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Manual reconciliation and itemisation take too much time and would force a finan
 
 ## Sources
 
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

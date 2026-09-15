@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,6 +38,10 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+  - Evidence: stages landing at the back end of the following week. - @matt-castro-da-silva Matthew and Jehad Altoutou interview AI software developers this afternoon, several of whom have built
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: s the applicant-tracking platform, a healthy AI developer pipeline to be shortlisted with Jehad Altoutou, three head of marketing interviews this week after the lead candidate with
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
   - Evidence: (due: 2026-08-31; owner confidence: medium) - Why: Five interviews were completed with Jehad Altoutou before the hiring manager went away; ~15 strong candidates are queued and the
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`

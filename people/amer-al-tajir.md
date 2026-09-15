@@ -9,13 +9,12 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-08-18-al-tajir-park-tower-platform-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # amer@altajir.ae
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -42,9 +41,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-08-18-al-tajir-park-tower-platform-discussion]] on 2026-08-18._
-Al Tajir Group principal on the invite; Marcus commits to giving him feedback (transcribed as 'Amma'). A different person from the existing 'Amer Mustafa' (Guildhall, Head of Training) material in the vault - do not merge.
+- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+  - Evidence: ternal recipient himself. The recipient's name is ASR-garbled as 'Amma' and reconciles to amer@altajir.ae on the invite list. - Parent task hint: Park Tower Knightsbridge POC - Rel

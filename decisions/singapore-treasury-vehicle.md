@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance]
+sources: [2026-08-04-finance-entity-structure-funding-review, 2026-06-09-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,5 @@ Singapore provides regulatory advantage for treasury operations, enables multi-c
 
 ## Sources
 
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`

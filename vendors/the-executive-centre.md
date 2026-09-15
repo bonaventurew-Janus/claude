@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-05-singapore-meeting]
+sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-03-05-singapore-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,5 @@ It surfaced as one of two shortlisted office options (alongside [[wework]]) duri
 
 ## Sources
 
+- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
 - [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`

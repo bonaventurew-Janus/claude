@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, adia-call-briefing-for-persagy, 2026-06-03-emma-mccall, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,14 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+  - Evidence: strategy - he spends about 60% of his time building decks and five days on videos, while Rosa Wu produced a full before/after savings-optimisation deck for three properties in an h
+- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+  - Evidence: i/view/01KZQXA0HS856HZY2RA6SVPK2D) --- ## Summary Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room while travelling, opening by restating that the w
+- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+  - Evidence: cut due tomorrow, and Bonaventure asked for hospital and manufacturing case studies from Rosa Wu plus a memorisable Green Mark tier card after an OUE call exposed a five-year versu
+- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+  - Evidence: : Depends on Steve Gray's signed contract, Michael Bruck confirming the arrival plan, and Rosa Wu being available to sit with him. Decided in the 2026-08-10 IT meeting, ahead of th
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
   - Evidence: .fireflies.ai/view/01M2FDATY335ZDRXHM7RER300X) --- ## Summary Bonaventure Wong briefed Rosa Wu on the Keppel Real Estate NDA, which has been returned: Ryan and Peter are Keppel's l
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

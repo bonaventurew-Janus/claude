@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -34,5 +34,7 @@ Internal Janus employee. Dubai-based EA referenced across interviews, townhalls,
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+  - Evidence: Jon's hands before he books Singapore travel. - Depends / related: Depends on Wisam and Sunshine Vundisa in HR, reachable on Slack. - Owner reasoning: Jon raised the need himself a
 - [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
   - Evidence: ams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce recording acros

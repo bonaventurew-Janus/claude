@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-25-michael-riady-oue-reit-indonesia-intro]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: -indonesia-intro]] — Bonaventure said he would be meeting OUE on the 25th, set up through Michael Riady --- ## Transcript Raw transcript stays in Fireflies — fetch via MCP when nee
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
   - Evidence: # Michael Riady Intro Call - OUE REIT and Indonesia **Date:** 2026-08-25 **Attendees:** Mriady, [[bonave

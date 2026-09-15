@@ -7,7 +7,7 @@ updated: 2026-08-17
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

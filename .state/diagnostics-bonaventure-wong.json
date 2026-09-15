@@ -1,21 +1,21 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-14T13:50:00Z",
+    "audit_ran_at": "2026-09-15T08:34:15Z",
     "fill_manifests_written": 33,
     "frozen_as_hand_edited": 10,
-    "never_dispatched": 216,
+    "never_dispatched": 228,
     "queued_last_run": 20,
-    "still_template_like": 219,
-    "stub_pages_total": 229,
-    "weak_stubs_never_filled": 123,
-    "weak_stubs_with_sources": 135
+    "still_template_like": 231,
+    "stub_pages_total": 241,
+    "weak_stubs_never_filled": 131,
+    "weak_stubs_with_sources": 143
   },
   "failures": {
     "by_severity": {
-      "error": 5,
-      "info": 337,
-      "warn": 8
+      "error": 7,
+      "info": 675,
+      "warn": 19
     },
     "groups": [
       {
@@ -53,22 +53,46 @@
         "severity": "error",
         "suggested_fix": "<redacted>",
         "summary": "full-horizon reconciliation: 68 distinct transcribed Fireflies meetings absent from vault (2026-06-16..2026-09-14)"
+      },
+      {
+        "category": "classification",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-15T08:23:43Z",
+        "last": "2026-09-15T08:23:43Z",
+        "phase": "phase-6.6",
+        "script": "people-intelligence-audit.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "people-intelligence-audit reports duplicate_groups=0 on a vault with 43 name-garble clusters \u2014 exact-match detection is blind to the dominant duplicate mode"
+      },
+      {
+        "category": "classification",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-15T08:28:51Z",
+        "last": "2026-09-15T08:28:51Z",
+        "phase": "phase-3.5",
+        "script": "apply-meeting-digests.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "apply-meeting-digests.py ignores attendees_resolved[].needs_stub=false and mints person pages from generic speaker labels \u2014 this is the source of the people-graph junk"
       }
     ],
-    "issues_in_window": 350,
+    "issues_in_window": 701,
     "window_hours": 24
   },
-  "generated_at": "2026-09-14T13:50:11Z",
+  "generated_at": "2026-09-15T08:34:28Z",
   "lint": {
     "available": true,
     "errors": 78,
-    "issue_rows": 323,
+    "issue_rows": 331,
     "orphan_pages": 0,
-    "ran_at": "2026-09-14T13:50:07Z",
+    "ran_at": "2026-09-15T08:34:26Z",
     "rules": [
       {
-        "count": 304,
-        "errors": 78,
+        "count": 310,
+        "errors": 76,
         "examples": [
           {
             "file": "people/<file>.md",
@@ -80,15 +104,15 @@
           }
         ],
         "rule": "wikilinks_resolve",
-        "warnings": 226,
+        "warnings": 234,
         "worst_files": [
           {
             "file": "sources/meetings/<file>.md",
-            "issues": 226
+            "issues": 234
           },
           {
             "file": "people/<file>.md",
-            "issues": 78
+            "issues": 76
           }
         ]
       },
@@ -150,6 +174,42 @@
       },
       {
         "count": 1,
+        "errors": 1,
+        "examples": [
+          {
+            "file": ".review-queue/<file>.md",
+            "message": "unknown type `review-proposal` (allowed: brief, client, concept, country, decision, department, index, lesson, meeting-link, moc, person, presentation, process, project, pulse, question, reference, sk"
+          }
+        ],
+        "rule": "type_set",
+        "warnings": 0,
+        "worst_files": [
+          {
+            "file": ".review-queue/<file>.md",
+            "issues": 1
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "errors": 1,
+        "examples": [
+          {
+            "file": ".review-queue/<file>.md",
+            "message": "missing required `title:` (for type `review-proposal`)"
+          }
+        ],
+        "rule": "required_fields",
+        "warnings": 0,
+        "worst_files": [
+          {
+            "file": ".review-queue/<file>.md",
+            "issues": 1
+          }
+        ]
+      },
+      {
+        "count": 1,
         "errors": 0,
         "examples": [
           {
@@ -170,26 +230,26 @@
     "top_offenders": [
       {
         "file": "sources/meetings/<file>.md",
-        "issues": 23
+        "issues": 22
       },
       {
         "file": "sources/meetings/<file>.md",
-        "issues": 21
+        "issues": 20
       },
       {
         "file": "people/<file>.md",
-        "issues": 18
+        "issues": 17
       },
       {
         "file": "people/<file>.md",
-        "issues": 18
+        "issues": 17
       },
       {
         "file": "people/<file>.md",
         "issues": 12
       }
     ],
-    "warnings": 245
+    "warnings": 253
   },
   "qa": {
     "available": true,
@@ -217,7 +277,7 @@
       "info": 3,
       "warn": 1
     },
-    "ran_at": "2026-09-14T13:50:07Z",
+    "ran_at": "2026-09-15T08:34:26Z",
     "status": "warn"
   },
   "queue": {
@@ -232,8 +292,8 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 16864,
-    "last_run_finished_at": "2026-09-14T08:28:57Z",
+    "last_run_duration_seconds": 34862,
+    "last_run_finished_at": "2026-09-14T13:28:55Z",
     "last_run_started_at": "2026-09-14T03:47:53Z",
     "person": "bonaventure-wong",
     "phases_completed": [
@@ -245,10 +305,10 @@
       "protected": false,
       "reason": "runtime-windows-acl-unprotected"
     },
-    "skill_version": "v2.15.0",
+    "skill_version": "v2.16.0",
     "slow_fire": true,
-    "snapshot_at": "2026-09-14T13:28:43Z",
-    "watchdog_beat_at": "2026-09-14T13:28:14Z"
+    "snapshot_at": "2026-09-15T08:15:42Z",
+    "watchdog_beat_at": "2026-09-15T08:15:02Z"
   },
   "schema": 1,
   "vault": "<redacted>"

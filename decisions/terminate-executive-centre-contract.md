@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-clo-discussion]
+sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-04-08-clo-discussion]
 related: [the-executive-centre, pause-uae-market]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ With the UAE market paused and operations relocated to Singapore, the company ca
 
 ## Sources
 
+- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
 - [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`

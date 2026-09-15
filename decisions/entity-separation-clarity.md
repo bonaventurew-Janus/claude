@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-16-p-to-j-transition-ceo-weekly]
+sources: [2026-08-04-finance-entity-structure-funding-review, 2026-06-16-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,5 @@ Compliance and legal requirements demand transparency about entity structure. At
 
 ## Sources
 
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`

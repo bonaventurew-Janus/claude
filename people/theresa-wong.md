@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-10-finance-budget-entity-structure-review, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-05-12-singapore-ceo]
+sources: [2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-07-10-finance-budget-entity-structure-review, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-31-ai-native-ceo, 2026-05-12-singapore-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,8 @@ Internal teammate on the HR/talent side. As of 2026-09-02, Theresa participated 
 
 ## Sources
 
+- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+  - Evidence: nd a first package proposal put to Peter within budget. - Depends / related: Depends on Theresa Wong and the terms already shared with her, and on budget. Related to Peter's onboar
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
   - Evidence: nn will finish the July to December forecast after meeting Euclid Wong, Michael Bruck and Theresa Wong; the CFO, EA and head-of-office hires are deferred, the 350 per month legal A
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

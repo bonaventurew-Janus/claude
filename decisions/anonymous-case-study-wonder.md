@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-10-strategic-planning-marketing-recruitment]
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ The team has a complete story to tell from this deployment. Keeping it anonymous
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`

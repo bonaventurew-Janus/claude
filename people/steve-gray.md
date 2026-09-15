@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: ort from London plus a recruitment update from the Dubai room. Bonaventure Wong announced Steve Gray joining 1 September as Chief Platform Officer, owning the front end and UX, a c
+- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+  - Evidence: l Michael confirms his contract is signed, and Bonaventure overruled the plan to wait for Steve Gray's 1 September start date, directing IT to have him provisioned by Friday 14 Aug
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: s wedge is LP pressure on GPs' AI strategy, which Mubadala confirmed it expects. Incoming Steve Gray (arriving the 27th) will own the platform front end and disrupt BIM, claiming a
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

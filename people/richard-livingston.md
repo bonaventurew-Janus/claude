@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-05-singapore-market, 2026-04-13-marketing, 2026-03-05-uk]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-05-05-singapore-market, 2026-04-13-marketing, 2026-03-05-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,8 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: e-wong Hold the London investor meetings this week: Reuben Brothers and Jamie on Tuesday, Richard Livingston on Wednesday, plus the Duke of Westminster meeting on Wednesday. - @rec
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
   - Evidence: ek - @bonaventure-wong Travel to London to meet family-office investors (Rubin brothers, Richard Livingston, Michael Bickford of Roundhill Capital) courting Janus. ## 🏔️ Long horiz
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Start the Praxis engagement as a single-building HVAC audit, not a portfolio rollout
 
 ## Decision
@@ -36,3 +35,7 @@ The counterparty's asset registers are uneven across the estate and their retail
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`

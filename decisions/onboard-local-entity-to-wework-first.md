@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
-sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-04-finance-entity-structure-funding-review]
 related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, euclid-wong, wework]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ WeWork access cards only work for members tied to the local entity; guests canno
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

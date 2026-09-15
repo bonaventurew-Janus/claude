@@ -14,7 +14,6 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Sally Airwallex
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -38,12 +37,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
-
-## Sources
-
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-08-04-finance-entity-structure-funding-review]] on 2026-08-04._
-_Mention context:_ Airwallex contact handling the Singapore organisation application

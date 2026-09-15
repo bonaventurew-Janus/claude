@@ -6,7 +6,7 @@ created: 2026-08-25
 updated: 2026-08-25
 status: active
 confidence: low
-sources: [2026-08-25-pag-private-equity-intro-real-estate-fit]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-25-pag-private-equity-intro-real-estate-fit]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`

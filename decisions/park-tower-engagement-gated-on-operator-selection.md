@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus engagement on Park Tower is sequenced after hotel operator selection
 
 ## Decision
@@ -36,3 +35,7 @@ Marcus was explicit that the operator controls the hotel's systems and captures 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`

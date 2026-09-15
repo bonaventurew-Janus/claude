@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-08-04-finance-entity-structure-funding-review, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,10 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
 
 ## Sources
 
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+  - Evidence: Z63CYH4CNRWJQB3ZQ1DHE89) --- ## Summary Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term pay
+- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
+  - Evidence: ing at the Dubai business centre between Janus Digital's finance lead (recorded under the anng@janusd.com account, so almost certainly Ann Greed) and the external legal counsel act
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
   - Evidence: ase Exit and Payroll Release **Date:** 2026-08-11 **Attendees:** [[Bonaventure Wong]], [[Ann Greed]], [[bonaventure-wong]], [[ann-greed]] **Duration:** 34 min **Fireflies:** [origi
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

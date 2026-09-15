@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,8 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: his week: Reuben Brothers and Jamie on Tuesday, Richard Livingston on Wednesday, plus the Duke of Westminster meeting on Wednesday. - @recruitment lead (room label) Run this week's
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: on building, and has repeatedly raised geopolitical sensitivity - Vendor: [[grosvenor]] — Duke of Westminster estate has asked Janus back to discuss a POC - Vendor: [[jll]] — globa
 - [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`

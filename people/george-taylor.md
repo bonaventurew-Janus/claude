@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,8 @@ External advisor: Morgan Stanley banker evaluating and advising on Janus's valua
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+  - Evidence: ndon mid-roadshow) and Jon Austin. Bonaventure gave a long investor and pipeline readout: George Taylor (Asia-Pac investment banking) is a candidate board addition, the JLL Global
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
   - Evidence: ion Partners Capital (a consortium of founder family offices that institutionalised), met George Taylor who is contemplating investing but whose real hook is a strategy engagement
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

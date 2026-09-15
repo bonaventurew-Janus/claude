@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-08-cto-sync-keppel-poc-commercial-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

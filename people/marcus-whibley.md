@@ -9,13 +9,12 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-08-18-al-tajir-park-tower-platform-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
 ---
-
 # marcus.whibley@altajir.net
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -42,9 +41,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-08-18-al-tajir-park-tower-platform-discussion]] on 2026-08-18._
-Al Tajir Group, owner-side lead on the Park Tower Knightsbridge redevelopment; drove this call, controls operator selection and reports to Amer. Do not merge with the existing low-confidence people/marcus.md stub without checking - that stub came from unrelated meetings.
+- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+  - Evidence: s://app.fireflies.ai/view/01M09VFE20N8H8HVZN10F1C216) --- ## Summary Janus Digital met Marcus Whibley of Al Tajir Group, the owner of Park Tower in Knightsbridge, for a first explo

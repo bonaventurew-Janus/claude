@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: To-do — Tuesday 15 September 2026
+source_url: 
+authors: []
+captured_at: "2026-09-15T08:33:21Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: 2026-09-15-inbox-triage-todo.md
+swept_at: "2026-09-15T08:33:21Z"
+---
+
 # To-do — Tuesday 15 September 2026
 
 Inbox triage · Bonaventure Wong · London week

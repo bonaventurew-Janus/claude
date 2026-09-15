@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-09-finance, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
+sources: [2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-09-finance, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,10 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
+- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+  - Evidence: attachments, with a cadence for repeat reminders. - Depends / related: Needs IT input (Andrey Timokhov) and slots into the existing onboarding programme. - Owner reasoning: Michael
+- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+  - Evidence: om account, so the individual owner cannot be attributed from the transcript. Most likely Andrey Timokhov, but this needs confirmation before it is assigned in a task system. - Par
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]],
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

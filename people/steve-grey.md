@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-10-two-pillar-organisational-strategy]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-10-two-pillar-organisational-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+  - Evidence: t. (owner: @bonaventure-wong; horizon: quarter) - Next quarter's parallel workstream with Steve Grey is a client onboarding portal covering the whole journey from BIM intake throug
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
   - Evidence: ed on Monday. - @bonaventure-wong Spend time with Jehad and Michael on his return and get Steve Grey set up with the tools and infrastructure. - @bonaventure-wong Meet Jono Austin
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

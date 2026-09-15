@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Scope tax work to the Cayman holdco and its subsidiaries, not the upstream family structure
 
 ## Decision
@@ -36,3 +35,7 @@ Ann repeatedly flagged that the shareholder layer above the holdco was outside h
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

@@ -7,7 +7,7 @@ updated: 2026-05-18
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-18-ai-native-ceo]
+sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-18-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

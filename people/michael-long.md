@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
+sources: [2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+  - Evidence: tps://app.fireflies.ai/view/01KZB3VH9PYF5ZZ6M857DZ3P4Y) --- ## Summary Bonaventure and Michael Long opened on two security items: Bonaventure's phone was snatched from his hand whi
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+  - Evidence: s://app.fireflies.ai/view/01KZZPNCRZ31CCZJH1737X6K2R) --- ## Summary Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role sp
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
   - Evidence: d into the finance model. - Depends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suit
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

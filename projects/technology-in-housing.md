@@ -7,7 +7,7 @@ updated: 2026-07-28
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
+sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Joyce takes over the anchor Singapore prospect relationship
 
 ## Decision
@@ -36,3 +35,7 @@ The introduction has already landed and the counterparty is engaging seriously, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`

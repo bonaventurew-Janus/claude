@@ -6,8 +6,8 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 status: awaiting-owner-ruling
+related: [vault-maintenance-review]
 ---
-
 # People-graph cleanup proposal (2026-09-15)
 
 **Scope:** 200 pages under `people/`. 157 are unfilled stubs.
@@ -277,3 +277,8 @@ Monaghan; Matthew Lai vs Matt Castro Da Silva) — split them, do not collapse.
 3. Re-run `link-people-evidence.py --apply` and `backlink-sources-to-entities.py`.
 4. Only then run the Phase 6.6 person stub-fill backfill.
 
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/review-queue-people-graph-cleanup-2026-09-15.md`
+
+Answer is required:
