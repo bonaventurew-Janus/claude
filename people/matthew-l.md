@@ -4,7 +4,7 @@ title: matthewl
 slug: matthew-l
 created: 2026-08-17
 updated: 2026-08-17
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

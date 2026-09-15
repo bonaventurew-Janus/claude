@@ -611,7 +611,7 @@ fundamental difference in the nature of modern value creation. The
 
 commercial sector does not process physical crude oil; it processes
 
-data, manages global finance, and provides high-tier services. Its
+data, manages global 2026-06-09-finance, and provides high-tier services. Its
 
 primary, irreducible "raw material" is electricity.
 

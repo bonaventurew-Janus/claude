@@ -4,7 +4,7 @@ title: Sally Airwallex
 slug: sally-airwallex
 created: 2026-08-04
 updated: 2026-08-04
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

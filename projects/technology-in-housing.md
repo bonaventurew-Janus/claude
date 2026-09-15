@@ -6,7 +6,7 @@ created: 2026-07-28
 updated: 2026-07-28
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department

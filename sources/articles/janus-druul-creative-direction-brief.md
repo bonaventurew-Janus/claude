@@ -10,7 +10,7 @@ audience: department
 dept_scope: [office-of-ceo]
 sensitivity: dept
 sensitivity_confidence: 0.9
-sensitivity_reason: "Internal brand/marketing alignment brief; no PII, finance, HR, or confidential deal terms. Vendor (Druul) contacts only."
+sensitivity_reason: "Internal brand/marketing alignment brief; no PII, 2026-06-09-finance, HR, or confidential deal terms. Vendor (Druul) contacts only."
 authors: ["Bonaventure Wong"]
 vendor: druul-creative
 language: en

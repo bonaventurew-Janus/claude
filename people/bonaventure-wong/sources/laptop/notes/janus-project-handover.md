@@ -142,7 +142,7 @@ UAE (HQ/R&D), Singapore (APAC commercial HQ, primary activation market, lighthou
 
 ## 8. Current state (as of last working session)
 
-- **Singapore activation:** Joyce Woo live as Singapore CEO; Keppel rollout at 34 buildings live (pathway to 50); MAS relationship active (Eugene Goh); positioning Janus data as auditable, verifiable infrastructure for the finance sector.
+- **Singapore activation:** Joyce Woo live as Singapore CEO; Keppel rollout at 34 buildings live (pathway to 50); MAS relationship active (Eugene Goh); positioning Janus data as auditable, verifiable infrastructure for the 2026-06-09-finance sector.
 - **Brand architecture:** CMO briefs v2/v3 delivered to Andrew (two-layer architecture above). Naming + Verified Data label open.
 - **Commercial messaging:** "Delta Profit" / "Value Share" owned; "Fee" banned. Andrew aligning messaging.
 - **Corporate governance:** PwC due diligence underway (Ann Greed coordinating). Revenue model (three-part: platform fee + cost recovery + 30% outcome-based) and entity structure require consistent representation. PE-risk framing on registered-address compliance coordinated with EY/Mohamed.

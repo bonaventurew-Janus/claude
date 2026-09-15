@@ -6,7 +6,7 @@ created: 2026-09-09
 updated: 2026-09-09
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: joyce-woo
 sources: [2026-09-09-pag-singapore-poc-next-steps]

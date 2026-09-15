@@ -41,7 +41,7 @@ people/bonaventure-wong/
 ## Operating Rules
 
 - Treat `people/bonaventure-wong/sources/` and `sources/meetings/` as department-visible once pushed.
-- Keep credentials, salary, HR, legal, health, family, personal finance, journals, 1:1 manager notes, and uncertain sensitivity items in `private/`.
+- Keep credentials, salary, HR, legal, health, family, personal 2026-06-09-finance, journals, 1:1 manager notes, and uncertain sensitivity items in `private/`.
 - Do not move private items back into shared folders unless Bonaventure Wong explicitly confirms they are safe for department visibility.
 - Use the shared root folders for durable department knowledge extracted from sources: decisions, projects, processes, vendors, concepts, and top-level people stubs.
 - Prefer linking to sources over copying long passages.

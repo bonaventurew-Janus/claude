@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, 2026-06-10-strategic-planning-marketing-recruitment, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan, company-setup-weekly-deck-pptx]
+sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-09-14-ceo-roundtable, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-strategic-planning-marketing-recruitment, company-setup-weekly-deck-pptx, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,14 +39,16 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
+- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[swot-janus-digital-in-the-singapore-market]] — `people/bonaventure-wong/sources/laptop/pdfs/swot-janus-digital-in-the-singapore-market.md`
 - [[vrio-janusd-sg]] — `people/bonaventure-wong/sources/laptop/pdfs/vrio-janusd-sg.md`
@@ -56,4 +58,3 @@ Project stub. Replace this notice with real content as the project develops.
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
 - [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
 - [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
-- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`

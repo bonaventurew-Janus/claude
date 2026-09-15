@@ -182,7 +182,7 @@ _Updated: 2026-09-06_
 - [pag](vendors/pag.md) — PAG is an Asia-Pacific private-equity / real-asset investor and, from Janus's side, a client prospect rather than a supp… [active, medium]
 - [palantir](vendors/palantir.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [passive-logic](vendors/passive-logic.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [pathfin](vendors/pathfin.md) — PathFin is the Monetary Authority of Singapore's (MAS) UK-Singapore initiative for the application of AI in finance. Following… [active, 0.5]
+- [pathfin](vendors/pathfin.md) — PathFin is the Monetary Authority of Singapore's (MAS) UK-Singapore initiative for the application of AI in 2026-06-09-finance. Following… [active, 0.5]
 - [patrimium-mfo](vendors/patrimium-mfo.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [payspace](vendors/payspace.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [pci-dss](vendors/pci-dss.md) — PCI DSS (Payment Card Industry Data Security Standard) is an information-security compliance standard. In Janus's context it is… [active, 0.5]
@@ -266,7 +266,7 @@ _Updated: 2026-09-06_
 ## Departments
 
 - [engineering](entities/departments/engineering.md) — (Stub - auto-created from references. Pending enrichment.)
-- [finance](entities/departments/finance.md) — (Stub - auto-created from references. Pending enrichment.)
+- [2026-06-09-finance](entities/departments/2026-06-09-finance.md) — (Stub - auto-created from references. Pending enrichment.)
 - [marketing](entities/departments/marketing.md) — (Stub - auto-created from references. Pending enrichment.)
 - [office-of-ceo](entities/departments/office-of-ceo.md) — The Office of the CEO at Janus Digital, led by **[[bonaventure-wong]]**. Coordinates company strategy, fundraising, market expansion (UK,…
 
@@ -617,9 +617,9 @@ _Updated: 2026-09-06_
 - [2026-04-01-uk-one-model-not-firewalled](decisions/2026-04-01-uk-one-model-not-firewalled.md) — In the UK, Janus will go to market as the full single Janus model rather than firewalling it… [resolved, high]
 - [2026-04-01-uk-second-standalone-market](decisions/2026-04-01-uk-second-standalone-market.md) — Janus will stand up the UK as its next standalone market (after Singapore) on the same one-model template,… [resolved, high]
 - [2026-04-06-asana-not-ai-tool-excluded-from-registry](decisions/2026-04-06-asana-not-ai-tool-excluded-from-registry.md) — Asana stays out of the AI tool registry because it is not an AI tool, but its current… [resolved, high]
-- [2026-04-06-hold-ai-office-help-on-xero-one-week](decisions/2026-04-06-hold-ai-office-help-on-xero-one-week.md) — The AI Office will not help augment the finance person's Xero setup this week; they wait one week… [resolved, high]
+- [2026-04-06-hold-ai-office-help-on-xero-one-week](decisions/2026-04-06-hold-ai-office-help-on-xero-one-week.md) — The AI Office will not help augment the 2026-06-09-finance person's Xero setup this week; they wait one week… [resolved, high]
 - [2026-04-06-n8n-and-nemo-claw-for-automation-and-agents](decisions/2026-04-06-n8n-and-nemo-claw-for-automation-and-agents.md) — n8n was chosen for workload/workflow automation and Nemo Claw (NVIDIA's hardened OpenClaw) for running enterprise agents [resolved, medium]
-- [2026-04-07-ann-greed-finance-role-access](decisions/2026-04-07-ann-greed-finance-role-access.md) — Bonaventure upgraded Ann Greed's account to a finance role so she has permission to manage the Xero/Airwallex connection [resolved, medium]
+- [2026-04-07-ann-greed-finance-role-access](decisions/2026-04-07-ann-greed-finance-role-access.md) — Bonaventure upgraded Ann Greed's account to a 2026-06-09-finance role so she has permission to manage the Xero/Airwallex connection [resolved, medium]
 - [2026-04-07-ann-owns-xero-connection](decisions/2026-04-07-ann-owns-xero-connection.md) — Ann will take over finishing the Xero/Airwallex connection setup, since Bonaventure has to leave for a meeting [resolved, high]
 - [2026-04-07-certify-integrators-not-deploy-hardware](decisions/2026-04-07-certify-integrators-not-deploy-hardware.md) — Go to market by certifying and training third-party system integrators and engineers rather than deploying the company's own… [resolved, high]
 - [2026-04-07-localize-entities-per-market](decisions/2026-04-07-localize-entities-per-market.md) — Structure each market as a localized, independent entity (Singapore Singaporean, UK localized) rather than having investors put money… [resolved, medium]
@@ -752,7 +752,7 @@ _Updated: 2026-09-06_
 - [2026-06-08-senior-generalist-marketing-roles](decisions/2026-06-08-senior-generalist-marketing-roles.md) — Andrew will hire the two new marketing roles as senior-manager-level generalists rather than portfolio marketers, broadening the remit [resolved, medium]
 - [2026-06-09-1password-review](decisions/2026-06-09-1password-review.md) — IT will evaluate whether 1Password is cost-justified or if cheaper password manager alternatives should be used for non-admin… [resolved, medium]
 - [2026-06-09-budget-first-sheet](decisions/2026-06-09-budget-first-sheet.md) — Budget will include a dedicated first sheet showing per-seat onboarding costs that drive the monthly budget calculation tied… [resolved, high]
-- [2026-06-09-budget-review-process](decisions/2026-06-09-budget-review-process.md) — Implement budget checking at each invoice approval; Michael supports finance to ensure expenses correlate with approved budgets; departments… [resolved, high]
+- [2026-06-09-budget-review-process](decisions/2026-06-09-budget-review-process.md) — Implement budget checking at each invoice approval; Michael supports 2026-06-09-finance to ensure expenses correlate with approved budgets; departments… [resolved, high]
 - [2026-06-09-capital-land-poc-extension](decisions/2026-06-09-capital-land-poc-extension.md) — Extend Capital Land POC to year-end with alternating weekly device control with Johnson Control, add new deliverables (AI… [resolved, high]
 - [2026-06-09-fireflies-debug](decisions/2026-06-09-fireflies-debug.md) — Michael will investigate Fireflies reliability issues; if unresolved, team will evaluate Whisper as alternative [resolved, medium]
 - [2026-06-09-hiring-strategy-per-market](decisions/2026-06-09-hiring-strategy-per-market.md) — Don't hire multiple people simultaneously; start with Singapore market, can recruit from London talent pool, and scale regionally… [resolved, high]
@@ -770,7 +770,7 @@ _Updated: 2026-09-06_
 - [2026-06-10-introduce-evp-engineering](decisions/2026-06-10-introduce-evp-engineering.md) — Bitdeer will introduce their new EVP of Engineering to Bonaventure and the platform partner as the right person… [resolved, high]
 - [2026-06-10-introduce-malaysia-team-member](decisions/2026-06-10-introduce-malaysia-team-member.md) — Bitdeer will also introduce the team member in charge of their Malaysia operation and deployment [resolved, high]
 - [2026-06-10-lead-with-financial-data-layer](decisions/2026-06-10-lead-with-financial-data-layer.md) — The commercial entry point for all current prospects (Lippo, Star Hill, Bitdeer) is the financial data layer directed… [resolved, high]
-- [2026-06-10-marketing-roles-expansion](decisions/2026-06-10-marketing-roles-expansion.md) — Approve hiring of two senior marketing roles with analyst/finance/ops/tech expertise prioritizing UK talent pool, with Singapore as primary… [resolved, high]
+- [2026-06-10-marketing-roles-expansion](decisions/2026-06-10-marketing-roles-expansion.md) — Approve hiring of two senior marketing roles with analyst/2026-06-09-finance/ops/tech expertise prioritizing UK talent pool, with Singapore as primary… [resolved, high]
 - [2026-06-10-messaging-framework-delivery](decisions/2026-06-10-messaging-framework-delivery.md) — Messaging framework must be completed this week with 2 distinct strategic directions presented for executive decision-making [resolved, high]
 - [2026-06-10-multi-listing-option-kept-open](decisions/2026-06-10-multi-listing-option-kept-open.md) — The preferred exit path remains a consolidated global listing, but per-market or regional listings are kept open as… [resolved, medium]
 - [2026-06-10-no-local-marketing-hire](decisions/2026-06-10-no-local-marketing-hire.md) — Local markets will not have a marketing function; the need at local level is an office manager /… [resolved, high]
@@ -779,7 +779,7 @@ _Updated: 2026-09-06_
 - [2026-06-10-phase1-free-phase2-charged](decisions/2026-06-10-phase1-free-phase2-charged.md) — For the first phase of engagement the high-level financial intelligence layer will be offered as part of the… [resolved, high]
 - [2026-06-10-poc-before-full-portfolio-rollout](decisions/2026-06-10-poc-before-full-portfolio-rollout.md) — Every prospect must go through a POC before committing to deploy the platform across their full portfolio [resolved, high]
 - [2026-06-10-real-asset-intelligence-tagline](decisions/2026-06-10-real-asset-intelligence-tagline.md) — Both Bonaventure and Andrew aligned on 'Real Asset Intelligence' as the recommended tagline direction, accepting Druul's rationale for… [resolved, medium]
-- [2026-06-10-sector-driven-commercial-directors](decisions/2026-06-10-sector-driven-commercial-directors.md) — Commercial directors will be hired and organised by sector (e.g. hospitality, finance, shopping malls) rather than as generalists… [resolved, high]
+- [2026-06-10-sector-driven-commercial-directors](decisions/2026-06-10-sector-driven-commercial-directors.md) — Commercial directors will be hired and organised by sector (e.g. hospitality, 2026-06-09-finance, shopping malls) rather than as generalists… [resolved, high]
 - [2026-06-10-singapore-trip-aug10](decisions/2026-06-10-singapore-trip-aug10.md) — Singapore trip confirmed for Aug 10 (post-National Day) for roundtable and relationship building; do not wait for roundtable… [resolved, high]
 - [2026-06-10-target-operator-mapping](decisions/2026-06-10-target-operator-mapping.md) — Begin mapping 3 or more target operators across hospitality, data centers, hospitals, commercial, and manufacturing sectors for engagement… [resolved, high]
 - [2026-06-10-two-pillar-org-structure](decisions/2026-06-10-two-pillar-org-structure.md) — The local organisation will be structured around exactly two pillars — Commercial and Certification — with all other… [resolved, high]

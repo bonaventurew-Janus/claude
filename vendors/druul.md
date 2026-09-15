@@ -10,7 +10,7 @@ sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Druul
 

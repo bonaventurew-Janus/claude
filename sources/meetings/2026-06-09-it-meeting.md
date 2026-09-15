@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-09T09:10:13Z"
 parser_version: 3
-summary: "IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget alignment issues with finance"
+summary: "IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget alignment issues with 2026-06-09-finance"
 topics: [m365-licensing, budget-alignment, hardware-procurement, onboarding, device-management, subscription-review, fireflies-reliability]
 decisions: [2026-06-09-m365-approval-to-ann, 2026-06-09-laptop-contingency, 2026-06-09-budget-first-sheet, 2026-06-09-1password-review, 2026-06-09-fireflies-debug]
 action_items_count: 5
@@ -35,7 +35,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync. Discussed upcoming hardware needs for CLO and training hires, with laptop costs rising 50% and need for alternative vendors (Dell, ASUS). Team reviewed onboarding process improvements, Apple device management testing, subscription costs, and concerns about Fireflies reliability; Michael offered to debug Fireflies issues and Whisper mentioned as alternative.
+IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget alignment issues with 2026-06-09-finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync. Discussed upcoming hardware needs for CLO and training hires, with laptop costs rising 50% and need for alternative vendors (Dell, ASUS). Team reviewed onboarding process improvements, Apple device management testing, subscription costs, and concerns about Fireflies reliability; Michael offered to debug Fireflies issues and Whisper mentioned as alternative.
 
 ## Decisions
 
@@ -55,7 +55,7 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 
 ## 🎯 This week
 
-- @IT team Finalize and submit M365 payment to finance before licenses expire on Monday. (raised by @andrey-timokhov)
+- @IT team Finalize and submit M365 payment to 2026-06-09-finance before licenses expire on Monday. (raised by @andrey-timokhov)
 - @andrey-timokhov Begin testing Apple device management implementation on spare device.
 
 ## 🏔️ Long horizon

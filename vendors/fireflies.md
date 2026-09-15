@@ -6,7 +6,7 @@ created: 2026-01-30
 updated: 2026-01-30
 status: active
 confidence: low
-sources: [2026-08-04-finance-entity-structure-funding-review, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-05-12-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-06-12-druul-proposals, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-09-it-meeting, 2026-05-08-iso-implentation, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, 2026-04-29-joyce-call, 2026-04-06-ai-native-ceo, 2026-02-09-christos-bonaventure, 2026-01-30-janus-digital-singapore-cdd, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-04-finance-entity-structure-funding-review, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-09-it-meeting, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-04-27-marketing-ceo, 2026-04-06-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-11-25-janus-digital-group-meeting, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-05-12-ai-native-ceo, 2026-06-17-it-meeting, 2026-06-12-druul-proposals, 2026-05-08-iso-implentation, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-06-10-from-tacit-expertise-to-scalable-knowledge, 2026-06-08-ai-native-ceo, 2026-04-29-joyce-call, 2026-02-09-christos-bonaventure, 2026-01-30-janus-digital-singapore-cdd, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,36 +30,40 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
 - [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
 - [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
 - [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`

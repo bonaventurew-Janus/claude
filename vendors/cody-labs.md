@@ -10,7 +10,7 @@ sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-sin
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Cody Labs
 

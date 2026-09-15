@@ -5,8 +5,8 @@ slug: engineer-light
 created: 2026-06-11
 updated: 2026-06-11
 confidence: high
-sources: []
-related: [vault-maintenance-review]
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
+related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -20,9 +20,6 @@ The parallel to asset-light-operations: just as asset-light freed balance sheets
 The concept is the unifying lens behind the Janus platform and its commercial proposition: the same structural shift that reshaped ownership now applied to operations.
 
 ## Related concepts
+## Sources
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/concepts-engineer-light.md`
-
-Answer is required:
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`

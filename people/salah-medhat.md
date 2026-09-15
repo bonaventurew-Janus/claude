@@ -3,7 +3,7 @@ type: person
 title: Salah Medhat
 slug: salah-medhat
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,22 +12,23 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-15
 ---
 # Salah Medhat
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Community manager at [[wework]], covering the WeWork location that hosts Janus's office.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+External vendor contact. As of 2026-04-10, Salah is Janus's point of contact for office-services issues at the WeWork location — he joined a call with [[bonaventure-wong]] and WeWork's [[ganesh-rao]] to address diminished service levels (self-service coffee/pantry lapses and a conference-room door vibration/noise problem caused by an air-balancing issue in the floor's HVAC). Salah explained the HVAC issue was being worked on with an outside vendor and committed to a temporary fix while a permanent one was pursued, and to keeping Bonaventure updated on progress. He expected normal pantry/community service to resume the following Monday if conditions held.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[wework]] — vendor/office provider Salah represents
+- [[ganesh-rao]] — WeWork colleague who joined the same call
+- [[bonaventure-wong]] — Janus point of contact on this thread
 
 ## Sources
 

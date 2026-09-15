@@ -10,7 +10,7 @@ sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Pasigi
 

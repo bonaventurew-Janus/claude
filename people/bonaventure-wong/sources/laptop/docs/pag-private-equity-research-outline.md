@@ -227,7 +227,7 @@ Shan joined the organization to establish and lead the dedicated buyout
 
 business.<sup>1</sup> Shan is widely regarded as one of the most
 
-consequential dealmakers in the history of Asian finance. Prior to
+consequential dealmakers in the history of Asian 2026-06-09-finance. Prior to
 
 joining PAG, he served as a Senior Partner at the global private equity
 
@@ -1607,7 +1607,7 @@ decades to come.
 
 
 
-39. PAG invests in Key Safety Systems to finance acquisition of global
+39. PAG invests in Key Safety Systems to 2026-06-09-finance acquisition of global
 
     assets of Takata Corporation - Jones Day, accessed June 22, 2026,
 

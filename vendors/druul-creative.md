@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-11
 status: active
 confidence: medium
-sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-10-druul-creative-presentation, druul-creative-topics, jun-11-10-57-am-c1922fd5-c8d5, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-creative-presentation-7fa4679f-efc5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-17-druul-creative-work, 2026-06-12-druul-proposals, 2026-06-10-druul-creative-presentation, druul-creative-topics, jun-11-10-57-am-c1922fd5-c8d5, janus-digital-internal-messaging-guide-draft-v1-2, janus-digital-internal-messaging-guide-draft-v1-2-redline, druul-creative-presentation-ce8ea09f-9bbf, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: [druul-creative-brand-project, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Active. As of 2026-06-11, agency work was on pause pending Janus's decision on c
 
 ## Sources
 
+- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
 - [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
@@ -41,7 +42,6 @@ Active. As of 2026-06-11, agency work was on pause pending Janus's decision on c
 - [[janus-digital-internal-messaging-guide-draft-v1-2]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
 - [[janus-digital-internal-messaging-guide-draft-v1-2-redline]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2-redline.md`
 - [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
-- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
 - [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`

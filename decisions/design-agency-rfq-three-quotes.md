@@ -18,7 +18,7 @@ confidence: high
 
 ## Decision
 
-Andrew may proceed with his two shortlisted design agencies, but must add a third agency's itemized like-for-like pricing for ISO 9001 RFQ documentation before finance signs off.
+Andrew may proceed with his two shortlisted design agencies, but must add a third agency's itemized like-for-like pricing for ISO 9001 RFQ documentation before 2026-06-09-finance signs off.
 
 ## Why
 

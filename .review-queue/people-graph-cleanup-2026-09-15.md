@@ -6,7 +6,7 @@ captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
 status: awaiting-owner-ruling
-related: [vault-maintenance-review]
+related: []
 ---
 # People-graph cleanup proposal (2026-09-15)
 
@@ -276,9 +276,69 @@ Monaghan; Matthew Lai vs Matt Castro Da Silva) — split them, do not collapse.
    will now resolve these clusters on its own.
 3. Re-run `link-people-evidence.py --apply` and `backlink-sources-to-entities.py`.
 4. Only then run the Phase 6.6 person stub-fill backfill.
+## Addendum — 17:17 fire (2026-09-15)
 
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/review-queue-people-graph-cleanup-2026-09-15.md`
+The afternoon fire re-derived this proposal's conclusion independently before reading it,
+which is a good sign the detection is reproducible: of the 12 highest-evidence person
+stubs, the top 3 were meeting-room accounts (`jdg-cr02` ranked #1 on evidence) and the
+next were garble twins. New evidence gathered this fire:
 
-Answer is required:
+### New duplicate evidence (add to the merge proposal)
+
+- [ ] **`j-woo` → `joyce-woo`** — `people/j-woo.md`'s sole source (2026-03-05 Singapore
+      meeting) describes "a Singapore-based contact handling Janus's SG setup"; `joyce-woo`
+      states verbatim "Owned the Singapore 'setup in a box' workstream at launch" and that
+      she was engaged before her May 2026 full-time start. Same surname, geography,
+      department and workstream. A third page, `people/myjwoo-gmail.md`, was already
+      flagged as the same person via personal Gmail alias. Stub-fill was **held** on
+      `j-woo` for this reason.
+- [ ] **`jdg-cr02` has absorbed a real person's identity.** Its `aliases:` list contains
+      `m meyer` / `m-meyer` alongside `fireflies notetaker`. So deleting the room account
+      would also delete the only trace of "M Meyer", who appears in
+      `2026-04-03-janus-intro` offering an introduction to Richard Bloxham (JLL).
+      **Before deleting `jdg-cr02`, split "M Meyer" out to their own page.**
+      This fire removed the `[[jdg-cr02]]` wikilinks from the newly filled
+      `people/richard-bloxham.md` so the fill does not entrench the room-as-person error.
+
+### Bad backlinks found (source lists contain false positives)
+
+- [ ] `people/shanley.md` cites `2026-04-30-interview-for-the-role-of-cco-alastair`, but
+      that meeting never mentions Shanley — it matched on the attendee slug
+      `shanley-lucasash`, which resolves to `shanley@lucasash.com`, an email address, not
+      a person. Substring matching on a first name is producing phantom evidence.
+- [ ] `people/alexander.md` cites `hgtft-neurips2025`, an academic PDF whose reference
+      list contains "Alexander Skabardonis", an unrelated traffic researcher.
+
+Both inflate `source_count`, which is what the stub-fill queue ranks on — so phantom
+evidence actively promotes the worst pages to the front of the fill queue.
+
+### The same garbling affects `vendors/`, not just `people/`
+
+- [ ] `vendors/equinox.md` and `vendors/equinix.md` both exist as low-confidence stubs and
+      appear to be the same UK infrastructure fund (Hugh, founder/CEO). Recommend the
+      dedupe pass be widened beyond `people/`.
+- [ ] **One company has already minted FIVE garbled vendor pages.** The acquired Chinese
+      company exists in `vendors/` as all of: `persegi.md`, `persegian.md`, `persegy.md`,
+      `persige.md`, `persuke.md` — and **not one of them is the correct spelling.**
+      The real name is **Persagy**, confirmed by two independent non-transcript sources:
+      a Fireflies recording titled literally `Persagy .m4a`, and human-authored briefs
+      (`briefs/janus-architect-subscription-structure.md`, the Janus handover docs) which
+      spell it "Persagy" throughout.
+      Suggested canonical: create `vendors/persagy.md`, merge the five variants into it,
+      and rewrite their wikilinks. **Not applied — merges rewrite links and need your
+      ruling.** The 17:17 fire normalised `persegi`/`persige` to `persagy` in the meeting
+      digests it applied, so it did not mint a sixth variant.
+
+      This is the clearest demonstration that the dedupe problem is **not people-specific**:
+      one mis-transcribed proper noun becomes one new page per transcription variant, in
+      whichever folder the parser routes it to.
+
+### What this fire did fill
+
+Nine person pages were filled — deliberately chosen to be disjoint from every cluster in
+`review/people-identity/2026-09-11-people-identity-merge-proposal.md` and from every room
+account listed above: `michael-long`, `ivan`, `ryan-tan`, `richard-bloxham`,
+`mohammad-shahbaz-alam`, `rishipal-singh`, `salah-medhat`, `susie`, `hugh`.
+Three self-skipped on encountering ambiguity (`j-woo`, `alexander`, `shanley`).
+If you would rather hold *all* stub-fill until the merge is ruled on, these nine are
+individually revertible — each carries `stub_filled_at: 2026-09-15`.

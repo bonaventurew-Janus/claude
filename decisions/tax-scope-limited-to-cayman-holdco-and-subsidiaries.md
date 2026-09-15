@@ -22,7 +22,7 @@ Ann's tax and participation-exemption analysis is scoped to the Cayman IPO holdi
 
 ## Why
 
-Ann repeatedly flagged that the shareholder layer above the holdco was outside her remit and said she felt uncomfortable examining it. Bonaventure drew the line at the IPO entity: the upstream structure is family and investor ownership, while the tax and compliance exposure Finance must manage sits at the holdco and below. This bounds the finance workstream and avoids Ann duplicating work that belongs with legal and the family office.
+Ann repeatedly flagged that the shareholder layer above the holdco was outside her remit and said she felt uncomfortable examining it. Bonaventure drew the line at the IPO entity: the upstream structure is family and investor ownership, while the tax and compliance exposure Finance must manage sits at the holdco and below. This bounds the 2026-06-09-finance workstream and avoids Ann duplicating work that belongs with legal and the family office.
 
 ## Evidence
 

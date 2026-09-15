@@ -265,7 +265,7 @@ counterparties.
 
 
 
-This role sits at the intersection of institutional real estate finance
+This role sits at the intersection of institutional real estate 2026-06-09-finance
 
 and Janus Digital’s AI-powered PropTech platform, requiring the
 
@@ -705,7 +705,7 @@ the fourth year.
 
 
 
-- Bachelor’s degree in finance, Real Estate, Economics, or related
+- Bachelor’s degree in 2026-06-09-finance, Real Estate, Economics, or related
 
   discipline from a top-tier institution
 

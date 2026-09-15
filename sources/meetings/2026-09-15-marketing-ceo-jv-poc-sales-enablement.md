@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane]
 duration_min: 43
 fireflies_id: 01M2HWGSJ6BMBNBB1QVD3CYT3T
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T08:30:13Z"
@@ -21,8 +21,8 @@ decisions: [technical-poc-first-commercial-in-parallel, bank-grade-vault-standar
 action_items_count: 10
 confidence_overall: high
 original_title: Marketing -CEO
-related: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-03-oue-janus-platform-pitch-poc-terms]
-child_meetings: [2026-09-11-bonaventure-andrew-competitor-comparison]
+related: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-03-oue-janus-platform-pitch-poc-terms]
+child_meetings: [2026-09-11-marketing-competitive-analysis-criteria-format]
 ---
 
 # Marketing-CEO Sync: JV POC and Sales Enablement
@@ -204,7 +204,7 @@ Bonaventure Wong and Andrew Soane covered the Keppel joint-venture POC, the sale
 
 ## Related meetings
 
-- follow-up: [[2026-09-11-bonaventure-andrew-competitor-comparison]] — Andrew reported back on the competitor comparison piece he revised after that session, and Bonaventure had still only seen the earlier placeholder version
+- follow-up: [[2026-09-11-marketing-competitive-analysis-criteria-format]] — Andrew reported back on the competitor comparison piece he revised after that session, and Bonaventure had still only seen the earlier placeholder version
 - related: [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — Bonaventure referenced the Green Mark certification validity incident that occurred on the OUE call
 
 ---

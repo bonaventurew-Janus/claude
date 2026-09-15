@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-ceo-roundtable, 2026-07-10-finance-budget-entity-structure-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-04-13-marketing, 2026-04-08-bonaventureahmed, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-01-01-wanda-saas-deal-white-label-strategy, janus-project-handover, janus-knowledge-handover, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-04-13-marketing, 2026-04-08-bonaventureahmed, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,12 +30,15 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`

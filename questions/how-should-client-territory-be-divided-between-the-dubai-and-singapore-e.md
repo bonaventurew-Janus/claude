@@ -28,7 +28,7 @@ It determines revenue booking per entity, commission and incentive design, and w
 
 ## Expected Answer
 
-A written territory policy assigning markets or account types to each entity, agreed with finance for revenue recognition.
+A written territory policy assigning markets or account types to each entity, agreed with 2026-06-09-finance for revenue recognition.
 
 ## Answer
 

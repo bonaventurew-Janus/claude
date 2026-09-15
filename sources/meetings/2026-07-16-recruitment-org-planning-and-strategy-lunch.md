@@ -74,7 +74,7 @@ Recorded in person. First half: a review with the in-house recruiter of the open
 - **Corporate structure:** UAE entity owns IP 100%, outside China/HK/Macau; local investors own local-market entities (franchised local model → independence/geopolitical hedge); UAE region paused until early next year after the Feb missile-over-UAE event; tech hub still intended to be UAE. (Jehad)
 - **Vatic Labs (Abu Dhabi, agentic-AI trading platform)** — Jehad sits on the board; chief AI officer **Li Deng** (ex-Microsoft global chief AI, ex-Citadel); board member **Howard Morgan** (RenTech / Medallion founder). Advisory board forming to build the Janus model further; ">$100M spent" on the underlying 15-yr / 4th-gen tech model. (Jehad)
 - **Prospective HR hire (Speaker 4):** operator/HR generalist; oil & gas → telco → pharma-tech; ex-Free (raised >$100M, COVID success), ex-"Monday" (telco OTT marketplace, toxic subscription revenue he cleaned up), ex-Marais/Mireille (fintech/blockchain; hired an ex-IBM-Watson engineer "Marco" and white-labelled a BambooHR-style HRIS). Middlesbrough-born, Dubai-based since early 20s, divorced, parents in Spain. Pitched a per-employee "second brain" concept that aligns with Janus's knowledge engine. Crossed paths via recruiter "Manuel". (Speaker 4)
-- **Internal AI/HR:** built own HR system from scratch; finance run by one person on a single platform; knowledge engine already auto-creates Monday.com tasks from ingested recordings. (Jehad)
+- **Internal AI/HR:** built own HR system from scratch; 2026-06-09-finance run by one person on a single platform; knowledge engine already auto-creates Monday.com tasks from ingested recordings. (Jehad)
 
 ## Open questions
 

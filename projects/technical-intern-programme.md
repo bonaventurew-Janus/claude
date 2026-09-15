@@ -6,7 +6,7 @@ created: 2026-08-10
 updated: 2026-08-10
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-10-ceo-marketing-white-paper-and-hiring]
 related: []
 audience: department

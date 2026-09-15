@@ -1933,7 +1933,7 @@ visionary in its scope and ruthless in its execution.
 
 
 
-55. AI as finance pain reliever: Tabs CFO, accessed March 26, 2026,
+55. AI as 2026-06-09-finance pain reliever: Tabs CFO, accessed March 26, 2026,
 
     [<u>https://www.cfodive.com/news/ai-finance-pain-reliever-tabs-cfo-otc-agenticai-accounting/815465/</u>](https://www.cfodive.com/news/ai-finance-pain-reliever-tabs-cfo-otc-agenticai-accounting/815465/)
 

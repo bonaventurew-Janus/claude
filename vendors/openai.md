@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-31-ai-native-ceo, 2026-02-19-sweden-call, 2026-05-11-simar-bonaventure, ai-ipo-comps-analysis-request]
+sources: [2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-02-19-sweden-call, 2026-05-11-simar-bonaventure]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,8 +19,8 @@ In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market A
 
 ## Sources
 
-- [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
+- [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

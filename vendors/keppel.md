@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-10-singapore-investor-client-trip-planning, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-finance-budget-entity-structure-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-09-jll-ceo, 2026-03-27-meeting-to-discuss-assessment-report-simon, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-25-rhc-janus, 2026-02-19-sweden-call, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-17-druul-creative-work, 2026-05-04-townhall, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-22-stanley, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-12-marketing-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-singapore-ceo, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-27-tax-advice-janus-digital, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, ai-marketing-strategy-for-cmo, janus-project-handover, janus-knowledge-handover, janus-uk-onepager-feb-1826, janus-digital-chief-legal-officer-jd-2, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-10-singapore-investor-client-trip-planning, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-08-pag-real-assets-ai-platform-intro]
 related: [keppel-poc, keppel-bim-certification, keppel-key-account, meos, poc-journey, oue]
 audience: department
 captured_by: bonaventure-wong
@@ -45,53 +45,53 @@ Two prospect meetings on 2026-09-03 used Keppel South Central as the live demo a
 
 ## Sources
 
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[ai-marketing-strategy-for-cmo]] — `people/bonaventure-wong/sources/laptop/pdfs/ai-marketing-strategy-for-cmo.md`
+- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+- [[janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
+- [[janus-digital-chief-legal-officer-jd-2]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-legal-officer-jd-2.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
 - [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
 - [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `sources/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
-- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
-- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
-- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

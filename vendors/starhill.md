@@ -10,7 +10,7 @@ sources: [2026-08-10-singapore-investor-client-trip-planning]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Starhill
 

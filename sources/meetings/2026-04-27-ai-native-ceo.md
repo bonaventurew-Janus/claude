@@ -116,7 +116,7 @@ Bonaventure and Michael discussed how to digitize Janus's business processes as 
 
 - Person: [[simon-tarskih]] — ISO programme facilitator; Bonaventure meeting him next day to agree ISO standards and tooling
 - Person: [[andrew-soane]] — marketing lead who must run the CRM/agency RFQ and present to Finance
-- Person: [[ann-greed]] — told to get the RFQ process going for finance
+- Person: [[ann-greed]] — told to get the RFQ process going for 2026-06-09-finance
 - Person: [[lysander]] — infrastructure team member suspected of generating the unexplained Anthropic API charges
 - Vendor: [[hostinger]] — hosting vendor for the development server
 - Vendor: [[airwallex]] — expense/payment system to be documented under ISO

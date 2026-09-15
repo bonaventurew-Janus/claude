@@ -4,7 +4,7 @@ title: Single Keppel master contract owned in Singapore with per-market SOWs
 slug: keppel-master-contract-per-market-sows
 created: 2026-08-17
 updated: 2026-08-17
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong

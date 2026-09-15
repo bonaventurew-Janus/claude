@@ -4,7 +4,7 @@ title: Re-sequence the transition plan into incremental chunks
 slug: resequence-in-housing-plan-into-increments
 created: 2026-07-28
 updated: 2026-07-28
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: jon-austin
 decided_by: jon-austin

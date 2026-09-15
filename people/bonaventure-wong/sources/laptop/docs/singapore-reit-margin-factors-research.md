@@ -131,7 +131,7 @@ Distributable Income is characterized by multiple points of structural
 
 and financial "leakage." Distributable Income is derived by taking the
 
-NPI and deducting corporate-level expenses—most notably finance costs
+NPI and deducting corporate-level expenses—most notably 2026-06-09-finance costs
 
 (interest expenses on debt), external management fees, trustee fees, and
 
@@ -491,7 +491,7 @@ revolving around the cost of debt. Commercial real estate is an
 
 intrinsically capital-intensive industry, and S-REITs rely heavily on
 
-continuous access to external debt markets to finance portfolio
+continuous access to external debt markets to 2026-06-09-finance portfolio
 
 acquisitions, execute asset enhancement initiatives (AEIs), and smooth
 
@@ -515,7 +515,7 @@ Federal Funds Rate and the Singapore Overnight Rate Average (SORA),
 
 exercises profound and immediate control over S-REIT distributable
 
-income. S-REITs typically finance their acquisitions utilizing a mix of
+income. S-REITs typically 2026-06-09-finance their acquisitions utilizing a mix of
 
 equity and debt, with the debt portion frequently pegged to floating
 

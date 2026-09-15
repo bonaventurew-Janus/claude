@@ -1,5 +1,5 @@
 ---
-title: "Anthropic looks to set up shop in Singapore, fill roles from finance to product support"
+title: "Anthropic looks to set up shop in Singapore, fill roles from 2026-06-09-finance to product support"
 source: "https://www.businesstimes.com.sg/startups-tech/technology/anthropic-looks-set-shop-singapore-fill-roles-finance-product-support"
 author:
   - "[[Sarah Koh]]"
@@ -22,13 +22,13 @@ The startup has GIC as one of its major financial backers
 
 \[SINGAPORE\] Anthropic, the San Francisco-based research firm behind the popular artificial intelligence tool Claude, is looking to set up a presence in Singapore.
 
-On Jun 4, the careers page on its website advertised four open positions here that span finance, product support and economic research.
+On Jun 4, the careers page on its website advertised four open positions here that span 2026-06-09-finance, product support and economic research.
 
 Its international expansion into Singapore follows similar moves made by the likes of OpenAI and Google DeepMind, which have set up labs here to support AI adoption within the local industry and accelerate development of frontier AI models.
 
 One of the positions advertised on Anthropic’s website is Asia-Pacific head of accounting to build and run its regional corporate accounting function.
 
-This new role will report to the head of international accounting in the firm’s Dublin office. This person in Singapore will build and lead a regional accounting and finance operations team across multiple Asia-Pacific locations.
+This new role will report to the head of international accounting in the firm’s Dublin office. This person in Singapore will build and lead a regional accounting and 2026-06-09-finance operations team across multiple Asia-Pacific locations.
 
 Anthropic, which has Singapore’s sovereign wealth fund GIC as one of its major financial backers, has also advertised for two product support specialist positions. They will be expected to become experts in Anthropic’s product range and provide user support.
 

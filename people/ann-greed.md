@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-04-finance-entity-structure-funding-review, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-05-19-finance, 2026-05-12-finance, 2026-06-09-it-meeting, 2026-04-13-marketing, 2026-04-07-finance-ceo, janus-thread-handoff, janus-project-handover, janus-knowledge-handover]
+sources: [2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-06-09-finance, 2026-06-09-it-meeting, 2026-05-19-finance, 2026-05-12-finance, 2026-04-07-finance-ceo, janus-project-handover, janus-knowledge-handover, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-04-13-marketing, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -22,7 +22,7 @@ Financial Controller at Janus. Internal handover notes (`janus-thread-handoff`, 
 
 ## Context
 
-Ann is an internal teammate and the operational owner of Janus's finance stack. As of 2026-04-07, Bonaventure Wong upgraded her account to a finance role in Xero so she could complete the Airwallex bank-feed and expense-integration setup herself ([[ann-greed-finance-role-access]], [[ann-owns-xero-connection]]). Through May 2026 she ran the [[xero]] month-end close, reconciled banks, and worked with Bonaventure to structure the company [[company-budget-forecast]] as one tab per department (HQ & corporate, marketing, finance, legal & compliance, training & certification, the AI office, technology, PJ office, HR, plus per-country Singapore/UK tabs). She also owns [[capital-raising]] bookkeeping mechanics — e.g. splitting the UK GBP 5M raise into development/R&D and working-capital buckets — and runs the salary batch transfer, including paying staff with local bank accounts (Euclid Wong, Michael Bruck) in local currency to cut conversion fees. In the 2026-05-19 finance session she and Bonaventure disabled automatic bill import from [[xero]] into [[airwallex]] after it created spurious payment dues, and agreed to restructure accounting so each market (Global, Singapore, Japan, UK) is its own entity rolling up to one consolidated trial balance, staying on Xero rather than adding manual finance headcount. She is also the point of contact for other departments' vendor and licensing approvals: in the 2026-06-09 IT meeting, Bonaventure directed IT to route Microsoft 365 licensing approval through Ann in Finance rather than CEO sign-off ([[m365-approval-to-ann]]), because IT's budget and actuals were out of sync. She onboarded marketing lead Andrew Soane onto [[airwallex]] and reviews the marketing budget with him. Other named outstanding items she owns include chasing the [[wework]] office invoice, the [[kpmg]] NDA logistics, and allocating the Singapore [[aws]] cost with a 90/10 split.
+Ann is an internal teammate and the operational owner of Janus's 2026-06-09-finance stack. As of 2026-04-07, Bonaventure Wong upgraded her account to a 2026-06-09-finance role in Xero so she could complete the Airwallex bank-feed and expense-integration setup herself ([[ann-greed-finance-role-access]], [[ann-owns-xero-connection]]). Through May 2026 she ran the [[xero]] month-end close, reconciled banks, and worked with Bonaventure to structure the company [[company-budget-forecast]] as one tab per department (HQ & corporate, marketing, 2026-06-09-finance, legal & compliance, training & certification, the AI office, technology, PJ office, HR, plus per-country Singapore/UK tabs). She also owns [[capital-raising]] bookkeeping mechanics — e.g. splitting the UK GBP 5M raise into development/R&D and working-capital buckets — and runs the salary batch transfer, including paying staff with local bank accounts (Euclid Wong, Michael Bruck) in local currency to cut conversion fees. In the 2026-05-19 2026-06-09-finance session she and Bonaventure disabled automatic bill import from [[xero]] into [[airwallex]] after it created spurious payment dues, and agreed to restructure accounting so each market (Global, Singapore, Japan, UK) is its own entity rolling up to one consolidated trial balance, staying on Xero rather than adding manual 2026-06-09-finance headcount. She is also the point of contact for other departments' vendor and licensing approvals: in the 2026-06-09 IT meeting, Bonaventure directed IT to route Microsoft 365 licensing approval through Ann in Finance rather than CEO sign-off ([[m365-approval-to-ann]]), because IT's budget and actuals were out of sync. She onboarded marketing lead Andrew Soane onto [[airwallex]] and reviews the marketing budget with him. Other named outstanding items she owns include chasing the [[wework]] office invoice, the [[kpmg]] NDA logistics, and allocating the Singapore [[aws]] cost with a 90/10 split.
 
 ## Related
 
@@ -40,35 +40,35 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
 
 ## Sources
 
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+  - Evidence: w/01KX5FX3G8WA244MPV6W93VGEP) --- ## Summary Bonaventure Wong and financial controller Ann Greed ran their regular 2026-06-09-finance session in two halves: group entity and capita
 - [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
   - Evidence: Z63CYH4CNRWJQB3ZQ1DHE89) --- ## Summary Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term pay
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: /app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN) --- ## Summary Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Singapore, covering payments infrastr
 - [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-  - Evidence: ing at the Dubai business centre between Janus Digital's finance lead (recorded under the anng@janusd.com account, so almost certainly Ann Greed) and the external legal counsel act
+  - Evidence: Dubai business centre between Janus Digital's 2026-06-09-finance lead (recorded under the anng@janusd.com account, so almost certainly Ann Greed) and the external legal counsel act
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
   - Evidence: ase Exit and Payroll Release **Date:** 2026-08-11 **Attendees:** [[Bonaventure Wong]], [[Ann Greed]], [[bonaventure-wong]], [[ann-greed]] **Duration:** 34 min **Fireflies:** [origi
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
-  - Evidence: w/01KX5FX3G8WA244MPV6W93VGEP) --- ## Summary Bonaventure Wong and financial controller Ann Greed ran their regular finance session in two halves: group entity and capital structure
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: usd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: reyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
   - Evidence: irwallex reconciliation and treasury consolidation **Date:** 2026-06-09 **Attendees:** [[Ann Greed]], [[Bonaventure Wong]], [[ann-greed]], [[bonaventure-wong]] **Duration:** 58 min
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: /app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN) --- ## Summary Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the
+- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+  - Evidence: dget alignment issues with 2026-06-09-finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex boo
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KQV8874TQ11M766F5XDYPAMG) --- ## Summary Ann Greed walked Bonaventure Wong through a draft company budget/forecast workbook, agreeing
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
-  - Evidence: ats) and budget alignment issues with finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: o fix inconsistent logo deployment. - @bonaventure-wong Onboard Andrew onto Airwallex via Ann Greed and confirm his London arrival date. - @team Sit down to define the marketing bu
 - [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
   - Evidence: /app.fireflies.ai/view/01KNKJGSPEKR2VBGZNNQXDCV2S) --- ## Summary Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense i
-- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-  - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
   - Evidence: * — Singapore CEO (40 yrs institutional capital; started May 2026) - **Andrew** — CMO - **Ann Greed** — Financial Controller - **Ting Wen Wong** — Company Manager - **Will** — BD *
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
   - Evidence: Woo | Singapore CEO (40 yrs institutional capital; started May 2026) | | Andrew | CMO | | Ann Greed | Financial Controller | | Hamad Saeed Al Badi | Co-Founder | | Ting Wen Wong |
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: usd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: reyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+  - Evidence: o fix inconsistent logo deployment. - @bonaventure-wong Onboard Andrew onto Airwallex via Ann Greed and confirm his London arrival date. - @team Sit down to define the marketing bu
+- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+  - Evidence: itutional capital; started May 2026). *Leads all June workstreams.* - **Andrew** — CMO. **Ann Greed** — Financial Controller. **Hamad Saeed Al Badi** — Co-Founder. **Ting Wen Wong*

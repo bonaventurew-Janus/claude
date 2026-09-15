@@ -28,7 +28,7 @@ The answer determines whether the payroll module can be sold at all, what liabil
 
 ## Expected Answer
 
-A written source policy per country plus a named HR/finance owner who blesses each version, ideally counter-signed by a local accounting firm.
+A written source policy per country plus a named HR/2026-06-09-finance owner who blesses each version, ideally counter-signed by a local accounting firm.
 
 ## Answer
 

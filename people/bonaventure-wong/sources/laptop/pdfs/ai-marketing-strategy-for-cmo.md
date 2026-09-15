@@ -107,7 +107,7 @@ The most radical component of the strategy is the shift from "connection fees" (
 
 3.1 Deconstructing the "Gain-Share" Mechanism for Buyers
 
-The concept of "giving away a percentage of profit" can trigger immediate resistance from finance departments. Marketing must preemptively address this by clarifying the "Value Waterfall." We are not taking a share of existing profit; we are taking a share of the new profit that would not exist without our intervention.
+The concept of "giving away a percentage of profit" can trigger immediate resistance from 2026-06-09-finance departments. Marketing must preemptively address this by clarifying the "Value Waterfall." We are not taking a share of existing profit; we are taking a share of the new profit that would not exist without our intervention.
 
 The "Value Waterfall" Narrative:
 

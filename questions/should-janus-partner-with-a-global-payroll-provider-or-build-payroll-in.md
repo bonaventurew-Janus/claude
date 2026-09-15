@@ -28,7 +28,7 @@ The answer sets recurring cost, compliance exposure and how quickly a new countr
 
 ## Expected Answer
 
-A build-versus-buy decision with a cost and compliance comparison, owned by HR with finance sign-off.
+A build-versus-buy decision with a cost and compliance comparison, owned by HR with 2026-06-09-finance sign-off.
 
 ## Answer
 

@@ -19,7 +19,7 @@ stub_filled_at: 2026-09-11
 
 ## Role
 
-Candidate interviewed on 2026-04-21 for the Associate Investment Banker role at Janus Digital. Singapore-based real-estate private-equity professional at [[eastgate-capital]] (NUS finance, ex-ARA, ex-CapitaLand).
+Candidate interviewed on 2026-04-21 for the Associate Investment Banker role at Janus Digital. Singapore-based real-estate private-equity professional at [[eastgate-capital]] (NUS 2026-06-09-finance, ex-ARA, ex-CapitaLand).
 
 ## Context
 

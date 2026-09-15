@@ -10,7 +10,7 @@ sources: [2026-09-14-singapore-investor-round-platform-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Chelsea Fc
 

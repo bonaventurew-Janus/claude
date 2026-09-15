@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-ai-native-ceo, 2026-04-29-joyce-call]
+sources: [2026-04-27-ai-native-ceo, 2026-01-01-persagy-partnership-janus-global-structure, 2026-04-29-joyce-call]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,4 +20,5 @@ Figma was ultimately rejected for that role because it has no textual representa
 ## Sources
 
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

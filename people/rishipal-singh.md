@@ -3,7 +3,7 @@ type: person
 title: Rishipal Singh
 slug: rishipal-singh
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,21 +13,22 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 aliases: [rishipal.singh@mission.plus]
+stub_filled_at: 2026-09-15
 ---
 # Rishipal Singh
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+External contact affiliated with Mission Plus (email: rishipal.singh@mission.plus). No title, team, or department is specified in available sources.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+As of 2026-05-11, Rishipal Singh is known to Janus as the connector behind the introductory call between Bonaventure Wong and [[jono-austin]], an external CTO candidate: the two met via Rishipal Singh at [[mission-plus]]. He was listed among the attendees of that meeting ([[2026-05-11-meetingdiscussion-with-jon-austin-online]]), which covered Janus's CTO search, proptech product, and go-to-market plans, but the source does not record any remarks or actions attributed to him beyond being the connecting party.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[jono-austin]] — external CTO candidate Rishipal Singh connected with Bonaventure Wong
+- [[mission-plus]] — organization Rishipal Singh is affiliated with
 
 ## Sources
 

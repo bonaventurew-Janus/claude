@@ -796,7 +796,7 @@ forces re-trades — directly eroding the multiple-arbitrage thesis. Per
 
 EY's Private Equity Exit Readiness Study, ~72% of firms identify weak
 
-data and KPI reporting as the biggest finance issue at exit; ~65%
+data and KPI reporting as the biggest 2026-06-09-finance issue at exit; ~65%
 
 struggle to reflect value-creation initiatives in reported EBITDA; ~41%
 

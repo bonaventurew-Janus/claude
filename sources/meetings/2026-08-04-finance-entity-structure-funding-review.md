@@ -9,13 +9,13 @@ attendees: [bonaventure-wong, ann-greed]
 duration_min: 40
 fireflies_id: 01KZ63CYH4CNRWJQB3ZQ1DHE89
 audience: department
-departments: [office-of-ceo, finance]
-dept_scope: [office-of-ceo, finance]
+departments: [office-of-ceo]
+dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T08:28:59Z"
 parser_version: 5
-summary: "Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term payments and the shape of the finance function"
+summary: "Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term payments and the shape of the 2026-06-09-finance function"
 topics: [entity-structure, uae-free-zone-tax, fundraising, cash-flow, cayman-holdco, airwallex, esop, ai-native-finance]
 decisions: [separate-entity-for-ip-holding, tax-scope-limited-to-cayman-holdco-and-subsidiaries, complete-cayman-holdco-before-subsidiary-migration, do-not-pursue-tec-dubai-office-deposit, raise-target-increased-to-ten-million, no-finance-headcount-expansion-for-now]
 action_items_count: 9
@@ -36,7 +36,7 @@ child_meetings: [2026-07-14-finance]
 
 ## Summary
 
-Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term payments and the shape of the finance function. On funding, Bonaventure expects the 3.3M Singapore tranche to land after the 8 August holiday and before month-end - he travels to Singapore on the 17th/18th to close it in person while Joyce Woo preps the counterparties - with a further ~2M targeted before end of September and two more investor conversations (Livingston and Reuben) being locked down that Friday and the following Tuesday. With roughly 1M in the bank against a ~300k monthly burn, August and September are covered, so discretionary disbursement is held until the Singapore money arrives. Ann walked the group structure to test the UAE free-zone position and confirmed the only condition not currently met is the 0% qualifying-income test; Bonaventure scoped her tax work to the Cayman IPO holding company and its operating subsidiaries rather than the upstream HNB Office foundations and 71 Capital Management vehicles, and confirmed a separate company will be incorporated to hold IP rather than converting the existing operating entity. Sequencing was settled: finish the Cayman holdco setup first, then migrate the Singapore, UK and other subsidiaries under it. Operationally, Ascentum and WeWork payments go out, the Airwallex Singapore organisation application was rejected and is being reworked with Sally's manager at Airwallex, and Bonaventure instructed Ann not to reopen the TEC Dubai office deposit (~126,000 already paid) because raising it would invite a claim. Left unresolved: whether qualifying income can be generated before year-end to avoid a five-year lockout, and whether the ESOP needs its own entity.
+Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term payments and the shape of the 2026-06-09-finance function. On funding, Bonaventure expects the 3.3M Singapore tranche to land after the 8 August holiday and before month-end - he travels to Singapore on the 17th/18th to close it in person while Joyce Woo preps the counterparties - with a further ~2M targeted before end of September and two more investor conversations (Livingston and Reuben) being locked down that Friday and the following Tuesday. With roughly 1M in the bank against a ~300k monthly burn, August and September are covered, so discretionary disbursement is held until the Singapore money arrives. Ann walked the group structure to test the UAE free-zone position and confirmed the only condition not currently met is the 0% qualifying-income test; Bonaventure scoped her tax work to the Cayman IPO holding company and its operating subsidiaries rather than the upstream HNB Office foundations and 71 Capital Management vehicles, and confirmed a separate company will be incorporated to hold IP rather than converting the existing operating entity. Sequencing was settled: finish the Cayman holdco setup first, then migrate the Singapore, UK and other subsidiaries under it. Operationally, Ascentum and WeWork payments go out, the Airwallex Singapore organisation application was rejected and is being reworked with Sally's manager at Airwallex, and Bonaventure instructed Ann not to reopen the TEC Dubai office deposit (~126,000 already paid) because raising it would invite a claim. Left unresolved: whether qualifying income can be generated before year-end to avoid a five-year lockout, and whether the ESOP needs its own entity.
 
 ## Decisions
 
@@ -45,7 +45,7 @@ Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly 
 - [[complete-cayman-holdco-before-subsidiary-migration]] — Finish the Cayman holdco setup before moving subsidiaries under it
 - [[do-not-pursue-tec-dubai-office-deposit]] — Do not reopen the TEC Dubai office deposit with the provider
 - [[raise-target-increased-to-ten-million]] — Raise the per-market ask from 5M to 10M
-- [[no-finance-headcount-expansion-for-now]] — No expansion of the finance team at this stage
+- [[no-finance-headcount-expansion-for-now]] — No expansion of the 2026-06-09-finance team at this stage
 
 ## Action items
 

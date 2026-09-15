@@ -63,7 +63,7 @@ Bonaventure and Michael scoped the first hire for the AI Native office. They agr
 
 - Whether a candidate has a GitHub ID is a quick early disqualifying filter, since any real developer should have one. (stated by @michael-bruck)
 - PDF resumes parse poorly into LLMs (the structural formatting / heading levels are lost and content gets duplicated against templates); Word/docx works far better as a source format. (stated by @bonaventure-wong)
-- Bonaventure's HR screening template uses a weighted scorecard that ranks candidates and lets him do a first-glance filter without reading CVs in detail; he is screening finance/financial-control candidates this way. (stated by @bonaventure-wong)
+- Bonaventure's HR screening template uses a weighted scorecard that ranks candidates and lets him do a first-glance filter without reading CVs in detail; he is screening 2026-06-09-finance/financial-control candidates this way. (stated by @bonaventure-wong)
 - An HR hire is expected to join around Friday, focused on admin support rather than running candidate searches. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions

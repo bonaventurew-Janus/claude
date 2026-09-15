@@ -4,7 +4,7 @@ title: Re-market the Singapore digitalization delivery engineer role as BMS deli
 slug: bms-delivery-engineer-role-rebrand
 created: 2026-08-17
 updated: 2026-08-17
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

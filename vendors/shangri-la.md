@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 confidence: low
-sources: [2026-06-12-druul-proposals-reit-bd, 2026-05-12-marketing-ceo, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-04-singapore-setup-in-a-box, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-04-singapore-setup-in-a-box, 2025-12-02-janus-digital-global-singapore-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-06-12-druul-proposals-reit-bd, 2026-05-12-marketing-ceo, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,9 +30,12 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]] — `people/bonaventure-wong/sources/laptop/docs/bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6.md`

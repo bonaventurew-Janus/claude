@@ -91,7 +91,7 @@ delivered a quarter late.
 
   (the vendor feed, audited for drift), utility & IoT meters, and
 
-  leasing & finance systems.
+  leasing & 2026-06-09-finance systems.
 
 
 

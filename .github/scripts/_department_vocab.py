@@ -51,6 +51,14 @@ DEPT_ALIASES = {
     "accounting": "finance",
     "marketing": "marketing",
     "training": "training",
+    "training & certifications": "training",
+    "training and certifications": "training",
+    "training-and-certifications": "training",
+    "training & certification": "training",
+    "training and certification": "training",
+    "training-and-certification": "training",
+    "certifications": "training",
+    "certification": "training",
     "iso": "iso",
 }
 

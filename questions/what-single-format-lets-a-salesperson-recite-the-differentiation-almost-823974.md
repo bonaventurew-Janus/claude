@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-14T13:45:51.244712+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison]
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]]
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]]

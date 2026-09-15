@@ -112,7 +112,7 @@ instant commoditization whenever the model providers update their core capabilit
 
 The Unit Economics Paradox: Margin Compression vs. Revenue Efficiency
 
-To accurately value an agentic AI company, corporate finance teams and venture capitalists have been forced to fundamentally rewrite their financial models to account for the unique cost structure inherent to artificial intelligence. The most glaring divergence from traditional software economics lies in Gross Profit Margins and Cost of Goods Sold (COGS). Historically, a hallmark of a healthy, scalable SaaS business has been a gross margin resting comfortably between 70% and 90%.9 In traditional software delivery, once the code is written,
+To accurately value an agentic AI company, corporate 2026-06-09-finance teams and venture capitalists have been forced to fundamentally rewrite their financial models to account for the unique cost structure inherent to artificial intelligence. The most glaring divergence from traditional software economics lies in Gross Profit Margins and Cost of Goods Sold (COGS). Historically, a hallmark of a healthy, scalable SaaS business has been a gross margin resting comfortably between 70% and 90%.9 In traditional software delivery, once the code is written,
 
 
 

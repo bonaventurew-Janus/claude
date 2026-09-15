@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-Bonaventure wants an internship whose prerequisite is some technical ability, placing juniors into marketing, finance and investor relations as conduits to the AI Native office. He floated several possible filters - being able to open a terminal, write some Python, or evidence of building things as a hobby - without settling on one, and HR is preparing a proposal. The baseline defines who Janus can hire into the ground-up pipeline, how much mentoring load falls on the AI Office versus being absorbed by a higher entry bar, and whether the internship produces working conduits or people who must be taught from zero. It also has to reconcile with the four-to-seven-year criterion already given to the recruiter.
+Bonaventure wants an internship whose prerequisite is some technical ability, placing juniors into marketing, 2026-06-09-finance and investor relations as conduits to the AI Native office. He floated several possible filters - being able to open a terminal, write some Python, or evidence of building things as a hobby - without settling on one, and HR is preparing a proposal. The baseline defines who Janus can hire into the ground-up pipeline, how much mentoring load falls on the AI Office versus being absorbed by a higher entry bar, and whether the internship produces working conduits or people who must be taught from zero. It also has to reconcile with the four-to-seven-year criterion already given to the recruiter.
 
 ## Why This Matters
 

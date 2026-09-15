@@ -10,7 +10,7 @@ sources: [2026-07-10-finance-budget-entity-structure-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Sig
 

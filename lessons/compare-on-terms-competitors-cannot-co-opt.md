@@ -6,10 +6,10 @@ created: 2026-09-11
 updated: 2026-09-11
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison]
+sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
 related: [brand-pillars-message-house, six-differentiation-criteria-for-competitive-analysis, brainbox-ai, codelabs]
 confidence: high
 ---
@@ -38,7 +38,7 @@ The same dilution will reach 'autonomous' and 'agentic' within a year or two and
 
 ## Source
 
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]]
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]]
 
 ## Evidence
 

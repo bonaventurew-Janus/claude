@@ -4,7 +4,7 @@ title: "Raise the per-market ask from 5M to 10M"
 slug: raise-target-increased-to-ten-million
 created: 2026-08-04
 updated: 2026-08-04
-departments: [office-of-ceo, finance]
+departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

@@ -190,11 +190,11 @@ There is a user skill: **`janus-one-pager-generator`** — "Generates a strictly
 ## 6. ROLE-SPECIFIC NOTES (quick reference for each completed JD)
 
 - **CCO** — Canonical template reference. Positioned as "Commercial CFO" with full P&L/EBITDA ownership. Owns the **Delta Profit** three-tier framework (Tier 1 Hurdle 100% of baseline; Tier 2 Delta Zone 15–20% share; Tier 3 Accelerator 25–30% above 120%). "Hunters vs Farmers" dual commercial engine. Country Commercial Directors dual-report (solid → Country CEO, functional → CCO). Travel 35–45%.
-- **CFO** — Series A ($150M+ target). Operating Profit Sharing financial architecture; baseline/M&V (IPMVP); ASC 606/IFRS 15 variable consideration. Builds finance org (Financial Controller, FP&A Lead, Treasury & Tax Director, Partner Financial Operations Manager). IPO readiness in 36 months. Travel 25–35%.
+- **CFO** — Series A ($150M+ target). Operating Profit Sharing financial architecture; baseline/M&V (IPMVP); ASC 606/IFRS 15 variable consideration. Builds 2026-06-09-finance org (Financial Controller, FP&A Lead, Treasury & Tax Director, Partner Financial Operations Manager). IPO readiness in 36 months. Travel 25–35%.
 - **CLO** — 51/49 JVs with family-office partners; tiered white-label licensing; multi-jurisdictional IP (HGTFT); $500M+ exit prep; 4-year IPO trajectory.
 - **CMO** — CMO-CCO partnership is the central axis. Marketing as "Strategic Partnership Enablement Hub." Hunter Marketing vs Farmer Marketing. Measured by **profit contributed, not leads generated**. Travel 30–40%.
 - **Financial Controller** — Reports to CFO. Multi-jurisdictional control; 10+ legal entities; transfer pricing; IFRS 15 hybrid revenue; SOX-readiness. Close in 5 days → 3 days with AI. Travel 10–20%.
-- **Account Manager** — Reports to CFO. Owns GL/AP/AR/bank rec/reporting/tax across jurisdictions on **Xero**. AI-native finance ops. Travel 5–10%.
+- **Account Manager** — Reports to CFO. Owns GL/AP/AR/bank rec/reporting/tax across jurisdictions on **Xero**. AI-native 2026-06-09-finance ops. Travel 5–10%.
 - **Head of AI Native** — Reports to **COO**. Internal AI transformation across all functions; AI governance/ethics; benchmark vs Anthropic/OpenAI/DeepMind. Travel 15–25%.
 - **Country CEO — Singapore** — First international market; APAC hub. Green Plan 2030, BCA Green Mark, 80-80-80; REIT ecosystem (GIC, Temasek). Reports to Global CEO. Travel 15–25%.
 - **Country CEO — UAE** — Home market / reference implementation. Net Zero 2050, Estidama, Al Sa'fat. Reports to Global CEO. Travel 10–20%.

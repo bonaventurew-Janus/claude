@@ -4,7 +4,7 @@ title: Speaker 1 (external counsel for The Executive Centre)
 slug: tec-external-counsel
 created: 2026-08-12
 updated: 2026-08-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

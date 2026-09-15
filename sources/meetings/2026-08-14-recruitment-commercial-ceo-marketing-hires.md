@@ -114,7 +114,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 
 ## 🏔️ Long horizon
 
-- Embed a technical, AI-fluent builder in every function - marketing first, then finance, HR and product - ideally grouped together so they cross-pollinate and can be pulled across functions. (owner: @bonaventure-wong; horizon: quarter)
+- Embed a technical, AI-fluent builder in every function - marketing first, then 2026-06-09-finance, HR and product - ideally grouped together so they cross-pollinate and can be pulled across functions. (owner: @bonaventure-wong; horizon: quarter)
 - PJ is expected to be dismantled early next year, taking its co-head titles with it and forcing a repositioning of everyone in that department; Emma McCall is assessing which of the PJ people to keep. (owner: @bonaventure-wong; horizon: year)
 - Move the commercial positioning away from BMS technology, which pulls Janus onto the valuation side, and open the BIM commercial offering next year through architect, construction and design-stage project channels. (owner: @bonaventure-wong; horizon: year)
 - Appoint in-country CEOs for the priority markets - UK first, with Singapore as the current priority market and both treated as lighthouse markets - so Bonaventure is no longer the travelling single point of coordination across Singapore, Malaysia, the UK and Spain. (owner: @bonaventure-wong; horizon: quarter)

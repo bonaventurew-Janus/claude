@@ -6,7 +6,7 @@ created: 2026-08-17
 updated: 2026-08-17
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-17-townhall-uk-investor-trip-hiring-update]
 related: []
 audience: department

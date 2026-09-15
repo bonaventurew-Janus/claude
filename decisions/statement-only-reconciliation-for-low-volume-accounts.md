@@ -18,11 +18,11 @@ confidence: medium
 
 ## Decision
 
-Do not build a bank-feed connection for the Singapore bank and CPF accounts; finance reconciles them from periodic statements instead.
+Do not build a bank-feed connection for the Singapore bank and CPF accounts; 2026-06-09-finance reconciles them from periodic statements instead.
 
 ## Why
 
-Airwallex cannot connect to the account and, although Xero could, Bonaventure judged the integration work unjustified because activity is occasional rather than continuous - CPF is a monthly item and the need is audit evidence, not real-time cash visibility. Ann had already flagged the connection as low priority. The open follow-on is how statements physically reach finance, given Singapore's stricter corporate-secretary requirements.
+Airwallex cannot connect to the account and, although Xero could, Bonaventure judged the integration work unjustified because activity is occasional rather than continuous - CPF is a monthly item and the need is audit evidence, not real-time cash visibility. Ann had already flagged the connection as low priority. The open follow-on is how statements physically reach 2026-06-09-finance, given Singapore's stricter corporate-secretary requirements.
 
 ## Evidence
 

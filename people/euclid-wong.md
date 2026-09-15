@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-14-ceo-roundtable, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-finance-budget-entity-structure-review, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-09-finance, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
+sources: [2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-09-finance, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-south-point-poc-collateral-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,34 +36,44 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 
 ## Sources
 
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+  - Evidence: # Janus Digital Leadership Group Meeting **Date:** 2025-11-17 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]],
+- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+  - Evidence: QR6F71G39EZG4) --- ## Summary Bonaventure ran his standing IT/Operations check-in with Euclid Wong and the Dubai office IT staff (joined via the shared jdg-cr02 room account) short
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+  - Evidence: s currently not enforced, and Ann will finish the July to December forecast after meeting Euclid Wong, Michael Bruck and Theresa Wong; the CFO, EA and head-of-office hires are defe
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+  - Evidence: # Janus Digital Transition and Singapore Trip Sync **Date:** 2025-12-08 **Attendees:** [[Euclid Wong]], [[Michael Bruck]], [[Rosa Wu]], [[SLK]], [[michael-bruck]], [[euclid-wong]],
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+  - Evidence: ough the reference project's data-collection and processing steps. - Depends / related: Euclid Wong co-owns the walkthrough. The reference project name is garbled in the transcript
+- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: hts, cards or accounts are issued or transferred. - Depends / related: Uses the current Euclid Wong to Michael Bruck approver transfer as the pilot case; depends on HR producing th
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+  - Evidence: ummary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+  - Evidence: rmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning: Direct delegation
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+  - Evidence: # Janus Digital 2026 Kickoff Strategy Briefing **Date:** 2026-01-05 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.c
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+  - Evidence: # Janus Digital Global Singapore Rollout Strategy **Date:** 2025-12-02 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janus
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: # Janus Digital Group Meeting **Date:** 2025-11-25 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
   - Evidence: s re-registered and confirmed working. - Depends / related: Depends on IT / Operations (Euclid Wong) and carrier SIM replacement; timing constrained by the CEO's UK travel and the
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
   - Evidence: XA0HS856HZY2RA6SVPK2D) --- ## Summary Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room while travelling, opening by restating that the weekly call i
-- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
-  - Evidence: QR6F71G39EZG4) --- ## Summary Bonaventure ran his standing IT/Operations check-in with Euclid Wong and the Dubai office IT staff (joined via the shared jdg-cr02 room account) short
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-  - Evidence: ough the reference project's data-collection and processing steps. - Depends / related: Euclid Wong co-owns the walkthrough. The reference project name is garbled in the transcript
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
   - Evidence: dy to present to Bonaventure. - Depends / related: Depends on Rosa Wu (plan author) and Euclid Wong, who is away in Hong Kong this week. - Owner reasoning: First-person commitment:
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
-  - Evidence: s currently not enforced, and Ann will finish the July to December forecast after meeting Euclid Wong, Michael Bruck and Theresa Wong; the CFO, EA and head-of-office hires are defe
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
   - Evidence: - Depends / related: Depends on in-person availability of Steve, Michael Bruck, Emma and Euclid Wong next week. Requested by Bonaventure on Monday 2026-08-24. - Owner reasoning: An
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: inition of done: Intro email sent to every UK counterpart met on the trip and shared with Euclid Wong, Rosa Wu and Andrew Soane. - Depends / related: Depends on the CEO's UK contac
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: with their teams booked. - Depends / related: Depends on Rosa Wu and the delivery team, Euclid Wong for on-site support, and UK visas. - Owner reasoning: First-person commitment by
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-  - Evidence: rmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning: Direct delegation
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
   - Evidence: us hotels for the confirmed headcount and stay length, circulated to Bonaventure Wong and Euclid Wong. - Depends / related: Blocked on confirmed headcount (indicated as three to fo
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: ummary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
   - Evidence: approved by Bonaventure for client-facing use. - Depends / related: Depends on Rosa Wu, Euclid Wong and John; explicitly must not use the China cost basis. - Owner reasoning: Andre
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: hts, cards or accounts are issued or transferred. - Depends / related: Uses the current Euclid Wong to Michael Bruck approver transfer as the pilot case; depends on HR producing th
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
   - Evidence: n Bonaventure's account connections, Google Workspace and Slack integrations, and IT-Ops (Euclid Wong). - Owner reasoning: First-person commitment: Andrew named this as the first o
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

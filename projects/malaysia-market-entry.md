@@ -6,8 +6,8 @@ created: 2026-08-11
 updated: 2026-08-11
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-11-finance-dubai-lease-exit-payroll-release]
+departments: [office-of-ceo]
+sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

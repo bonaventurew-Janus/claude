@@ -4,7 +4,7 @@ title: Raise per-market capital target above the UK baseline
 slug: raise-per-market-capital-target-above-uk-baseline
 created: 2026-08-04
 updated: 2026-08-04
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

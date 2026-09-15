@@ -4,7 +4,7 @@ title: Roger
 slug: roger
 created: 2026-09-14
 updated: 2026-09-14
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

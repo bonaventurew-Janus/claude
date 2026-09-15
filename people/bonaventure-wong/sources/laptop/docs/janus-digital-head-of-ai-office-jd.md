@@ -77,7 +77,7 @@ leverages AI to deliver exceptional productivity. We target
 
 industry-leading revenue per employee ratios by systematically embedding
 
-AI tools into every workflow, from sales and engineering to finance and
+AI tools into every workflow, from sales and engineering to 2026-06-09-finance and
 
 customer success.
 
@@ -289,7 +289,7 @@ requirements and regulations.
 
 
 
-- Build AI-powered automation for repetitive tasks across finance, HR,
+- Build AI-powered automation for repetitive tasks across 2026-06-09-finance, HR,
 
   operations, and administration
 
@@ -551,7 +551,7 @@ requirements and regulations.
 
 
 
-- Target: 60%+ reduction in manual finance and operations tasks
+- Target: 60%+ reduction in manual 2026-06-09-finance and operations tasks
 
 
 

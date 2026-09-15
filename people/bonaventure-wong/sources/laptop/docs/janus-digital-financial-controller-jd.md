@@ -361,7 +361,7 @@ monitoring, and predictive financial modelling. A company that sells
 
 autonomous intelligence to the world's largest real estate operators
 
-must demonstrate operational excellence in its own finance function.
+must demonstrate operational excellence in its own 2026-06-09-finance function.
 
 
 
@@ -787,7 +787,7 @@ AI-Native Financial Operations
 
 
 
-- Champion AI adoption across the finance function, demonstrating how an
+- Champion AI adoption across the 2026-06-09-finance function, demonstrating how an
 
   AI company should manage its financial operations
 
@@ -833,7 +833,7 @@ Team Leadership and Development
 
 - Build and lead the accounting team as Janus Digital scales—recruiting,
 
-  developing, and retaining high-calibre finance professionals
+  developing, and retaining high-calibre 2026-06-09-finance professionals
 
 
 
@@ -1141,7 +1141,7 @@ maturity.
 
 
 
-The successful candidate will join a finance function committed to
+The successful candidate will join a 2026-06-09-finance function committed to
 
 building the financial backbone of a company proving that AI for Good is
 

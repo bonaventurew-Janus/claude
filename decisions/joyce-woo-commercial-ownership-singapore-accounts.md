@@ -4,7 +4,7 @@ title: Joyce Woo takes commercial ownership of the Singapore relationships
 slug: joyce-woo-commercial-ownership-singapore-accounts
 created: 2026-09-14
 updated: 2026-09-14
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong

@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-03-05-singapore-meeting, 2026-02-19-sweden-call, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-09-09-pag-singapore-poc-next-steps, 2026-05-12-finance, 2026-04-08-clo-discussion, 2026-02-06-pj-meeting, 2026-07-13-it-meeting, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-04-catch-up-am, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-two-pillar-organisational-strategy, 2026-06-04-singapore-setup-in-a-box, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-05-singapore-market, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-03-27-tax-advice-janus-digital, 2026-03-05-uk, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-christos-bonaventure]
+sources: [2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2025-12-08-janus-digital-transition-singapore-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-03-27-tax-advice-janus-digital, 2026-03-05-uk, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-05-singapore-meeting, 2026-02-19-sweden-call, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-09-09-pag-singapore-poc-next-steps, 2026-04-08-clo-discussion, 2026-02-06-pj-meeting, 2026-07-13-it-meeting, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-04-catch-up-am, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-two-pillar-organisational-strategy, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-christos-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,21 +30,30 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
 - [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
-- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
 - [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
 - [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
@@ -54,16 +63,12 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`
 - [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
 - [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
-- [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`

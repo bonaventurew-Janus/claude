@@ -4,7 +4,7 @@ title: "Do not reopen the TEC Dubai office deposit with the provider"
 slug: do-not-pursue-tec-dubai-office-deposit
 created: 2026-08-04
 updated: 2026-08-04
-departments: [office-of-ceo, finance]
+departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong

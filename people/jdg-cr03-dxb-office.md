@@ -4,12 +4,12 @@ title: jdg-cr03 DXB Office (jdg-cr03@janusd.com)
 slug: jdg-cr03-dxb-office
 created: 2026-08-10
 updated: 2026-08-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update]
+sources: [2026-09-14-ceo-roundtable, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

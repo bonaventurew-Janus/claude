@@ -4,7 +4,7 @@ title: Stacy Pwc
 slug: stacy-pwc
 created: 2026-08-14
 updated: 2026-08-14
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

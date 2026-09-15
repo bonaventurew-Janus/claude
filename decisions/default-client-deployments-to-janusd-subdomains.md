@@ -4,7 +4,7 @@ title: Default new client deployments to janusd subdomains
 slug: default-client-deployments-to-janusd-subdomains
 created: 2026-09-09
 updated: 2026-09-09
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

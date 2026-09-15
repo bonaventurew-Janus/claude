@@ -10,7 +10,7 @@ sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Engel Voelkers
 

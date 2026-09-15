@@ -18,7 +18,7 @@ confidence: high
 
 ## Decision
 
-Implement budget checking at each invoice approval; Michael supports finance to ensure expenses correlate with approved budgets; departments flagged if variance exceeds 50%.
+Implement budget checking at each invoice approval; Michael supports 2026-06-09-finance to ensure expenses correlate with approved budgets; departments flagged if variance exceeds 50%.
 
 ## Why
 

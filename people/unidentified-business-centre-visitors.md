@@ -4,7 +4,7 @@ title: Speaker 3 / Speaker 4 (business-centre walk-ins)
 slug: unidentified-business-centre-visitors
 created: 2026-08-12
 updated: 2026-08-12
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

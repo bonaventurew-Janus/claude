@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-18T08:27:15Z"
 parser_version: 3
-summary: "Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/finance capability prioritizing UK talent pool and Singapore placement; establish analyst"
+summary: "Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/2026-06-09-finance capability prioritizing UK talent pool and Singapore placement; establish analyst"
 topics: [regional-expansion, marketing-positioning, hiring-strategy, analyst-relations, investor-relations, singapore-market, dubai-opportunity, consultancy-model, messaging-framework, video-content]
 decisions: [2026-06-10-marketing-roles-expansion, 2026-06-10-messaging-framework-delivery, 2026-06-10-singapore-trip-aug10, 2026-06-10-video-content-series, 2026-06-10-analyst-relations-strategy, 2026-06-10-target-operator-mapping, 2026-06-10-consultancy-entity-structure, 2026-06-10-dubai-innovation-city-exploration]
 action_items_count: 14
@@ -35,7 +35,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/finance capability prioritizing UK talent pool and Singapore placement; establish analyst relations with Forrester and Gartner; map target operators across hospitality, data centers, hospitals, commercial, manufacturing sectors; schedule Aug 10 Singapore trip (post-National Day) for roundtable and relationship building; produce CEO video interview series (3-5 min + 30-40 sec social cuts) as foundational content; create formal consultancy entity structure for investor brokering and partnership facilitation to mitigate liability and drive revenue; explore Dubai Innovation City IC 2.0 partnership as strategic regional hub timing-dependent on tech team availability.
+Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/2026-06-09-finance capability prioritizing UK talent pool and Singapore placement; establish analyst relations with Forrester and Gartner; map target operators across hospitality, data centers, hospitals, commercial, manufacturing sectors; schedule Aug 10 Singapore trip (post-National Day) for roundtable and relationship building; produce CEO video interview series (3-5 min + 30-40 sec social cuts) as foundational content; create formal consultancy entity structure for investor brokering and partnership facilitation to mitigate liability and drive revenue; explore Dubai Innovation City IC 2.0 partnership as strategic regional hub timing-dependent on tech team availability.
 
 ## Decisions
 
@@ -61,9 +61,9 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 - [ ] @andrew-soane Schedule meeting with Joyce to clarify Keppel/MAS relationship and financial institution scope (due: 2026-06-12; raised by @bonaventure-wong)
 - [ ] @Team (Bonaventure Wong & Speaker 2) Activate Singapore networks independently of Joyce (bankers, industry contacts, POCs) for deal flow and hiring pipeline (due: 2026-06-30; raised by @bonaventure-wong)
 - [ ] @bonaventure-wong Book Singapore trip logistics for August 10 departure (due: 2026-07-01)
-- [ ] @bonaventure-wong Define consultancy entity structure with legal and finance teams (due: 2026-06-30)
+- [ ] @bonaventure-wong Define consultancy entity structure with legal and 2026-06-09-finance teams (due: 2026-06-30)
 - [ ] @bonaventure-wong Research Dubai Innovation City (DLC) IC 2.0 partnership qualification and requirements (due: 2026-07-15)
-- [ ] @andrew-soane Brief recruiter Matthew on expanded role profile emphasizing analyst/finance/ops/tech expertise (due: 2026-06-30; raised by @bonaventure-wong)
+- [ ] @andrew-soane Brief recruiter Matthew on expanded role profile emphasizing analyst/2026-06-09-finance/ops/tech expertise (due: 2026-06-30; raised by @bonaventure-wong)
 
 ## 🎯 This week
 
@@ -83,7 +83,7 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 
 ## Findings
 
-- Marketing team competency gap: roles must prioritize C-suite conversation capability and strategic credibility; pure marketing expertise insufficient without analyst/finance/tech fluency (stated by @bonaventure-wong)
+- Marketing team competency gap: roles must prioritize C-suite conversation capability and strategic credibility; pure marketing expertise insufficient without analyst/2026-06-09-finance/tech fluency (stated by @bonaventure-wong)
 - Singapore market value: generates highest revenue per asset and margins in region due to high utility/labor costs and sophisticated talent pool; investors incorrectly perceive as small market (stated by @bonaventure-wong)
 - Keppel as strategic anchor but not bottleneck: importance must not block parallel deal flow; activate independent networks to avoid single-point-of-failure dependency on Joyce (stated by @bonaventure-wong)
 - Analyst credibility critical: Forrester/Gartner inclusion amplifies messaging and operator confidence; should be proactive/strategic, not reactive (stated by @bonaventure-wong)

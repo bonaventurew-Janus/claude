@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-31-ai-native-ceo, 2026-06-16-ai-native-ceo, oue-reit-introduction-july-26, sgreit-starhill-global-reit-real-time-financial-data-flow-de]
+sources: [2026-08-31-ai-native-ceo, sgreit-starhill-global-reit-real-time-financial-data-flow-de, 2026-06-16-ai-native-ceo, oue-reit-introduction-july-26]
 related: [janus-platform-reit, china-reits-benchmarking, keppel-reit, oue, star-hill-global-capital, singapore-white-paper, prime-radiant, janus-real-asset-intelligence]
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,6 @@ Commercialise Janus's operating-layer platform with listed REITs and real-estate
 ## Sources
 
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[sgreit-starhill-global-reit-real-time-financial-data-flow-de]] — `people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
-- [[sgreit-starhill-global-reit-real-time-financial-data-flow-de]] — `people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de.md`

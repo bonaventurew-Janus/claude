@@ -6,7 +6,7 @@ created: 2026-09-07
 updated: 2026-09-07
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: jono-austin
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]

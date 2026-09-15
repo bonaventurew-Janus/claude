@@ -4,7 +4,7 @@ title: "Migrate ownership now, leave development offshore short-term behind a cl
 slug: phased-separation-from-offshore-dev-partner
 created: 2026-07-28
 updated: 2026-07-28
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

@@ -36,7 +36,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and agreed to focus on Singapore as the primary market (anchored by Keppel, ADIA and Capital Land), with UK as the second flag, deferring the Roundhill/Fairfax UK opportunity until investor Michael personally confirms interest and the team is operationally ready. Bonaventure stressed Janus cannot yet serve UK clients (no team, visa and regulatory constraints) and that the team must first build its own AI-native internal processes and digital twin before expanding. On the design-agency RFP, Bonaventure approved Andrew to proceed with his two shortlisted agencies but required a third agency's pricing be itemized for ISO 9001 governance documentation before Ann (finance) signs off and pays. The big debate was whether Janus needs a traditional CRM: Bonaventure argued their AI-native stack (Slack as hub, Fireflies, internal agents) should be the source of truth rather than buying HubSpot/Pipedrive, and they agreed to defer the decision to a Bonaventure-Andrew sit-down next Monday, deliberately excluding Michael to avoid scope creep. They also discussed productizing Janus's AI-native build as a licensable product (analogy to Ocado's consulting arm) and the longer-term vision of pushing real-time building data up to REIT/stock-market level.
+Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and agreed to focus on Singapore as the primary market (anchored by Keppel, ADIA and Capital Land), with UK as the second flag, deferring the Roundhill/Fairfax UK opportunity until investor Michael personally confirms interest and the team is operationally ready. Bonaventure stressed Janus cannot yet serve UK clients (no team, visa and regulatory constraints) and that the team must first build its own AI-native internal processes and digital twin before expanding. On the design-agency RFP, Bonaventure approved Andrew to proceed with his two shortlisted agencies but required a third agency's pricing be itemized for ISO 9001 governance documentation before Ann (2026-06-09-finance) signs off and pays. The big debate was whether Janus needs a traditional CRM: Bonaventure argued their AI-native stack (Slack as hub, Fireflies, internal agents) should be the source of truth rather than buying HubSpot/Pipedrive, and they agreed to defer the decision to a Bonaventure-Andrew sit-down next Monday, deliberately excluding Michael to avoid scope creep. They also discussed productizing Janus's AI-native build as a licensable product (analogy to Ocado's consulting arm) and the longer-term vision of pushing real-time building data up to REIT/stock-market level.
 
 ## Decisions
 
@@ -119,7 +119,7 @@ Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and ag
 - Person: [[michael-bruck]] — investor whose confirmation gates Roundhill; to be excluded from CRM sit-down
 - Person: [[william]] — co-engages investors with Bonaventure; holds Philippines real estate network
 - Person: [[joyce-woo]] — joining May 4 to spearhead Singapore and Malaysia/Australia/Indonesia expansion
-- Person: [[ann-greed]] — finance; must receive RFQ docs and process agency payment
+- Person: [[ann-greed]] — 2026-06-09-finance; must receive RFQ docs and process agency payment
 - Person: [[simon-tarskih]] — ISO lead for the AI-native automation project
 - Person: [[rose]] — aligning Keppel branding/marketing materials with Andrew
 - Person: [[li-hao]] — ADIA-side contact to receive POC documentation

@@ -4,7 +4,7 @@ title: Give the design platform free to major existing firms in year one
 slug: free-first-year-design-platform-access
 created: 2026-09-14
 updated: 2026-09-14
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

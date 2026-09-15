@@ -4,11 +4,11 @@ title: Replace weekly CEO status updates with near-continuous dashboard visibili
 slug: replace-weekly-ceo-updates-with-continuous-visibility
 created: 2026-08-11
 updated: 2026-08-11
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: jehad-altoutou
 decided_by: bonaventure-wong
-sources: [2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-11-ceo-ai-office-operating-model-sync]
+sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-11-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,5 +38,5 @@ Bonaventure sees himself as a bottleneck layer when every department reports up 
 
 ## Sources
 
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`

@@ -4,7 +4,7 @@ title: "Provision Steve Gray two weeks before his 1 September start"
 slug: provision-steve-gray-ahead-of-september-start
 created: 2026-08-10
 updated: 2026-08-10
-departments: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong

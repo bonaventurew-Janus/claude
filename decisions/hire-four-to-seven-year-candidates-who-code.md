@@ -4,7 +4,7 @@ title: Target four-to-seven-year candidates who can read and correct AI-written 
 slug: hire-four-to-seven-year-candidates-who-code
 created: 2026-08-11
 updated: 2026-08-11
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou

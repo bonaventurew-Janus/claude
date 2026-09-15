@@ -3,7 +3,7 @@ type: person
 title: Ryan Tan
 slug: ryan-tan
 created: 2026-08-27
-updated: 2026-08-27
+updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,31 @@ sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-27-sin
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-15
 ---
 # Ryan Tan
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+No formal title is stated in the source meetings. He is referred to only in connection with Temasek Trust's innovation fund ("Ryan Tan's innovation fund").
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Temasek Trust — associated with, and apparently leading or owning, its innovation fund.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-08-10, Ryan Tan's Temasek Trust innovation fund was named as the planned introduction route into the wider Temasek cluster (Temasek, Keppel, Mapletree, Keppel Land) ahead of a September Singapore trip. The same meeting proposed his fund as the starting point for sharing Janus's already-trained model with startups inside institutional innovation funds, framed as a talent and application pipeline for Janus, with the legal structure still undefined at that point.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External contact / prospective institutional partner in Janus's Singapore market entry. As of 2026-08-27, planning for the Singapore AI roundtable recorded that Ryan Tan had not responded to Janus's outreach, and the group was tasked with finding another route into Temasek Trust to secure a roundtable invite.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[temasek-trust]]
+- [[temasek]]
+- [[keppel]]
 
 ## Sources
 

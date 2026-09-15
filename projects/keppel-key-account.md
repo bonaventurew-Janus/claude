@@ -7,7 +7,7 @@ updated: 2026-06-16
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-24-ceo-knowledge-platform-commercialization]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -45,6 +45,9 @@ Answer is required:
 
 ## Sources
 
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
@@ -52,4 +55,3 @@ Answer is required:
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

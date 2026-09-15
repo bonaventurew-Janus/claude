@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 sensitivity_confidence: 0.85
-sensitivity_reason: Internal finance setup meeting covering Xero/Airwallex onboarding; contains financial controller name and system access config without personal compensation or confidential deal data.
+sensitivity_reason: Internal 2026-06-09-finance setup meeting covering Xero/Airwallex onboarding; contains financial controller name and system access config without personal compensation or confidential deal data.
 task_tracker: none
 parsed_at: "2026-06-04T13:46:05Z"
 parser_version: 3
@@ -37,7 +37,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense integration. The connection repeatedly failed with a 'something went wrong' error; Bonaventure concluded the problem was on the Xero side rather than Airwallex, possibly a plan or permission issue. Ann initially could not perform the setup because she lacked permission, so Bonaventure upgraded her account to a finance role, which then granted her access. With Bonaventure needing to leave for a Singapore meeting, Ann agreed to take over and finish figuring out the connection, including contacting Xero support if needed. A brief tangent touched on whether the Singapore entity should be the recording entity for transactions, pending a discussion with the tax/office advisors.
+Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense integration. The connection repeatedly failed with a 'something went wrong' error; Bonaventure concluded the problem was on the Xero side rather than Airwallex, possibly a plan or permission issue. Ann initially could not perform the setup because she lacked permission, so Bonaventure upgraded her account to a 2026-06-09-finance role, which then granted her access. With Bonaventure needing to leave for a Singapore meeting, Ann agreed to take over and finish figuring out the connection, including contacting Xero support if needed. A brief tangent touched on whether the Singapore entity should be the recording entity for transactions, pending a discussion with the tax/office advisors.
 
 ## Decisions
 
@@ -55,7 +55,7 @@ Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the
 ## Findings
 
 - The Xero/Airwallex connection failure appears to be on the Xero side (possibly the plan or a permission setting), not on Airwallex's side. (stated by @bonaventure-wong; confidence: medium)
-- Ann lacked permission to manage the Xero connection until her account was upgraded to a finance role. (stated by @ann-greed)
+- Ann lacked permission to manage the Xero connection until her account was upgraded to a 2026-06-09-finance role. (stated by @ann-greed)
 
 ## Open questions
 
@@ -81,7 +81,7 @@ Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the
 
 ## Related
 
-- Vendor: [[xero]] — primary subject; finance system being configured
+- Vendor: [[xero]] — primary subject; 2026-06-09-finance system being configured
 - Vendor: [[airwallex]] — bank-feed source being connected to Xero
 
 ---

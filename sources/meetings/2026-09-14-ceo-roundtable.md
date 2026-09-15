@@ -21,8 +21,8 @@ decisions: [retire-meos-name-for-janus-digital-platform, decouple-offering-into-
 action_items_count: 8
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-07-ceo-roundtable]
-child_meetings: [2026-09-07-ceo-roundtable]
+related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+child_meetings: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 ---
 
 # CEO Roundtable
@@ -217,7 +217,7 @@ Bonaventure walked the leadership team through the Keppel NDA (now essentially c
 
 ## Related meetings
 
-- follow-up: [[2026-09-07-ceo-roundtable]] — Bonaventure opened by saying he wanted to go back to what was discussed last week and had thought it through further
+- follow-up: [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — Bonaventure opened by saying he wanted to go back to what was discussed last week and had thought it through further
 
 ---
 

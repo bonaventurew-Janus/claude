@@ -6,7 +6,7 @@ created: 2026-08-17
 updated: 2026-08-17
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: michael-long
 sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]

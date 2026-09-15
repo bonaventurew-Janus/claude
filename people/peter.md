@@ -4,12 +4,12 @@ title: Peter
 slug: peter
 created: 2026-09-14
 updated: 2026-09-14
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-14-singapore-investor-round-platform-roadmap]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-singapore-investor-round-platform-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`

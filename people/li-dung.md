@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-call, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-call, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+  - Evidence: deliberately deferred until Alpan is on board - Person: [[ahmed]] — MIT PhD introduced by Li Dung, cited as fitting the technical hiring bar - Person: [[reuben-brothers]] — UK inve
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+  - Evidence: hmed on Tuesday about infrastructure and the R&D build, with a view to combining him with Li Dung and the existing Persegi team into a best-in-class R&D group. - @joyce-woo Lock do
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
   - Evidence: Fu family, Keppel) with a plan to move her to fundraising around October, and is bringing Li Dung on as a paid advisor. Unresolved: what Keppel actually wants solved, and how much
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`

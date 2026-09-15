@@ -37,17 +37,17 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure Wong held an intro call with EY (Mohamed Araji, Gianmaria Favaloro, Prashant Bedekar) to scope tax structuring for Janus Digital, a physics-based agentic AI / prop-tech company running ~10,000 properties across UAE, Singapore and UK with global revenue currently zero (clients in proof-of-concept, pending team build-out). The core questions Bonaventure raised: how to book revenue to maximise the UAE free-zone 0% tax position given an ADGM holding company with local subsidiaries providing delivery/support; how to structure SaaS subscription, outcome-based delta (30%) and payment-gateway flows contractually; how to centralise and license IP (developed by UAE engineers) across ~10 planned country entities with separate investors; and how a contingency exit from the UAE would affect the entity. EY proposed a two-track approach: (1) a practical 'health check' to confirm the entity can meet qualifying-free-zone-person conditions from year one and assess carving out R&D/IP, and (2) engaging EY's Financial Accounting Advisory (FAS) team on IFRS revenue recognition plus transfer pricing before tax follows. EY flagged that IP development substance (engineers) must demonstrably sit in the UAE or revenue risks reverting to the country of original development, and that an auditor and audited financials will be required. No engagement was decided; the agreed next step is a follow-up meeting next week including Janus finance lead Ann and EY's FAS team.
+Bonaventure Wong held an intro call with EY (Mohamed Araji, Gianmaria Favaloro, Prashant Bedekar) to scope tax structuring for Janus Digital, a physics-based agentic AI / prop-tech company running ~10,000 properties across UAE, Singapore and UK with global revenue currently zero (clients in proof-of-concept, pending team build-out). The core questions Bonaventure raised: how to book revenue to maximise the UAE free-zone 0% tax position given an ADGM holding company with local subsidiaries providing delivery/support; how to structure SaaS subscription, outcome-based delta (30%) and payment-gateway flows contractually; how to centralise and license IP (developed by UAE engineers) across ~10 planned country entities with separate investors; and how a contingency exit from the UAE would affect the entity. EY proposed a two-track approach: (1) a practical 'health check' to confirm the entity can meet qualifying-free-zone-person conditions from year one and assess carving out R&D/IP, and (2) engaging EY's Financial Accounting Advisory (FAS) team on IFRS revenue recognition plus transfer pricing before tax follows. EY flagged that IP development substance (engineers) must demonstrably sit in the UAE or revenue risks reverting to the country of original development, and that an auditor and audited financials will be required. No engagement was decided; the agreed next step is a follow-up meeting next week including Janus 2026-06-09-finance lead Ann and EY's FAS team.
 
 ## Action items
 
-- [ ] @bonaventure-wong Send EY an introduction to Ann (Janus finance lead) who will take the lead on the tax structuring work.
-- [ ] @mohamed-araji Revert to Bonaventure (today or Monday) to schedule a follow-up meeting next week, including EY's FAS team and Janus's finance team. (due: 2026-03-30)
+- [ ] @bonaventure-wong Send EY an introduction to Ann (Janus 2026-06-09-finance lead) who will take the lead on the tax structuring work.
+- [ ] @mohamed-araji Revert to Bonaventure (today or Monday) to schedule a follow-up meeting next week, including EY's FAS team and Janus's 2026-06-09-finance team. (due: 2026-03-30)
 - [ ] @mohamed-araji Bring someone from EY's FAS (Financial Accounting Advisory) team into the next meeting to cover IFRS revenue recognition.
 
 ## 🎯 This week
 
-- @bonaventure-wong Bring Janus's finance team onto the engagement next week to continue the tax discussion in detail with EY.
+- @bonaventure-wong Bring Janus's 2026-06-09-finance team onto the engagement next week to continue the tax discussion in detail with EY.
 
 ## 🏔️ Long horizon
 
@@ -97,7 +97,7 @@ Bonaventure Wong held an intro call with EY (Mohamed Araji, Gianmaria Favaloro, 
 ## Related
 
 - Vendor: [[ey]] — tax advisory firm leading the engagement; three EY advisors on the call
-- Person: [[ann-greed]] — Janus finance lead Bonaventure will introduce to take the lead on the tax work
+- Person: [[ann-greed]] — Janus 2026-06-09-finance lead Bonaventure will introduce to take the lead on the tax work
 - Vendor: [[adgm]] — Abu Dhabi free zone where the holding company sits
 - Vendor: [[dwtc]] — Dubai free zone operating entity with ~30 staff
 - Person: [[adia]] — UAE client whose portfolio sits in a non-territorial-rights country, prompting revenue-centralisation pause

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-14-ceo-roundtable, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-11-townhall, 2026-02-19-sweden-call, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-06-17-druul-creative-work, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-simar-bonaventure, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-10-janus-obsidian-ai-architecture, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-04-06-ai-native-ceo, 2026-02-18-hiring-for-ai-native-office, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-digital-chief-legal-officer-jd-3, janus-competitor-charts, janus-digital-chief-legal-officer-jd, janus-clo-job-description]
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-08-11-ceo-ai-office-operating-model-sync, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-janus-obsidian-ai-architecture, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-02-18-hiring-for-ai-native-office, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, janus-digital-chief-legal-officer-jd, janus-clo-job-description, janus-digital-chief-legal-officer-jd-3, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-05-11-townhall, 2026-02-19-sweden-call, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-06-17-druul-creative-work, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-simar-bonaventure, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-27-it-meeting, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, druul-creative-topics, janus-digital-internal-messaging-guide-draft-v1-2-redline, janus-competitor-charts]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,10 +21,23 @@ Janus deliberately stays model-agnostic, continuously benchmarking Claude agains
 
 ## Sources
 
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[janus-digital-chief-legal-officer-jd]] — `people/bonaventure-wong/sources/laptop/html/janus-digital-chief-legal-officer-jd.md`
+- [[janus-clo-job-description]] — `people/bonaventure-wong/sources/laptop/html/janus-clo-job-description.md`
+- [[janus-digital-chief-legal-officer-jd-3]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-legal-officer-jd-3.md`
+- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
@@ -32,27 +45,17 @@ Janus deliberately stays model-agnostic, continuously benchmarking Claude agains
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
 - [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
 - [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
 - [[janus-digital-internal-messaging-guide-draft-v1-2-redline]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2-redline.md`
-- [[janus-digital-chief-legal-officer-jd-3]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-legal-officer-jd-3.md`
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
-- [[janus-digital-chief-legal-officer-jd]] — `people/bonaventure-wong/sources/laptop/html/janus-digital-chief-legal-officer-jd.md`
-- [[janus-clo-job-description]] — `people/bonaventure-wong/sources/laptop/html/janus-clo-job-description.md`

@@ -4,7 +4,7 @@ title: John Cto
 slug: john-cto
 created: 2026-07-10
 updated: 2026-07-10
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

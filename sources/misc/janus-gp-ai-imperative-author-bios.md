@@ -26,7 +26,7 @@ related: [janus-gp-ai-imperative-whitepaper-aug-2026, bonaventure-wong, andrew-s
 
 ## Bonaventure Wong, Co-Founder & CEO
 
-Bonaventure Wong is Co-Founder and Global Chief Executive Officer of Janus Digital. He spent twenty years in global capital markets, with senior roles at J.P. Morgan and Morgan Stanley across structured finance, principal investing, and emerging markets coverage, spanning cross-border financings, alternative credit structures, and direct investment in operating businesses across Asia, the Middle East, and Europe. That career was built on the first value lever: the disciplined structuring of capital, leverage and holding periods.
+Bonaventure Wong is Co-Founder and Global Chief Executive Officer of Janus Digital. He spent twenty years in global capital markets, with senior roles at J.P. Morgan and Morgan Stanley across structured 2026-06-09-finance, principal investing, and emerging markets coverage, spanning cross-border financings, alternative credit structures, and direct investment in operating businesses across Asia, the Middle East, and Europe. That career was built on the first value lever: the disciplined structuring of capital, leverage and holding periods.
 
 He has also co-founded and successfully exited two telecommunications ventures, operating businesses he built from inception to acquisition, which is the second lever, exercised from the operator's chair rather than the term sheet.
 

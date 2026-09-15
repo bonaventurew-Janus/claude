@@ -31,7 +31,7 @@ The monthly reporting pack for Bonaventure
 
 Pre-revenue and early growth
 
-When there is little or no revenue, the pack reports on three things: cash, milestones and momentum. A practical guide for founders and the finance teams that support them.
+When there is little or no revenue, the pack reports on three things: cash, milestones and momentum. A practical guide for founders and the 2026-06-09-finance teams that support them.
 
 
 

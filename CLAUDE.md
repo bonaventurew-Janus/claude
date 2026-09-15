@@ -221,7 +221,7 @@ slug: kebab-case-slug-matching-filename
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 audience: department | personal | org | ceo-only   # default: department
-departments: [office-of-ceo, ai-office, it-ops, office-of-ceo, hr, finance, marketing, engineering, training, iso, pm]
+departments: [office-of-ceo, ai-office, it-ops, office-of-ceo, hr, 2026-06-09-finance, marketing, engineering, training, iso, pm]
 countries: [sg, gb, us]   # ISO 3166-1 alpha-2 codes; expandable as Janus expands
 status: active | resolved | dormant | archived | superseded
 owner: bonaventure-wong   # for project / decision / question; entity slug, not bare first name
@@ -251,7 +251,7 @@ related: [linear, q3-rebrand]   # other vault page slugs — PLAIN slugs, never 
 
 ### Department vocabulary (locked)
 
-`ai-office`, `it-ops`, `office-of-ceo`, `hr`, `finance`, `marketing`, `engineering`, `training`, `iso`, `pm`.
+`ai-office`, `it-ops`, `office-of-ceo`, `hr`, `2026-06-09-finance`, `marketing`, `engineering`, `training`, `iso`, `pm`.
 
 Do not invent new departments without proposing an addition first (file as a `questions/` page; the programme owner — Michael Bruck — approves changes).
 

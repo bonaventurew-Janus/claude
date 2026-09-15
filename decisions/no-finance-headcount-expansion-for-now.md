@@ -1,10 +1,10 @@
 ---
 type: decision
-title: "No expansion of the finance team at this stage"
+title: "No expansion of the 2026-06-09-finance team at this stage"
 slug: no-finance-headcount-expansion-for-now
 created: 2026-08-04
 updated: 2026-08-04
-departments: [office-of-ceo, finance]
+departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -15,11 +15,11 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-15 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-# No expansion of the finance team at this stage
+# No expansion of the 2026-06-09-finance team at this stage
 
 ## Decision
 
-The finance team will not be expanded for now; the department scales through automation and a future senior hire rather than headcount.
+The 2026-06-09-finance team will not be expanded for now; the department scales through automation and a future senior hire rather than headcount.
 
 ## Why
 

@@ -78,7 +78,7 @@ BrainBox AI's journey from a Montreal startup to a strategic unit of a global in
 
 3.1 Founding and Early Vision (2017-2019)
 
-BrainBox AI was founded in 2017 in Montreal, Canada, a city globally recognized as a hub for artificial intelligence research largely due to the influence of institutions like Mila (Quebec AI Institute) and the University of Montreal.5 The co-founders, including Jean-Simon Venne (CTO) and Sean Neely, identified a specific gap in the market: while deep learning was transforming industries like finance and autonomous driving, the built environment was still running on control logic from the 1980s.
+BrainBox AI was founded in 2017 in Montreal, Canada, a city globally recognized as a hub for artificial intelligence research largely due to the influence of institutions like Mila (Quebec AI Institute) and the University of Montreal.5 The co-founders, including Jean-Simon Venne (CTO) and Sean Neely, identified a specific gap in the market: while deep learning was transforming industries like 2026-06-09-finance and autonomous driving, the built environment was still running on control logic from the 1980s.
 
 The company's initial vision was to create a "self-driving building." By 2019, they had launched their core autonomous HVAC technology, leveraging the robust AI ecosystem in Montreal to recruit talent in machine learning and data science.7
 

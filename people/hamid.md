@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-intro, 2026-03-05-uk, 2026-02-09-christos-bonaventure, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
+sources: [2026-03-05-uk, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-intro, 2026-02-09-christos-bonaventure, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,12 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
 
 ## Sources
 
+- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+  - Evidence: ed legally, financially and technologically from its China sister company (he and partner Hamid are now sole shareholders for everything outside China/HK/Macau) and runs a localize
+- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+  - Evidence: a side. - Depends / related: Depends on Hugo (ADIA rep), a senior ADIA introduction via Hamid, and the mid-January phase-two evaluation report. - Owner reasoning: The partner side
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: ent to Rosa Wu; Keppel and investor meetings requested. - Depends / related: Depends on Hamid's return and Keppel and investor availability. Related to the Singapore-as-template de
 - [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
   - Evidence: ngle family-office investor at that benchmark), with local entities, local investors, and Hamid chairing 30-60 country boards. He described the core business as an outcome-based AI
 - [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
@@ -47,8 +53,6 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
   - Evidence: :38**\ Speaker 1\ Currently Janus Digital global holding company has four shareholders Hamid's family my family and. Our personal investment as well myself and Hamid as well that w
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
   - Evidence: Wong and M Meyer, an Italian real-estate / investment-banking executive connected through Hamid's wife Maha. Bonaventure walked through his background (telecom/VoIP startups, Morga
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-  - Evidence: ed legally, financially and technologically from its China sister company (he and partner Hamid are now sole shareholders for everything outside China/HK/Macau) and runs a localize
 - [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
   - Evidence: ear. He walked through the company's origin story — originally seed-invested with partner Hamid into a Chinese firm founded by Dr. Jiang, then re-established as a wholly family-own
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`

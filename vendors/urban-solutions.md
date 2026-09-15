@@ -10,7 +10,7 @@ sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Urban Solutions
 

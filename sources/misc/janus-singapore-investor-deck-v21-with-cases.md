@@ -71,6 +71,6 @@ Janus Digital Global™ (Cayman Islands) — holding company and listing vehicle
 Simple SAFE note for this first round. 1,000,000 shares at a US$50M post-money valuation → US$50 per share. Target round US$5M (100,000 new shares); minimum US$500K (10,000 shares). Use of funds: working capital for the existing Singapore key accounts; local team build, backed by the UAE operations centre; government-agency engagement and ESG positioning.
 
 ## 24. Leadership — next steps
-Joyce Woo, CEO Janus Digital Singapore — four decades in corporate and private banking (Merrill Lynch, OCBC Private Bank, Citigroup, UBS, Bank of Singapore); founder of MAS-licensed Jachin Capital; leads Asia-Pacific engagement. Bonaventure Wong, Co-founder and Global CEO — twenty-year capital-markets career (J.P. Morgan, Morgan Stanley; structured finance, principal investing, emerging markets); operator-led approach to commercial real estate. Local presence in Singapore, global delivery behind it. www.janusd.com
+Joyce Woo, CEO Janus Digital Singapore — four decades in corporate and private banking (Merrill Lynch, OCBC Private Bank, Citigroup, UBS, Bank of Singapore); founder of MAS-licensed Jachin Capital; leads Asia-Pacific engagement. Bonaventure Wong, Co-founder and Global CEO — twenty-year capital-markets career (J.P. Morgan, Morgan Stanley; structured 2026-06-09-finance, principal investing, emerging markets); operator-led approach to commercial real estate. Local presence in Singapore, global delivery behind it. www.janusd.com
 
 *© Janus Digital Singapore Pte. Ltd, 2026*

@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-20-keppel-janus-partnership-nda-poc]
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-08-20-keppel-janus-partnership-nda-poc]
 related: [keppel, keppel-relationship, keppel-poc]
 ---
 # Keppel Partnership
@@ -24,9 +24,10 @@ Janus's commercial relationship with Keppel Corporation as an anchor Singapore c
 ## Sources
 
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`

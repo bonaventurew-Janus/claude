@@ -10,7 +10,7 @@ sources: [2026-08-04-finance-entity-structure-funding-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Tec Business Centres
 

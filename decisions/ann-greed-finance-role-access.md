@@ -18,15 +18,15 @@ confidence: medium
 
 ## Decision
 
-Bonaventure upgraded Ann Greed's account to a finance role so she has permission to manage the Xero/Airwallex connection.
+Bonaventure upgraded Ann Greed's account to a 2026-06-09-finance role so she has permission to manage the Xero/Airwallex connection.
 
 ## Why
 
-Ann could not perform the setup because she lacked permission; granting her the finance role unblocks her to complete the integration and own the bookkeeping going forward.
+Ann could not perform the setup because she lacked permission; granting her the 2026-06-09-finance role unblocks her to complete the integration and own the bookkeeping going forward.
 
 ## Evidence
 
-> Bonaventure Wong: Let's just upgrade you... once it's finance and then I put your finance item.
+> Bonaventure Wong: Let's just upgrade you... once it's 2026-06-09-finance and then I put your 2026-06-09-finance item.
 
 ## When
 

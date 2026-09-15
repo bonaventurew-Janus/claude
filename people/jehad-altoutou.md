@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-18-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
+sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-18-ai-native-ceo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,16 +38,22 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
 
 ## Sources
 
+- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+  - Evidence: /app.fireflies.ai/view/01KZ5VP38GDPGV0GNZ2685T1DE) --- ## Summary Bonaventure Wong and Jehad Altoutou ran a wide-ranging CEO / AI Office one-to-one while Bonaventure was travelling
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+  - Evidence: s: tax brackets, Accessify, authoritative source, MOHRE, payroll compliance - Evidence: Jehad Altoutou: So we need to rely on one source that he recommends. - [ ] @jehad-altoutou F
+- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+  - Evidence: s://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
   - Evidence: stages landing at the back end of the following week. - @matt-castro-da-silva Matthew and Jehad Altoutou interview AI software developers this afternoon, several of whom have built
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+  - Evidence: ides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the Keppel POC recordin
+- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+  - Evidence: 3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Pri
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
   - Evidence: s the applicant-tracking platform, a healthy AI developer pipeline to be shortlisted with Jehad Altoutou, three head of marketing interviews this week after the lead candidate with
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
   - Evidence: (due: 2026-08-31; owner confidence: medium) - Why: Five interviews were completed with Jehad Altoutou before the hiring manager went away; ~15 strong candidates are queued and the
-- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
-  - Evidence: /app.fireflies.ai/view/01KZ5VP38GDPGV0GNZ2685T1DE) --- ## Summary Bonaventure Wong and Jehad Altoutou ran a wide-ranging CEO / AI Office one-to-one while Bonaventure was travelling
-- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
-  - Evidence: ides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the Keppel POC recordin
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: nusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.co
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
@@ -56,15 +62,9 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
   - Evidence: lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.co
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
   - Evidence: y so they are ready for tomorrow's panel. - @HR recruitment team (Mikel and Matthews with Jehad Altoutou) Design reusable assessment checkpoints - automated or test-based - that ca
-- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-  - Evidence: s: tax brackets, Accessify, authoritative source, MOHRE, payroll compliance - Evidence: Jehad Altoutou: So we need to rely on one source that he recommends. - [ ] @jehad-altoutou F
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-  - Evidence: s://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant
 - [[2026-07-13-ai-native-ceo]] — `sources/meetings/2026-07-13-ai-native-ceo.md`
   - Evidence: # AI Native - CEO **Date:** 2026-07-13 **Attendees:** Jehad Altoutou, Bonaventure Wong **Duration:** 53 min **Fireflies:** [original meeting](https://app.fire
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
   - Evidence: M93GJ0) --- ## Summary Working session between Bonaventure Wong and the Janus AI team (Jehad Altoutou, with Michael on the Dubai side) on Bonaventure's onboarding to the Prime Radi
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-  - Evidence: 3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Pri
 - [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
   - Evidence: delines. This is already available to you but if you have questions please contact Jehad (jehada@janusd.com) or Michael (michaelb@janusd.com) in our AI office. If anything on the f

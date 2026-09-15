@@ -10,7 +10,7 @@ sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-1
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # University Of Westminster
 

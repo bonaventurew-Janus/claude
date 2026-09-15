@@ -37,19 +37,19 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the operating stack (Google + Anthropic core, with n8n for workflow automation and NeMo Guardrails / Nemo Claw for enterprise agents), and the two systems of record now in use — Linear (53 tools/issues tracked in an AI Registry, plus an AIP projects board) and a Notion operations notebook that logs every standup. He demonstrated the AI-native loop: daily standups are transcribed via Fireflies, a custom Claude skill pulls the transcript, updates Linear, and keeps a running Notion log in about five minutes. Bonaventure pushed the conversation toward the bigger goal: not just capturing transcripts but turning them into actionable, correctly-routed tasks distributed across departments (finance, marketing, C-suite) while respecting confidentiality boundaries, with Slack as the eventual single front-end that hides the underlying tool complexity. They agreed Michael and Jehad will keep being the guinea pigs, extend the methodology to the weekly CEO meeting, and run a town-hall mini-project to showcase AI-native capability to the wider org. On Xero/Airwallex: Bonaventure asked the AI Office to hold off helping the finance setup for one week while the structure is populated; Airwallex begins handling outbound payments this week. Michael also flagged Artefact, a finance-focused AI/ERP layer that sits on top of Xero, as worth a deeper look.
+Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the operating stack (Google + Anthropic core, with n8n for workflow automation and NeMo Guardrails / Nemo Claw for enterprise agents), and the two systems of record now in use — Linear (53 tools/issues tracked in an AI Registry, plus an AIP projects board) and a Notion operations notebook that logs every standup. He demonstrated the AI-native loop: daily standups are transcribed via Fireflies, a custom Claude skill pulls the transcript, updates Linear, and keeps a running Notion log in about five minutes. Bonaventure pushed the conversation toward the bigger goal: not just capturing transcripts but turning them into actionable, correctly-routed tasks distributed across departments (2026-06-09-finance, marketing, C-suite) while respecting confidentiality boundaries, with Slack as the eventual single front-end that hides the underlying tool complexity. They agreed Michael and Jehad will keep being the guinea pigs, extend the methodology to the weekly CEO meeting, and run a town-hall mini-project to showcase AI-native capability to the wider org. On Xero/Airwallex: Bonaventure asked the AI Office to hold off helping the 2026-06-09-finance setup for one week while the structure is populated; Airwallex begins handling outbound payments this week. Michael also flagged Artefact, a finance-focused AI/ERP layer that sits on top of Xero, as worth a deeper look.
 
 ## Decisions
 
 - [[asana-not-ai-tool-excluded-from-registry]] — Leave Asana outside the AI registry
-- [[hold-ai-office-help-on-xero-one-week]] — Hold AI Office support for Xero/finance setup by one week
+- [[hold-ai-office-help-on-xero-one-week]] — Hold AI Office support for Xero/2026-06-09-finance setup by one week
 - [[n8n-and-nemo-claw-for-automation-and-agents]] — Adopt n8n for workflow automation and Nemo Claw for enterprise agents
 
 ## 🎯 This week
 
-- @finance team Finish populating the Xero structure and bring Airwallex online for outbound payments this week. (raised by @bonaventure-wong)
+- @2026-06-09-finance team Finish populating the Xero structure and bring Airwallex online for outbound payments this week. (raised by @bonaventure-wong)
 - @michael-bruck Dig in much more on engineering capacity now that the foundations are in place.
-- @michael-bruck Meet with the finance person again this afternoon (4:30) regarding the Xero setup.
+- @michael-bruck Meet with the 2026-06-09-finance person again this afternoon (4:30) regarding the Xero setup.
 
 ## 🏔️ Long horizon
 
@@ -57,7 +57,7 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 - Make Slack the single go-to interface where people interact, with all the AI tooling (Claude, skills, agents) running under the hood via the Anthropic SDK so model/tool choice is automatic. (owner: @michael-bruck; horizon: quarter)
 - Build a coordination layer across offices that distributes captured information to the right department/C-suite knowledge bases while enforcing confidentiality silos, turning records into actionable, auto-routed tasks. (owner: @michael-bruck; horizon: quarter)
 - Design a CEO dashboard surface giving a global view across all offices' recorded and transcribed meetings. (owner: @michael-bruck)
-- Move country offices toward having no back office, with finance and other functions coordinated centrally via AI rather than staffed per office. (owner: @bonaventure-wong; horizon: year)
+- Move country offices toward having no back office, with 2026-06-09-finance and other functions coordinated centrally via AI rather than staffed per office. (owner: @bonaventure-wong; horizon: year)
 
 ## Findings
 
@@ -83,14 +83,14 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 - [[notion]] — operations notebook keeping a running log of standups and issues
 - [[claude]] — core AI for skills, Cowork, deck generation and the standup loop
 - [[fireflies]] — transcribes standups; skill pulls transcript to update records
-- [[xero]] — finance/accounting system being set up; rich APIs for integration
+- [[xero]] — 2026-06-09-finance/accounting system being set up; rich APIs for integration
 - [[airwallex]] — starting outbound payments this week alongside Xero
 - [[n8n]] — chosen for workflow/workload automation; reportedly ISO 42001 aligned
 - [[nemo-claw]] — NVIDIA-hardened OpenClaw, selected for running enterprise agents
 - [[asana]] — project management used by some teams; kept out of AI registry
 - [[slack]] — envisioned single front-end interface for all AI tooling
 - [[dify]] — evaluated development platform for building drag-and-drop solutions
-- [[artefact]] — finance AI/ERP layer on top of Xero, flagged for a deeper dive
+- [[artefact]] — 2026-06-09-finance AI/ERP layer on top of Xero, flagged for a deeper dive
 - [[github]] — repo storing shared context and skills
 - [[antigravity]] — Google development environment / IDE configured for the team
 - [[gemini]] — preferred model/CLI to standardize on over Minimax
@@ -111,9 +111,9 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 - Person: [[jehad-altoutou]] — Michael's AI Office partner; ran today's standup, curated skills, tested n8n
 - Person: [[lysander]] — non-attendee using Claude Code with Minimax and n8n; surfaced API-key governance gap
 - Person: [[andrey-timokhov]] — Michael noted 'Andre' is independently keeping a run log of his projects
-- Vendor: [[xero]] — finance system being set up; subject of AI augmentation discussion
+- Vendor: [[xero]] — 2026-06-09-finance system being set up; subject of AI augmentation discussion
 - Vendor: [[airwallex]] — outbound payments going live this week
-- Vendor: [[artefact]] — finance AI/ERP layer on Xero flagged for deeper evaluation
+- Vendor: [[artefact]] — 2026-06-09-finance AI/ERP layer on Xero flagged for deeper evaluation
 - Vendor: [[linear]] — primary system of record for AI registry and projects
 - Vendor: [[notion]] — operations log of standups and issues
 - Project: [[ai-registry]] — 53-tool registry tracked in Linear, the week's main work

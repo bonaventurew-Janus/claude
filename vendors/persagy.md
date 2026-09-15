@@ -1,0 +1,37 @@
+---
+type: vendor
+title: Persagy
+slug: persagy
+created: 2025-11-17
+updated: 2025-11-17
+status: active
+confidence: low
+sources: [2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure]
+related: []
+audience: department
+captured_by: bonaventure-wong
+departments: [office-of-ceo]
+---
+# Persagy
+
+Vendor stub. Replace this notice with real content as you learn more.
+
+## Use cases
+
+- (To be populated — which Janus projects use this vendor and how)
+
+## Status
+
+- (Active / under evaluation / deprecated — and why)
+
+## Notes
+
+(Pricing, contact owner, integration touchpoints, gotchas.)
+
+## Sources
+
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`

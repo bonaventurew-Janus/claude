@@ -1,0 +1,39 @@
+---
+type: question
+title: How should Fireflies speaker labels be corrected so that meeting attribution is
+slug: how-should-fireflies-speaker-labels-be-corrected-so-that-meeting-attribu
+created: 2025-11-17
+status: open
+audience: department
+captured_at: "2026-09-15T13:35:11.839298+00:00"
+captured_by: bonaventure-wong
+raised_by: michael-bruck
+sources: [2025-11-17-janus-digital-group-meeting]
+related: []
+---
+
+# How should Fireflies speaker labels be corrected so that meeting attribution is reliable for this group?
+
+## Context
+
+In this transcript one speaker label absorbed roughly two thirds of all sentences, including utterances made before that person joined the call at about six minutes in, and several short interjections are attributed to the wrong participant. Two rooms plus remote participants and three simultaneous note-takers were in the meeting. Theresa Wong is on the invitation but does not appear in the speaker list at all. Attribution is the basis for assigning decisions, tasks and accountability out of meeting records; if the label quality does not improve, the meeting corpus cannot be trusted as the company memory that Bonaventure wants to build, and it is a live criterion in the note-taker selection.
+
+## Why This Matters
+
+Attribution is the basis for assigning decisions, tasks and accountability out of meeting records; if the label quality does not improve, the meeting corpus cannot be trusted as the company memory that Bonaventure wants to build, and it is a live criterion in the note-taker selection.
+
+## Evidence
+
+> Michael Bruck: Sorry for being guinea pigs. Do you. Do you consent to being recorded by fireflies?
+
+## Expected Answer
+
+A configuration change or process, for example enrolled voice profiles, one device per speaker, or a post-meeting label review step, plus a rule on which tool is the record of truth.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2025-11-17-janus-digital-group-meeting]]

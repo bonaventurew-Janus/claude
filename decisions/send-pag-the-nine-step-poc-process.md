@@ -4,7 +4,7 @@ title: Send PAG the nine-step POC process and timeline as the next deliverable
 slug: send-pag-the-nine-step-poc-process
 created: 2026-09-09
 updated: 2026-09-09
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong

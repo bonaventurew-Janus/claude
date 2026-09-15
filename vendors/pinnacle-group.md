@@ -10,7 +10,7 @@ sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-pra
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Pinnacle Group
 

@@ -979,7 +979,7 @@ Preferred Qualifications
 
 - MBA or advanced degree from a leading institution, particularly with a
 
-  finance or strategy concentration
+  2026-06-09-finance or strategy concentration
 
 
 

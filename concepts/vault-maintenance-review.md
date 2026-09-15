@@ -18,11 +18,9 @@ tags: [vault-maintenance, orphan-review, qa]
 This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence.
 
 ## Pages awaiting evidence
-- [[.review-queue/people-graph-cleanup-2026-09-15]] - `review/orphans/review-queue-people-graph-cleanup-2026-09-15.md`
 - [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
 - [[Clippings/Home]] - `review/orphans/clippings-home.md`
 - [[briefs/janus-architect-subscription-structure]] - `review/orphans/briefs-janus-architect-subscription-structure.md`
-- [[concepts/engineer-light]] - `review/orphans/concepts-engineer-light.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
 - [[people/bonaventure-wong/sources/laptop/docs/based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build.md`

@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, euclid-wong, andrey-timokhov, jdg-cr02-dxb-office]
 duration_min: 25
 fireflies_id: 01KZNHRQG1VSDQR6F71G39EZG4
 audience: department
-departments: [office-of-ceo, it-ops]
-dept_scope: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
+dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T08:27:52Z"

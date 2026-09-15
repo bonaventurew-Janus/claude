@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-jll-ceo]
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-04-09-jll-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -17,4 +17,5 @@ NotebookLM is a tool Janus's incoming marketing lead [[andrew-soane]] is experim
 
 ## Sources
 
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`

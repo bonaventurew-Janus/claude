@@ -98,7 +98,7 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 ## Tool mentions
 
 - [[aws]] — Janus's cloud infrastructure already running in Singapore at significant cost
-- [[airwallex]] — current finance tool Janus intends to replace with its own system by year-end
+- [[airwallex]] — current 2026-06-09-finance tool Janus intends to replace with its own system by year-end
 - [[deel]] — current HR tool Janus intends to replace with its own system by year-end
 - [[xero]] — current accounting tool Janus intends to replace with its own system by year-end
 - [[chatgpt]] — used as an analogy to explain Janus's system to non-technical stakeholders

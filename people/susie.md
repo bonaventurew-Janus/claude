@@ -3,7 +3,7 @@ type: person
 title: Susie
 slug: susie
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,22 @@ sources: [2026-05-12-finance, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-15
 ---
 # Susie
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Solution architect at Janus. As of 2026-05-12, Susie was leaving the company on the 23rd of that month, and her solution architect position remained open. As of 2026-05-19, a replacement for her role was still being sought.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Internal teammate, captured under the office-of-ceo department. Her backfill and remaining work were slated to move into the training function being built out under [[emma]] once Emma joined, alongside [[spike]]'s backfill, as part of standing up the training programme. No further detail on her team, tenure, or the outcome of the replacement search appears in the available sources.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[emma]] — training function absorbing Susie's backfill work once Emma joins
+- [[spike]] — grouped with Susie's backfill in the same training-function move
 
 ## Sources
 

@@ -4,7 +4,7 @@ title: Seek an exit from the unoccupied Dubai office lease without defaulting
 slug: dubai-office-lease-exit-posture
 created: 2026-08-11
 updated: 2026-08-11
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong

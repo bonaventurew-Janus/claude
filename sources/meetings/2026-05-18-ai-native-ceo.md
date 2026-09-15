@@ -61,7 +61,7 @@ Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou)
 
 - Build a single centralized global department knowledge base that local offices access and feed back into, with market-specific application handled as a UI/interface layer. (owner: @bonaventure-wong; horizon: quarter)
 - Solve interconnection between separate department knowledge bases (a global knowledge graph / connective tissue), deferred until departmental instances have run for a few weeks. (owner: @michael-bruck; horizon: weeks)
-- Collapse the proliferation of per-function Slack bots (HR, finance, etc.) into a single per-person assistant bot, modeled on a lightweight nano-claw / openclaw front end. (owner: @michael-bruck)
+- Collapse the proliferation of per-function Slack bots (HR, 2026-06-09-finance, etc.) into a single per-person assistant bot, modeled on a lightweight nano-claw / openclaw front end. (owner: @michael-bruck)
 - Redesign approval workflows so routine approvals (e.g. payments below a threshold, holiday requests) are delegated to direct managers or automated rather than escalating to the CEO. (owner: @bonaventure-wong)
 
 ## Findings
@@ -122,7 +122,7 @@ Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou)
 - Person: [[lysander]] — Project Management discovery meeting participant; needed the meeting room
 - Person: [[spike]] — Project Management discovery meeting participant
 - Person: [[rosa]] — Project Management discovery meeting participant
-- Vendor: [[airwallex]] — cited as an example of approval-loop sprawl in finance
+- Vendor: [[airwallex]] — cited as an example of approval-loop sprawl in 2026-06-09-finance
 
 ---
 

@@ -94,7 +94,7 @@ Reporting to the Chief Executive Officer, the Chief Legal Officer leads the lega
 
 - Build the legal function from its current foundation: hire, structure, and develop a team that scales with the business across jurisdictions.
 - Manage relationships with external counsel and advisors, controlling cost and quality while keeping strategic work in-house.
-- Act as a trusted, commercial partner to leaders across product, commercial, finance, and operations, embedding legal early in decision-making.
+- Act as a trusted, commercial partner to leaders across product, commercial, 2026-06-09-finance, and operations, embedding legal early in decision-making.
 - Mentor and develop talent, setting the standard for how the legal team partners with the business.
 
 ---

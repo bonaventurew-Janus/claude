@@ -6,7 +6,7 @@ created: 2026-08-11
 updated: 2026-08-11
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release]
 related: []
 audience: department

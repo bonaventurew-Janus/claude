@@ -1445,13 +1445,13 @@ They’re going to lend the money to make it happen. Now,
 
 This is interesting, yeah? I mean, The hurdle in this market and
 
-anything I’ve been involved in has always been that finance SPVs asset
+anything I’ve been involved in has always been that 2026-06-09-finance SPVs asset
 
 ownership owns it. We struggle with this every day. How are you? And I
 
 know we’re going into too much detail, but. How, how is it kind of
 
-structured like? Is it just like here you go, we’ll finance. It pay us.
+structured like? Is it just like here you go, we’ll 2026-06-09-finance. It pay us.
 
 Is there an SPV? How are you guys doing this? Because I’m talking like
 
@@ -2387,7 +2387,7 @@ thirty. Is it cents or euros? Yeah, thirty euros. So you know that’s
 
 what we’re taking. You can’t take all the benefit right now. That’s,
 
-why? So we need to be smart as a CTO working with your finance CFO and
+why? So we need to be smart as a CTO working with your 2026-06-09-finance CFO and
 
 the CMO.
 
@@ -2797,7 +2797,7 @@ to support execute. Yes. So you have content,
 
 **01:19:04 Speaker 2**\
 
-Visual stuff, You got people on the ground and you got finance
+Visual stuff, You got people on the ground and you got 2026-06-09-finance
 
 supporting what that bottom line looks like. If you are readjusting
 

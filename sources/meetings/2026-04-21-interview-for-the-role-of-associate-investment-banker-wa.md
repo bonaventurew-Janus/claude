@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:07Z"
 parser_version: 3
-summary: "First-round interview for an Associate Investment Banker role at Janus Digital, conducted by the global CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (NUS finance, ex-ARA,"
+summary: "First-round interview for an Associate Investment Banker role at Janus Digital, conducted by the global CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (NUS 2026-06-09-finance, ex-ARA,"
 topics: [hiring-interview, investment-banking, real-estate, proptech-ai, go-to-market, esg-compliance, fundraising, geopolitical-risk]
 decisions: [2026-04-21-wayne-advance-to-next-interview]
 action_items_count: 1
@@ -34,7 +34,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 
 ## Summary
 
-First-round interview for an Associate Investment Banker role at Janus Digital, conducted by the global CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (NUS finance, ex-ARA, ex-CapitaLand). The CEO spent most of the call pitching Janus: an AI model for the physical world that tokenizes building thermodynamics, sits agnostically on top of BMS systems (Schneider, Honeywell, Johnson Controls), and delivers NOI uplift, ESG/real-time compliance reporting, and asset-light operations for REITs, funds and operators like Keppel, Accor and JLL. The role is to help build and lead the go-to-market / dashboard delivery for asset managers and funds alongside the CEO, supplying domain expertise the engineering team lacks. Wayne described his background (modelling, BD, three closed deals in two years, a ~SGD 200M Singapore industrial deal nearing close), his interest in Dubai/Middle East and AI, and raised concerns about safety given the ongoing regional war. No hiring decision was made; the explicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer.
+First-round interview for an Associate Investment Banker role at Janus Digital, conducted by the global CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (NUS 2026-06-09-finance, ex-ARA, ex-CapitaLand). The CEO spent most of the call pitching Janus: an AI model for the physical world that tokenizes building thermodynamics, sits agnostically on top of BMS systems (Schneider, Honeywell, Johnson Controls), and delivers NOI uplift, ESG/real-time compliance reporting, and asset-light operations for REITs, funds and operators like Keppel, Accor and JLL. The role is to help build and lead the go-to-market / dashboard delivery for asset managers and funds alongside the CEO, supplying domain expertise the engineering team lacks. Wayne described his background (modelling, BD, three closed deals in two years, a ~SGD 200M Singapore industrial deal nearing close), his interest in Dubai/Middle East and AI, and raised concerns about safety given the ongoing regional war. No hiring decision was made; the explicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer.
 
 ## Decisions
 
@@ -100,7 +100,7 @@ First-round interview for an Associate Investment Banker role at Janus Digital, 
 - Vendor: [[accor]] — global operator in discussion as a go-to-market client
 - Vendor: [[jll]] — global operator in discussion as a go-to-market client
 - Vendor: [[eastgate-capital]] — candidate's current employer, real-estate venture/growth firm
-- Vendor: [[vatic-labs]] — CEO's other company, high-frequency AI trading stack he describes as disrupting finance
+- Vendor: [[vatic-labs]] — CEO's other company, high-frequency AI trading stack he describes as disrupting 2026-06-09-finance
 - Vendor: [[ignite-selection]] — recruiting firm; Emmanuel from igniteselection.com attended the call
 
 ---

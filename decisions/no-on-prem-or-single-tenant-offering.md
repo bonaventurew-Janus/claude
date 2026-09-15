@@ -4,7 +4,7 @@ title: Drop single-tenant and on-premise deployment as an offering
 slug: no-on-prem-or-single-tenant-offering
 created: 2026-07-28
 updated: 2026-07-28
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong

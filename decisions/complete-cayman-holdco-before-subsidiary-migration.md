@@ -4,7 +4,7 @@ title: "Finish the Cayman holdco setup before moving subsidiaries under it"
 slug: complete-cayman-holdco-before-subsidiary-migration
 created: 2026-08-04
 updated: 2026-08-04
-departments: [office-of-ceo, finance]
+departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong

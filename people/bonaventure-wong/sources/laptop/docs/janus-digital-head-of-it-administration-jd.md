@@ -202,7 +202,7 @@ Enterprise Applications and Collaboration Platforms
 
 - Own and manage the enterprise application portfolio: Google Workspace,
 
-  Slack, ERP, HRIS, CRM, finance systems, and productivity tools
+  Slack, ERP, HRIS, CRM, 2026-06-09-finance systems, and productivity tools
 
 
 
@@ -234,7 +234,7 @@ Enterprise Applications and Collaboration Platforms
 
 
 
-- Oversee ERP system (NetSuite, SAP, or equivalent) supporting finance,
+- Oversee ERP system (NetSuite, SAP, or equivalent) supporting 2026-06-09-finance,
 
   procurement, and operations
 

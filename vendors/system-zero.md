@@ -13,5 +13,5 @@ confidence: 0.5
 ---
 # System Zero
 
-System Zero is the accounting system Janus uses for its finances. It is connected to the [[airwallex]] banking platform, and the two are kept reconciled as part of Janus's finance operations.
+System Zero is the accounting system Janus uses for its finances. It is connected to the [[airwallex]] banking platform, and the two are kept reconciled as part of Janus's 2026-06-09-finance operations.
 

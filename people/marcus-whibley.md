@@ -4,7 +4,7 @@ title: marcus.whibley@altajir.net
 slug: marcus-whibley
 created: 2026-08-18
 updated: 2026-08-18
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

@@ -7,7 +7,7 @@ updated: 2026-02-17
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

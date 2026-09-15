@@ -4,7 +4,7 @@ title: "One-page printed collateral, exhaustive FAQ on the website"
 slug: one-page-collateral-long-faq-on-website
 created: 2026-09-11
 updated: 2026-09-11
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
@@ -30,7 +30,7 @@ Bonaventure said anything longer than one page feels like flipping through and c
 
 ## When
 
-2026-09-11 · meeting [[2026-09-11-bonaventure-andrew-competitor-comparison]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-09-11 · meeting [[2026-09-11-marketing-competitive-analysis-criteria-format]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 

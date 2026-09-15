@@ -570,7 +570,7 @@ daily, understand their limits, and know when to override them.
 
 - Architect the platform as a composition of isolated, independently
 
-  deployable microservices—each functional domain (finance tools,
+  deployable microservices—each functional domain (2026-06-09-finance tools,
 
   marketing stack, knowledge layer, agent runtime) a discrete service
 

@@ -28,7 +28,7 @@ Answering it removes a recurring single-approver dependency and a monthly servic
 
 ## Expected Answer
 
-A finance decision from Ann on whether the bank supports a standing instruction for this vendor, or a move to an annual commitment, with the payment path documented.
+A 2026-06-09-finance decision from Ann on whether the bank supports a standing instruction for this vendor, or a move to an annual commitment, with the payment path documented.
 
 ## Answer
 
