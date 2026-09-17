@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: [lysanderl@janusd.com, lysander l, lysander-l]
+aliases: [lysanderl@janusd.com, lysander l, lysander-l, lysanderl]
 sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department

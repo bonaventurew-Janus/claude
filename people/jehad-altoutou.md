@@ -2,7 +2,7 @@
 type: person
 title: Jehad Altoutou
 slug: jehad-altoutou
-aliases: [jehada@janusd.com]
+aliases: [jehada@janusd.com, jehada]
 created: 2026-05-19
 updated: 2026-09-08
 departments: [office-of-ceo]

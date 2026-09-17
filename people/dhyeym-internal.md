@@ -2,6 +2,7 @@
 type: person
 title: dhyeym
 slug: dhyeym-internal
+aliases: [dhyeym]
 created: 2026-06-17
 updated: 2026-06-17
 departments: [office-of-ceo]

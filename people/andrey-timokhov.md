@@ -2,7 +2,7 @@
 type: person
 title: Andrey Timokhov
 slug: andrey-timokhov
-aliases: [andreyt@janusd.com]
+aliases: [andreyt@janusd.com, andreyt]
 created: 2026-05-19
 updated: 2026-06-08
 departments: [it-ops]

@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo, andrews@janusd.com]
+aliases: [andrew.c.soane@googlemail.com, andrew soane cmo, andrew-soane-cmo, andrews@janusd.com, andrews]
 stub_filled_at: 2026-09-08
 ---
 # Andrew Soane

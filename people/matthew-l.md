@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [Matthew L, matthewl]
 sources: []
 related: []
 audience: department

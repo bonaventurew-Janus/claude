@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [Jona, jona]
 sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department

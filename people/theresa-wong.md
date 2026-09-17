@@ -2,7 +2,7 @@
 type: person
 title: Theresa Wong
 slug: theresa-wong
-aliases: [theresaw@janusd.com]
+aliases: [theresaw@janusd.com, theresaw]
 created: 2026-06-04
 updated: 2026-09-08
 departments: [office-of-ceo]

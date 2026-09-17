@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [Anicholson]
 sources: [2026-09-08-janus-digital-sg, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro]
 related: []
 audience: department

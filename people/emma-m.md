@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [Emma M, emmam]
 sources: [2026-09-14-ceo-roundtable, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department

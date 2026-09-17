@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [Steve G, steveg]
 sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-11-pj-platform-design-call-abandoned]
 related: []
 audience: department

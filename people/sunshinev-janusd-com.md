@@ -8,7 +8,7 @@ departments: []
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
+aliases: [sunshinev@janusd.com]
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department

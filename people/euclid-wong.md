@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-aliases: [euclidw@janusd.com]
+aliases: [euclidw@janusd.com, Euclid Wong, euclidw]
 stub_filled_at: 2026-09-08
 ---
 # Euclid Wong

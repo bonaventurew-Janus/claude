@@ -12,7 +12,7 @@ related: [janus-digital-singapore, oue, keppel, poc-journey, bonaventure-wong, c
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu, Joyce, joyce]
+aliases: [joycew@janusd.com, joyce wong, joyce w, joyce wu, joyce-wong, joyce-w, joyce-wu, Joyce, joyce, Joyce Woo, joycew]
 ---
 # Joyce Woo
 

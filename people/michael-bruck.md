@@ -2,7 +2,7 @@
 type: person
 title: Michael Bruck
 slug: michael-bruck
-aliases: [michaelb@janusd.com]
+aliases: [michaelb@janusd.com, Michael Bruck, michaelb]
 created: 2026-05-26
 updated: 2026-09-08
 departments: [office-of-ceo]

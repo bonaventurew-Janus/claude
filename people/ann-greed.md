@@ -2,7 +2,7 @@
 type: person
 title: Ann Greed
 slug: ann-greed
-aliases: [anng@janusd.com]
+aliases: [anng@janusd.com, Ann Greed, anng]
 created: 2026-06-03
 updated: 2026-09-08
 departments: [office-of-ceo]
