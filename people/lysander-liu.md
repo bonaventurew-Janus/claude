@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [lysanderl@janusd.com, lysander l, lysander-l]
-sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+  - Evidence: naventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Man
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
   - Evidence: g tracks (PM, Solution Delivery Consultant, Deployment Engineer) at roughly 85% complete: Lysander Liu owes back-ported format changes for the PM and SDC tracks by Tuesday 18 Augus

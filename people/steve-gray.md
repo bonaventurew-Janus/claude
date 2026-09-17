@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,14 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+  - Evidence: million if he can hold Europe, Damian Rubin, the Paul Smith chairman, Round Hill's CIO), Steve Gray joining on 1 September, John Austin moving full time, and a three-month infrastr
+- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+  - Evidence: ledge-vault build as a separate consultancy line starting in Singapore. He announced that Steve Gray joins around September and has built a BIM model server that collapses digital-
+- [[2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01M2J2VJY1NHQPFEVY7ZSVAN5N) --- ## Summary Steve Gray reported back after working through the BIM source-file package he was given (the
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: CBRE and a JLL CEO introduction, all entered through the same single-building POC motion. Steve Gray arrives on 27 August to own the platform front end and a BIM play intended to d
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
   - Evidence: l Michael confirms his contract is signed, and Bonaventure overruled the plan to wait for Steve Gray's 1 September start date, directing IT to have him provisioned by Friday 14 Aug
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

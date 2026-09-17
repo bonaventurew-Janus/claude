@@ -7,7 +7,7 @@ updated: 2026-09-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-01-south-point-poc-collateral-review, 2026-09-02-poc-journey-costing-and-questionnaire-review]
+sources: [2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-09-01-south-point-poc-collateral-review, 2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

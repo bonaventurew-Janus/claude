@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-09-01-south-point-poc-collateral-review]
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-01-south-point-poc-collateral-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Janus is running parallel conversations across Singapore, the UK and Vietnam, an
 
 ## Sources
 
+- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`

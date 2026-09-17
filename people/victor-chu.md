@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-ai-native-ceo]
+sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,5 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+  - Evidence: Claude Cowork agent has been rewriting his author bio and drafting an unrelated email to Victor Chu, which is the argument for moving execution to the cloud. The next 30 days are r
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
   - Evidence: e agent has started rewriting his author bio and drafting an unrelated follow-up email to Victor Chu, with no one holding remote access to fix it. The next 30 days are reserved for

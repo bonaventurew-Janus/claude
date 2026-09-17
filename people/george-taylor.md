@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting]
+sources: [2026-07-30-uk-property-pipeline-london-trip, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,8 @@ External advisor: Morgan Stanley banker evaluating and advising on Janus's valua
 
 ## Sources
 
+- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+  - Evidence: o correlations such as lower insurance premiums. A Monday 7pm dinner near the Strand with George Taylor and Ewan Venters (chairman of Paul Smith, ex-Fortnum & Mason, head of the GR
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
   - Evidence: text version the same afternoon; Bonaventure wants it to re-approach PAG, Morgan Stanley, George Taylor and a Mubadala contact. They agreed the supporting research does not prove A
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`

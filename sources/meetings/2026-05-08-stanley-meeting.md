@@ -18,6 +18,13 @@ task_tracker: none
 related: [stanley-wang, 71-capital]
 migrated_from: people/bonaventure-wong/meetings/2026-05-08-stanley-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+parser_version: 5
+parsed_at: 2026-09-16T10:03:07Z
+transcript_unavailable: true
+transcript_status: unavailable
+transcript_checked_at: "2026-09-16T14:12:26Z"
+meeting_qa_status: skipped_no_transcript
+meeting_qa_note: "Verified via Fireflies API 2026-09-16: zero sentences returned — Fireflies recorded audio but never produced a transcription"
 ---
 
 # Stanley meeting
@@ -79,3 +86,8 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://meet.google.com/bwt-kdmq-cfe)
+
+## Transcript Status
+
+This meeting has no transcript available in Fireflies, so Janus Brain cannot produce a reliable meeting digest from it. The meeting was checked and skipped instead of being retried indefinitely.
+

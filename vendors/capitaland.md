@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, capitaland-singapore-ai-buildings, 2026-01-01-persagy-partnership-janus-global-structure, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-04-29-joyce-call]
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-28-singapore-market-entry-investor-plan, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, capitaland-singapore-ai-buildings, 2026-01-01-persagy-partnership-janus-global-structure, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-04-29-joyce-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`

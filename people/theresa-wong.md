@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2026-07-10-finance-budget-entity-structure-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-singapore-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-cto-update-singapore-poc-bim-strategy]
+sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-15-uk-recruitment-senior-marketing-hire, 2025-11-17-janus-digital-group-meeting, 2026-07-10-finance-budget-entity-structure-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-12-singapore-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,10 @@ Internal teammate on the HR/talent side. As of 2026-09-02, Theresa participated 
 
 ## Sources
 
+- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
+  - Evidence: de on a per-team and per-market rollout. - Depends / related: Depends on HR recruiting (Theresa Wong) and CEO approval; related to the internship track announced in the same townha
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+  - Evidence: rson as a threat, so his role in interviewing and onboarding still has to be defined, and Theresa Wong needs to be asked how HR will run the process. On the UK POC team, Bonaventur
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
   - Evidence: l Leadership Group Meeting **Date:** 2025-11-17 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

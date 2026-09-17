@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-23-singapore-2, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-06-23-singapore-2, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,8 @@ Dr Fu appears in two sources. In the 2026-05-11 discussion of Janus's per-market
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+  - Evidence: SAFE raise - Related existing tasks: USD 3 million SAFE raise - Dedupe search terms: dr fu, safe raise, investor outreach - Evidence: Joyce Woo: I'm gonna reach out to her again
 - [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
   - Evidence: view (then on to the investor). - [ ] @bonaventure-wong Week of 5 July in Singapore: meet Dr Fu, and (via Andrew's intro) Morgan Stanley Real Estate; chase JLL, Shangri La, RAD/Acc
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`

@@ -1,65 +1,53 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-15T13:48:05Z",
+    "audit_ran_at": "2026-09-16T14:26:34Z",
     "fill_manifests_written": 33,
     "frozen_as_hand_edited": 17,
-    "never_dispatched": 231,
-    "queued_last_run": 20,
-    "still_template_like": 234,
-    "stub_pages_total": 251,
-    "weak_stubs_never_filled": 141,
-    "weak_stubs_with_sources": 153
+    "never_dispatched": 255,
+    "queued_last_run": 0,
+    "still_template_like": 258,
+    "stub_pages_total": 275,
+    "weak_stubs_never_filled": 156,
+    "weak_stubs_with_sources": 168
   },
   "failures": {
     "by_severity": {
-      "error": 4,
-      "info": 946,
-      "warn": 30
+      "error": 3,
+      "info": 1661,
+      "warn": 22
     },
     "groups": [
       {
-        "category": "classification",
+        "category": "subagent",
         "count": 1,
         "details": "<redacted>",
-        "first": "2026-09-15T08:23:43Z",
-        "last": "2026-09-15T08:23:43Z",
-        "phase": "phase-6.6",
-        "script": "people-intelligence-audit.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "people-intelligence-audit reports duplicate_groups=0 on a vault with 43 name-garble clusters \u2014 exact-match detection is blind to the dominant duplicate mode"
-      },
-      {
-        "category": "classification",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-15T08:28:51Z",
-        "last": "2026-09-15T08:28:51Z",
+        "first": "2026-09-16T10:03:19Z",
+        "last": "2026-09-16T10:03:19Z",
         "phase": "phase-3.5",
         "script": "apply-meeting-digests.py",
         "severity": "error",
         "suggested_fix": "<redacted>",
-        "summary": "apply-meeting-digests.py ignores attendees_resolved[].needs_stub=false and mints person pages from generic speaker labels \u2014 this is the source of the people-graph junk"
+        "summary": "meeting subagent reported errors: 2026-06-05-finance.json"
       },
       {
-        "category": "classification",
+        "category": "subagent",
         "count": 1,
         "details": "<redacted>",
-        "first": "2026-09-15T13:34:00Z",
-        "last": "2026-09-15T13:34:00Z",
-        "phase": "phase-6.6",
-        "script": "orchestrator",
+        "first": "2026-09-16T10:03:36Z",
+        "last": "2026-09-16T10:03:36Z",
+        "phase": "phase-3.5",
+        "script": "apply-meeting-digests.py",
         "severity": "error",
         "suggested_fix": "<redacted>",
-        "summary": "Entity dedupe is not people-specific: one company has minted 5 garbled vendor pages, none correctly spelled"
+        "summary": "meeting subagent reported errors: 2026-08-28-round-table-list.json"
       },
       {
         "category": "mcp",
         "count": 1,
         "details": "<redacted>",
-        "first": "2026-09-15T13:47:19Z",
-        "last": "2026-09-15T13:47:19Z",
+        "first": "2026-09-16T10:13:45Z",
+        "last": "2026-09-16T10:13:45Z",
         "phase": "auto-sync",
         "script": "headless-sync.ps1",
         "severity": "error",
@@ -67,20 +55,20 @@
         "summary": "Claude CLI headless sync failed"
       }
     ],
-    "issues_in_window": 980,
+    "issues_in_window": 1686,
     "window_hours": 24
   },
-  "generated_at": "2026-09-15T13:48:12Z",
+  "generated_at": "2026-09-16T14:26:41Z",
   "lint": {
     "available": true,
-    "errors": 128,
-    "issue_rows": 439,
+    "errors": 109,
+    "issue_rows": 473,
     "orphan_pages": 0,
-    "ran_at": "2026-09-15T13:48:11Z",
+    "ran_at": "2026-09-16T14:26:40Z",
     "rules": [
       {
-        "count": 417,
-        "errors": 126,
+        "count": 441,
+        "errors": 107,
         "examples": [
           {
             "file": "people/<file>.md",
@@ -92,20 +80,20 @@
           }
         ],
         "rule": "wikilinks_resolve",
-        "warnings": 291,
+        "warnings": 334,
         "worst_files": [
           {
             "file": "sources/meetings/<file>.md",
-            "issues": 291
+            "issues": 334
           },
           {
             "file": "people/<file>.md",
-            "issues": 126
+            "issues": 107
           }
         ]
       },
       {
-        "count": 16,
+        "count": 26,
         "errors": 0,
         "examples": [
           {
@@ -118,15 +106,15 @@
           }
         ],
         "rule": "related_resolve",
-        "warnings": 16,
+        "warnings": 26,
         "worst_files": [
           {
             "file": "sources/meetings/<file>.md",
-            "issues": 9
+            "issues": 13
           },
           {
             "file": "lessons/<file>.md",
-            "issues": 3
+            "issues": 9
           },
           {
             "file": "decisions/<file>.md",
@@ -218,30 +206,39 @@
     "top_offenders": [
       {
         "file": "sources/meetings/<file>.md",
-        "issues": 22
+        "issues": 21
       },
       {
         "file": "sources/meetings/<file>.md",
         "issues": 19
       },
       {
+        "file": "people/<file>.md",
+        "issues": 17
+      },
+      {
         "file": "sources/meetings/<file>.md",
-        "issues": 18
-      },
-      {
-        "file": "people/<file>.md",
         "issues": 17
       },
       {
         "file": "people/<file>.md",
-        "issues": 17
+        "issues": 12
       }
     ],
-    "warnings": 311
+    "warnings": 364
   },
   "qa": {
     "available": true,
     "by_check": [
+      {
+        "check": "manifest_meeting_file_renamed",
+        "count": 3,
+        "examples": [
+          ".state/meeting-digest/<file>.md",
+          ".state/meeting-digest/<file>.md",
+          ".state/meeting-digest/<file>.md"
+        ]
+      },
       {
         "check": "meeting_semantic_name",
         "count": 1,
@@ -253,10 +250,10 @@
     "counts": {
       "blocker": 0,
       "error": 0,
-      "info": 0,
+      "info": 3,
       "warn": 1
     },
-    "ran_at": "2026-09-15T13:48:12Z",
+    "ran_at": "2026-09-16T14:26:41Z",
     "status": "warn"
   },
   "queue": {
@@ -271,9 +268,9 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 12,
-    "last_run_finished_at": "2026-09-15T08:15:52Z",
-    "last_run_started_at": "2026-09-15T08:15:40Z",
+    "last_run_duration_seconds": 10,
+    "last_run_finished_at": "2026-09-16T09:43:42Z",
+    "last_run_started_at": "2026-09-16T09:43:32Z",
     "person": "bonaventure-wong",
     "phases_completed": [
       "2.5"
@@ -284,10 +281,10 @@
       "protected": false,
       "reason": "runtime-windows-acl-unprotected"
     },
-    "skill_version": "v2.16.0",
+    "skill_version": "v2.16.1",
     "slow_fire": false,
-    "snapshot_at": "2026-09-15T13:17:07Z",
-    "watchdog_beat_at": "2026-09-15T13:16:37Z"
+    "snapshot_at": "2026-09-16T14:04:52Z",
+    "watchdog_beat_at": "2026-09-16T14:04:13Z"
   },
   "schema": 1,
   "vault": "<redacted>"

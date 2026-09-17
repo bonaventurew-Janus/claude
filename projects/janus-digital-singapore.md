@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg]
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2025-12-02-janus-digital-global-singapore-strategy, janus-digital-chief-commercial-officer-jd, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, 2026-01-30-janus-digital-singapore-cdd]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-09-pag-singapore-poc-process-next-steps, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2025-12-02-janus-digital-global-singapore-strategy, janus-digital-chief-commercial-officer-jd, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, jd-singapore-investment-deck-jan26, janus-digital-uae-country-ceo-job-description, 2026-01-30-janus-digital-singapore-cdd]
 related: [capital-raising, uk-market-entry, singapore-market-entry, singapore-launch, pag, wanda-pilot, joyce-woo, poc-journey, oue, keppel, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -63,6 +63,9 @@ Two prospect meetings on 2026-09-03 ([[oue]] and Kuo International) plus the Sep
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

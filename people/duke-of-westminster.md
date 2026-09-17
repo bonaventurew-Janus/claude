@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
+sources: [2026-07-30-uk-property-pipeline-london-trip, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,10 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 
 ## Sources
 
+- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+  - Evidence: ates contact replies. - Depends / related: Depends on the Grosvenor Estates office, the Duke of Westminster relationship, and finding a mutual contact willing to introduce. - Owner
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+  - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: [[grosvenor]] — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: [[jll]] — global
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
   - Evidence: he next market: he flies out March 19 to meet investors (Jamie Rubin, Richard Livingston, Duke of Westminster, plus Simon and David), the UK entity, domain and bank accounts are be
 - [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`

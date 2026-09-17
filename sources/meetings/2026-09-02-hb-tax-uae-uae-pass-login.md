@@ -15,9 +15,9 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 transcript_status: unavailable
-transcript_checked_at: "2026-09-08T13:19:46Z"
+transcript_checked_at: "2026-09-16T14:12:27Z"
 meeting_qa_status: skipped_no_transcript
-meeting_qa_note: Fireflies recorded but produced no transcript (no speakers, no sentences)
+meeting_qa_note: "Verified via Fireflies API 2026-09-16: zero sentences returned — Fireflies recorded audio but never produced a transcription"
 parser_version: 5
 parsed_at: 2026-09-08T13:19:53Z
 transcript_unavailable: true

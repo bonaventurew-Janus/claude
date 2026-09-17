@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-18-ai-native-ceo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
+sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-05-18-ai-native-ceo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-07-13-ai-native-ceo, 2026-06-08-ai-native-ceo, janus-digital-internal-messaging-guide-v1-0-19-6-26]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,6 +38,16 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
 
 ## Sources
 
+- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+  - Evidence: elivery roles still open. All three are needed before role data goes to Michael Bruck and Jehad Altoutou for Prime Radiant ingestion. - Definition of done: Digitalization Engineer
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+  - Evidence: on taken. - Depends / related: Depends on John Austin's availability; Michael Bruck and Jehad Altoutou are aligned on the role profile. - Owner reasoning: First-person commitment m
+- [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+  - Evidence: search terms: zero payslips, payroll module, accessify, salary components - Evidence: **Jehad Altoutou** [07:51]: Because I haven't yet fixed a couple of things that's showing zero
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: /country head and ISO head - supported by an Assessify-based candidate search engine that Jehad Altoutou and the recruitment lead merged on Friday. The AI Office update covered a r
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+  - Evidence: he week. - @matt-castro-da-silva Interview the AI software developer candidates alongside Jehad Altoutou this afternoon, including several who have built marketing and HR platforms
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
   - Evidence: /app.fireflies.ai/view/01KZ5VP38GDPGV0GNZ2685T1DE) --- ## Summary Bonaventure Wong and Jehad Altoutou ran a wide-ranging CEO / AI Office one-to-one while Bonaventure was travelling
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

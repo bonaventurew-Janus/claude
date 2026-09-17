@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [hr]
 status: active
 confidence: medium
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-16-ai-native-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-16-ai-native-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,8 @@ Internal Janus employee, Dubai-based. Regularly attends townhalls and interview 
 
 ## Sources
 
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+  - Evidence: view. - Depends / related: Andrew Soane's Friday screening notes; Mike's manual review; Mariam Mahmood's original rubric; single-platform choice. - Owner reasoning: Direct delegati
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
   - Evidence: - Depends / related: HR owner not named in the transcript - confirm with Theresa Wong or Mariam Mahmood. Related to the approvals policy Michael is drafting. - Owner reasoning: Bon
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

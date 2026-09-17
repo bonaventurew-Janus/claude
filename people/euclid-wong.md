@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-09-finance, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-south-point-poc-collateral-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
+sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-09-finance, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-south-point-poc-collateral-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-09-02-poc-journey-costing-and-questionnaire-review, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,14 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 
 ## Sources
 
+- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+  - Evidence: X2ASYSP7EQ8VV880ZACCV) --- ## Summary Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous
+- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+  - Evidence: edupe search terms: Henry, access closure, AWS, end of day check, back door - Evidence: Euclid Wong: Maybe Henry has to make sure. At the end of the day, is it closed? - [ ] @PJ Re
+- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
+  - Evidence: ry and IT, ready to state in client materials. - Depends / related: Depends on Rosa Wu, Euclid Wong and John for delivery, BIM and AWS run-cost inputs. The CEO specified Singapore
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: l team. - Depends / related: Feeds the NDA distribution and CRM pipeline work named for Euclid Wong, Rosa Wu and Andrew Soane. - Owner reasoning: Explicit first-person commitment b
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
   - Evidence: # Janus Digital Leadership Group Meeting **Date:** 2025-11-17 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]],
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`

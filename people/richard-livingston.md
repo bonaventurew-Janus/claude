@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-04-13-marketing]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-04-13-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,10 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+  - Evidence: e arrival angle as part of the Singapore Inc. strategy. He also reported his London week (Richard Livingston signalling GBP 50 million if he can hold Europe, Damian Rubin, the Paul
+- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+  - Evidence: r pipeline ahead of Bonaventure's London week starting Monday 3 August. Aitken is working Richard Livingston, the Reuben Brothers (via Jamie), and a newly surfaced senior Round Hil
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
   - Evidence: ime. (owner: @bonaventure-wong) - Pursue UK/Europe expansion (Wheels/William, Round Hill, Richard Livingston, Simon's team) after Singapore is established. (owner: @bonaventure-won
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`

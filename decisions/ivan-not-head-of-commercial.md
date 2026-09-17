@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: matt-castro-da-silva
 decided_by: bonaventure-wong
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Ivan has spent his career in large corporates and has never worked in a startup,
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`

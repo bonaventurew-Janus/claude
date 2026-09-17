@@ -8,7 +8,7 @@ departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo,
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-09-pag-singapore-poc-next-steps]
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-09-pag-singapore-poc-next-steps]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ The meeting opened with the position that the NDA should come first because PAG 
 
 ## Sources
 
+- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,6 +54,8 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 
 ## Sources
 
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+  - Evidence: s://app.fireflies.ai/view/01KZZPTZSE30Y4ECYCXE7QY5D0) --- ## Summary Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role sp
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
   - Evidence: s://app.fireflies.ai/view/01KZZPNCRZ31CCZJH1737X6K2R) --- ## Summary Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role sp
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`

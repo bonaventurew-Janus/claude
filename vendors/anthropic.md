@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: [2026-09-14-ceo-roundtable, 2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-14-ceo-roundtable, 2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon]
 related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic]
 departments: [office-of-ceo]
 ---
@@ -33,6 +33,7 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 
 ## Sources
 
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`

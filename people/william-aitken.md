@@ -7,7 +7,7 @@ updated: 2026-09-09
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-market, 2026-03-25-rhc-janus, 2026-03-25-rhc]
+sources: [2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-market, 2026-03-25-rhc-janus, 2026-03-25-rhc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,6 +49,8 @@ Note on aliasing: Fireflies attendee parsing has produced alias sprawl for this 
 
 ## Sources
 
+- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+  - Evidence: /app.fireflies.ai/view/01KYRZS2NZT39H2R8VRE33TQAD) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
   - Evidence: ruled that the Managing Director title should be dropped in favour of Head / Co-Head for William Aitken and Joyce Woo, and that the PJ title and repositioning exercise is deferred
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

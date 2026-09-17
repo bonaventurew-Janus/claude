@@ -7,7 +7,7 @@ updated: 2026-09-11
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, ai-ipo-comps-analysis-request, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, ai-ipo-comps-analysis-request, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,6 +38,8 @@ Note: other same-name mentions surfaced during stub creation (e.g., "Charles Sta
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+  - Evidence: host a lunch event; Bonaventure said August is dead and proposed September or October via Charles and the GCC Club, who can reach new family offices and potentially Yap, CIO of ADQ
 - [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
   - Evidence: ut we can prove it". Andrew's new PE fund is a parallel angle. Informal Bali meeting (via Charles, William) with the ex–Morgan Stanley PE head went well. (Jehad) - **Capital-raise
 - [[20260613-external-draft-research-book-timeshapesmoney]] — `people/bonaventure-wong/sources/laptop/pdfs/20260613-external-draft-research-book-timeshapesmoney.md`

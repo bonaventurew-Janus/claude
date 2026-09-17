@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,14 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+  - Evidence: ian Rubin, the Paul Smith chairman, Round Hill's CIO), Steve Gray joining on 1 September, John Austin moving full time, and a three-month infrastructure migration goal, while Malay
+- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+  - Evidence: ompute, a Thailand tech hub on nomad visas is the contingency if capital stays tight, and John Austin's Singapore server cleanup leaves a MAS licence application open as an option.
+- [[2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`
+  - Evidence: a reflection of state. Steve committed to taking the scale question to Michael Bruck and John Austin before any database is designed, stating he has no attachment to his own propos
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+  - Evidence: ugh their NDA. - [ ] @matthew-s Arrange second-stage AI software developer interview with John Austin (owner confidence: medium) - Why: One of three first-stage candidates is promi
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
   - Evidence: countries. Separately, Bonaventure and Euclid noted the IT team is expected to report to John Austin as CTO from September once the appointment is confirmed after the Singapore mee
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`

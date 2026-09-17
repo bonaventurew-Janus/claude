@@ -6,7 +6,7 @@ created: 2026-05-08
 updated: 2026-05-08
 status: active
 confidence: low
-sources: [2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
+sources: [2026-07-29-country-head-commercial-sg-second-interview, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
+- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, ai-ipo-comps-analysis-request, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-rhc]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, ai-ipo-comps-analysis-request, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-rhc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`

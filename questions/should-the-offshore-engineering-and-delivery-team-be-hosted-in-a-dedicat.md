@@ -1,0 +1,39 @@
+---
+type: question
+title: Should the offshore engineering and delivery team be hosted in a dedicated tech
+slug: should-the-offshore-engineering-and-delivery-team-be-hosted-in-a-dedicat
+created: 2026-09-15
+status: open
+audience: department
+captured_at: "2026-09-16T10:03:49.420163+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
+related: []
+---
+
+# Should the offshore engineering and delivery team be hosted in a dedicated tech hub, and where should it be?
+
+## Context
+
+Michael Bruck is opening a relationship with the Vacuum Labs engineers. The plan is to onboard them, fly them in, and only then decide on a permanent hub. Bonaventure frames the hub as both a cost play and a contingency destination if the team ever has to leave Dubai. It determines where engineering capacity and fixed cost sit for the next several years, sets the company's contingency posture against regional instability, and interacts directly with the decision not to decouple from Dubai this year.
+
+## Why This Matters
+
+It determines where engineering capacity and fixed cost sit for the next several years, sets the company's contingency posture against regional instability, and interacts directly with the decision not to decouple from Dubai this year.
+
+## Evidence
+
+> **Bonaventure Wong** [22:06]: Then we can decide if we will host them in a tech hub from a cost benefit and everything.
+
+## Expected Answer
+
+A cost-benefit comparison of hosting options versus staying distributed, plus a location decision recorded with the Dubai-versus-relocation risk rationale.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]]

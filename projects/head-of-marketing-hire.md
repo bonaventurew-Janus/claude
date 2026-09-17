@@ -7,7 +7,7 @@ updated: 2026-08-10
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,8 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`

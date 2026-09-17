@@ -7,7 +7,7 @@ updated: 2026-06-03
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-06-03-emma-mccall]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-06-03-emma-mccall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,6 +31,18 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+  - Evidence: ondon, and the training specification is to be finalised this week into Prime Radiant for Emma McCall's review. Bonaventure confirmed Steve owns the whole customer-facing platform
+- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KYRX2ASYSP7EQ8VV880ZACCV) --- ## Summary Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery ro
+- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+  - Evidence: isting tasks: Training program build-out - Dedupe search terms: training document list, Emma McCall, training program, delivery roles - Evidence: jdg-cr02 DXB Office: Yeah, Maybe 8
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+  - Evidence: st, UK is spinning up this week with Malaysia by September, and Andrew will sit down with Emma McCall on the certification programme. ## Decisions - [[single-unified-candidate-scre
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: wn the platform front end and a BIM play intended to decouple revenue from headcount, and Emma McCall's first certification program is expected before the end of August. Recruitmen
+- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+  - Evidence: d early next year, so title rebranding and repositioning were deliberately deferred, with Emma McCall assessing which PJ people to keep. On Andrew Soane's marketing hire the pipeli
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
   - Evidence: Woo, and that the PJ title and repositioning exercise is deferred to early next year with Emma McCall assessing which PJ people to keep. On the marketing hire for Andrew Soane, the
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+  - Evidence: later today. - [ ] @Dubai recruitment lead (jdg-cr02 DXB Office room account, most likely Mike L) Agree with Theresa Wong how HR will run the senior marketing recruitment (raised b

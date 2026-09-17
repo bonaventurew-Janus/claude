@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg, gb]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-12-finance, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-crm-rollout-marketing-priority-reset, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-12-finance, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-crm-rollout-marketing-priority-reset, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
 related: [janus-digital-singapore, uk-market-entry, investment-one-pager, 71-capital, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -49,6 +49,7 @@ As of 2026-09-06, per `janus-singapore-investor-deck-v21-with-cases` (cover June
 
 ## Sources
 
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`

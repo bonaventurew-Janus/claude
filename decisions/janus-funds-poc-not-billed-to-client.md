@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-poc-journey-costing-and-questionnaire-review]
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,5 +38,6 @@ Institutional owners do not yet understand what an AI strategy is and consultanc
 
 ## Sources
 
+- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
