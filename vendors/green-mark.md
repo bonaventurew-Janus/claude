@@ -6,11 +6,11 @@ created: 2026-07-30
 updated: 2026-07-30
 status: active
 confidence: low
-sources: [2026-07-30-platform-delivery-team-role-definitions]
+sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Green Mark
 
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

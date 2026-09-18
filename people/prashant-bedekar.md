@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
-  - Evidence: Summary Bonaventure Wong held an intro call with EY (Mohamed Araji, Gianmaria Favaloro, Prashant Bedekar) to scope tax structuring for Janus Digital, a physics-based agentic AI / p

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-it-meeting]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-04-27-it-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,5 @@ The OpenClaw account is attributed to [[michael-bruck]]. Bonaventure took an act
 
 ## Sources
 
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
 - [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`

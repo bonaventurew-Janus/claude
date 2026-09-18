@@ -7,7 +7,7 @@ updated: 2026-06-15
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [finance-package-to-ceo, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
+sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, finance-package-to-ceo, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[finance-package-to-ceo]] — `people/bonaventure-wong/sources/laptop/pdfs/finance-package-to-ceo.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`

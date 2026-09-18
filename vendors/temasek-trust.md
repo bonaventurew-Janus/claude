@@ -6,7 +6,7 @@ created: 2026-08-27
 updated: 2026-08-27
 status: active
 confidence: low
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-10-singapore-investor-client-trip-planning, 2026-08-27-singapore-ai-roundtable-planning]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-10-singapore-investor-client-trip-planning, 2026-08-27-singapore-ai-roundtable-planning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

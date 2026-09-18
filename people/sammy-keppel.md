@@ -4,12 +4,12 @@ title: Sammy Keppel
 slug: sammy-keppel
 created: 2026-07-31
 updated: 2026-07-31
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

@@ -4,7 +4,7 @@ title: Ewan Venters
 slug: ewan-venters
 created: 2026-07-30
 updated: 2026-07-30
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-  - Evidence: h as lower insurance premiums. A Monday 7pm dinner near the Strand with George Taylor and Ewan Venters (chairman of Paul Smith, ex-Fortnum & Mason, head of the GREAT Campaign, clos

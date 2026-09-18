@@ -6,8 +6,8 @@ created: 2026-07-27
 updated: 2026-07-27
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
+departments: [office-of-ceo]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
 
-## Sources
+---
 
-- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+Archived by orphan curator: isolated empty project stub

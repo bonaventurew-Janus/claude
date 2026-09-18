@@ -9,8 +9,8 @@ attendees: [michael-bruck, jehad-altoutou, andrew-soane, bonaventure-wong, joyce
 duration_min: 75
 fireflies_id: 01KXYD9AYXMZ05JF3FB3EFGR0D
 audience: department
-departments: [office-of-ceo, ai-office, it-ops, pm, marketing, hr, training, finance]
-dept_scope: [office-of-ceo, ai-office, it-ops, pm, marketing, hr, training, finance]
+departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:34Z"

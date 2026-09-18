@@ -10,7 +10,7 @@ sources: [2026-07-29-country-head-commercial-sg-second-interview]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # S And P Global
 

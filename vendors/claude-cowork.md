@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-06-08-ai-native-ceo]
+sources: [2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-06-08-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,6 +19,8 @@ A key operational constraint surfaced in the AI-native CEO reviews: Claude Cowor
 
 ## Sources
 
+- [[2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
 - [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

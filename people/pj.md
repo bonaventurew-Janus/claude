@@ -4,7 +4,7 @@ title: Pj
 slug: pj
 created: 2026-07-27
 updated: 2026-07-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

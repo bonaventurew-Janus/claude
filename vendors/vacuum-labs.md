@@ -6,7 +6,7 @@ created: 2026-09-15
 updated: 2026-09-15
 status: active
 confidence: low
-sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-09-15-uk-recruitment-senior-marketing-hire]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
 - [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

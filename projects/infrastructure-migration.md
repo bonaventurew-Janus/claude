@@ -6,8 +6,8 @@ created: 2026-07-31
 updated: 2026-07-31
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
+departments: [office-of-ceo]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

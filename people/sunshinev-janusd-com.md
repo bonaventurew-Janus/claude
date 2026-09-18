@@ -4,12 +4,12 @@ title: sunshinev@janusd.com
 slug: sunshinev-janusd-com
 created: 2026-07-29
 updated: 2026-07-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: [sunshinev@janusd.com]
-sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-07-29-country-head-commercial-sg-second-interview]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,7 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp
+- [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`

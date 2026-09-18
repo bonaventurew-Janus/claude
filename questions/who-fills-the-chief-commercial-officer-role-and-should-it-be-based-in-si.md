@@ -1,0 +1,39 @@
+---
+type: question
+title: "Who fills the chief commercial officer role, and should it be based in Singapore"
+slug: who-fills-the-chief-commercial-officer-role-and-should-it-be-based-in-si
+created: 2026-07-13
+status: open
+audience: department
+captured_at: "2026-09-17T10:44:15.327062+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+related: []
+---
+
+# Who fills the chief commercial officer role, and should it be based in Singapore?
+
+## Context
+
+The CCO search has not produced a hire and Bonaventure has put it on hold, while simultaneously saying Janus needs a commercial lead in Singapore and speculating that the Singapore hire could be that person, which would open a different talent pool. It decides whether Janus runs a global commercial leader or a market-anchored one, which shapes the Singapore launch, the reporting line for commercial ownership of the Keppel and China accounts, and which talent pool recruiting should work.
+
+## Why This Matters
+
+It decides whether Janus runs a global commercial leader or a market-anchored one, which shapes the Singapore launch, the reporting line for commercial ownership of the Keppel and China accounts, and which talent pool recruiting should work.
+
+## Evidence
+
+> **Bonaventure Wong**: I still haven't found our chief commercial officer yet and putting on hold. But the reality is we need one in Singapore.
+
+## Expected Answer
+
+An owner confirmation from the CEO and HR on whether the CCO role is global or Singapore-anchored, plus the resulting role scope and search brief.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]]

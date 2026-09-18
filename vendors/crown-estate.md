@@ -10,7 +10,7 @@ sources: [2026-07-30-uk-property-pipeline-london-trip]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Crown Estate
 

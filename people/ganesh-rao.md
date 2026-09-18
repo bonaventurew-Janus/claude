@@ -34,4 +34,3 @@ External vendor-side contact at [[wework]], Janus's office-space provider. On 20
 ## Sources
 
 - [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
-  - Evidence: .ai/view/01KNR8T83DT9PVK5JHS476ZK7T) --- ## Summary Bonaventure Wong met with WeWork's Ganesh Rao and community manager Salah Medhat about diminished service levels at Janus's WeWo

@@ -6,7 +6,7 @@ created: 2026-05-12
 updated: 2026-05-12
 status: active
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, druul-creative-presentation-7fa4679f-efc5, 2026-05-12-ai-native-ceo, 2026-06-10-druul-creative-presentation]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-08-14-recruitment-commercial-ceo-marketing-hires, druul-creative-presentation-7fa4679f-efc5, 2026-05-12-ai-native-ceo, 2026-06-10-druul-creative-presentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

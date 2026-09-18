@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -21,5 +21,6 @@ This project is currently blocked: Rosa cannot accurately reproduce the material
 
 ## Sources
 
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

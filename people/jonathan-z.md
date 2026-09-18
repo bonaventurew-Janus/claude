@@ -7,7 +7,7 @@ updated: 2026-05-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: []
+sources: [2026-05-04-townhall, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - (Wikilinks to projects / decisions / vendors this person owns or touches.)
+
+## Sources
+
+- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

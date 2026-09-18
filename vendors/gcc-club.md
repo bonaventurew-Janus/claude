@@ -10,7 +10,7 @@ sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Gcc Club
 

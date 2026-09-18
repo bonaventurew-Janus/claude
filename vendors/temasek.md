@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-janus-obsidian-ai-architecture, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-06-10-bitdeer-ai-data-centre-conversion]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-janus-obsidian-ai-architecture, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-06-10-bitdeer-ai-data-centre-conversion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
+- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`

@@ -6,8 +6,8 @@ created: 2026-07-29
 updated: 2026-07-29
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-07-29-country-head-commercial-sg-second-interview]
+departments: [office-of-ceo]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`

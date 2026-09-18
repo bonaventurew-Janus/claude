@@ -6,7 +6,7 @@ created: 2026-07-31
 updated: 2026-07-31
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department

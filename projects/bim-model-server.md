@@ -6,7 +6,7 @@ created: 2026-07-27
 updated: 2026-07-27
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
 related: []
 audience: department

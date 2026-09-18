@@ -6,7 +6,7 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-09-finance, 2026-05-19-finance, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-06-ai-native-ceo, 2026-04-07-finance-ceo, 2025-11-25-janus-digital-group-meeting, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-09-finance, 2026-05-19-finance, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-06-ai-native-ceo, 2026-04-07-finance-ceo, 2025-11-25-janus-digital-group-meeting, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
 - [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

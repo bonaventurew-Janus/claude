@@ -7,7 +7,7 @@ updated: 2026-05-19
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-cto-update-assurance-narrative-keppel-priority, janus-digital-chief-commercial-officer-jd, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-17-druul-creative-work, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, gm-sle-scorecard-rosa, jd-singapore-investment-deck-jan26, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-cto-update-assurance-narrative-keppel-priority, janus-digital-chief-commercial-officer-jd, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-17-druul-creative-work, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, gm-sle-scorecard-rosa, jd-singapore-investment-deck-jan26, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`

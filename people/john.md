@@ -4,12 +4,12 @@ title: John
 slug: john
 created: 2026-07-27
 updated: 2026-07-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-27-p-to-j-transition-ceo-weekly]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-27-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,4 +40,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

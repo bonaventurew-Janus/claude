@@ -7,7 +7,7 @@ related: []
 audience: department
 sensitivity: dept
 stub: false
-sources: [janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-thread-handoff, singapore-energy-sector-breakdown]
+sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-thread-handoff, singapore-energy-sector-breakdown]
 captured_by: bonaventure-wong
 updated: 2026-06-14
 ---
@@ -18,6 +18,7 @@ CMO candidate [[andrew-soane]] recommended building an independently verifiable 
 
 ## Sources
 
+- [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 - [[singapore-building-statistics-research-plan]] — `people/bonaventure-wong/sources/laptop/docs/singapore-building-statistics-research-plan.md`

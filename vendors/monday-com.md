@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,7 +19,9 @@ Second, it serves as a project/task tracking tool connected to the AI-native kno
 
 ## Sources
 
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

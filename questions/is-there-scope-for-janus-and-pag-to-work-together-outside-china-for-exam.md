@@ -1,0 +1,39 @@
+---
+type: question
+title: "Is there scope for Janus and PAG to work together outside China, for example on"
+slug: is-there-scope-for-janus-and-pag-to-work-together-outside-china-for-exam
+created: 2026-07-07
+status: open
+audience: department
+captured_at: "2026-09-17T10:44:11.707151+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
+related: []
+---
+
+# Is there scope for Janus and PAG to work together outside China, for example on PAG assets in Singapore or the wider region?
+
+## Context
+
+Bonaventure asked this directly near the end, noting Janus is already live in Singapore and expanding across Southeast Asia and Europe, and that each market is deployed independently. The question drew no answer before the meeting closed. A China-only engagement runs through Persagy's operating layer and Wanda's specifics, while a regional mandate would use Janus's own stack and could be sequenced against the existing Singapore and Keppel presence. It changes whether PAG is a single-asset account or a multi-market channel.
+
+## Why This Matters
+
+A China-only engagement runs through Persagy's operating layer and Wanda's specifics, while a regional mandate would use Janus's own stack and could be sequenced against the existing Singapore and Keppel presence. It changes whether PAG is a single-asset account or a multi-market channel.
+
+## Evidence
+
+> **Bonaventure Wong**: Is there anything we can work with PHE outside of China as well?
+
+## Expected Answer
+
+Confirmation from PAG of which non-China portfolios or funds are in scope and who owns them internally.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]]

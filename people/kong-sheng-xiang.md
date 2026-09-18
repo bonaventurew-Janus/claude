@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: e documentation is scattered, where only two people speak English and only product leader Kong Sheng Xiang can describe the whole product, so Janus needs a small team that understa

@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
-  - Evidence: --- ## Summary Bonaventure Wong and an IoT/data-platform partner (Speaker 3) met with a Bitdeer commercial representative (Speaker 2) to explore a potential partnership around Bitd

@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
-  - Evidence: low-ups sit mostly with Joyce: chase David on the food-family NDA and properties, confirm Gabriel's continued interest, and brief Winston at Genting. ## Decisions - [[brian-nda-sco

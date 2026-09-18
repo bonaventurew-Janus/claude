@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-04-13-marketing]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,22 +34,10 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
 ## Sources
 
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
-  - Evidence: e arrival angle as part of the Singapore Inc. strategy. He also reported his London week (Richard Livingston signalling GBP 50 million if he can hold Europe, Damian Rubin, the Paul
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-  - Evidence: r pipeline ahead of Bonaventure's London week starting Monday 3 August. Aitken is working Richard Livingston, the Reuben Brothers (via Jamie), and a newly surfaced senior Round Hil
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-  - Evidence: ime. (owner: @bonaventure-wong) - Pursue UK/Europe expansion (Wheels/William, Round Hill, Richard Livingston, Simon's team) after Singapore is established. (owner: @bonaventure-won
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-  - Evidence: ek - @bonaventure-wong Travel to London to meet family-office investors (Rubin brothers, Richard Livingston, Michael Bickford of Roundhill Capital) courting Janus. ## 🏔️ Long horiz
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-  - Evidence: ilution. The UK is the next market: he flies out March 19 to meet investors (Jamie Rubin, Richard Livingston, Duke of Westminster, plus Simon and David), the UK entity, domain and
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
-  - Evidence: e-wong Hold the London investor meetings this week: Reuben Brothers and Jamie on Tuesday, Richard Livingston on Wednesday, plus the Duke of Westminster meeting on Wednesday. - @rec
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-  - Evidence: ions won't move until Singapore is proven; UK is next (Reuben brothers via Simon/William, Richard Livingston refocused on UK-only, and Michael Bickford's 50B-pound fund which surfa
 - [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
-  - Evidence: meet face-to-face in London the following week, where Bonaventure is meeting Simon Ruben, Richard Livingston and Michael Bickford, with Christos possibly attending a meeting as a s
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
-  - Evidence: -100B exit; UK launch (May/June operational readiness) is courted by the Reuben brothers, Richard Livingston and the Duke of Westminster. No raise is planned at the UAE HoldCo leve
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
-  - Evidence: al raises (Singapore term sheet expected within ~4 weeks; UK courting Reuben Brothers and Richard Livingston/Round Hill) and transitioning the pitch from sister company Persegi to

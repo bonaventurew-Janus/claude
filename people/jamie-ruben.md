@@ -7,7 +7,7 @@ updated: 2026-06-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: []
+sources: [2026-04-16-christos-janus]
 related: [jamie-rubin]
 audience: department
 captured_by: bonaventure-wong
@@ -19,3 +19,7 @@ Person stub. Likely the same individual as [[jamie-rubin]] (alternate spelling).
 ## Related
 
 - Person: [[jamie-rubin]] — canonical page with sources (check for deduplication)
+
+## Sources
+
+- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`

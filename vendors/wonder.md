@@ -6,7 +6,7 @@ created: 2026-05-14
 updated: 2026-05-14
 status: active
 confidence: low
-sources: [2026-05-14-adia]
+sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-05-14-adia]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
