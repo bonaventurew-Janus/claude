@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: with a UK trip mid-September for the Park Tower POC; Steve Gray arrives on 27 August and Andrew Hockyard and William are visiting the office in the meantime. (raised by @matthew-la

@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: []
+sources: [2025-11-28-singapore-market-entry-investor-plan]
 related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -28,3 +28,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Related
 
 - Person: [[joyce-woo]] — likely the same person via personal Gmail alias
+
+## Sources
+
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+  - Evidence: # Singapore Market Entry and Investor Plan **Date:** 2025-11-28 **Attendees:** [[myjwoo@gmail.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[m

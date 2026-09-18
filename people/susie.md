@@ -31,4 +31,6 @@ Internal teammate, captured under the office-of-ceo department. Her backfill and
 ## Sources
 
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+  - Evidence: oss October-December. (owner: @bonaventure-wong; horizon: year) - Move Lizenda, Spike and Susie's backfill into the training function to build out the training programme under Emma
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: erson: [[emma]] — joining end of June; training to start once she is on board - Person: [[susie]] — role for which a replacement is still being sought - Project: [[iso-process-mapp

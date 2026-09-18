@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-09-finance, 2026-06-09-it-meeting, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-iso-discussion, 2026-05-18-ai-native-ceo, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-02-18-hiring-for-ai-native-office, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2025-12-08-janus-digital-transition-singapore-sync, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-18-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-27-certification-programme-ceo-sync, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-04-09-jll-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,52 +39,102 @@ Michael built and runs the foundational AI-native operating stack for Janus: a G
 ## Sources
 
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
+  - Evidence: Grand Hyatt, whose room supports only one wireless mic. Candidate fireside speakers were Michael Bruck on the AI-native operating model, Steve on how Tencent used data, and an Andr
 - [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
-- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+  - Evidence: f the three core delivery roles still open. All three are needed before role data goes to Michael Bruck and Jehad Altoutou for Prime Radiant ingestion. - Definition of done: Digita
 - [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
+  - Evidence: s research team via the Lee Dung / IEEE network, explicitly not touching language models; Michael Bruck stays outward-facing rather than taking an internal technology officer role.
 - [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
+  - Evidence: ent on the call ('you guys'); Jehad is named as the one holding the knowledge system, but Michael Bruck may share the work and Fireflies conflated their speaker labels. - Parent ta
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+  - Evidence: how it works - [ ] @jon-austin Review AI Office proposals and architectural designs with Michael Bruck (raised by @bonaventure-wong) - Why: Michael Bruck owns the tooling layer tha
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
+  - Evidence: e reference interface for the front-end rebuild ahead of a 17 August working session when Michael Bruck is back. ## Decisions - [[route-keppel-contract-transfer-through-joyce-and-b
 - [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
-- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+  - Evidence: aventure has had to fall back to the plainer word mid-pitch to be understood, even though Michael Bruck and the wider market favour 'agentic'. (stated by @bonaventure-wong) - The 7
 - [[2026-09-15-bim-data-architecture-database-vs-prime-radiant]] — `sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant.md`
+  - Evidence: BIM, which is only a reflection of state. Steve committed to taking the scale question to Michael Bruck and John Austin before any database is designed, stating he has no attachmen
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+  - Evidence: s or reject decision taken. - Depends / related: Depends on John Austin's availability; Michael Bruck and Jehad Altoutou are aligned on the role profile. - Owner reasoning: First-p
 - [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+  - Evidence: s while they have like a profile picture. ## 🎯 This week - @AI Office (Jehad Altoutou / Michael Bruck) Check with the project team that Steve has what he needs on the BIM side, inc
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+  - Evidence: exist but the context is missing - which Matthew framed as the real product and handed to Michael Bruck to work out how to capitalize, floating a vault or banking methodology with
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+  - Evidence: g **Date:** 2025-11-17 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+  - Evidence: rket Entry and Investor Plan **Date:** 2025-11-28 **Attendees:** [[myjwoo@gmail.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]]
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+  - Evidence: and AI Policy **Date:** 2025-12-11 **Attendees:** [[Bonaventure Wong]], [[Joyce Woo]], [[Michael Bruck]], [[Rosa Wu]], [[Sue Lynn Koo]], [[bonaventure-wong]], [[joyce-woo]], [[mich
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+  - Evidence: nture-wong) - Requiring candidates to be based in Dubai has degraded candidate quality in Michael Bruck's hiring, which is why Bonaventure asked whether opening the marketing role
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+  - Evidence: tool list recorded by IT. - Depends / related: Depends on Steve Gray's signed contract, Michael Bruck confirming the arrival plan, and Rosa Wu being available to sit with him. Deci
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+  - Evidence: Altoutou ran a wide-ranging CEO / AI Office one-to-one while Bonaventure was travelling; Michael Bruck was on the invite but never joined. Bonaventure set out the commercial thesis
 - [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+  - Evidence: g BIM work is to give the modeller the AI tooling rather than expect manual construction: Michael Bruck was brought into the Steve meeting specifically to supply the current tools,
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+  - Evidence: ot enforced, and Ann will finish the July to December forecast after meeting Euclid Wong, Michael Bruck and Theresa Wong; the CFO, EA and head-of-office hires are deferred, the 350
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+  - Evidence: on or Java capable career-changer acting as a mini project manager bridging marketing and Michael Bruck's engineering team, sourced from universities rather than by department, wit
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+  - Evidence: ransition and Singapore Trip Sync **Date:** 2025-12-08 **Attendees:** [[Euclid Wong]], [[Michael Bruck]], [[Rosa Wu]], [[SLK]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[s
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+  - Evidence: e; Revit and other Janus model libraries; Rosa Wu for the data-collection questionnaires; Michael Bruck for tooling and model-selection testing. - Owner reasoning: Direct, repeated
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+  - Evidence: idence: Ann Greed: I need to book them all to the proper entity. - [ ] @ann-greed Approve Michael Bruck's reimbursement claim (due: 2026-09-02; raised by @bonaventure-wong) - Why:
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+  - Evidence: mma-era training version is being closed out and training moves into Prime Radiant, where Michael Bruck will build a new training mode and take the BIM section first because it is
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
+  - Evidence: ] @jehad-altoutou Agree authoritative tax and labour-regulation sources per country with Michael Bruck - Why: Tax calculators disagree by demographic category; Accessify cannot be
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+  - Evidence: i/view/01M0SGGWKGSGZ19TZ32FM94D3F) --- ## Summary Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work through how the Prime Radiant knowledge system be
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+  - Evidence: ls and template guides by 24 August, after which the content goes to Prime Radiant and to Michael Bruck and Jehad Altoutou for prompt guidance. Bonaventure asked Emma to mine the K
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+  - Evidence: pends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suite onboarding. - Owner reasonin
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-05-19-iso-discussion]] — `sources/meetings/2026-05-19-iso-discussion.md`
+  - Evidence: joins on 1 September; he speaks fluent Mandarin, spent ten years at Tencent, is known to Michael Bruck, and was hired below market on the understanding that pay rises with revenue.
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+  - Evidence: FQZ2WEX5WJ3EX1W3E3G8) --- ## Summary Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through prog
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
-- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM5F6ZJK) --- ## Summary Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work:
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+  - Evidence: g **Date:** 2026-01-05 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.c
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+  - Evidence: y **Date:** 2025-12-02 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: g **Date:** 2025-11-25 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+  - Evidence: confidence: low) - Why: First technical hire sourced through the new Workable pipeline. Michael Bruck is the hiring manager and is away until 17 August, so shortlisting and first-r
+- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+  - Evidence: ture agreed to review the package before it is sent and to settle tooling and access with Michael Bruck on Monday, while deliberately keeping Steve's context thin so he builds the
+- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: can see no output from Prime Radiant's knowledge base, so Bonaventure committed to press Michael Bruck the same day. On people, he set a remote and contractor hiring model instead
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+  - Evidence: re developer role has five interviews completed and ~15 candidates queued for review with Michael Bruck; two Singapore roles (senior product manager, digitalization delivery engine
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+  - Evidence: ds on Bonaventure's content sign-off, Rosa Wu's building data and Green Mark package, and Michael Bruck's technical support on document production. Part of the client leave-behind
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+  - Evidence: owledge' framing. They locked a run of show in which the CEO gives a five-minute welcome, Michael Bruck takes a 5-10 minute subject-matter-expert slot with no Q&A, and Andrew and J
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+  - Evidence: tegy **Date:** 2026-09-08 **Attendees:** [[euclid-wong]], [[bonaventurew@janusd.com]], [[michaelb@janusd.com]], [[lysander-liu]], [[andrew-soane]], jona@janusd.com, [[bonaventure-w
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: te:** 2026-08-24 **Attendees:** [[jdg-cr03]], [[euclid-wong]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshine
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+  - Evidence: first SME knowledge-map session held the previous day with Euclid, Rosa, Lysander, Spike, Michael Bruck and Jehad Altoutou, now a continuing weekly series, and split the programme
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: l Hiring **Date:** 2026-08-31 **Attendees:** [[euclid-wong]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev
+- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+  - Evidence: fter London; she meets Joyce Woo in the interim. Product-wise, Bonaventure pushed back on Michael Bruck's call for a provider database as system of record, arguing regulators inspe
+- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+  - Evidence: the AI hiring input; request closed. - Depends / related: Depends on Theresa Wong (HR), Michael Bruck (hiring team), Matt Castro da Silva (requester). - Owner reasoning: First-pers
+- [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
+  - Evidence: named owner. ## 🎯 This week - @team Raise the meshed-versus-vector memory question with Michael Bruck and set its priority, having seen how the enterprise AI vendors at the seminar
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+  - Evidence: - Depends / related: Depends on Bonaventure's review and input from Steve (incoming) and Michael Bruck; related to the relationship-manager policy decision. - Owner reasoning: Dire
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+  - Evidence: box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and Jehad built a prototyp
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+  - Evidence: x) rather than a personal Claude account because project transfer is near-impossible, and Michael Bruck's team is building marketing skills/templates. They agreed UK and Singapore

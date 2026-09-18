@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting]
+sources: [2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, adia-call-briefing-for-persagy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,4 +41,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+  - Evidence: rlier was explicitly ruled out as unhelpful, with the first step being a meeting to brief Hugo, the ADIA representative, on Janus's identity and affiliation. The partner stated Jan
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: Dr. Jiang wants Wanda's internal year-end management report filed before any meeting with Hugo, pushing that to January, and that the Rixos pilot needs about two months of retrofit
+- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
+  - Evidence: ised asset-management technology at Wanda board level since the investment. � Lei Hao and Hugo sit on the same ADIA China team and are both on the Wanda board; they have frequent c
