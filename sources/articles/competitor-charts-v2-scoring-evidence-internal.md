@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: Competitor charts v2 — scoring evidence (internal)
+source_url: "https://passivelogic.com/hive/"
+authors: []
+captured_at: "2026-09-19T16:55:28Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: JanusDigital_Global_CompetitorComparison_Charts_v2_19.09.26_scoring-evidence.md
+swept_at: "2026-09-19T16:55:28Z"
+---
+
 # Competitor charts v2 — scoring evidence (internal)
 
 Reviewed 19 September 2026 against the six-theme definitions (docx). Scale 0–3, NE = not established. Page marks: 3 = ●, 1–2 = ◐, 0 = ○, NE = ◌. Outcome alignment and independence = lower of the two components.

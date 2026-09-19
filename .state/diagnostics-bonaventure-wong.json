@@ -1,7 +1,7 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-18T14:19:10Z",
+    "audit_ran_at": "2026-09-19T16:56:08Z",
     "fill_manifests_written": 33,
     "frozen_as_hand_edited": 17,
     "never_dispatched": 260,
@@ -13,58 +13,20 @@
   },
   "failures": {
     "by_severity": {
-      "error": 12,
-      "info": 30,
-      "warn": 20
+      "info": 22,
+      "warn": 4
     },
-    "groups": [
-      {
-        "category": "extraction",
-        "count": 10,
-        "details": "<redacted>",
-        "first": "2026-09-18T08:38:32Z",
-        "last": "2026-09-18T08:38:32Z",
-        "phase": "phase-7.7",
-        "script": "post-run-qa.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "QA manifest_action_items_applied: Meeting page has fewer action items than its parser manifest."
-      },
-      {
-        "category": "subagent",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-18T14:11:38Z",
-        "last": "2026-09-18T14:11:38Z",
-        "phase": "phase-3.5",
-        "script": "apply-meeting-digests.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "meeting subagent reported errors: 2026-06-05-finance.json"
-      },
-      {
-        "category": "subagent",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-18T14:11:38Z",
-        "last": "2026-09-18T14:11:38Z",
-        "phase": "phase-3.5",
-        "script": "apply-meeting-digests.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "meeting subagent reported errors: 2026-08-28-round-table-list.json"
-      }
-    ],
-    "issues_in_window": 62,
+    "groups": [],
+    "issues_in_window": 26,
     "window_hours": 24
   },
-  "generated_at": "2026-09-18T14:19:17Z",
+  "generated_at": "2026-09-19T16:56:14Z",
   "lint": {
     "available": true,
     "errors": 24,
     "issue_rows": 353,
     "orphan_pages": 0,
-    "ran_at": "2026-09-18T14:19:16Z",
+    "ran_at": "2026-09-19T16:56:13Z",
     "rules": [
       {
         "count": 318,
@@ -244,7 +206,7 @@
       "info": 0,
       "warn": 1
     },
-    "ran_at": "2026-09-18T14:19:16Z",
+    "ran_at": "2026-09-19T16:56:13Z",
     "status": "warn"
   },
   "queue": {
@@ -260,8 +222,8 @@
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
     "last_run_duration_seconds": 12,
-    "last_run_finished_at": "2026-09-18T08:02:29Z",
-    "last_run_started_at": "2026-09-18T08:02:17Z",
+    "last_run_finished_at": "2026-09-18T14:08:37Z",
+    "last_run_started_at": "2026-09-18T14:08:25Z",
     "person": "bonaventure-wong",
     "phases_completed": [
       "2.5"
@@ -274,8 +236,8 @@
     },
     "skill_version": "v2.16.1",
     "slow_fire": false,
-    "snapshot_at": "2026-09-18T14:08:26Z",
-    "watchdog_beat_at": "2026-09-18T14:07:58Z"
+    "snapshot_at": "2026-09-19T16:54:55Z",
+    "watchdog_beat_at": "2026-09-19T16:54:14Z"
   },
   "schema": 1,
   "vault": "<redacted>"
