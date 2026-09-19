@@ -32,6 +32,7 @@ ROWS = [
     ("Janus Digital", "Generative Cognitive Twin · autonomous building operation", None),
     ("PassiveLogic", "Physics-based autonomy (Hive / Quantum)", "PassiveLogic"),
     ("BrainBox AI", "Cloud ML HVAC optimisation + ARIA · Trane Technologies", "BrainBox AI"),
+    ("Demand Logic", "BMS analytics and actions platform · read-only", "Demand Logic"),
     ("Honeywell", "Forge building suite / Advance Control BMS", "Honeywell"),
     ("Johnson Controls", "OpenBlue / Metasys BAS", "Johnson Controls"),
     ("Azbil", "savic-net G5 building automation · ESCO", "Azbil"),
@@ -108,7 +109,7 @@ EXTRA_CSS = """
   .slide.p2 .lede { margin-bottom: 0.6vh; }
   .cap-table { margin-top: 0.3rem; }
   .cap-table th { padding: 0.4rem 0.3rem; }
-  .cap-table td { padding: 0.1rem 0.5rem; line-height: 1.18; }
+  .cap-table td { padding: 0.06rem 0.5rem; line-height: 1.15; }
   .cap-table td.name { font-size: 0.78rem; white-space: nowrap; }
   .cap-table td.name span { font-size: 0.64rem; white-space: nowrap; }
   .cap-table th.firstcol { width: 31%; }
@@ -153,7 +154,8 @@ def main():
     # --- page 1: add Johnson Controls point (as in the circulated PDF), tidy hero label offset
     src = src.replace(
         '          <!-- Azbil -->',
-        '          <!-- Johnson Controls -->\n          <circle cx="838" cy="343" r="7" fill="#013A7D" opacity="0.55"/>\n'
+        '          <!-- Demand Logic -->\n          <circle cx="676" cy="318" r="7" fill="#013A7D" opacity="0.55"/>\n'
+        '          <text x="664" y="322" text-anchor="end" font-weight="600">Demand Logic</text>\n          <!-- Johnson Controls -->\n          <circle cx="838" cy="343" r="7" fill="#013A7D" opacity="0.55"/>\n'
         '          <text x="826" y="347" text-anchor="end" font-weight="600">Johnson Controls</text>\n          <!-- Azbil -->')
 
     # --- page 2: replace the whole table + lede + legend
@@ -170,7 +172,10 @@ def main():
     # --- page 3: reflect ownership changes surfaced by the review
     src = src.replace('<div class="co">Altair</div>', '<div class="co">Altair (Siemens)</div>')
     src = src.replace('<div class="co">75F</div>', '<div class="co">75F (Carrier)</div>')
-    src = src.replace('<div class="co">BrainBox AI</div>', '<div class="co">BrainBox AI (Trane)</div>')
+    src = src.replace('<div class="co">BrainBox AI</div>', '<div class="co">BrainBox AI (Trane)</div>\n        <div class="co">Demand Logic</div>')
+    src = src.replace('<div class="bk-title">HVAC AI optimisers</div>', '<div class="bk-title">HVAC optimisers &amp; analytics</div>')
+    src = src.replace('Cloud machine learning layered onto existing HVAC to cut energy.', 'Machine learning or analytics layered onto the existing BMS and HVAC to cut energy.')
+    src = src.replace('distinct from the automation incumbents, HVAC optimisers, engineering simulators', 'distinct from the automation incumbents, HVAC optimisers and analytics, engineering simulators')
     src = src.replace('<div class="co">Honeywell</div>', '<div class="co">Honeywell</div>\n        <div class="co">Johnson Controls</div>')
     src = src.replace("Incumbents control; optimisers tune; simulators design. Janus Digital generates the operation of the whole building.",
                       "Incumbents control; optimisers tune; simulators design. Janus Digital operates the whole building and is paid on the outcome.")
