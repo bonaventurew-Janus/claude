@@ -28,7 +28,7 @@ parent_meeting: 2025-12-10-keppel-poc-discussion
 # Singapore Offsite: Entity, Investors and AI Policy
 
 **Date:** 2025-12-11
-**Attendees:** [[Bonaventure Wong]], [[Joyce Woo]], [[Michael Bruck]], [[Rosa Wu]], [[Sue Lynn Koo]], [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[rosa-wu]], [[sue-lynn-koo]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[rosa-wu]], [[sue-lynn-koo]]
 **Duration:** 174 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KC5FQNW75Z8P6BRCJAYV99N5)
 

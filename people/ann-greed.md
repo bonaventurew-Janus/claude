@@ -8,7 +8,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-09-08-finance, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-06-09-finance, 2026-06-09-it-meeting, 2026-05-19-finance, 2026-05-12-finance, 2026-04-07-finance-ceo, janus-project-handover, janus-knowledge-handover, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-05-finance, 2026-06-03-dinner-difc, 2026-06-02-finance, 2026-04-13-marketing, janus-thread-handoff]
+sources: [2026-06-09-finance, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-09-08-finance, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-06-09-it-meeting, 2026-05-19-finance, 2026-05-12-finance, 2026-04-07-finance-ceo, janus-project-handover, janus-knowledge-handover, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-06-05-finance, 2026-06-03-dinner-difc, 2026-06-02-finance, 2026-04-13-marketing, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,10 @@ Ann is an internal teammate and the operational owner of Janus's 2026-06-09-fina
 
 ## Sources
 
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KT2TFDHMC360RTXV2ZWF2849) --- ## Summary Ann Greed and Bonaventure Wong worked line by line through the open Xero/Airwallex reconcilia
+- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+  - Evidence: /app.fireflies.ai/view/01KZR0SRJJG4RPAF8TM51DVMCZ) --- ## Summary Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the mar
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
   - Evidence: so accommodation can be booked. - Depends / related: Depends on Bonaventure's schedule, Ann Greed's budget, Emma McCall and training centre readiness, and the Keppel NDA status. -
 - [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
@@ -54,10 +58,6 @@ Ann is an internal teammate and the operational owner of Janus's 2026-06-09-fina
   - Evidence: /app.fireflies.ai/view/01M0VPEJZEP0CGK31PQAVFSDXN) --- ## Summary Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Singapore, covering payments infrastr
 - [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
   - Evidence: Dubai business centre between Janus Digital's 2026-06-09-finance lead (recorded under the anng@janusd.com account, so almost certainly Ann Greed) and the external legal counsel act
-- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
-  - Evidence: ase Exit and Payroll Release **Date:** 2026-08-11 **Attendees:** [[Bonaventure Wong]], [[Ann Greed]], [[bonaventure-wong]], [[ann-greed]] **Duration:** 34 min **Fireflies:** [origi
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-  - Evidence: irwallex reconciliation and treasury consolidation **Date:** 2026-06-09 **Attendees:** [[Ann Greed]], [[Bonaventure Wong]], [[ann-greed]], [[bonaventure-wong]] **Duration:** 58 min
 - [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
   - Evidence: dget alignment issues with 2026-06-09-finance. Bonaventure directed IT to coordinate with Ann Greed for approval rather than CEO sign-off, noting budget and actuals are out of sync
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

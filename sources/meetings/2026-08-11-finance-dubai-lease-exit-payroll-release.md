@@ -26,7 +26,7 @@ original_title: "Finance: Dubai office lease exit, payroll release and headcount
 # Finance Sync: Dubai Lease Exit and Payroll Release
 
 **Date:** 2026-08-11
-**Attendees:** [[Bonaventure Wong]], [[Ann Greed]], [[bonaventure-wong]], [[ann-greed]]
+**Attendees:** [[bonaventure-wong]], [[ann-greed]]
 **Duration:** 34 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZR0SRJJG4RPAF8TM51DVMCZ)
 

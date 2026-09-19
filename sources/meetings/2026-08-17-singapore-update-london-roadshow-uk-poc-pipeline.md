@@ -28,7 +28,7 @@ child_meetings: [2026-07-17-singapore-weekly-meeting]
 # Singapore Update: London Roadshow and UK POC Pipeline
 
 **Date:** 2026-08-17
-**Attendees:** [[Bonaventure Wong]], [[Joyce Woo]], [[bonaventure-wong]], [[joyce-woo]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]]
 **Duration:** 55 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZNAPAQEWT35Q3S3TH66E1QY)
 

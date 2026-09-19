@@ -7,7 +7,7 @@ updated: 2026-08-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity]
+sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,9 +39,9 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
 - [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

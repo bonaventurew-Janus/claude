@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-30-platform-delivery-team-role-definitions, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-druul-creative-presentation, bca-greenmark-2021-nrb-scoring-breakdown-2, oue-reit-introduction-july-26, janus-competitor-charts]
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-30-platform-delivery-team-role-definitions, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-10-druul-creative-presentation, bca-greenmark-2021-nrb-scoring-breakdown-2, oue-reit-introduction-july-26, janus-competitor-charts]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -15,9 +15,9 @@ confidence: 0.5
 
 ## Sources
 
+- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

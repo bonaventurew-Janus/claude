@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-06-09-finance, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
+sources: [2026-06-09-finance, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -34,12 +34,12 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
+- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+  - Evidence: ayment purpose confirmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning
 - [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
   - Evidence: uccessfully and confirms the backup is current. - Depends / related: Depends on IT-Ops (Andrey Timokhov) naming the remote-access tool and contacting Bonaventure; related to the de
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
   - Evidence: om account, so the individual owner cannot be attributed from the transcript. Most likely Andrey Timokhov, but this needs confirmation before it is assigned in a task system. - Par
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-  - Evidence: ayment purpose confirmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
   - Evidence: attachments, with a cadence for repeat reminders. - Depends / related: Needs IT input (Andrey Timokhov) and slots into the existing onboarding programme. - Owner reasoning: Michael
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

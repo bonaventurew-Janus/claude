@@ -26,7 +26,7 @@ original_title: Janus Digital Group Meeting
 # Janus Digital Transition and Singapore Trip Sync
 
 **Date:** 2025-12-08
-**Attendees:** [[Euclid Wong]], [[Michael Bruck]], [[Rosa Wu]], [[SLK]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[sue-lynn]]
+**Attendees:** [[SLK]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[sue-lynn]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KBY8NGV3A193NY8V4HYXT6RC)
 

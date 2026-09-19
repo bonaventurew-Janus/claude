@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-04-27-ai-native-ceo, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-12-ai-native-ceo, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-11-17-janus-digital-group-meeting, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-04-27-ai-native-ceo, 2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew, 2026-05-12-ai-native-ceo, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
