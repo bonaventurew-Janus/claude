@@ -3,7 +3,7 @@ type: person
 title: Ollie Bowring
 slug: ollie-bowring
 created: 2026-03-25
-updated: 2026-09-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
-stub_filled_at: 2026-09-11
+stub_filled_at: 2026-09-20
 ---
 # Ollie Bowring
 
@@ -33,6 +33,4 @@ Ollie Bowring appears alongside [[tom-france]] as a Round Hill Capital represent
 ## Sources
 
 - [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-  - Evidence: namic, not language/number based) AI proptech platform to Round Hill Capital (Tom France, Ollie Bowring), introduced by William Aitken of ACRS Capital. The platform sits on top of
 - [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
-  - Evidence: -based AI building-management platform to Round Hill Capital (Tom France, William Aitken, Ollie Bowring). He described the product as a per-market franchise model layering AI on ex

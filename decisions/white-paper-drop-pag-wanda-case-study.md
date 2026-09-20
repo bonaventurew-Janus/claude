@@ -38,3 +38,7 @@ Andrew argued the section is a relationship risk just as Janus is trying to expa
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`

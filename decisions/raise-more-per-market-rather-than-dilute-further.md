@@ -38,3 +38,7 @@ A larger market with more buildings and revenue justifies more capital at the sa
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

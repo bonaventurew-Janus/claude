@@ -38,3 +38,7 @@ Two lead prospective investors are competing with several smaller tickets, and t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

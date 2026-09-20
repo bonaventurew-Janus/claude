@@ -38,3 +38,7 @@ Four POCs is judged sufficient to prove the model, and the counterparties are st
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

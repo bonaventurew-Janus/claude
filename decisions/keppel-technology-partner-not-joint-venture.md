@@ -38,3 +38,7 @@ A joint venture carries too much liability and is described as too old school fo
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`

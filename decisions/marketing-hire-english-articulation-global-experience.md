@@ -38,3 +38,7 @@ The recruitment lead asked directly which regions to target once the role went r
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

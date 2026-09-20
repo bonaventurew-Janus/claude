@@ -9,7 +9,7 @@ confidence: medium
 audience: department
 departments: [engineering, office-of-ceo]
 captured_by: claude
-sources: []
+sources: [2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
 related: [building-generative-operation-simulator, keppel-bim-certification, anthropic, geopogo-claude-to-revit-ai-bim]
 ---
 # Geopogo
@@ -23,3 +23,7 @@ Closest shipping external instance of the natural-language-to-BIM workflow adjac
 ## Status
 
 - As of 2026-09-06: watch-list only. No evaluation, procurement, or contact.
+
+## Sources
+
+- [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`

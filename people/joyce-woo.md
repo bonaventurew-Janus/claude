@@ -7,7 +7,7 @@ updated: 2026-09-08
 departments: [office-of-ceo]
 status: active
 confidence: high
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-07-singapore-update, 2026-09-08-janus-digital-sg, 2026-08-28-round-table-list, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2025-11-28-singapore-market-entry-investor-plan, 2025-11-17-janus-digital-group-meeting, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-10-strategic-planning-marketing-recruitment, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-30-starhill-global-reit-platform-pitch, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-07-10-finance-budget-entity-structure-review, 2026-08-04-finance-entity-structure-funding-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy]
 related: [janus-digital-singapore, oue, keppel, poc-journey, bonaventure-wong, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -36,103 +36,53 @@ Named as the OUE REIT contact on the August 2026 client brief (`janus-oue-reit-v
 
 ## Sources
 
+- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
 - [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
-  - Evidence: investor follow-ups. - Definition of done: Pinnacle, Oryx and Equinox material sent to Joyce Woo. - Depends / related: Depends on Bonaventure Wong; related to the UK investor roads
-- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
-  - Evidence: 5Z8P6BRCJAYV99N5) --- ## Summary Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks: market/entity strat
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
-  - Evidence: Emirates business-account registration and bookings; absent from this meeting - Person: [[joyce-woo]] — hosting dinners and joining the Friday meetings in Singapore - Person: [[ham
+- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
-  - Evidence: /app.fireflies.ai/view/01KX4X99HDHS51ZH2DPVJ1ZFMN) --- ## Summary Bonaventure Wong and Joyce Woo ran their weekly Singapore review. Joyce reported that the Singapore setup-in-a-box
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
-  - Evidence: ndees:** [[michael-bruck]], [[jehad-altoutou]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [
-- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-  - Evidence: ions routed to the internal legal process. - Depends / related: Depends on Bonaventure, Joyce Woo and Brian owning the commercial conversation. Related to the two outstanding Keppe
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-  - Evidence: vate equity owner has agreed to open up. - @jon-austin Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
-  - Evidence: l Renewal and Mubadala Entry **Date:** 2026-07-13 **Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[andrey-ti
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KWGXHXCBB13CJBE0VP4R2AGD) --- ## Summary Joyce Woo, Euclid Wong and Rosa Wu worked through the Singapore REIT pipeline after Joyce's m
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
-  - Evidence: and compliance moat. On structure, Janus Singapore is a separate group-owned entity with Joyce Woo as CEO, only two people on the ground, employment shares at market level, territo
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
-  - Evidence: rsagy rather than Janus and has asked how to transfer it; Bonaventure routed this through Joyce Woo to Brian at Keppel rather than escalating to lawyers or to Sammy yet, on the gro
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KYVR0GTGMQ3WAWW8S1HMWYM0) --- ## Summary Joyce Woo briefed Bonaventure Wong on material progress in the USD 3 million SAFE raise: Alex
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
-  - Evidence: /app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B) --- ## Summary Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
-  - Evidence: run - Person: [[emma-mccall]] — finalising the training program document list - Person: [[joyce-woo]] — sent the DA email that triggered the legal-meeting question --- ## Transcrip
-- [[2026-09-07-singapore-update]] — `sources/meetings/2026-09-07-singapore-update.md`
-  - Evidence: # Singapore update **Date:** 2026-09-07 **Attendees:** Bonaventurew, Joycew **Duration:** 12 min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1
-- [[2026-09-08-janus-digital-sg]] — `sources/meetings/2026-09-08-janus-digital-sg.md`
-  - Evidence: # Janus Digtial SG **Date:** 2026-09-08 **Attendees:** Andrew Soane, Bonaventurew, Joycew, Rosaw, Aadisusanto, Anicholson, Eli **Duration:** 15 min ## Transcript [View in Firefl
-- [[2026-08-28-round-table-list]] — `sources/meetings/2026-08-28-round-table-list.md`
-  - Evidence: # Round table list **Date:** 2026-08-28 **Attendees:** Bonaventurew, Joycew **Duration:** 12 min ## Transcript [View in Fireflies](https://app.fireflies.ai/view/01
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
-  - Evidence: alls: Keppel will be handled through one master contract owned by the Singapore team with Joyce Woo as counterpart and per-market SOWs underneath it, rather than contracting per as
 - [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
-  - Evidence: ire and existing POC content; Andrew directed to work with her on the journey - Person: [[joyce-woo]] — named as the person managing the South Point relationship after NDA (transcr
 - [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-  - Evidence: n specialist, not a generalist platform - [[move-joyce-woo-to-investor-relations]] — Move Joyce Woo from CEO role to investor relations - [[certification-mandatory-singapore-pilot]
 - [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
-  - Evidence: the Dubai conference room (Bonaventure Wong plus colleagues sharing one room account) and Joyce Woo in Singapore. The group concluded that PAG's contacts Andy Nicholson and Elton a
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-  - Evidence: tasks: October roundtable planning - Dedupe search terms: roundtable, venue shortlist, Joyce Woo, Andrew Soane, October 1 - Evidence: Matthew Lai: Joyce has got the list that it wi
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
-  - Evidence: [euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
-  - Evidence: ture profile from his Consensus days as the reference shape, and Bonaventure plans to see Joyce Woo on the 19th to move her up so she can focus on Asia fundraising. The PJ departme
-- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
-  - Evidence: view/01KB40V9C24ENFEB9D1RR8D3M2) --- ## Summary Bonaventure Wong and Michael Bruck met Joyce Woo to prepare Bonaventure's December Singapore visit and to get her first read on the
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: hire until his contract is signed, which blocks the 60-day hiring priority and Rosa's and Joyce's offers. - Definition of done: Arrangement signed off with Dr. Jiang and the board
+- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
-  - Evidence: alongside Michael as needing to clear the scale hurdle for the joint venture - Person: [[joyce-woo]] — named as the relationship owner who needs to get along with the Singapore cou
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
-  - Evidence: time on AI project management that an embedded technical conduit could absorb - Person: [[joyce-woo]] — named among the investor-relations people whose technical depth Bonaventure
 - [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
-  - Evidence: — proposed as the commercial feedback capture route instead of a written form - Person: [[joyce-woo]] — cited on BIM positioning and on the POC asset-selection stall - Person: [[ro
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
-  - Evidence: ing up the USD 5M SIG investment into the Singapore operating company and also holding up Joyce Woo's payment; Bonaventure wants the Cayman HoldCo board kept separate from the DWTC
 - [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
-  - Evidence: d before month-end - he travels to Singapore on the 17th/18th to close it in person while Joyce Woo preps the counterparties - with a further ~2M targeted before end of September a
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
-  - Evidence: epends / related: Relates to the head of marketing hire and to referral requests going to Joyce Woo and William. - Owner reasoning: Bonaventure asked Andrew to give the team feedba
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-  - Evidence: 4 **Attendees:** [[euclidw]], [[theresaw]], [[michaelb]], [[bonaventurew]], [[steveg]], [[joycew]], [[rosaw]], [[jona]], [[andrews]], [[emmam]], [[jdg-cr03]], [[bonaventure-wong]],
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: decided to concentrate on Singapore, move the delivery team over by end of September with Joyce Woo sourcing serviced co-living near the office, and set a Singapore CEO KPI of ten
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: uce the Singapore-priced POC cost and researched the building ownership split - Person: [[joyce-woo]] — met with Bonaventure the same morning on the Singapore commercial team chang
 - [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
-  - Evidence: latform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask. The platform pitch covered real-time verified build
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
-  - Evidence: er of the CRM work; the Marketing Company Registry idea is to be taken to him - Person: [[joyce-woo]] — cited as an example of tool access without knowledge access producing thinne
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
-  - Evidence: aging Director title should be dropped in favour of Head / Co-Head for William Aitken and Joyce Woo, and that the PJ title and repositioning exercise is deferred to early next year
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-  - Evidence: nfirmed to Jon, hotels booked for the three-day window. - Depends / related: Depends on Joyce Woo (calendar) and on Temasek, OUE and Keppel confirming their meetings. - Owner reaso
-- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
-  - Evidence: pel/Wanda front-end. - **Approvals: each market's CEO must interview/approve in person.** Joyce = Singapore approver. Emma joins the interview loop for the certification/digitaliza
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
-  - Evidence: (due: 2026-06-24; raised by @bonaventure-wong) - [ ] @andrew-soane Schedule meeting with Joyce to clarify Keppel/MAS relationship and financial institution scope (due: 2026-06-12;
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-  - Evidence: p.fireflies.ai/view/01KT0T054DPWE9PGXJ466PRH38) --- ## Summary Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker fo
 - [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
-  - Evidence: i/view/01KRD9P204W8JJJ3VV4DRR6WCW) --- ## Summary Ann Greed and Bonaventure Wong (with Joyce present) worked through Janus's Xero/Airwallex bookkeeping setup. The immediate issue w
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-  - Evidence: he AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Prime Radiant knowledge platform. Four priority tracks w
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
-  - Evidence: /app.fireflies.ai/view/01KRCW77WP7HX4W8C6NTZFX9R8) --- ## Summary Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip arriving 18 May, agre
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-  - Evidence: ng him in Singapore in June. (owner: @bonaventure-wong; horizon: quarter) ## Findings - Joyce's Singapore salary is approximately SGD 370k per year plus an 80k joining bonus, paid
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
-  - Evidence: /app.fireflies.ai/view/01KQTN68WRDP3A688DDTMJGZDZ) --- ## Summary Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Sin
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-  - Evidence: He confirmed Singapore is the current 100%-focus market while the UK launch is deferred. Joyce Woo, the new Singapore hire, stated her preference to use WeWork (leveraging consolid
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-  - Evidence: d UK flags first, then roll out across Europe and into Malaysia, Australia and Indonesia (Joyce spearheading the broader Asia expansion). (owner: @bonaventure-wong; horizon: quarte
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-  - Evidence: plicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer. ## Decisions -
+- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`

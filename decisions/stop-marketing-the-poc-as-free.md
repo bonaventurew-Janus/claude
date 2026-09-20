@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-09-09-pag-singapore-poc-next-steps]
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-09-pag-singapore-poc-next-steps]
 related: []
 audience: department
 sensitivity: dept
@@ -38,3 +38,8 @@ Calling it free reads as a giveaway and undercuts the cost Janus actually absorb
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
+- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

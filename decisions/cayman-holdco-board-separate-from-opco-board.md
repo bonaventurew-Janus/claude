@@ -38,3 +38,7 @@ Shareholders sitting on the operating board would force approval of day-to-day m
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

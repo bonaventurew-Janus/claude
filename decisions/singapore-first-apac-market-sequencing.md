@@ -38,3 +38,7 @@ Keppel has full autonomy in the Vietnamese market, which makes it the natural se
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

@@ -3,7 +3,7 @@ type: person
 title: Wayne Ang
 slug: wayne-ang
 created: 2026-04-21
-updated: 2026-09-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,13 +13,13 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 aliases: [waynewx.biz@gmail.com]
-stub_filled_at: 2026-09-11
+stub_filled_at: 2026-09-20
 ---
 # Wayne Ang
 
 ## Role
 
-Candidate interviewed on 2026-04-21 for the Associate Investment Banker role at Janus Digital. Singapore-based real-estate private-equity professional at [[eastgate-capital]] (NUS 2026-06-09-finance, ex-ARA, ex-CapitaLand).
+Candidate interviewed on 2026-04-21 for the Associate Investment Banker role at Janus Digital. Singapore-based real-estate private-equity professional at [[eastgate-capital]] (NUS finance, ex-ARA, ex-CapitaLand).
 
 ## Context
 
@@ -36,4 +36,3 @@ External job candidate, not a Janus employee. The first-round interview was cond
 ## Sources
 
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
-  - Evidence: bal CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (

@@ -26,7 +26,7 @@ original_title: Townhall
 # Townhall: UK Investor Trip and Hiring Update
 
 **Date:** 2026-08-17
-**Attendees:** [[jdg-cr03]], [[euclidw]], [[theresaw]], [[michaelb]], [[bonaventurew]], [[rosaw]], [[joycew]], [[sunshinev]], [[wissame]], [[andreyt]], [[lysanderl]], [[spikez]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[dhyeym]], [[matthewl]], [[emmam]], [[henrym]], [[matthews]], [[jona]], [[mikel]], [[jdg-cr03-dxb-office]], [[bonaventure-wong]], [[joyce-woo]], [[theresa-wong]], [[mariam-mahmood]], [[michael-bruck]], [[jehad-altoutou]], [[andrew-soane]], [[euclid-wong]], [[andrey-timokhov]], [[ann-greed]], [[lysander-liu]], [[rosa-wu]], [[michael-long]], [[matthew-l]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[emma-m]], [[henry-m]], [[jon-a]]
+**Attendees:** [[jdg-cr03]], [[euclidw]], [[theresaw]], [[michaelb]], [[bonaventurew]], [[rosaw]], [[joycew]], [[sunshine-v]], [[wissam-e]], [[andreyt]], [[lysanderl]], [[spike-z]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[dhyeym]], [[matthewl]], [[emmam]], [[henry-m]], [[matthews]], [[jona]], [[mikel]], [[jdg-cr03-dxb-office]], [[bonaventure-wong]], [[joyce-woo]], [[theresa-wong]], [[mariam-mahmood]], [[michael-bruck]], [[jehad-altoutou]], [[andrew-soane]], [[euclid-wong]], [[andrey-timokhov]], [[ann-greed]], [[lysander-liu]], [[rosa-wu]], [[michael-long]], [[matthew-l]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[emma-m]], [[henry-m]], [[jon-a]]
 **Duration:** 133 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M074MXW7W3HGD5CPP420WV0B)
 

@@ -38,3 +38,7 @@ The POC is the proof that unlocks portfolio-scale rollout, so charging for it in
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`

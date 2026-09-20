@@ -38,3 +38,7 @@ The event is sold as a roundtable, so Janus talking for half the slot would brea
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

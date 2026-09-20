@@ -38,3 +38,7 @@ Veron and Alex are commission-driven financial advisers who will push straight t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`

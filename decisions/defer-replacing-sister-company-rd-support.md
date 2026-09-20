@@ -36,3 +36,7 @@ The Dubai side asked whether the sister-company teams would be replaced. The CEO
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

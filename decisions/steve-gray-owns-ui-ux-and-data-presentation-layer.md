@@ -38,3 +38,7 @@ Steve's own prototype already generated persona-tailored dashboards from a build
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`

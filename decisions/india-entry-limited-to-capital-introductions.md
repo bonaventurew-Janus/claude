@@ -38,3 +38,7 @@ Bonaventure judges India a very difficult market compared with Europe and does n
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`

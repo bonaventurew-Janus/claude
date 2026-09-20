@@ -3,7 +3,7 @@ type: person
 title: Brian
 slug: brian
 created: 2026-09-07
-updated: 2026-09-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-11
+stub_filled_at: 2026-09-20
 ---
 # Brian
 

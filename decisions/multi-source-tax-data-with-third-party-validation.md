@@ -7,7 +7,7 @@ updated: 2026-08-31
 departments: [office-of-ceo]
 status: resolved
 decided_by: jehad-altoutou
-sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities]
+sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo]
 related: []
 audience: department
 sensitivity: dept
@@ -37,3 +37,8 @@ Public calculators returned materially different numbers for the same UK case be
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

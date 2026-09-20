@@ -3,17 +3,17 @@ type: person
 title: Andrew Hawkyard
 slug: andrew-hawkyard
 created: 2026-08-24
-updated: 2026-09-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-08-27-singapore-ai-roundtable-planning, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-11
+stub_filled_at: 2026-09-20
 ---
 # Andrew Hawkyard
 
@@ -45,7 +45,7 @@ External partner-turned-advocate: Endura's AI-strategy delivery partner and an L
 
 ## Sources
 
+- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
-  - Evidence: as been selected as the partner for Morgan Stanley private equity's Endura vehicle, where Andrew Hawkyard will take the Janus AI white paper to LPs and open Asian markets, with the
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
-  - Evidence: ity of roughly 12 guest seats plus four Janus attendees, with PAG, Keppel, OUE, Guang and Andrew Hawkyard of Endura as tier one; whether to allow plus-ones at all was left unresolv
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

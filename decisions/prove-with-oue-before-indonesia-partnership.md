@@ -38,3 +38,7 @@ Bonaventure has been warned off doing business with Lippo, and Indonesia is not 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

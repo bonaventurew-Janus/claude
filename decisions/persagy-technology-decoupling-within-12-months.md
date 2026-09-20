@@ -38,3 +38,7 @@ Janus is currently only a distributor of Persagy's stack and touches no code, wh
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`

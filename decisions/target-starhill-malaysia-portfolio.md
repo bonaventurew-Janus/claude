@@ -38,3 +38,7 @@ Starhill holds two buildings in Malaysia and three in Australia that are not cov
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

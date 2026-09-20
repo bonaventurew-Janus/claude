@@ -37,3 +37,7 @@ The first ingest cycle created tasks from things discussed in meetings, but noth
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`

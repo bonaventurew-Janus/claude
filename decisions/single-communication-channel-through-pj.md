@@ -36,3 +36,7 @@ With a sister company, an external reviewer and Janus delivery all touching the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

@@ -38,3 +38,7 @@ Keppel has full autonomy in the Vietnamese market, which makes it the fastest se
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

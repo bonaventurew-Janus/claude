@@ -38,3 +38,7 @@ Existing staff have homes and families in Dubai, so a move now is disruptive, bu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

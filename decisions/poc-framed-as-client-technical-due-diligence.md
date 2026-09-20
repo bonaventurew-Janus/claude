@@ -38,3 +38,7 @@ OUE pushed back that a POC implied Janus was not yet operational. Bonaventure's 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

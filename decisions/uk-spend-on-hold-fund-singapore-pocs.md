@@ -38,3 +38,7 @@ The UK positions in play (Fairfax, Round Hill) are at the closing-investment and
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`

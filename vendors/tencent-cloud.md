@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -17,6 +17,7 @@ Tencent Cloud is a cloud computing provider. In the [[2026-05-19-p-to-j-transiti
 
 ## Sources
 
+- [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`

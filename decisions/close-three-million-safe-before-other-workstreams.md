@@ -38,3 +38,7 @@ Joyce judged that a USD 3 million round is small enough for Finexis' advisor tea
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

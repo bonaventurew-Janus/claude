@@ -38,3 +38,7 @@ Keppel concluded there was no room to introduce the sister company's proposition
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

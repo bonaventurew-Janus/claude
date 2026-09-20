@@ -38,3 +38,7 @@ Janus refused the earlier Singapore offer of 30 percent for USD 5m and is holdin
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`

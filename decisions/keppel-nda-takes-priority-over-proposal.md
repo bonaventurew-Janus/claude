@@ -38,3 +38,7 @@ The next step on the NDA is Janus's own - Keppel has already returned its commen
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

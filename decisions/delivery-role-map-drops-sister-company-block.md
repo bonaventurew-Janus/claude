@@ -38,3 +38,7 @@ How Janus engages its sister entity is an internal arrangement that partners and
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`

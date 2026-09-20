@@ -38,3 +38,7 @@ The CEO corrected himself mid-discussion and settled the order: London is close 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

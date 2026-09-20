@@ -8,7 +8,7 @@ departments: [office-of-ceo, marketing]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format]
 related: []
 audience: department
 sensitivity: dept
@@ -38,3 +38,8 @@ Bonaventure wanted the heading itself to carry the answer so the reader's conclu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

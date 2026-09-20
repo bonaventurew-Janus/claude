@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities]
+sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-31-ai-native-ceo]
 related: []
 audience: department
 sensitivity: dept
@@ -38,3 +38,8 @@ Emma is now judged able to operate without full-time team support, which frees c
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
+- [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`

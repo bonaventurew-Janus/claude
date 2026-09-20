@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-singapore-investor-round-platform-roadmap]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-singapore-investor-round-platform-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`

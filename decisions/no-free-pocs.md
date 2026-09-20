@@ -36,3 +36,7 @@ Keppel agreed to pay for the POC and signed the phase-one closure requirement. T
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

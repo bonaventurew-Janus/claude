@@ -38,3 +38,7 @@ Bonaventure openly considered reversing the priority so AI literacy outranked do
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

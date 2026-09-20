@@ -38,3 +38,7 @@ Recruiting in Singapore has been difficult and the team is constrained by the li
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

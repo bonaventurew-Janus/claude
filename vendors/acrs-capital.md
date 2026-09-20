@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-03-25-rhc-janus]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-03-25-rhc-janus]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`

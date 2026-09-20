@@ -38,3 +38,7 @@ Airwallex can only sync to one organisation, so entity separation has to happen 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

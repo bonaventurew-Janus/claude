@@ -38,3 +38,7 @@ Joyce raised fees openly, but both sides preferred to see whether the introducti
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

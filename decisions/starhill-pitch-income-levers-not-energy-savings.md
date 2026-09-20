@@ -38,3 +38,7 @@ Haier's 15-year contract has already captured the energy and water savings at Wi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

@@ -38,3 +38,7 @@ An open-ended POC delays the paid rollout and therefore revenue, while anything 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

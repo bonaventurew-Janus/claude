@@ -38,3 +38,7 @@ The UK side is asking to meet and would move quickly, but Janus has no delivery 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

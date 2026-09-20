@@ -38,3 +38,7 @@ Two candidates, both UAE-based and only adequate on paper, is not a large enough
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

@@ -38,3 +38,7 @@ The CEO-level JLL introduction arrived via the German market, which sits outside
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

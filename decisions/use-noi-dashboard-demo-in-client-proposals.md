@@ -38,3 +38,7 @@ Joyce judged the demo already persuasive for REIT buyers and argued the figures 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

@@ -38,3 +38,7 @@ The original POC belonged to a different entity and the relationship is being tr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

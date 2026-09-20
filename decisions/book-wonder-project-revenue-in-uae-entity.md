@@ -38,3 +38,7 @@ The UAE company is intended to be wholly owned by the holding company and to car
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

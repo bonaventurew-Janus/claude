@@ -6,7 +6,7 @@ created: 2026-08-27
 updated: 2026-08-27
 status: active
 confidence: low
-sources: [2026-08-27-singapore-ai-roundtable-planning]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-08-27-singapore-ai-roundtable-planning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

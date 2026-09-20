@@ -38,3 +38,7 @@ Bonaventure judged that a COO becomes a single accountability target rather than
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`

@@ -38,3 +38,7 @@ Capital is already deployed into Singapore and is next going into the UK, and ta
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`

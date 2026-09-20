@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-  - Evidence: l estate department), the UK pipeline (Round Hill, Reuben Brothers via Roger on Thursday, Khalid Saeed's Capgem multi-family office, Equinox's 30bn-pound infrastructure fund, Pinna

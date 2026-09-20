@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
-  - Evidence: # Country Head of Commercial SG Second Interview - Ivan Seah **Date:** 2026-07-29 **Attendees:** [[bonaventure-wong]], [[ivan-seah]], [[mariam-mahmoo

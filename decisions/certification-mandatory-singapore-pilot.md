@@ -38,3 +38,7 @@ Emma McCall's content is assembled and ready, so the remaining work is programme
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`

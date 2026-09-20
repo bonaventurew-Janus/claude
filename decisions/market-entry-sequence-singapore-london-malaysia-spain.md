@@ -38,3 +38,7 @@ Matthew initially put Malaysia second because fundraising has started there, the
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

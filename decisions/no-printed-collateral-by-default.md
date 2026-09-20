@@ -38,3 +38,7 @@ Bonaventure raised print as a cost he did not think was meaningful and asked And
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

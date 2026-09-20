@@ -38,3 +38,7 @@ The supporting research did not produce the positive evidence they expected that
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

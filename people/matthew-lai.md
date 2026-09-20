@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,11 +41,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01M1B71A7NTEC3SXBSVNE6BTG5) --- ## Summary Matthew Lai opened the company townhall with a long commercial update from Singapore and the
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01M0S61001QHH6DD8CJ8V8DK0J) --- ## Summary Matthew Lai ran a company-wide update dominated by the Keppel Urban Solutions relationship: t
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: --- ## Summary Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew Lai'), with the Dubai office joining on one room device. The commercial core was Kepp
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: terms: roundtable venue, Singapore roundtable, Joyce Woo, 1 October kickoff - Evidence: Matthew Lai: Joyce has got the list that it will forward to you, andreyt. - [ ] @bonaventure

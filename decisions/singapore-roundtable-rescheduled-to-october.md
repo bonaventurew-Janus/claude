@@ -38,3 +38,7 @@ Bonaventure has to be in London on 10 September, so the original date left him t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

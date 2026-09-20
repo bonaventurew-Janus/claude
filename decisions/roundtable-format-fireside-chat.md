@@ -38,3 +38,7 @@ Joyce ran this format at the Association of Independent Wealth Managers and it b
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`

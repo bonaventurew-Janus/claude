@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-25-michael-riady-oue-reit-indonesia-intro]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,7 +40,10 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
-  - Evidence: -indonesia-intro]] — Bonaventure said he would be meeting OUE on the 25th, set up through Michael Riady --- ## Transcript Raw transcript stays in Fireflies — fetch via MCP when nee
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
-  - Evidence: # Michael Riady Intro Call - OUE REIT and Indonesia **Date:** 2026-08-25 **Attendees:** Mriady, [[bonave
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

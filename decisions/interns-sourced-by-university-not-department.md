@@ -38,3 +38,7 @@ Bonaventure argued department-driven interns are low value because students ofte
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

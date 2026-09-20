@@ -3,7 +3,7 @@ type: person
 title: Francisca Lau
 slug: francisca-lau
 created: 2026-08-12
-updated: 2026-09-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
-stub_filled_at: 2026-09-11
+stub_filled_at: 2026-09-20
 ---
 # Francisca Lau
 
@@ -43,4 +43,3 @@ External contact via a Morgan Stanley introduction call (brokered by [[william-a
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: ## Related - Vendor: [[morgan-stanley]] — George Taylor, head of investment banking, and Francisca Lau attended; the counterparty asked to advise on valuation, investors and IPO ro

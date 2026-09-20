@@ -38,3 +38,7 @@ Everything currently lands on the operating stage, which is high-touch and takes
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

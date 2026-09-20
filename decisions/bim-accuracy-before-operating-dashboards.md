@@ -38,3 +38,7 @@ Steve's prototypes showed that analysis modules over an existing BIM are quick t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`

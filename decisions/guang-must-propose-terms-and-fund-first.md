@@ -38,3 +38,7 @@ Janus has already given Guang the price, the safe and the full package, and he h
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`

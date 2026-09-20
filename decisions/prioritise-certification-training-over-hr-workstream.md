@@ -38,3 +38,7 @@ Emma's programme is pace-limited by Jehad's bandwidth and the role-based certifi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
