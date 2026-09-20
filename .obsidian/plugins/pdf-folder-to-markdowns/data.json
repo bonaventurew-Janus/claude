@@ -1,0 +1,7 @@
+{
+  "inputFolderSuffix": "_inbox",
+  "renameInputFolder": true,
+  "useAttachmentSettings": true,
+  "applyTemplateAfterCreation": true,
+  "templateNameOrPath": ""
+}
