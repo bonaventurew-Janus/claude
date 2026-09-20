@@ -379,3 +379,12 @@ Obsidian embeds.
 - created: none in the vault
 - escalated: none
 - notes: janus-brain had run, taking the vault from 1 to 35 unprocessed pages through 9 Sep. Corrected my own 6 Sep Keppel entry — the NDA is still unsigned, not cleared; that error came from reading a Fireflies summary rather than a vault page. Resolved the POC commercial-terms contradiction from the 3 Sep OUE pitch. Reconciled 15 pages by meaning rather than reprocessing them: janus-brain uses descriptive slugs where the 6 Sep backfill invented Fireflies-title slugs, so nothing matched by string and a naive run would have duplicated the backfill. Config drift: HR & People has grown a Subitems column, Office of CEO a new "Janus Board" group, seven HR objectives were added by hand by Michael Long, and the PHE/Wonder China item was renamed to PAG/Wanda by hand. The boards are no longer agent-only — the skill's "only writer" premise needs a decision. Waiting-on-CEO count is now 6.
+
+## [2026-09-20 10:53] query | updated Singapore investor deck v29
+- pages read: 15 local source/reference files, plus official BCA, PassiveLogic and BrainBox AI pages.
+- filed back: yes - presentations/janus-singapore-investor-deck-v29.pdf and editable .pptx (20 slides).
+- updated: investor narrative and design, anonymised Singapore operating evidence, certification status, qualitative competition, per-building revenue scenarios and customer fee sensitivity.
+- user direction: US$5M raise only; instrument and valuation remain open. No share-price or IPO-return projections retained.
+- commercial basis: September 2026 POC one-pager, US$12K/building/month plus 30% of verified value; pricing clarification was offered and no contrary direction was received. Worked example and sensitivity deduct both fees.
+- validation: all 20 slides visually inspected in both formats; editable tables/charts and embedded chart workbooks passed package checks; customer and revenue arithmetic checked. No customer naming rights inferred.
+- index: added v29 under Presentations. Original v28 preserved.

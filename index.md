@@ -896,3 +896,7 @@ _Updated: 2026-09-06_
 - [janus-digital-csuite-introduction-sept-2026](sources/misc/janus-digital-csuite-introduction-sept-2026.md) — Four-page board/executive briefing, Sep 2026. Confirms Joyce Woo as Chief Executive Janus Digital Singapore and Bonaventure Wong as Co-founder and Global Chief Executive.
 - [janus-digital-poc-journey-one-pager-sept-2026](sources/misc/janus-digital-poc-journey-one-pager-sept-2026.md) — The canonical written POC model: nine steps, four gates, US$290–350k borne by Janus, US$12k/month plus 70/30 after roll-out.
 - [janus-portfolio-ic-terminal-demo-sept-2026](sources/misc/janus-portfolio-ic-terminal-demo-sept-2026.md) — Bloomberg-styled investment-committee terminal demo across 500 plazas, built for PAG. Marked Confidential — sensitivity flagged for the curator.
+
+## Presentations
+
+- [janus-singapore-investor-deck-v29](presentations/janus-singapore-investor-deck-v29.pdf) - Updated 20-slide Singapore investor deck, 20 September 2026. US$5M raise with open terms, operating evidence and September commercial-model scenarios. [Editable PowerPoint](presentations/janus-singapore-investor-deck-v29.pptx).
