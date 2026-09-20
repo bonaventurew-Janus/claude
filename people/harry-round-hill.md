@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
+  - Evidence: ndees:** [[andrew-soane]], [[rosa-wu]], [[euclid-wong]], [[joyce-woo]], [[tom-france]], [[harry-round-hill]] **Duration:** 50 min **Fireflies:** [original meeting](https://app.fire

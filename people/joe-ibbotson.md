@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
+  - Evidence: i/view/01M2JGRS53SR20BHCMKTZE1DX1) --- ## Summary Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting

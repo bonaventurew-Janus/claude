@@ -36,3 +36,4 @@ External job candidate, not a Janus employee. The first-round interview was cond
 ## Sources
 
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+  - Evidence: bal CEO (interviewing as 'jdg-cr02 DXB Office', the Office-of-CEO account) with candidate Wayne Ang, a Singapore-based real-estate private-equity professional at Eastgate Capital (

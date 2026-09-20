@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [sunshinev@janusd.com]
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-29-country-head-commercial-sg-second-interview]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,5 +41,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
-- [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp

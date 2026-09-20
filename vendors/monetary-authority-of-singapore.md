@@ -6,7 +6,7 @@ created: 2026-08-31
 updated: 2026-08-31
 status: active
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-26-peter-sawaqed-investor-legal-hire-call]
+sources: []
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -33,9 +33,3 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-monetary-authority-of-singapore.md`
 
 Answer is required:
-
-## Sources
-
-- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
-- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

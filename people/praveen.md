@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
+  - Evidence: n to sell there. - Definition of done: The introduction request has been put to UTI and Praveen, with any named introduction or refusal recorded. - Depends / related: Depends on Pr

@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+  - Evidence: s://app.fireflies.ai/view/01M09VFE20N8H8HVZN10F1C216) --- ## Summary Janus Digital met Marcus Whibley of Al Tajir Group, the owner of Park Tower in Knightsbridge, for a first explo

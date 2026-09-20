@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-04-08-clo-discussion]
+sources: [2026-04-08-clo-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,5 +34,5 @@ On 2026-04-08, Simar Ghassane had a 55-minute 1:1 catch-up with Bonaventure Wong
 
 ## Sources
 
-- [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
+  - Evidence: 01KNNY2860YQG1T283NWHZ6A6W) --- ## Summary A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CLO hire) to reassess the business after roughly six weeks

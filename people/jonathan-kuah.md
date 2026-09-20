@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+  - Evidence: Euclid Wong and Rosa Wu dialling in from Dubai) and Starhill Global REIT, represented by Jonathan Kuah and a sustainability colleague, following an earlier introduction by Bonavent

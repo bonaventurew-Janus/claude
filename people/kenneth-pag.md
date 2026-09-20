@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`
+  - Evidence: -07 **Attendees:** [[andrew-soane]], [[bonaventure-wong]], [[rosa-wu]], [[victor-chu]], [[kenneth-pag]], [[dr-jiang]] **Duration:** 83 min **Fireflies:** [original meeting](https:/

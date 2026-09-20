@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-24-company-townhall-singapore-market-hiring]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-23-singapore-2]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+  - Evidence: ified speaker in the Dubai room (jdg-cr03) Unblock the Bitdeer engineering connection via Sharif and set up an exploratory call (owner confidence: low) - Why: Bitdeer runs gigawatt
+- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
+  - Evidence: rly-stage, one building; transition expected to qualify). - [ ] @bonaventure-wong Talk to Sharif today to chase Ratina (Bitia/Bitdeer) for the engineering/platform follow-up. - [ ]

@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+  - Evidence: 26-06-30 **Attendees:** [[joyce-woo]], [[rosa-wu]], [[euclid-wong]], [[jonathan-kuah]], [[yun-starhill]] **Duration:** 48 min **Fireflies:** [original meeting](https://app.fireflie

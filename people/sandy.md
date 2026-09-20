@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+  - Evidence: - Depends / related: Depends on an informal meeting with the Keppel counterpart first, on Sandy's phase-two extension email, and on agreeing how profit and origination are defined.

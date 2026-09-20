@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+  - Evidence: due: 2026-07-22) - Why: The gala concentrates wealthy Europe-based principals including Paul Berdell, who ran what William described as the biggest credit fund in Europe - a low-co
