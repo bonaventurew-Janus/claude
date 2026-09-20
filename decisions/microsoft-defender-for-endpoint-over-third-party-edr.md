@@ -36,3 +36,7 @@ The entitlement was already paid for and adds behavioural detection on top of fi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`

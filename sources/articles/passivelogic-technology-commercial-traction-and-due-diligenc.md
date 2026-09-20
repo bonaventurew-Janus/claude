@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: "PassiveLogic: Technology, Commercial Traction and Due Diligence"
+source_url: "https://www.passivelogic.com/newsroom/passivelogic-appoints-thomas-kiessling"
+authors: []
+captured_at: "2026-09-20T08:16:28Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: PassiveLogic  Technology, Commercial Traction and Due Diligence.md
+swept_at: "2026-09-20T08:16:28Z"
+---
+
 # PassiveLogic: Technology, Commercial Traction and Due Diligence
 
 Research date: September 20, 2026. This report assesses the company behind passivelogic.com from a technology, procurement, and commercial perspective; it is not a site-specific engineering assessment or an investment valuation.

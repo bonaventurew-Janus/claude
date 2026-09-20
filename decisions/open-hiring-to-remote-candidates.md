@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Open the talent pool to remote hires outside Dubai
 
 ## Decision

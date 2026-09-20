@@ -14,8 +14,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Tax tables need a blessed source plus third-party accounting validation
 
 ## Decision

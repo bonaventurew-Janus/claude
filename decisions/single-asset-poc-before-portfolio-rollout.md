@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Sell AI engagements as a single-asset proof of concept before any rollout
 
 ## Decision

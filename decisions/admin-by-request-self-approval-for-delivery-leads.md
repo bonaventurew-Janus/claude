@@ -36,3 +36,7 @@ Delivery engineers travelling to client sites in other time zones can be blocked
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Engage the incumbent chiller contractor jointly rather than around it
 
 ## Decision

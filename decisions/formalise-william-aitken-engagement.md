@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Put William Aitken on a formal paid engagement with Janus Digital
 
 ## Decision

@@ -11,6 +11,7 @@ description: >-
   board run — and also whenever a scheduled or automated run asks for the COO boards to
   be brought up to date. Use it for board-level objectives; use meeting-task-intelligence
   -for-monday instead when the user wants task-level action items tracked.
+created: 2026-09-20
 ---
 
 # COO boards — objective maintenance from meeting records
@@ -148,7 +149,7 @@ you are setting a non-default owner, say so in the item update so the claim is t
 ## Sources and privacy
 
 Enriched meeting pages in the vault are primary: `sources/meetings/*.md`, plus
-`_archive/merged-meetings/` and any `people/*/meetings/`. Their `## Summary`, `## Decisions`,
+`_archive/merged-meetings/` and any `sources/meetings/`. Their `## Summary`, `## Decisions`,
 `## Blockers` and `## 🏔️ Long horizon` sections are already synthesised and are what you
 should reason over.
 

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-19-it-meeting, 2026-04-27-it-meeting]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-19-it-meeting, 2026-04-27-it-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,6 +20,7 @@ By the [[2026-05-19-it-meeting]], Janus had begun migrating users off Google lap
 
 ## Sources
 
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`

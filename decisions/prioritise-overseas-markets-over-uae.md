@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Let overseas markets drive the business rather than the UAE
 
 ## Decision

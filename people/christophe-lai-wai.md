@@ -10,7 +10,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
 stub_filled_at: 2026-09-20
 ---
 # Christophe Lai Wai
@@ -39,4 +39,7 @@ External prospective consultant, evaluated alongside Janus's pivot from the UAE 
 
 ## Sources
 
+- [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`
+  - Evidence: astern Europe (e.g. Croatia — respected, not expensive); hybrid/remote acceptable. Target Christophe Ly Way's *mentor* (not Christophe himself). A replacement is urgent — an "extor
 - [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+  - Evidence: /app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK) --- ## Summary Bonaventure Wong and Christophe Lai Wai discussed a prospective hybrid consulting engagement focused on ISO compli

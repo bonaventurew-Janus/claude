@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Sell paid discovery consultancy instead of free POCs in Singapore
 
 ## Decision

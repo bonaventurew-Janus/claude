@@ -41,4 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+  - Evidence: the platform. - @bonaventure-wong Meet Ibrahim in Abu Dhabi on Tuesday, holding back the Timur introduction until Alpan is on board to present. (raised by @rosa-wu) - @bonaventure-
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: him back. - Definition of done: Signed offer in place and Alpen engaged with Rixos and Timur. - Depends / related: Depends on funds clearing and HR contract templates. Related to t

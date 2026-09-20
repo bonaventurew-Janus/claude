@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Roll out Monday.com wired into Prime Radiant as the interim work tracker
 
 ## Decision

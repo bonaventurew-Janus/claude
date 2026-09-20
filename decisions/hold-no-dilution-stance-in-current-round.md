@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Take no dilution in the current investment round
 
 ## Decision

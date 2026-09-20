@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Fix the AWS security gaps now rather than waiting for a client audit
 
 ## Decision

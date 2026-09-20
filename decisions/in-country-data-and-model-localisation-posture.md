@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keep data and the model in-country as the commercial moat
 
 ## Decision

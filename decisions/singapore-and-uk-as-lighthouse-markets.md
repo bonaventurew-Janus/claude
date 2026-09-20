@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Singapore and the UK are the two lighthouse markets; Middle East set aside
 
 ## Decision

@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+  - Evidence: d shortlist of Spanish targets exists with at least one introduction offered by Alonso or Palladio Cortina. - Depends / related: Depends on the Alonso (Aznar) family group, Palladi

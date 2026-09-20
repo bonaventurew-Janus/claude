@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Keppel engaged as a revenue-share partnership, not a vendor contract
 
 ## Decision

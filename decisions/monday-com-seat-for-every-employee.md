@@ -36,3 +36,7 @@ Bonaventure's model is that each department builds its own knowledge base, the k
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`

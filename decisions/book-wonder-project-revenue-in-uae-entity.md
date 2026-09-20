@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Book the Wonder project in the UAE entity and keep UAE allocations in the books now
 
 ## Decision

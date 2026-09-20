@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Move Joyce Woo from CEO role to investor relations
 
 ## Decision

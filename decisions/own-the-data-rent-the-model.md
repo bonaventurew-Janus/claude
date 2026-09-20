@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Model-agnostic posture: own the data, rent the model
 
 ## Decision

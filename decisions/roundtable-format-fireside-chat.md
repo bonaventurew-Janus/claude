@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Run the roundtable as a fireside chat, not a keynote
 
 ## Decision

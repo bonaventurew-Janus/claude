@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # UK replaces Singapore as the priority market
 
 ## Decision

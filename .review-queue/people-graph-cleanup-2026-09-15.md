@@ -401,3 +401,34 @@ You do not have to rule on all 68 items. Ticking just section A1 (6 room
 accounts) and A2 (6 speaker labels) removes 12 non-people from the graph and
 costs nothing in lost knowledge — those pages hold no information a human would
 miss. The name-merge sections are the ones that genuinely need your judgement.
+
+### A3. Created against the parser's explicit instruction (2026-06-25 Keppel digest)
+
+The parser marked these `needs_stub: false` — the BC-11 room account plus six
+Keppel invitees who never spoke — and `apply-meeting-digests.py` created them
+anyway (asked for 5 stubs, wrote 11).
+
+- [ ] delete `people/bc-11-meeting-room.md` — a Keppel meeting room, not a person
+- [ ] delete `people/grace-zhu.md` — silent invitee, no speech in transcript
+- [ ] delete `people/hao-wang.md` — silent invitee
+- [ ] delete `people/joey-ho.md` — silent invitee
+- [ ] delete `people/raymond-koh.md` — silent invitee
+- [ ] delete `people/sofia-fu.md` — silent invitee
+- [ ] delete `people/sokwei-yuan.md` — silent invitee
+
+**Why the automatic curator cannot reclaim these.** Each has exactly one inbound
+wikilink, written into `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
+by the same applier run that created the page. `curate-generated-artifacts.py`
+only archives generated pages with **zero** inbound links, so a page is
+permanently protected by the link its creator wrote. That is the accumulation
+mechanism behind this whole document — it is not a backlog that will drain on
+its own.
+
+Deleting these also requires removing the matching `[[...]]` from that meeting's
+attendee list, or lint will report seven broken wikilinks.
+
+**Also from this meeting:** `people/brian-keppel.md` is the same person as
+`bryan.ong@keppel.com`. The parser flagged the merge rather than adding a third
+spelling.
+
+- [ ] merge `people/brian-keppel.md` into `people/bryan-ong.md` (or vice versa)

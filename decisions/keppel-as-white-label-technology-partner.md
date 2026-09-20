@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Position Keppel as a white-label technology partner with an outcome-based shared offering
 
 ## Decision

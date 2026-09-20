@@ -36,3 +36,7 @@ The tier is applied per account rather than per user, so the board-level privacy
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`

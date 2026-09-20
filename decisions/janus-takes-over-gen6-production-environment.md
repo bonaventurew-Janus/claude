@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus takes over the Gen 6 production environment and locks the China side out of AWS
 
 ## Decision

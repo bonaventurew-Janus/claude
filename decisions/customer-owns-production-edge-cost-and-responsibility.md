@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Production edge hardware is the customer's cost and responsibility
 
 ## Decision

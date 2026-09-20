@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Stop bundling BIM free into the operating deal and price the stages separately
 
 ## Decision

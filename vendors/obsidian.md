@@ -6,7 +6,7 @@ created: 2026-05-08
 updated: 2026-05-08
 status: active
 confidence: low
-sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-07-10-finance-budget-entity-structure-review, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-05-12-ai-native-ceo, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
@@ -41,7 +43,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

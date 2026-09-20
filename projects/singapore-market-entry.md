@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2025-11-28-singapore-market-entry-investor-plan, 2026-09-14-ceo-roundtable, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-strategic-planning-marketing-recruitment, company-setup-weekly-deck-pptx, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-18-singapore-funding-poc-strategy, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2025-11-28-singapore-market-entry-investor-plan, 2026-09-14-ceo-roundtable, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-06-10-strategic-planning-marketing-recruitment, company-setup-weekly-deck-pptx, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, janus-digital-singapore-investment-deck, swot-janus-digital-in-the-singapore-market, vrio-janusd-sg, pestel-janusd-sg, jd-singapore-investment-deck-jan26, bmc-janusd-sg, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
@@ -48,7 +49,6 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
 - [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
