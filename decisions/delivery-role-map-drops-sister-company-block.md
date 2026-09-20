@@ -1,0 +1,40 @@
+---
+type: decision
+title: "Sister-company block folded into the Janus delivery support team"
+slug: delivery-role-map-drops-sister-company-block
+created: 2026-07-30
+updated: 2026-07-30
+departments: [office-of-ceo, training, pm, it-ops]
+status: resolved
+owner: emma-mccall
+decided_by: bonaventure-wong
+sources: [2026-07-30-platform-delivery-team-role-definitions]
+related: []
+audience: department
+sensitivity: dept
+captured_by: bonaventure-wong
+confidence: high
+recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+---
+
+# Sister-company block folded into the Janus delivery support team
+
+## Decision
+
+The role map will no longer show R&D, hardware procurement and BIM modelling as a separate sister company; those functions are shown as part of the Janus delivery support team.
+
+## Why
+
+How Janus engages its sister entity is an internal arrangement that partners and clients do not need to see, and the entities are scheduled to merge within the next twelve months. Showing them separately would bake a transitional structure into a document intended for external audiences. The functions are still named as roles so the map stays complete.
+
+## Evidence
+
+> jdg-cr01 DXB Office: No, I think we need to make this as part of Together.
+
+## When
+
+2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[bonaventure-wong]] · owned by [[emma-mccall]]
+
+## Implications
+
+- (to be populated by the owner)

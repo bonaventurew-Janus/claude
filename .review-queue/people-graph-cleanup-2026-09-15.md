@@ -342,3 +342,62 @@ account listed above: `michael-long`, `ivan`, `ryan-tan`, `richard-bloxham`,
 Three self-skipped on encountering ambiguity (`j-woo`, `alexander`, `shanley`).
 If you would rather hold *all* stub-fill until the merge is ruled on, these nine are
 individually revertible — each carries `stub_filled_at: 2026-09-15`.
+
+---
+
+## 2026-09-20 update — still unactioned, and the problem has grown
+
+This proposal has been open for 5 days with **0 of 68 items ticked**. Nothing in
+it has been applied, and nothing will be: every action here needs an owner
+ruling, and the fire cannot make identity-merge decisions on its own.
+
+Meanwhile the graph kept growing from new meeting ingest:
+
+| | 2026-09-15 | 2026-09-20 |
+|---|---|---|
+| `people/` pages | 200 | **247** |
+| unfilled stubs | 157 | **174** |
+| pages in a near-duplicate cluster | 75 | **120** |
+| near-duplicate clusters | 29 | **45** |
+
+**Roughly half the people graph is now duplicate identities.** Each new meeting
+that mentions "Steve" adds evidence to whichever of `steve` / `steve-g` /
+`steve-gray` / `steve-grey` / `steve-monaghan` / `steve-monahan` the transcript
+happened to garble that day, so the split deepens on every fire rather than
+converging.
+
+### What the 2026-09-20 fire did instead
+
+Stub-fill was **not** skipped this time. The fire filtered the 174 unfilled
+stubs down to identities that are safe to write without pre-judging a merge —
+excluding all 120 clustered pages, 36 ambiguous single-first-name pages, and 28
+artifact-shaped pages — which left **34 genuinely fillable people**, only 6 of
+them with more than 2 sources of evidence. Those 6 were filled. The other 168
+remain blocked on this document.
+
+That is the real shape of the backlog: the "174 person pages awaiting fill"
+figure the pipeline reports is misleading. The actual fillable population is
+~34, and the rest is cleanup work that needs a human ruling.
+
+### New clusters found since 2026-09-15 (not in the lists above)
+
+- [ ] rule on `joyce-woo` vs `j-woo` vs `myjwoo-gmail` — three pages for one person; `joyce-woo` holds ~100 source refs, the other two hold 2 each
+- [ ] rule on `steve-monaghan` vs `steve-monahan` — spelling twins, distinct from the `steve-grey`/`steve-gray` pair
+- [ ] rule on `andrew-hawkyard` vs `andrew-hockyard` — spelling twins
+- [ ] rule on `li-deng` vs `li-dung` vs `lee-dung` — three transliteration variants
+- [ ] rule on `guang` vs `guan` — investor; the `guang` page carries the funding-discussion evidence
+- [ ] rule on `stanley` vs `stanley-wang` vs `shanley`
+- [ ] rule on `ahmed-tawazi` vs `ahmed-tewfik` — these may be **two different people**; do not merge without checking
+
+**Note on false positives in cluster detection:** `jdg-cr01` / `jdg-cr02` /
+`jdg-cr03` are distinct meeting rooms, not variants of one entity — they cluster
+only because the slugs differ by a digit. They belong in section A1 (delete as
+room resources), not in a merge. Likewise `lysander` / `rosa` chain together
+through a shared token and are unrelated people.
+
+### The cheapest unblock
+
+You do not have to rule on all 68 items. Ticking just section A1 (6 room
+accounts) and A2 (6 speaker labels) removes 12 non-people from the graph and
+costs nothing in lost knowledge — those pages hold no information a human would
+miss. The name-merge sections are the ones that genuinely need your judgement.
