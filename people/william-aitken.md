@@ -14,6 +14,7 @@ captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-20
 ---
+
 # William Aitken
 
 ## Role

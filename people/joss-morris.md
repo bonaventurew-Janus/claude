@@ -15,6 +15,7 @@ person_status: external
 aliases: [jmorris@nelsonslegal.com]
 stub_filled_at: 2026-09-20
 ---
+
 # Joss Morris
 
 ## Role

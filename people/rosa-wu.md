@@ -15,6 +15,7 @@ person_status: internal
 aliases: [rosaw@janusd.com, rosa w, rosa woo, rosa wong, rosa-w, rosa-woo, rosa-wong, Rosa Wu, rosaw]
 stub_filled_at: 2026-09-20
 ---
+
 # Rosa Wu
 
 ## Role

@@ -15,6 +15,7 @@ person_status: external
 aliases: [stanleyw@71capital.ae, stanley jang, stanley-jang]
 stub_filled_at: 2026-09-20
 ---
+
 # Stanley Wang
 
 ## Role

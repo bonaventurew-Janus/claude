@@ -15,6 +15,7 @@ person_status: external
 aliases: [ganesh.rao@wework.com]
 stub_filled_at: 2026-09-20
 ---
+
 # Ganesh Rao
 
 ## Role

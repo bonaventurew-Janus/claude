@@ -15,6 +15,7 @@ person_status: external
 aliases: [simar20@gmail.com]
 stub_filled_at: 2026-09-20
 ---
+
 # Simar Ghassane
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.

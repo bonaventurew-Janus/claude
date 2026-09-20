@@ -15,6 +15,7 @@ audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
 ---
+
 # Brian
 
 ## Role

@@ -15,6 +15,7 @@ person_status: internal
 aliases: [euclidw@janusd.com, Euclid Wong, euclidw]
 stub_filled_at: 2026-09-20
 ---
+
 # Euclid Wong
 
 ## Role

@@ -13,6 +13,7 @@ auto_stub: true
 sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
 stub_filled_at: 2026-09-20
 ---
+
 # Christophe Lai Wai
 
 ## Role
