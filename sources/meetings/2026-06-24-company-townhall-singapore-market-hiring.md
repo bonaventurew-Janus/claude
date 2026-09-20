@@ -5,7 +5,7 @@ title: "Company Townhall: Singapore Market and Hiring"
 slug: 2026-06-24-company-townhall-singapore-market-hiring
 created: 2026-06-24
 captured_by: bonaventure-wong
-attendees: [joyce-woo, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, jdg-cr03-dxb-office, matthew-l-matthewl-janusd-com, sunshine-v-sunshinev-janusd-com, wissam-e-wissame-janusd-com, spike-z-spikez-janusd-com, dhyey-m-dhyeym-janusd-com]
+attendees: [joyce-woo, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, jdg-cr03-dxb-office, matthew-l-matthewl-janusd-com, sunshine-v-sunshinev-janusd-com, wissam-e--janusd-com, spike-z-spikez-janusd-com, dhyey-m-dhyeym-janusd-com]
 duration_min: 77
 fireflies_id: 01KVW37X2GX6DRWHT8BHW25R7B
 audience: org

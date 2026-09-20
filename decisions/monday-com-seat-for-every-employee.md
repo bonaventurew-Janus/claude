@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Give every employee a Monday.com seat tied to their department
 
 ## Decision

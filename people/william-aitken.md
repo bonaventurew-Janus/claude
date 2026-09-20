@@ -14,7 +14,6 @@ captured_by: bonaventure-wong
 person_status: external
 stub_filled_at: 2026-09-20
 ---
-
 # William Aitken
 
 ## Role
@@ -51,26 +50,14 @@ Note on aliasing: Fireflies attendee parsing has produced alias sprawl for this 
 ## Sources
 
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
-  - Evidence: /app.fireflies.ai/view/01KY44JJN6PCDQP9BV1W5HQ13P) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip and agreed the shape of the Europe
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
-  - Evidence: y Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's optimisation layer on top of Hummingbird
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-  - Evidence: /app.fireflies.ai/view/01KYRZS2NZT39H2R8VRE33TQAD) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
-  - Evidence: ruled that the Managing Director title should be dropped in favour of Head / Co-Head for William Aitken and Joyce Woo, and that the PJ title and repositioning exercise is deferred
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
-  - Evidence: rterly investor reporting and the conduit between Janus and each market's investors, with William Aitken on Europe/UK and Joyce Woo the likely fit for Asia. Bonaventure asked Micha
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
-  - Evidence: ket, with an explicit caution that he currently runs Mubadala's global AI strategy, while William Aitken is being brought on for European markets and investor relations and Steve M
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
-  - Evidence: r and the counterparty; Marcus Whibley and Amer are Al Tajir - Vendor: [[acrs-capital]] — William Aitken of ACRS Capital joined on the Janus side as the UK partner - Concept candid
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KZSQK371D0ZGSSSWT3SPZBMD) --- ## Summary William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and Geor
 - [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-  - Evidence: GFEGKHES) --- ## Summary First introduction call between Janus (Bonaventure Wong, with William Aitken of ACRS Capital) and David Brueckmann, a Frankfurt-based Permira services-deal
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
-  - Evidence: /app.fireflies.ai/view/01KN3T9KSCSP9TTS9J3H20AY2W) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed the plan to stand up the UK as Janus's second standalo
 - [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-  - Evidence: ed) AI proptech platform to Round Hill Capital (Tom France, Ollie Bowring), introduced by William Aitken of ACRS Capital. The platform sits on top of any BMS, ingests sensor/BIM da
 - [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
-  - Evidence: s-based, outcome-based AI building-management platform to Round Hill Capital (Tom France, William Aitken, Ollie Bowring). He described the product as a per-market franchise model l

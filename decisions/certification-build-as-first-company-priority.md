@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Certification build is the whole company's first collective priority
 
 ## Decision
@@ -38,3 +37,7 @@ Certification is the first productised service the company can iterate against, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

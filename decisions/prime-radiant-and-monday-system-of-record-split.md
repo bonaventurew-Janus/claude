@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Split systems of record: Prime Radiant holds knowledge, Monday.com holds tasks
 
 ## Decision
@@ -36,3 +35,7 @@ Keeping the reasoning and the execution in separate but linked systems means a t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

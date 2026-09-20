@@ -4,13 +4,13 @@ type: decision
 title: Create anonymised case study from the Wonder/first deployment for LinkedIn and website
 slug: anonymous-case-study-wonder
 created: 2026-06-10
-updated: 2026-06-10
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
-related: []
+related: [technical-poc-first-commercial-in-parallel, bank-grade-vault-standard-for-client-context]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

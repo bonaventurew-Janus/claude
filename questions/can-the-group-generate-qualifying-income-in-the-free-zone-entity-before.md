@@ -9,9 +9,9 @@ captured_at: "2026-09-15T08:28:59.690502+00:00"
 captured_by: bonaventure-wong
 raised_by: ann-greed
 sources: [2026-08-04-finance-entity-structure-funding-review]
-related: []
+related: [separate-entity-for-ip-holding]
+updated: 2026-09-20
 ---
-
 # Can the group generate qualifying income in the free-zone entity before the end of the year to avoid being locked out of the 0% regime for five years?
 
 ## Context

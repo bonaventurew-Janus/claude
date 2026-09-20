@@ -3,13 +3,13 @@ type: decision
 title: Hold client context to a bank-grade vault standard
 slug: bank-grade-vault-standard-for-client-context
 created: 2026-09-15
-updated: 2026-09-15
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
-related: []
+related: [technical-poc-first-commercial-in-parallel, anonymous-case-study-wonder]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

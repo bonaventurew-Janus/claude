@@ -13,8 +13,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Wait for Keppel to state the extension scope of work before proposing terms
 
 ## Decision
@@ -36,3 +36,7 @@ The POC contract ends 30 June and Janus has been reacting rather than driving. L
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

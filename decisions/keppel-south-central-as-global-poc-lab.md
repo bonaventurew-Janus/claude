@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keppel South Central becomes the global POC lab
 
 ## Decision
@@ -36,3 +35,7 @@ Keppel itself proposed using the ongoing POC to develop new features rather than
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

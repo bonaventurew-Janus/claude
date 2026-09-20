@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Slow the Round Hill / Fairfax engagement until occupancy recovers
 
 ## Decision
@@ -36,3 +35,7 @@ At 11-15% occupancy the building is not operating at anything like optimal load,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

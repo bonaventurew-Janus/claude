@@ -9,9 +9,9 @@ captured_at: "2026-09-14T13:48:02.461718+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
-related: []
+related: [does-taking-investment-from-the-german-private-equity-party-create-a-con]
+updated: 2026-09-20
 ---
-
 # Can the JLL Global CEO join the Volkers-led German entry without creating a conflict of interest with his JLL role?
 
 ## Context

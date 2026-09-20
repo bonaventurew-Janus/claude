@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-11-p-to-j-transition-ceo-weekly]
+sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`

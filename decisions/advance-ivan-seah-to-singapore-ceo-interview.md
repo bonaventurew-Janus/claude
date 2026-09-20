@@ -3,13 +3,13 @@ type: decision
 title: Advance Ivan Seah to a Singapore in-person stage with Joyce Woo
 slug: advance-ivan-seah-to-singapore-ceo-interview
 created: 2026-07-29
-updated: 2026-07-29
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: []
+related: [drop-ivan-as-commercial-candidate]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

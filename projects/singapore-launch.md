@@ -7,7 +7,7 @@ updated: 2026-05-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, janus-thread-handoff]
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

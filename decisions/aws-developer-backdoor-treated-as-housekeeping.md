@@ -3,13 +3,13 @@ type: decision
 title: "Handle the China developer back door as verified housekeeping, not an architecture change"
 slug: aws-developer-backdoor-treated-as-housekeeping
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [tencent-cloud-assets-consolidate-into-aws, single-communication-channel-through-pj, third-party-construction-and-hardware-out-of-janus-scope, keppel-white-label-partnership-70-30, no-free-pocs]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

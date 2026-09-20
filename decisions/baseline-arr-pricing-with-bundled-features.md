@@ -3,13 +3,13 @@ type: decision
 title: "Land-grab pricing: bundled features on a 10-15k USD monthly baseline"
 slug: baseline-arr-pricing-with-bundled-features
 created: 2025-11-25
-updated: 2025-11-25
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-11-25-janus-digital-group-meeting]
-related: []
+related: [monthly-saas-billing-until-headcount-scales, success-only-recruiting-fees, global-key-accounts-only-opportunity-filter, singapore-as-entity-spin-up-template, global-policy-set-centrally-adapted-locally]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

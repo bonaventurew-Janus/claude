@@ -3,13 +3,13 @@ type: decision
 title: Validate the in-house rubric engine by parallel-scoring the top five Workable candidates
 slug: benchmark-in-house-rubric-engine-against-workable-top-five
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-03-marketing-recruitment-rubric-screening-sync]
-related: []
+related: [workable-rubric-as-interim-candidate-screening]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

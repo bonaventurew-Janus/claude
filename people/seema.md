@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-townhall]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-  - Evidence: company 'setup in the box' (templates, NDA, Asana) on the receiving end, and chief legal Seema starting July 1. Michael Bruck (labeled 'jdg-cr03 DXB Office' in the transcript) and

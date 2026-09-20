@@ -15,7 +15,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Wednesday client session is discovery, not a Phase 1 close
 
 ## Decision
@@ -37,3 +36,7 @@ The team judged that the client will not commit to Phase 1 on the day, and that 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`

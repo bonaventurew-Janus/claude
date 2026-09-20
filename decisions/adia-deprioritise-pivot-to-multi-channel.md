@@ -4,13 +4,13 @@ type: decision
 title: Deprioritise ADIA single-channel pursuit; open multiple investor channels
 slug: adia-deprioritise-pivot-to-multi-channel
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [pag-primary-gp-focus, keppel-full-decoupling-frank-disclosure, singapore-team-relocation-august, reit-value-prop-margin-not-savings, uk-after-singapore-comfort]
 audience: department
 captured_by: bonaventure-wong
 confidence: 0.9

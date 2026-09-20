@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Use Keppel South Central as the pilot for an outcome-based commercial model
 
 ## Decision

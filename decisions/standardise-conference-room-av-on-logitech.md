@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Standardise conference-room video hardware on Logitech
 
 ## Decision
@@ -36,3 +35,7 @@ The Microsoft equivalent units cost roughly 30,000 to 35,000 against about 13,00
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
-  - Evidence: l Estate and Keppel Urban Solutions team led by Wong Liang Kit, with Bryan Ong (digital), Sean Pang (operational excellence), Shaw Xiao (China digital), Chern Shiong Ng, Sammie Zhe

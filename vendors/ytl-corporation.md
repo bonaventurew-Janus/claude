@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-12-druul-proposals-reit-bd, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

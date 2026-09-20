@@ -3,18 +3,17 @@ type: decision
 title: Limit Admin By Request self-approval to two delivery leads
 slug: admin-by-request-self-approval-for-delivery-leads
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
 sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade]
-related: []
+related: [microsoft-defender-for-endpoint-over-third-party-edr, monday-com-upgrade-to-pro-tier, monday-com-seat-for-every-employee]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Limit Admin By Request self-approval to two delivery leads
 
 ## Decision

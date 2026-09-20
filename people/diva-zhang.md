@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
-  - Evidence: ng (operational excellence), Shaw Xiao (China digital), Chern Shiong Ng, Sammie Zheng and Diva Zhang. Bonaventure set out why Janus Digital exists as a Dubai (DWTC free zone, commo

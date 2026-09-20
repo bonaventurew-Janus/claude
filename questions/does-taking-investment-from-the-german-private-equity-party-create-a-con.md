@@ -9,9 +9,9 @@ captured_at: "2026-09-16T10:03:28.565620+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: []
+related: [can-the-jll-global-ceo-join-the-volkers-led-german-entry-without-creatin]
+updated: 2026-09-20
 ---
-
 # Does taking investment from the German private-equity party create a conflict of interest given his close association with the CEO of JLL Global, and if so should Janus decline the money?
 
 ## Context

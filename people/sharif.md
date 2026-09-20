@@ -9,12 +9,11 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-06-24-company-townhall-singapore-market-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Sharif
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -41,9 +40,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-24-company-townhall-singapore-market-hiring]] on 2026-06-24._
-_Mention context:_ needed to unblock the Bitdeer engineering connection
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

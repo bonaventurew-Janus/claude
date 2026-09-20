@@ -15,7 +15,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # UK delivery stays sequenced behind Singapore, Q4 at the earliest
 
 ## Decision
@@ -37,3 +36,7 @@ Janus has no UK operation and cannot economically staff one before Q4, and the S
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`

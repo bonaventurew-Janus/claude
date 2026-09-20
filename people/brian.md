@@ -9,13 +9,12 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20
 ---
-
 # Brian
 
 ## Role
@@ -44,9 +43,9 @@ External, client-side contact at Keppel, which the group treats as the anchor ac
 
 ## Sources
 
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`

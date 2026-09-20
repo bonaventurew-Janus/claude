@@ -3,13 +3,13 @@ type: decision
 title: "Marketing language stays 'autonomously', not 'agentic AI'"
 slug: autonomously-over-agentic-ai
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: []
+related: [poc-collateral-stays-market-agnostic, poc-carries-no-recovery-fee, poc-journey-document-stays-technical, poc-pipeline-restricted-to-high-aum-targets, collateral-targets-gp-and-operator-not-lp, autonomous-not-agentic-positioning-language]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

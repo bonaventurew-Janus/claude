@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-11-townhall]
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-11-townhall]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -19,4 +19,5 @@ The POC is currently gated: Janus has no UK presence, so it cannot proceed until
 
 ## Sources
 
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

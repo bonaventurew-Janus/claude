@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2025-11-17-janus-digital-group-meeting, ceo-strategic-briefing-pptx]
+sources: [2025-11-17-janus-digital-group-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: application lodged. - Depends / related: Depends on Sue Lynn Koo and HR; competes with Alpan for the two available visa slots. - Owner reasoning: Direct delegation: Bonaventure tel
-- [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
-  - Evidence: port team Execute client projects with local expertise ONBOARDING STRATEGY Joyce & Alpan: Feb/March Start Their onboarding will trigger deeper discussions regarding Singapore-ba

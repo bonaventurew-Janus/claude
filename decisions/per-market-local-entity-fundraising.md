@@ -13,8 +13,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Raise capital into local market entities, not the HoldCo
 
 ## Decision
@@ -36,3 +36,7 @@ The group contributes the model, tech stack, know-how and management to each mar
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

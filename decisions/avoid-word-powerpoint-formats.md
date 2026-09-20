@@ -3,13 +3,13 @@ type: decision
 title: Move away from Word/PowerPoint generation toward text formats
 slug: avoid-word-powerpoint-formats
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-08-iso-implentation]
-related: []
+related: [shared-drive-interim-storage]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

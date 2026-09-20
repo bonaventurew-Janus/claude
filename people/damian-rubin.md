@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
-  - Evidence: rted his London week (Richard Livingston signalling GBP 50 million if he can hold Europe, Damian Rubin, the Paul Smith chairman, Round Hill's CIO), Steve Gray joining on 1 Septembe

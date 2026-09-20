@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,5 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

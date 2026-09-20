@@ -42,6 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
-  - Evidence: * 2026-09-16 **Attendees:** [[bonaventure-wong]], [[joe-ibbotson]], [[william-aitken]], [[minette]] **Duration:** 23 min **Fireflies:** [original meeting](https://app.fireflies.ai/
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: and IPO Discussion **Date:** 2026-08-12 **Attendees:** Waitken, [[bonaventure-wong]], [[minette]], [[william-aitken]], [[george-taylor]], [[francisca-lau]] **Duration:** 77 min **F

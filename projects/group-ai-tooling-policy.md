@@ -7,7 +7,7 @@ updated: 2025-12-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-11-singapore-offsite-entity-investors-ai-policy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`

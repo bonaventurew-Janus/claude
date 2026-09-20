@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Execute the Keppel NDA under Singapore law before opening the full stacks
 
 ## Decision

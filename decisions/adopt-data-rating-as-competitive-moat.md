@@ -3,13 +3,13 @@ type: decision
 title: Build data rating (AAA-style) as primary competitive differentiator alongside models
 slug: adopt-data-rating-as-competitive-moat
 created: 2026-06-05
-updated: 2026-06-14
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: jdg-cr01
 sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-05-stanley]
-related: []
+related: [engage-pag-for-investment-access]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

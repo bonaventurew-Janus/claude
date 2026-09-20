@@ -5,7 +5,7 @@ title: Fairfax / Round Hill and Keppel POC Strategy
 slug: 2026-06-11-fairfax-round-hill-keppel-poc-strategy
 created: 2026-06-11
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, andrew-soane, rosa-wu, euclid-wong, joyce-woo, 9-battery-road-8c, jdg-cr01-dxb-office]
+attendees: [bonaventure-wong, andrew-soane, rosa-wu, euclid-wong, joyce-woo]
 duration_min: 67
 fireflies_id: 01KTTGP2VHCEKR1QHEZPXNZRQ4
 audience: department
@@ -28,7 +28,7 @@ parent_meeting: 2026-06-10-bonaventure-andrew-lippo-group-discussion
 # Fairfax / Round Hill and Keppel POC Strategy
 
 **Date:** 2026-06-11
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[rosa-wu]], [[euclid-wong]], [[joyce-woo]], [[9-battery-road-8c]], [[jdg-cr01-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[rosa-wu]], [[euclid-wong]], [[joyce-woo]], 9 Battery Road - 8C (meeting room), jdg-cr01 DXB Office (meeting room)
 **Duration:** 67 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTTGP2VHCEKR1QHEZPXNZRQ4)
 
@@ -154,7 +154,6 @@ Internal follow-up on two stalled POC conversations, run across a Singapore WeWo
 - [[temasek-trust]] — sustainability oversight body offering an alternative route into Keppel
 - [[arm]] — potential partner on agent-driven on-the-fly IoT configuration
 - [[docusign]] — proposed as the distribution channel to measure white paper reader engagement
-- [[monetary-authority-of-singapore]] — its initiatives proposed as the framing for the second white paper
 
 ## Topics
 

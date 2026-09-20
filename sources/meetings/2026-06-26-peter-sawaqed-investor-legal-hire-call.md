@@ -106,7 +106,6 @@ An external call between the Janus side (joined from the shared jdg-cr02 DXB Off
 - Vendor: [[adia]] — named alongside Mubadala as an LP in the retained UAE client
 - Vendor: [[pag]] — Pacific Alliance Group named as the GP that acquired the co-investment position in the mall portfolio
 - Vendor: [[wanda]] — the 500 malls under autonomous operation, each streaming around 100,000 data points
-- Vendor: [[monetary-authority-of-singapore]] — regulator engaging the group on verified data for its carbon credit exchange
 - Vendor: [[jll]] — asking the group to launch with them in Singapore and then go global
 - Vendor: [[ytl-corporation]] — parent of Starhill, named as a client for shopping malls in Malaysia and Singapore
 - Vendor: [[temasek]] — named with CapitaLand as holders of large data centre and wind farm inventories to target

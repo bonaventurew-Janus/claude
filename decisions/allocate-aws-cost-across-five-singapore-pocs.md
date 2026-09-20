@@ -3,13 +3,13 @@ type: decision
 title: Allocate AWS cost across an assumed five Singapore POCs
 slug: allocate-aws-cost-across-five-singapore-pocs
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
-related: []
+related: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, poc-deployment-timeline-language]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

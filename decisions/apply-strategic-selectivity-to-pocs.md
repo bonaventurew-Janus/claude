@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Apply strategic-value selectivity to new POCs
 
 ## Decision
@@ -36,3 +35,7 @@ The number of POC opportunities now exceeds delivery capacity, and every POC con
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

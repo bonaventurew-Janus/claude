@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead with REITs and financially driven asset owners, sold top-down on margin
 
 ## Decision
@@ -36,3 +35,7 @@ The Singapore week showed that REIT corporate planners treat sustainability and 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

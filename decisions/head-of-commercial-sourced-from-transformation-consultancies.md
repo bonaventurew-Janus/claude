@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,5 +38,5 @@ The OEM candidates in the pipeline carry Middle East relationships that do not t
 
 ## Sources
 
-- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`

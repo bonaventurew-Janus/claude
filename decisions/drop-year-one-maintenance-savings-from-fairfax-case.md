@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Drop year-one maintenance savings from the Fairfax value case
 
 ## Decision
@@ -38,3 +37,7 @@ Tom France pointed out that Fairfax is a brand-new building whose M&E is still i
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

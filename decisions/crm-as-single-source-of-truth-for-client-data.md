@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Make the CRM the single source of truth for all client data
 
 ## Decision
@@ -36,3 +35,7 @@ Client data is currently spread across individuals and markets just as the Singa
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

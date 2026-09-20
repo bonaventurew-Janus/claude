@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Mandate Fireflies on all meetings, with usage audits
 
 ## Decision
@@ -36,3 +35,7 @@ Transcripts are the input to the agent pipeline that updates Monday.com and to t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

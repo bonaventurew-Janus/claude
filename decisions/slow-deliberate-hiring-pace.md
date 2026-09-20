@@ -13,8 +13,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Deliberately slow the hiring pace while the gaps are mapped
 
 ## Decision
@@ -36,3 +36,7 @@ Only one market is live, so the team required is close to what a standalone Sing
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

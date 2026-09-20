@@ -9,9 +9,9 @@ captured_at: "2026-09-15T08:31:03.233462+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-11-p-to-j-transition-ceo-weekly]
-related: []
+related: [cto-hiring-on-hold]
+updated: 2026-09-20
 ---
-
 # Can John Austin run and manage a team, and on that basis should he be brought on board permanently?
 
 ## Context

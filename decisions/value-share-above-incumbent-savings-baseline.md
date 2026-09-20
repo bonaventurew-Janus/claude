@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Price above an incumbent outcome-based baseline and take 30 percent of the upside
 
 ## Decision
@@ -36,3 +35,7 @@ Starhill Global REIT already has a shared-savings chiller arrangement where the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

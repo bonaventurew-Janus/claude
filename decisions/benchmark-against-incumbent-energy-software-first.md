@@ -3,13 +3,13 @@ type: decision
 title: "Benchmark Janus against Hummingbird's incumbent software before any pilot"
 slug: benchmark-against-incumbent-energy-software-first
 created: 2026-09-16
-updated: 2026-09-16
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark]
-related: []
+related: [nda-before-partner-technical-disclosure, route-partner-dtu-telemetry-to-janus]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

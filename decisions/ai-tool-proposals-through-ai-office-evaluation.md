@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Route new AI tool proposals through the AI Office evaluation hub
 
 ## Decision
@@ -36,3 +35,7 @@ The live NotebookLM debate showed that tool advocacy arriving mid-townhall canno
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

@@ -5,7 +5,7 @@ title: Company Townhall - Singapore Pipeline and Global Hiring
 slug: 2026-08-31-townhall-singapore-pipeline-global-hiring
 created: 2026-08-31
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, john-austin, emma-m, wissam-e, matthew-lai, matthew-s, jdg-cr03-dxb-office, sunshine-v, spike-z, dhyey-m, henry-m, mike-l]
+attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, john-austin, emma-m, wissam-e, matthew-lai, matthew-s, jdg-cr03-dxb-office, sunshine-v, spike-z, dhyey-m, henry-m, mike-l]
 duration_min: 83
 fireflies_id: 01M0RHDY3N0NSRP13RWR5TSA2Y
 audience: department

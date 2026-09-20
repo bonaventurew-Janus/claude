@@ -13,8 +13,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Deploy an independent model instance in each market
 
 ## Decision
@@ -36,3 +36,7 @@ Data sovereignty, provenance and verified data are the stated moat, and clients 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

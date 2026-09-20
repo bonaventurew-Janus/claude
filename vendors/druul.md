@@ -6,7 +6,7 @@ created: 2026-09-15
 updated: 2026-09-15
 status: active
 confidence: low
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-15-marketing-ceo-jv-poc-sales-enablement]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`

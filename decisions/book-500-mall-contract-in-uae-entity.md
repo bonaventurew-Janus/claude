@@ -13,8 +13,8 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+owner: bonaventure-wong
 ---
-
 # Book the 500-mall contract in the wholly-owned UAE entity
 
 ## Decision
@@ -36,3 +36,7 @@ The UAE entity is the only wholly owned operating company and sits in a World Tr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

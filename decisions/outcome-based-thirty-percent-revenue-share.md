@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Price on outcomes at a 30% share of value created
 
 ## Decision
@@ -36,3 +35,7 @@ The 30% take rate was deliberately benchmarked to platform economics such as App
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

@@ -4,13 +4,13 @@ type: decision
 title: "Re-title Andrew's visa role to Marketing Executive"
 slug: andrew-visa-retitle-marketing-executive
 created: 2026-04-09
-updated: 2026-04-09
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: theresa-wong
 decided_by: andrew-soane
 sources: [2026-04-09-jll-ceo]
-related: []
+related: [build-marketing-on-company-claude-account, focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

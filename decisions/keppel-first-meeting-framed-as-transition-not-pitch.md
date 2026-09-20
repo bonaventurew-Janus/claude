@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Frame the first Keppel meeting as a transition conversation, not a Janus pitch
 
 ## Decision
@@ -38,3 +37,7 @@ The draft deck was built as a credentials pitch and Bonaventure judged it too de
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

@@ -5,7 +5,7 @@ title: "Townhall: UK Investor Trip and Hiring Update"
 slug: 2026-08-17-townhall-uk-investor-trip-hiring-update
 created: 2026-08-17
 captured_by: bonaventure-wong
-attendees: [jdg-cr03, euclidw, theresaw, michaelb, bonaventurew, rosaw, joycew, sunshinev, wissame, andreyt, lysanderl, spikez, mariamm, anng, jehada, andrews, dhyeym, matthewl, emmam, henrym, matthews, jona, mikel, jdg-cr03-dxb-office, bonaventure-wong, joyce-woo, theresa-wong, mariam-mahmood, michael-bruck, jehad-altoutou, andrew-soane, euclid-wong, andrey-timokhov, ann-greed, lysander-liu, rosa-wu, michael-long, matthew-l, matthew-s, sunshine-v, wissam-e, spike-z, dhyey-m, emma-m, henry-m, jon-a]
+attendees: [jdg-cr03, euclidw, theresaw, michaelb, bonaventurew, rosaw, joycew, sunshinev, andreyt, lysanderl, spikez, mariamm, anng, jehada, andrews, dhyeym, matthewl, emmam, henrym, matthews, jona, mikel, jdg-cr03-dxb-office, bonaventure-wong, joyce-woo, theresa-wong, mariam-mahmood, michael-bruck, jehad-altoutou, andrew-soane, euclid-wong, andrey-timokhov, ann-greed, lysander-liu, rosa-wu, michael-long, matthew-l, matthew-s, sunshine-v, wissam-e, spike-z, dhyey-m, emma-m, henry-m, jon-a]
 duration_min: 133
 fireflies_id: 01M074MXW7W3HGD5CPP420WV0B
 audience: department

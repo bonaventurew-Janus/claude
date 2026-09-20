@@ -3,13 +3,13 @@ type: decision
 title: "One junior AI-native support person per team, piloted in marketing"
 slug: ai-native-support-role-marketing-pilot
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: []
+related: [keppel-single-master-contract-owned-by-singapore, janus-positions-as-data-company-not-consultancy, outcome-based-model-defines-client-qualification]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

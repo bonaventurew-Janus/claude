@@ -9,12 +9,11 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-06-29-townhall-keppel-win-global-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Wong Liang Kit
 
 Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
@@ -41,9 +40,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-06-29-townhall-keppel-win-global-rollout]] on 2026-06-29._
-_Mention context:_ CEO of Keppel Urban Solutions, owner of the real-estate-as-a-service playbook
+- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

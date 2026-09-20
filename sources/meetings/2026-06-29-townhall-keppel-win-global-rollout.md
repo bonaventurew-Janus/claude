@@ -5,7 +5,7 @@ title: "Townhall: Keppel Win and Global Rollout"
 slug: 2026-06-29-townhall-keppel-win-global-rollout
 created: 2026-06-29
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, matthew-lai, emma-mccall, michael-bruck, jehad-altoutou, theresa-wong, mariam-mahmood, andrew-soane, rosa-wu, euclid-wong, andrey-timokhov, lysander-liu, ann-greed, simon-tarskih, jdg-cr03, sunshinev, wissame, spikez, dhyeym]
+attendees: [bonaventure-wong, joyce-woo, matthew-lai, emma-mccall, michael-bruck, jehad-altoutou, theresa-wong, mariam-mahmood, andrew-soane, rosa-wu, euclid-wong, andrey-timokhov, lysander-liu, ann-greed, simon-tarskih, jdg-cr03, sunshinev, spikez, dhyeym]
 duration_min: 61
 fireflies_id: 01KVPA7CF041FDSAKMSZB50K3D
 audience: department
@@ -29,7 +29,7 @@ child_meetings: [2026-06-30-starhill-global-reit-platform-pitch]
 # Townhall: Keppel Win and Global Rollout
 
 **Date:** 2026-06-29
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[matthew-lai]], [[emma-mccall]], [[michael-bruck]], [[jehad-altoutou]], [[theresa-wong]], [[mariam-mahmood]], [[andrew-soane]], [[rosa-wu]], [[euclid-wong]], [[andrey-timokhov]], [[lysander-liu]], [[ann-greed]], [[simon-tarskih]], [[jdg-cr03]], [[sunshinev]], [[wissame]], [[spikez]], [[dhyeym]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[matthew-lai]], [[emma-mccall]], [[michael-bruck]], [[jehad-altoutou]], [[theresa-wong]], [[mariam-mahmood]], [[andrew-soane]], [[rosa-wu]], [[euclid-wong]], [[andrey-timokhov]], [[lysander-liu]], [[ann-greed]], [[simon-tarskih]], [[jdg-cr03]], [[sunshinev]], wissame@janusd.com, [[spikez]], [[dhyeym]]
 **Duration:** 61 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVPA7CF041FDSAKMSZB50K3D)
 
@@ -133,7 +133,6 @@ Company-wide townhall led from the Dubai office, opening with confirmation that 
 - Vendor: [[temasek]] — named as the sovereign group behind Keppel, Mapletree and CapitaLand
 - Vendor: [[mission-plus]] — recruiting agency sourcing candidates for the Singapore commercial role
 - Vendor: [[honeywell]] — Emma McCall's employer for the previous nine years in training and certification
-- Vendor: [[monetary-authority-of-singapore]] — regulator interested in third-party verified data to curb greenwashing
 - Vendor: [[green-mark]] — five-yearly Singapore certification cycle contrasted with daily reporting
 - Vendor: [[morgan-stanley]] — private equity and investment banking contacts meeting in Hong Kong about AI in property
 - Vendor: [[tencent]] — Steve Gray's data-driven gaming work there cited as the reason for hiring him

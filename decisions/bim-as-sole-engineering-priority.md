@@ -3,13 +3,13 @@ type: decision
 title: "BIM is the only priority for Steve's workstream"
 slug: bim-as-sole-engineering-priority
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-09-20
 departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel-nda-scope-singapore-entity-only, remote-contractor-hiring-over-relocation, joyce-woo-commercial-ownership-singapore-accounts, singapore-first-execution-focus]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

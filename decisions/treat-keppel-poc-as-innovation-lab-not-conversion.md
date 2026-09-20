@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Treat the Keppel POC as an innovation lab, not a conversion deal
 
 ## Decision
@@ -36,3 +35,7 @@ Judged purely as a sales conversion the Keppel POC looks stalled, but as a live 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

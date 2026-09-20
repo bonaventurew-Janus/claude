@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Complete the Asana to Monday.com migration and connect it to the meeting-transcript agent
 
 ## Decision
@@ -36,3 +35,7 @@ Monday.com is already the live system and the Asana transfer was confirmed to be
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

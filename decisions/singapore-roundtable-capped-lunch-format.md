@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Run the Singapore roundtable as a capped invitation-only lunch, not a presentation
 
 ## Decision
@@ -36,3 +35,7 @@ A banker-style roundtable format is proven to produce genuine conversation and n
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

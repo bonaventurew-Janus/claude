@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [marketing, office-of-ceo]
-sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-11-branding-concept-discussion]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-06-11-branding-concept-discussion]
 related: [janus-digital-rebrand, brand-pillars-message-house, druul-rebranding, singapore-white-paper, prime-radiant, reit-commercialization, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ captured_by: bonaventure-wong
 
 ## Sources
 
+- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`

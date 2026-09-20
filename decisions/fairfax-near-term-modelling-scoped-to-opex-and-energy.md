@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Scope near-term Fairfax modelling to OPEX and energy, not revenue growth
 
 ## Decision
@@ -36,3 +35,7 @@ Tom France stated that Round Hill has a rental budget, has already set rents hig
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

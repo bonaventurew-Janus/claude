@@ -3,13 +3,13 @@ type: decision
 title: "Build BIM accuracy first, dashboards second"
 slug: bim-accuracy-before-operating-dashboards
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy]
-related: []
+related: [position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

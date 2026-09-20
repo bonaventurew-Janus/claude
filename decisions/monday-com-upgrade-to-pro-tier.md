@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Upgrade Monday.com to the Pro tier
 
 ## Decision

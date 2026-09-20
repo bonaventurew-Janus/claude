@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Next Fairfax step is a systems data-discovery session, not more workshops
 
 ## Decision
@@ -36,3 +35,7 @@ Tom France explicitly refused to spend several hours of back-and-forth that migh
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

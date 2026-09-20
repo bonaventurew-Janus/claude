@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep company knowledge in Prime Radiant rather than adopting NotebookLM
 
 ## Decision
@@ -36,3 +35,7 @@ Prime Radiant was built specifically because NotebookLM was not adequate for thi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

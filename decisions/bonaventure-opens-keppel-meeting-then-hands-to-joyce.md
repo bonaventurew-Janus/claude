@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Bonaventure opens on why Janus exists, then hands the Keppel relationship to Joyce
 
 ## Decision
@@ -36,3 +35,7 @@ Bonaventure deliberately stepped back from being the client's peer, both because
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

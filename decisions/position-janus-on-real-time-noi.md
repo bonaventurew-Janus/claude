@@ -15,7 +15,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Position Janus on real-time, multi-source NOI
 
 ## Decision
@@ -37,3 +36,7 @@ The client tracks only NOI and IRR, both of which are periodically modelled figu
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`

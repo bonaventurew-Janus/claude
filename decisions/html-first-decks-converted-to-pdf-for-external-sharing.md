@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Generate decks as HTML and convert to PDF before sending externally
 
 ## Decision
@@ -36,3 +35,7 @@ PowerPoint generation is slow and expensive to run, while HTML can be produced d
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

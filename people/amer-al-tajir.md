@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
-  - Evidence: ternal recipient himself. The recipient's name is ASR-garbled as 'Amma' and reconciles to amer@altajir.ae on the invite list. - Parent task hint: Park Tower Knightsbridge POC - Rel

@@ -3,13 +3,13 @@ type: decision
 title: "Use 'autonomously', not 'agentic AI', in client messaging"
 slug: autonomous-not-agentic-positioning-language
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-01-south-point-poc-collateral-review]
-related: []
+related: [poc-collateral-generic-and-templated, poc-targeting-large-portfolio-owners-only, autonomously-over-agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

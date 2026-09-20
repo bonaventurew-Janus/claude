@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Use Microsoft Defender for Endpoint under the existing M365 licence instead of a paid third-party EDR
 
 ## Decision

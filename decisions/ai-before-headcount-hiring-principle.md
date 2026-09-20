@@ -3,13 +3,13 @@ type: decision
 title: "Exhaust AI before adding headcount, and hire for openness to AI"
 slug: ai-before-headcount-hiring-principle
 created: 2025-12-11
-updated: 2025-12-11
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [white-label-as-primary-product-strategy, reject-closed-ai-tools-that-block-audio-export, dingtalk-approved-only-for-beijing-chinese-recordings, defer-crm-selection]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

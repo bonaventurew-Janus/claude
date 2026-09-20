@@ -16,8 +16,9 @@ vendor: druul-creative
 language: en
 swept_from: "inbox/Janus_Druul_Creative_Direction_Brief.docx"
 topics: [branding, marketing, real-asset-intelligence, brand-strategy]
+related: [druul-creative]
+updated: 2026-09-20
 ---
-
 **BRAND CREATIVE REVIEW**
 
 **Druul Creative Presentation - Direction Brief**

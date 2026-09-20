@@ -5,7 +5,7 @@ title: "Townhall: Keppel Buy-In, UK Pipeline and Hiring"
 slug: 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring
 created: 2026-08-24
 captured_by: bonaventure-wong
-attendees: [jdg-cr03@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, jdg-cr03, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, sunshine-v, wissam-e, andrey-timokhov, lysander-liu, spike-z, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, emma-m, henry-m, matthews, jono-austin, mikel]
+attendees: [jdg-cr03@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, jdg-cr03, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, sunshine-v, wissam-e, andrey-timokhov, lysander-liu, spike-z, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, emma-m, henry-m, matthews, jono-austin, mikel]
 duration_min: 65
 fireflies_id: 01M0S5D0H2Q9RXAFF8NH8NANEZ
 audience: department

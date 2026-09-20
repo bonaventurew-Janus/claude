@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model]
 related: []
 audience: department
 sensitivity: dept
@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Janus Digital Singapore owns the Keppel relationship globally
 
 ## Decision
@@ -41,4 +40,5 @@ Keppel's decision makers, the KSC asset and the contracting entity are all in Si
 
 ## Sources
 
+- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`

@@ -5,7 +5,7 @@ title: "Emma Sync: Learning Tracks and UK Investor Readout"
 slug: 2026-08-13-emma-sync-learning-tracks-uk-investor-readout
 created: 2026-08-13
 captured_by: bonaventure-wong
-attendees: [Jdg-Cr01, bonaventure-wong, emma-m, jdg-cr01-dxb-office]
+attendees: [Jdg-Cr01, bonaventure-wong, emma-m]
 duration_min: 56
 fireflies_id: 01KZV8HTNA8TDMMB23DE898Y5Z
 audience: ceo-only

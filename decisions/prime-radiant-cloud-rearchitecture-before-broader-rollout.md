@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Re-architect Prime Radiant for the cloud before any broader rollout
 
 ## Decision
@@ -36,3 +35,7 @@ Laptop-based instances carry a support burden that is too high to sustain outsid
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

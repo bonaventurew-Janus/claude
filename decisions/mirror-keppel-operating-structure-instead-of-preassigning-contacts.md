@@ -16,7 +16,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Mirror Keppel's operating structure rather than pre-assigning operational contacts
 
 ## Decision
@@ -38,3 +37,7 @@ Keppel has not yet decided how it wants to staff the relationship, so naming Jan
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

@@ -3,13 +3,13 @@ type: decision
 title: Recruit architects as a BIM channel partner
 slug: architects-as-bim-channel-partner
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-uk-property-pipeline-london-trip]
-related: []
+related: [uk-outreach-targets-real-estate-investment-groups]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

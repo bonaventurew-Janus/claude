@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Make a parallel financial-data POC part of the Keppel ask
 
 ## Decision
@@ -36,3 +35,7 @@ Officially Keppel has commissioned only an engineering POC, which keeps Janus ta
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Head of Commercial must come from a financial-data background
 
 ## Decision
@@ -36,3 +35,7 @@ The buying conversation is with REITs, fund managers and private equity, who res
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

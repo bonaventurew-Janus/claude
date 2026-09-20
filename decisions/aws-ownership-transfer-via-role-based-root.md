@@ -3,13 +3,13 @@ type: decision
 title: "Transfer AWS ownership by creating a new role-based root, not by handing over credentials"
 slug: aws-ownership-transfer-via-role-based-root
 created: 2025-12-08
-updated: 2025-12-08
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2025-12-08-janus-digital-transition-singapore-sync]
-related: []
+related: [stanley-wang-owns-holding-company-and-dr-jiang-track]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

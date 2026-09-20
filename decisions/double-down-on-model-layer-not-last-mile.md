@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Concentrate investment on the pre-trained model layer, not the last mile
 
 ## Decision
@@ -36,3 +35,7 @@ The differentiator is a model pre-trained over years of building knowledge, whic
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

@@ -15,7 +15,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-
 # Drop the asset-light framing from the Round Hill / Fairfax pitch
 
 ## Decision
@@ -37,3 +36,7 @@ Round Hill Capital and Fairfax own the assets outright, so an asset-light contra
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`

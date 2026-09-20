@@ -3,13 +3,13 @@ type: decision
 title: Approve third LogMeIn Resolve licence for Singapore
 slug: approve-third-logmein-licence
 created: 2026-06-17
-updated: 2026-06-14
+updated: 2026-09-20
 departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: []
+related: [cancel-personal-m365-licences, no-petty-cash-weekly-requests, drop-gnomey-leave-app, defer-major-infra-to-august]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

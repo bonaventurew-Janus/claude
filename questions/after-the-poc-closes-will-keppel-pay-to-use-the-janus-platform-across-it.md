@@ -9,9 +9,9 @@ captured_at: "2026-09-17T10:44:14.287344+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: []
+related: [coo-boards-runs]
+updated: 2026-09-20
 ---
-
 # After the POC closes, will Keppel pay to use the Janus platform across its buildings, or does Janus exit the relationship?
 
 ## Context

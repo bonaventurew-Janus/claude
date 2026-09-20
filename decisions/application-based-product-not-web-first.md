@@ -3,13 +3,13 @@ type: decision
 title: "Treat the product as application-based, not web-first"
 slug: application-based-product-not-web-first
 created: 2026-08-31
-updated: 2026-08-31
+updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-31-ai-native-ceo]
-related: []
+related: [train-certification-against-current-platform, pilot-certification-on-bim-creation-process, use-exa-for-candidate-search, multi-source-tax-data-with-third-party-validation, move-ceo-agent-execution-to-cloud, next-30-days-prioritise-poc-readiness-over-hr]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
