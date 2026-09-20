@@ -1,0 +1,154 @@
+[
+ {
+  "vendor": "75F",
+  "product_line": "75F IoT-based building automation platform (Smart Node, HyperStat thermostats/controllers, Central Control Unit, Facilisight and Saffron AI analytics) for commercial HVAC, lighting add-ons and indoor air quality; as of 28 Jul 2026 a wholly owned subsidiary of Carrier Global Corporation.",
+  "themes": {
+   "physics": {
+    "score": 2,
+    "evidence": "75F's control layer runs on physics-derived HVAC sequencing/airflow rules rather than a published multi-system simulation engine; Saffron AI is marketed as \"commercial buildings' first digital twin-powered AI,\" but no current page claims first-principles thermodynamic simulation across heterogeneous systems, consistent with a narrow, hybrid physics-informed model.",
+    "url": "https://www.75f.io/software/saffron-ai/"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "75F's \"Digital Twin\" explicitly uses \"Hayloft, an open-source data modelling tool for digital twins from Project Haystack,\" to \"capture the topology of your building\" — a tag/topology data model, not a geometric IFC/Revit spatial model kept live against telemetry.",
+    "url": "https://www.75f.io/software/digital-twin"
+   },
+   "cross_system": {
+    "score": 2,
+    "evidence": "75F's Automated Demand Response combines an \"OpenADR compliant\" grid signal, weather data (\"fresh outside air based on weather data\") and onboard occupancy/air-quality sensors to shed HVAC load in real time, but the published mechanism is centred on HVAC rather than also spanning lighting, lifts, refrigeration and metering together.",
+    "url": "https://www.75f.io/news/optimizing-commercial-buildings-with-smart-demand-response/"
+   },
+   "independence": {
+    "score": 1,
+    "technical": 1,
+    "commercial": 1,
+    "evidence": "Technical: standard 75F installs require 75F's own Smart Node, Central Control Unit and a \"proprietary 900 MHz wireless mesh network\"; a BACnet-Listed HyperStat variant can sit on an existing third-party BMS via BACnet MSTP, but loses cloud, Facilisight and digital-twin features. Commercial: 75F was acquired by Carrier Global Corporation (deal closed 28 Jul 2026); Carrier's release states the goal is \"a differentiated end-to-end offering spanning equipment, controls, analytics and outcomes,\" merging 75F with Carrier's own WebCTRL controls, Abound analytics and Nlyte platform — 75F is now owned by, and is being folded into, an HVAC equipment and controls manufacturer.",
+    "url": "https://www.carrier.com/us/en/news/carrieraccelerates-intelligent-building-strategy-with-acquisition-of-75f/"
+   },
+   "outcome": {
+    "score": 0,
+    "operational": 2,
+    "commercial": 0,
+    "evidence": "Operational: Saffron AI/Facilisight let a facility team set explicit comfort, air-quality and energy targets the system optimizes toward. Commercial: post-acquisition, 75F says there are \"no immediate changes to your current products, services, or support\" and that it continues with \"existing sales and service teams\" and payment processes — a licence/subscription model, not shared savings or a performance guarantee.",
+    "url": "https://www.75f.io/news/carrier-acquisition-of-75f/"
+   },
+   "autonomous": {
+    "score": 2,
+    "evidence": "75F markets making buildings efficient \"Automatically\" and \"self-optimizing,\" and its demand-response feature can \"instantly adjust appropriate loads\" during grid events without a human executing each change; but Saffron AI's own published workflow still shows a technician being looped in for some interventions (\"Roy exports the summary table to his building technician\"), indicating gated rather than fully unattended closed-loop control everywhere.",
+    "url": "https://www.75f.io/software/saffron-ai/"
+   },
+   "verification": {
+    "score": 0,
+    "method": 1,
+    "independence": 0,
+    "evidence": "Method: 75F's Hiranandani Hospital case study claims a \"16% reduction in energy consumption compared to baseline usage\" — a stated baseline is referenced, but the case study does not disclose how it was built or whether it was adjusted for weather or occupancy. Independence: no named protocol (IPMVP, ASHRAE Guideline 14, ISO 50015) or third-party/CMVP verification is referenced anywhere in the case study; the figure is a vendor-reported headline percentage only.",
+    "url": "https://www.75f.io/case-studies/hiranandani-hospital/"
+   }
+  },
+  "changes": [
+   "independence: 1 -> 0 — 75F is now a wholly-owned subsidiary of Carrier Global Corporation (acquisition closed 28 Jul 2026), an HVAC equipment and controls (WebCTRL) manufacturer; Carrier's own release confirms it plans to merge 75F into \"an end-to-end offering spanning equipment, controls, analytics and outcomes.\" This drops the commercial component from 1 to 0. Technical component is unchanged at 1, so the theme score (lower of the two) moves from 1 to 0.",
+   "independence: curator reconciliation — Carrier acquisition (closed 28 Jul 2026) makes 75F a subsidiary of an HVAC equipment and controls manufacturer; scored 1 on the commercial component, the same treatment given to BrainBox AI under Trane, rather than 0."
+  ],
+  "notes": "Acquisition closed 28 Jul 2026 (Carrier press release / PRNewswire; 75F's own transition notice). Carrier's stated integration plan is to fold 75F's AI and auto-commissioning into Carrier's WebCTRL, Abound, Nlyte and QuantumLeap product lines — none of this is shipped yet, so physics/cross_system/autonomous scores were not moved on the strength of the roadmap, only on currently published, shipped capability. If Carrier later restricts 75F to Carrier-equipment-only deployments or drops the BACnet-Listed third-party option, the technical independence component would need re-review downward as well."
+ },
+ {
+  "vendor": "Smart IoT (category)",
+  "product_line": "Representative standalone connected-sensor / edge-gateway offerings for commercial buildings — not a single vendor. This pass sampled Verdigris Technologies (circuit-level electrical IoT + AI energy analytics), Density (ceiling-mounted occupancy sensors), and Senseware (rebranded \"Attune\" as of 2026; environmental IoT sensors and reporting).",
+  "themes": {
+   "physics": {
+    "score": 0,
+    "evidence": "Verdigris describes its forecasting engine as \"deep learning recurrent neural networks\" trained on metered circuit-level load data combined with weather/occupancy inputs — a statistical/ML approach, not first-principles thermodynamic or fluid modelling. None of the three sampled products publishes a physics-simulation claim.",
+    "url": "https://en.wikipedia.org/wiki/Verdigris_Technologies"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "None of the sampled products (Verdigris, Density, Senseware/Attune) claims to import or maintain a geometric IFC/Revit building model; each describes a circuit-, sensor- or zone-level data model rather than a spatial twin.",
+    "url": "https://density.io/guides/whats-the-roi-of-occupancy-sensors"
+   },
+   "cross_system": {
+    "score": 1,
+    "evidence": "Verdigris combines its own electrical metering with \"weather and occupancy data\" for demand forecasting — one system (electrical) plus limited external context. Density is a single-purpose occupancy sensor with no published combination with other systems or external signals.",
+    "url": "https://en.wikipedia.org/wiki/Verdigris_Technologies"
+   },
+   "independence": {
+    "score": 2,
+    "technical": 3,
+    "commercial": 2,
+    "evidence": "Technical: sampled products are retrofit add-on sensors (Verdigris circuit-level current-transformer clamps; Density's ceiling occupancy sensors) that attach independently of, and do not require, any particular vendor's BMS or controllers. Commercial: the three sampled companies are independent software/hardware vendors, not owned by an HVAC/controls equipment manufacturer, though this varies across the wider category as some sensor makers have been acquired by controls OEMs, which caps this component below full marks.",
+    "url": "https://en.wikipedia.org/wiki/Verdigris_Technologies"
+   },
+   "outcome": {
+    "score": 0,
+    "operational": 1,
+    "commercial": 0,
+    "evidence": "Operational: category tools mostly report on and alert against usage patterns rather than being steered by a client's own explicit strategy targets, though Verdigris's dashboards do let a team define expected-load thresholds. Commercial: all three sampled products are sold as SaaS/subscription (Verdigris is explicitly \"delivered as a SaaS\"); none is described as paid on verified, delivered savings.",
+    "url": "https://en.wikipedia.org/wiki/Verdigris_Technologies"
+   },
+   "autonomous": {
+    "score": 0,
+    "evidence": "All three sampled products are monitoring/analytics/reporting tools; none claims to write control commands back to HVAC, lighting or other equipment. Density frames impact purely as a facilities team \"adjusting HVAC and lighting based on real occupancy\" — human-executed — and Verdigris frames its output as analytics \"delivered\" to \"24/7 facilities teams,\" not autonomous control.",
+    "url": "https://density.io/guides/whats-the-roi-of-occupancy-sensors"
+   },
+   "verification": {
+    "score": 1,
+    "method": 1,
+    "independence": 1,
+    "evidence": "Method: posture within the sample is mixed and skewed weak — Density's published material offers headline impact claims (e.g., a customer's \"30% reduction in cleaning costs\") with no baseline methodology disclosed, while Verdigris is a notable outlier, publishing a dedicated \"Measurement & Verification (M&V) Analyzer\" that uses \"Slope plus Weather Normalization models\" and states it \"maintain[s] IPMVP and ASHRAE grade reporting standards.\" Independence: even in Verdigris's case the M&V analysis is generated and run inside the vendor's own dashboard (\"automated weather-normalized M&V reports\") with no third-party or CMVP-certified party named; the other sampled products disclose no verification method at all, so most of the category sits at vendor-reported-only.",
+    "url": "https://support.verdigris.co/en/articles/10441051-january-21-2025-introducing-verdigris-measurement-verification-m-v-analyzer"
+   }
+  },
+  "changes": [],
+  "notes": "Scored as a category, not a single vendor, per the brief. Sampled products for this pass: Verdigris Technologies, Density, and Senseware (now rebranded \"Attune\" — confirmed via its own site footer, \"© 2026 Attune,\" with login still pointing to my.senseware.co). Verification posture varies materially within the category: Verdigris's M&V Analyzer (named-protocol, weather-normalized, but vendor-run) is meaningfully more rigorous than the rest of the sample, which mostly publish unadjusted headline claims; the category score reflects the more common, weaker posture rather than the single best example found. No change from the prior pass on the six established themes."
+ },
+ {
+  "vendor": "Siemens Simcenter",
+  "product_line": "Siemens Simcenter CAE/CFD/multiphysics simulation portfolio (STAR-CCM+, Simcenter 3D, Simcenter Inspire, Simcenter Flux, HyperMesh) plus the Simcenter PhysicsAI add-on, now built on Altair geometric-deep-learning technology absorbed after Siemens closed its Altair acquisition (Mar 2025).",
+  "themes": {
+   "physics": {
+    "score": 2,
+    "evidence": "Simcenter PhysicsAI trains \"AI reduced-order models (ROMs) using CFD simulation data\" and validates them \"against high-fidelity CFD results\" — a physics-simulation-trained, hybrid ML layer, not a pure statistical model — but it remains a general engineering CFD/structural tool (STAR-CCM+, Inspire, HyperMesh), not a heterogeneous whole-building physics model.",
+    "url": "https://news.siemens.com/en-us/siemens-simcenter-physicsai/"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "Simcenter is positioned around \"computer-aided design (CAD), computer-aided engineering (CAE) and product lifecycle management (PLM)\" for pre-production prediction; its \"executable digital twin\" \"connects the real and virtual worlds\" at the product level, but the current product page gives no evidence of a live-linked geometric IFC/BIM building model.",
+    "url": "https://www.siemens.com/en-us/products/simcenter/"
+   },
+   "cross_system": {
+    "score": 1,
+    "evidence": "The mid-2026 Simcenter release adds \"multi-domain linking\" so engineers can \"connect electromagnetic, thermal, and system simulation workflows\" (e.g. for electric powertrains), but this is multiphysics coupling for mechanical/electrical products, not building systems (HVAC, lighting, metering) combined with external signals like weather, tariffs or grid data.",
+    "url": "https://develop3d.com/develop3d-blog/siemens-unifies-simulation-with-altair-tools-added-into-simcenter-portfolio/"
+   },
+   "independence": {
+    "score": 1,
+    "technical": 2,
+    "commercial": 1,
+    "evidence": "Technical: Simcenter simulates arbitrary third-party equipment and geometry and is not tied to any specific BMS or controller. Commercial: Simcenter itself sells no HVAC/controls hardware, but its parent Siemens also owns Siemens Smart Infrastructure, which does sell building automation and controls (e.g. Desigo) — a conglomerate-level, not product-level, conflict, unchanged by the Altair integration.",
+    "url": "https://www.siemens.com/en-us/products/simcenter/"
+   },
+   "outcome": {
+    "score": 1,
+    "operational": 1,
+    "commercial": 1,
+    "evidence": "Operational: engineers can target specific design KPIs (efficiency, thermal performance) that PhysicsAI screens design variants against, but this is a design-time target, not a live operational strategy the platform is steered by day to day. Commercial: Simcenter is sold as licensed/subscription CAE software; the Siemens Energy case study discusses design-cycle time savings, not any outcome-based or shared-savings commercial term.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-siemens-energy-simcenter-ai/"
+   },
+   "autonomous": {
+    "score": 1,
+    "evidence": "PhysicsAI lets engineers \"explore thousands of design variants in minutes\" and surface promising candidates, but a human still selects and implements the design; Simcenter's own product page contains \"no mention of outcome-based pricing... or autonomous control\" writes to real equipment, and closes no operational control loop.",
+    "url": "https://www.siemens.com/en-us/products/simcenter/"
+   },
+   "verification": {
+    "score": 0,
+    "method": 0,
+    "independence": 0,
+    "evidence": "Method: Simcenter is a design-stage simulation product; its published case studies (e.g. the Siemens Energy Simcenter-AI case study) discuss only design-cycle metrics — completing \"2,000 runs in minutes\" instead of days — and make no claim of operational energy savings measured against any baseline. Independence: with no operational savings claim published at all, there is nothing to verify or certify; no IPMVP, ASHRAE Guideline 14, ISO 50015 or third-party M&V reference exists for Simcenter.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-siemens-energy-simcenter-ai/"
+   }
+  },
+  "changes": [
+   "independence: curator reconciliation — Siemens manufactures and sells Desigo building controls, so Simcenter is not free of an equipment vendor's interest; brought into line with the Altair row, which is the same corporate parent."
+  ],
+  "notes": "Siemens closed its Altair acquisition in March 2025; by mid/late-2026 Altair's geometric-deep-learning technology has been folded further into Simcenter as \"PhysicsAI,\" now extended from STAR-CCM+ into Simcenter Inspire (structural/manufacturing) and HyperMesh, with new multi-domain (EM/thermal/system) linking. This is a broadening of general-purpose engineering multiphysics/AI capability, not evidence of new building-operations, BIM, or verified-savings capability, so no score was moved on these grounds. Consistent with the prior pass, Simcenter is design-stage engineering simulation, not a live building-operations platform — which is exactly why outcome, autonomous and (new) verification score low; Altair is scored as its own separate row elsewhere in this comparison and is out of scope here."
+ }
+]

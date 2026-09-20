@@ -1,0 +1,155 @@
+[
+  {
+    "vendor": "Honeywell",
+    "product_line": "Honeywell Forge building suite (energy/carbon management, autonomous zone control applications) and Advance Control for Buildings BMS, sold alongside Honeywell's guaranteed-savings ESPC (Energy Savings Performance Contracting) services.",
+    "themes": {
+      "physics": {
+        "score": 1,
+        "evidence": "Honeywell's own launch material describes Forge for Buildings as using \"sensor data and ML algorithms to continuously monitor and automatically adjust building controls at the zone level\" — a statistical/ML approach, not a stated first-principles thermodynamic simulation. No published page describes physics-based simulation of equipment or building physics.",
+        "url": "https://www.honeywell.com/us/en/news/press-releases/2023/05/honeywell-unveils-honeywell-forge-for-buildings-and-expands-sustainability-focused-applications"
+      },
+      "bim": {
+        "score": 0,
+        "evidence": "No published Honeywell Forge or Advance Control page describes a geometric/spatial building model kept live and linked to operational telemetry. The only Honeywell BIM-related material found is static Revit/AutoCAD product family files for equipment specification at design time, unconnected to the operating platform.",
+        "url": "https://www.mepcontent.com/fr/manufacturers/detail/246/honeywell/"
+      },
+      "cross_system": {
+        "score": 2,
+        "evidence": "Forge for Buildings \"can work across many types of assets, such as HVAC and lighting operations\" and \"adjusts the setpoints in near real-time based on actual demand, occupancy, time and weather\" — several systems plus one external signal (weather), not the full HVAC+lighting+metering+lifts+tariff+grid combination needed for a 3.",
+        "url": "https://www.honeywell.com/us/en/news/press-releases/2023/05/honeywell-unveils-honeywell-forge-for-buildings-and-expands-sustainability-focused-applications"
+      },
+      "independence": {
+        "score": 1,
+        "technical": 2,
+        "commercial": 1,
+        "evidence": "Technical: Honeywell owns Tridium, whose Niagara Framework is described as integrating building automation \"using open and proprietary communications protocols such as Modbus, Lonworks and BACnet\" across third-party controllers, and Honeywell's Forge APIs connect \"diverse systems including BMS, IoT sensors, CAFM platforms\" from other vendors. Commercial: Honeywell manufactures and sells its own HVAC controllers and building-controls hardware (e.g. Alerton, CentraLine brands), so it is not free of an equipment-maker's interest.",
+        "url": "https://en.wikipedia.org/wiki/Tridium"
+      },
+      "outcome": {
+        "score": 2,
+        "operational": 2,
+        "commercial": 2,
+        "evidence": "Operational: Honeywell's energy-management service tiers commit to client-specific targets tracked via \"Monthly Measurement & Verification (M&V) to detail the results of our efforts,\" with savings measures \"based on the IPMVP protocol.\" Commercial: Honeywell states it has \"completed more than 5,000 ESPC projects delivering more than $5 billion in guaranteed energy and operational savings\" under long-term performance guarantees — a genuine performance-guarantee/risk-sharing model, not a pure license or subscription.",
+        "url": "https://buildings.honeywell.com/us/en/brands/our-brands/multisite/services/energy-management"
+      },
+      "autonomous": {
+        "score": 2,
+        "evidence": "Forge's building applications \"automatically adjust building controls at the zone level\" based on \"actual demand, occupancy, time and weather\" — closed-loop at the zone/HVAC level rather than a stated continuous cross-system autonomous loop, consistent with a 2 (closed loop on one system, or with gating) rather than a 3.",
+        "url": "https://www.honeywell.com/us/en/news/press-releases/2023/05/honeywell-unveils-honeywell-forge-for-buildings-and-expands-sustainability-focused-applications"
+      },
+      "verification": {
+        "score": 1,
+        "method": 3,
+        "independence": 1,
+        "evidence": "Method: Honeywell's own ESPC material and its DOE Super ESPC qualification sheet both state Honeywell \"provide[s] certified energy managers who use the most advanced analysis tools to quantify results via IPMVP protocol\" — a named protocol. Independence: the same DOE-published qualification sheet states these \"certified energy managers... oversee all measurement and verification activities — the work is never left to a third party,\" i.e. M&V is vendor-run, not independently certified or audited.",
+        "url": "https://www.energy.gov/cmei/femp/articles/honeywell-international-esco-qualification-sheet"
+      }
+    },
+    "changes": [
+      "outcome: 1 -> 2 — Honeywell's own Energy Management page and its DOE ESCO Qualification Sheet document a large, currently active guaranteed-savings ESPC business (\"5,000 ESPC projects,\" \"$5 billion in guaranteed energy and operational savings\"), which is a genuine performance-guarantee commercial model under the brief's own definition. The prior pass's note framed Honeywell as lacking any risk-sharing model; that appears to have been an oversight rather than something that changed operationally — corrected here on published evidence."
+    ],
+    "notes": "Honeywell is undergoing a corporate separation: Solstice Advanced Materials was spun off in October 2025, and Honeywell has announced intent to separate its Aerospace business, leaving a remaining company built around building/process/industrial automation (building automation was $1.88B in Q3 2025 sales, its strongest-growing segment) — Forge and Advance Control for Buildings stay with this core entity. On verification, Honeywell explicitly names IPMVP but just as explicitly states M&V is kept in-house (\"never left to a third party\"), which is a materially weaker independence posture than a third-party-audited or utility-verified program despite the named protocol."
+  },
+  {
+    "vendor": "Johnson Controls",
+    "product_line": "OpenBlue (Enterprise Manager, Digital Twin data layer, Central Utility Plant Optimization, Space Management) and Metasys BAS, sold alongside JCI's Net Zero Buildings as a Service and other performance-guarantee infrastructure contracts.",
+    "themes": {
+      "physics": {
+        "score": 1,
+        "evidence": "OpenBlue Central Utility Plant Optimization is described as a data-driven system that \"monitors thousands of variables, gathering data every 15 minutes from your connected equipment and from external sources such as weather forecasts and utility rates,\" with a companion \"Plant Simulator\" that can \"simulate hourly utility use and costs over a year\" — the published material describes data monitoring and an hourly cost simulation, not an explicit first-principles thermodynamic engine.",
+        "url": "https://openblue.johnsoncontrols.com/energy-efficiency-and-sustainability/central-utility-plant-optimization"
+      },
+      "bim": {
+        "score": 2,
+        "evidence": "OpenBlue Space Management Software is \"Bi-directionally integrated with AutoCAD® drawings and Revit® models for precise space visualization,\" paired with \"real-time visibility and accuracy\" and interactive dashboards showing live occupancy/space-usage trends — a native, currently live-linked spatial (Revit/CAD) model, though scoped to workplace/space management rather than confirmed full BMS asset telemetry, so it does not clearly meet the higher bar of BIM kept linked to live asset telemetry across all operational systems.",
+        "url": "https://openblue.johnsoncontrols.com/workplace-planning-and-management/workplace/space-management-software"
+      },
+      "cross_system": {
+        "score": 2,
+        "evidence": "The same Central Utility Plant Optimization page describes combining live equipment data with external weather forecasts and utility tariff data across the plant; OpenBlue's data platform separately claims to \"unify all live building data\" from \"130+ sources.\" This is several systems plus external signals, short of the fully-integrated many-systems-plus-signals bar for a 3.",
+        "url": "https://openblue.johnsoncontrols.com/energy-efficiency-and-sustainability/central-utility-plant-optimization"
+      },
+      "independence": {
+        "score": 1,
+        "technical": 2,
+        "commercial": 1,
+        "evidence": "Technical: OpenBlue is described as \"an open platform which allows you to unify all live building data\" drawn \"from over 130+ sources,\" and its integration library spans 24 categories of third-party building systems (access control, CCTV, elevators, lighting, metering) without requiring JCI-only hardware. Commercial: JCI manufactures and sells HVAC and building-controls equipment (chillers, York products, Metasys controllers), so it is not free of an equipment-maker's interest.",
+        "url": "https://www.johnsoncontrols.com/openblue/openblue-data-platform/integrations"
+      },
+      "outcome": {
+        "score": 2,
+        "operational": 2,
+        "commercial": 2,
+        "evidence": "Operational: JCI's outcome-based infrastructure offering states it will \"define outcomes and metrics for every stage of your project\" via \"Full-term contracted KPIs.\" Commercial: JCI reports \"$6.83 billion in performance-based guarantees through about 344 active projects\" and \"guaranteed energy savings,\" with \"Guaranteed system performance\" putting O&M responsibility on JCI — a clear performance-guarantee/risk-sharing revenue model (Net Zero Buildings as a Service, energy performance contracting), not a pure license or subscription.",
+        "url": "https://www.johnsoncontrols.com/sustainable-infrastructure"
+      },
+      "autonomous": {
+        "score": 2,
+        "evidence": "JCI's own feature story states \"Autonomous mode allows the system to execute approved actions automatically — such as adjusting HVAC setpoints based on fault diagnostics or energy-saving targets\" and that \"Autonomous controls can guarantee that critical setpoints stay within a desired range\" — closed-loop control gated by pre-approval, matching a 2 rather than fully unattended, all-systems continuous closed loop.",
+        "url": "https://www.johnsoncontrols.com/building-insights/feature-story/ai-today-autonomy-tomorrow"
+      },
+      "verification": {
+        "score": 1,
+        "method": 2,
+        "independence": 1,
+        "evidence": "Method: OpenBlue's Plant Simulator documentation is built specifically to generate a \"Measurement and Verification report\" from simulated plant performance and states it can \"Measure the savings achieved by retrofitting the plant\" against modeled/simulated utility use — an adjusted/modeled baseline, but no named protocol (IPMVP, ASHRAE Guideline 14) appears in any JCI-published page found. Independence: JCI's own ESCO qualification material and job postings describe M&V as performed by JCI's own branch-office \"Measurement and Verification (M&V)\" staff; the one clearly independent, named third-party study found (a Forrester Consulting Total Economic Impact study) is a customer-interview-based ROI study, not project-level IPMVP savings verification.",
+        "url": "https://docs.johnsoncontrols.com/bas/r/Johnson-Controls/en-US/OpenBlue-Enterprise-Manager-Product-Bulletin/4.2/Central-Utility-Plant/Plant-Simulator"
+      }
+    },
+    "changes": [
+      "bim: NE -> 2 — JCI's own current OpenBlue Space Management page (not previously resolved) explicitly states Revit/AutoCAD models are 'bi-directionally integrated' and paired with real-time occupancy visibility, settling what was previously not established. Note the flagship 'OpenBlue Digital Twin' product itself is explicitly a data-only layer (\"unify all live building data... into one data layer\", no geometry) — the live-BIM evidence comes from the separate Space Management module, which is reflected in the score and evidence rather than pushing to a 3."
+    ],
+    "notes": "JCI's product branded 'OpenBlue Digital Twin' is, per JCI's own current page, a live operational-data aggregation layer, not a geometric model — reviewers should not assume the 'Digital Twin' name implies BIM/spatial geometry; the actual BIM/Revit linkage sits in the separate OpenBlue Space Management (workplace) module. JCI's 2023 collaboration announcement with Willow (a true BIM-based digital twin vendor) remains framed as a go-to-market/licensing collaboration with no subsequent shipped-product confirmation found, so it was not used as bim evidence. JCI is not the only vendor in this comparison set with a risk-sharing commercial model — see Honeywell's outcome.commercial change this pass."
+  },
+  {
+    "vendor": "Azbil",
+    "product_line": "savic-net G5 building automation system and Azbil's chiller-plant AI/digital-twin offering, sold alongside Azbil's ESCO (guaranteed-savings and shared-savings) energy performance contracts.",
+    "themes": {
+      "physics": {
+        "score": 2,
+        "evidence": "A 2026 vendor-briefed trade article on Azbil's AI-powered chiller plant digital twin describes a \"hybrid approach combining ML analytics with simulation capabilities,\" where \"the machine learning (ML) analytics module... generat[es] an initial model of the chiller plant and compar[es] it against live data,\" and users can \"run simulations based on real-world parameters.\" This is physics-informed but narrow (chiller/HVAC-plant only) and explicitly hybrid, matching a 2 rather than a 1.",
+        "url": "https://www.datacenterdynamics.com/en/product-news/revolutionizing-southeast-asias-data-centers-with-azbils-ai-powered-chiller-plant-digital-twin/"
+      },
+      "bim": {
+        "score": 2,
+        "evidence": "The same chiller-plant digital-twin coverage states \"the digital twin application can integrate with a building information model (BIM)\" and lets operators \"view the entire facility and its infrastructure layout in 3D format remotely\" with \"real-time monitoring\" — a native spatial twin tied to live plant data, though the write-up frames it as a data center/chiller-plant product rather than a whole-building live BIM confirmed across all systems, so it does not clearly reach the 3 bar (BIM kept linked to live asset telemetry across the whole building).",
+        "url": "https://www.datacenterdynamics.com/en/product-news/revolutionizing-southeast-asias-data-centers-with-azbils-ai-powered-chiller-plant-digital-twin/"
+      },
+      "cross_system": {
+        "score": 1,
+        "evidence": "Azbil's own Energy Solutions page describes analysis \"from various angles such as by each control line and floor, and by each piece of equipment and device,\" and a manual improve-and-recheck cycle (\"we use data collected to ensure desired results are being achieved\"); savic-net G5's own feature page emphasizes BACnet/Modbus data consolidation but does not describe combining multiple systems with external signals (weather, tariffs, grid) in one optimization.",
+        "url": "https://www.azbil.com/products/building/solutions-services/energy-solutions/index.html"
+      },
+      "independence": {
+        "score": 1,
+        "technical": 2,
+        "commercial": 1,
+        "evidence": "Technical: savic-net G5 is described as \"An open system, supporting BACnet and Modbus™ etc., consolidates data from all kinds of facilities,\" indicating it works with third-party controllers/protocols. Commercial: Azbil manufactures and sells its own building-automation controllers, sensors and actuators, so it is not free of an equipment-maker's interest.",
+        "url": "https://www.azbil.com/products/building/building-automation-controls/building-management-systems/savic-net-g5/feature.html"
+      },
+      "outcome": {
+        "score": 2,
+        "operational": 2,
+        "commercial": 2,
+        "evidence": "Operational: Azbil's ESCO overview states it \"guarantees energy cost reduction to a certain amount that will be set based on preliminary diagnoses\" of the client's facility. Commercial: Azbil's ESCO contract-types page describes both a Guaranteed Savings contract (client finances, Azbil guarantees performance) and a Shared Savings contract (Azbil finances, is repaid from a share of realized savings) — genuine risk-sharing/performance-linked revenue models, not a pure license or subscription.",
+        "url": "https://www.azbil.com/products/building/solutions-services/energy-solutions/esco/types-procedures.html"
+      },
+      "autonomous": {
+        "score": 2,
+        "evidence": "Azbil's savic-net G5 overview states an \"integrated controller integrates various types of equipment and coordinates control (連携制御) to improve whole-building energy savings, safety and convenience,\" with controllers that \"use various sensors to control actuators\" directly — closed-loop control at the equipment/HVAC level. By contrast, Azbil's separate chiller-plant digital twin is explicitly advisory (\"recommending... values to operators\"), so the evidence supports a 2 (closed loop on some systems / with gating), not a full continuous cross-system 3.",
+        "url": "https://www.azbil.com/jp/product/building/system/building-automation-system/savic-net-G5/index.html"
+      },
+      "verification": {
+        "score": 1,
+        "method": 1,
+        "independence": 2,
+        "evidence": "Method: Azbil's ESCO pages describe guarantees set \"based on preliminary diagnoses\" (a stated, pre-set baseline) without describing weather/occupancy-normalized adjustment or naming IPMVP/ASHRAE Guideline 14 anywhere found; Azbil's separate corporate CO2-accounting methodology instead uses a counterfactual comparison (\"estimated by comparing against scenarios where azbil products were not adopted\") for portfolio-level reporting, not a per-contract adjusted baseline. Independence: that same corporate methodology states \"third-party review has been conducted to confirm the validity\" of the calculation approach — real external review, but of the estimation methodology in aggregate, not of each client's individually verified savings figure.",
+        "url": "https://www.azbil.com/jp/csr/basic/environment/core_business_activities/contribution/contribution-to-the-environment/co2reduction_eneopt_building.html"
+      }
+    },
+    "changes": [
+      "physics: 1 -> 2 — new evidence (2026 trade coverage of Azbil's AI-powered chiller-plant digital twin) describes an explicit hybrid ML-plus-simulation model of chiller-plant equipment, which was not reflected in the prior physics evidence and matches the brief's 'physics-informed but narrow, or hybrid' definition of a 2."
+    ],
+    "notes": "Azbil is not the only vendor in this set with a risk-sharing commercial model — Honeywell's own ESPC business (see Honeywell's outcome.commercial change) is comparable in scale. Azbil's strongest BIM/physics evidence comes from a chiller-plant/data-center vertical product rather than the core savic-net G5 whole-building BAS, and its strongest verification-independence evidence (third-party-reviewed methodology) is a corporate CO2-accounting practice rather than a per-contract M&V audit — both are noted as scope caveats in the evidence above."
+  }
+]

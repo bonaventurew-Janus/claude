@@ -1,0 +1,206 @@
+[
+ {
+  "vendor": "Altair",
+  "product_line": "Altair's engineering-simulation portfolio (HyperWorks, SimLab, CFD/thermal solvers, now rebranded in large part as Simcenter Hypermesh/Optistruct/Radioss) plus Altair physicsAI and Altair One, operating as a Siemens Digital Industries software brand since Siemens closed its acquisition of Altair in March 2025.",
+  "themes": {
+   "physics": {
+    "score": 1,
+    "evidence": "Altair's former standalone product page for fluids/thermal simulation (altair.com/fluids-thermal-applications) now 302-redirects into Siemens' Simcenter fluids-thermal-simulation page, which frames the software as CFD/heat-transfer engineering ('simulate and predict flow and heat transfer behavior... turn your insights into product innovation') for design-phase product development, not for whole-building operational modelling. Altair physicsAI layers physics-informed AI surrogates on top of these solvers but is likewise a general engineering tool, not a dedicated building-energy simulation product, so building physics coverage remains narrow/adjacent rather than explicit whole-building simulation.",
+    "url": "https://www.siemens.com/en-us/products/simcenter/fluids-thermal-simulation/"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "Altair's line is CAE/simulation software (structural, fluid, thermal, electromagnetic solvers) for product engineering; Siemens' own description of the Altair business makes no reference to a geometric/asset building model (BIM/IFC) maintained live against operational telemetry. No model layer for building operations is claimed.",
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/"
+   },
+   "cross_system": {
+    "score": 1,
+    "evidence": "Siemens' own rebranding guide describes Altair as 'a collection of powerful, individual tools' being folded into Siemens Xcelerator — i.e. discrete point-solvers (structural, CFD, electromagnetics, HPC) rather than a platform that reads HVAC, lighting, metering and external signals together for an operating building.",
+    "url": "https://blogs.sw.siemens.com/simcenter/beyond-a-name-change-your-altair-rebranding-guide/"
+   },
+   "independence": {
+    "score": 1,
+    "technical": 3,
+    "commercial": 1,
+    "evidence": "Technical: Altair's simulation software is not tied to any particular BMS, controller or protocol — it is design/engineering software, not an operational integration layer, so it works independent of any specific building-controls vendor. Commercial: Siemens completed its acquisition of Altair in March 2025, and Siemens itself manufactures and sells building-automation/HVAC controls hardware under the Desigo brand — 'HVAC controllers and room automation ensure comfort, while Desigo Control Point and field devices deliver energy savings' — so Altair is now owned by an equipment/controls manufacturer, failing the commercial-independence bar.",
+    "url": "https://www.siemens.com/en-us/products/desigo/"
+   },
+   "outcome": {
+    "score": 1,
+    "operational": 1,
+    "commercial": 1,
+    "evidence": "Operational: Altair simulation projects are typically scoped around engineering design targets set by the customer per project, a limited form of outcome-steering. Commercial: Altair is sold as licensed software/compute (Altair Units) under the Siemens Xcelerator commercial model, not as a fee contingent on verified building performance.",
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/"
+   },
+   "autonomous": {
+    "score": 0,
+    "evidence": "Altair's tools remain offline design/analysis software; no published material describes Altair writing control decisions back to building equipment. Its role is pre-operational engineering, not operational control.",
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/"
+   },
+   "verification": {
+    "score": 0,
+    "method": 0,
+    "independence": 0,
+    "evidence": "Method: No published Altair/Siemens material makes a building energy-savings claim for the Altair product line, so there is no baseline methodology to evaluate. Independence: With no savings claim, there is nothing for a third party to verify. (Note: 'Altair Energy Partners' is an unrelated third-party energy-efficiency consultancy with no corporate relationship to Altair Engineering/Siemens — its case studies were excluded from this assessment.)",
+    "url": "https://www.siemens.com/en-us/company/about/businesses/digital-industries/altair/"
+   }
+  },
+  "changes": [
+   "independence: 2 -> 0 — Siemens closed its acquisition of Altair in March 2025 and Siemens manufactures/sells HVAC and building-automation controls hardware under the Desigo brand ('HVAC controllers... Desigo Control Point and field devices'). This fails the commercial-independence criterion (not owned by an equipment/controls manufacturer); technical independence is unchanged at 3, so the theme score (the lower of the two) moves from 2 to 0.",
+   "independence: curator reconciliation — Siemens, which closed its Altair acquisition in March 2025, manufactures and sells Desigo building controls; scored 1 on the commercial component for consistency with the other manufacturer-owned vendors in the set."
+  ],
+  "notes": "Altair and the separately-scored Siemens Simcenter row are converging into one corporate portfolio, but not yet into one product line: most Altair CAE tools have been renamed with a 'Simcenter' prefix (Simcenter Hypermesh, Simcenter Optistruct, Simcenter Radioss) and Altair's own product URLs now redirect into siemens.com/simcenter pages, while HPCWorks, RapidMiner and Altair One retain distinct branding. Recommend the curator either merge the two rows or add an explicit cross-reference note on both, since scoring them as fully independent products is increasingly hard to defend from Siemens' own published material. The independence-score change above is the most consequential finding in this pass: it was not driven by new information not knowable at the 19 Sep pass (the acquisition closed in March 2025), but re-verification surfaced that Siemens' own hardware business (Desigo) had not been reflected in Altair's prior commercial-independence score."
+ },
+ {
+  "vendor": "Nvidia",
+  "product_line": "Nvidia GPU/DGX accelerated-computing hardware plus the Omniverse industrial digital-twin platform and the PhysicsNeMo physics-ML framework.",
+  "themes": {
+   "physics": {
+    "score": 2,
+    "evidence": "PhysicsNeMo is described as providing 'utilities that enable developers to build AI surrogate models that combine physics-driven causality with simulation and observed data,' using PINNs, neural operators, GNNs and diffusion models across CFD, structural mechanics and electromagnetics. This is physics-informed and spans real physics domains, but it is a general industrial/scientific ML framework — the documentation lists aerospace, semiconductors, energy, weather and manufacturing as use cases and does not feature buildings or HVAC as an application domain.",
+    "url": "https://developer.nvidia.com/physicsnemo"
+   },
+   "bim": {
+    "score": 2,
+    "evidence": "Nvidia's AEC industry page covers 'AI for Design and Engineering' (BIM automation, physics analysis) built on Omniverse's live USD-based spatial scene representation — a native live spatial twin. However, the page's own 'AI for Operations' section makes no specific claim that this model is kept live and linked to operational telemetry once a building is occupied; it only generically mentions 'IoT devices and cameras' for monitoring.",
+    "url": "https://www.nvidia.com/en-us/industries/aec/"
+   },
+   "cross_system": {
+    "score": 2,
+    "evidence": "Delta Electronics' Omniverse-based 'Smart Building Solutions,' showcased at Nvidia's GTC, 'merge[s] physical real-time lighting, sunlight heat conditions, HVAC operations, environmental sensors, and building automation controls with photorealistic simulations' at Delta's Taipei HQ — several building systems combined, but no explicit combination with external signals such as weather forecasts or utility tariffs was found.",
+    "url": "https://www.prnewswire.com/news-releases/delta-ushers-a-new-era-of-ai-digital-twins-based-on-nvidia-omniverse-at-nvidia-gtc-with-real-applications-for-its-building-automation-and-smart-manufacturing-solutions-302714410.html"
+   },
+   "independence": {
+    "score": 1,
+    "technical": 2,
+    "commercial": 1,
+    "evidence": "Technical: Nvidia's software stack (CUDA, Omniverse, PhysicsNeMo) is GPU-accelerated and designed around Nvidia's own compute hardware, so while it can ingest third-party building data, the underlying platform is not hardware-agnostic. Commercial: Nvidia sells no HVAC/building-controls hardware and is not owned by a controls manufacturer, but its business model is built on selling its own compute hardware (GPUs/DGX) bundled with its software stack, which is only a partial fit for 'no equipment interest.'",
+    "url": "https://developer.nvidia.com/physicsnemo"
+   },
+   "outcome": {
+    "score": 0,
+    "operational": 1,
+    "commercial": 0,
+    "evidence": "Operational: Nvidia's AEC materials describe generic goals ('enhancing energy efficiency, safety, and occupant comfort') rather than a mechanism for translating a specific client's strategy into measurable targets the platform is steered by. Commercial: Nvidia is paid through hardware sales and software/Enterprise licensing (e.g. Omniverse Enterprise), not through fees contingent on verified building performance.",
+    "url": "https://www.nvidia.com/en-us/industries/aec/"
+   },
+   "autonomous": {
+    "score": 1,
+    "evidence": "Delta's Omniverse-based Smart Building Solutions is reported to 'support autonomous building functions' using 'reinforcement learning (RL) agents for HVAC chillers and pumps, as well as graphic neural networks (GNN) agents for VAV airflow and temperature control' in live operation at Delta's Taipei headquarters — closed-loop control demonstrated on one building system (HVAC) via a named customer deployment built on Nvidia's platform.",
+    "url": "https://www.prnewswire.com/news-releases/delta-ushers-a-new-era-of-ai-digital-twins-based-on-nvidia-omniverse-at-nvidia-gtc-with-real-applications-for-its-building-automation-and-smart-manufacturing-solutions-302714410.html"
+   },
+   "verification": {
+    "score": 0,
+    "method": 0,
+    "independence": 0,
+    "evidence": "Method: Nvidia's own energy-efficiency claims (e.g. Wistron's digital-twin facility 'increased... efficiency by up to 10%,' a Murex benchmark showing '4x reduction in energy consumption') are vendor-cited figures with no stated adjusted baseline or named protocol, and they concern data centers/compute, not commercial buildings — Delta's separate claim of 'up to 20% in energy-savings potential' for its building-automation twin likewise cites no baseline methodology. Independence: All of these figures are self-reported by Nvidia or its partners/customers via press material, with no named third-party M&V or certification.",
+    "url": "https://blogs.nvidia.com/blog/accelerated-ai-energy-efficiency/"
+   }
+  },
+  "changes": [
+   "autonomous: 1 -> 2 — new evidence: a named customer deployment (Delta Electronics' 'Smart Building Solutions,' built on Nvidia Omniverse and showcased at GTC) is described as providing closed-loop RL/GNN control of HVAC chillers, pumps and VAV airflow at a live building (Delta's Taipei HQ), meeting the 'closed loop on one system' bar rather than 'recommendations a human executes.' Attributed to Nvidia's platform via a partner product, noted as such.",
+   "autonomous: curator reconciliation — Reverted to 1. The closed-loop evidence is a customer's own product (Delta Electronics' smart-building solution) built on Omniverse, not an Nvidia product that controls a building; a partner deployment does not make Nvidia's own platform closed-loop. Mark is unchanged either way."
+  ],
+  "notes": "Nvidia's building-relevant capability continues to show up primarily through partners/customers building on Omniverse and PhysicsNeMo (e.g. Delta, Siemens) rather than through a Nvidia-branded building-operations product; the autonomous-theme score reflects the platform's demonstrated capability via that named deployment, not a Nvidia-run building service. No new evidence changed physics, bim, cross_system, independence or outcome this pass."
+ },
+ {
+  "vendor": "Palantir",
+  "product_line": "Palantir Foundry and AIP — a horizontal enterprise data-ontology and AI decision platform, including its Construction/AEC offering and its 'Digital Twin' capability.",
+  "themes": {
+   "physics": {
+    "score": 0,
+    "evidence": "Palantir's own 'Digital Twin' product page describes the capability as powering 'next-generation operations with semantic data, AI/ML-based twins, and twin-based simulations' — a semantic/data-ontology construct, not a first-principles physics engine (no thermodynamics, fluid/heat transfer, or equipment-characteristic modelling is claimed anywhere in Palantir's published material).",
+    "url": "https://www.palantir.com/platforms/foundry/digital-twin/"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "Independent AEC industry analysis of Palantir's construction push states plainly: 'Geometry flows upward into a portfolio platform where risk is priced and resources allocated. Revit supplies data. Decisions are made elsewhere' — i.e. Palantir ingests BIM-sourced data into its Ontology of business objects (Project, Subcontractor, Change Order) but does not itself maintain or operate a live geometric/IFC spatial model of the building. Combined with Palantir's own framing of its 'digital twin' as semantic/AI-ML rather than geometric (see physics evidence), this settles the question at 0 rather than NE.",
+    "url": "https://barvea.com/en/blog/palantir-aec-bim-project-data-control"
+   },
+   "cross_system": {
+    "score": 1,
+    "evidence": "AEC Magazine describes Palantir's role as 'an enterprise decision layer that sits above design tools, Enterprise Resource Planning (ERP), scheduling systems, supply chains, and site sensors' — cross-system in an enterprise-process sense, but the systems named are project/business systems (ERP, scheduling, procurement), not the building-operations stack (HVAC, lighting, metering) combined with weather/tariff/occupancy signals the theme is scored on.",
+    "url": "https://aecmag.com/construction/palantir-in-aec/"
+   },
+   "independence": {
+    "score": 3,
+    "technical": 3,
+    "commercial": 3,
+    "evidence": "Technical: Palantir is described as sitting 'above' third-party design, ERP, scheduling and sensor systems, ingesting data from whatever stack a client already runs, with no vendor hardware requirement. Commercial: Palantir sells no HVAC/controls hardware and is not owned by an equipment manufacturer — it is a pure-play enterprise software company.",
+    "url": "https://aecmag.com/construction/palantir-in-aec/"
+   },
+   "outcome": {
+    "score": 0,
+    "operational": 1,
+    "commercial": 0,
+    "evidence": "Operational: Palantir's Construction offering claims to bring 'AI-powered automation to every decision, driving autonomy into core operations,' implying some client-specific process targets, but no explicit mechanism for translating a client's strategy into measurable, platform-steered outcomes is published. Commercial: Palantir licenses Foundry/AIP as enterprise software; the one large disclosed 'savings' figure found in current reporting (Centrus Energy's partnership 'to target USD 300 million in cost savings') is an aspirational target tied to a licensing engagement in uranium enrichment, not a savings-contingent fee, and is unrelated to buildings.",
+    "url": "https://www.palantir.com/offerings/construction/"
+   },
+   "autonomous": {
+    "score": 1,
+    "evidence": "Palantir's AIP documentation states AIP 'is designed to drive automation across operational processes' but frames this around AI-powered workflows, explainability, audit trails and governance controls — consistent with recommendations that pass through human/governance review rather than a confirmed continuous closed-loop write-back to equipment.",
+    "url": "https://www.palantir.com/docs/foundry/aip/overview"
+   },
+   "verification": {
+    "score": 0,
+    "method": 0,
+    "independence": 0,
+    "evidence": "Method: No building or facility energy-savings percentage, baseline methodology or named protocol (IPMVP, ASHRAE, ISO 50015) is published anywhere in Palantir's offerings pages; Palantir makes no savings claim for buildings at all. Independence: With no savings claim, there is nothing for a third party to verify.",
+    "url": "https://www.palantir.com/offerings/construction/"
+   }
+  },
+  "changes": [
+   "bim: NE -> 0 — settled with published evidence: Palantir's own 'Digital Twin' page frames its twin as 'semantic data, AI/ML-based twins,' and independent AEC industry analysis states Palantir ingests BIM/geometry data into its Ontology without maintaining its own live spatial model ('Revit supplies data. Decisions are made elsewhere'). This is 0 (no model layer maintained by Palantir), not an unresolved question."
+  ],
+  "notes": "Palantir's AEC/construction push (Palantir for Builders, Palantir for Construction) is real and growing, but every source examined — Palantir's own marketing and third-party AEC trade press — is consistent that it operates at the ontology/decision layer above geometry, not as a BIM system of record. Watch this: if Palantir later claims to persist and update geometric models itself, bim should be revisited."
+ },
+ {
+  "vendor": "OpenAI",
+  "product_line": "OpenAI's general-purpose foundation-model platform (ChatGPT, the OpenAI API, Codex), plus its newly announced physical-AI/robotics initiative.",
+  "themes": {
+   "physics": {
+    "score": 0,
+    "evidence": "OpenAI's API platform page frames its products entirely around general software use cases — 'Coding,' 'Customer support,' 'Content generation,' 'Research & data analysis' — with 'advanced intelligence and multimodal capabilities.' No physics-based or building-simulation capability is described anywhere in OpenAI's product material.",
+    "url": "https://openai.com/api/"
+   },
+   "bim": {
+    "score": 0,
+    "evidence": "OpenAI publishes no geometric/asset building model product; its platform is a general-purpose language/multimodal model API with no BIM, IFC or spatial-twin offering.",
+    "url": "https://openai.com/api/"
+   },
+   "cross_system": {
+    "score": 0,
+    "evidence": "OpenAI's one publicly reported building-sector deployment, its partnership with property-management software vendor Entrata, is scoped to 'leasing, resident communications, maintenance coordination, accounting, payments, operations, and portfolio management' — tenant/software workflows, not a platform reading HVAC, lighting, metering or external signals together.",
+    "url": "https://proptechconnect.com/entrata-collaborates-with-openai-for-autonomous-property-management/"
+   },
+   "independence": {
+    "score": 3,
+    "technical": 3,
+    "commercial": 3,
+    "evidence": "Technical: OpenAI's models are delivered as software/API and have no dependency on any building controls hardware or protocol. Commercial: OpenAI sells no HVAC/controls hardware and is not owned by an equipment manufacturer; its large compute/energy partnerships (e.g. Stargate/SB Energy) concern powering its own AI data centers, not building-controls products.",
+    "url": "https://openai.com/api/"
+   },
+   "outcome": {
+    "score": 0,
+    "operational": 0,
+    "commercial": 0,
+    "evidence": "Operational: OpenAI's platform is generic and not steered by a client's building-specific strategy or measurable operational targets. Commercial: OpenAI is paid via API usage/subscription pricing, with no savings-linked or performance-guarantee fee structure disclosed.",
+    "url": "https://openai.com/api/"
+   },
+   "autonomous": {
+    "score": 0,
+    "evidence": "OpenAI's newly reported internal robotics division is described as targeting 'robots capable of supporting skilled workers to construct future infrastructure' in the near term and a 'personal robot capable of general-purpose tasks' longer-term — general-purpose physical AI/robotics, with no mention of HVAC, building equipment, or closed-loop building control.",
+    "url": "https://www.humanoidsdaily.com/news/openai-pivots-directly-into-hardware-launching-internal-robotics-division"
+   },
+   "verification": {
+    "score": 0,
+    "method": 0,
+    "independence": 0,
+    "evidence": "Method: OpenAI makes no building energy-savings claim of any kind; its one property-sector partnership (Entrata) is explicitly about tenant/leasing software, not energy performance, and no baseline or protocol is published. Independence: With no savings claim, there is nothing for a third party to verify.",
+    "url": "https://proptechconnect.com/entrata-collaborates-with-openai-for-autonomous-property-management/"
+   }
+  },
+  "changes": [],
+  "notes": "OpenAI's September 2026 push into a robotics/physical-AI division (reported by multiple outlets, e.g. techtimes.com, humanoidsdaily.com) is general-purpose and infrastructure/humanoid-robot focused, not building-operations focused — worth a watch item for future passes but no theme score changes are warranted from it today."
+ }
+]

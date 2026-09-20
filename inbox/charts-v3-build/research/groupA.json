@@ -1,0 +1,149 @@
+[
+  {
+    "vendor": "PassiveLogic",
+    "product_line": "Hive and Hive Mini controllers running Quantum digital twins, orchestrated via Autonomy Studio and Building Studio (the 'generative autonomy platform').",
+    "themes": {
+      "physics": {
+        "score": 3,
+        "evidence": "PassiveLogic's own positioning is unchanged and explicit: \"PassiveLogic makes buildings run themselves using our physics-based world model,\" and the Hive Platform page describes 'Physical AI' that lets buildings 'sense, reason, adapt, and operate autonomously' via first-principles digital twins (Quantum) rather than pattern-fit statistics.",
+        "url": "https://www.passivelogic.com/system/hive-platform"
+      },
+      "bim": {
+        "score": 2,
+        "evidence": "No published evidence of IFC/Revit import kept live against telemetry; PassiveLogic continues to position Quantum as its own native spatial/physics twin built at commissioning and used operationally, not a live-linked BIM import. Nothing on the current site elevates this beyond a native live spatial twin.",
+        "url": "https://www.passivelogic.com/system/hive-platform"
+      },
+      "cross_system": {
+        "score": 2,
+        "evidence": "Marketing pages continue to describe cross-domain autonomy (HVAC, lighting, and other building systems under one physics model) but no page enumerates external signal ingestion (tariffs, grid, occupancy) with the specificity BrainBox AI publishes, so the prior 'several systems, limited external signals' assessment stands.",
+        "url": "https://www.passivelogic.com/"
+      },
+      "independence": {
+        "score": 2,
+        "technical": 2,
+        "commercial": 2,
+        "evidence": "Technical: the platform is still built around PassiveLogic's own Hive/Hive Mini controller hardware rather than being a pure overlay on arbitrary third-party BMS/controllers. Commercial: PassiveLogic is an independent company (not owned by an HVAC/controls manufacturer), though it does sell its own controller hardware, which caps technical independence rather than commercial. No published change found (new CEO Thomas Kiessling, ex-Siemens Smart Infrastructure CTO, appointed but this is a leadership hire, not an ownership or hardware-model change).",
+        "url": "https://www.passivelogic.com/system/hive-platform"
+      },
+      "outcome": {
+        "score": 0,
+        "operational": 2,
+        "commercial": 0,
+        "evidence": "Operational: Autonomy Studio still frames control around defined comfort/energy targets. Commercial: the current Terms of Use explicitly disclaim any performance warranty — \"The Company provides no warranty...that the Services and Software will meet your requirements, achieve any intended results...operate without interruption\" — and cap liability at amount paid or $100; there is no shared-savings, guarantee, or performance-linked fee structure published anywhere on the site.",
+        "url": "https://passivelogic.com/terms-of-use/"
+      },
+      "autonomous": {
+        "score": 3,
+        "evidence": "Unchanged: PassiveLogic continues to market continuous closed-loop, self-operating control (\"buildings run themselves\") as the core value proposition, distinct from advisory/recommendation tools.",
+        "url": "https://www.passivelogic.com/"
+      },
+      "verification": {
+        "score": 0,
+        "method": 0,
+        "independence": 0,
+        "evidence": "Method: no case study, product page, or terms document publishes a baseline methodology of any kind for savings — searches of the site and newsroom for IPMVP, ASHRAE Guideline 14, ISO 50015, or 'measurement and verification' return nothing, and the homepage's headline energy-reduction metric is presented with no supporting methodology. Independence: no third-party or client-audited verification is referenced anywhere; the Terms of Use disclaim any 'intended results' being guaranteed at all, which is the inverse of a verified-savings claim.",
+        "url": "https://passivelogic.com/terms-of-use/"
+      }
+    },
+    "changes": [],
+    "notes": "No score moved. New since the last pass: PassiveLogic appointed Thomas Kiessling (former Siemens Smart Infrastructure CTO) as CEO (announced ~8 July 2026) — a leadership change only, no evidence of new hardware independence, BIM, or commercial-terms shift. The $74M Series C and the 'Generative Autonomy Platform' announcement are older (2023/2025) and were already reflected in the prior pass. Verification is a clear, evidenced weak point: PassiveLogic publishes essentially no savings-methodology material at all, which is consistent with (and reinforced by) its own Terms of Use disclaiming guaranteed results."
+  },
+  {
+    "vendor": "BrainBox AI",
+    "product_line": "BrainBox AI Control (HVAC optimization engine) and ARIA (generative-AI building assistant), the same engine also sold as Trane 'AI Control' for Tracer SC+; wholly owned by Trane Technologies.",
+    "themes": {
+      "physics": {
+        "score": 2,
+        "evidence": "AI Control's own page confirms the model is HVAC-thermal-focused: it ingests 'current and forecasted weather,' 'utility tariff structures,' occupancy and 'grid emission factors' to predict 'the future state of your building' with '99.6% accuracy,' consistent with a hybrid physics-informed/statistical model narrow to HVAC rather than a whole-building physics simulation.",
+        "url": "https://brainboxai.com/en/solutions/ai-control"
+      },
+      "bim": {
+        "score": 0,
+        "evidence": "No BIM, IFC, or spatial model of any kind appears on the current AI Control, ARIA, or homepage descriptions of the product; the platform operates purely on BMS data streams and external signals, not a geometric asset model.",
+        "url": "https://brainboxai.com/en"
+      },
+      "cross_system": {
+        "score": 3,
+        "evidence": "AI Control confirms it explicitly combines multiple external signals with building data: weather forecasts, utility tariff structures, occupant density/occupancy rates, and grid emission factors, feeding a closed-loop engine that re-optimizes 'every 5 minutes' — reaffirming the prior full-marks read on external-signal breadth (still HVAC-scoped, not multi-system like lifts/refrigeration).",
+        "url": "https://brainboxai.com/en/solutions/ai-control"
+      },
+      "independence": {
+        "score": 1,
+        "technical": 3,
+        "commercial": 1,
+        "evidence": "Technical: AI Control remains BMS-agnostic, layering onto existing third-party BMS/BAS via the cloud rather than requiring proprietary controllers. Commercial: ownership is unchanged and now further entrenched — the BrainBox AI homepage footer reads \"© BrainBox AI, a Trane Technologies Company 2026,\" and Trane opened a dedicated 'BrainBox AI Trane Technologies AI Lab' (May 2026) to develop 'the future of autonomous HVAC and transport refrigeration,' confirming BrainBox is wholly integrated into an HVAC-equipment manufacturer's business.",
+        "url": "https://brainboxai.com/en"
+      },
+      "outcome": {
+        "score": 1,
+        "operational": 2,
+        "commercial": 1,
+        "evidence": "Operational: AI Control is tuned to each building's 'equipment, control points, preferences, and comfort standards.' Commercial: no shared-savings or performance-linked fee structure is published; third-party analysis (rfp.wiki, 2026) confirms commercial terms remain opaque licence/subscription arrangements — \"Custom enterprise pricing and integration effort remain opaque without direct sales,\" with no mention of outcome-linked pricing.",
+        "url": "https://www.rfp.wiki/specialty-industries/energy-utilities-software/energy-management-and-optimization-systems/brainbox-ai"
+      },
+      "autonomous": {
+        "score": 2,
+        "evidence": "AI Control operates as a closed-loop controller making adjustments 'every 5 minutes,' but scope remains confined to HVAC (a single system), matching the prior 'closed-loop on one system' score.",
+        "url": "https://brainboxai.com/en/solutions/ai-control"
+      },
+      "verification": {
+        "score": 1,
+        "method": 2,
+        "independence": 1,
+        "evidence": "Method: BrainBox AI's technical material describes evaluating its Autonomous Emissions Reduction algorithm using \"a robust, randomized switchback design... inspired by medical randomized controlled trials\" — a genuine adjusted/controlled-comparison methodology — but no named protocol (IPMVP, ASHRAE Guideline 14, ISO 50015) appears anywhere on the site, including in case studies quoting raw percentages (e.g. 'reducing HVAC electricity consumption by 42.7%' with no stated baseline adjustment). Independence: an independent third-party review (rfp.wiki, 2026) states plainly that \"savings claims are compelling in vendor case studies but independent verification data is limited publicly\" and that \"payback claims require buyer-side measurement and verification beyond marketing materials\" — i.e. savings are vendor-reported with some method disclosed, not independently verified.",
+        "url": "https://brainboxai.com/en/expertise/advancing-ai-for-reduced-building-energy-consumption"
+      }
+    },
+    "changes": [],
+    "notes": "No score moved. Confirmed and slightly reinforced since 19 Sep: Trane integration continues (dedicated 'BrainBox AI Trane Technologies AI Lab,' opened May 2026, publicly branding BrainBox as central to Trane's autonomous-HVAC roadmap; won a 2026 E+E Leader award for 'AI Control'). Verification is the most differentiated finding among the three vendors: BrainBox is the only one with a disclosed statistical method (switchback/RCT-style testing) behind its savings numbers, but it still lacks a named industry protocol and independent audit, so it scores above PassiveLogic/Demand Logic on method but is capped by independence."
+  },
+  {
+    "vendor": "Demand Logic",
+    "product_line": "Demand Logic platform (BMS analytics, fault detection/diagnostics, energy management) plus CxLogic (commissioning-focused analytics module), read-only by design.",
+    "themes": {
+      "physics": {
+        "score": 1,
+        "evidence": "No change: the platform remains rules/analytics on top of raw BMS point data (fault detection, the 'Consumption Tree' virtual metering, trend analysis) with no stated first-principles simulation of thermodynamics or equipment behaviour.",
+        "url": "https://www.demandlogic.co.uk/platform"
+      },
+      "bim": {
+        "score": 0,
+        "evidence": "No BIM, IFC, or spatial model layer is mentioned on the platform page or in the CxLogic launch material; both are described purely as data/analytics layers over BMS points, not a geometric model.",
+        "url": "https://www.demandlogic.co.uk/platform"
+      },
+      "cross_system": {
+        "score": 1,
+        "evidence": "The platform page states it 'integrates with over 30 systems and APIs' but describes this as BMS/metering data ingestion for a single analytics layer, with no description of combining external signals (weather, tariffs, grid) into optimisation the way BrainBox AI does — consistent with the prior single-system-plus-limited-context read.",
+        "url": "https://www.demandlogic.co.uk/platform"
+      },
+      "independence": {
+        "score": 3,
+        "technical": 3,
+        "commercial": 3,
+        "evidence": "Technical: Demand Logic remains explicitly read-only, connecting to a building's existing BMS 'in a single site visit, taking no more than 3 hours' via its 30+ integrations rather than requiring proprietary hardware. Commercial: no acquisition or ownership change was found — Demand Logic remains an independent analytics vendor with no HVAC/controls hardware business and no parent equipment manufacturer.",
+        "url": "https://www.demandlogic.co.uk/platform"
+      },
+      "outcome": {
+        "score": 0,
+        "operational": 1,
+        "commercial": 0,
+        "evidence": "Operational: the platform surfaces an 'Actions List' of issues for facilities teams to action, a limited translation of strategy into steered targets. Commercial: the site describes two priced tiers — self-service and 'DL Optimise' (a subscription with a dedicated Technical Account Manager) — with no shared-savings, guarantee, or savings-linked fee language found anywhere, including in the CxLogic launch material.",
+        "url": "https://www.demandlogic.co.uk/platform"
+      },
+      "autonomous": {
+        "score": 1,
+        "evidence": "Confirmed still read-only/advisory: the platform produces an 'Actions List' for human facilities teams to execute; no control write-back capability is described on the platform page or in the new CxLogic commissioning module, which is explicitly framed around 'streamlining commissioning workflows' and Monitoring-Based Commissioning (MBCx) for people, not autonomous control.",
+        "url": "https://www.demandlogic.co.uk/news-and-views/demand-logic-to-showcase-cxlogic-at-digital-construction-week-2026"
+      },
+      "verification": {
+        "score": 0,
+        "method": 0,
+        "independence": 0,
+        "evidence": "Method: published case studies quote raw savings figures with no baseline methodology at all — e.g. the MAPP case study reports 'annual cost reductions of £210,000' derived from monitoring '137,000 data sets every 15 minutes,' but never states what these are compared against or whether weather/occupancy normalisation was applied. No mention of IPMVP, ASHRAE Guideline 14, ISO 50015, or CMVP anywhere on the site. Independence: no third-party or client-audited verification is referenced for any published savings figure; all figures (£25m annual savings, 125,000 tonnes carbon saved, individual case-study numbers) are vendor-stated.",
+        "url": "https://www.demandlogic.co.uk/news-and-views/2023/05/22/demand-logic-helps-mapp-discover-over-200000-in-annual-energy-savings"
+      }
+    },
+    "changes": [],
+    "notes": "No score moved. New since the prior pass: Demand Logic is showcasing a new module, 'CxLogic,' at Digital Construction Week 2026, aimed at commissioning workflows and MBCx — this reinforces the read-only/human-executed posture (autonomous=1) rather than changing it, and does not add BIM, physics, or verification capability. No acquisition, funding, or commercial-terms change was found. Verification remains the weakest theme: raw, vendor-stated savings numbers with no disclosed baseline method anywhere in published material."
+  }
+]
