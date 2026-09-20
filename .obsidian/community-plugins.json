@@ -2,5 +2,6 @@
   "obsidian-git",
   "obsidian-importer",
   "chatgpt-md",
-  "pdf-folder-to-markdowns"
+  "pdf-folder-to-markdowns",
+  "obsidian-local-rest-api"
 ]
