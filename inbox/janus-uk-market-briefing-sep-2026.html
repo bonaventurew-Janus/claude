@@ -118,12 +118,12 @@
   }
 </style>
 <style id="janus-deck-extra">
-  .ptable { width:100%; border-collapse:collapse; margin-top:12px; font-family:var(--body); table-layout:fixed; }
+  .ptable { width:100%; border-collapse:collapse; margin-top:8px; font-family:var(--body); table-layout:fixed; }
   .ptable th { font-family:var(--display); font-size:8.5px; font-weight:600; letter-spacing:1.3px; text-transform:uppercase;
-               color:var(--navy-text); text-align:left; padding:0 10px 6px 0; border-bottom:2px solid var(--brand-orange); }
-  .ptable td { font-size:10px; line-height:1.3; color:var(--body-grey); padding:5px 10px 5px 0;
+               color:var(--navy-text); text-align:left; padding:0 10px 4px 0; border-bottom:2px solid var(--brand-orange); }
+  .ptable td { font-size:9.5px; line-height:1.25; color:var(--body-grey); padding:3.5px 10px 3.5px 0;
                border-bottom:1px solid var(--card-border); vertical-align:top; }
-  .ptable td.org { font-family:var(--display); font-weight:600; font-size:10.5px; color:var(--ink); }
+  .ptable td.org { font-family:var(--display); font-weight:600; font-size:10px; color:var(--ink); }
   .ptable td.mk { font-family:var(--display); font-weight:500; font-size:8.5px; letter-spacing:0.2px;
                   text-transform:uppercase; color:var(--body-grey); white-space:nowrap; }
   .ptable td.mk.uk { color:var(--navy-text); }
@@ -136,12 +136,12 @@
   .drail { width:22px; flex:none; border-radius:4px; display:flex; align-items:center; justify-content:center; }
   .drail span { writing-mode:vertical-rl; transform:rotate(180deg); font-family:var(--display); font-size:7.5px;
                 font-weight:700; letter-spacing:1.3px; text-transform:uppercase; color:#FFFFFF; }
-  .dmain { flex:1; display:flex; gap:9px; align-items:stretch; }
-  .dcard { flex:1; background:var(--card-bg); border:1px solid var(--card-border); border-left:3px solid var(--card-accent);
-           border-radius:5px; padding:6px 10px 7px; }
-  .dtag { font-family:var(--display); font-size:8px; font-weight:700; letter-spacing:1.1px; text-transform:uppercase; color:var(--card-accent); }
-  .dhead { font-family:var(--display); font-size:11px; font-weight:600; color:var(--ink); margin:3px 0 2px; }
-  .dbody { font-family:var(--body); font-size:9.5px; line-height:1.38; color:var(--body-grey); }
+  .dmain { flex:1; display:flex; gap:7px; align-items:stretch; }
+  .dcard { flex:1; min-width:0; background:var(--card-bg); border:1px solid var(--card-border); border-left:3px solid var(--card-accent);
+           border-radius:5px; padding:6px 8px 7px; }
+  .dtag { font-family:var(--display); font-size:7.3px; font-weight:700; letter-spacing:0.8px; text-transform:uppercase; color:var(--card-accent); }
+  .dhead { font-family:var(--display); font-size:10px; font-weight:600; color:var(--ink); margin:3px 0 2px; }
+  .dbody { font-family:var(--body); font-size:8.7px; line-height:1.32; color:var(--body-grey); }
   .darrow { display:flex; justify-content:center; align-items:center; gap:6px; }
   .darrow span { font-family:var(--body); font-size:8.5px; font-style:italic; color:var(--foot-grey); margin-right:14px; }
 </style>
@@ -184,9 +184,10 @@
           <tr><td class="org"><a href="https://www.keppel.com/">Keppel</a></td><td>Global asset manager and operator</td><td>S$62bn real-estate funds under management</td><td class="web"><a href="https://www.keppel.com/">keppel.com</a></td><td class="mk">Asia-Pacific</td></tr>
           <tr><td class="org"><a href="https://www.ouereit.com/">OUE REIT</a></td><td>Singapore-listed diversified REIT</td><td>S$6.1bn portfolio value, seven assets</td><td class="web"><a href="https://www.ouereit.com/">ouereit.com</a></td><td class="mk">Asia-Pacific</td></tr>
           <tr><td class="org"><a href="https://www.bloomberg.com/profile/company/7357671Z:SP">Kuo International</a></td><td>Private investment holding company</td><td>Not publicly disclosed</td><td class="web"><a href="https://www.bloomberg.com/profile/company/7357671Z:SP">bloomberg.com</a></td><td class="mk">Asia-Pacific</td></tr>
+          <tr><td class="org"><a href="https://www.wandaplazas.com/en/">Wanda Plazas</a></td><td>Commercial-property operator</td><td>Not independently verified here</td><td class="web"><a href="https://www.wandaplazas.com/en/">wandaplazas.com</a></td><td class="mk">Asia-Pacific</td></tr>
         </tbody>
       </table>
-      <p class="footer-note">Measures are not directly comparable: AUM, funds under management, managed homes and delivery sites are different things. Kuo International publishes no corporate site, so its company profile is shown.</p>
+      <p class="footer-note">Measures are not directly comparable: AUM, funds under management, managed homes and delivery sites are different things. Kuo International and Wanda Plazas carry no independently verified scale figure here.</p>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
@@ -330,7 +331,7 @@
       <div class="eyebrow">The UK market</div>
       <h2 class="title">1,656,000 non-domestic buildings against a 2031 deadline</h2>
       <p class="lead" style="max-width:none;width:100%;margin-top:6px;">Minimum energy efficiency standards require EPC 'B' by 2031 and the economy is committed to net zero by 2050. Bars are drawn to scale against the annual pool.</p>
-      <svg viewBox="0 0 864 188" style="width:100%;height:auto;margin-top:12px;" role="img" aria-label="Scaled comparison of the UK commercial electricity pool, the savings available at full capture, and the Janus Digital share at 10% to 50%">
+      <svg viewBox="0 0 864 112" style="width:100%;height:auto;margin-top:16px;" role="img" aria-label="Scaled comparison of the UK commercial electricity pool and the savings available at full capture">
         <!-- ROW 1: the pool -->
         <text x="0" y="20" style="font-family:var(--display);font-weight:600;font-size:12px;fill:var(--ink);">The annual pool</text>
         <text x="0" y="35" style="font-family:var(--body);font-size:9.5px;fill:var(--body-grey);">Commercial electricity spend</text>
@@ -345,17 +346,8 @@
         <rect x="212" y="70" width="116" height="38" rx="3" style="fill:var(--brand-orange);"/>
         <text x="340" y="95" style="font-family:var(--display);font-weight:700;font-size:21px;fill:var(--ink);">£6.4B</text>
         <text x="412" y="94" style="font-family:var(--body);font-size:10.5px;fill:var(--body-grey);">a year, of which approximately £3.2B is the recovery pool</text>
-        <path d="M232 114 l0 12 M226 121 l6 7 6-7" style="fill:none;stroke:var(--navy-text);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;"/>
-        <!-- ROW 3: share -->
-        <text x="0" y="152" style="font-family:var(--display);font-weight:600;font-size:12px;fill:var(--ink);">Janus Digital share</text>
-        <text x="0" y="167" style="font-family:var(--body);font-size:9.5px;fill:var(--body-grey);">At 10% to 50% capture</text>
-        <rect x="212" y="136" width="652" height="38" rx="3" style="fill:var(--card-bg);stroke:var(--card-border);stroke-width:1;"/>
-        <rect x="212" y="136" width="58" height="38" rx="3" style="fill:var(--green);opacity:0.3;"/>
-        <rect x="212" y="136" width="12" height="38" rx="2" style="fill:var(--green);"/>
-        <text x="284" y="161" style="font-family:var(--display);font-weight:700;font-size:21px;fill:var(--green);">£0.64B to £3.20B</text>
-        <text x="502" y="160" style="font-family:var(--body);font-size:10.5px;fill:var(--body-grey);">a year, at 10% and at 50% of the £6.4B</text>
       </svg>
-      <div class="callout" style="margin-top:10px;"><b>What it looks like on one asset:</b> a building with a £1M annual electricity bill saves approximately £290K a year, of which approximately £203K is retained by the owner.</div>
+      <div class="callout" style="margin-top:16px;"><b>What it looks like on one asset:</b> a building with a £1M annual electricity bill saves approximately £290K a year at full capture.</div>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
@@ -389,6 +381,12 @@
               <div class="dhead">Agentic AI building operation</div>
               <div class="dbody">Energy, plant and services run for the life of the asset, delivered through certified partners rather than our own headcount.</div>
               <div class="dtag" style="--card-accent:var(--brand-orange);margin-top:5px;">Profit share · recurring, life of asset</div>
+            </div>
+            <div class="dcard" style="--card-accent:var(--brand-orange);">
+              <div class="dtag">Enablement · every stage</div>
+              <div class="dhead">Certificate learning engine</div>
+              <div class="dbody">A curriculum built from the client's own building and taught to their engineers, certified only once the task is proven on the live platform.</div>
+              <div class="dtag" style="--card-accent:var(--brand-orange);margin-top:5px;">Engineering enablement · per role, per site</div>
             </div>
           </div>
         </div>
@@ -442,7 +440,36 @@
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
 
-  <!-- ===== 07 CLOSE ===== -->
+  <!-- ===== 07 DIGITAL TWIN ===== -->
+  <section class="slide">
+    <div class="logo"></div>
+    <div class="slide-body">
+      <div class="eyebrow">Underlying technology</div>
+      <h2 class="title">The digital twin that connects the real world to the platform</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">Every asset is built as a live twin before any application runs on it: a 3D model wired to real IoT data and held as structured data, not a static drawing.</p>
+      <div class="cols" style="margin-top:16px;">
+        <div class="card" style="--card-accent:var(--navy-text);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M3 21h18M6 21V9l6-5 6 5v12M10 21v-6h4v6"/></svg>
+          <div class="subhead">Built from what is actually there</div>
+          <div class="cardbody">Every space, system and piece of equipment is captured as a 3D model, connected to live IoT data and represented as structured, queryable data rather than a static drawing.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--blue);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
+          <div class="subhead">Broad enough for any building</div>
+          <div class="cardbody">Compatible with 14+ engineering specialties, 120+ system types, 1,500+ equipment types and 200+ brands, so an existing installed base rarely has to be replaced.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+          <div class="subhead">Fast enough to run the building</div>
+          <div class="cardbody">Twin data updates in under a second and historical data in 2 to 3 seconds, computed against more than 90,000 rules maintained centrally rather than per site.</div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:14px;"><b>The knowledge base behind the twin:</b> 9,502 available interrelations, 99,737 static information points and 31,222 dynamic information points, covering 942 equipment types and 54 building types, as built by the underlying digital twin engine.</div>
+    </div>
+    <div class="foot">© Janus Digital Global FZE, 2026</div>
+  </section>
+
+  <!-- ===== 08 CLOSE ===== -->
   <section class="slide navy">
     <div class="logo"></div>
     <div class="slide-body" style="justify-content:center;">
