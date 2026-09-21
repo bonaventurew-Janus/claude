@@ -4,7 +4,7 @@ title: "Give Guang one more week before discounting him"
 slug: one-week-deadline-on-guang-investment
 created: 2026-09-18
 updated: 2026-09-18
-departments: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

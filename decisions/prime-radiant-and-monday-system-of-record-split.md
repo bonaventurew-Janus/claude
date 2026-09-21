@@ -4,7 +4,7 @@ title: "Split systems of record: Prime Radiant holds knowledge, Monday.com holds
 slug: prime-radiant-and-monday-system-of-record-split
 created: 2026-06-17
 updated: 2026-06-17
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

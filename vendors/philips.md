@@ -10,7 +10,7 @@ sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Philips

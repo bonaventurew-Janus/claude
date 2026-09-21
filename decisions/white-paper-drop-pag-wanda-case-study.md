@@ -4,7 +4,7 @@ title: "Rewrite the white paper case study away from the PAG-Wanda deal"
 slug: white-paper-drop-pag-wanda-case-study
 created: 2026-08-03
 updated: 2026-08-03
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

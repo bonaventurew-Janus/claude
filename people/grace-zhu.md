@@ -4,7 +4,7 @@ title: Grace Zhu
 slug: grace-zhu
 created: 2026-06-25
 updated: 2026-06-25
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

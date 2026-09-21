@@ -4,7 +4,7 @@ title: Chern Shiong Ng (CS / Chen Xiong)
 slug: chern-shiong-ng
 created: 2026-06-25
 updated: 2026-06-25
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

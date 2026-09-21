@@ -4,7 +4,7 @@ title: Complete the Asana to Monday.com migration and connect it to the meeting-
 slug: migrate-task-management-from-asana-to-monday
 created: 2026-06-24
 updated: 2026-06-24
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck

@@ -4,7 +4,7 @@ title: Theresa
 slug: theresa
 created: 2026-07-21
 updated: 2026-07-21
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

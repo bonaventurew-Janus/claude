@@ -4,7 +4,7 @@ title: "Frame the first Keppel meeting as a transition conversation, not a Janus
 slug: keppel-first-meeting-framed-as-transition-not-pitch
 created: 2026-06-22
 updated: 2026-06-22
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

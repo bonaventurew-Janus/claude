@@ -4,7 +4,7 @@ title: "No recovery fee during a POC; Janus absorbs the cost"
 slug: poc-carries-no-recovery-fee
 created: 2026-09-01
 updated: 2026-09-01
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

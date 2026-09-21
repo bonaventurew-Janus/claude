@@ -4,7 +4,7 @@ title: Peter Sawaqed
 slug: peter-sawaqed
 created: 2026-06-26
 updated: 2026-06-26
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

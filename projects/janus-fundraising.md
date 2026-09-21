@@ -6,7 +6,7 @@ created: 2026-09-18
 updated: 2026-09-18
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-09-18-singapore-funding-poc-strategy]
 related: []
 audience: department

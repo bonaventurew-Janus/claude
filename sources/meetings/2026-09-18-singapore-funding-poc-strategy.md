@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo]
 duration_min: 64
 fireflies_id: 01M2SHEZ5GH98GJBE8P98P1731
 audience: ceo-only
-departments: [office-of-ceo, finance]
-dept_scope: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
+dept_scope: [finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:52Z"

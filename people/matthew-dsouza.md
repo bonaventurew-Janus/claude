@@ -4,7 +4,7 @@ title: Matthew Dsouza
 slug: matthew-dsouza
 created: 2026-09-18
 updated: 2026-09-18
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

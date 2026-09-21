@@ -4,7 +4,7 @@ title: "Task confidence must come from multiple independent sources, and Firefli
 slug: multi-source-corroboration-sets-task-confidence
 created: 2026-07-20
 updated: 2026-07-20
-departments: [office-of-ceo, it-ops, hr, training]
+departments: [hr, it-ops, office-of-ceo, training]
 status: resolved
 owner: bonaventure-wong
 sources: [2026-07-20-p-to-j-transition-ceo-weekly]

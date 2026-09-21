@@ -4,7 +4,7 @@ title: Jonathan Kuah
 slug: jonathan-kuah
 created: 2026-06-30
 updated: 2026-06-30
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

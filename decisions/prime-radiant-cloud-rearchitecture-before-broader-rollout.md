@@ -4,7 +4,7 @@ title: Re-architect Prime Radiant for the cloud before any broader rollout
 slug: prime-radiant-cloud-rearchitecture-before-broader-rollout
 created: 2026-06-17
 updated: 2026-06-17
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

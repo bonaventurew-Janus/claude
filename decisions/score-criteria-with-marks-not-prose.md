@@ -4,7 +4,7 @@ title: "Score each criterion with a clean mark, not explanatory prose"
 slug: score-criteria-with-marks-not-prose
 created: 2026-09-11
 updated: 2026-09-11
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

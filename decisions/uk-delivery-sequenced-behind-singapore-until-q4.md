@@ -4,7 +4,7 @@ title: "UK delivery stays sequenced behind Singapore, Q4 at the earliest"
 slug: uk-delivery-sequenced-behind-singapore-until-q4
 created: 2026-06-05
 updated: 2026-06-05
-departments: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 owner: bonaventure-wong
 sources: [2026-06-05-round-hill-fairfax-revised-deck]

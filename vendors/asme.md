@@ -10,7 +10,7 @@ sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Asme

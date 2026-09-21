@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-06-29-townhall-keppel-win-global-rollout, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-24-townhall-keppel-uk-pipeline-recruitment]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-29-townhall-keppel-win-global-rollout, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-24-townhall-keppel-uk-pipeline-recruitment]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,8 +41,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
-- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
 - [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`

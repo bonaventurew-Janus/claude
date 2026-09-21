@@ -4,7 +4,7 @@ title: "Janus will not hire a chief operating officer"
 slug: no-chief-operating-officer-role
 created: 2026-08-11
 updated: 2026-08-11
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

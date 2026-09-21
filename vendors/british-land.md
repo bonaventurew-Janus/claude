@@ -10,7 +10,7 @@ sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # British Land

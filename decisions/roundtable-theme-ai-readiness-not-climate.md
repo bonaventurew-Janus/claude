@@ -4,7 +4,7 @@ title: "Keep the AI-readiness theme and drop climate adaptation"
 slug: roundtable-theme-ai-readiness-not-climate
 created: 2026-08-27
 updated: 2026-08-27
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

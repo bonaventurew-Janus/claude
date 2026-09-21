@@ -9,8 +9,8 @@ attendees: [joyce-woo, rosa-wu, euclid-wong, jonathan-kuah, yun-starhill]
 duration_min: 48
 fireflies_id: 01KWB24GXYATAKXSNE7TVZWW80
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
-dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:23Z"

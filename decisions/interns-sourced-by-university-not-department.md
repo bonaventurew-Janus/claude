@@ -4,7 +4,7 @@ title: "Source interns by university degree profile, not by department request"
 slug: interns-sourced-by-university-not-department
 created: 2026-08-10
 updated: 2026-08-10
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong

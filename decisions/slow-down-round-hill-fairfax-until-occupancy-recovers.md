@@ -4,7 +4,7 @@ title: Slow the Round Hill / Fairfax engagement until occupancy recovers
 slug: slow-down-round-hill-fairfax-until-occupancy-recovers
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

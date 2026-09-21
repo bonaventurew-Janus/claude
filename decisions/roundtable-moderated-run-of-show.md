@@ -4,7 +4,7 @@ title: "Run the roundtable as a moderated discussion with a short SME slot"
 slug: roundtable-moderated-run-of-show
 created: 2026-08-27
 updated: 2026-08-27
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

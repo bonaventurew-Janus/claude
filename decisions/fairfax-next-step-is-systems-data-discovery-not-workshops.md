@@ -4,7 +4,7 @@ title: "Next Fairfax step is a systems data-discovery session, not more workshop
 slug: fairfax-next-step-is-systems-data-discovery-not-workshops
 created: 2026-06-10
 updated: 2026-06-10
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: tom-france

@@ -4,7 +4,7 @@ title: "Drop year-one maintenance savings from the Fairfax value case"
 slug: drop-year-one-maintenance-savings-from-fairfax-case
 created: 2026-06-10
 updated: 2026-06-10
-departments: [office-of-ceo, marketing, pm]
+departments: [marketing, office-of-ceo, pm]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

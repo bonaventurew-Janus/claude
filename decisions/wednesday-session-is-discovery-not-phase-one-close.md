@@ -4,7 +4,7 @@ title: "Wednesday client session is discovery, not a Phase 1 close"
 slug: wednesday-session-is-discovery-not-phase-one-close
 created: 2026-06-05
 updated: 2026-06-05
-departments: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 owner: andrew-soane
 sources: [2026-06-05-round-hill-fairfax-revised-deck]

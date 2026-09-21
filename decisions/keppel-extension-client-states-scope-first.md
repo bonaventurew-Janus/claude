@@ -4,7 +4,7 @@ title: "Wait for Keppel to state the extension scope of work before proposing te
 slug: keppel-extension-client-states-scope-first
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
 related: []

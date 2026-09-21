@@ -4,7 +4,7 @@ title: "Deliberately slow the hiring pace while the gaps are mapped"
 slug: slow-deliberate-hiring-pace
 created: 2026-06-24
 updated: 2026-06-24
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
 related: []

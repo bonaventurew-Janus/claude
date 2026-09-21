@@ -4,7 +4,7 @@ title: Apply strategic-value selectivity to new POCs
 slug: apply-strategic-selectivity-to-pocs
 created: 2026-06-24
 updated: 2026-06-24
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

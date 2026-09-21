@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-uk-market-briefing-sep-2026
+source_url: "https://www.longharbour.co.uk/\""
+authors: []
+captured_at: "2026-09-21T08:32:28Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-uk-market-briefing-sep-2026.html
+swept_at: "2026-09-21T08:32:28Z"
+---
+
+# janus-uk-market-briefing-sep-2026
+
 <!DOCTYPE html>
 <!--
   Janus HTML deck - TEMPLATE v2.3 (2026-06-25)

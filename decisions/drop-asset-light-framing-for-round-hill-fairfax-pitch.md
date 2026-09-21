@@ -4,7 +4,7 @@ title: "Drop the asset-light framing from the Round Hill / Fairfax pitch"
 slug: drop-asset-light-framing-for-round-hill-fairfax-pitch
 created: 2026-06-05
 updated: 2026-06-05
-departments: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 owner: andrew-soane
 sources: [2026-06-05-round-hill-fairfax-revised-deck]

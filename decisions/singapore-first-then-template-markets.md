@@ -4,7 +4,7 @@ title: "Deliver Singapore first, then template every other market"
 slug: singapore-first-then-template-markets
 created: 2026-06-29
 updated: 2026-06-29
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 sources: [2026-06-29-townhall-keppel-win-global-rollout]
 related: []

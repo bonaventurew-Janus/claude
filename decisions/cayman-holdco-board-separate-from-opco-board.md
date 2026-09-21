@@ -4,7 +4,7 @@ title: "Keep the Cayman HoldCo board separate from the DWTC operating company bo
 slug: cayman-holdco-board-separate-from-opco-board
 created: 2026-07-10
 updated: 2026-07-10
-departments: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

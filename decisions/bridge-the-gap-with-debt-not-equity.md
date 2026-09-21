@@ -4,7 +4,7 @@ title: "Bridge the funding gap with debt rather than wait on equity"
 slug: bridge-the-gap-with-debt-not-equity
 created: 2026-09-18
 updated: 2026-09-18
-departments: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

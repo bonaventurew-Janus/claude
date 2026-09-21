@@ -4,7 +4,7 @@ title: "State each criterion as an assertive claim, not an open question"
 slug: state-criteria-as-claims-not-questions
 created: 2026-09-11
 updated: 2026-09-11
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

@@ -10,7 +10,7 @@ sources: [2026-06-30-starhill-global-reit-platform-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Kaer
 

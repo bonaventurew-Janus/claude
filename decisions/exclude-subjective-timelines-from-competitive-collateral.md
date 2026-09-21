@@ -4,7 +4,7 @@ title: "Keep subjective timelines out of the competitive analysis"
 slug: exclude-subjective-timelines-from-competitive-collateral
 created: 2026-09-11
 updated: 2026-09-11
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

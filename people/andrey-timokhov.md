@@ -8,7 +8,7 @@ updated: 2026-06-08
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-09-finance, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-06-09-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-04-townhall, 2026-04-06-ai-native-ceo, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-06-17-it-meeting, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-09-finance, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-06-09-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-04-townhall, 2026-04-06-ai-native-ceo, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-06-17-it-meeting, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-06-16-ai-native-ceo, 2026-05-19-it-meeting, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-04-08-you-approval-is-required-for-payment]
 related: [self-host-signature-images]
 audience: department
 captured_by: bonaventure-wong
@@ -34,18 +34,18 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 
 ## Sources
 
+- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01KXZG518MEVN85V6PRZ37CGW8) --- ## Summary Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong and Dhyey Meht
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]],
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
   - Evidence: ], [[michaelb]], [[bonaventurew]], [[rosaw]], [[joycew]], [[sunshine-v]], [[wissam-e]], [[andreyt]], [[lysanderl]], [[spike-z]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[d
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
-- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
-- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
-  - Evidence: inal meeting](https://app.fireflies.ai/view/01KXZG518MEVN85V6PRZ37CGW8) --- ## Summary Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong and Dhyey Meht
-- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
   - Evidence: ayment purpose confirmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`

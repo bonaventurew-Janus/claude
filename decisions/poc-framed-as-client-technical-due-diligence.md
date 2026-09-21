@@ -4,7 +4,7 @@ title: "Position the POC as the client's technical due diligence"
 slug: poc-framed-as-client-technical-due-diligence
 created: 2026-08-26
 updated: 2026-08-26
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

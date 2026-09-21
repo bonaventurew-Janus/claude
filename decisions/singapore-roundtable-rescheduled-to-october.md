@@ -4,7 +4,7 @@ title: "Move the inaugural Singapore roundtable to 1 October"
 slug: singapore-roundtable-rescheduled-to-october
 created: 2026-08-27
 updated: 2026-08-27
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

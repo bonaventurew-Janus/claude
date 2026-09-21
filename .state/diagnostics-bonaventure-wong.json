@@ -1,47 +1,23 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-20T13:29:37Z",
+    "audit_ran_at": "2026-09-21T08:33:21Z",
     "fill_manifests_written": 39,
     "frozen_as_hand_edited": 18,
-    "never_dispatched": 292,
+    "never_dispatched": 293,
     "queued_last_run": 20,
-    "still_template_like": 296,
-    "stub_pages_total": 314,
-    "weak_stubs_never_filled": 190,
-    "weak_stubs_with_sources": 203
+    "still_template_like": 297,
+    "stub_pages_total": 315,
+    "weak_stubs_never_filled": 191,
+    "weak_stubs_with_sources": 204
   },
   "failures": {
     "by_severity": {
-      "error": 4,
-      "info": 872,
-      "warn": 23
+      "error": 5,
+      "info": 1017,
+      "warn": 33
     },
     "groups": [
-      {
-        "category": "lint",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-20T08:09:17Z",
-        "last": "2026-09-20T08:09:17Z",
-        "phase": "phase-7.7",
-        "script": "orchestrator",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "137 decision wikilinks in meeting notes had no page on disk; 88 recovered, 39 need reparse"
-      },
-      {
-        "category": "classification",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-20T08:15:54Z",
-        "last": "2026-09-20T08:15:54Z",
-        "phase": "phase-3.5",
-        "script": "apply-meeting-digests.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "applier created 7 person pages the parser marked needs_stub:false (incl. a meeting room)"
-      },
       {
         "category": "lint",
         "count": 1,
@@ -65,21 +41,57 @@
         "severity": "error",
         "suggested_fix": "<redacted>",
         "summary": "Fireflies label 'Matthew Lai' collapses two people - published townhall pages credit CEO-scope announcements to the wrong employee"
+      },
+      {
+        "category": "subagent",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-21T08:20:00Z",
+        "last": "2026-09-21T08:20:00Z",
+        "phase": "phase-3.5",
+        "script": "apply-meeting-digests.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "meeting subagent reported errors: 2026-06-05-finance.json"
+      },
+      {
+        "category": "subagent",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-21T08:20:00Z",
+        "last": "2026-09-21T08:20:00Z",
+        "phase": "phase-3.5",
+        "script": "apply-meeting-digests.py",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "meeting subagent reported errors: 2026-08-28-round-table-list.json"
+      },
+      {
+        "category": "mcp",
+        "count": 1,
+        "details": "<redacted>",
+        "first": "2026-09-21T08:32:07Z",
+        "last": "2026-09-21T08:32:07Z",
+        "phase": "auto-sync",
+        "script": "headless-sync.ps1",
+        "severity": "error",
+        "suggested_fix": "<redacted>",
+        "summary": "Claude CLI headless sync failed"
       }
     ],
-    "issues_in_window": 899,
+    "issues_in_window": 1055,
     "window_hours": 24
   },
-  "generated_at": "2026-09-20T13:29:45Z",
+  "generated_at": "2026-09-21T08:33:31Z",
   "lint": {
     "available": true,
-    "errors": 20,
-    "issue_rows": 276,
+    "errors": 21,
+    "issue_rows": 291,
     "orphan_pages": 0,
-    "ran_at": "2026-09-20T13:29:43Z",
+    "ran_at": "2026-09-21T08:33:29Z",
     "rules": [
       {
-        "count": 231,
+        "count": 243,
         "errors": 10,
         "examples": [
           {
@@ -92,11 +104,11 @@
           }
         ],
         "rule": "wikilinks_resolve",
-        "warnings": 221,
+        "warnings": 233,
         "worst_files": [
           {
             "file": "sources/meetings/<file>.md",
-            "issues": 221
+            "issues": 233
           },
           {
             "file": "people/<file>.md",
@@ -113,7 +125,7 @@
         ]
       },
       {
-        "count": 31,
+        "count": 33,
         "errors": 0,
         "examples": [
           {
@@ -126,7 +138,7 @@
           }
         ],
         "rule": "related_resolve",
-        "warnings": 31,
+        "warnings": 33,
         "worst_files": [
           {
             "file": "sources/meetings/<file>.md",
@@ -134,7 +146,7 @@
           },
           {
             "file": "lessons/<file>.md",
-            "issues": 11
+            "issues": 13
           },
           {
             "file": "decisions/<file>.md",
@@ -143,6 +155,32 @@
           {
             "file": "people/<file>.md",
             "issues": 2
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "errors": 4,
+        "examples": [
+          {
+            "file": ".agents/skills/coo-boards/references/<file>.md",
+            "message": "no frontmatter (missing leading '---' block)"
+          },
+          {
+            "file": ".agents/skills/coo-boards/references/<file>.md",
+            "message": "no frontmatter (missing leading '---' block)"
+          }
+        ],
+        "rule": "frontmatter_present",
+        "warnings": 0,
+        "worst_files": [
+          {
+            "file": ".agents/skills/coo-boards/references/<file>.md",
+            "issues": 3
+          },
+          {
+            "file": "inbox/charts-v3-build/research/<file>.md",
+            "issues": 1
           }
         ]
       },
@@ -169,28 +207,6 @@
           {
             "file": ".review-queue/<file>.md",
             "issues": 1
-          }
-        ]
-      },
-      {
-        "count": 3,
-        "errors": 3,
-        "examples": [
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "message": "no frontmatter (missing leading '---' block)"
-          },
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "message": "no frontmatter (missing leading '---' block)"
-          }
-        ],
-        "rule": "frontmatter_present",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "issues": 3
           }
         ]
       },
@@ -301,7 +317,7 @@
         "issues": 8
       }
     ],
-    "warnings": 256
+    "warnings": 270
   },
   "qa": {
     "available": true,
@@ -320,7 +336,7 @@
       "info": 0,
       "warn": 1
     },
-    "ran_at": "2026-09-20T13:29:44Z",
+    "ran_at": "2026-09-21T08:33:29Z",
     "status": "warn"
   },
   "queue": {
@@ -335,8 +351,8 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 12,
-    "last_run_finished_at": "2026-09-20T08:01:01Z",
+    "last_run_duration_seconds": 18059,
+    "last_run_finished_at": "2026-09-20T13:01:48Z",
     "last_run_started_at": "2026-09-20T08:00:49Z",
     "person": "bonaventure-wong",
     "phases_completed": [
@@ -349,9 +365,9 @@
       "reason": "runtime-windows-acl-unprotected"
     },
     "skill_version": "v2.16.1",
-    "slow_fire": false,
-    "snapshot_at": "2026-09-20T13:01:19Z",
-    "watchdog_beat_at": "2026-09-20T12:54:12Z"
+    "slow_fire": true,
+    "snapshot_at": "2026-09-21T08:01:31Z",
+    "watchdog_beat_at": "2026-09-21T07:54:13Z"
   },
   "schema": 1,
   "vault": "<redacted>"

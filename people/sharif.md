@@ -4,7 +4,7 @@ title: Sharif
 slug: sharif
 created: 2026-06-24
 updated: 2026-06-24
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

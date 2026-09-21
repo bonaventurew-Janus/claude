@@ -4,7 +4,7 @@ title: Wong Liang Kit
 slug: wong-liang-kit
 created: 2026-06-29
 updated: 2026-06-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

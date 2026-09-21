@@ -4,7 +4,7 @@ title: Keppel South Central becomes the global POC lab
 slug: keppel-south-central-as-global-poc-lab
 created: 2026-06-29
 updated: 2026-06-29
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

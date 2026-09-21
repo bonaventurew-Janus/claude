@@ -4,7 +4,7 @@ title: "Keep the criterion definitions as a private working aid"
 slug: keep-criterion-definitions-internal-only
 created: 2026-09-11
 updated: 2026-09-11
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

@@ -4,7 +4,7 @@ title: "No printed handouts by default"
 slug: no-printed-collateral-by-default
 created: 2026-08-26
 updated: 2026-08-26
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

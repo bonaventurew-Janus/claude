@@ -4,7 +4,7 @@ title: Matt Mubadala
 slug: matt-mubadala
 created: 2026-07-22
 updated: 2026-07-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

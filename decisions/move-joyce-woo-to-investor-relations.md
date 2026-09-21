@@ -4,7 +4,7 @@ title: "Move Joyce Woo from CEO role to investor relations"
 slug: move-joyce-woo-to-investor-relations
 created: 2026-08-03
 updated: 2026-08-03
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

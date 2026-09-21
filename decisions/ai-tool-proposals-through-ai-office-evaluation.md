@@ -4,7 +4,7 @@ title: Route new AI tool proposals through the AI Office evaluation hub
 slug: ai-tool-proposals-through-ai-office-evaluation
 created: 2026-06-17
 updated: 2026-06-17
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong

@@ -7,7 +7,7 @@ updated: 2026-05-22
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-18-singapore-funding-poc-strategy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-06-23-singapore-2, 2026-05-11-townhall, 2026-02-19-sweden-call, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-06-23-singapore-2, 2026-05-11-townhall, 2026-02-19-sweden-call, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,12 +30,12 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
-  - Evidence: hly 10% regardless of total raised - with Singapore closed via an investor referred to as Guang and London being finalised with the Reuben brothers. Peter probed the derivation of
-- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
-  - Evidence: ate who declined the offer after two months and became COO at her own company - Person: [[guang]] — named by Joyce Woo as the quickest link into the Keppel smart city conversation
 - [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
   - Evidence: as Singapore is committee-driven and has delayed revenue by about six months. On funding, Guang still has not named an investment amount or an equity structure, so the two agreed t
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
+  - Evidence: ate who declined the offer after two months and became COO at her own company - Person: [[guang]] — named by Joyce Woo as the quickest link into the Keppel smart city conversation
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+  - Evidence: hly 10% regardless of total raised - with Singapore closed via an investor referred to as Guang and London being finalised with the Reuben brothers. Peter probed the derivation of
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
   - Evidence: # CEO-SG Weekly: Roundtable Format and Guang Terms **Date:** 2026-07-10 **Attendees:** [[bonaventure-wong]], [[joyce-woo]] **Duration
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

@@ -4,7 +4,7 @@ title: "Frame the investor white paper around unproven AI value, not proven upli
 slug: white-paper-ai-production-value-framing
 created: 2026-08-10
 updated: 2026-08-10
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

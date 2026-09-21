@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: janus-uk-investor-teaser-sep-2026
+source_url: 
+authors: []
+captured_at: "2026-09-21T08:32:28Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: janus-uk-investor-teaser-sep-2026.html
+swept_at: "2026-09-21T08:32:28Z"
+---
+
+# janus-uk-investor-teaser-sep-2026
+
 <!DOCTYPE html>
 <!--
   Janus HTML deck - TEMPLATE v2.3 (2026-06-25)
@@ -22,7 +40,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The certification and training engine · Janus Digital</title>
+<title>UK investor teaser · Janus Digital</title>
   <style id="janus-embedded-fonts">
   /* Janus brand fonts embedded as base64 woff2 (latin subset).
      Self-contained: no Google Fonts / network dependency. Source: @fontsource. */
@@ -117,338 +135,222 @@
     .slide:last-child { page-break-after:auto; }
   }
 </style>
+<style id="janus-deck-extra">
+  .ptable { width:100%; border-collapse:collapse; margin-top:12px; font-family:var(--body); table-layout:fixed; }
+  .ptable th { font-family:var(--display); font-size:8.5px; font-weight:600; letter-spacing:1.3px; text-transform:uppercase;
+               color:var(--navy-text); text-align:left; padding:0 10px 6px 0; border-bottom:2px solid var(--brand-orange); }
+  .ptable td { font-size:10px; line-height:1.3; color:var(--body-grey); padding:5px 10px 5px 0;
+               border-bottom:1px solid var(--card-border); vertical-align:top; }
+  .ptable td.org { font-family:var(--display); font-weight:600; font-size:10.5px; color:var(--ink); }
+  .ptable td.mk { font-family:var(--display); font-weight:500; font-size:9px; letter-spacing:0.5px;
+                  text-transform:uppercase; color:var(--body-grey); }
+  .ptable td.mk.uk { color:var(--navy-text); }
+  .ptable tbody tr:last-child td { border-bottom:none; }
+</style>
 </head>
 <body>
 <div class="deck">
-
   <!-- ===== 01 COVER ===== -->
   <section class="slide navy active">
     <div class="logo strap"></div>
     <div class="slide-body" style="justify-content:center;">
       <div class="accent-bar"></div>
-      <div class="eyebrow" style="color:var(--brand-orange);">Client engineering enablement · September 2026</div>
-      <h1 class="hero">The certification and training engine</h1>
-      <p class="subtitle">A bespoke learning platform for your engineering team</p>
-      <p class="lead" style="color:var(--navy-lead);max-width:none;width:100%;">How Janus Digital turns delivery expertise into certified competence in your own engineers: taught on your own building, and proven on your live platform.</p>
+      <div class="eyebrow" style="color:var(--brand-orange);">Investor teaser · United Kingdom · September 2026</div>
+      <h1 class="hero">Ten owners and operators<br>are already running it</h1>
+      <p class="subtitle">The £5M UK round</p>
+      <p class="lead" style="color:var(--navy-lead);max-width:none;width:100%;">Where the proof of concept work stands, what Janus Digital is paid for, the size of the UK opportunity, and the terms of the round. Full deck and data room on request.</p>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
 
-  <!-- ===== 02 SUMMARY ===== -->
+  <!-- ===== 02 TRACTION ===== -->
   <section class="slide">
     <div class="logo"></div>
     <div class="slide-body">
-      <div class="eyebrow">In summary</div>
-      <h2 class="title">Certified competence, built from your own building</h2>
-      <p class="lead" style="max-width:none;width:100%;">The certification and training engine turns Janus Digital delivery expertise into a learning platform generated for your asset. It teaches your engineering team on the building they actually run, and issues a certificate only when the platform confirms the work.</p>
-      <div class="cols" style="margin-top:18px;">
-        <div class="card" style="--card-accent:var(--red);">
-          <div class="pill">The problem</div>
-          <div class="subhead">Attendance, not competence</div>
-          <div class="cardbody">Generic course libraries are written for a typical building and certify that someone sat through the material, so capability stays with the vendor.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--navy-text);">
-          <div class="pill">The engine</div>
-          <div class="subhead">Three layers, one question each</div>
-          <div class="cardbody">The engine knows what the role must prove, tracks deliver each competency end to end, and learning units teach a capability then assess it.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--brand-orange);">
-          <div class="pill">The proof</div>
-          <div class="subhead">The platform is the judge</div>
-          <div class="cardbody">Nothing is signed off until the engineer has performed the task on your live platform and the result has been read back from it.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--green);">
-          <div class="pill">The compounding</div>
-          <div class="subhead">Stronger every cohort</div>
-          <div class="cardbody">Each cohort returns new content, sharper assessments and new capabilities, and the curriculum regenerates when the asset changes.</div>
-        </div>
-      </div>
-      <div class="callout" style="margin-top:14px;">Net effect: your engineers are certified on your own asset, and the capability stays with your team rather than with the vendor.</div>
+      <div class="eyebrow">Proof of concept underway</div>
+      <h2 class="title">Ten owners and operators, four of them British</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">Each is in proof of concept on its own assets. Scale is shown as each organisation's own published measure.</p>
+      <table class="ptable">
+        <thead>
+          <tr><th style="width:25%;">Organisation</th><th style="width:26%;">What they are</th><th style="width:34%;">Published scale measure</th><th style="width:15%;">Market</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="org">Long Harbour</td><td>Real-estate manager and operator</td><td>£1bn+ multifamily AUM, 2,200+ rental homes</td><td class="mk uk">United Kingdom</td></tr>
+          <tr><td class="org">Pinnacle Group</td><td>Housing and workplace manager</td><td>Nearly 80,000 homes, 10,000+ delivery sites</td><td class="mk uk">United Kingdom</td></tr>
+          <tr><td class="org">Praxis</td><td>Property investment and management</td><td>Approximately £1.2bn AUM</td><td class="mk uk">United Kingdom</td></tr>
+          <tr><td class="org">The Park Tower Knightsbridge</td><td>Marriott-managed luxury hotel</td><td>One hotel, 251 guest rooms and suites</td><td class="mk uk">United Kingdom</td></tr>
+          <tr><td class="org">Blackstone Real Estate</td><td>Global real-estate manager</td><td>US$314.1bn real-estate AUM</td><td class="mk">Global</td></tr>
+          <tr><td class="org">Equitix</td><td>Global infrastructure fund manager</td><td>US$20bn AUM, 300+ assets in 24 countries</td><td class="mk">Global</td></tr>
+          <tr><td class="org">PAG Real Assets</td><td>Asia-Pacific real-assets manager</td><td>US$13bn+ real-estate AUM, 7,400+ properties</td><td class="mk">Asia-Pacific</td></tr>
+          <tr><td class="org">Keppel</td><td>Global asset manager and operator</td><td>S$62bn real-estate funds under management</td><td class="mk">Asia-Pacific</td></tr>
+          <tr><td class="org">OUE REIT</td><td>Singapore-listed diversified REIT</td><td>S$6.1bn portfolio value, seven assets</td><td class="mk">Asia-Pacific</td></tr>
+          <tr><td class="org">Kuo International</td><td>Diversified investment holding company</td><td>Not publicly disclosed</td><td class="mk">Asia-Pacific</td></tr>
+        </tbody>
+      </table>
+      <p class="footer-note">Measures are not directly comparable: AUM, funds under management, managed homes and delivery sites are different things, shown as each organisation publishes them.</p>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
 
-  <!-- ===== 02 THE PROBLEM ===== -->
+  <!-- ===== 03 COMMERCIAL MODEL ===== -->
   <section class="slide">
     <div class="logo"></div>
     <div class="slide-body">
-      <div class="eyebrow">The problem</div>
-      <h2 class="title">Generic training certifies attendance, not competence</h2>
-      <p class="lead" style="max-width:none;width:100%;">Every platform a client adopts arrives with a course library. That library was written for a typical building, so it never quite matches the asset in front of the engineer, and the certificate at the end records only that someone sat through it.</p>
-      <div class="cols" style="margin-top:18px;">
-        <div class="card" style="--card-accent:var(--navy-text);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M10 21v-6h4v6"/></svg>
-          <div class="subhead">Written for a typical building</div>
-          <div class="cardbody">Your risk points, your energy model and your operating calendar are not in the course, so every engineer still has to translate it to the asset they actually run.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--red);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12h6"/></svg>
-          <div class="subhead">Certifies attendance</div>
-          <div class="cardbody">A completion record proves someone watched the material. It does not prove they can configure a module, read a fault or act on what the platform is telling them.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--blue);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M12 7v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
-          <div class="subhead">Stale on day one</div>
-          <div class="cardbody">The moment the platform or the asset changes the library is out of date, and nobody owns the rewrite. Capability stays with the vendor and the client stays dependent.</div>
-        </div>
-      </div>
-      <p class="footer-note">A certificate is only worth what the platform can confirm behind it.</p>
-    </div>
-    <div class="foot">© Janus Digital Global FZE, 2026</div>
-  </section>
-
-  <!-- ===== 03 ARCHITECTURE ===== -->
-  <section class="slide">
-    <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow">How it is built</div>
-      <h2 class="title">Three layers turn delivery expertise into certified competence</h2>
-      <p class="lead" style="max-width:none;width:100%;">Give the engine your platform configuration, your asset data and the roles you need certified. It builds the curriculum for your building, teaches each competency, and certifies nobody until the task has been performed on your live platform.</p>
-      <svg viewBox="0 0 864 254" style="width:100%;height:auto;margin-top:12px;" role="img" aria-label="Three layer architecture: the engine, certification tracks and learning units, fed by your building and the roles to certify, writing to and read back from your live platform">
-        <defs>
-          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="var(--navy-text)"/>
-          </marker>
-        </defs>
-
-        <!-- input -->
-        <rect x="0" y="92" width="136" height="64" rx="5" fill="var(--navy-text)"/>
-        <text x="68" y="117" text-anchor="middle" font-family="Poppins" font-size="12" font-weight="600" fill="#FFFFFF">Your building</text>
-        <text x="68" y="135" text-anchor="middle" font-family="Roboto" font-size="10.5" fill="#AFC0D6">and the roles to certify</text>
-        <path d="M140 124 L170 124" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah)"/>
-
-        <!-- band 1 -->
-        <rect x="176" y="0" width="440" height="72" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <rect x="176" y="0" width="4" height="72" fill="var(--navy-text)"/>
-        <text x="196" y="24" font-family="Poppins" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="var(--eyebrow-orange)">L1 · THE ENGINE</text>
-        <text x="196" y="45" font-family="Poppins" font-size="12.5" font-weight="600" fill="var(--ink)">Knows who is learning and what the role must prove</text>
-        <text x="196" y="62" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">Role profile · competency map · prior knowledge · standards built in</text>
-
-        <!-- band 2 -->
-        <rect x="176" y="91" width="440" height="72" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <rect x="176" y="91" width="4" height="72" fill="var(--navy-text)"/>
-        <text x="196" y="115" font-family="Poppins" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="var(--eyebrow-orange)">L2 · CERTIFICATION TRACKS</text>
-        <text x="196" y="136" font-family="Poppins" font-size="12.5" font-weight="600" fill="var(--ink)">Delivers a whole competency, end to end, in a proven sequence</text>
-        <text x="196" y="153" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">Manual · lesson · assessment item · practical task, from one master</text>
-
-        <!-- band 3 -->
-        <rect x="176" y="182" width="440" height="72" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <rect x="176" y="182" width="4" height="72" fill="var(--navy-text)"/>
-        <text x="196" y="206" font-family="Poppins" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="var(--eyebrow-orange)">L3 · LEARNING UNITS</text>
-        <text x="196" y="227" font-family="Poppins" font-size="12.5" font-weight="600" fill="var(--ink)">Teaches each platform capability, then proves it</text>
-        <text x="196" y="244" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">Six platform domains, each unit with its assess twin</text>
-
-        <!-- vertical connectors -->
-        <path d="M262 74 L262 88" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah)"/>
-        <text x="274" y="86" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">selects the track and sets the order</text>
-        <path d="M262 165 L262 179" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah)"/>
-        <text x="274" y="177" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">composes the units into modules</text>
-
-        <!-- platform -->
-        <rect x="700" y="0" width="164" height="254" rx="5" fill="var(--callout-bg)" stroke="var(--brand-orange)" stroke-width="1.5"/>
-        <text x="782" y="118" text-anchor="middle" font-family="Poppins" font-size="13" font-weight="600" fill="var(--ink)">Your live platform</text>
-        <text x="782" y="138" text-anchor="middle" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">the lessons are built</text>
-        <text x="782" y="152" text-anchor="middle" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">from it, and every</text>
-        <text x="782" y="166" text-anchor="middle" font-family="Roboto" font-size="10.5" fill="var(--body-grey)">competency is proven on it</text>
-        <path d="M622 218 L696 218" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah)"/>
-        <text x="659" y="206" text-anchor="middle" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">practises</text>
-        <path d="M696 36 L622 36" stroke="var(--navy-text)" stroke-width="1.8" fill="none" marker-end="url(#ah)"/>
-        <text x="659" y="26" text-anchor="middle" font-family="Roboto" font-size="9.5" font-weight="500" fill="var(--navy-text)">certifies</text>
-      </svg>
-    </div>
-    <div class="foot">© Janus Digital Global FZE, 2026</div>
-  </section>
-
-  <!-- ===== 04 LAYER ONE ===== -->
-  <section class="slide">
-    <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow">Layer one · the engine</div>
-      <h2 class="title">It knows who is learning and what the role must prove</h2>
-      <p class="lead" style="max-width:none;width:100%;">The engine holds the contract for what certification means at your site: which role must hold which competency, what the engineer already has, and what the site will never sanction being taught.</p>
-      <div class="cols" style="margin-top:18px;">
-        <div class="card" style="--card-accent:var(--navy-text);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
-          <div class="subhead">Role and competency map</div>
-          <div class="cardbody">Each role, from the operator on the floor to the asset manager, maps to the competencies it must hold. That map is what the certificate refers to.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--green);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2Z"/><path d="M8 8h7M8 12h5"/></svg>
-          <div class="subhead">Prior knowledge first</div>
-          <div class="cardbody">The engine assesses before it teaches, so an experienced engineer skips what they already hold and the pathway stays short enough to finish.</div>
-        </div>
-        <div class="card" style="--card-accent:var(--blue);">
-          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7Z"/></svg>
-          <div class="subhead">Standards built in</div>
-          <div class="cardbody">House standards, client policy and site rules sit inside the engine, so nothing is taught or certified that your operating regime would not allow.</div>
-        </div>
-      </div>
-      <p class="footer-note">One question per layer: this one answers who is learning, and what may never be signed off unproven.</p>
-    </div>
-    <div class="foot">© Janus Digital Global FZE, 2026</div>
-  </section>
-
-  <!-- ===== 05 LAYER TWO ===== -->
-  <section class="slide">
-    <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow">Layer two · certification tracks</div>
-      <h2 class="title">One source of truth, four forms</h2>
-      <p class="lead" style="max-width:none;width:100%;">A track carries a whole competency end to end in a proven sequence. Everything inside it derives from a single master, so updating the manual updates the lesson, the assessment and the practical task with it.</p>
+      <div class="eyebrow">Why the door opens</div>
+      <h2 class="title">No licence fee, no capital expenditure, paid only on verified savings</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">The commercial model is the reason ten institutions of this size agreed to put live assets into a proof of concept with a company of our age.</p>
       <div class="cols" style="margin-top:16px;">
         <div class="card" style="--card-accent:var(--navy-text);">
-          <div class="pill">Form one</div>
-          <div class="subhead">Manual</div>
-          <div class="cardbody">The authoritative description of the capability, maintained once.</div>
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M3 21h18M6 21V9l6-5 6 5v12M10 21v-6h4v6"/></svg>
+          <div class="subhead">Nothing to approve at the front</div>
+          <div class="cardbody">No licence fee and no capital expenditure, so a first deployment clears an operating budget line rather than a capital committee. Full deployment takes 14 days, with no phased rollout.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+          <div class="subhead">Paid on what a third party confirms</div>
+          <div class="cardbody">Janus Digital takes a 30% share of savings measured against a pre-deployment baseline and signed off independently. The owner keeps the rest. If nothing is saved, nothing is charged.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--brand-orange);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg>
+          <div class="subhead">The measurement risk sits with us</div>
+          <div class="cardbody">That is what converts a first meeting into a live asset quickly, and it is why the round is sized to carry delivery in the window before the first verified payment lands.</div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:14px;"><b>The claim being verified:</b> approximately 29% energy reduction against a pre-deployment baseline, approximately 30% asset lifespan extension, approximately 50% lower operational risk, and 99% of equipment risk detected before failure.</div>
+    </div>
+    <div class="foot">© Janus Digital Global FZE, 2026</div>
+  </section>
+
+  <!-- ===== 04 POSITION ===== -->
+  <section class="slide">
+    <div class="logo"></div>
+    <div class="slide-body">
+      <div class="eyebrow">Position</div>
+      <h2 class="title">Seven themes, one filled row</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">Fifteen platforms were marked against seven themes, each a single claim, using the vendor's own published material. Janus Digital meets all seven.</p>
+      <div class="cols" style="margin-top:16px;">
+        <div class="card" style="--card-accent:var(--navy-text);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+          <div class="subhead">Physics, not rules</div>
+          <div class="cardbody">A generative physics model of how the building actually behaves, with live BIM. The incumbents run control logic and analytics layered on the systems already installed.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--blue);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <div class="subhead">Every system, no vendor behind it</div>
+          <div class="cardbody">All of an asset's systems read together, with no equipment manufacturer's interest sitting behind the recommendation. Honeywell, Johnson Controls, Trane and Carrier each have one.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <svg class="icon card-icon" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg>
+          <div class="subhead">Operates, and then proves it</div>
+          <div class="cardbody">The platform runs the building rather than advising on it, and the savings are verified independently rather than asserted. On the published material, no other platform does both.</div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:14px;"><b>What sits behind it:</b> 76 granted patents, 15+ years of research and development, $100m+ invested, and 10,000+ building datasets across 253 cities and 10+ asset classes.</div>
+      <p class="footer-note">Competitor material reviewed 20 September 2026. Nearest neighbour is PassiveLogic, separated by cold-start, heterogeneous, whole-building modelling.</p>
+    </div>
+    <div class="foot">© Janus Digital Global FZE, 2026</div>
+  </section>
+
+  <!-- ===== 05 UK MARKET ===== -->
+  <section class="slide">
+    <div class="logo"></div>
+    <div class="slide-body">
+      <div class="eyebrow">The UK market</div>
+      <h2 class="title">1,656,000 non-domestic buildings against a 2031 deadline</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">Minimum energy efficiency standards require EPC 'B' by 2031 and the economy is committed to net zero by 2050. Owners have to act on assets they cannot independently measure today.</p>
+      <div class="cols" style="margin-top:16px;">
+        <div class="card" style="--card-accent:var(--navy-text);">
+          <div class="pill">Annual pool</div>
+          <div class="bignum">£36B</div>
+          <div class="cardbody">Commercial electricity spend a year across the UK non-domestic stock.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--brand-orange);">
+          <div class="pill">Full capture</div>
+          <div class="bignum">£6.4B</div>
+          <div class="cardbody">Value of the savings available if the whole stock were running on the platform, of which approximately £3.2B is the recovery pool.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <div class="pill">Share of recovery pool</div>
+          <div class="bignum">£0.64B</div>
+          <div class="cardbody">At 10% of the recovery pool, rising to £3.20B at 50%. This is the line the round is raised against.</div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:14px;"><b>What it looks like on one asset:</b> a building with a £1M annual electricity bill saves approximately £290K a year, of which approximately £203K is retained by the owner and the balance is the Janus Digital share.</div>
+    </div>
+    <div class="foot">© Janus Digital Global FZE, 2026</div>
+  </section>
+
+  <!-- ===== 06 REVENUE ARCHITECTURE ===== -->
+  <section class="slide">
+    <div class="logo"></div>
+    <div class="slide-body">
+      <div class="eyebrow">How the revenue compounds</div>
+      <h2 class="title">Design, construct, operate: three revenue lines, not one</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">Each stage of an asset's life carries its own commercial model and its own revenue timing, instead of everything being lumped into one service at the end.</p>
+      <div class="cols" style="margin-top:16px;">
+        <div class="card" style="--card-accent:var(--navy-text);">
+          <div class="pill">Design · first revenue</div>
+          <div class="subhead">Software subscription</div>
+          <div class="cardbody">A self-service model for architects and civil engineers: compliant proposals and tender responses in days rather than 6 to 8 weeks, against roughly US$20,000 of manual labour per bid. US$500 to US$1,000 a month.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--blue);">
+          <div class="pill">Construct · good revenue</div>
+          <div class="subhead">Per-building service</div>
+          <div class="cardbody">Generated building information modelling for every building, new build and retrofit, sold in tiers from exterior look and feel through to project-management grade as the asset moves towards operation.</div>
+        </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <div class="pill">Operate · continuous revenue</div>
+          <div class="subhead">Profit share for the life of the asset</div>
+          <div class="cardbody">Agentic operation of energy, plant and services. High touch to first revenue at three to six months, then delivered through certified partners rather than our own headcount.</div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:14px;"><b>Why the margin holds:</b> every task is routed by the Janus Digital Platform to either the physics model or a frontier language model, and every answer is grounded in the knowledge bank. Swapping in a new frontier model costs no new research and development.</div>
+    </div>
+    <div class="foot">© Janus Digital Global FZE, 2026</div>
+  </section>
+
+  <!-- ===== 07 THE ROUND ===== -->
+  <section class="slide">
+    <div class="logo"></div>
+    <div class="slide-body">
+      <div class="eyebrow">The round</div>
+      <h2 class="title">£5M at £50 a share, into the Cayman holding company</h2>
+      <p class="lead" style="max-width:none;width:100%;margin-top:8px;">The round funds UK delivery in the window between a signed proof of concept and the first independently verified payment.</p>
+      <div class="cols" style="margin-top:16px;">
+        <div class="card" style="--card-accent:var(--brand-orange);">
+          <div class="pill">Target</div>
+          <div class="bignum">£5M</div>
+          <div class="cardbody">At £50 a share.</div>
         </div>
         <div class="card" style="--card-accent:var(--navy-text);">
-          <div class="pill">Form two</div>
-          <div class="subhead">Lesson</div>
-          <div class="cardbody">The taught form, generated with your screens and your data.</div>
+          <div class="pill">Minimum ticket</div>
+          <div class="bignum">£1M</div>
+          <div class="cardbody">20,000 shares.</div>
         </div>
-        <div class="card" style="--card-accent:var(--brand-orange);">
-          <div class="pill">Form three</div>
-          <div class="subhead">Assessment item</div>
-          <div class="cardbody">The question that proves the engineer understood it.</div>
+        <div class="card" style="--card-accent:var(--blue);">
+          <div class="pill">Structure</div>
+          <div class="subhead" style="font-size:17px;margin-top:2px;">Cayman holding company</div>
+          <div class="cardbody">Janus Digital runs as a local company in each market, under the group parent, with decision making in Dubai.</div>
         </div>
-        <div class="card" style="--card-accent:var(--brand-orange);">
-          <div class="pill">Form four</div>
-          <div class="subhead">Practical task</div>
-          <div class="cardbody">The task they must perform on the live platform to pass.</div>
-        </div>
-      </div>
-      <div class="callout" style="margin-top:14px;"><b>The orchestrator</b> sequences every module, carries each learner from one session to the next, and issues certification only on read-back from the platform.</div>
-    </div>
-    <div class="foot">© Janus Digital Global FZE, 2026</div>
-  </section>
-
-  <!-- ===== 06 LAYER THREE ===== -->
-  <section class="slide">
-    <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow">Layer three · learning units</div>
-      <h2 class="title">Every teach step has an assess twin</h2>
-      <p class="lead" style="max-width:none;width:100%;">Each platform domain carries its own learning units. A unit teaches one capability and then proves it, so competence is recorded at the level of the task rather than the course.</p>
-      <div class="stack" style="margin-top:14px;flex:1;">
-        <div class="cols">
-          <div class="card" style="--card-accent:var(--navy-text);padding:12px 14px;">
-            <div class="subhead">Organisation and permissions</div>
-            <div class="cardbody">Roles, personnel and who is allowed to do what.</div>
-          </div>
-          <div class="card" style="--card-accent:var(--navy-text);padding:12px 14px;">
-            <div class="subhead">Asset ledger</div>
-            <div class="cardbody">Asset classes, registration and data quality.</div>
-          </div>
-          <div class="card" style="--card-accent:var(--navy-text);padding:12px 14px;">
-            <div class="subhead">Asset risk</div>
-            <div class="cardbody">Risk points and the maintenance strategy behind them.</div>
-          </div>
-        </div>
-        <div class="cols">
-          <div class="card" style="--card-accent:var(--brand-orange);padding:12px 14px;">
-            <div class="subhead">Operations</div>
-            <div class="cardbody">Operating calendar and the standards the site runs to.</div>
-          </div>
-          <div class="card" style="--card-accent:var(--brand-orange);padding:12px 14px;">
-            <div class="subhead">Energy and carbon</div>
-            <div class="cardbody">Energy model, load binding and carbon reporting.</div>
-          </div>
-          <div class="card" style="--card-accent:var(--brand-orange);padding:12px 14px;">
-            <div class="subhead">Integrated data</div>
-            <div class="cardbody">Data sources, verification and what to do when they drift.</div>
-          </div>
+        <div class="card" style="--card-accent:var(--green);">
+          <div class="pill">Where it goes</div>
+          <div class="subhead" style="font-size:17px;margin-top:2px;">UK delivery capacity</div>
+          <div class="cardbody">Deployment and verification on the agreed UK assets, and the GB team carrying them.</div>
         </div>
       </div>
-      <p class="footer-note">Shared foundations, sign in, learner profile, content engine, site data reader, evidence capture and certificate issue, are built once and used by every domain.</p>
+      <p class="footer-note">Indicative terms. Full terms, structure and the data room are available on request.</p>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>
 
-  <!-- ===== 07 THE LOOP ===== -->
-  <section class="slide">
-    <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow">Why this is intelligent</div>
-      <h2 class="title">The engine improves with every cohort</h2>
-      <p class="lead" style="max-width:none;width:100%;">Conventional training repeats itself. This engine harvests each cohort: what learners got wrong sharpens the assessments, new tasks become new capabilities, and what the platform reveals deepens the product knowledge behind the curriculum.</p>
-      <svg viewBox="0 0 864 214" style="width:100%;height:auto;margin-top:14px;" role="img" aria-label="The cohort loop: product knowledge grounds the curriculum, which drives teaching on the live platform, certified by read-back, with the harvest feeding new content, sharper assessments and new capabilities back into the next cohort">
-        <defs>
-          <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="var(--navy-text)"/>
-          </marker>
-        </defs>
-
-        <rect x="0" y="10" width="150" height="62" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <rect x="0" y="10" width="4" height="62" fill="var(--navy-text)"/>
-        <text x="16" y="34" font-family="Poppins" font-size="11.5" font-weight="600" fill="var(--ink)">Product knowledge</text>
-        <text x="16" y="50" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">manuals and platform</text>
-        <text x="16" y="62" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">capability</text>
-
-        <rect x="178" y="10" width="150" height="62" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <rect x="178" y="10" width="4" height="62" fill="var(--navy-text)"/>
-        <text x="194" y="34" font-family="Poppins" font-size="11.5" font-weight="600" fill="var(--ink)">Curriculum built</text>
-        <text x="194" y="50" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">lessons, assessments</text>
-        <text x="194" y="62" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">and practical tasks</text>
-
-        <rect x="356" y="10" width="150" height="62" rx="5" fill="var(--callout-bg)" stroke="var(--brand-orange)"/>
-        <rect x="356" y="10" width="4" height="62" fill="var(--brand-orange)"/>
-        <text x="372" y="34" font-family="Poppins" font-size="11.5" font-weight="600" fill="var(--ink)">The engine teaches</text>
-        <text x="372" y="50" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">on your live platform,</text>
-        <text x="372" y="62" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">in your building</text>
-
-        <rect x="534" y="10" width="150" height="62" rx="5" fill="var(--callout-bg)" stroke="var(--brand-orange)"/>
-        <rect x="534" y="10" width="4" height="62" fill="var(--brand-orange)"/>
-        <text x="550" y="34" font-family="Poppins" font-size="11.5" font-weight="600" fill="var(--ink)">Certified by read-back</text>
-        <text x="550" y="50" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">the platform is the</text>
-        <text x="550" y="62" font-family="Roboto" font-size="9.5" fill="var(--body-grey)">only judge</text>
-
-        <rect x="712" y="10" width="150" height="62" rx="5" fill="var(--navy-text)"/>
-        <text x="728" y="34" font-family="Poppins" font-size="11.5" font-weight="600" fill="#FFFFFF">Harvest the cohort</text>
-        <text x="728" y="50" font-family="Roboto" font-size="9.5" fill="#AFC0D6">what worked, what did</text>
-        <text x="728" y="62" font-family="Roboto" font-size="9.5" fill="#AFC0D6">not, and what is new</text>
-
-        <path d="M154 41 L174 41" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah2)"/>
-        <path d="M332 41 L352 41" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah2)"/>
-        <path d="M510 41 L530 41" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah2)"/>
-        <path d="M688 41 L708 41" stroke="var(--navy-text)" stroke-width="1.4" fill="none" marker-end="url(#ah2)"/>
-
-        <path d="M787 76 L787 150 Q787 164 773 164 L89 164 Q75 164 75 150 L75 80" stroke="var(--navy-text)" stroke-width="1.6" fill="none" stroke-dasharray="6 5" marker-end="url(#ah2)"/>
-
-        <rect x="146" y="152" width="122" height="24" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <text x="207" y="168" text-anchor="middle" font-family="Roboto" font-size="10" fill="var(--body-grey)">new content</text>
-        <rect x="360" y="152" width="142" height="24" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <text x="431" y="168" text-anchor="middle" font-family="Roboto" font-size="10" fill="var(--body-grey)">sharper assessments</text>
-        <rect x="592" y="152" width="134" height="24" rx="5" fill="var(--card-bg)" stroke="var(--card-border)"/>
-        <text x="659" y="168" text-anchor="middle" font-family="Roboto" font-size="10" fill="var(--body-grey)">new capabilities</text>
-
-        <text x="432" y="200" text-anchor="middle" font-family="Roboto" font-size="10" font-style="italic" fill="var(--body-grey)">Each cohort is taught by a stronger engine than the one before it.</text>
-      </svg>
-    </div>
-    <div class="foot">© Janus Digital Global FZE, 2026</div>
-  </section>
-
-  <!-- ===== 08 WHAT YOU GET ===== -->
+  <!-- ===== 08 CLOSE ===== -->
   <section class="slide navy">
     <div class="logo"></div>
-    <div class="slide-body">
-      <div class="eyebrow" style="color:var(--brand-orange);">What you get</div>
-      <h2 class="title" style="color:#FFFFFF;">Your engineers, certified on your own building</h2>
-      <p class="lead" style="color:var(--navy-lead);max-width:none;width:100%;">Not a course library bolted onto the platform: a learning platform generated from your asset, held to your standards, and backed by evidence the platform itself produced.</p>
-      <div class="cols" style="margin-top:20px;">
-        <div class="card">
-          <div class="subhead" style="color:#FFFFFF;">A platform that is yours</div>
-          <div class="cardbody">Built from your configuration and your asset data, so what an engineer learns on Monday is what they operate on Tuesday.</div>
-        </div>
-        <div class="card">
-          <div class="subhead" style="color:#FFFFFF;">Certificates that mean something</div>
-          <div class="cardbody">Every certificate is backed by a task performed on the live platform and read back from it, not by a completion record.</div>
-        </div>
-        <div class="card">
-          <div class="subhead" style="color:#FFFFFF;">Capability that stays</div>
-          <div class="cardbody">Competence sits with your team, and the curriculum regenerates when the platform or the asset changes.</div>
-        </div>
-      </div>
-      <p class="footer-note" style="color:var(--navy-lead);">Next step: pick one asset and one role, and Janus Digital will stand up the first certification track against it.</p>
+    <div class="slide-body" style="justify-content:center;">
+      <div class="accent-bar"></div>
+      <div class="eyebrow" style="color:var(--brand-orange);">Next step</div>
+      <h2 class="hero" style="font-size:34px;">One named asset, one verified result,<br>then the portfolio conversation</h2>
+      <p class="lead" style="color:var(--navy-lead);max-width:none;width:100%;margin-top:14px;">William Aitken, Chief Executive, Janus Digital GB<br>Bonaventure Wong, Co-Founder and Global Chief Executive, Janus Digital Global</p>
     </div>
     <div class="foot">© Janus Digital Global FZE, 2026</div>
   </section>

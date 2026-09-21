@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane, rosa-wu, euclid-wong, joyce-woo]
 duration_min: 67
 fireflies_id: 01KTTGP2VHCEKR1QHEZPXNZRQ4
 audience: department
-departments: [office-of-ceo, marketing, pm, it-ops]
-dept_scope: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
+dept_scope: [it-ops, marketing, office-of-ceo, pm]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T13:21:04Z"

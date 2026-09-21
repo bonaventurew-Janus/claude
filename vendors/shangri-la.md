@@ -6,7 +6,7 @@ created: 2026-06-04
 updated: 2026-06-04
 status: active
 confidence: low
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-24-company-townhall-singapore-market-hiring, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2025-11-28-singapore-market-entry-investor-plan, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-04-singapore-setup-in-a-box, 2025-12-02-janus-digital-global-singapore-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-06-12-druul-proposals-reit-bd, 2026-05-12-marketing-ceo, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2025-11-28-singapore-market-entry-investor-plan, 2026-06-10-janus-obsidian-ai-architecture, 2026-06-04-singapore-setup-in-a-box, 2025-12-02-janus-digital-global-singapore-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-06-12-druul-proposals-reit-bd, 2026-05-12-marketing-ceo, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`

@@ -4,7 +4,7 @@ title: Price on outcomes at a 30% share of value created
 slug: outcome-based-thirty-percent-revenue-share
 created: 2026-06-26
 updated: 2026-06-26
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

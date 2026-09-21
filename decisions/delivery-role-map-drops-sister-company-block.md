@@ -4,7 +4,7 @@ title: "Sister-company block folded into the Janus delivery support team"
 slug: delivery-role-map-drops-sister-company-block
 created: 2026-07-30
 updated: 2026-07-30
-departments: [office-of-ceo, training, pm, it-ops]
+departments: [it-ops, office-of-ceo, pm, training]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong

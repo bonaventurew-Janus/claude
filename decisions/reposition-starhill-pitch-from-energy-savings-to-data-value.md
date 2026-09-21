@@ -4,7 +4,7 @@ title: "Reposition the Starhill pitch from energy savings to portfolio data valu
 slug: reposition-starhill-pitch-from-energy-savings-to-data-value
 created: 2026-06-30
 updated: 2026-06-30
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: rosa-wu

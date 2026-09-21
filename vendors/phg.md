@@ -10,7 +10,7 @@ sources: [2026-07-22-uk-expansion-endura-ai-partnership]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Phg
 

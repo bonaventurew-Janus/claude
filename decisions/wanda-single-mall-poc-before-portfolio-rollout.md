@@ -4,7 +4,7 @@ title: "Start the PAG/Wanda engagement with management-led discovery and a singl
 slug: wanda-single-mall-poc-before-portfolio-rollout
 created: 2026-07-07
 updated: 2026-07-07
-departments: [office-of-ceo, marketing, pm]
+departments: [marketing, office-of-ceo, pm]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

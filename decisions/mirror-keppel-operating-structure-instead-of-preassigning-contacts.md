@@ -4,7 +4,7 @@ title: "Mirror Keppel's operating structure rather than pre-assigning operationa
 slug: mirror-keppel-operating-structure-instead-of-preassigning-contacts
 created: 2026-06-22
 updated: 2026-06-22
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong

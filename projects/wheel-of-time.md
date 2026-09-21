@@ -6,7 +6,7 @@ created: 2026-07-21
 updated: 2026-07-21
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
 related: []
 audience: department

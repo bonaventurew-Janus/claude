@@ -6,11 +6,11 @@ created: 2026-09-18
 updated: 2026-09-18
 status: active
 confidence: low
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-18-singapore-funding-poc-strategy]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 # Oue Reit
 
@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
-- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
+- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

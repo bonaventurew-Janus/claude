@@ -4,7 +4,7 @@ title: "Pilot the certification programme in Singapore and make it mandatory"
 slug: certification-mandatory-singapore-pilot
 created: 2026-08-03
 updated: 2026-08-03
-departments: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong

@@ -7,7 +7,7 @@ updated: 2026-06-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-11-pj-platform-design-call-abandoned, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-11-pj-platform-design-call-abandoned, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-15-catchup-grey-b]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,20 +32,20 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
-- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
-  - Evidence: ount and terms are captured. - Depends / related: Depends on existing family investors, Steve Gray's incoming investor, and POC cost estimates for the UK and Singapore cohorts. - O
+- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+  - Evidence: if we have to go to multiple destinations? ## 🎯 This week - @bonaventure-wong Speak to Steve Gray tomorrow to position his role, using Keppel as the driver client. - @bonaventure-w
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
   - Evidence: plus a Starhill Global REIT meeting the following day. Hiring dominated the second half: Steve Gray incoming as Chief Platform Officer, an ex-AWS candidate named John being put on
-- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: s wedge is LP pressure on GPs' AI strategy, which Mubadala confirmed it expects. Incoming Steve Gray (arriving the 27th) will own the platform front end and disrupt BIM, claiming a
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
   - Evidence: rd Chartered) to own Singapore then UK infrastructure, a chief platform officer candidate Steve Gray (10+ years Electronic Arts, 10 years building Tencent's gaming division), a fra
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
+- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+  - Evidence: ount and terms are captured. - Depends / related: Depends on existing family investors, Steve Gray's incoming investor, and POC cost estimates for the UK and Singapore cohorts. - O
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: s wedge is LP pressure on GPs' AI strategy, which Mubadala confirmed it expects. Incoming Steve Gray (arriving the 27th) will own the platform front end and disrupt BIM, claiming a
 - [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
   - Evidence: # Steve Gray Hiring and Keppel Strategy Catchup **Date:** 2026-07-21 **Attendees:** [[bonaventure-won
-- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
-  - Evidence: if we have to go to multiple destinations? ## 🎯 This week - @bonaventure-wong Speak to Steve Gray tomorrow to position his role, using Keppel as the driver client. - @bonaventure-w
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
   - Evidence: ledge-vault build as a separate consultancy line starting in Singapore. He announced that Steve Gray joins around September and has built a BIM model server that collapses digital-
 - [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`

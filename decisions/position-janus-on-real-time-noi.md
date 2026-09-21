@@ -4,7 +4,7 @@ title: "Position Janus on real-time, multi-source NOI"
 slug: position-janus-on-real-time-noi
 created: 2026-06-05
 updated: 2026-06-05
-departments: [office-of-ceo, marketing, pm, it-ops]
+departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 owner: andrew-soane
 sources: [2026-06-05-round-hill-fairfax-revised-deck]

@@ -4,7 +4,7 @@ title: "Singapore hiring onboards from January regardless of funding"
 slug: singapore-hiring-onboards-from-january
 created: 2026-09-18
 updated: 2026-09-18
-departments: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
