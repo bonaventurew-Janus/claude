@@ -1,7 +1,7 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-21T08:33:21Z",
+    "audit_ran_at": "2026-09-21T13:03:23Z",
     "fill_manifests_written": 39,
     "frozen_as_hand_edited": 18,
     "never_dispatched": 293,
@@ -14,7 +14,7 @@
   "failures": {
     "by_severity": {
       "error": 5,
-      "info": 1017,
+      "info": 1031,
       "warn": 33
     },
     "groups": [
@@ -79,16 +79,16 @@
         "summary": "Claude CLI headless sync failed"
       }
     ],
-    "issues_in_window": 1055,
+    "issues_in_window": 1069,
     "window_hours": 24
   },
-  "generated_at": "2026-09-21T08:33:31Z",
+  "generated_at": "2026-09-21T13:03:36Z",
   "lint": {
     "available": true,
     "errors": 21,
     "issue_rows": 291,
     "orphan_pages": 0,
-    "ran_at": "2026-09-21T08:33:29Z",
+    "ran_at": "2026-09-21T13:03:34Z",
     "rules": [
       {
         "count": 243,
@@ -336,7 +336,7 @@
       "info": 0,
       "warn": 1
     },
-    "ran_at": "2026-09-21T08:33:29Z",
+    "ran_at": "2026-09-21T13:03:34Z",
     "status": "warn"
   },
   "queue": {
@@ -351,9 +351,9 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 18059,
-    "last_run_finished_at": "2026-09-20T13:01:48Z",
-    "last_run_started_at": "2026-09-20T08:00:49Z",
+    "last_run_duration_seconds": 34,
+    "last_run_finished_at": "2026-09-21T08:02:04Z",
+    "last_run_started_at": "2026-09-21T08:01:30Z",
     "person": "bonaventure-wong",
     "phases_completed": [
       "2.5"
@@ -365,9 +365,9 @@
       "reason": "runtime-windows-acl-unprotected"
     },
     "skill_version": "v2.16.1",
-    "slow_fire": true,
-    "snapshot_at": "2026-09-21T08:01:31Z",
-    "watchdog_beat_at": "2026-09-21T07:54:13Z"
+    "slow_fire": false,
+    "snapshot_at": "2026-09-21T13:01:42Z",
+    "watchdog_beat_at": "2026-09-21T12:54:13Z"
   },
   "schema": 1,
   "vault": "<redacted>"
