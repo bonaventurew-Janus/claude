@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-04-01-uk-market, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-01-uk-market, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: [keppel-poc]
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Christina Ong appears across several meetings as part of the investor group anch
 
 ## Sources
 
+- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
   - Evidence: oyce introduced (Wong, who has a VCC and would be fund manager, and Emily Fung, sister of Christina Ong/Ong family); one is trying to squeeze in. (stated by @bonaventure-wong) - Th
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`

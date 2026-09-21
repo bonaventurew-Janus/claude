@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,9 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py`.)
-
----
-
-_Stub created from meeting [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] on 2026-09-21._
-_Mention context:_ named as the architecture practice Janus would want to trial the architect application with
+- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`

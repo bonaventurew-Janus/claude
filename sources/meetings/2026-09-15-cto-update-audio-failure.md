@@ -13,7 +13,7 @@ departments: [office-of-ceo, engineering]
 dept_scope: [office-of-ceo, engineering]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:20:18Z"
+parsed_at: "2026-09-21T08:22:36Z"
 parser_version: 5
 summary: "The scheduled CTO update between Bonaventure Wong and Jona never took place: the entire recording is repeated 'can you hear me' / 'I can't hear you' exchanges, one attempt to reopen the call on a new Google Meet link, and a closing suggestion to switch to WhatsApp"
 topics: [cto-update, audio-failure, no-content]

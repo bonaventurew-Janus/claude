@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -56,6 +56,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: ugh their NDA. - [ ] @matthew-s Arrange second-stage AI software developer interview with John Austin (owner confidence: medium) - Why: One of three first-stage candidates is promi
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
   - Evidence: countries. Separately, Bonaventure and Euclid noted the IT team is expected to report to John Austin as CTO from September once the appointment is confirmed after the Singapore mee
+- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
   - Evidence: 26-06-09-finance cannot progress entity-level bookkeeping alone. (stated by @ann-greed) - John Austin continues on the Mission Plus arrangement with no employment contract until he
 - [[2026-07-16-recruitment-org-planning-and-strategy-lunch]] — `sources/meetings/2026-07-16-recruitment-org-planning-and-strategy-lunch.md`

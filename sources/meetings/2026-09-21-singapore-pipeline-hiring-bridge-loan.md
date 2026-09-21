@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:20:19Z"
+parsed_at: "2026-09-21T08:22:36Z"
 parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring, near-term funding and an SME channel"
 topics: [singapore-pipeline, uk-cross-sell, poc-funding, bridge-loan, hiring-policy, fund-manager-gtm, sme-channel, university-certification]

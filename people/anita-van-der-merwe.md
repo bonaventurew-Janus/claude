@@ -9,7 +9,6 @@ confidence: medium
 audience: department
 departments: [hr, office-of-ceo]
 captured_by: claude
-sources: []
 related: [alexandra-micu]
 ---
 # Anita van der Merwe

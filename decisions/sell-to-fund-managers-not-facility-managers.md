@@ -36,3 +36,7 @@ Bonaventure found that facility managers frame AI narrowly as IoT and sensors an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`

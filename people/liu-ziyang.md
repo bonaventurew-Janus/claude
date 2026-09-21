@@ -9,7 +9,6 @@ confidence: high
 audience: department
 departments: [office-of-ceo, pm]
 captured_by: claude
-sources: []
 related: [bonaventure-wong, pm]
 ---
 # Liu Ziyang

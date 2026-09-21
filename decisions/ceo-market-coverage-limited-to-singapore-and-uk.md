@@ -36,3 +36,7 @@ Counterparties are increasingly treating Bonaventure as the only person they nee
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`

@@ -6,7 +6,7 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: []
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,9 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] on 2026-09-21._
-_Mention context:_ target university partner for architecture-faculty training and Janus certification
+- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`

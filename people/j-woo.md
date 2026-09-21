@@ -7,7 +7,7 @@ updated: 2026-01-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-meeting, 2026-01-30-janus-digital-singapore-cdd]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
   - Evidence: /view/01KJVZ586XGZ5BQT66M8W4NH5J) --- ## Summary Bonaventure (in the Dubai office) and J Woo (a Singapore-based contact handling Janus's SG setup) caught up amid a Middle East geop
+- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`

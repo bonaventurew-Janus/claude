@@ -10,7 +10,7 @@ confidence: high
 audience: department
 departments: [office-of-ceo]
 captured_by: claude
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-05-round-hill-fairfax-revised-deck, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-09-18-singapore-funding-poc-strategy, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-30-starhill-global-reit-platform-pitch, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-06-09-finance, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-05-peter-sawat-call-cut-short-rescheduled, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-09-09-platform-direction, 2026-09-08-finance, 2026-09-07-singapore-update, 2026-09-07-marketing-ceo, 2026-09-02-hb-tax-uae-uae-pass-login, 2026-06-04-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi, 2026-06-03-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi, 2026-05-08-stanley-meeting, 2026-09-08-janus-digital-sg, 2026-09-01-catch-up-with-desmond]
+sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-15-cto-update-audio-failure, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-09-18-singapore-funding-poc-strategy, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-30-starhill-global-reit-platform-pitch, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-06-09-finance, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-05-peter-sawat-call-cut-short-rescheduled, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
 related: [office-of-ceo, prime-radiant, janus-brain-bootstrap]
 ---
 # Bonaventure Wong
@@ -29,6 +29,16 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
 
 ## Sources
 
+- [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01M2MYTAQ656RAKGJG1TPKK18T) --- ## Summary Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in A
+- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+  - Evidence: - Dedupe search terms: keppel, brian, lunch, singapore visit, bonaventure - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): we'll invite them for lunch or dinne
+- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+  - Evidence: inal meeting](https://app.fireflies.ai/view/01M2FM1ZE4KCFFA3ZDTC2DEXVH) --- ## Summary Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-
+- [[2026-09-15-cto-update-audio-failure]] — `sources/meetings/2026-09-15-cto-update-audio-failure.md`
+  - Evidence: es.ai/view/01M208PFEV0993FX0VDDZAKDMJ) --- ## Summary The scheduled CTO update between Bonaventure Wong and Jona never took place: the entire recording is repeated 'can you hear me
+- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
+- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
 - [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
   - Evidence: ition of done: One short general-purpose REIT and asset-manager deck produced and sent to Bonaventure Wong and Joyce Woo. - Depends / related: Depends on existing white paper and p
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
@@ -39,10 +49,12 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
   - Evidence: 6-08-17 townhall; stakeholders Andrew Soane (hosting team), Michael Long (people/talent), Bonaventure Wong (sponsor). - Owner reasoning: First-person commitment from the recruitmen
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
   - Evidence: pp.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z) --- ## Summary Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certificatio
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KVG18H447B0XZ9Y4K1FEJ14E) --- ## Summary Bonaventure Wong reviewed a draft Keppel deck presented from the Dubai office room account ah
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
   - Evidence: discuss about any chance to do integration Partnership ## 🎯 This week - @AI Office and Bonaventure Wong Hold a working session on turning the standard credentials deck into a reusa
+- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
   - Evidence: nd before then. - Definition of done: Revised deck circulated to Andrew Soane, Rosa Wu, Bonaventure Wong and Euclid Wong before the 10 June client session, with every agreed change
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
@@ -55,6 +67,7 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KY44JJN6PCDQP9BV1W5HQ13P) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip and agreed th
 - [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
   - Evidence: TJS0XXXT) --- ## Summary First structured weekly CTO one-to-one between Jon Austin and Bonaventure Wong, run off a rough deck that Jon intends to become a rolling living document.
+- [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
   - Evidence: eflies.ai/view/01KY1GRCNCPGGM36DACQVEBAA8) --- ## Summary A one-to-one catchup between Bonaventure Wong (speaking through the Dubai office room account) and Steve Gray, covering bo
 - [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
@@ -79,6 +92,7 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
   - Evidence: ://app.fireflies.ai/view/01KYRX2ASYSP7EQ8VV880ZACCV) --- ## Summary Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that L
 - [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KWXSMCRT0RT8ZKP12F1JN1DD) --- ## Summary Bonaventure Wong, Andrew Soane and Rosa Wu pitched the Janus Digital / Persagy platform in pe
+- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KXD1DQVJPMPMHPNHAV7TP1M9) --- ## Summary Bonaventure Wong briefed the whole company on client and pipeline progress. Keppel has renewe
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
@@ -109,23 +123,3 @@ This top-level stub exists so that `[[bonaventure-wong]]` resolves as a vault pa
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KYRZS2NZT39H2R8VRE33TQAD) --- ## Summary Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ah
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
   - Evidence: inal meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B) --- ## Summary Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore ra
-- [[2026-09-09-platform-direction]] — `sources/meetings/2026-09-09-platform-direction.md`
-  - Evidence: # Platform direction **Date:** 2026-09-09 **Attendees:** Bonaventurew, Euclidw, Steveg, Rosaw, JDG-CR01 **Duration:** 12 min > This meeting has no transcript
-- [[2026-09-08-finance]] — `sources/meetings/2026-09-08-finance.md`
-  - Evidence: # Finance **Date:** 2026-09-08 **Attendees:** Anng, Bonaventurew **Duration:** 12 min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1
-- [[2026-09-07-singapore-update]] — `sources/meetings/2026-09-07-singapore-update.md`
-  - Evidence: # Singapore update **Date:** 2026-09-07 **Attendees:** Bonaventurew, Joycew **Duration:** 12 min **Fireflies:** [original meeting](https://app.fireflies.ai/v
-- [[2026-09-07-marketing-ceo]] — `sources/meetings/2026-09-07-marketing-ceo.md`
-  - Evidence: # Marketing -CEO **Date:** 2026-09-07 **Attendees:** Bonaventurew, Andrews, jdg-cr02@janusd.com **Duration:** 11 min **Fireflies:** [original meeting](http
-- [[2026-09-02-hb-tax-uae-uae-pass-login]] — `sources/meetings/2026-09-02-hb-tax-uae-uae-pass-login.md`
-  - Evidence: # HB Tax UAE UAE pass login **Date:** 2026-09-02 **Attendees:** Bonaventurew **Duration:** 11 min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1
-- [[2026-06-04-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi]] — `sources/meetings/2026-06-04-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi.md`
-  - Evidence: BAL HOLDINGS LIMITED: CT REGISTRATION DUE 24/05/2026 **Date:** 2026-06-04 **Attendees:** bonaventurew **Duration:** 11 min **Fireflies:** [original meeting](https://app.fireflies.a
-- [[2026-06-03-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi]] — `sources/meetings/2026-06-03-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi.md`
-  - Evidence: BAL HOLDINGS LIMITED: CT REGISTRATION DUE 24/05/2026 **Date:** 2026-06-03 **Attendees:** bonaventurew **Duration:** 9 min **Fireflies:** [original meeting](https://app.fireflies.ai
-- [[2026-05-08-stanley-meeting]] — `sources/meetings/2026-05-08-stanley-meeting.md`
-  - Evidence: # Stanley meeting **Date:** 2026-05-08 **Attendees:** bonaventurew@janusd.com, stanleyw@71capital.ae **Duration:** 16 min **Fireflies:** [original meeting](https://mee
-- [[2026-09-08-janus-digital-sg]] — `sources/meetings/2026-09-08-janus-digital-sg.md`
-  - Evidence: # Janus Digtial SG **Date:** 2026-09-08 **Attendees:** Andrew Soane, Bonaventurew, Joycew, Rosaw, Aadisusanto, Anicholson, Eli **Duration:** 15 min ## Transcript [View i
-- [[2026-09-01-catch-up-with-desmond]] — `sources/meetings/2026-09-01-catch-up-with-desmond.md`
-  - Evidence: # catch up with Desmond **Date:** 2026-09-01 **Attendees:** Bonaventurew **Duration:** 12 min ## Transcript [View in Fireflies](https://app.fireflies.ai/view/01

@@ -6,7 +6,7 @@ created: 2026-09-16
 updated: 2026-09-16
 status: active
 confidence: low
-sources: []
+sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,9 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-
----
-
-_Stub created from meeting [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] on 2026-09-16._
-_Mention context:_ named as an example of the UK real-estate market the local entity would sell savings into
+- [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`

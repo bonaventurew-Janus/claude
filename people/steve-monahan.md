@@ -7,7 +7,7 @@ updated: 2026-05-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-05-05-singapore-market]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-05-05-singapore-market, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: (background across PlayStation, desktop and mobile, with about ten years at Tencent), and Steve Monahan has been asked to join as CFO on the strength of his capital-and-time work a
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
   - Evidence: tion shifted to real-time portfolio visibility - Vendor: [[dbs]] — courting CFO candidate Steve Monahan - Vendor: [[honeywell]] — cited as an example BMS/model vendor Janus benchma
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

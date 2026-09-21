@@ -13,7 +13,7 @@ departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm,
 dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:20:19Z"
+parsed_at: "2026-09-21T08:22:36Z"
 parser_version: 5
 summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]

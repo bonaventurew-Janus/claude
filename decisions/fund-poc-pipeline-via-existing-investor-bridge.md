@@ -36,3 +36,7 @@ The UK and Singapore POCs are the entry point to both markets and Bonaventure ju
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`

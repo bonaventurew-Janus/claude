@@ -36,3 +36,7 @@ The counterparty stated it has no real estate portfolio and does not do real est
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
