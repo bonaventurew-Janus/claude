@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Drop Ivan as the Singapore commercial candidate
 
 ## Decision

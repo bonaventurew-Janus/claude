@@ -7,7 +7,7 @@ updated: 2026-08-31
 status: active
 confidence: low
 sources: [2026-07-16-country-head-commercial-sg-first-interview]
-related: [vault-maintenance-review]
+related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -27,13 +27,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Notes
 
 (Pricing, contact owner, integration touchpoints, gotchas.)
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-monetary-authority-of-singapore.md`
-
-Answer is required:
-
 ## Sources
 
 - [[2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`

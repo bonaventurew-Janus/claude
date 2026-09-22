@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # No-cost three-building discovery, with KPI-gated POCs
 
 ## Decision

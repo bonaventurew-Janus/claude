@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Ship the architect application as a paid B2B professional product
 
 ## Decision

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: [ecosystem-partners, outcome-based-model]
+related: [ecosystem-partners]
 confidence: high
 ---
 

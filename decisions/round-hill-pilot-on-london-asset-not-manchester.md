@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Push Round Hill toward a London asset, not the Manchester property
 
 ## Decision

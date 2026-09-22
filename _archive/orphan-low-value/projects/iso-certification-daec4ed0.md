@@ -1,9 +1,9 @@
 ---
 type: project
-title: Janus Brain
-slug: janus-brain
-created: 2026-05-11
-updated: 2026-05-11
+title: Iso Certification
+slug: iso-certification
+created: 2026-07-27
+updated: 2026-07-27
 status: active
 owner: bonaventure-wong
 departments: []
@@ -12,7 +12,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-# Janus Brain
+# Iso Certification
 
 Project stub. Replace this notice with real content as the project develops.
 
@@ -36,3 +36,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Related projects
 
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+
+---
+
+Archived by orphan curator: isolated empty project stub

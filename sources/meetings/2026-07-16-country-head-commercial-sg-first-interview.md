@@ -116,7 +116,6 @@ First-round interview between Bonaventure Wong (joining from the Dubai office ro
 - Vendor: [[keppel]] — anchor client and commercial joint-venture partner; discussed throughout
 - Vendor: [[oue-reit]] — Singapore REIT already in discussion, named as a live relationship to convert commercially
 - Vendor: [[starhill-global]] — Singapore REIT (YTL) in discussion, named as a live relationship to convert commercially
-- Vendor: [[monetary-authority-of-singapore]] — engaged on the carbon-credit exchange and device provenance as an anti-greenwashing control
 - Vendor: [[green-mark]] — Singapore sustainability regulator; Janus proposing monthly verification in place of five-year audits
 - Vendor: [[jll]] — named among Singapore POC targets
 - Vendor: [[accor]] — named among Singapore POC targets

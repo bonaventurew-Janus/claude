@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Widen Singapore hiring to PRs and non-Singaporeans
 
 ## Decision
