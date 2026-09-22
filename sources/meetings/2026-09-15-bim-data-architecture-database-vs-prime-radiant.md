@@ -8,6 +8,8 @@ captured_by: bonaventure-wong
 attendees: [steve-gray, bonaventure-wong]
 duration_min: 24
 fireflies_id: 01M2J2VJY1NHQPFEVY7ZSVAN5N
+alt_ids: [01M28XK5Y2238XX7WFFQHWPSTC]  # parallel Fireflies capture of the same call (22.1m, bonaventurew joined)
+meeting_link: "https://meet.google.com/qrc-ftjh-pmd"
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
