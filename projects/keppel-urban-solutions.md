@@ -7,7 +7,7 @@ updated: 2026-07-21
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-22-keppel-transition-deck-review, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-22-keppel-transition-deck-review, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`

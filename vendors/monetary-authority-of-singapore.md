@@ -6,7 +6,7 @@ created: 2026-08-31
 updated: 2026-08-31
 status: active
 confidence: low
-sources: []
+sources: [2026-07-16-country-head-commercial-sg-first-interview]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-monetary-authority-of-singapore.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`

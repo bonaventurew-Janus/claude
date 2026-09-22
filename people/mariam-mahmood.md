@@ -47,7 +47,6 @@ HR Manager — Human Resources department. Coordinates hiring processes (includi
 
 - [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
-  - Evidence: ng application form, carrying the currently open roles. - Depends / related: Depends on Mariam Mahmood (HR) for role content and on the pending recruiter platform; relates to the c
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
@@ -55,17 +54,14 @@ HR Manager — Human Resources department. Coordinates hiring processes (includi
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: anusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-  - Evidence: w]], [[joycew]], [[sunshine-v]], [[wissam-e]], [[andreyt]], [[lysanderl]], [[spike-z]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[dhyeym]], [[matthewl]], [[emmam]], [[henry
 - [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
-  - Evidence: is complete to roughly 98-99% and cannot go live until HR, specifically Theresa Wong and Mariam Mahmood, approve the remaining small items. (blocks: [[hr-management-platform]]; own
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-  - Evidence: view. - Depends / related: Andrew Soane's Friday screening notes; Mike's manual review; Mariam Mahmood's original rubric; single-platform choice. - Owner reasoning: Direct delegati
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
@@ -85,7 +81,6 @@ HR Manager — Human Resources department. Coordinates hiring processes (includi
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
 - [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
-  - Evidence: (currently on Hostinger dev server; needs IT-Ops to bring up production instance) - [ ] @Mariam Mahmood Send recruiting requisition form to Bonaventure for JD approval (prerequisit
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`

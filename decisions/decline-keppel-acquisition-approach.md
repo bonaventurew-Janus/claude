@@ -6,7 +6,7 @@ created: 2026-06-26
 updated: 2026-06-26
 departments: [office-of-ceo]
 status: resolved
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-26-peter-sawaqed-investor-legal-hire-call]
 related: []
 audience: ceo-only
 sensitivity: dept
@@ -39,4 +39,5 @@ Selling now would price the company on its current footprint rather than on the 
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

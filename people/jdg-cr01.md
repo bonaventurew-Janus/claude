@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-pj-meeting, 2026-06-17-it-meeting, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-meeting]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-pj-meeting, 2026-06-17-it-meeting, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
+- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

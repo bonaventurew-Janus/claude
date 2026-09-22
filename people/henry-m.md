@@ -48,7 +48,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-  - Evidence: list, first day, previously the SME for global technical recruitment at Baker Hughes) and Henry M (platform reliability engineer owning AWS resources and system stability, and the
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

@@ -33,4 +33,3 @@ As of 2026-04-03, Bloxham is not yet a direct Janus contact — he was named by 
 
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
-  - Evidence: working-capital investor per market. Meyer offered to make friendly introductions (JLL's Richard Bloxham, Accor strategy/Orient Express CEO, public REITs) and advised layering vert

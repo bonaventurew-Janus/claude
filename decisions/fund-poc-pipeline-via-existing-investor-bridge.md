@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Fund the POC pipeline with a bridge from existing investors
 
 ## Decision

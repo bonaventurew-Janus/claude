@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-  - Evidence: troduction call between Janus (Bonaventure Wong, with William Aitken of ACRS Capital) and David Brueckmann, a Frankfurt-based Permira services-deals partner, to explore European ma

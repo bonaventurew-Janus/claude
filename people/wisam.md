@@ -41,7 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
-  - Evidence: plan anyway. ## 🎯 This week - @joyce-woo Continue working the roundtable logistics with Wisam over Slack, including the recording setup, now that Bonaventure has ruled out paying G
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
   - Evidence: r the Q4 Singapore event (raised by @bonaventure-wong; owner confidence: medium) - Why: Wisam had a verbal green light for Artemis Grill but no official confirmation, holding up th
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`

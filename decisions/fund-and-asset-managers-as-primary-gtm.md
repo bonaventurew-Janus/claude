@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Target fund and asset managers as the primary go-to-market
 
 ## Decision

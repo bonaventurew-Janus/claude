@@ -7,7 +7,7 @@ updated: 2026-06-16
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-24-ceo-knowledge-platform-commercialization, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -45,6 +45,7 @@ Answer is required:
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
 - [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`

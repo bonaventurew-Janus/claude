@@ -12,7 +12,6 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 ---
-
 # Bim Digital Twin
 
 Project stub. Replace this notice with real content as the project develops.

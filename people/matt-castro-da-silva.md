@@ -44,4 +44,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-  - Evidence: in a year ## Action items - [ ] @jon-austin Slack Bonaventure and Theresa to close off Matt Castro da Silva AI-hiring request (due: 2026-09-01) - Why: Matt Castro da Silva requeste

@@ -42,9 +42,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`
-  - Evidence: Andrew Soane and Rosa Wu pitched the Janus Digital / Persagy platform in person to PAG's Victor Chu (managing director, operations) and Kenneth from PAG's investment team, with Dr
 - [[2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
-  - Evidence: Claude Cowork agent has been rewriting his author bio and drafting an unrelated email to Victor Chu, which is the argument for moving execution to the cloud. The next 30 days are r
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
 - [[2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
   - Evidence: e agent has started rewriting his author bio and drafting an unrelated follow-up email to Victor Chu, with no one holding remote access to fix it. The next 30 days are reserved for

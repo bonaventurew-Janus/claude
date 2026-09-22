@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-01-01-wanda-saas-deal-white-label-strategy, janus-project-handover, janus-knowledge-handover, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-04-13-marketing, 2026-04-08-bonaventureahmed, janus-thread-handoff]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-01-01-wanda-saas-deal-white-label-strategy, janus-project-handover, janus-knowledge-handover, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-04-13-marketing, 2026-04-08-bonaventureahmed, janus-thread-handoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`

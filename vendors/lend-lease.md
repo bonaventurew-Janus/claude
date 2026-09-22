@@ -6,7 +6,7 @@ created: 2026-09-01
 updated: 2026-09-01
 status: active
 confidence: low
-sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-09-01-cto-update-singapore-poc-bim-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

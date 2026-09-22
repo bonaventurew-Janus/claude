@@ -33,4 +33,3 @@ As of 2026-05-11, Rishipal Singh is known to Janus as the connector behind the i
 ## Sources
 
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: bal CEO, from a CTO background) and Jono Austin, an external CTO candidate, connected via Rishipal Singh at Mission Plus. Bonaventure gave extensive background: Janus was decoupled

@@ -45,7 +45,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `sources/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`
-  - Evidence: p.fireflies.ai/view/01KMMGMAMDX0X1GY0FHS8A94HW) --- ## Summary Bonaventure Wong walked Simon Tarskih (an ISO/management-system candidate) through the company's expansion situation
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

@@ -48,16 +48,10 @@ External advisor: Morgan Stanley banker evaluating and advising on Janus's valua
 ## Sources
 
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-  - Evidence: ac private equity team has exited and agreed to work with Janus as a new PE company, with George Taylor supporting from the Morgan Stanley investment bank side. ## Decisions - [[ja
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-  - Evidence: o correlations such as lower insurance premiums. A Monday 7pm dinner near the Strand with George Taylor and Ewan Venters (chairman of Paul Smith, ex-Fortnum & Mason, head of the GR
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
-  - Evidence: text version the same afternoon; Bonaventure wants it to re-approach PAG, Morgan Stanley, George Taylor and a Mubadala contact. They agreed the supporting research does not prove A
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-  - Evidence: ndon mid-roadshow) and Jon Austin. Bonaventure gave a long investor and pipeline readout: George Taylor (Asia-Pac investment banking) is a candidate board addition, the JLL Global
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
-  - Evidence: ion Partners Capital (a consortium of founder family offices that institutionalised), met George Taylor who is contemplating investing but whose real hook is a strategy engagement
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and George Taylor, head of investment banking at Morgan Stanley, to test how Janus should be va
 - [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
   - Evidence: d by the Crown Prince); Charles facilitated an informal Bali meeting that went very well; George Taylor (IB) involved. Next targets: Brookfield and other infrastructure/real-estate

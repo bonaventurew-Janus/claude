@@ -6,7 +6,7 @@ created: 2026-06-24
 updated: 2026-06-24
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-24-company-townhall-singapore-market-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

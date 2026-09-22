@@ -7,7 +7,7 @@ updated: 2026-07-29
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-07-29-country-head-commercial-sg-second-interview]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
 - [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`

@@ -43,4 +43,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
   - Evidence: [andreyt]], [[lysanderl]], [[spike-z]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[dhyeym]], [[matthewl]], [[emmam]], [[henry-m]], [[matthews]], [[jona]], [[mikel]], [[jdg-c
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
-  - Evidence: *Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyeym-internal]] **Duration:** 88 min **Fireflies:** [original meeting](https://app.firef

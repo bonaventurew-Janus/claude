@@ -42,4 +42,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
-  - Evidence: # Peter Sawaqed Investor and Legal Hire Call **Date:** 2026-06-26 **Attendees:** [[peter-sawaqed]], [[bo

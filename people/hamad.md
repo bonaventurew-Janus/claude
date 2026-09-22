@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, janus-project-handover, janus-knowledge-handover, janus-digital-head-of-ai-native-jd, janus-digital-financial-controller-jd, janus-digital-chief-commercial-officer-jd, janus-digital-accountant-manager-jd, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, cto-jd1, janus-digital-slack-community-manager-jd, bim-modeler-digital-twin-specialist-jd, cto-jd-janus-digital-docx, janus-digital-slack-community-manager-jd-1, janus-digital-senior-devops-engineer-jd, janus-digital-human-resource-manager-jd, janus-digital-head-of-infrastructure-jd, janus-digital-bim-modeler-digital-twin-specialist-jd, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, janus-thread-handoff, janus-digital-uae-country-ceo-job-description, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, hamad-al-badi-aldhaheri-bio-260310-104356, janus-digital-uk-country-ceo-job-description, cto-jd-janus-digital, cto-jd-janus-digital-1]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, janus-project-handover, janus-knowledge-handover, janus-digital-head-of-ai-native-jd, janus-digital-financial-controller-jd, janus-digital-chief-commercial-officer-jd, janus-digital-accountant-manager-jd, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, janus-digital-slack-community-manager-jd, cto-jd1, bim-modeler-digital-twin-specialist-jd, cto-jd-janus-digital-docx, janus-digital-slack-community-manager-jd-1, janus-digital-senior-devops-engineer-jd, janus-digital-human-resource-manager-jd, janus-digital-head-of-infrastructure-jd, janus-digital-bim-modeler-digital-twin-specialist-jd, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, janus-thread-handoff, janus-digital-uae-country-ceo-job-description, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, hamad-al-badi-aldhaheri-bio-260310-104356, janus-digital-uk-country-ceo-job-description, cto-jd-janus-digital, cto-jd-janus-digital-1]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,9 +41,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
-  - Evidence: [[joyce-woo]] — hosting dinners and joining the Friday meetings in Singapore - Person: [[hamad]] — travelling to Singapore and relayed the chairman's request to meet in Hong Kong -
 - [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-  - Evidence: ow is still open. He also refused to send an acknowledgement letter to the former manager Hamad, explaining that the notice is addressed to Janus Digital represented by its then-ma
 - [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
   - Evidence: keholders **Leadership / internal** - **Bonaventure Wong** — Co-Founder & Global CEO - **Hamad Saeed Al Badi** — Co-Founder - **Joyce Woo** — Singapore CEO (40 yrs institutional ca
 - [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
@@ -58,9 +56,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: ming how real-world assets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
   - Evidence: tels meeting is still pending because the contact is away this week; Maybourne sits under Hamad bin Jassim's family office and his son works at QIA. - @bonaventure-wong Janus meets
-- [[cto-jd1]] — `people/bonaventure-wong/sources/laptop/docs/cto-jd1.md`
-  - Evidence: ming how real-world assets are managed, optimized, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
 - [[janus-digital-slack-community-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-slack-community-manager-jd.md`
+  - Evidence: ming how real-world assets are managed, optimized, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
+- [[cto-jd1]] — `people/bonaventure-wong/sources/laptop/docs/cto-jd1.md`
   - Evidence: ming how real-world assets are managed, optimized, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
 - [[bim-modeler-digital-twin-specialist-jd]] — `people/bonaventure-wong/sources/laptop/docs/bim-modeler-digital-twin-specialist-jd.md`
   - Evidence: ming how real-world assets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna

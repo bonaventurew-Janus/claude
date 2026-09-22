@@ -34,7 +34,6 @@ Dr Fu appears in two sources. In the 2026-05-11 discussion of Janus's per-market
 ## Sources
 
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
-  - Evidence: SAFE raise - Related existing tasks: USD 3 million SAFE raise - Dedupe search terms: dr fu, safe raise, investor outreach - Evidence: Joyce Woo: I'm gonna reach out to her again
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

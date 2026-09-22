@@ -6,7 +6,7 @@ created: 2026-02-19
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2025-11-17-janus-digital-group-meeting, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-03-25-rhc-janus, 2026-02-19-sweden-call, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-04-catch-up, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2025-11-17-janus-digital-group-meeting, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-03-25-rhc-janus, 2026-02-19-sweden-call, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-06-04-catch-up, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-04-21-marketing, 2026-04-08-bonaventureahmed, 2026-04-03-janus-intro, 2026-03-25-rhc]
 related: [rixos-saadiyat-island, janus-digital-case-study-03-hotels-hospitality-v3, poc-journey]
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,7 @@ A separate, corroborating detail from the same source: on at least one hotel eng
 
 ## Sources
 
+- [[2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`
 - [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`

@@ -32,7 +32,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-07-07-pag-wanda-commercial-ai-partnership-briefing]] — `sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing.md`
-  - Evidence: s Victor Chu (managing director, operations) and Kenneth from PAG's investment team, with Dr Jiang running a live platform demo. Janus positioned itself as a technology partner rat
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

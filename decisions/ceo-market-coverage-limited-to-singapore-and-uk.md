@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Limit CEO personal market coverage to Singapore and the UK
 
 ## Decision

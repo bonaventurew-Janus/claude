@@ -12,7 +12,6 @@ audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
 ---
-
 # Nus
 
 Vendor stub. Replace this notice with real content as you learn more.

@@ -32,4 +32,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
-  - Evidence: D02DHAZR266Q7AJ31) --- ## Summary Bonaventure Wong gave recruiters Tracy Flowerday and Alex Laurent an overview of Janus, a physics-based AI platform for building/asset optimizatio

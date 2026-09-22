@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-30-starhill-global-reit-platform-pitch, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-09-finance, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-09-platform-direction, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-12-finance, 2026-05-04-townhall, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-30-starhill-global-reit-platform-pitch, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-22-keppel-transition-deck-review, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-09-finance, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-09-platform-direction, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-07-10-finance-budget-entity-structure-review, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-04-singapore-setup-in-a-box, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-05-12-finance, 2026-05-04-townhall, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-05-20-adia-wanda, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-11-pj-platform-design-call-abandoned, 2026-08-27-certification-programme-ceo-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-09-01-south-point-poc-collateral-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-townhall, 2026-04-09-jll-ceo, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, adia-call-briefing-for-persagy, 2026-06-16-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-05-stanley, 2026-06-03-emma-mccall, 2026-06-03-dinner-difc, 2026-06-02-adia-wanda, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-14-adia, 2026-04-27-it-meeting, 2026-04-13-marketing, 2026-04-09-you-approval-is-required-for-payment, 2026-03-02-admin-support-meeting, 2026-03-01-emergency-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-manchester-asset, 2026-04-08-you-approval-is-required-for-payment]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,70 +40,47 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
 - [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
-  - Evidence: GW8) --- ## Summary Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong and Dhyey Mehta. Two security changes shipped: Microsoft Defender Antivirus is no
 - [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
-  - Evidence: ween Janus Digital (Joyce Woo, CEO Singapore, with platform and project delivery co-heads Euclid Wong and Rosa Wu dialling in from Dubai) and Starhill Global REIT, represented by J
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
-  - Evidence: sal deck for Fairfax, the two-block Manchester build-to-rent asset, joined by Rosa Wu and Euclid Wong from the Dubai office and by Joyce Woo. Janus pitched two value levers: OPEX r
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
-  - Evidence: efinition of done: Revised deck circulated to Andrew Soane, Rosa Wu, Bonaventure Wong and Euclid Wong before the 10 June client session, with every agreed change applied. - Depends
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: with their teams booked. - Depends / related: Depends on Rosa Wu and the delivery team, Euclid Wong for on-site support, and UK visas. - Owner reasoning: First-person commitment by
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: inition of done: Intro email sent to every UK counterpart met on the trip and shared with Euclid Wong, Rosa Wu and Andrew Soane. - Depends / related: Depends on the CEO's UK contac
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-  - Evidence: : UK Investor Trip and Hiring Update **Date:** 2026-08-17 **Attendees:** [[jdg-cr03]], [[euclidw]], [[theresaw]], [[michaelb]], [[bonaventurew]], [[rosaw]], [[joycew]], [[sunshine-
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
-  - Evidence: g between Janus Digital's leadership (Bonaventure Wong, Andrew Soane, Joyce Woo, Rosa Wu, Euclid Wong) and the senior Keppel Real Estate and Keppel Urban Solutions team led by Wong
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-  - Evidence: rmed by IT and categorised in Xero. - Depends / related: Depends on Andrey Timokhov and Euclid Wong. Related: Ann's Xero query clearance task. - Owner reasoning: Direct delegation
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
-  - Evidence: > labels in Fireflies so a reparse can resolve this cleanly. ## Summary Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK' (addressed in the room as '
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
-  - Evidence: r AI strategy is still being 'massaged' and their work is still automation. On logistics, Euclid Wong had already circulated three serviced-apartment options for six Dubai staff fr
 - [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
-  - Evidence: X2ASYSP7EQ8VV880ZACCV) --- ## Summary Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
-  - Evidence: g](https://app.fireflies.ai/view/01KWGXHXCBB13CJBE0VP4R2AGD) --- ## Summary Joyce Woo, Euclid Wong and Rosa Wu worked through the Singapore REIT pipeline after Joyce's meeting with
 - [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
-  - Evidence: n query them with correct answers returned. - Depends / related: Depends on Rosa Wu and Euclid Wong handing over the document set, on John getting vault access, and on the centrali
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
-  - Evidence: shed to developers before onboarding. - Depends / related: Depends on the Dubai office (Euclid Wong) and the developer hiring timeline; scoped to Dubai only for tax substance, per
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
-  - Evidence: edupe search terms: Henry, access closure, AWS, end of day check, back door - Evidence: Euclid Wong: Maybe Henry has to make sure. At the end of the day, is it closed? - [ ] @PJ Re
 - [[2026-09-09-platform-direction]] — `sources/meetings/2026-09-09-platform-direction.md`
   - Evidence: # Platform direction **Date:** 2026-09-09 **Attendees:** Bonaventurew, Euclidw, Steveg, Rosaw, JDG-CR01 **Duration:** 12 min > This meeting has no transcript available
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
-  - Evidence: ry and IT, ready to state in client materials. - Depends / related: Depends on Rosa Wu, Euclid Wong and John for delivery, BIM and AWS run-cost inputs. The CEO specified Singapore
 - [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
 - [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
-  - Evidence: l team. - Depends / related: Feeds the NDA distribution and CRM pipeline work named for Euclid Wong, Rosa Wu and Andrew Soane. - Owner reasoning: Explicit first-person commitment b
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
   - Evidence: # Janus Digital Leadership Group Meeting **Date:** 2025-11-17 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]],
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
-  - Evidence: QR6F71G39EZG4) --- ## Summary Bonaventure ran his standing IT/Operations check-in with Euclid Wong and the Dubai office IT staff (joined via the shared jdg-cr02 room account) short
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
-  - Evidence: s currently not enforced, and Ann will finish the July to December forecast after meeting Euclid Wong, Michael Bruck and Theresa Wong; the CFO, EA and head-of-office hires are defe
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-  - Evidence: ough the reference project's data-collection and processing steps. - Depends / related: Euclid Wong co-owns the walkthrough. The reference project name is garbled in the transcript
 - [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-  - Evidence: hts, cards or accounts are issued or transferred. - Depends / related: Uses the current Euclid Wong to Michael Bruck approver transfer as the pilot case; depends on HR producing th
 - [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-  - Evidence: ummary Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
@@ -112,3 +89,55 @@ Euclid attended the initial ADIA/Lei Hao introductory call on 22 April 2026 alon
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
   - Evidence: # Janus Digital 2026 Kickoff Strategy Briefing **Date:** 2026-01-05 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.c
+- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+  - Evidence: # Janus Digital Global Singapore Rollout Strategy **Date:** 2025-12-02 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janus
+- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+  - Evidence: # Janus Digital Group Meeting **Date:** 2025-11-25 **Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@
+- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
+- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
+- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
+  - Evidence: ao -- China team, ADIA. Sits on the Wanda board. Bonaventure Walt (Global CEO), Rosa Wu, Euclid Wong (Dubai) Initial introduction; explore ADIA-level support for the Wanda engageme
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
+- [[2026-06-03-dinner-difc]] — `sources/meetings/2026-06-03-dinner-difc.md`
+  - Evidence: # Dinner DIFC **Date:** 2026-06-03 **Attendees:** euclidw, theresaw, michaelb, anng, bonaventurew, andrews **Duration:** 9 min **Fireflies:** [orig
+- [[2026-06-02-adia-wanda]] — `sources/meetings/2026-06-02-adia-wanda.md`
+  - Evidence: # ADIA Wanda **Date:** 2026-06-02 **Attendees:** euclidw, jdg-cr01, bonaventurew, andrews **Duration:** 9 min **Fireflies:** [original meeting](ht
+- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-08-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-08-you-approval-is-required-for-payment.md`

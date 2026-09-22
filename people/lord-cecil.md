@@ -41,7 +41,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
-  - Evidence: hort selected for diversity and hopes it is the last POC round. Blackstone, introduced by Lord Cecil, was reported at 300 billion and roughly 20,000 UK properties including most of
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: er company. In the UK there are five POCs in discussion (Park Tower, Pinnacle, Grosvenor, Lord Cecil, the Astor family) plus introductions from the JLL global CEO and CBRE. Decisio
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

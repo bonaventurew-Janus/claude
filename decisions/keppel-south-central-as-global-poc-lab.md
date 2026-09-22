@@ -8,7 +8,7 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-29-townhall-keppel-win-global-rollout]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,5 @@ Keppel itself proposed using the ongoing POC to develop new features rather than
 
 ## Sources
 
+- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

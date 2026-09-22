@@ -46,7 +46,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
-  - Evidence: ly not a person). But the existing people/jdg-cr02.md page describes a named individual, 'M Meyer,' an Italian real-estate/investment-banking contact from an unrelated 2026-04-03 m
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
@@ -57,7 +56,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
 - [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
-  - Evidence: 2BRJCGGV8H06) --- ## Summary Introductory networking call between Bonaventure Wong and M Meyer, an Italian real-estate / investment-banking executive connected through Hamid's wife
 - [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
 - [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

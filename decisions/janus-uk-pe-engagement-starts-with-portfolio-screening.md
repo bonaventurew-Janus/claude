@@ -14,7 +14,6 @@ audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Start the PE relationship with portfolio-company screening, not the cap table
 
 ## Decision

@@ -41,4 +41,3 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
-  - Evidence: ccountability attributed to her in the second half — including the lease > signature with Basim and the Tuesday legal/payments session — **may actually be > Bonaventure's.** Confir
