@@ -6,8 +6,8 @@ slug: cmo-brief-brand-pillars
 created: 2026-05-24
 captured_by: bonaventure-wong
 audience: department
-sensitivity: confidential
-sensitivity_confidence: 0.92
+sensitivity: dept
+sensitivity_confidence: 0.9
 original_path: 'C:\Users\bonav\Downloads\CMO_Brief_Brand_Pillars.docx'
 original_size: 30572
 original_ext: .docx
@@ -15,7 +15,8 @@ category: docs
 extracted_with: pandoc
 extracted_at: "2026-06-04T12:52:20Z"
 language: en
-sensitivity_reason: "Internal CEO-to-CMO strategic brief containing Janus brand positioning decisions, pillar architecture debates, and pre-ADIA deck framing — commercially sensitive internal strategy document."
+sensitivity_reason: "Reclassified dept 2026-09-22: owner directive 2026-07-30 — the private/dept line is ARTIFACT TYPE, not topic. Company brand/strategy briefs stay dept-visible even when commercially sensitive; private/ is only for standalone personal-sensitive artifacts. Prior label (confidential, 0.92) was topic-based and contradicted audience: department."
+prior_sensitivity: confidential
 ---
 > **Related:** [[marketing]], [[office-of-ceo]]
 
