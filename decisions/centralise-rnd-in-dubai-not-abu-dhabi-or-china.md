@@ -17,7 +17,6 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: "fire-2026-09-22 — applier value-gate suppressed this page while emitting the wikilink; recovered by transcript reparse"
 ---
-
 # Centralise R&D in Dubai Rather Than Abu Dhabi or China
 
 ## Decision

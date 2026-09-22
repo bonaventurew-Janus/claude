@@ -83,4 +83,5 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`
 - [[vendors/gartner]] - `review/orphans/vendors-gartner.md`
 - [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
+- [[vendors/monetary-authority-of-singapore]] - `review/orphans/vendors-monetary-authority-of-singapore.md`
 - [[vendors/trafalgar-corporate]] - `review/orphans/vendors-trafalgar-corporate.md`

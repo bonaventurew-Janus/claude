@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-23-singapore-2]
+sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026-06-24-company-townhall-singapore-market-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
-- [[2026-06-23-singapore-2]] — `sources/meetings/2026-06-23-singapore-2.md`
+- [[2026-06-23-singapore-go-to-market-tender-route-and-investor-deck]] — `sources/meetings/2026-06-23-singapore-go-to-market-tender-route-and-investor-deck.md`
   - Evidence: rly-stage, one building; transition expected to qualify). - [ ] @bonaventure-wong Talk to Sharif today to chase Ratina (Bitia/Bitdeer) for the engineering/platform follow-up. - [ ]
+- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

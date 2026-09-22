@@ -2,7 +2,7 @@
 type: source
 source_type: meeting
 title: "Singapore go-to-market: town-council tender route and investor deck"
-slug: 2026-06-23-singapore-2
+slug: 2026-06-23-singapore-go-to-market-tender-route-and-investor-deck
 original_title: Singapore
 created: 2026-06-23
 captured_by: bonaventure-wong
@@ -23,6 +23,7 @@ summary: "Bonaventure Wong and Joyce Woo reviewed the Singapore go-to-market and
 topics: [singapore-go-to-market, town-council-tender-model, hdb-pricing, investor-relations, cap-table, local-shareholding-30pct, reit-pipeline, keppel, hospitality-pipeline]
 action_items_count: 8
 confidence_overall: 0.9
+renamed_from: 2026-06-23-singapore-2
 ---
 
 # Singapore go-to-market: town-council tender route and investor deck

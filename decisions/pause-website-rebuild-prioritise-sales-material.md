@@ -18,7 +18,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: "fire-2026-09-22 — applier value-gate suppressed this page while emitting the wikilink; recovered by transcript reparse"
 ---
-
 # Pause the Website Rebuild and Prioritise Sales Material
 
 ## Decision

@@ -17,7 +17,6 @@ captured_by: bonaventure-wong
 confidence: high
 recovered_by: "fire-2026-09-22 — applier value-gate suppressed this page while emitting the wikilink; recovered by transcript reparse"
 ---
-
 # Split R&D Into a Small Traditional Data Team and a Large AI-Native Team
 
 ## Decision
