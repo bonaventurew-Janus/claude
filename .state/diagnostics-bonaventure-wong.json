@@ -1,94 +1,44 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-22T13:19:15Z",
+    "audit_ran_at": "2026-09-23T08:24:38Z",
     "fill_manifests_written": 39,
     "frozen_as_hand_edited": 24,
     "never_dispatched": 291,
     "queued_last_run": 0,
     "still_template_like": 292,
     "stub_pages_total": 316,
-    "weak_stubs_never_filled": 192,
-    "weak_stubs_with_sources": 205
+    "weak_stubs_never_filled": 105,
+    "weak_stubs_with_sources": 117
   },
   "failures": {
     "by_severity": {
-      "error": 4,
-      "info": 1932,
-      "warn": 26
+      "info": 216,
+      "warn": 4
     },
-    "groups": [
-      {
-        "category": "extraction",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-22T08:08:44Z",
-        "last": "2026-09-22T08:08:44Z",
-        "phase": "phase-3",
-        "script": "fetch-fireflies.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "parallel-capture dedupe quarantined 9 substantive meetings whose designated keeper has no transcript and no vault page"
-      },
-      {
-        "category": "subagent",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-22T08:15:41Z",
-        "last": "2026-09-22T08:15:41Z",
-        "phase": "phase-3.5",
-        "script": "apply-meeting-digests.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "meeting subagent reported errors: 2026-06-05-finance.json"
-      },
-      {
-        "category": "subagent",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-22T08:16:00Z",
-        "last": "2026-09-22T08:16:00Z",
-        "phase": "phase-3.5",
-        "script": "apply-meeting-digests.py",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "meeting subagent reported errors: 2026-08-28-round-table-list.json"
-      },
-      {
-        "category": "classification",
-        "count": 1,
-        "details": "<redacted>",
-        "first": "2026-09-22T08:19:08Z",
-        "last": "2026-09-22T08:19:08Z",
-        "phase": "phase-6.6",
-        "script": "orchestrator",
-        "severity": "error",
-        "suggested_fix": "<redacted>",
-        "summary": "stub-fill skipped this fire: every high-evidence person stub has an unmerged identity twin"
-      }
-    ],
-    "issues_in_window": 1962,
+    "groups": [],
+    "issues_in_window": 220,
     "window_hours": 24
   },
-  "generated_at": "2026-09-22T13:19:27Z",
+  "generated_at": "2026-09-23T08:24:49Z",
   "lint": {
     "available": true,
-    "errors": 22,
-    "issue_rows": 257,
+    "errors": 11,
+    "issue_rows": 246,
     "orphan_pages": 0,
-    "ran_at": "2026-09-22T13:19:24Z",
+    "ran_at": "2026-09-23T08:24:46Z",
     "rules": [
       {
-        "count": 200,
-        "errors": 9,
+        "count": 198,
+        "errors": 7,
         "examples": [
           {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "message": "broken wikilink `[[some-project-slug]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+            "file": "people/<file>.md",
+            "message": "broken wikilink `[[sunshinev]]` \u2014 no note resolves to it (by slug, filename, or alias)"
           },
           {
-            "file": ".review-queue/<file>.md",
-            "message": "broken wikilink `[[...]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+            "file": "people/<file>.md",
+            "message": "broken wikilink `[[spikez]]` \u2014 no note resolves to it (by slug, filename, or alias)"
           }
         ],
         "rule": "wikilinks_resolve",
@@ -101,14 +51,6 @@
           {
             "file": "people/<file>.md",
             "issues": 7
-          },
-          {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "issues": 1
-          },
-          {
-            "file": ".review-queue/<file>.md",
-            "issues": 1
           }
         ]
       },
@@ -147,58 +89,6 @@
         ]
       },
       {
-        "count": 4,
-        "errors": 4,
-        "examples": [
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "message": "no frontmatter (missing leading '---' block)"
-          },
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "message": "no frontmatter (missing leading '---' block)"
-          }
-        ],
-        "rule": "frontmatter_present",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": ".agents/skills/coo-boards/references/<file>.md",
-            "issues": 3
-          },
-          {
-            "file": "inbox/charts-v3-build/research/<file>.md",
-            "issues": 1
-          }
-        ]
-      },
-      {
-        "count": 4,
-        "errors": 4,
-        "examples": [
-          {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "message": "missing required `type:` (for type `<unset>`)"
-          },
-          {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "message": "missing required `title:` (for type `<unset>`)"
-          }
-        ],
-        "rule": "required_fields",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "issues": 3
-          },
-          {
-            "file": ".review-queue/<file>.md",
-            "issues": 1
-          }
-        ]
-      },
-      {
         "count": 3,
         "errors": 0,
         "examples": [
@@ -225,32 +115,6 @@
         "errors": 2,
         "examples": [
           {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "message": "frontmatter missing `type:`"
-          },
-          {
-            "file": ".review-queue/<file>.md",
-            "message": "unknown type `review-proposal` (allowed: brief, client, concept, country, decision, department, index, lesson, meeting-link, moc, person, presentation, process, project, pulse, question, reference, sk"
-          }
-        ],
-        "rule": "type_set",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": ".agents/skills/coo-boards/<file>.md",
-            "issues": 1
-          },
-          {
-            "file": ".review-queue/<file>.md",
-            "issues": 1
-          }
-        ]
-      },
-      {
-        "count": 2,
-        "errors": 2,
-        "examples": [
-          {
             "file": "concepts/<file>.md",
             "message": "slug `drop-ivan-as-commercial-candidate` used in 2 files: concepts\\drop-ivan-as-commercial-candidate.md, decisions\\drop-ivan-as-commercial-candidate.md"
           },
@@ -268,6 +132,24 @@
           },
           {
             "file": "decisions/<file>.md",
+            "issues": 1
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "errors": 1,
+        "examples": [
+          {
+            "file": "inbox/charts-v3-build/research/<file>.md",
+            "message": "no frontmatter (missing leading '---' block)"
+          }
+        ],
+        "rule": "frontmatter_present",
+        "warnings": 0,
+        "worst_files": [
+          {
+            "file": "inbox/charts-v3-build/research/<file>.md",
             "issues": 1
           }
         ]
@@ -342,7 +224,7 @@
       "info": 0,
       "warn": 0
     },
-    "ran_at": "2026-09-22T13:19:25Z",
+    "ran_at": "2026-09-23T08:24:46Z",
     "status": "pass"
   },
   "queue": {
@@ -357,12 +239,13 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 18014,
-    "last_run_finished_at": "2026-09-22T13:01:09Z",
+    "last_run_duration_seconds": 18074,
+    "last_run_finished_at": "2026-09-22T13:02:09Z",
     "last_run_started_at": "2026-09-22T08:00:55Z",
     "person": "bonaventure-wong",
     "phases_completed": [
-      "2.5"
+      "2.5",
+      "4.5"
     ],
     "phases_failed": [],
     "runtime_protection": {
@@ -372,8 +255,8 @@
     },
     "skill_version": "v2.18.0",
     "slow_fire": true,
-    "snapshot_at": "2026-09-22T13:01:47Z",
-    "watchdog_beat_at": "2026-09-22T12:54:12Z"
+    "snapshot_at": "2026-09-23T08:00:50Z",
+    "watchdog_beat_at": "2026-09-23T07:54:12Z"
   },
   "schema": 1,
   "vault": "<redacted>"
