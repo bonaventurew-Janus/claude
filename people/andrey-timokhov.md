@@ -40,9 +40,9 @@ Internal Janus employee based in Dubai. Owns IT operational tasks including emai
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]],
+  - Evidence: janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, jdg-cr03, mariamm@janusd.com,
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd
+  - Evidence: janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, mariamm@janusd.com, anng@janusd.com,
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`

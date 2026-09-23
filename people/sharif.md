@@ -41,5 +41,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-23-singapore-go-to-market-tender-route-and-investor-deck]] — `sources/meetings/2026-06-23-singapore-go-to-market-tender-route-and-investor-deck.md`
-  - Evidence: rly-stage, one building; transition expected to qualify). - [ ] @bonaventure-wong Talk to Sharif today to chase Ratina (Bitia/Bitdeer) for the engineering/platform follow-up. - [ ]
+  - Evidence: rly-stage, one building; transition expected to qualify). - [ ] @bonaventure-wong Talk to Sharif today to chase Ratina (Bitia/Bitdeer) for the engineering/platform follow-up. - [
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

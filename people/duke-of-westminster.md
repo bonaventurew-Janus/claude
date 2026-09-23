@@ -38,12 +38,12 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 ## Sources
 
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: on building, and has repeatedly raised geopolitical sensitivity - Vendor: [[grosvenor]] — Duke of Westminster estate has asked Janus back to discuss a POC - Vendor: [[jll]] — globa
+  - Evidence: on building, and has repeatedly raised geopolitical sensitivity - Vendor: grosvenor — Duke of Westminster estate has asked Janus back to discuss a POC - Vendor: jll — global CEO of
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
   - Evidence: pital. - Definition of done: At least one of the Rubin brothers, Livingston brothers or Duke of Westminster has a confirmed meeting inside 3-7 August, and William has confirmed thi
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-  - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: [[grosvenor]] — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: [[jll]] — global
+  - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: grosvenor — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: jll — global CEO offe
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
 - [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
   - Evidence: private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us into that market with all the r

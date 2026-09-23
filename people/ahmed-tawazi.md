@@ -7,7 +7,7 @@ updated: 2026-05-11
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-06-04-catch-up, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-04-catch-up-am, 2026-05-11-meetingdiscussion-with-jon-austin-online]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`

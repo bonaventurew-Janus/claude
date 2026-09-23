@@ -56,8 +56,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: terms: Bronte, deterministic last mile, Michael Bruck, architecture pattern - Evidence: Jon Austin: they are 100 deterministic and they don't use AI to calculate the result basical
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-  - Evidence: # 90-day plan presentation - Jon Austin **Date:** 2026-05-26 **Attendees:** [[mariam-mahmood]], [[jono-austin]] **Duration:** 62
+  - Evidence: # 90-day plan presentation - Jon Austin **Date:** 2026-05-26 **Attendees:** mariam-mahmood, jono-austin **Duration:** 62
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-  - Evidence: # Discussion/Meeting with Jon Austin (11am SG time) **Date:** 2026-05-22 **Attendees:** [[bonaventure-wong]], [[mariam-mahmoo
+  - Evidence: # Discussion/Meeting with Jon Austin (11am SG time) **Date:** 2026-05-22 **Attendees:** bonaventure-wong,
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: # Meeting/Discussion with Jon Austin - (Online) **Date:** 2026-05-11 **Attendees:** [[bonaventure-wong]], [[mariam-mahmood]],
+  - Evidence: # Meeting/Discussion with Jon Austin - (Online) **Date:** 2026-05-11 **Attendees:** bonaventure-wong, mariam-mahmood,

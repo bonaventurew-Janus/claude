@@ -44,9 +44,9 @@ Internal teammate. On 2026-05-18, Jehad and Michael Bruck walked Bonaventure Won
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.co
+  - Evidence: lysander-liu, spike-z, jdg-cr03, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@janusd.com, henry-m,
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: nusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.co
+  - Evidence: nusd.com, lysander-liu, spike-z, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@janusd.com, henry-m,
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`

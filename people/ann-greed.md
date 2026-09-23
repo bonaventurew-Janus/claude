@@ -46,9 +46,9 @@ Ann is an internal teammate and the operational owner of Janus's finance stack. 
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: reyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
+  - Evidence: reyt@janusd.com, lysander-liu, spike-z, jdg-cr03, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@jan
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: usd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-l
+  - Evidence: usd.com, andreyt@janusd.com, lysander-liu, spike-z, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@jan
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`

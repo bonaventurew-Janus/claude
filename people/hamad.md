@@ -85,7 +85,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[janus-digital-chief-sales-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-sales-officer-jd.md`
   - Evidence: ming how real-world assets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
 - [[hamad-al-badi-aldhaheri-bio-260310-104356]] — `people/bonaventure-wong/sources/laptop/pdfs/hamad-al-badi-aldhaheri-bio-260310-104356.md`
-  - Evidence: > **Related:** [[abu-dhabi-investment-authority]] # Hamad Al Badi AlDhaheri Bio_260310_104356 _Extracted from `Downloads/Hamad Docs/Hamad Al Badi
+  - Evidence: > **Related:** abu-dhabi-investment-authority # Hamad Al Badi AlDhaheri Bio_260310_104356 _Extracted from `Downloads/Hamad Docs/Hamad Al Badi
 - [[janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
   - Evidence: ming how real-world assets are managed, optimised, and operated worldwide. Founded by Hamad Saeed Al Badi and Bonaventure Wong, Janus Digital was established to acquire and interna
 - [[cto-jd-janus-digital]] — `people/bonaventure-wong/sources/laptop/docs/cto-jd-janus-digital.md`

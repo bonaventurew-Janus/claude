@@ -45,8 +45,8 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
   - Evidence: sion > (`01KBEYSMZZ9MBBYD1YKDVBTJSA`, Euclid's notetaker) found that `SLK` is > **Sue K (`suek@janusd.com`) from ~06:19 to ~23:47** — she refers to Bonaventure > in the third perso
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid
+  - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong,
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]
+  - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, rosa-wu, euclid-wong, sue-lynn
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid
+  - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong,

@@ -6,7 +6,7 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-08-iso-implentation, 2026-06-04-catch-up, 2026-06-04-catch-up-am, 2026-06-11-meeting-discussion-with-jon, 2026-06-03-emma-mccall]
+sources: [2026-06-04-catch-up, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-05-18-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-08-iso-implentation, 2026-06-04-catch-up-am, 2026-06-11-meeting-discussion-with-jon, 2026-06-03-emma-mccall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,6 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
@@ -37,7 +38,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
-- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 - [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

@@ -50,9 +50,9 @@ HR Manager — Human Resources department. Coordinates hiring processes (includi
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: issame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym
+  - Evidence: issame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, jdg-cr03, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com,
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: anusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[spike-z]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym
+  - Evidence: anusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com,
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
@@ -85,4 +85,4 @@ HR Manager — Human Resources department. Coordinates hiring processes (includi
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-  - Evidence: connected Bonaventure and Jono - Person: [[mariam-mahmood]] — internal HR; meeting host (mariamm@janusd.com) - Vendor: [[keppel]] — running two autonomous POCs with Janus at Keppel
+  - Evidence: connected Bonaventure and Jono - Person: mariam-mahmood — internal HR; meeting host (mariamm@janusd.com) - Vendor: keppel — running two autonomous POCs with Janus at Keppel South C

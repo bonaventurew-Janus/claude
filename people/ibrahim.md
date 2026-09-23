@@ -43,4 +43,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
-  - Evidence: his offer is issued - Person: [[hamid]] — waiting on the Singapore trip dates before the Ibrahim meeting can be set - Person: [[ahmed]] — prospective senior hire to be approached,
+  - Evidence: his offer is issued - Person: hamid — waiting on the Singapore trip dates before the Ibrahim meeting can be set - Person: ahmed — prospective senior hire to be approached, with a

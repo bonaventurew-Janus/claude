@@ -31,7 +31,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: deliberately deferred until Alpan is on board - Person: [[ahmed]] — MIT PhD introduced by Li Dung, cited as fitting the technical hiring bar - Person: [[reuben-brothers]] — UK inve
+  - Evidence: deliberately deferred until Alpan is on board - Person: ahmed — MIT PhD introduced by Li Dung, cited as fitting the technical hiring bar - Person: reuben-brothers — UK investors o
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`

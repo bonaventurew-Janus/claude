@@ -49,4 +49,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-  - Evidence: # Certification Programme CEO Sync **Date:** 2026-08-27 **Attendees:** emmam@janusd.com, [[bonaventurew@janusd.com]], [[jdg-cr01]], [[emma-mccall]], [[bonaventure-won
+  - Evidence: # Certification Programme CEO Sync **Date:** 2026-08-27 **Attendees:** emmam@janusd.com, bonaventurew@janusd.com, jdg-cr01, emma-mccall,

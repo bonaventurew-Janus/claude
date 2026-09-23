@@ -32,4 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
-  - Evidence: # Singapore Market Entry and Investor Plan **Date:** 2025-11-28 **Attendees:** [[myjwoo@gmail.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[m
+  - Evidence: # Singapore Market Entry and Investor Plan **Date:** 2025-11-28 **Attendees:** myjwoo@gmail.com, michaelb@janusd.com, bonaventurew@janusd.com, bonaventure-wong,

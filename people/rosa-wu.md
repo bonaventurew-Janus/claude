@@ -83,7 +83,7 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
-  - Evidence: anusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]],
+  - Evidence: anusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, rosa-wu, sue-lynn-koo
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
 - [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
 - [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
@@ -95,11 +95,11 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
-  - Evidence: d.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[eucl
+  - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, bonaventure-wong, michael-bruck, euclid-wong,
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
-  - Evidence: anusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[sue-lynn]], [[mi
+  - Evidence: anusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, rosa-wu, euclid-wong, sue-lynn, michael-bruck,
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
-  - Evidence: anusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[theresa-wo
+  - Evidence: anusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, theresa-wong, rosa-wu
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
@@ -133,7 +133,7 @@ Since at least February 2026 Rosa has co-owned splitting the P-to-J handover wor
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
 - [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
-  - Evidence: s management and at the top of HR hiring rethink - Person: [[rosa-wu]] — listed attendee (rosaw@janusd.com), did not speak --- ## Transcript Raw transcript stays in Fireflies — fet
+  - Evidence: s management and at the top of HR hiring rethink - Person: rosa-wu — listed attendee (rosaw@janusd.com), did not speak --- ## Transcript Raw transcript stays in Fireflies — fetch v
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 - [[documentation-transfer-signoff-protocol-a-3-26-390p-1-1]] — `people/bonaventure-wong/sources/laptop/pdfs/documentation-transfer-signoff-protocol-a-3-26-390p-1-1.md`
   - Evidence: y (Final) Name / Position Dr. Jiang Jiang Entity Persagy Yang Yong Persagy Rosa Wu Janus Digital Bonaventure Wong Janus Digital Action Final authorisation of o

@@ -43,7 +43,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp
+  - Evidence: om, michaelb@janusd.com, bonaventurew@janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, jdg-cr03
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: om]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosa-wu]], [[joyce-woo]], [[sunshinev@janusd.com]], wissame@janusd.com, [[andreyt@janusd.com]], [[lysander-liu]], [[sp
+  - Evidence: om, michaelb@janusd.com, bonaventurew@janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z,
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`

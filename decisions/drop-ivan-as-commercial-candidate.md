@@ -3,13 +3,13 @@ type: decision
 title: Drop Ivan as the Singapore commercial candidate
 slug: drop-ivan-as-commercial-candidate
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-09-23
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
-related: []
+related: [advance-ivan-seah-to-singapore-ceo-interview]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

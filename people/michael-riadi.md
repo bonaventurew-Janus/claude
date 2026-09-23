@@ -41,4 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-  - Evidence: Janus will prove itself on before any Indonesian partnership - Vendor: [[lippo-group]] — Michael Riadi's group; Bonaventure was warned off doing business with them for Indonesia -
+  - Evidence: Janus will prove itself on before any Indonesian partnership - Vendor: lippo-group — Michael Riadi's group; Bonaventure was warned off doing business with them for Indonesia - Vend

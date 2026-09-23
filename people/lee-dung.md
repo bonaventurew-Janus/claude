@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-06-04-catch-up, 2026-06-05-stanley, 2026-04-07-bonaventureahmed]
+sources: [2026-06-04-catch-up, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-06-05-stanley, 2026-04-07-bonaventureahmed]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,11 +30,11 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 - [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
   - Evidence: : First-person commitment by Bonaventure, but the transcript garbles the names (Li Dung / Lee Dung, plus a separate mention of Ahmed), so the exact counterparty should be confirmed
 - [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
-- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`

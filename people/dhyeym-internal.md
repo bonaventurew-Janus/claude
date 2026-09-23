@@ -33,13 +33,13 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
-  - Evidence: reed]], [[simon-tarskih]], [[jdg-cr03]], [[sunshinev]], wissame@janusd.com, [[spikez]], [[dhyeym]] **Duration:** 61 min **Fireflies:** [original meeting](https://app.fireflies.ai/v
+  - Evidence: reed, simon-tarskih, jdg-cr03, sunshinev, wissame@janusd.com, spikez, dhyeym **Duration:** 61 min **Fireflies:** [original meeting](https://app.fireflies.ai/view/01
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
-  - Evidence: v-janusd-com]], [[wissam-e-wissame-janusd-com]], [[spike-z-spikez-janusd-com]], [[dhyey-m-dhyeym-janusd-com]] **Duration:** 77 min **Fireflies:** [original meeting](https://app.fir
+  - Evidence: v-janusd-com, wissam-e-wissame-janusd-com, spike-z-spikez-janusd-com, dhyey-m-dhyeym-janusd-com **Duration:** 77 min **Fireflies:** [original meeting](https://app.fireflies
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: ]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@jan
+  - Evidence: , mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@janusd.com, henry-m, matthew-s, jona@janusd.co
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-  - Evidence: ]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@jan
+  - Evidence: , mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrew-soane, dhyeym@janusd.com, matthew-lai, emmam@janusd.com, henry-m, matthew-s, jona@janusd.co
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-  - Evidence: [andreyt]], [[lysanderl]], [[spike-z]], [[mariamm]], [[anng]], [[jehada]], [[andrews]], [[dhyeym]], [[matthewl]], [[emmam]], [[henry-m]], [[matthews]], [[jona]], [[mikel]], [[jdg-c
+  - Evidence: [andreyt, lysanderl, spike-z, mariamm, anng, jehada, andrews, dhyeym, matthewl, emmam, henry-m, matthews, jona, mikel,
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

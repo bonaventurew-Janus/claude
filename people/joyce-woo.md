@@ -114,7 +114,7 @@ Named as the OUE REIT contact on the August 2026 client brief (`janus-oue-reit-v
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
   - Evidence: plicit next steps are a follow-up call (candidate-led Q&A, possibly meeting Singapore CEO Joyce Wu), then a written technical assessment, then potentially an offer. ## Decisions -
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
-  - Evidence: nusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]]
+  - Evidence: nusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, rosa-wu, theresa-wong
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
