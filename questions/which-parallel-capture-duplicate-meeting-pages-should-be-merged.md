@@ -60,3 +60,27 @@ coverage key is inert and every dedupe check silently falls back to id-only.
 ## Related
 
 - [[vault-maintenance-review]]
+## Update 2026-09-23 — root cause fixed, and nothing is missing
+
+**The bug is fixed.** `fetch-fireflies.py` read the Fireflies `duration` field
+(reported in **minutes**) against thresholds written in **seconds**, so the
+`dur_gap <= 120` guard meant "within 120 minutes" — true for almost any pair.
+Signal 1 collapsed to "two meetings starting within 300s are the same meeting",
+regardless of length or title. That is why `CTO update` was quarantined as a
+duplicate of `Finance` on 2026-09-22: different calls, same 06:00 start. The
+self-tests missed it because their fixtures were written in seconds.
+
+Three fixes landed: duration converts to seconds; keeper selection ranks on
+sentence count before duration (an empty capture can no longer evict a
+transcript); and Signal 1 now requires compatible titles.
+
+**No meeting is missing from the vault.** All 10 ids that had neither their own
+page nor a keeper page were audited: 6 are genuinely transcript-less at source
+(0–3 sentences, verified by direct fetch) and 4 are the same call as an
+already-published page, confirmed by start-time gap ≤ 600s and transcript
+cosine 0.931–0.959 — `2026-07-13` P-to-J weekly, `2026-07-27` Townhall,
+`2026-07-31` Joyce update, `2026-08-26` Bonaventure/Andrew. Evidence:
+`.state/fireflies-orphan-verdicts.json`.
+
+The 4–5 already-published duplicate **pairs** listed above are unaffected by
+the fix and still need the human merge described in this page.
