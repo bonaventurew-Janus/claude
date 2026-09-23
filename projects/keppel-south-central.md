@@ -6,7 +6,7 @@ created: 2026-07-16
 updated: 2026-07-16
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-07-16-country-head-commercial-sg-first-interview]
 related: []
 audience: department

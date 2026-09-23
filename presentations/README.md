@@ -21,3 +21,4 @@ Conventions:
 ## Relocation index
 
 Lines below are appended by guard-binaries when it relocates a deck here.
+- 2026-09-23 — `inbox\charts-v3-build\src\janus-competitor-charts.html` → `janus-competitor-charts.html`
