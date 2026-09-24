@@ -1,0 +1,34 @@
+---
+type: concept
+title: "Outcome Based Pricing"
+slug: outcome-based-pricing
+created: 2026-09-24
+updated: 2026-09-24
+status: active
+audience: department
+confidence: high
+created_by: concept-quality-review
+sources: [2026-03-25-rhc-janus, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-intro]
+related: []
+---
+
+# Outcome Based Pricing
+
+## Definition
+
+Outcome-based pricing is Janus's client-facing commercial mechanism: the client pays nothing unless Janus's platform delivers measurable savings, and Janus then takes an agreed percentage (consistently cited as roughly 30%) of the realized savings "delta" instead of charging a flat subscription or SaaS fee.
+
+## Why This Matters
+
+It is the single most repeated commercial claim across investor and prospect conversations and is central to how Janus differentiates itself from SaaS/BMS vendors. Consistent, accurate framing of it is essential in every pitch, job description, and investor deck.
+
+## Janus Examples
+
+- At the Round Hill Capital pitch, Janus "operates an outcome-based model taking a delta on savings... average savings delivered: ~29-30% on utilities, ~28% on labour, and ~33% on predictive maintenance."
+- In the CTO-candidate conversation with Jono Austin: "Janus uses an outcome-based pricing model rather than SaaS: it takes 30% of savings delivered while the operator keeps 70%." In the introductory call with M Meyer, Bonaventure described the same mechanism ("no savings, no fee; Janus takes ~30% of the saved Delta") citing 58% savings at the Saadiyat property as a concrete result.
+
+## Evidence
+
+- `sources/meetings/2026-03-25-rhc-janus.md`
+- `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+- `sources/meetings/2026-04-03-janus-intro.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Sue Lynn Koo, suek@janusd.com]
-sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-12-08-janus-digital-transition-singapore-sync, 2025-11-17-janus-digital-group-meeting, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting]
+sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy, 2025-12-08-janus-digital-transition-singapore-sync, 2025-11-17-janus-digital-group-meeting, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
   - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, rosa-wu, euclid-wong, sue-lynn
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
   - Evidence: d.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong,
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

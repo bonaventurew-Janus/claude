@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
+sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-09-23-singapore-country-head-commercial-interview-jan-lau]
 related: [2026-05-18-marketing-ceo, singapore-first-recruitment-strategy, hold-global-recruitment-focus-singapore, singapore-hiring, lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 ## Sources
 
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`

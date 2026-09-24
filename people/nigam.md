@@ -7,7 +7,7 @@ updated: 2026-02-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-06-pj-meeting]
+sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

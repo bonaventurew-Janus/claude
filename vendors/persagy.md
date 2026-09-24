@@ -6,7 +6,7 @@ created: 2025-11-17
 updated: 2025-11-17
 status: active
 confidence: low
-sources: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure]
+sources: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

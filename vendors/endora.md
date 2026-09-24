@@ -6,7 +6,7 @@ created: 2026-08-25
 updated: 2026-08-25
 status: active
 confidence: low
-sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync]
+sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro, 2026-08-27-certification-programme-ceo-sync, 2026-08-25-asset-owner-bd-call-singapore-indonesia]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[2026-08-25-asset-owner-bd-call-singapore-indonesia]] — `sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md`

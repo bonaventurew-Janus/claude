@@ -1,7 +1,7 @@
 ---
 type: source
 source_type: meeting
-title: P to J Transition CEO weekly meeting
+title: P to J Transition CEO Weekly Meeting
 slug: 2026-02-17-p-to-j-transition-ceo-weekly-meeting
 created: 2026-02-17
 captured_by: bonaventure-wong
@@ -12,24 +12,23 @@ audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
-sensitivity_confidence: 0.85
-sensitivity_reason: Internal weekly CEO transition sync covering operational and strategic topics; dept-visible without personal compensation or confidential financial data.
 task_tracker: none
-parsed_at: "2026-06-04T13:46:02Z"
-parser_version: 3
-summary: "Bonaventure walked Rosa Wu (and Euclid) through how to split the technical-transition workload ahead of an in-person session next week, proposing one owner for product/platform/code and another for training, documentation and project-delivery workflows, while keeping both in the loop to avoid silos"
-topics: [transition-handover, china-rd-team, outsourcing, hiring, technical-writer, ai-native, infrastructure, project-delivery]
-decisions: []
-action_items_count: 2
-confidence_overall: medium
-migrated_from: people/bonaventure-wong/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md
-canonicalized_at: "2026-07-15T11:16:10Z"
+parsed_at: "2026-09-24T13:19:33Z"
+parser_version: 5
+summary: "Bonaventure used the weekly transition slot, held over Chinese New Year with Rosa Wu dialling in from holiday, to set the operating structure for the China R&D handover rather than to review status"
+topics: [transition-handover, china-rd-team, outsourcing, hiring-constraints, technical-writer, ai-native, bilingual-platform, project-delivery]
+decisions: [two-track-split-of-china-transition-ownership, one-person-one-focused-task-staffing-rule, persegi-outsourcing-plus-seconded-janus-manager]
+action_items_count: 6
+confidence_overall: high
+original_title: P to J Transition CEO weekly meeting
+related: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
+child_meetings: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
 ---
 
-# P to J Transition CEO weekly meeting
+# P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-02-17
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[jdg-cr02]], [[dxb-wework-cr01]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[jdg-cr02-dxb-room]], [[dxb-wework-8-cr01-room]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPTK3BR44)
 
@@ -37,74 +36,159 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure walked Rosa Wu (and Euclid) through how to split the technical-transition workload ahead of an in-person session next week, proposing one owner for product/platform/code and another for training, documentation and project-delivery workflows, while keeping both in the loop to avoid silos. He laid out the China R&D plan: contracting an outsourced engineering team from Persegi in Shantou, hiring a Janus-side liaison fluent in technical English, and possibly bringing on a temporary devops freelancer, with the open issue of how to give that freelancer access to Janus's AWS infrastructure (preloaded laptop vs VPN). He flagged that the first HR hire joins this week and a head of infrastructure (envisioned to also run AI-native) is being recruited, both 3-4 week processes. A technical writer proficient in English and Mandarin was named the key near-term hire to convert documentation into flowcharts, with Rosa preferring an internal team member who can also do code review. Bonaventure framed the long-term vision of an AI-native, bilingual 'Uber of engineers' platform expanding across 10+ countries starting with UAE and Netherlands. No firm decisions were made on workload division, hires, or model; everything was deferred to next week's in-person meeting.
+Bonaventure used the weekly transition slot, held over Chinese New Year with Rosa Wu dialling in from holiday, to set the operating structure for the China R&D handover rather than to review status. He asked Rosa and Euclid to split the transition into two owned tracks - product, platform and code on one side, training, documentation and project-delivery workflow on the other - with no silos and each able to cover for the other, and required a definitive written ownership list for the in-person session the following week. He described the China delivery model: Persegi engaged as a contracted outsourcing service in Shantou with headcount and salaries documented, a separately hired Janus employee seconded in to manage the team, and a Dubai-side liaison bridging that team to the future CTO or head of infrastructure, since neither side is expected to share a language; strong technical English is set as a prerequisite on the China side. Hiring is the binding constraint: onboarding any recruitment agency to Janus's single non-negotiable standard terms takes three to four weeks, the senior head-of-infrastructure hire takes the same, the first HR hire joins this week, and a temporary devops freelancer is possible but blocked on an unresolved question of how a China-based contractor reaches the Janus AWS estate, by shipped preloaded laptop or VPN. Bonaventure named a bilingual technical writer as the key near-term hire and set a staffing rule that one person owns one focused task, calling split-role staffing cheating; Rosa countered that the writer and code reviewer should ideally be an internal person who later takes over the product. He then laid out the long-horizon thesis of an AI-native, fully bilingual platform where Janus certifies licensed engineers and becomes the Uber of engineers, migrating key accounts to engineer-light operations across ten countries starting with UAE, with the Netherlands pitch resting on compliance and 96 electricity price changes per day. Rosa closed with delivery detail: the current project-delivery documentation is not fully fit for global delivery and her team needs about a month to rewrite the workflows, while the Rexel pilot needs acceleration and Singapore's workshop and IPC agent delivery can wait. Nothing on track assignment, hire profiles or the R&D operating model was closed - all of it was deliberately deferred to the in-person meeting.
+
+## Decisions
+
+- [[two-track-split-of-china-transition-ownership]] — Split the China transition into two owned tracks with mutual cover
+- [[one-person-one-focused-task-staffing-rule]] — One hire owns one focused task, not two half-tracks
+- [[persegi-outsourcing-plus-seconded-janus-manager]] — China R&D runs as a Persegi outsourcing contract with a seconded Janus manager
 
 ## Action items
 
-- [ ] @rosa-wu Decide with Euclid how to split the transition work into the product/tech track and the project-delivery track, and bring a definitive ownership list to next week's in-person meeting. (due: 2026-02-24; raised by @bonaventure-wong)
-- [ ] @rosa-wu Decide what kind of hire is needed on each side (technical writer for documentation/product vs. code/infrastructure reviewer) and report back so recruitment can start. (raised by @bonaventure-wong)
+- [ ] @rosa-wu Produce definitive ownership split for the two China transition tracks (due: 2026-02-24; raised by @bonaventure-wong)
+  - Why: Bonaventure requires one accountable owner per transition track, with both parties cross-informed so either can cover the other.
+  - Definition of done: Written two-track responsibility list agreed by Rosa and Euclid and reviewed in the Dubai in-person session.
+  - Depends / related: Depends on Euclid Wong and on the in-person session in Dubai the week of 2026-02-23.
+  - Owner reasoning: Direct delegation from Bonaventure to Rosa and Euclid jointly, followed by a first-person commitment from Rosa that she and Euclid would work out the separate targets and the details for each.
+  - Parent task hint: China R&D transition handover
+  - Related existing tasks: China R&D transition handover
+  - Dedupe search terms: ownership split, transition track, Rosa Euclid, product delivery track
+  - Evidence: Bonaventure Wong: I want to have a definitive list of what you're responsible, what the other responsible, but keeping both sides in the loop.
+- [ ] @rosa-wu Specify hire profiles for the technical writer and code or infrastructure reviewer (due: 2026-02-24; raised by @bonaventure-wong)
+  - Why: Budget is available but cannot be released against an undefined role; hiring takes three to four weeks minimum so specification is on the critical path.
+  - Definition of done: Role profiles for both tracks, including language requirements, sent to Bonaventure so a recruitment brief can be issued.
+  - Depends / related: Depends on Bonaventure Wong for budget, Euclid Wong for the second track, and recruitment agency onboarding lead time.
+  - Owner reasoning: Direct delegation; Bonaventure said a bare list of headcount is not good enough for budget management and asked Rosa and Euclid to name the role types, and Rosa engaged with the question by raising her preference for an internal candidate.
+  - Parent task hint: China R&D team buildout
+  - Related existing tasks: Technical writer hire, China R&D team buildout
+  - Dedupe search terms: technical writer, code reviewer, hire profile, Mandarin English documentation
+  - Evidence: Bonaventure Wong: then you need to decide and let me know because it takes time to hire.
+- [ ] @bonaventure-wong Resolve remote access route to AWS for the China-based devops contractor (due: 2026-02-24)
+  - Why: The temporary devops freelancer is the stopgap for the head-of-infrastructure gap but cannot start without a sanctioned route into the AWS estate.
+  - Definition of done: Access method chosen and documented so IT can provision a China-based contractor without an exception.
+  - Depends / related: Depends on IT, the head of infrastructure hire, and shipping and battery constraints on preloaded laptops.
+  - Owner reasoning: First-person commitment - Bonaventure said he is still working on it and that he has asked IT to think about it as an infrastructure question.
+  - Parent task hint: China R&D team buildout
+  - Related existing tasks: Contractor access to AWS, Head of infrastructure hire
+  - Dedupe search terms: AWS access, VPN, devops freelancer, preloaded laptop China
+  - Evidence: Bonaventure Wong: Or are we able to have him VPN into ours our infrastructure here.
+- [ ] @bonaventure-wong Put the Persegi outsourcing contract in place with headcount and salaries documented
+  - Why: China R&D capacity depends on Persegi; without a written contract the cost, headcount and escalation path stay undefined as the team scales.
+  - Definition of done: Signed outsourcing agreement with Persegi specifying headcount, salaries and the service relationship.
+  - Depends / related: Depends on Persegi, Janus standard contract terms, and the seconded Janus manager for Shantou.
+  - Owner reasoning: First-person commitment - Bonaventure said he has to go into contract with them and that headcount and salary terms need to be determined and documented.
+  - Parent task hint: China R&D team buildout
+  - Related existing tasks: China R&D team buildout
+  - Dedupe search terms: Persegi, outsourcing contract, Shantou, headcount salary
+  - Evidence: Bonaventure Wong: So I have to go into contract with them and we need to determine how many people, what the salary
+- [ ] @rosa-wu Rewrite project-delivery workflow and standard documents for global delivery (due: 2026-03-17)
+  - Why: The current delivery documentation is not fully fit for global delivery and would propagate a market-specific process into every new country.
+  - Definition of done: Rewritten delivery workflow and standard project-delivery document set complete and usable outside the original market.
+  - Depends / related: Depends on Lysander Liu's input, the delivery team returning after Chinese New Year, and validated documentation tooling.
+  - Owner reasoning: First-person commitment - Rosa raised the gap herself after discussion with Lysander, owns the project-delivery track, and gave the one-month estimate for her team.
+  - Parent task hint: Global project delivery standardisation
+  - Related existing tasks: Project delivery documentation rewrite
+  - Dedupe search terms: delivery workflow rewrite, standard project delivery documents, global delivery, Rosa Wu documentation
+  - Evidence: Rosa Wu: the current version I feel that is not suitable totally 100% suitable for the global delivery.
+- [ ] @bonaventure-wong Complete Singapore entity opening to enable employment contracts (owner confidence: medium)
+  - Why: Planned hires, including the manager to be seconded into Shantou, cannot be contracted until the Singapore entity can act as employer.
+  - Definition of done: Singapore entity registered and able to issue employment contracts.
+  - Depends / related: Depends on entity formation work and is a precondition for the Singapore-sourced hires.
+  - Owner reasoning: First-person commitment, but stated in passing at the close of the meeting with no timeline; the entity formation work may sit with corporate services rather than Bonaventure directly.
+  - Parent task hint: Singapore entity setup
+  - Related existing tasks: Singapore entity setup
+  - Dedupe search terms: Singapore entity, employment contract, company incorporation
+  - Evidence: Bonaventure Wong: So anyways Singapore should be open the company so I can go into contract for employment for everything.
 
 ## 🎯 This week
 
-- @bonaventure-wong Hire the first HR person this week, who will help drive China talent-pool sourcing and recruitment work.
-- @team Hold the in-person meeting next week to go through workload division, team support, and the Rich Source and Keppel timelines in detail. (raised by @bonaventure-wong)
+- @bonaventure-wong Hold the in-person working session in Dubai once Rosa is in town, going step by step through the workload split, hiring, team support and the Rich Source and Keppel timelines; Bonaventure explicitly does not want deliverables before then.
+- @bonaventure-wong Complete the first HR hire this week and give her access to the China talent-pool channels so she can start driving sourcing.
+- @rosa-wu Help get the new HR hire set up with the China recruiting channels while in Dubai. (raised by @bonaventure-wong)
+- @euclid-wong Walk through the company-in-a-box deliverables during the in-person session next week. (raised by @bonaventure-wong)
+- @rosa-wu Accelerate the Rexel pilot: compile the list of results and produce the second-phase delivery scheme and cost estimation - Rosa flagged this as the more urgent of the two pilot tracks.
+- @rosa-wu Progress the Singapore pilot workshop preparation and IPC agent delivery, explicitly at lower priority than Rexel.
 
 ## 🏔️ Long horizon
 
-- Stand up an outsourced engineering R&D team from Persegi in Shantou (China), governed by a documented contract specifying headcount and salaries, with a Janus-side liaison managing the relationship. (owner: @bonaventure-wong; horizon: quarter)
-- Recruit a head of infrastructure who would also run the AI-native infrastructure as a technical growth path within the company. (owner: @bonaventure-wong; horizon: quarter)
-- Build an AI-native, fully bilingual platform so language is never a barrier, becoming the 'Uber of engineers' for key accounts and owning the engineering last mile across 10+ countries. (owner: @bonaventure-wong; horizon: year)
-- Expand market by market starting with UAE, then test the licensed-independent-engineer model there over the next ~24 months. (owner: @bonaventure-wong; horizon: year)
-- Reposition Rosa after ~18 months once a CTO takes over the technical organization. (owner: @bonaventure-wong; horizon: year)
-- Recruit from Tsinghua and another Beijing university, with HR going on-site to interview and support internships, to build a strong young R&D team. (owner: @bonaventure-wong; horizon: quarter)
+- Build Janus into the Uber of engineers: a certified gig platform where licensed engineering professionals are credentialed by Janus and take work orders through the platform, opened market by market over roughly 12 to 24 months. (owner: @bonaventure-wong; horizon: year)
+- Migrate key accounts away from their own in-house engineers in phases so they become engineer-light, with Janus owning the engineering last mile while the accounts keep the contract and commercial relationship. (owner: @bonaventure-wong; horizon: year)
+- Make every Janus tool bilingual by default so an engineer can take a work order in their own language anywhere in the world, treating technical translation for the physical trades as a capability general translators cannot provide. (owner: @bonaventure-wong; horizon: year)
+- Expand to around ten countries with UAE first and the Netherlands as the live pitch, Canada named as a later market, and offices in each market except mainland China where Hong Kong serves instead. (owner: @bonaventure-wong; horizon: year)
+- Use UAE as the 24-month test bed for the model: move from autonomous building management to outsourced engineering performed by Janus-licensed engineers operating independently on their own visas. (owner: @bonaventure-wong; horizon: year)
+- Connect the platform to global e-commerce so the best-priced part or hardware is delivered to the site to coincide with the engineer's arrival. (owner: @bonaventure-wong; horizon: year)
+- Recruit a senior head of infrastructure whose remit also covers running the AI-native infrastructure, positioned as the technical growth path inside the company. (owner: @bonaventure-wong; horizon: quarter)
+- Stand up the China R&D organisation in phases rather than all at once, sequencing each phase against what hiring can realistically deliver. (owner: @bonaventure-wong; horizon: quarter)
+- Build the young R&D bench through campus recruiting at Tsinghua and a second Beijing university, with HR travelling on site to interview and run internships. (owner: @bonaventure-wong; horizon: quarter)
+- Reposition Rosa Wu after roughly 18 months, by which point a CTO is expected to have taken over the technical organisation and Janus depends less on its sister company; a separate career-path conversation was promised. (owner: @bonaventure-wong; horizon: year)
+- Hire for domain expertise and efficiency ahead of English fluency, placing people into the markets where their language profile fits, on the expectation that AI-native tooling will remove language as a constraint. (owner: @bonaventure-wong)
 
 ## Findings
 
-- Onboarding recruitment companies to Janus's single standard terms takes at least 3-4 weeks because Janus will not deviate from its one standard agreement. (stated by @bonaventure-wong)
-- Hiring a senior head of infrastructure will take at least 3-4 weeks before closure. (stated by @bonaventure-wong)
-- The AI Office found a tool that can turn simple written steps into process flows and identify missing parts, cutting a one-hour documentation task to under a minute. (stated by @bonaventure-wong; confidence: medium)
-- The Netherlands opportunity centers on compliance and optimizing electricity pricing that changes up to 96 times per day as the grid curbs usage. (stated by @bonaventure-wong; confidence: medium)
-- There are roughly 2,000-3,000+ documentation items that must be reviewed accurately before the team can rely on the translation/flow tooling. (stated by @bonaventure-wong; confidence: medium)
-- The current project-delivery documentation is not fully suitable for global delivery and will need rewriting; Rosa's team estimates ~one month to convert the workflows and standard delivery documents. (stated by @rosa-wu; confidence: medium)
+- Onboarding any recruitment agency to Janus's single, non-negotiable standard terms takes at least three to four weeks, because Janus operates exactly one agreement and will let an agency walk rather than vary it. (stated by @bonaventure-wong)
+- Filling the senior head-of-infrastructure role will itself take at least three to four weeks to close, which is why a temporary devops freelancer is being considered as a stopgap. (stated by @bonaventure-wong)
+- The AI Office has found tooling that turns a simple written set of steps into a process flow and flags missing steps, collapsing roughly an hour of process documentation into under a minute and making flow auditing feasible at scale. (stated by @bonaventure-wong; confidence: medium)
+- There are roughly 2,000 to 3,000 plus documentation items that must be accurately reviewed, and the accuracy of the newly found tooling has not yet been assessed, so tool validation is a prerequisite to relying on it. (stated by @bonaventure-wong; confidence: medium)
+- The current project-delivery documentation is not fully suitable for global delivery; Rosa's team estimates about one month to modify and rewrite the workflows and standard delivery documents. (stated by @rosa-wu; confidence: medium)
+- There is currently no one to take over the R&D work, so Rosa's handover is limited to organising source code and documentation until an R&D management team exists. (stated by @rosa-wu)
+- The Netherlands opportunity is driven by compliance plus the ability to optimise against roughly 96 electricity price changes per day, which the grid uses to curb consumption, alongside carbon-emission offsetting. (stated by @bonaventure-wong; confidence: medium)
+- Rich Source and Keppel are the only two accounts currently applying timeline pressure; the CEO's position is to maintain the committed timeline and manage those relationships himself. (stated by @bonaventure-wong; confidence: medium)
+- Bonaventure's operating view is that in this phase communication is 99 percent of success and the actual work is 1 percent, which is the stated reason the office was set up to manage cross-border coordination. (stated by @bonaventure-wong; confidence: medium)
+- Bonaventure considers the foundational approach for going AI-native now solved after a period of trial and error, which unlocks building the rest of the stack on top of it. (stated by @bonaventure-wong; confidence: medium)
+- Two additional headcount were approved into Michael Bruck's AI Office specifically to run product evaluation, and the CEO wants an explicit in-or-out evaluation process producing verdicts quickly, since the fundamental infrastructure choice depends on it. (stated by @bonaventure-wong; confidence: medium)
+- The AI-native shift has changed which roles Janus hires and how, to the point that the current hiring profile is described as the opposite of what the company hired for previously. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
-- How should the transition workload be divided between Rosa and Euclid (which side owns product/code vs. training/documentation)? (raised by @bonaventure-wong)
-- How will a temporary devops freelancer connect to Janus's AWS infrastructure — via a preloaded laptop shipped over or VPN access? (raised by @bonaventure-wong)
-- Should the technical writer/code reviewer be sourced externally or be an internal team member who later takes over a product-manager/technical role? (raised by @rosa-wu)
-- Which AI/translation tool is accurate enough to be relied upon for skimming the 2,000-3,000+ documentation items? (raised by @bonaventure-wong)
+- Which of Rosa Wu and Euclid Wong owns the product, platform and code track, and which owns the training, documentation and project-delivery track? (raised by @bonaventure-wong)
+- How should a China-based devops contractor be given access to the Janus AWS estate - by shipping a preloaded Janus laptop or by granting VPN access into the Dubai infrastructure? (raised by @bonaventure-wong)
+- Should the technical writer and code reviewer be external hires, or an internal team member who later takes over the product manager or technical architecture role? (raised by @rosa-wu)
+- Which documentation and translation tooling is accurate enough to be relied on across the 2,000 to 3,000 plus document corpus? (raised by @bonaventure-wong)
+- What operating model will govern the China R&D team once the outsourcing contract and liaison structure are in place? (raised by @bonaventure-wong)
 
 ## Blockers
 
-- Hiring lead times of 3-4 weeks for the head of infrastructure and for recruitment-company onboarding slow the China R&D team buildout. (blocks: [[china-rd-team]]; owner: @bonaventure-wong)
-- There is no one yet to take over the R&D work, so Rosa can currently only organize source code and documentation rather than fully hand off. (blocks: [[china-rd-team]]; owner: @rosa-wu)
-- Rich Source and Keppel are pressuring on timelines and need the delivery schedule maintained. (owner: @bonaventure-wong)
+- No one exists yet to receive the R&D handover, so the technical track is limited to organising source code and documentation until an R&D management team is in place. (blocks: [[china-rd-team]]; owner: @bonaventure-wong)
+- The unresolved AWS access route for a China-based contractor blocks bringing on the temporary devops freelancer that would otherwise cover the infrastructure gap. (blocks: [[china-rd-team]]; owner: @bonaventure-wong)
+- Three-to-four week lead times on both recruitment-agency onboarding and the senior head-of-infrastructure hire are pacing the entire China R&D buildout. (blocks: [[china-rd-team]]; owner: @bonaventure-wong)
+- Rich Source and Keppel are applying timeline pressure and are the two accounts whose delivery schedule must be held while the transition runs. (owner: @bonaventure-wong)
 
 ## Tool mentions
 
-- [[aws]] — Janus infrastructure the China freelancer would need to access via laptop or VPN
+- [[aws]] — Janus infrastructure the China-based devops contractor would need to reach, by shipped laptop or VPN
+- [[amazon]] — named as the kind of e-commerce integration that would deliver parts to site on demand
+- [[google-translate]] — cited as insufficient for technical trade translation, framing Janus's bilingual capability as a differentiator
 
 ## Topics
 
 - transition-handover
 - china-rd-team
 - outsourcing
-- hiring
+- hiring-constraints
 - technical-writer
 - ai-native
-- infrastructure
+- bilingual-platform
 - project-delivery
 
 ## Related
 
-- Vendor: [[persegi]] — outsourcing provider for the China engineering R&D team in Shantou
-- Vendor: [[keppel]] — key account pressuring on delivery timeline
-- Vendor: [[rich-source]] — key account pressuring on delivery timeline
-- Vendor: [[rexel]] — pilot/PoC project flagged by Rosa needing acceleration
-- Project: [[company-in-a-box]] — Euclid deliverable referenced for next-week review
-- Project: [[china-rd-team]] — central topic: outsourced Persegi engineering team and liaison
-- Person: [[michael-bruck]] — AI Office lead; two more people approved to join his office for product evaluation
-- Person: [[euclid-wong]] — to split transition workload with Rosa and own one track
+- Project: [[china-rd-team]] — central subject: Persegi outsourcing, seconded manager, liaison role and phased buildout
+- Project: [[company-in-a-box]] — Euclid deliverable to be reviewed at next week's in-person session
+- Project: [[global-project-delivery-standardisation]] — Rosa's team to rewrite delivery workflow and standard documents for global use
+- Vendor: [[persegi]] — outsourcing provider for the Shantou engineering team, contract to be put in place
+- Vendor: [[keppel]] — one of two key accounts named as pressuring on delivery timeline
+- Vendor: [[rich-source]] — one of two key accounts named as pressuring on delivery timeline
+- Vendor: [[rexel]] — pilot project Rosa flagged for acceleration, needs second-phase scheme and cost estimate
+- Vendor: [[tsinghua-university]] — top of the campus-recruiting list for the future R&D bench
+- Person: [[michael-bruck]] — AI Office lead; two approved headcount added to speed product evaluation
+- Person: [[lysander-liu]] — discussed delivery documentation with Rosa; to focus on the UAE market for now
+- Concept candidate: Engineering Gig Economy — Janus-certified licensed engineers taking platform work orders independently, the Uber of engineers model
+- Concept candidate: Bilingual By Default Tooling — every tool interchangeable across languages so an engineer can work any market in their own language
+
+## Related meetings
+
+- dedicated-follow-up: [[2026-02-24-p-to-j-transition-ceo-weekly-meeting]] — the ownership split, hire profiles, AWS access route and the Rich Source and Keppel timelines were all explicitly deferred to the in-person session the following week
 
 ---
 

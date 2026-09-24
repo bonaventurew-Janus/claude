@@ -36,3 +36,7 @@ Michael framed the GitHub ID as a dead giveaway: a real developer inevitably has
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

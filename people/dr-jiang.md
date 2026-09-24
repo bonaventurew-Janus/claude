@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-pj-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,6 +39,6 @@ As of 2026-07-07, Dr Jiang ran a live platform demo of the Janus Digital / Persa
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

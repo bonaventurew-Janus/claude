@@ -36,3 +36,7 @@ Bonaventure closed the call by setting the sequence himself rather than leaving 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`

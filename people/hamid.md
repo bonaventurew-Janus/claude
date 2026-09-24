@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-03-05-uk, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-intro, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
+sources: [2026-03-05-uk, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-intro, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
   - Evidence: iv:2109.12218, 2021. 385 [22] Wei Shao, Zhiling Jin, Shuo Wang, Yufan Kang, Xiao Xiao, Hamid Menouar, Zhaofeng 386 Zhang, Junshan Zhang, and Flora Salim. Long-term spatio-tempo
 - [[feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]] — `people/bonaventure-wong/sources/laptop/pdfs/feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25.md`
   - Evidence: e an international play in which people didn't see it was just beginning. We saw that. So Hamid and I, I left that as manager because it pivoted because it was a uprooting from Hon
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-05-peter-sawaqed-call-rescheduled]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[2026-08-05-peter-sawaqed-call-rescheduled]] — `sources/meetings/2026-08-05-peter-sawaqed-call-rescheduled.md`

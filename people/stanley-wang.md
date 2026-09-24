@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2025-12-08-janus-digital-transition-singapore-sync, 2026-05-08-stanley-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-stanley, 2026-02-06-pj-meeting, 2026-06-05-stanley]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2025-12-08-janus-digital-transition-singapore-sync, 2026-05-08-stanley-meeting, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-stanley, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,5 +49,5 @@ Given the unresolved identity question flagged in the sources themselves, this r
   - Evidence: # Stanley meeting **Date:** 2026-05-08 **Attendees:** bonaventurew@janusd.com, stanleyw@71capital.ae **Duration:** 16 min **Fireflies:** [original meeting](https://meet.google.com/
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

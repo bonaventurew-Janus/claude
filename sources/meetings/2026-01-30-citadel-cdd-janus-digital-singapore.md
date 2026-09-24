@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:16:38Z"
+parsed_at: "2026-09-24T13:19:31Z"
 parser_version: 5
 summary: "A client due diligence (CDD) session for Janus Digital Singapore, run by Germaine Goh and Gwendolin Lee of Citadel Corporate Services, which never got underway"
 topics: [client-due-diligence, citadel-corporate-services, janus-digital-singapore, passport-verification, rescheduled-session, fireflies-bot-confusion]

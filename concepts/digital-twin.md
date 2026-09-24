@@ -1,0 +1,36 @@
+---
+type: concept
+title: "Digital Twin"
+slug: digital-twin
+created: 2026-09-24
+updated: 2026-09-24
+status: active
+audience: department
+confidence: high
+created_by: concept-quality-review
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall]
+related: []
+---
+
+# Digital Twin
+
+## Definition
+
+Digital Twin is a virtual model of a physical asset that mirrors its state for analysis. Janus's own internal messaging guide explicitly bans the term for describing Janus itself, because a digital twin only reports/analyses while Janus's platform takes autonomous operational action on the asset in real time.
+
+## Why This Matters
+
+Staff and marketing must avoid this term in client-facing material to protect Janus's differentiated positioning (autonomous action vs. passive analysis). Knowing the ban and its rationale prevents messaging mistakes and clarifies how Janus differs from competitors like PassiveLogic, whose entire platform is built around the digital-twin category.
+
+## Janus Examples
+
+- The internal messaging guide (v1.0, 19 June 2026) instructs: "Don't say digital twin. We are not a digital twin," and its FAQ answer contrasts them directly: "A digital twin reports on what is happening... Our platform runs the asset itself: it takes operational decisions autonomously and acts on them in real time... A digital twin is for analysis. Our platform is for action."
+- Competitor PassiveLogic positions its entire platform around a proprietary "Digital Twin Standard" (Quantum/Hive) running on edge devices; Janus's competitor-analysis research treats this as the category to differentiate against, not adopt.
+- Internally, the term is still used loosely for a different thing: the 2026-05-11 townhall describes the internal Janus Brain knowledge-base initiative as building toward "a digital twin of the company with compounding memory" — showing the ban applies to external platform messaging, not all internal usage.
+
+## Evidence
+
+- `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
+- `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
+- `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`
+- `sources/meetings/2026-05-11-townhall.md`

@@ -4,6 +4,7 @@ subtitle: The AI that runs real buildings
 author: Janus Digital
 date: 2026-09-24
 format: Text companion to the 5-slide deck "How Janus build Digital Twin.pptx"
+created: 2026-09-24
 ---
 
 # How Janus build Digital Twin

@@ -6,7 +6,7 @@ created: 2026-05-22
 updated: 2026-05-22
 status: active
 confidence: low
-sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-28-singapore-market-entry-investor-plan, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, capitaland-singapore-ai-buildings, 2026-01-01-persagy-partnership-janus-global-structure, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-04-29-joyce-call]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2025-11-28-singapore-market-entry-investor-plan, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, capitaland-singapore-ai-buildings, 2026-01-01-persagy-partnership-janus-global-structure, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-04-29-joyce-call, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

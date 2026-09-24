@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:16:39Z"
+parsed_at: "2026-09-24T13:19:33Z"
 parser_version: 5
 summary: "Bonaventure Wong briefed Christos Vlachos, an external contact in Greece, on the company's current state and sounded him out as a partner or intermediary for a Greek market entry"
 topics: [greece-market-entry, market-expansion-pipeline, ownership-restructure, physics-based-ai-model, asset-value-uplift, outcome-based-pricing, uk-compliance-deadline, capital-raising-franchising]

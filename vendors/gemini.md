@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-05-11-townhall, 2026-06-17-druul-creative-work, 2026-02-06-pj-meeting, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-05-14-adia, 2026-04-21-marketing, 2026-03-02-admin-support-meeting]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-05-11-townhall, 2026-06-17-druul-creative-work, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon, 2026-05-14-adia, 2026-04-21-marketing, 2026-03-02-admin-support-meeting]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -40,7 +40,7 @@ Gemini also figures in an open governance question: when non-AI-Office staff (e.
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

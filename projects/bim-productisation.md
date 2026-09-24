@@ -7,7 +7,7 @@ updated: 2026-09-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-27-certification-programme-ceo-sync, 2026-09-01-cto-update-singapore-poc-bim-strategy]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-08-27-certification-programme-ceo-sync, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-23-singapore-country-head-commercial-interview-jan-lau]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`

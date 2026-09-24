@@ -36,3 +36,7 @@ Large asset owners were expected to resist signing long-term contracts under a c
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

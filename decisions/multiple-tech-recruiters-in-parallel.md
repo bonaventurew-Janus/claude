@@ -36,3 +36,7 @@ Michael assumed a single strong tech recruiter would be enough, but Bonaventure 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

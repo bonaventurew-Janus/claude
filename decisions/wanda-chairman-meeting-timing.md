@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: stanley-wang
-sources: [2026-02-06-pj-meeting]
+sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: [wanda-group, stanley-wang, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Stanley advised waiting until Wanda finishes its internal reporting (engineering
 
 ## When
 
-2026-02-06 · meeting [[2026-02-06-pj-meeting]] · decided by [[stanley-wang]] · owned by [[bonaventure-wong]]
+2026-02-06 · meeting [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] · decided by [[stanley-wang]] · owned by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Stanley advised waiting until Wanda finishes its internal reporting (engineering
 
 ## Sources
 
-- [[2026-02-06-pj-meeting]] — `sources/meetings/2026-02-06-pj-meeting.md`
+- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

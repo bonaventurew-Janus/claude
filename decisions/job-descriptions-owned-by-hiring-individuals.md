@@ -36,3 +36,7 @@ Bonaventure raised whether the incoming HR person could take on job descriptions
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
