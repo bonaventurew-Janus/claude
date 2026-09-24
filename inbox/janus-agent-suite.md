@@ -23,7 +23,7 @@ Each capability runs one operational domain autonomously on the Janus Digital ag
 
 ## The capabilities
 
-| Agent | What it does | Proof figure | Who acts on it |
+| Capability | What it does | Proof figure | Who acts on it |
 |---|---|---|---|
 | **Maintenance Intelligence** | Anticipates equipment failure and moves every asset from reactive to condition-based and predictive maintenance, scheduling the work before the breakdown. | **99%** equipment risk detected before failure | Facilities manager, maintenance planner |
 | **Asset & Capital Intelligence** | Times replacements, right-sizes systems and decides when to defer or escalate work, turning asset condition into a defensible capital plan. | **~30%** asset lifespan extension | Asset manager, capital planner |
@@ -34,12 +34,57 @@ Each capability runs one operational domain autonomously on the Janus Digital ag
 | **Tenant Experience Intelligence** | Keeps comfort, air quality and service response on target in every occupied space, and raises issues before occupiers have to. | **40%** tenant satisfaction uplift | Property manager, tenant relations |
 | **Portfolio Value Intelligence** | Connects asset health to NOI, valuation and fund returns, giving owners the operational evidence behind every investment decision. | **Zero** CapEx or licence fees; paid only on verified value | CFO, fund manager, investment committee |
 
+## Inside each capability
+
+Drawn from the *Smart Building Solution by Janus Digital* deck (24 Sep 2026).
+
+**Maintenance Intelligence**
+- Bayesian fault-tree diagnosis that ranks likely causes and recommends the fix
+- Work-order planning, execution and spares inventory in one flow
+- Preventive and periodic inspection programmes, tracked to closure
+
+**Asset & Capital Intelligence**
+- BIM audit that reconciles the model with the building as built
+- Life-cycle asset record: ledger, maintenance history, stock and disposal
+- Assets grouped by type and mapped to their spatial relationships
+
+**Building Operations Intelligence**
+- Status awareness across every low-voltage building subsystem
+- Remote monitoring and control of MEP plant across the portfolio
+- Alarms graded normal, off-optimal and abnormal
+
+**Energy & Carbon Intelligence**
+- Owner goals on carbon, cost and quality turned into control strategies
+- Chillers, pumps, towers, air terminals and lighting tuned without manual intervention
+- AI load forecasting for HVAC and lighting
+
+**Risk Intelligence**
+- Every abnormal event handled end to end: alert, locate, diagnose, decide, execute, verify
+- Failure probability calculated for each component
+- High, medium and low priority tiers, configurable per asset
+
+**ESG & Compliance Intelligence**
+- Reports generated automatically, with insights
+- Real-time energy and carbon footprint tracking
+- Inspection findings logged through to verified rectification
+
+**Tenant Experience Intelligence**
+- Visual environment and space management by floor and zone
+- Live alarms shown against the space they affect
+- Field teams dispatched through digital work tickets
+
+**Portfolio Value Intelligence**
+- One enterprise view of hundreds of assets
+- Risk, energy and cost held against each asset record
+- Management metrics that are measurable and comparable across sites
+
 ## One shared platform
 
 - **10,000+** building datasets
 - **253** cities
 - **76** granted patents
 - **Weeks** to full deployment, no phased rollout
+- **Every** critical building system integrated
 
 ## Note on figures
 
