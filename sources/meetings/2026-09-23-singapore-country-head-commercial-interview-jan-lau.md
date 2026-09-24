@@ -21,6 +21,12 @@ decisions: [advance-jan-lau-to-singapore-in-person-interview]
 action_items_count: 3
 confidence_overall: high
 original_title: Interview - Country Head of Commercial - Janus Digital - Singapore
+meeting_qa_blocked_count: 1
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.92
+meeting_qa_blocked_on: person_merge
 ---
 
 # Singapore Country Head of Commercial Interview - Jan Lau
@@ -144,3 +150,17 @@ Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group a
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M2Q4P3SV9NNK4BQ7PMG8Z57B)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.92
+- Rationale: Digest is accurate and thorough: spot-checked every material dollar figure, percentage, and quote against the raw transcript (break-even 10 buildings, 62% margin, $300k/6-month BIM baseline, 20,000 properties, $12,000 Altus per-asset fee, AWS/UAE blocker, American Express/Procore bio) and all matched verbatim. No fabricated claims found. Revise only because two safe person-page enrichments and one likely duplicate-person merge were identified.
+- Transcript coverage: full
+- Applied:
+  - linked people/jan-lau.md to sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md
+  - linked people/li-deng.md to sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md
+- Recommended knowledge updates:
+  - enrich_existing: people/jan-lau (0.9)
+  - enrich_existing: people/li-deng (0.8)
+- Review required:
+  - person_merge: people/ahmed-tuazi.md vs people/ahmed-tawazi.md (and possibly people/ahmed.md) - Same likely person (ex-Apple head of AI/ML research, incoming Janus AI leadership hire) recorded under three different spellings across separate meetings' Fireflies transcriptions. Needs a human identity confirmation before merging to avoid mis-merging a genuinely different 'Ahmed'.

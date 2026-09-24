@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: Janus Digital Singapore - CDD
 related: [2026-02-02-janus-digital-singapore-cdd]
 child_meetings: [2026-02-02-janus-digital-singapore-cdd]
+meeting_qa_blocked_count: 1
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.8
+meeting_qa_blocked_on: missing_transcript
 ---
 
 # Citadel CDD Session - Janus Digital Singapore
@@ -70,3 +76,11 @@ A client due diligence (CDD) session for Janus Digital Singapore, run by Germain
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KG6Y1PTBZ1AVFXBA6VZR9DWR)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: Fetched the raw Fireflies transcript directly (it was not pre-cached) and confirmed the digest's central claim is true: this call never got past bot confusion, a computer crash, and a missing passport - no CDD substance was discussed, and the near-empty decisions/actions/findings are the honest, correct output, not an under-parse. All quotes checked verbatim against the transcript. The one real defect: the meeting note and digest assert a 'dedicated-follow-up' / child_meeting relationship to 2026-02-02-janus-digital-singapore-cdd, but no such file exists anywhere in the vault (no sources/meetings note, no meeting-digest entry, nothing). The date is arithmetically correct (the Monday after Friday 2026-01-30 is 2026-02-02), but the forward link asserts a real source that has not actually been ingested - it should be corrected or clearly marked as not-yet-captured rather than presented as an existing related meeting.
+- Transcript coverage: full
+- Review required:
+  - missing_transcript: sources/meetings/2026-02-02-janus-digital-singapore-cdd.md (referenced in this meeting's frontmatter as related/child_meetings, and in the note body as 'dedicated-follow-up') - No file, meeting-digest entry, or any other vault reference for this follow-up CDD session exists. The note states 'any real CDD content belongs to that later meeting' as though it is an established source, but it has not actually been captured or ingested. Either the Monday 2026-02-02 session needs to be pulled from Fireflies and parsed, or this forward-reference should be softened/removed until it exists, so readers are not pointed at a source that isn't there.

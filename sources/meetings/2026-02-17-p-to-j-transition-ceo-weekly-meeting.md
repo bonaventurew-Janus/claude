@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
 related: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
+meeting_qa_blocked_count: 3
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.85
+meeting_qa_blocked_on: "privacy, topic_merge"
 ---
 
 # P to J Transition CEO Weekly Meeting
@@ -196,3 +202,17 @@ Bonaventure used the weekly transition slot, held over Chinese New Year with Ros
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPTK3BR44)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: The v5 audience relabel from ceo-only to department is validated against the transcript: there is no individual compensation data (salary talk stays at the generic Persegi-headcount level), no termination action, no live M&A counterparty terms, and no board/investor material. The one borderline moment - a candid aside naming Lysander Liu's English proficiency as a placement constraint - was appropriately generalized in the published note ('to focus on the UAE market for now') rather than reproduced verbatim, so department audience is defensible. Revise is warranted for two pre-existing vendor duplicates this meeting reinforces (Persegi vs Persagy; Tsinghua vs Tsinghua University) and one still-stub project page.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - defer_review: vendors/persegi (0.75)
+  - defer_review: vendors/tsinghua-university (0.7)
+  - enrich_existing: projects/global-project-delivery-standardisation (0.7)
+- Review required:
+  - topic_merge: vendors/persegi.md vs vendors/persagy.md - Both stubs describe the same Beijing/Shantou engineering-outsourcing counterparty central to the China R&D transition; needs a single canonical slug before more meetings add sources to the wrong one.
+  - topic_merge: vendors/tsinghua.md vs vendors/tsinghua-university.md - Same university named as the top campus-recruiting target in two different meetings under two different vendor slugs.
+  - privacy: sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md (Lysander Liu placement discussion) - Transcript includes a candid, named assessment of Lysander Liu's English proficiency as a market-placement constraint ('I know his English is not as where we like to see him... Middle East is okay... I want him to focus on UAE for now'). The published note already abstracts this away from the specific weakness commentary, which supports the department-audience call, but a human should confirm this abstraction is intentional policy for similar future cases rather than an incidental omission.

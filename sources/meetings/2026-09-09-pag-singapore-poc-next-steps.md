@@ -24,7 +24,7 @@ original_title: SG-PAG next steps
 related: [2026-09-08-pag-real-assets-ai-platform-intro]
 parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-09T08:21:16Z
+meeting_qa_at: 2026-09-24T13:31:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82
@@ -146,7 +146,6 @@ Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M22820D7HX8DEQ4HQMZM27YA)
 
 ## Meeting QA Enrichment
-
 - Status: revise
 - Quality score: 0.82
 - Rationale: The meeting note is comprehensive and the transcript was read in full (1032/1032 lines, all speaker segments and the trailing Fireflies metadata block). The known speaker-degradation and andrews/Andy identity issues are already handled correctly (a dedicated open question exists and Andrew Soane's person page correctly excludes this meeting as a source). No digest repairs are needed. Revise is warranted for: (1) two enrichable existing vendor pages (pag.md, keppel.md) that are missing durable facts this meeting surfaced, (2) a duplicate concept-vs-process page risk, and (3) three pre-existing vault-graph hygiene problems this meeting's evidence surfaces or worsens (duplicate Elton person stubs, a jdg-cr02 identity collision, and a fragmented Round Hill vendor/project cluster) that need owner review rather than automated merging.

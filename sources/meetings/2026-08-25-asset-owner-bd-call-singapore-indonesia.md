@@ -21,6 +21,12 @@ decisions: []
 action_items_count: 2
 confidence_overall: medium
 original_title: "Aug 25, 03:09 PM"
+meeting_qa_blocked_count: 2
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.55
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 ---
 
 # Asset Owner BD Call: Singapore and Indonesia Expansion
@@ -112,3 +118,23 @@ A business-development call between the Janus Digital side (unlabelled Speaker 1
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJE1SVNH)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.55
+- Rationale: Attribution discipline is genuinely good: the parser correctly left every decision, finding, action and long-horizon item unattributed (stated_by_slug/owner_slug/assignee_slug all null) given the raw transcript only has generic Speaker 1/Speaker 2 labels. The one exception - tagging the meta-question about renaming Fireflies speakers with raised_by_slug 'bonaventure-wong' - is defensible (he owns fixing the label, nobody in-transcript said it) but worth a light repair. The larger issue is structural, not an attribution leak: this 13-minute, unattributed recording (fireflies_id 01M0VW1JTRTC8X9DMDWJE1SVNH) is almost certainly a second, parallel Fireflies bot capture of the SAME call already published in full, correctly attributed and richer detail as sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md (fireflies_id 01M0RYT03JN6XYWJ30NZ0QRDZ6, same date, 25 min, attendees Bonaventure Wong + Joyce Woo + Michael Riady). Several quotes are verbatim-identical between the two transcripts, including 'this proof of concept might be interesting for you and your family to take us into this Indonesian market' and 'I'll send you another deck just to let you have a little bit more on the case study side' and 'Let me discuss internally and then let me see what's the best way forward and then I'll get back to you later.' The concept/question/project candidates this digest wants to spin up are therefore near-duplicates of already-existing, already-sourced pages.
+- Transcript coverage: full
+- Applied:
+  - linked concepts/physics-based-ai.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
+  - linked concepts/outcome-based-pricing.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
+  - linked questions/should-janus-enter-the-indonesian-market-through-the-riady-family-their.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
+- Recommended knowledge updates:
+  - link_only: concepts/physics-based-ai (0.9)
+  - link_only: concepts/outcome-based-pricing (0.9)
+  - link_only: questions/should-janus-enter-the-indonesian-market-through-the-riady-family-their (0.85)
+  - defer_review: people/michael-riady (0.75)
+- Rejected noise:
+  - finding: Thin, single-mention definition inside a duplicate-source recording; the underlying idea is already implicit in the existing outcome-based-pricing and reit-commercialization concepts. Not durable enough on its own to warrant a new concept page.
+- Review required:
+  - ambiguous_source: sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md vs sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md - These two meeting notes almost certainly record the same 2026-08-25 conversation between Bonaventure Wong (and possibly Joyce Woo) and Michael Riady - different Fireflies capture (different fireflies_id, 13 min vs 25 min), but overlapping topics and at least three verbatim-identical quotes. Left unmerged, the vault risks double-counting this BD conversation (two 'meetings' driving sources on the same decisions/findings/pages) and this unattributed copy adds no information the attributed copy lacks. A human/curator should decide whether to mark this note as a duplicate/child of the Riady meeting rather than an independent source.
+  - person_merge: Speaker 2 in this meeting vs people/michael-riady.md - Content strongly implies Speaker 2 is Michael Riady (see duplicate_checks), but the parser correctly declined to auto-attribute from generic Fireflies labels alone. Needs human confirmation before the identity is formally linked.

@@ -21,6 +21,10 @@ decisions: [ai-office-first-hire-not-senior, ai-office-hire-requirements, develo
 action_items_count: 2
 confidence_overall: high
 original_title: hiring for AI Native office
+meeting_qa_status: revise
+meeting_qa_score: 0.88
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
 ---
 
 # Hiring for the AI-Native Office
@@ -124,3 +128,12 @@ Bonaventure Wong and Michael Bruck scoped the first hire into the AI-Native Offi
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KHQNXA2ZRENDQQRWJAV2X3NZ)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.88
+- Rationale: Fetched the raw transcript directly (not pre-cached) and checked every decision, finding, and open-question quote against it - all matched verbatim, including the subtle self-correction the digest itself flags (this parser_version 5 reparse correctly reframes 'the backlog' as Michael's tool-evaluation backlog rather than a hiring backlog, and correctly avoids quoting the probably-garbled line 'That's something you can really automate' as evidence, since context makes clear he meant the opposite). No fabricated claims or misattribution found. The one real defect found is not in this digest's content but in the vault: both lessons this meeting produces (tool-evaluation-is-the-human-bottleneck and llm-document-workflows-avoid-pdf-source) exist as exact duplicate pairs with hash-suffixed slugs, each pair sourced only from this single meeting - a double-apply artifact, not new content this run should repeat.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - archive_noise: lessons/tool-evaluation-is-the-human-bottleneck-870549 (0.9)
+  - archive_noise: lessons/llm-document-workflows-avoid-pdf-source-597418 (0.9)

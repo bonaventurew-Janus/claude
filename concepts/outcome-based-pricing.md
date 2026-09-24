@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-rhc-janus, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-intro]
-related: []
+sources: [2026-03-25-rhc-janus, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-intro, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md]
+related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
 ---
 
 # Outcome Based Pricing

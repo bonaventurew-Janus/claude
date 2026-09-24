@@ -21,6 +21,12 @@ decisions: [approach-wanda-chairman-after-internal-consensus, binder-handover-be
 action_items_count: 6
 confidence_overall: medium
 original_title: PJ Meeting
+meeting_qa_blocked_count: 2
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.82
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning
@@ -186,3 +192,17 @@ Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office r
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.82
+- Rationale: The v5 digest is thorough and transcript-faithful on the two flagged items: the Alpen/Ahmed correction is verified correct against the raw transcript, and the DXB-room attribution is well hedged. Revise is warranted for three smaller issues: a duplicate open question that should link to two existing Keppel/Persagy transition questions instead of risking a third near-duplicate page, a pre-existing inconsistency in decisions/defer-ahmed-transition-six-months.md whose related field points at the wrong Ahmed stub, and a still-stub wanda-portfolio project page that should absorb this meeting's blocker/finding content.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: questions/how-does-the-keppel-relationship-transfer-contractually-from-persige-to (0.72)
+  - create_candidate: questions/what-commercial-model-can-wanda-actually-afford-for-the-500-existing-plazas (0.78)
+  - enrich_existing: projects/wanda-portfolio (0.75)
+  - defer_review: people/bonaventure-wong (0.6)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md (speaker attribution, jdg-cr02 DXB Office) - Stanley Wang says 'Bye, Michael' at ~38:29 while the whole DXB-side transcript is attributed to bonaventure-wong. The attribution is well supported by other evidence (host email, first-person CEO-level content) and is already hedged in the note, but the stray name is unexplained and Janus has a known internal Michael (Michael Bruck, AI Office, Dubai-based) who is not on this meeting's attendee list. Recommend a human confirm no second person was in the DXB room before treating the attribution as fully settled.
+  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - The applied decision page links 'ahmed-tawazi' but this meeting's own person reference and sources trail point to the separate 'ahmed' stub. Confirm whether Ahmed (AI research recruiting, transitioning in six months) and Ahmed Tawazi (later, unrelated finance/IPO-context meetings) are the same person; if not, the decision's related field needs correcting to 'ahmed'.

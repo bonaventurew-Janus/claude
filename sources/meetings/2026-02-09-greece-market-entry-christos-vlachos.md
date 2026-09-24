@@ -21,6 +21,12 @@ decisions: [lippo-group-client-not-partner, ip-in-common-law-jurisdiction]
 action_items_count: 1
 confidence_overall: medium
 original_title: Christos - Bonaventure
+meeting_qa_blocked_count: 2
+meeting_qa_version: 1
+meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.83
+meeting_qa_blocked_on: "person_merge, topic_merge"
 ---
 
 # Greece Market Entry Call with Christos Vlachos
@@ -123,3 +129,17 @@ Bonaventure Wong briefed Christos Vlachos, an external contact in Greece, on the
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KH0DQV25N192J78ZNC66ZQFE)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.83
+- Rationale: The flagged v3-vs-v5 open-question drop is verified as a correct call, not a regression: Christos literally asks 'Who is your ideal investor in every country?' at ~20:22 and Bonaventure gives a substantive, generalizable answer (real-estate-owning families with large portfolios who feel compliance/interest-rate/labour-cost pain), so removing that question was right; the digest correctly kept the two remaining, genuinely-unresolved partner-selection questions. Revise is warranted for a real, pre-existing person/vendor duplicate this meeting reinforces (Li Deng vs Lee Dung; Vatic vs Vatic Labs) and two still-stub project pages (wonder-shopping-malls, greece-market-entry) that already cite this meeting as a source but were never filled in.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - defer_review: people/li-deng (0.55)
+  - defer_review: vendors/vatic-labs (0.6)
+  - enrich_existing: projects/wonder-shopping-malls (0.75)
+  - enrich_existing: projects/greece-market-entry (0.7)
+- Review required:
+  - person_merge: people/li-deng.md vs people/lee-dung.md - Recurring name-variant duplicate across multiple meetings (this one, the 2026-02-06 Wanda meeting, and a later 2026-09-14 meeting whose own QA note already called out the ambiguity). Needs a single merge decision rather than continuing to accrete sources on both stubs.
+  - topic_merge: vendors/vatic.md vs vendors/vatic-labs.md - Two vendor stubs likely describing one company (Bonaventure's board seat at the AI-native financial-markets firm). Should be reconciled before more meetings add sources to the wrong slug.
