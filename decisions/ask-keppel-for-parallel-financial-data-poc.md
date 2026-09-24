@@ -3,13 +3,13 @@ type: decision
 title: Make a parallel financial-data POC part of the Keppel ask
 slug: ask-keppel-for-parallel-financial-data-poc
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-24
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [keppel, keppel-poc]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

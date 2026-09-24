@@ -3,13 +3,13 @@ type: decision
 title: Route new AI tool proposals through the AI Office evaluation hub
 slug: ai-tool-proposals-through-ai-office-evaluation
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-09-24
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]
-related: []
+related: [michael-bruck, group-ai-tooling-policy, ai-tool-selection-centralised-in-ai-office]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

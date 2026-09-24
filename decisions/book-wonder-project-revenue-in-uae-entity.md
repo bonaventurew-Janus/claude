@@ -3,13 +3,13 @@ type: decision
 title: "Book the Wonder project in the UAE entity and keep UAE allocations in the books now"
 slug: book-wonder-project-revenue-in-uae-entity
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-09-24
 departments: [finance, office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: []
+related: [book-500-mall-contract-in-uae-entity, ann-greed]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

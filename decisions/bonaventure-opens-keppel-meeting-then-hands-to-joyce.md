@@ -3,13 +3,13 @@ type: decision
 title: "Bonaventure opens on why Janus exists, then hands the Keppel relationship to Joyce"
 slug: bonaventure-opens-keppel-meeting-then-hands-to-joyce
 created: 2026-06-22
-updated: 2026-06-22
+updated: 2026-09-24
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]
-related: []
+related: [joyce-woo, keppel, keppel-first-meeting-framed-as-transition-not-pitch]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

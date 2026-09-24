@@ -3,11 +3,11 @@ type: decision
 title: "Book the 500-mall contract in the wholly-owned UAE entity"
 slug: book-500-mall-contract-in-uae-entity
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: resolved
 sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
-related: []
+related: [book-wonder-project-revenue-in-uae-entity]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

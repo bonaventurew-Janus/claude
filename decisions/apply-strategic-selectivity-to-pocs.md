@@ -3,13 +3,13 @@ type: decision
 title: Apply strategic-value selectivity to new POCs
 slug: apply-strategic-selectivity-to-pocs
 created: 2026-06-24
-updated: 2026-06-24
+updated: 2026-09-24
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: []
+related: [cap-singapore-poc-portfolio-at-four]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

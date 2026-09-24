@@ -3,13 +3,13 @@ type: decision
 title: AI tool selection stays centralised in the AI Office; Gemini and Fireflies are the approved core
 slug: ai-tool-selection-centralised-in-ai-office
 created: 2026-01-05
-updated: 2026-01-05
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
-related: []
+related: [michael-bruck, group-ai-tooling-policy, ai-tool-proposals-through-ai-office-evaluation]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

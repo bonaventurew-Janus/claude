@@ -3,18 +3,17 @@ type: decision
 title: Hand-deliver the documentation binder in person before the 400k payment
 slug: binder-handover-before-wanda-payment
 created: 2026-02-06
-updated: 2026-02-06
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: []
+related: [wanda, wanda-pilot]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Hand-deliver the documentation binder in person before the 400k payment
 
 ## Decision

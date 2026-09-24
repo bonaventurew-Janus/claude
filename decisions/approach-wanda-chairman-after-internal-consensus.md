@@ -3,18 +3,17 @@ type: decision
 title: "Approach the Wanda chairman only after Wanda's internal AI-upgrade consensus"
 slug: approach-wanda-chairman-after-internal-consensus
 created: 2026-02-06
-updated: 2026-02-06
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: resolved
 owner: stanley-wang
 decided_by: stanley-wang
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: []
+related: [wanda, wanda-chairman-meeting-timing]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Approach the Wanda chairman only after Wanda's internal AI-upgrade consensus
 
 ## Decision

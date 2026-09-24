@@ -3,18 +3,17 @@ type: decision
 title: Advance Jan Lau to an in-person Singapore stage before any offer
 slug: advance-jan-lau-to-singapore-in-person-interview
 created: 2026-09-23
-updated: 2026-09-23
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-23-singapore-country-head-commercial-interview-jan-lau]
-related: []
+related: [jan-lau, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Advance Jan Lau to an in-person Singapore stage before any offer
 
 ## Decision
