@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]
+sources: []
 related: [advance-ivan-seah-to-singapore-ceo-interview]
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,3 @@ Joyce's assessment was that Ivan attended only the occasional meeting to close o
 ## Implications
 
 - (to be populated by the owner)
-
-## Sources
-
-- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`

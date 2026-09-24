@@ -11,6 +11,7 @@ countries: [gb, sg]
 sources: [fifth-dimension-website-and-series-a]
 related: [fifth-dimension-competitive-analysis, brainbox-ai, lead-with-financial-data-layer, sell-to-fund-managers-not-facility-managers, uk-becomes-primary-market-over-singapore, adopt-data-rating-as-competitive-moat, iso-programme, janus-real-asset-intelligence, gb, sg]
 captured_by: claude
+audience: department
 ---
 # Fifth Dimension AI
 

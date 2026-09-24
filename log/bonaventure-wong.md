@@ -388,3 +388,9 @@ Obsidian embeds.
 - commercial basis: September 2026 POC one-pager, US$12K/building/month plus 30% of verified value; pricing clarification was offered and no contrary direction was received. Worked example and sensitivity deduct both fees.
 - validation: all 20 slides visually inspected in both formats; editable tables/charts and embedded chart workbooks passed package checks; customer and revenue arithmetic checked. No customer naming rights inferred.
 - index: added v29 under Presentations. Original v28 preserved.
+
+
+## [2026-09-24 16:00] ingest | fifth-dimension-website-and-series-a | article
+- filed source: sources/articles/fifth-dimension-website-and-series-a.md
+- created: vendors/fifth-dimension.md, briefs/fifth-dimension-competitive-analysis.md
+- notes: Marketing-vantage draft (Michael Bruck) revised against Office-of-CEO decisions — lead-with-financial-data-layer, sell-to-fund-managers, UK primary market, six criteria, data-rating moat; timelines row dropped; Marketing-vault links remapped to local pages
