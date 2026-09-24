@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, 2026-03-25-rhc-janus, 2026-03-25-rhc]
 related: []
+captured_by: claude
 ---
 
 # PropTech

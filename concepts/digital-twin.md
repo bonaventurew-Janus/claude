@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall]
 related: []
+captured_by: claude
 ---
 
 # Digital Twin

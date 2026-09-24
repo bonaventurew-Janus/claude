@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-04-27-marketing-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-11-simar-bonaventure]
 related: []
+captured_by: claude
 ---
 
 # AI Native Operations

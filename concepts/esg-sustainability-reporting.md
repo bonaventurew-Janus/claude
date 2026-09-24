@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion, singapore-energy-sector-breakdown]
 related: []
+captured_by: claude
 ---
 
 # ESG Sustainability Reporting

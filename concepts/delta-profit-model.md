@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-digital-chief-commercial-officer-jd, janus-digital-country-head-of-commercial-jd-june10, janus-knowledge-handover]
 related: []
+captured_by: claude
 ---
 
 # Delta Profit Model

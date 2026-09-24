@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-digital-country-head-of-commercial-jd-updated, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
+captured_by: claude
 ---
 
 # AI Native

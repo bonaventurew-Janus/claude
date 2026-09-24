@@ -18,8 +18,9 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-chief-legal-officer-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Chief Legal Officer role; intended for external recruitment and contains no personal or financial data."
+related: [simar-ghassane]
+updated: 2026-09-24
 ---
-
 # Janus_Digital_Chief_Legal_Officer_JD
 
 _Extracted from `Downloads/Janus Download/Janus_Digital_Chief_Legal_Officer_JD.docx` on 2026-06-08._

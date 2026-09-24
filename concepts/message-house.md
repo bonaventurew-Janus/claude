@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-brand-message-house-final-05-06-26, janus-digital-internal-messaging-guide-v1-0-19-6-26]
 related: []
+captured_by: claude
 ---
 
 # Message House

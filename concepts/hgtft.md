@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-competitor-landscape-hgtft, janus-digital-country-head-of-commercial-jd-june10]
 related: [building-generative-operation-simulator, multiphysics-time-series-forecasting]
+captured_by: claude
 ---
 
 # HGTFT

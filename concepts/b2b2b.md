@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [janus-digital-chief-marketing-officer-jd, janus-digital-chief-commercial-officer-jd]
 related: []
+captured_by: claude
 ---
 
 # B2B2B

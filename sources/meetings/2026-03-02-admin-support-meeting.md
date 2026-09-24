@@ -24,9 +24,31 @@ action_items_count: 4
 confidence_overall: low
 migrated_from: people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+meeting_qa_status: revise
+transcript_status: speakers_unattributable
+qa_note: "v3 digest contains a transcript-contradicted thread (see ## Data quality warning). A v5 reparse exists at .state/meeting-digest/2026-03-02-admin-support-meeting.json but apply-meeting-digests.py will not overwrite this page."
 ---
 
 # Admin Support Meeting
+
+## Data quality warning
+
+> [!warning] This page was written by parser_version 3 and is known to contain an error.
+> A transcript-verified re-parse on 2026-09-24 found that the "coworking / desk quotation"
+> thread below is a **misreading**. The four quotations discussed in the meeting are
+> **plant-maintenance vendors** for a dying office plant at One Central — not coworking
+> desk space, and not WeWork pricing. The `coworking-space` topic, the related WeWork
+> vendor link, and the associated finding and open question all derive from that misreading
+> and should not be relied on.
+>
+> Separately, Fireflies returned `Speakers: No speakers` for this recording and labelled
+> 100% of utterances `Speaker 1`, so every per-person attribution on this page is
+> unsupported by the source.
+>
+> The corrected v5 digest is at `.state/meeting-digest/2026-03-02-admin-support-meeting.json`.
+> It could not be applied: `apply-meeting-digests.py` reports `wrote` but leaves this file
+> unchanged. Tracked in `.state/run-issues.jsonl` and the review queue.
+
 
 **Date:** 2026-03-02
 **Attendees:** [[sunshine-v]], [[bonaventure-wong]], [[wissam-e]], [[dxb-wework-cr01]], [[jdg-cr02]]

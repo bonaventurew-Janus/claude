@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-druul-creative-presentation, janus-ai-native-video-script]
 related: []
+captured_by: claude
 ---
 
 # Real Asset Intelligence

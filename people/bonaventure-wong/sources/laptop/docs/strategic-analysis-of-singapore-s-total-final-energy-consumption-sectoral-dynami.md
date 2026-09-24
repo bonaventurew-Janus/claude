@@ -18,6 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami'
 language: en
 sensitivity_reason: "Public market-research report on Singapore energy consumption sourced from EMA, SingStat, and IEA data; no internal Janus financials."
+related: [esg-sustainability-reporting]
+updated: 2026-09-24
 ---
 > **Related:** digital-twin, predictive-maintenance
 

@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
 related: []
+captured_by: claude
 ---
 
 # Data Sovereignty

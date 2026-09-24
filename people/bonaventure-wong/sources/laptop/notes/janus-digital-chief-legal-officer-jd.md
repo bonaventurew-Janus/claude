@@ -16,8 +16,9 @@ extracted_with: text-copy
 extracted_at: '2026-06-18T08:10:46Z'
 language: en
 sensitivity_reason: "Markdown copy of the public CLO JD; footer reads 'CONFIDENTIAL' but this is a copyright/distribution label on the externally-facing document, not an indicator of internal compensation or candidate evaluation data — no such data present."
+related: [simar-ghassane]
+updated: 2026-09-24
 ---
-
 # Janus_Digital_Chief_Legal_Officer_JD
 
 _Extracted from `Downloads/Janus_Digital_Chief_Legal_Officer_JD.md` on 2026-06-18._
