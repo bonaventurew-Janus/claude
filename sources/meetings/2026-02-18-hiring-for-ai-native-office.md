@@ -1,7 +1,7 @@
 ---
 type: source
 source_type: meeting
-title: hiring for AI Native office
+title: Hiring for the AI-Native Office
 slug: 2026-02-18-hiring-for-ai-native-office
 created: 2026-02-18
 captured_by: bonaventure-wong
@@ -9,24 +9,21 @@ attendees: [michael-bruck, bonaventure-wong]
 duration_min: 25
 fireflies_id: 01KHQNXA2ZRENDQQRWJAV2X3NZ
 audience: department
-departments: [office-of-ceo]
-dept_scope: [office-of-ceo]
+departments: [office-of-ceo, ai-office]
+dept_scope: [office-of-ceo, ai-office]
 sensitivity: dept
-sensitivity_confidence: 0.85
-sensitivity_reason: Internal hiring and team-structure discussion; contains role names and hiring intent without individual salary or PII beyond professional context.
 task_tracker: none
-parsed_at: "2026-06-04T13:46:02Z"
-parser_version: 3
-summary: Bonaventure and Michael scoped the first hire for the AI Native office
-topics: [hiring, job-description, candidate-evaluation, ai-native-office, recruiting, engineering-skills, pdf-parsing]
-decisions: [2026-02-18-ai-office-first-hire-not-senior, 2026-02-18-ai-office-hire-requirements]
+parsed_at: "2026-09-24T13:16:41Z"
+parser_version: 5
+summary: Bonaventure Wong and Michael Bruck scoped the first hire into the AI-Native Office and rewrote the shape of the role
+topics: [hiring, role-definition, ai-native-office, candidate-screening, tool-evaluation, recruiter-sourcing, document-parsing]
+decisions: [ai-office-first-hire-not-senior, ai-office-hire-requirements, developer-candidates-must-have-github-id, multiple-tech-recruiters-in-parallel, job-descriptions-owned-by-hiring-individuals]
 action_items_count: 2
 confidence_overall: high
-migrated_from: people/bonaventure-wong/meetings/2026-02-18-hiring-for-ai-native-office.md
-canonicalized_at: "2026-07-15T11:16:10Z"
+original_title: hiring for AI Native office
 ---
 
-# hiring for AI Native office
+# Hiring for the AI-Native Office
 
 **Date:** 2026-02-18
 **Attendees:** [[michael-bruck]], [[bonaventure-wong]]
@@ -37,65 +34,89 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure and Michael scoped the first hire for the AI Native office. They agreed the role should not be senior initially (more advanced work can borrow from the engineering team), should require ~2 years of experience and a computer science or software engineering degree, and must be a coder comfortable with Python, JavaScript, Cursor and AI tooling who has taken their own initiative to play with the tools. Michael will revise and trim down the detailed JD he previously sent. They discussed building a tiered candidate-evaluation workflow (e.g. integration checks, requiring a GitHub ID as an early filter) to clear the growing backlog, and noted they want multiple tech recruiters since each fishes in different pools. Bonaventure shared his own HR-screening templates with weighted scorecards and a finding that PDF resumes parse poorly into LLMs while Word/docx works far better.
+Bonaventure Wong and Michael Bruck scoped the first hire into the AI-Native Office and rewrote the shape of the role. They agreed the seat is deliberately not senior: harder engineering work will be borrowed from the existing engineering team, so the hire only needs roughly two years of experience plus a computer science or software engineering degree, working Python and JavaScript, and demonstrated personal initiative with AI coding tools such as Cursor. They explicitly ruled out an AI-researcher or LLM-training profile and tabled model fine-tuning as a later capability rather than a hiring requirement, so Michael will cut down the kitchen-sink job description he circulated earlier and iterate it with Bonaventure. The driving rationale for the hire is that evaluating AI tools cannot be automated - a human has to actually use each tool - and Michael's evaluation backlog keeps growing, so the pair agreed the work needs to be broken into an ordered, tiered filter workflow. On sourcing they decided to run several tech recruiters in parallel because each fishes in a different pool; Michael meets recruiter Shanley on Friday, and an HR joiner arriving the same week will cover hiring admin rather than searches, with job descriptions staying with the hiring individuals against a shared template. Bonaventure demonstrated his own AI screening setup - templates plus a weighted candidate scorecard he is still tuning - and reported that PDF CVs parse badly into LLMs while Word documents preserve the structure the templates depend on.
 
 ## Decisions
 
-- [[ai-office-first-hire-not-senior]] — First AI Native office hire is junior, not senior
-- [[ai-office-hire-requirements]] — Hire requirements: ~2yrs, CS/SWE degree, coding + AI tooling
+- [[ai-office-first-hire-not-senior]] — First AI-Native Office hire is a junior seat, not a senior one
+- [[ai-office-hire-requirements]] — AI-Native Office hire profile: CS or software engineering degree, ~2 years, hands-on AI tooling
+- [[developer-candidates-must-have-github-id]] — Require a GitHub ID as a first-pass screen for engineering candidates
+- [[multiple-tech-recruiters-in-parallel]] — Run multiple tech recruiters in parallel rather than consolidating on one
+- [[job-descriptions-owned-by-hiring-individuals]] — Job descriptions stay with the hiring individual; HR supplies a template
 
 ## Action items
 
-- [ ] @michael-bruck Revise and trim down the existing AI Native office job description as a starting point, then iterate with Bonaventure. (due: 2026-02-25; raised by @bonaventure-wong)
-- [ ] @michael-bruck Put together a tiered candidate-evaluation workflow defining the first filter, next filter, and subsequent steps (e.g. integration checks, GitHub ID). (raised by @bonaventure-wong)
+- [ ] @michael-bruck Rewrite AI-Native Office engineer JD to the junior profile (due: 2026-02-19; raised by @bonaventure-wong)
+  - Why: The original JD is a kitchen-sink document pitched at a senior profile. The role was rescoped to a junior seat (about two years, CS or software engineering degree, Python and JavaScript, hands-on with Cursor), so the JD must be rewritten before it goes to recruiters.
+  - Definition of done: Trimmed JD shared with Bonaventure Wong and iterated at least once between the two of them.
+  - Depends / related: Depends on the junior-seat decision and the agreed skill profile; input required from Bonaventure Wong. Feeds the external tech recruiters already sourcing.
+  - Owner reasoning: Michael wrote the original JD and made an explicit first-person commitment to revise it, then added that he would work on it the next day; Bonaventure asked for the trim but did not take the work.
+  - Parent task hint: AI-Native Office first engineering hire
+  - Dedupe search terms: job description, AI-Native Office, engineer hire, Michael Bruck, JD rewrite
+  - Evidence: Michael Bruck: I'll take the JD and just tone it down, trim it down a bit. Quite a bit.
+- [ ] @michael-bruck Define a tiered evaluation workflow with ordered filters (raised by @bonaventure-wong; owner confidence: medium)
+  - Why: Evaluation cannot be automated end to end - a human must use the tool - and the backlog is growing. Ordering cheap, binary filters ahead of hands-on work is the only lever available before the new hire lands.
+  - Definition of done: A documented, ordered filter sequence stating the criteria applied at each stage and the drop-out rule before human hands-on evaluation.
+  - Depends / related: Depends on Michael Bruck's existing evaluation backlog and the agreed GitHub ID screening rule. Related to the AI-Native Office first engineering hire, who is expected to absorb this work.
+  - Owner reasoning: Direct delegation from Bonaventure to Michael in the second person; Michael agreed the breakdown was feasible but never explicitly committed to producing the workflow itself, so ownership is clear while the commitment is softer.
+  - Parent task hint: AI-Native Office tool evaluation programme
+  - Dedupe search terms: evaluation workflow, filter sequence, tool evaluation, AI-Native Office, evaluation backlog
+  - Evidence: Bonaventure Wong: You kind of put together a workflow for the evaluation. First filter and what's the next filter and then next.
 
 ## 🎯 This week
 
-- @michael-bruck Aim to work on the revised JD and evaluation workflow next week / starting tomorrow. (raised by @bonaventure-wong)
-- @michael-bruck Meet tech recruiter Shanley, rescheduled to Friday, as an additional recruiting channel.
+- @michael-bruck Iterate the trimmed job description with Bonaventure over the coming days rather than treating the first draft as final.
+- @michael-bruck Meet tech recruiter Shanley on Friday, rescheduled from earlier in the week, to open an additional sourcing channel.
+- @bonaventure-wong Complete the first-pass screen of roughly five financial control candidates using the AI screening template and weighted scorecard.
 
 ## 🏔️ Long horizon
 
-- Fine-tuning a model to Janus's needs is a technique they may apply at some point, but is explicitly tabled and not an initial hiring requirement. (owner: @michael-bruck)
-- Scale the investment one-pager research structure to handle 20-30 countries, beyond the current six to ten. (owner: @bonaventure-wong)
+- Fine-tuning a model to Janus's own needs is retained as a technique the company may apply later, but is explicitly tabled and deliberately excluded from the first AI-Native Office hire's required profile. (owner: @michael-bruck)
+- Grow the AI-Native Office by borrowing advanced engineering capability from the engineering team rather than building a senior bench inside the AI office first. (owner: @michael-bruck; horizon: quarter)
+- Scale the investment one-pager research structure from the current six to ten countries up to twenty or thirty, relying on the templated structure rather than manual production. (owner: @bonaventure-wong)
 
 ## Findings
 
-- Whether a candidate has a GitHub ID is a quick early disqualifying filter, since any real developer should have one. (stated by @michael-bruck)
-- PDF resumes parse poorly into LLMs (the structural formatting / heading levels are lost and content gets duplicated against templates); Word/docx works far better as a source format. (stated by @bonaventure-wong)
-- Bonaventure's HR screening template uses a weighted scorecard that ranks candidates and lets him do a first-glance filter without reading CVs in detail; he is screening 2026-06-09-finance/financial-control candidates this way. (stated by @bonaventure-wong)
-- An HR hire is expected to join around Friday, focused on admin support rather than running candidate searches. (stated by @bonaventure-wong; confidence: medium)
+- Evaluating AI tools cannot be automated away - a human has to actually use each tool to judge it - which makes hands-on evaluation the throughput bottleneck of the AI-Native Office and the primary justification for the first hire. (stated by @michael-bruck)
+- PDF is a poor source format for LLM document workflows: the heading and structure information Word carries is lost, so template-driven extraction duplicates content and produces unreliable output. Word or docx should be used as the source format instead. (stated by @bonaventure-wong)
+- Bonaventure's AI screening setup - prompt templates plus a weighted candidate scorecard that ranks applicants - lets him clear a first filter without reading CVs in detail, so his attention goes only to the top-ranked candidates and to shaping the interview questions. (stated by @bonaventure-wong; confidence: medium)
+- An HR joiner arriving around Friday will cover hiring admin only - not candidate searches and not job description authoring - so sourcing and role definition stay with the hiring managers and the external recruiters. (stated by @bonaventure-wong; confidence: medium)
+- The original AI-Native Office job description was deliberately maximalist - both called it a kitchen sink - because it listed work the hire would grow into rather than experience required on day one, which is why it reads as far more senior than the seat actually is. (stated by @michael-bruck; confidence: medium)
 
 ## Open questions
 
-- How should the candidate scorecard weighting be configured to surface the best candidates? (raised by @bonaventure-wong)
+- How should the weightings in the candidate scorecard be set so the ranking reliably surfaces the strongest candidates? (raised by @bonaventure-wong)
+- When an AI assistant reaches for locally licensed applications to process documents, what are the licensing and compliance implications for Janus? (raised by @bonaventure-wong)
 
 ## Blockers
 
-- Candidate evaluation is a bottleneck because it requires a human to actually use each tool, and the hiring backlog is growing. (owner: @michael-bruck)
+- Michael's evaluation backlog keeps growing because hands-on evaluation cannot be automated, which is holding up AI-Native Office throughput and driving the urgency of the hire. (blocks: [[michael-bruck]]; owner: @michael-bruck)
 
 ## Tool mentions
 
-- [[cursor-ide]] — named as a tool the hire should be comfortable using
-- [[github]] — candidate GitHub ID proposed as an early hiring filter
-- [[claude]] — Bonaventure's CV-screening templates run through Claude prompts
+- [[cursor-ide]] — named as tooling the AI-Native Office hire must already be comfortable using
+- [[github]] — candidate GitHub ID adopted as a first-pass screening filter for developers
+- [[claude]] — the engine behind Bonaventure's CV-screening prompt templates and scorecard
+- [[microsoft-word]] — preferred source format for LLM document workflows because it preserves heading structure
 
 ## Topics
 
 - hiring
-- job-description
-- candidate-evaluation
+- role-definition
 - ai-native-office
-- recruiting
-- engineering-skills
-- pdf-parsing
+- candidate-screening
+- tool-evaluation
+- recruiter-sourcing
+- document-parsing
 
 ## Related
 
-- Person: [[shanley]] — tech recruiter meeting rescheduled to Friday
-- Project: [[investment-one-pager]] — Bonaventure's research one-pager discussed at end of meeting
-- Vendor: [[cursor-ide]] — named as required tooling for the hire
-- Vendor: [[github]] — used as a candidate-screening filter
+- Person: [[shanley]] — external tech recruiter, meeting rescheduled to Friday as an additional sourcing channel
+- Vendor: [[cursor-ide]] — named as required tooling in the hire's skill profile
+- Vendor: [[github]] — used as the first-pass developer screening filter
+- Vendor: [[claude]] — runs the CV screening templates and scorecard
+- Project: [[investment-one-pager]] — templated research structure discussed as a scaling example at the end of the meeting
+- Concept candidate: Weighted Candidate Scorecard — Bonaventure's ranking mechanism for first-pass candidate screening, described in operational detail
 
 ---
 

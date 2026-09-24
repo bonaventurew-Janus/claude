@@ -17,9 +17,9 @@ parser_version: 5
 parsed_at: 2026-09-08T08:24:52Z
 transcript_unavailable: true
 transcript_status: unavailable
-transcript_checked_at: "2026-09-16T14:11:52Z"
+transcript_checked_at: "2026-09-24T13:17:51Z"
 meeting_qa_status: skipped_no_transcript
-meeting_qa_note: "Verified via Fireflies MCP 2026-09-16: audio present, zero sentences/speakers — Fireflies never produced a transcription"
+meeting_qa_note: Fireflies returned no speakers and no sentences for this recording
 ---
 
 # Round table list

@@ -7,7 +7,7 @@ updated: 2026-06-04
 status: active
 confidence: low
 sources: [2026-06-04-catch-up-am]
-related: [sequoia, 2026-02-09-christos-bonaventure]
+related: [sequoia, 2026-02-09-greece-market-entry-christos-vlachos]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

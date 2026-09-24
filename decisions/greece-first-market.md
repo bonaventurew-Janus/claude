@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-16-christos-janus]
-related: [christos-vlachos, 2026-02-09-christos-bonaventure]
+related: [christos-vlachos, 2026-02-09-greece-market-entry-christos-vlachos]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,7 @@ Christos knows all the institutional and family-office players in Greece and is 
 
 ## When
 
-2026-02-09 · meeting [[2026-02-09-christos-bonaventure]] · decided by [[bonaventure-wong]]
+2026-02-09 · meeting [[2026-02-09-greece-market-entry-christos-vlachos]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

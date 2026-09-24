@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-04-16-christos-janus, 2026-02-09-christos-bonaventure]
+sources: [2026-04-16-christos-janus, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,4 +44,4 @@ Two recorded meetings with [[bonaventure-wong]], both from the office of the CEO
 ## Sources
 
 - [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

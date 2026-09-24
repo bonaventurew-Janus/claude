@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-01-uk-market, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-christos-bonaventure]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-01-uk-market, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,4 +41,4 @@ Howard Morgan is external to Janus. He sits on the board of [[vatic-labs]], an A
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
   - Evidence: board; Bonaventure is looking to hire Ahmed Tawazi (ex-head of AI/ML research at Apple); Howard Morgan (Renaissance/Medallion co-founder) sits on the Vatic Labs board (stated by @b
-- [[2026-02-09-christos-bonaventure]] — `sources/meetings/2026-02-09-christos-bonaventure.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: germaine-goh
 decided_by: bonaventure-wong
-sources: [2026-01-30-janus-digital-singapore-cdd]
+sources: [2026-01-30-citadel-cdd-janus-digital-singapore]
 related: [germaine-goh, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The CDD verification requires the participant's passport, which Bonaventure did 
 
 ## When
 
-2026-01-30 · meeting [[2026-01-30-janus-digital-singapore-cdd]] · decided by [[bonaventure-wong]] · owned by [[germaine-goh]]
+2026-01-30 · meeting [[2026-01-30-citadel-cdd-janus-digital-singapore]] · decided by [[bonaventure-wong]] · owned by [[germaine-goh]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The CDD verification requires the participant's passport, which Bonaventure did 
 
 ## Sources
 
-- [[2026-01-30-janus-digital-singapore-cdd]] — `sources/meetings/2026-01-30-janus-digital-singapore-cdd.md`
+- [[2026-01-30-citadel-cdd-janus-digital-singapore]] — `sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore.md`
