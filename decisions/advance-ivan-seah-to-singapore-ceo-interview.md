@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: [drop-ivan-as-commercial-candidate]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high

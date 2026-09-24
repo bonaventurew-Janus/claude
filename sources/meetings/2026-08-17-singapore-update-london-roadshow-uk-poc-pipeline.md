@@ -41,7 +41,6 @@ Bonaventure gave Joyce a readout of the London roadshow before returning to the 
 ## Decisions
 
 - [[take-fast-cheque-as-personal-investment-to-stay-neutral]] — Take the fast USD 5m cheque as a personal investment to keep Janus neutral
-- [[drop-ivan-as-commercial-candidate]] — Drop Ivan as the Singapore commercial candidate
 
 ## Action items
 

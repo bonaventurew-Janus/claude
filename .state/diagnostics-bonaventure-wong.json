@@ -1,7 +1,7 @@
 {
   "enrichment": {
     "archived": 0,
-    "audit_ran_at": "2026-09-23T08:24:38Z",
+    "audit_ran_at": "2026-09-23T13:17:49Z",
     "fill_manifests_written": 39,
     "frozen_as_hand_edited": 24,
     "never_dispatched": 291,
@@ -13,32 +13,32 @@
   },
   "failures": {
     "by_severity": {
-      "info": 216,
-      "warn": 4
+      "info": 243,
+      "warn": 8
     },
     "groups": [],
-    "issues_in_window": 220,
+    "issues_in_window": 251,
     "window_hours": 24
   },
-  "generated_at": "2026-09-23T08:24:49Z",
+  "generated_at": "2026-09-23T13:17:57Z",
   "lint": {
     "available": true,
-    "errors": 11,
-    "issue_rows": 246,
+    "errors": 1,
+    "issue_rows": 236,
     "orphan_pages": 0,
-    "ran_at": "2026-09-23T08:24:46Z",
+    "ran_at": "2026-09-23T13:17:54Z",
     "rules": [
       {
-        "count": 198,
-        "errors": 7,
+        "count": 191,
+        "errors": 0,
         "examples": [
           {
-            "file": "people/<file>.md",
-            "message": "broken wikilink `[[sunshinev]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+            "file": "sources/meetings/<file>.md",
+            "message": "broken wikilink `[[sana]]` \u2014 no note resolves to it (by slug, filename, or alias)"
           },
           {
-            "file": "people/<file>.md",
-            "message": "broken wikilink `[[spikez]]` \u2014 no note resolves to it (by slug, filename, or alias)"
+            "file": "sources/meetings/<file>.md",
+            "message": "broken wikilink `[[google-gemini]]` \u2014 no note resolves to it (by slug, filename, or alias)"
           }
         ],
         "rule": "wikilinks_resolve",
@@ -47,10 +47,6 @@
           {
             "file": "sources/meetings/<file>.md",
             "issues": 191
-          },
-          {
-            "file": "people/<file>.md",
-            "issues": 7
           }
         ]
       },
@@ -111,32 +107,6 @@
         ]
       },
       {
-        "count": 2,
-        "errors": 2,
-        "examples": [
-          {
-            "file": "concepts/<file>.md",
-            "message": "slug `drop-ivan-as-commercial-candidate` used in 2 files: concepts\\drop-ivan-as-commercial-candidate.md, decisions\\drop-ivan-as-commercial-candidate.md"
-          },
-          {
-            "file": "decisions/<file>.md",
-            "message": "slug `drop-ivan-as-commercial-candidate` used in 2 files: concepts\\drop-ivan-as-commercial-candidate.md, decisions\\drop-ivan-as-commercial-candidate.md"
-          }
-        ],
-        "rule": "slug_unique",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": "concepts/<file>.md",
-            "issues": 1
-          },
-          {
-            "file": "decisions/<file>.md",
-            "issues": 1
-          }
-        ]
-      },
-      {
         "count": 1,
         "errors": 1,
         "examples": [
@@ -150,24 +120,6 @@
         "worst_files": [
           {
             "file": "inbox/charts-v3-build/research/<file>.md",
-            "issues": 1
-          }
-        ]
-      },
-      {
-        "count": 1,
-        "errors": 1,
-        "examples": [
-          {
-            "file": "lessons/<file>.md",
-            "message": "body too thin for a lesson (1198 chars; expected >=2200, or >=1200 with strong structure/evidence)"
-          }
-        ],
-        "rule": "lesson_quality",
-        "warnings": 0,
-        "worst_files": [
-          {
-            "file": "lessons/<file>.md",
             "issues": 1
           }
         ]
@@ -224,7 +176,7 @@
       "info": 0,
       "warn": 0
     },
-    "ran_at": "2026-09-23T08:24:46Z",
+    "ran_at": "2026-09-23T13:17:55Z",
     "status": "pass"
   },
   "queue": {
@@ -239,13 +191,12 @@
   "run": {
     "autopilot_mode": "steady-state",
     "host": "Janus-CEO",
-    "last_run_duration_seconds": 18074,
-    "last_run_finished_at": "2026-09-22T13:02:09Z",
-    "last_run_started_at": "2026-09-22T08:00:55Z",
+    "last_run_duration_seconds": 17,
+    "last_run_finished_at": "2026-09-23T08:01:06Z",
+    "last_run_started_at": "2026-09-23T08:00:49Z",
     "person": "bonaventure-wong",
     "phases_completed": [
-      "2.5",
-      "4.5"
+      "2.5"
     ],
     "phases_failed": [],
     "runtime_protection": {
@@ -254,9 +205,9 @@
       "reason": "runtime-windows-acl-unprotected"
     },
     "skill_version": "v2.18.0",
-    "slow_fire": true,
-    "snapshot_at": "2026-09-23T08:00:50Z",
-    "watchdog_beat_at": "2026-09-23T07:54:12Z"
+    "slow_fire": false,
+    "snapshot_at": "2026-09-23T13:01:01Z",
+    "watchdog_beat_at": "2026-09-23T12:54:11Z"
   },
   "schema": 1,
   "vault": "<redacted>"

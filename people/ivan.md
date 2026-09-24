@@ -31,7 +31,7 @@ Per the recruitment team's assessment on 2026-08-14, Ivan's professional profile
 
 ## Janus context
 
-Ivan was interviewed for the Head of Commercial / country-CEO role by [[joyce-woo]] on 11 August 2026, using prep notes from [[matt-castro-da-silva]] ([[2026-08-10-singapore-investor-client-trip-planning]]). On 2026-08-14, [[bonaventure-wong]] ruled Ivan out for Head of Commercial ([[ivan-not-head-of-commercial]]), citing lack of startup readiness, AI exposure, and market network; Matthew De Castro Silva was tasked with sending the formal decline. On 2026-08-17, Bonaventure and Joyce Woo confirmed the decision, closing Ivan out as the Singapore commercial candidate and shifting the target profile toward consultancy/transformation backgrounds with real client access ([[drop-ivan-as-commercial-candidate]]). As of 2026-08-17, Ivan's candidacy with Janus is closed.
+Ivan was interviewed for the Head of Commercial / country-CEO role by [[joyce-woo]] on 11 August 2026, using prep notes from [[matt-castro-da-silva]] ([[2026-08-10-singapore-investor-client-trip-planning]]). On 2026-08-14, [[bonaventure-wong]] ruled Ivan out for Head of Commercial ([[ivan-not-head-of-commercial]]), citing lack of startup readiness, AI exposure, and market network; Matthew De Castro Silva was tasked with sending the formal decline. On 2026-08-17, Bonaventure and Joyce Woo confirmed the decision, closing Ivan out as the Singapore commercial candidate and shifting the target profile toward consultancy/transformation backgrounds with real client access (drop-ivan-as-commercial-candidate). As of 2026-08-17, Ivan's candidacy with Janus is closed.
 
 ## Related
 
@@ -41,7 +41,6 @@ Ivan was interviewed for the Head of Commercial / country-CEO role by [[joyce-wo
 - [[michael-long]] — participated in the 2026-08-14 recruitment review that ruled Ivan out
 - [[dun-bradstreet]] — Ivan's cited prior product background
 - [[ivan-not-head-of-commercial]] — decision declining Ivan for Head of Commercial
-- [[drop-ivan-as-commercial-candidate]] — decision closing out Ivan as the Singapore commercial candidate
 
 ## Sources
 

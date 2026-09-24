@@ -232,3 +232,7 @@ No candidates found.
 - `capital-raising-restricted-to-two-people` (`decisions/capital-raising-restricted-to-two-people.md`) missing: related
 - `cayman-holdco-board-separate-from-opco-board` (`decisions/cayman-holdco-board-separate-from-opco-board.md`) missing: related
 - `cayman-holding-structure-malaysia-thailand-on-hold` (`decisions/cayman-holding-structure-malaysia-thailand-on-hold.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse
