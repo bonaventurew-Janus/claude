@@ -232,3 +232,7 @@ No candidates found.
 - `cap-singapore-pocs-at-four` (`decisions/cap-singapore-pocs-at-four.md`) missing: related
 - `capital-raising-restricted-to-two-people` (`decisions/capital-raising-restricted-to-two-people.md`) missing: related
 - `cayman-holdco-board-separate-from-opco-board` (`decisions/cayman-holdco-board-separate-from-opco-board.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse
