@@ -3,7 +3,7 @@ type: person
 title: Guang
 slug: guang
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,31 @@ sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 81515f5e3f0eb122
 ---
-# Guang
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Guang
 
 ## Role
 
-(Title, team, primary department.)
+A prospective Singapore investor in Janus, referred to once by the fuller name "Guang Ong." He is described as the son of a former President of Singapore, head of the Singapore-China Trade Committee, and the owner of a separate water-treatment membrane business that the Janus group has also been helping to fund. He is well connected in Singapore government and civic circles — personal ties to the Minister of Sustainability and the Chief Sustainability Officer (former classmates), and a board seat at Nanyang Girls' High.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Guang is external to Janus — not an employee, but a named individual investor Joyce Woo has cultivated since at least February 2026, when Bonaventure was finalising the Singapore legal entity partly so Guang could be onboarded. Joyce's May 2026 dinner readout described him as roughly 95% committed and wanting an active role (not a passive stake), with SGD 10M still to deploy and a likely minimum ticket around SGD 1M; by late May his committed amount was being discussed as roughly USD 2.5M as part of a SAFE round alongside Dr. Fu (Christina Ong / the Fu family), targeting a June close. From July 2026 the deal stalled on the percentage rather than the ticket size — Bonaventure and Joyce read his hesitation as resistance to the 10 percent Janus was offering, with Joyce told to stop proposing terms and require Guang to name his own terms and prove the money is his. As of the 2026-09-18 funding review, Guang still had not named an investment amount or equity structure; Bonaventure and Joyce agreed to give him one more week around his 26 September Singapore visit before ceasing to plan around him and instead raising USD 1-2M of bridge debt.
+
+## Janus context
+
+Beyond the investment itself, Guang is valued for his Singapore network rather than for last-mile delivery: he was named as the quickest link into the Keppel smart-city conversation, a target introduction to the NUS dean for model-benchmark university partnerships, and a potential source of follow-on Malaysian investors and co-investors (handled as a separate equity bucket from his Singapore stake). He is listed as a tier-one invitee for Janus's inaugural Singapore client roundtable, where his attendance is expected to add credibility and he may bring a Singapore government representative. Joyce Woo owns the relationship day to day; a personal-trust element is that Guang's father-in-law, Kim Leong, was Joyce's first boss at DBS Finance in 1982.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[joyce-woo]] — owns the Guang relationship and investor negotiation
+- [[capital-raising]] — the Singapore SAFE round Guang's ticket is part of
+- [[keppel]] — smart-city relationship Guang was named as the quickest link into
+- [[dr-fu]] — parallel Singapore investor/co-investor in the same SAFE round
+- [[singapore-market-entry]] — the wider market-entry effort his investment and network support
 
 ## Sources
 

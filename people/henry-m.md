@@ -3,7 +3,7 @@ type: person
 title: henrym@janusd.com
 slug: henry-m
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,34 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 06e29267adde32c5
 ---
-# henrym@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Henry M
 
 ## Role
 
-(Title, team, primary department.)
+Platform reliability engineer at Janus, introduced as a new joiner at the 2026-07-13 company townhall. Sources never give a surname beyond the initial "M"; his Janus identifying alias is henrym@janusd.com.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus employee, on the Dubai-based infrastructure/platform team under [[jon-austin]]'s CTO line. He joined from Janus's China-based sister company, where he had previously worked on that company's own version of the knowledge-base platform, and low English proficiency (relative to a largely English-speaking team) is noted as an active consideration in how he is placed and supported as the company scales.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Henry owns AWS resources and platform/system stability, working in close day-to-day pairing with [[rosa-wu]] on operations: the two ran the AWS review session that adjusted disk and CPU settings to a reduced footprint and closed out the initial engineering hygiene and basics backlog (phase one of Jon Austin's remediation plan) in August 2026. He is also described as the bridge between Janus and the sister company on platform matters, since he worked on its parallel knowledge-base build. Jon Austin's assessment (requested by Bonaventure Wong in early August 2026) found deep platform and AWS domain knowledge and well-thought-out written investigation notes, with the language barrier as the main open question — Bonaventure's explicit instruction was to repurpose rather than exit him over it. Along with Spike, he is named as a domain-knowledge bottleneck: the wider team is dependent on his availability, which is why Emma McCall's certification/training workstream is tasked with running a "buddy system" to extract and transfer his (and Spike's) domain knowledge more broadly.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Henry sits inside the platform-engineering/infrastructure function, reporting operationally to Jon Austin and pairing directly with Rosa Wu on AWS operations and cost optimisation. His sister-company background makes him a de facto liaison point during the technology in-housing/decoupling programme, and his concentrated domain knowledge is explicitly flagged as an organisational risk the certification/knowledge-transfer programme is meant to address.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[jon-austin]] — CTO he reports to; commissioned the technical assessment of his fit
+- [[rosa-wu]] — close operational pairing on AWS reliability and cost work
+- [[emma-mccall]] — certification lead tasked with running the buddy system to transfer his domain knowledge
+- [[aws]] — the platform whose resources and stability he owns
 
 ## Sources
 

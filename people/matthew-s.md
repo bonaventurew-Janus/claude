@@ -3,7 +3,7 @@ type: person
 title: matthews@janusd.com
 slug: matthew-s
 created: 2026-08-31
-updated: 2026-08-31
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 3eb59eea77f8d496
 ---
-# matthews@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# matthews@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+No formal title is stated in the sources. Across most company townhalls (2026-07 through 2026-08) Matthew S appears only as a silent attendee. The one source with real content is a 2026-09-23 interview meeting for the Singapore Country Head of Commercial role, where the meeting summary states Bonaventure Wong interviewed candidate Jan Lau "after Matthew S sourced her on LinkedIn," and an action item notes that follow-up scheduling "most likely sits with Matthew S, who sourced the candidate." A separate 2026-08-31 townhall action item assigns Matthew S to arrange a second-stage AI software developer interview with [[john-austin]] and to present shortlisted Head of ISO candidates to [[bonaventure-wong]].
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus Digital colleague (@janusd.com email address).
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Functions in a recruiting/hiring-coordination capacity: sourcing candidates (LinkedIn sourcing of the Singapore Country Head of Commercial candidate), arranging interview stages, and presenting shortlists to Bonaventure Wong for go/no-go decisions across at least two open searches (an AI software developer role and the Head of ISO search).
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Touches Janus's hiring pipeline directly — the Singapore Country Head of Commercial search, an AI software developer hire, and the Head of ISO search all show Matthew S in a sourcing or coordination role, reporting decisions up to [[bonaventure-wong]].
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] - receives shortlists and interview updates from Matthew S
+- [[jan-lau]] - candidate Matthew S sourced on LinkedIn for the Singapore Country Head of Commercial role
+- [[john-austin]] - paired with Matthew S on the AI software developer second-stage interview
 
 ## Sources
 

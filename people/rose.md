@@ -3,7 +3,7 @@ type: person
 title: Rose
 slug: rose
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,25 @@ sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketin
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 2d122fcc53218b6a
 ---
-# Rose
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Rose
 
 ## Role
 
-(Title, team, primary department.)
+A marketing/creative contact who works alongside [[andrew-soane]] (Janus's marketing lead) on client-facing branding and deck materials. A 2026-04-27 marketing/CEO meeting names Rose as aligning Keppel branding and marketing materials with Andrew. A 2026-06-17 meeting between [[bonaventure-wong]] and Andrew Soane about Druul Creative's brand work notes, as a same-week action, that Andrew would "spend time with Rose tomorrow helping with the Keppel deck" ahead of a 25th-of-the-month client call. No source states Rose's employer, title, or whether she is internal Janus staff or an external/agency contact.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Rose surfaces specifically around Keppel-facing marketing collateral (branding materials, the Keppel deck) in the same period Janus was engaging Druul Creative on brand work, but no source directly places her at Druul or names another employer — the affiliation is genuinely not established in these sources. A later 2026-08-26 marketing/CEO meeting contains an evidence line referencing "notes from Rose's conversation" inside an action item whose surrounding text otherwise discusses notes from a Rosa Wu session, which introduces some transcription ambiguity in that one instance. However, the 2026-04-27 and 2026-06-17 sources independently and unambiguously name "Rose" (not Rosa) in a marketing/creative-materials context distinct from [[rosa-wu]]'s documented role as a Dubai-based operations/delivery lead — so, on balance, Rose reads as a real, distinct person rather than simply a mis-transcription of Rosa Wu, though the two names being visually/phonetically close means some individual mentions could be misattributed.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[andrew-soane]] - marketing lead she works with directly on Keppel branding and deck materials
+- [[keppel]] - client whose branding/deck materials Rose has worked on
+- [[rosa-wu]] - distinct person with a similar name; see note on transcription ambiguity in one source
 
 ## Sources
 

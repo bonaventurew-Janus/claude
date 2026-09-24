@@ -3,7 +3,7 @@ type: person
 title: Jono Austin
 slug: jono-austin
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,21 +13,26 @@ audience: department
 captured_by: bonaventure-wong
 person_status: external
 aliases: [jono@austin.tc]
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: e0806a84b7202c17
 ---
+
 # Jono Austin
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
 
 ## Role
 
-(Title, team, primary department.)
+Chief Technology Officer at Janus Digital. First appears on 2026-05-26 as a CTO candidate walking [[bonaventure-wong]] through a proposed first-90-day plan (listening/diagnosis, then stabilisation, then execution toward a multi-market rollout, plus SOC 2 / PCI DSS readiness). By mid-to-late 2026 the sources treat him as the actual (or fully incoming) CTO: he runs a recurring "CTO sync" with Bonaventure covering the Keppel POC, IP/NDA boundaries and commercial strategy, and is repeatedly named as the person shaping pre-production, production and GovCloud deployment of the platform. Some meeting attendee lists and action items shorten his name to "jon-a" or "jono" rather than Jon(o) Austin.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+London-based (a London POC ask to Blackstone was specifically framed as landing where Jono Austin is already based). He is named as the infrastructure/hosting counterpart for the scale question on the BIM data layer, with [[bonaventure-wong]] recording that Jono committed to taking that scale question to [[michael-bruck]] before any database architecture is finalised. He is also cited as the person [[jehad-altoutou]] and [[michael-bruck]] needed to run a platform-architecture session with, to get hands-on with the system before architecting the long-term platform. He touches the Singapore commercial hire discussion and the Keppel POC commercial strategy through the CTO-sync meetings.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] - recurring CTO-sync counterpart; interviewed him for the CTO role
+- [[michael-bruck]] - platform/BIM-architecture collaborator
+- [[jehad-altoutou]] - co-owner of a platform architecture session run with Jono
+- [[rosa-wu]] - source of the BIM data files and POC examples reviewed in the database-architecture discussion
 
 ## Sources
 

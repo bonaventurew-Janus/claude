@@ -14,6 +14,7 @@ captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
 stub_fill_body_sha: 39d6293584f1ce45
 ---
+
 # Singapore Entity Setup
 
 ## Goal

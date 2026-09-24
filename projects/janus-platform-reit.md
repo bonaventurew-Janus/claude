@@ -14,6 +14,7 @@ captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
 stub_fill_body_sha: 33bbe3b5d6b01bcd
 ---
+
 # Janus Platform Reit
 
 ## Goal

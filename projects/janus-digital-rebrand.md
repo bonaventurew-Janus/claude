@@ -14,6 +14,7 @@ captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
 stub_fill_body_sha: 330c60eb74ed4210
 ---
+
 # Janus Digital Rebrand
 
 ## Goal

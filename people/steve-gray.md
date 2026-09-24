@@ -3,7 +3,7 @@ type: person
 title: Steve Gray
 slug: steve-gray
 created: 2026-06-15
-updated: 2026-06-15
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,22 +12,30 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: bede7418d1d84479
 ---
-# Steve Gray
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Steve Gray
 
 ## Role
 
-(Title, team, primary department.)
+Chief Platform Officer at Janus. Bonaventure Wong began courting him from June 2026 (initially for a gamified e-learning/certification role), formalised a contract offer around 21 July 2026 targeting an early-August start, and by the August townhalls he is consistently described as joining on 1 September 2026. He came from ten years at Tencent (running its gaming division, including large-scale data-driven titles) and ten years before that at Electronic Arts; he speaks fluent Mandarin and was known to Michael Bruck before Bonaventure met him. He was hired below market rate on the understanding that pay rises with revenue.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Steve is an internal Janus employee (the frontmatter's `person_status: external` reflects his status before he signed, not his current role). His mandate is split from Jon Austin's: Jon owns infrastructure ("the highway" — data-packet quality, security, cross-market SLA), while Steve owns the platform and front end — dynamic dashboards, hover-level usage telemetry, and views tailored to operator, financial and engineering audiences, across desktop, tablet and mobile. His other major mandate is BIM: he is building an in-house BIM server and client-onboarding portal to displace the third-party modelling vendor, using an AI-native prototype chain (Claude-generated IFC files into Revit, out through GoPogo into Unreal) that compresses BIM model production from the normal two-to-four weeks down to about a day. By September 2026 he is working through the architecture question of whether that BIM data (millions of interrelated records) needs a dedicated relational store — he proposed PostgreSQL with PostGIS (3D/spatial) and TimescaleDB (time-varying state) as an alternative or accelerator to Prime Radiant, and committed to consulting Michael Bruck and Jon Austin before any database is designed. He is also tasked with opening partner-roadmap conversations with Adobe (which owns Rivet) and companies building on Claude. As of early September, Bonaventure is trying to get him to roughly 80% self-sufficiency so the PJ delivery team can shift fully to Singapore POC work, and groups him with Emma McCall on the "Dubai development side" he wants consolidated for tighter control. He separately has an investor of his own who may co-fund Janus's September 2026 bridge round.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[jon-austin]] — split infrastructure/platform mandate counterpart
+- [[michael-bruck]] — AI Office lead he consults on Prime Radiant's capacity and BIM data architecture
+- [[emma-mccall]] — Dubai development-side colleague; put him through Janus's own e-learning certification
+- [[keppel]] — reference client for the front-end rebuild and BIM disruption pitch
+- [[bim-productisation]] — the BIM engine and client-onboarding-portal workstream he owns
+- [[prime-radiant]] — knowledge platform he is testing as the linkage layer for BIM data
+- [[tencent]] — employer for ten years before Janus; source of his data-at-scale experience
+- [[ea-games]] — employer for ten years before Tencent
 
 ## Sources
 

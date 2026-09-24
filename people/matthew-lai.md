@@ -3,7 +3,7 @@ type: person
 title: matthewl@janusd.com
 slug: matthew-lai
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,37 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 9e6e892ba2864c7f
 ---
-# matthewl@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# matthewl@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+Matthew Lai is a senior commercial/business-development figure at Janus Digital. He personally ran the 2026-08-24 company-wide townhall update, which the meeting's own summary describes as dominated by the Keppel Urban Solutions relationship — the NDA went out the same day, and Keppel's innovation team bought into Janus Digital's outcome-based proposition after rejecting the sister company's commercial model. He speaks in the first person across multiple action items and findings in that meeting (as "Matthew Lai"), which is unusual among this batch of stub entities where most named attendees never speak.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus Digital colleague (@janusd.com email address).
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Owns and drives the Keppel relationship and the UK pipeline: sent introduction emails to UK counterparts met on a UK trip, directed [[euclid-wong]], [[rosa-wu]] and [[andrew-soane]] to send NDAs and open POC conversations with those UK contacts, and pushed to get new UK and Singapore POC opportunities into the CRM. He set commercial framing and pricing positioning (a tested 30/70 commercial split, roughly USD 10,000 per building), directed the certification-programme launch timeline to [[emma-mccall]], and flagged Prime Radiant's NDA-gap detection as a compliance capability worth showcasing to prospects like Keppel. He was also the first participant in an internal AI-certification pilot (alongside [[joyce-woo]] on the less-technical side), per the 2026-06-29 Keppel-win townhall. He travels for investor meetings and client trips (a UK trip for the Park Tower POC, an investor meeting at month-end).
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Central to the Keppel Urban Solutions relationship (NDA, commercial-model positioning, outcome-based-service pitch), the UK pipeline (introductions, NDAs, POC conversations with multiple counterparts), the certification-programme launch, and Singapore-market-entry positioning (cited the Singapore Prime Minister's national AI push as an opening for Janus's data-sovereignty/local-model story). Delegates NDA and CRM work to [[euclid-wong]], [[rosa-wu]], and [[andrew-soane]].
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]] - relationship he personally owns and narrates to the company
+- [[bonaventure-wong]] - CEO; townhall and strategy counterpart
+- [[euclid-wong]] - directed to send NDAs and open UK POC conversations
+- [[rosa-wu]] - directed to send NDAs and open UK POC conversations
+- [[andrew-soane]] - directed to send NDAs and open UK POC conversations
+- [[emma-mccall]] - owns the certification-programme launch Matthew Lai set the deadline for
+- [[joyce-woo]] - co-participant in the internal AI-certification pilot
 
 ## Sources
 

@@ -3,7 +3,7 @@ type: person
 title: Emma McCall
 slug: emma-mccall
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,22 +12,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 42b7d8c63b5c6766
 ---
-# Emma McCall
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Emma McCall
 
 ## Role
 
-(Title, team, primary department.)
+Head of Training & Certification at Janus. She introduced herself at the 2026-06-29 townhall on her first day in the role, having joined on Monday 29 June 2026 after nine years at [[honeywell]] in training and certification. She sits in the office-of-ceo/Dubai-side roster and, as of September 2026, is grouped with [[steve-gray]] on what Bonaventure Wong calls "the Dubai development side" that he wants consolidated for tighter delivery control.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Emma is an internal Janus employee, not an external counterparty — the frontmatter's `person_status: external` tag does not match what the sources show: she is treated throughout as staff, with her own onboarding, e-learning enrolment, and a recurring CEO-to-training 1:1 sync (e.g. [[2026-08-27-certification-programme-ceo-sync]]). She owns the build-out of Janus's training and certification programme end to end: internal onboarding/certification for delivery roles (Project Manager, Solution Delivery Consultant, Digitalization Engineer), and increasingly a client-facing certification product pitched to prospects such as [[keppel]] as a differentiator alongside the AI platform and BIM. She contributed Bloom's Taxonomy as the underlying learning framework so certification reaches "apply/create" levels rather than memorisation, and by August 2026 had split the programme into three workstreams: Andrew Soane repurposing marketing assets for the company-introduction tier, Emma herself storyboarding team-essentials modules, and the AI Office owning the harder role-based certifications. She runs the weekly SME knowledge-map sessions (with Euclid Wong, Rosa Wu, Lysander Liu, Spike, Michael Bruck and Jehad Altoutou) that feed Prime Radiant, and is also assessing which people from the dismantling PJ department to retain as that team decouples from the knowledge base. Certification content is a stated route to differentiate Janus commercially (e.g. "Uber of engineers" gamified marketplace, eventual resale of certification delivery to third parties such as airlines) and was used to certify Steve Gray as one of the first people through the Janus e-learning material during his onboarding.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[certification-programme]] — the training/certification build she owns end to end
+- [[keppel]] — client the certification product is being pitched to as a differentiator
+- [[prime-radiant]] — destination platform for the learning modules and certification content
+- [[lysander-liu]] — owns the Project Manager and Solution Delivery Consultant learning tracks she manages
+- [[rosa-wu]] — near-daily collaborator on delivery-process documentation and the human-readable knowledge navigation site
+- [[michael-bruck]] — AI Office lead who ingests role data and builds the Prime Radiant training mode
+- [[jehad-altoutou]] — AI Office capacity that gates certification module production
+- [[andrew-soane]] — repurposes marketing/brand assets for the company-introduction certification tier
+- [[steve-gray]] — grouped with her on the Dubai development side; she put him through e-learning certification during his onboarding
+- [[honeywell]] — her employer for the nine years prior to joining Janus
 
 ## Sources
 

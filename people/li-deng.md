@@ -3,7 +3,7 @@ type: person
 title: Li Deng
 slug: li-deng
 created: 2026-02-09
-updated: 2026-02-09
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,25 @@ sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-11-cto-upda
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 1a5243e4b7b2a25c
 ---
-# Li Deng
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Li Deng
 
 ## Role
 
-(Title, team, primary department.)
+Described across several internal and pitch sources as a former Microsoft Global Chief AI Officer, later at Citadel, positioned as an AI-leadership addition to Janus. The exact framing shifts between sources: internal handover notes (laptop notes janus-project-handover and janus-knowledge-handover) list Li Deng as "incoming" alongside [[ahmed-altwazi]] with the title given as advisory-board / ex-Microsoft, while the 2026-08-20 Keppel NDA/POC meeting notes describe Li Deng as "joining the research board." The 2026-09-03 OUE pitch meeting repeats the same credential (there rendered "Lee D") but explicitly flags the claim as still unverified even as it is being used in front of a prospective client.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+A separate thread, from a 2026-07-16 recruitment/org-planning lunch conversation with [[jehad-altoutou]], places Li Deng as chief AI officer of Vatic Labs, an Abu Dhabi agentic-AI trading platform on whose board Jehad sits alongside investor Howard Morgan — described there as part of an "advisory board forming to build the Janus model further." None of the backlinking sources confirm Li Deng ever formally joined Janus; the "announcement pending" language recurs across the handover notes (Feb-Sep 2026) without a documented completion, and the name/title varies between recountings, which weakens confidence in the specifics even though the underlying claim (ex-Microsoft AI leader, then Citadel) is repeated consistently.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[ahmed-altwazi]] - paired as the other "incoming AI talent" addition in the handover notes
+- [[jehad-altoutou]] - board connection via Vatic Labs; source of the AI-leadership credential used in investor/client pitches
+- [[keppel]] - NDA/POC meeting where the Li Deng credential was cited to a partner
 
 ## Sources
 

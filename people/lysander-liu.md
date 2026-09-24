@@ -3,7 +3,7 @@ type: person
 title: Lysander Liu
 slug: lysander-liu
 created: 2026-08-13
-updated: 2026-09-08
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,36 @@ sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-20-townha
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 4460570d59e98076
 ---
-# Lysander Liu
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Lysander Liu
 
 ## Role
 
-(Title, team, primary department.)
+Project Manager on Janus's platform delivery team, working alongside [[rosa-wu]] and Spike under the CTO/PJ delivery line. He is a non-native English speaker, noted (alongside [[henry-m]]) as one of the recent hires HR is working out how to place and support as the company scales.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus employee, part of the Dubai-based delivery/PJ team. First referenced as early as the 2026-02-17 P-to-J transition weekly (discussing delivery documentation with Rosa, focused on the UAE market at the time), and being "spun up on Prime Radiant" by mid-June 2026.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Lysander built the platform delivery role ecosystem map — the layer structure (later revised from "customer" to "end user") underpinning the three generic delivery job descriptions (Project Manager, Solution Delivery Consultant, Digitalization Engineer) that Janus hands to partners and clients such as Keppel. He personally owns the Project Manager and Solution Delivery Consultant training paths and learning tracks (handed the SDC/PM material to Emma McCall to progress while he was on vacation in late July, then resumed backporting Digitalization-Engineer-track format changes into them through August). He is one of three people (with Rosa Wu and Spike) tasked with validating the AI expert system's answers on the tech stack for accuracy before it is relied on for certification content, and is credited with having built the comprehensive knowledge repository the training programme draws from. He attends the recurring SME knowledge-map sessions with Euclid Wong, Rosa Wu, Spike, Michael Bruck and Jehad Altoutou that feed Prime Radiant.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Lysander sits at the intersection of platform delivery and the certification programme: his role-ecosystem map and job descriptions are the artefacts shared with [[keppel]] for partner role-matching, and his PM/SDC learning-track content is what [[emma-mccall]]'s certification build packages into training material bound for [[prime-radiant]]. His documentation pace is explicitly called out (by Rosa Wu) as needing to catch up to the more detailed Digitalization Engineer material, and Emma's own certification progress is rate-limited by how quickly he and Spike produce and refine the underlying content.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[rosa-wu]] — delivery-team colleague and documentation counterpart
+- [[emma-mccall]] — certification lead who inherited his PM/SDC training paths and depends on his output pace
+- [[keppel]] — recipient of the job descriptions and role map he built
+- [[prime-radiant]] — destination for the validated tech-stack knowledge and learning-track content
+- [[michael-bruck]] — AI Office lead he works with on SME knowledge-map sessions and Prime Radiant ingestion
+- [[certification-programme]] — the wider training/certification effort his PM and SDC tracks feed
 
 ## Sources
 

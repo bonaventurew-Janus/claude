@@ -3,7 +3,7 @@ type: person
 title: Li Dung
 slug: li-dung
 created: 2026-02-19
-updated: 2026-02-19
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,24 @@ sources: [2025-11-17-janus-digital-group-meeting, 2026-03-05-uk, 2025-12-02-janu
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 6cb9e458000ad2d9
 ---
-# Li Dung
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Li Dung
 
 ## Role
 
-(Title, team, primary department.)
+Referred to across early Janus strategy/kickoff meetings (Nov 2025 - Mar 2026) as an AI-industry figure whose name is once spelled out phonetically in a recorded transcript as "L I D E N G" and glossed there as "the chief AI officer" at another company, formerly "the AI officer for Microsoft Global." In a 2025-11-17 group meeting, [[bonaventure-wong]] cites Li Dung as having introduced a candidate, [[ahmed]] ("MIT PhD"), as fitting Janus's technical hiring bar. In a later internal to-do (2025-12-02), Bonaventure planned to speak with Ahmed about infrastructure/R&D with a view to combining him with Li Dung and the existing Persegi (Persagy) team into a "best-in-class R&D group."
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Appears in these sources as a name associated with sourcing, vetting, and potentially joining Janus's AI/R&D bench rather than as a confirmed Janus employee — the available material treats Li Dung as an external contact being courted for an R&D leadership role, not as someone whose Janus employment is confirmed in these meetings.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[ahmed]] - AI/R&D candidate introduced by Li Dung and proposed to be combined with him into an R&D group
+- [[bonaventure-wong]] - cited Li Dung's introduction and the R&D-group plan
 
 ## Sources
 
