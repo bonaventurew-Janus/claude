@@ -1,0 +1,51 @@
+---
+type: brief
+title: Janus Digital Intelligence Suite for Commercial Real Estate
+slug: janus-agent-suite
+created: 2026-09-24
+updated: 2026-09-24
+audience: department
+departments: [office-of-ceo, marketing]
+status: active
+owner: bonaventure-wong
+captured_by: claude
+confidence: medium
+related: [platform-claims-discipline]
+---
+
+# Janus Digital™ Intelligence Suite for Commercial Real Estate
+
+**Eight capabilities. One platform. Every decision on the asset.**
+
+Each capability runs one operational domain autonomously on the Janus Digital agentic AI platform, and hands the judgement calls to the people who own them. Deploy one, or all eight, in weeks with no phased rollout. We earn only on the additional value created.
+
+> Status: draft. Capability names are proposals and need sign-off from Andrew Soane before external use.
+
+## The capabilities
+
+| Agent | What it does | Proof figure | Who acts on it |
+|---|---|---|---|
+| **Maintenance Intelligence** | Anticipates equipment failure and moves every asset from reactive to condition-based and predictive maintenance, scheduling the work before the breakdown. | **99%** equipment risk detected before failure | Facilities manager, maintenance planner |
+| **Asset & Capital Intelligence** | Times replacements, right-sizes systems and decides when to defer or escalate work, turning asset condition into a defensible capital plan. | **~30%** asset lifespan extension | Asset manager, capital planner |
+| **Building Operations Intelligence** | Finds and fixes BMS faults and control drift continuously, so every building runs at full performance whatever its in-house controls expertise. | **~29%** productivity uplift for the teams running the asset | Chief engineer, BMS and controls engineers |
+| **Energy & Carbon Intelligence** | Optimises plant in real time against a verified pre-deployment baseline, delivering savings that are measurable, audited and defensible. | **~29%** verified energy savings | Energy manager, sustainability lead |
+| **Risk Intelligence** | Assesses operational, compliance and business risk across the asset, and acts before it becomes an incident, a claim or a loss. | **~50%** reduction in operational risk, incident and loss | Operations director, risk and insurance lead |
+| **ESG & Compliance Intelligence** | Records deviations and compliance conditions automatically, and produces audit-grade ESG and regulatory reporting from verified operational data. | **90%** reduction in time-to-report | ESG, EHS and compliance leads |
+| **Tenant Experience Intelligence** | Keeps comfort, air quality and service response on target in every occupied space, and raises issues before occupiers have to. | **40%** tenant satisfaction uplift | Property manager, tenant relations |
+| **Portfolio Value Intelligence** | Connects asset health to NOI, valuation and fund returns, giving owners the operational evidence behind every investment decision. | **Zero** CapEx or licence fees; paid only on verified value | CFO, fund manager, investment committee |
+
+## One shared platform
+
+- **10,000+** building datasets
+- **253** cities
+- **76** granted patents
+- **Weeks** to full deployment, no phased rollout
+
+## Note on figures
+
+Figures are from the Janus Digital verified proof tier and describe platform-level outcomes against a pre-deployment baseline. They are shown against the capability they most directly evidence and are not per-capability guarantees.
+
+## Assets
+
+- `janus-agent-suite.html`: card panel source (published artifact)
+- `janus-agent-suite.png`: 2x export for decks and web
