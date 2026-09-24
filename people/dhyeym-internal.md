@@ -4,7 +4,7 @@ title: dhyeym
 slug: dhyeym-internal
 aliases: [dhyeym]
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,22 +13,23 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 24328d2e32334553
 ---
-# dhyeym
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# dhyeym
 
 ## Role
 
-(Title, team, primary department.)
+No source states a title, team, or department. All available excerpts are attendee-list entries (email `dhyeym@janusd.com`) with no described contributions.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Listed as an attendee (variously `dhyeym`, `dhyeym-internal`, `dhyey-m-dhyeym-janusd-com`) at several company-wide townhalls between 2026-06-24 and 2026-08-31, and at an IT-Ops meeting on 2026-06-17 where the attendee list specifically uses the slug `dhyeym-internal`. The `@janusd.com` address indicates an internal Janus teammate, but no excerpt describes what this person does or which projects they touch.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- Status: no source material yet — populate when context grows.
 
 ## Sources
 

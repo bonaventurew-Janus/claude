@@ -3,7 +3,7 @@ type: person
 title: Ibrahim
 slug: ibrahim
 created: 2025-11-17
-updated: 2025-11-17
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2025-11-17-janus-digital-group-meeting, 2026-01-01-wanda-saas-deal-whi
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: db8c4aa625cfc157
 ---
-# Ibrahim
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Ibrahim
 
 ## Role
 
-(Title, team, primary department.)
+Not stated. Referred to across sources as a UAE asset owner based between Abu Dhabi and Istanbul.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+External contact — one of (at least) three co-owning partners of a UAE asset that Janus is discussing a retrofit for. Company name is not given.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-01-01, Ibrahim is one of the parties who must agree, along with the other co-owning partner(s), to fund a retrofit project for the UAE asset; a named project manager (Alpen) was proposed to drive that retrofit once ownership and financing are settled.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Janus (Bonaventure Wong, Rosa Wu) has scheduled and rescheduled in-person meetings with Ibrahim: an Abu Dhabi meeting on the Tuesday following the 2025-11-17 group meeting, with the related Timur introduction deliberately held back until Alpan/Alpen was on board to present; a 2025-11-25 note that the Ibrahim meeting was waiting on Singapore trip dates; and a 2026-01-01 note about a possible January trip to meet Ibrahim in Istanbul to discuss the UAE asset retrofit and convince the co-owning partners to fund it.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[rosa-wu]]
+- [[bonaventure-wong]]
 
 ## Sources
 

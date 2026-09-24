@@ -3,7 +3,7 @@ type: project
 title: China Rd Team
 slug: china-rd-team
 created: 2026-02-17
-updated: 2026-02-17
+updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,35 @@ sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-13-townhal
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 8a766ff165ac636f
 ---
 # China Rd Team
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Stand up and transition a China-based R&D / engineering capability as part of the Janus Digital (P-to-J) transition — translating existing Chinese R&D documentation into English, visiting Beijing-area sites, and, as of the 2026-02-17 CEO weekly, exploring an outsourced engineering team from Persegi in Shantou paired with a Janus-side liaison fluent in technical English.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+No decisions have been finalized yet in the sourced meetings. The 2026-02-17 CEO weekly explicitly deferred workload division, hiring, and vendor model to a later in-person session.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- As of 2026-02-17, active but undecided — Bonaventure laid out a China R&D plan (Persegi outsourced engineering team in Shantou, a Janus-side technical-English liaison, possibly a temporary devops freelancer) and framed a long-term bilingual, AI-native "Uber of engineers" vision, but no firm decisions were taken.
+- As of 2025-12-08, blocked on translation — Rosa Wu could not start translating the Chinese R&D transition documents because she lacked a tool that handles documents containing charts and graphs; the group agreed AI can summarise but should not be trusted for full long-document translation without human proofreading.
+- Hiring lead times (3-4 weeks for the head of infrastructure and recruitment-company onboarding) were flagged as a blocker to the China R&D team buildout.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Which AI model(s) Janus should standardise on for Chinese-language material.
+- How workload splits between a product/platform/code owner and a training/documentation/delivery-workflow owner.
+- How to give a temporary devops freelancer access to Janus's AWS infrastructure (preloaded laptop vs VPN).
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[p-to-j-transition]] — the China R&D handover is part of the broader P-to-J transition.
+- [[persegi-transition]] — Persegi named as the outsourced engineering provider for the Shantou R&D build-out.
 
 ## Sources
 

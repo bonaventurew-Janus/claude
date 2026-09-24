@@ -3,7 +3,7 @@ type: person
 title: mikel@janusd.com
 slug: mike-l
 created: 2026-08-31
-updated: 2026-08-31
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 50f0636d75b601b0
 ---
-# mikel@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# mikel@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+Not confirmed. The 2026-09-15 UK recruitment meeting notes tentatively identify the Dubai recruitment lead room account (jdg-cr02, DXB office) as "most likely Mike L", but the source itself flags this with low owner confidence, and a separate open question in the same meeting asks which of the two Dubai attendees — Matt or Mike L — actually owns the UK and marketing head-hunting actions agreed there.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus teammate (`mikel@janusd.com`), apparently based out of the Dubai office.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Possibly involved in UK/marketing recruitment and head-hunting actions, per the 2026-09-15 meeting — but the source leaves open whether Mike L or "Matt" owns these actions, and whether Mike L is the Dubai recruitment lead.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Attended multiple company townhalls (2026-08-24, 2026-08-31) covering Keppel pipeline, UK pipeline, and global hiring topics, and was discussed (not confirmed present) in the 2026-09-15 UK recruitment / senior marketing hire meeting in connection with Dubai-side hiring ownership and coordinating with [[theresa-wong]] on how HR runs the senior marketing recruitment.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[theresa-wong]]
 
 ## Sources
 

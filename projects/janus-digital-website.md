@@ -3,7 +3,7 @@ type: project
 title: Janus Digital Website
 slug: janus-digital-website
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,36 @@ sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-market
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: f7412666297498a5
 ---
 # Janus Digital Website
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Build and launch a website for Janus Digital carrying the new Druul Creative brand identity (logo, colour palette, photography) and, more recently, a repositioning away from being read as a BMS vendor and toward an operator-platform / agnostic-AI story, so marketing collateral and sales conversations point back to a consistent public site.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- [[janus-digital-logo-lockup]] — adopt the Janus Digital logo lockup with the 'Making Real Asset Intelligence' strapline.
+- [[two-master-brand-designs]] — simplify the site design system to one light and one dark master design rather than many variants.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- Active, but repeatedly paused for higher-priority marketing work.
+- As of 2026-06-17, the team had just aligned on logo, colour ('emperor yellow' check pending) and photography (buildings with an orange/yellow halo, only 'action' people photography), and agreed to start building the site the following week with more light/dark container variety.
+- As of 2026-08-24, Andrew Soane paused the website build entirely for roughly two weeks to prioritise a client leave-behind pack (one-pager, anonymised digital-twin walkthrough video, dashboard capture, FAQ) that repositions Janus from a BMS vendor to an operator-platform story.
+- As of 2026-09-11, Andrew was expected to return to website work the following week, including building out the FAQ section that will host long-tail competitive-positioning questions the one-page printed collateral cannot carry.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Why does the current navigation place 'services' on its own rather than integrated with the rest of the top-line navigation?
+- Should the exhaustive FAQ (competitive differentiation, client questions) live on the website as the long-form counterpart to one-page printed collateral?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-digital-rebrand]]
+- [[crm]]
 
 ## Sources
 

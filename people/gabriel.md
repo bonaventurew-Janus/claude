@@ -3,7 +3,7 @@ type: person
 title: Gabriel
 slug: gabriel
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-invest
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: b885bc280f17cd08
 ---
-# Gabriel
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Gabriel
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in sources.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+External investor — as of 2026-09-14, on the active investor list for Janus's current (Singapore) funding raise. Otherwise unstated.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Investor being courted for the current raise, and separately used as a pricing benchmark: as of 2026-09-18, [[joyce-woo]] was to benchmark a discovery-report/Green Mark consultancy proposal's pricing against Gabriel (Bonaventure doubted a USD 25,000 price point was competitive and put the benchmark closer to USD 10,000-20,000).
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-09-14, Gabriel had gone quiet for a week and Joyce was tasked with confirming whether he remained interested before the investor pipeline could be sized. As of 2026-09-18 (due 2026-09-25), Joyce was also to benchmark discovery-report pricing against Gabriel. Appears in the 2026-09-14 Singapore investor round/platform roadmap meeting and the 2026-09-18 Singapore funding/POC strategy meeting.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[joyce-woo]]
+- [[capital-raising]]
 
 ## Sources
 

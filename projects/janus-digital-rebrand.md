@@ -3,7 +3,7 @@ type: project
 title: Janus Digital Rebrand
 slug: janus-digital-rebrand
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,35 @@ sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 330c60eb74ed4210
 ---
 # Janus Digital Rebrand
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Establish a single, consistent "Janus Digital" brand identity — logo, colour palette, photography style, messaging, and website — across all internal and external materials, executed through agency Druul Creative and codified in an internal messaging guide and HTML deck templates.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- [[janus-digital-logo-lockup]] — adopt the "Janus Digital" logo lockup with the gold "Making Real Asset Intelligence" strapline and trademark (2026-06-17).
+- [[two-master-brand-designs]] — simplify to one light and one dark master design rather than multiple variants (2026-06-17).
+- [[it-in-loop-for-ai-office-tools]] — departments must route AI-office tool requests through IT, raised in the same review (2026-06-17).
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+As of 2026-06-19, active. On 2026-06-17 Bonaventure Wong and Andrew Soane reviewed Druul Creative's latest brand work: broadly happy with the logo lockup, pending confirmation of the exact "emperor yellow" colour reference and a fix for strapline legibility on white/dark backgrounds; imagery direction settled on buildings with an orange/yellow "halo" effect and "action" people photography (no printed-paper desks); the website build was slated to start the following week. The internal messaging guide v1.0 (dated 19.6.26) shipped as the interim single source of truth for brand language — three-pillar message house, elevator pitch, talking stats, writing guide — pending a v2.0 visual brand book, with an AI proofreading skill tied to it available in company Claude/Gemini accounts. A hardened HTML deck template (v2.1, captured 2026-06-24) is the current standard; the earlier v2.0 template is archived and marked "DO NOT USE".
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Should the financial-institutions credentials/investor deck be used as the basis for the PAG deck?
+- How can the team guard or control specific content elements when generating decks via the markdown/skill approach?
+- Why does the website navigation place "services" on its own rather than connected to the rest of the top-line navigation?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[druul-rebranding]] — the agency engagement delivering the logo, design system and creative assets.
+- [[janus-digital-website]] — website rebuild that depends on the finalised colours and photography.
 
 ## Sources
 

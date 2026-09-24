@@ -3,7 +3,7 @@ type: project
 title: Druul Rebranding
 slug: druul-rebranding
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,32 @@ sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-pro
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 264805da60dcf177
 ---
 # Druul Rebranding
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Deliver Janus Digital's brand identity — logo, design system, colour palette and market positioning — through agency Druul Creative, establishing brand consistency and differentiation across all materials ahead of the Singapore launch.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- [[druul-design-concept-one]] — select Concept 1 (inverted black-to-white approach) over Concept 2 for the Druul branding, on practical-replication and cost grounds (2026-06-12).
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+As of 2026-09-15, active. On 2026-06-12 Bonaventure Wong and Andrew Soane converged on Concept 1 for the branding, with Andrew due to send detailed design feedback (logo differentiation, typeface visibility, colour-palette risk, construct replication) by 2026-06-18. By 2026-06-17 the team was broadly happy with the resulting "Janus Digital" logo lockup and gold strapline, subject to a colour check against "emperor yellow" and a legibility fix for the strapline. As of 2026-09-15 the relationship's operational friction is the phase-two invoice: it is blocked until Andrew sends an itemised deliverables list (slide deck and white-paper assets) for Bonaventure to review; Druul has been chasing payment and Bonaventure has flagged he is not fully satisfied with the agency's service level.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Will the Druul phase-two invoice be authorised for payment, or held with a written reason sent back to Andrew?
+- What was actually delivered in phase two, itemised against the slide-deck and white-paper commitments?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-digital-rebrand]] — the overarching brand-identity project this agency work feeds.
+- [[singapore-launch]] — the rebrand was explicitly timed to support the Singapore go-to-market.
 
 ## Sources
 

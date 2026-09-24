@@ -3,7 +3,7 @@ type: person
 title: Hugo
 slug: hugo
 created: 2026-01-01
-updated: 2026-01-01
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digi
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 215a704a99d34dd6
 ---
-# Hugo
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Hugo
 
 ## Role
 
-(Title, team, primary department.)
+ADIA representative on the China team; sits on the Wanda board alongside Lei Hao.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+ADIA (Abu Dhabi Investment Authority). External contact, not a Janus employee.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As the ADIA China-team representative and a Wanda board member, Hugo is positioned as a key gatekeeper for the [[wanda-commercial]] relationship: the partner side named a briefing meeting with Hugo — covering Janus's identity and its ADIA affiliation — as the step that would close Wanda's remaining vendor-identity concern (single-vendor dependency). He and Lei Hao have frequent conversations with HSG on the ADIA side.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2025-11-25, the meeting with Hugo was held pending Wanda's internal year-end management report being filed with senior management, pushing it to January; [[rosa-wu]] was tracking the follow-up and [[bonaventure-wong]] was asked to check with [[dr-jiang]] on the report timing before going back to Hugo to set a January date. Separately, per the laptop ADIA-call briefing notes, any push to accelerate the Wanda commercial rollout was said to need to go through Ms Chu directly, with Lei Hao briefing Hugo (his China-team co-board member) to keep the ADIA side aligned ahead of the next conversation.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[wanda-commercial]]
+- [[rosa-wu]]
+- [[bonaventure-wong]]
+- [[dr-jiang]]
 
 ## Sources
 

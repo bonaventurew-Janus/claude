@@ -3,7 +3,7 @@ type: project
 title: Janus Digital Hiring Plan
 slug: janus-digital-hiring-plan
 created: 2025-11-17
-updated: 2025-11-17
+updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,38 @@ sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 746d9cb57fd2b92b
 ---
 # Janus Digital Hiring Plan
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Build out Janus Digital's senior leadership and delivery bench fast enough to support a roughly ten-market global expansion, prioritising experienced, entrepreneurial hires and executive-network referrals over junior headcount or paid job-board spend.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+No dedicated decision page has been filed against this project yet. Related hiring-DNA and sourcing calls (senior-only hiring, referral-led sourcing, dropping paid LinkedIn posts) were made in adjacent meetings but logged under other projects' decision sets rather than this one.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- Active, ongoing.
+- As of 2025-11-17, Bonaventure was finalising and circulating job descriptions for CFO, CMO, Head of Training and an executive assistant/Office of the CEO role.
+- As of 2026-07-10, Bonaventure was working to bring on Peter (Mubadala oil-and-gas legal) on a part-time-first basis as in-house counsel, alongside John Austin (CTO, onboard on remote terms pending a Dubai move) and Steve (expected in Dubai in August).
+- As of 2026-07-13, three new joiners introduced themselves at the company townhall: Jon Austin (former AWS principal technologist, platform stability/security), Matthew Castro Da Silva (talent acquisition specialist, first day, ex-Baker Hughes global technical recruiting) and Henry M (platform reliability engineer and bridge to the China sister company). The CEO delegated C-suite-network referral sourcing to Matthew Castro Da Silva directly. Two senior candidates under consideration withdrew, citing a profile/offer mismatch.
+- The Chief Commercial Officer role remained vacant as of 2026-07-13, with an open question on whether it should be based in Singapore.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Who fills the still-vacant Chief Commercial Officer role, and should it be based in Singapore?
+- Is the UAE a viable base for growing technical headcount, or should technical hiring move to the markets where Janus has presence?
+- Has Peter (Mubadala) confirmed interest in a part-time legal arrangement?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[janus-digital-singapore]]
+- [[singapore-hiring]]
+- [[capital-raising]]
 
 ## Sources
 

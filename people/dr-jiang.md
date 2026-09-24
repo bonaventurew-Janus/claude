@@ -3,7 +3,7 @@ type: person
 title: Dr Jiang
 slug: dr-jiang
 created: 2026-02-06
-updated: 2026-02-06
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,24 @@ sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-07-pag-wan
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 2d8b32086846bae9
 ---
-# Dr Jiang
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Dr Jiang
 
 ## Role
 
-(Title, team, primary department.)
+Sources do not state a formal title. Dr Jiang acts as a technical/product lead on Janus's platform work and is involved in shaping how the Wanda relationship is sequenced — enough to direct when Hugo should be approached. Team and department are not stated.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+As of 2026-07-07, Dr Jiang ran a live platform demo of the Janus Digital / Persagy platform for PAG's Victor Chu and Kenneth during the [[wanda-commercial]] partnership pitch, and confirmed that Janus's continuity with Wanda has been blocked by organisational change at Wanda Commercial over the past six months (with Victor Chu offering to bridge the gap). Earlier, on 2025-11-25, Rosa Wu reported that Dr Jiang wanted Wanda's internal year-end management report filed with senior management before any meeting with [[hugo]] (the ADIA representative) could go ahead, pushing that meeting to January. Dr Jiang also appears as an attendee across several internal Janus Digital leadership and P-to-J transition meetings (2025-11-17, 2025-12-02, 2025-12-08, 2026-01-05, 2026-02-06, 2026-04-27, 2026-05-11), suggesting regular involvement in Janus's internal strategy discussions, though the excerpts available do not describe specific contributions in those meetings.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[wanda-commercial]]
+- [[hugo]]
 
 ## Sources
 

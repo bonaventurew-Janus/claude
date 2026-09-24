@@ -3,7 +3,7 @@ type: person
 title: Sharif
 slug: sharif
 created: 2026-06-24
-updated: 2026-06-24
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: d64adc2f0e18f38e
 ---
-# Sharif
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Sharif
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in sources.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not stated in sources.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Acts as the route to a Bitdeer (referred to in one source as "Bitia/Bitdeer") engineering/platform contact named Ratina. Per the 2026-06-23 meeting, Bonaventure was to talk to Sharif to chase Ratina for an engineering/platform follow-up. Per the 2026-06-24 townhall, unblocking the Bitdeer engineering connection and setting up an exploratory call depended on Sharif, ahead of a possible Malaysia data-centre pilot (Bitdeer's engineering contact speaks only Mandarin, so a Mandarin-capable participant was also needed).
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External connector for the Bitdeer relationship, which Janus was evaluating as a data-centre asset class ahead of Malaysia market entry. Appears in the 2026-06-23 Singapore go-to-market meeting and the 2026-06-24 company townhall on Singapore market/hiring.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bitdeer]]
+- [[malaysia-market-entry]]
 
 ## Sources
 

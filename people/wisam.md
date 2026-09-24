@@ -3,7 +3,7 @@ type: person
 title: Wisam
 slug: wisam
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: 039de968ca74ca4d
 ---
-# Wisam
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Wisam
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in sources. Per the 2026-08-11 CTO update meeting, Wisam "is not on the roster," i.e. not listed as Janus staff, though the exact nature of the relationship (contractor, vendor-side contact, or informal collaborator) is not given.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unknown / not stated in sources.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-07-10, works Singapore roundtable logistics with [[joyce-woo]] over Slack, including recording setup. As of 2026-07-31, gave a verbal (not yet written) green light for booking Artemis Grill for the Q4 Singapore event, with the physical booking likely to be executed by Wisam. As of 2026-08-11, named alongside [[sunshine-v]] in HR as a Slack-reachable contact for Janus's travel and expense policy.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External or non-roster contact supporting Singapore market-entry logistics — event/roundtable planning and, jointly with HR, the travel and expense policy. Appears across three 2026 Singapore-track meetings (2026-07-10 CEO SG weekly roundtable, 2026-07-31 Singapore funding round/Keppel POC transition, 2026-08-11 CTO update).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[joyce-woo]]
+- [[artemis-grill]]
+- [[sunshine-v]]
+- [[september-singapore-event]]
 
 ## Sources
 

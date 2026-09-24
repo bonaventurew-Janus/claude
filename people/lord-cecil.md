@@ -3,7 +3,7 @@ type: person
 title: Lord Cecil
 slug: lord-cecil
 created: 2026-08-31
-updated: 2026-08-31
+updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-31-townhall-
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-24
+stub_fill_body_sha: c94d94c2c57ec853
 ---
-# Lord Cecil
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Lord Cecil
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in sources — no formal title beyond the honorific "Lord" is given.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+UK-based; affiliation otherwise unstated. As of the 2026-08-31 townhall, "Lord Cecil" is listed alongside Park Tower, Pinnacle, Grosvenor and "the Astor family" as one of five UK proof-of-concept opportunities in discussion, suggesting the name may also denote his own property holdings/estate rather than only an individual.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Introduced Janus to a Blackstone contact in the UK. Per the 2026-09-21 meeting, that Blackstone contact (reported at USD 300 billion and roughly 20,000 UK properties, including most of Canary Wharf) came from JLL on the investment side and is the person who looks after Keppel in the UK; that contact promised a mandate would follow a technical working session.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External connector in Janus's UK pipeline. Appears in the 2026-08-31 APAC/UK pipeline townhall (as one of five UK POCs in discussion, part of the market sequence after Singapore: London, then Malaysia, then Spain) and in the 2026-09-21 Singapore pipeline/hiring/bridge loan meeting (as the source of the Blackstone introduction, with a working session against Blackstone's AI/strategy people still to be booked as of that date).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[blackstone]]
+- [[uk-expansion]]
 
 ## Sources
 
