@@ -5,14 +5,15 @@ slug: janus-agent-suite
 created: 2026-09-24
 updated: 2026-09-24
 audience: department
-departments: [office-of-ceo, marketing]
+departments: ["office-of-ceo", "marketing"]
 status: active
 owner: bonaventure-wong
 captured_by: claude
 confidence: medium
-related: [platform-claims-discipline]
+related: ["platform-claims-discipline"]
+swept: true
+swept_to: sources\articles\janus-digital-intelligence-suite-for-commercial-real-estate.md
 ---
-
 # Janus Digital™ Intelligence Suite for Commercial Real Estate
 
 **Eight capabilities. One platform. Every decision on the asset.**
