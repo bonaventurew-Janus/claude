@@ -3,7 +3,7 @@ type: person
 title: Alpen
 slug: alpen
 created: 2026-01-01
-updated: 2026-01-01
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-01-05-janus-
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: 567e24163aab79e2
 ---
-# Alpen
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Alpen
 
 ## Role
 
-(Title, team, primary department.)
+Prospective UAE market lead / project manager for Janus Digital's Dubai and Abu Dhabi work. As of 2026-02-06, he had not formally onboarded, and by the 2026-07-06 source he is referred to as having left the picture entirely.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not a Janus Digital employee — an external recruit. Described as a prior Dubai/MEP (mechanical-electrical-plumbing) industry contact. He is also reported to have had his own current employer ("his current GM") at the time Janus was courting him. Note: an earlier, separate stub [[alpan]] may refer to the same person under a Fireflies transcription variant spelling — see notes.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Verbally accepted ownership of the Rixos and Accor hotel key accounts and the planned 5,000-property Abu Dhabi rollout (2025-11-25). Was asked by the Janus principal to manage a UAE retrofitting project end to end on behalf of a three-way asset ownership group (2026-01-01). By 2026-01-05 he was described as an incoming market lead expected to onboard around March 2026 and to drive P&L in his market, alongside Joyce Woo's onboarding on a similar timeline. As of 2025-12-02, he had already taken on the Rixos and Accor accounts and said he could deliver them, which would have given Janus customers in every market it did not yet have a presence in.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Janus was preparing to issue Alpen's formal offer as of 2025-11-25, with Rixos engagement blocked only on that offer. As of 2026-02-06, he withdrew at the last minute, citing confidence rather than fit — the group suspected he may have been influenced against resigning by his then-current employer. [[bonaventure-wong]] planned to meet him over lunch that same day to try to reverse the withdrawal. By the 2026-07-06 source, he is described in the past tense as having "disappeared," leaving a Dubai/MEP relationship gap that motivated Janus's interest in a separate Emaar MEP executive as a possible hire or channel.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[rixos]] — hotel key account Alpen had taken on and was expected to open once his offer was issued
+- [[accor]] — hotel key account Alpen had taken on
+- [[bonaventure-wong]] — held the lunch meeting intended to reverse Alpen's withdrawal
+- [[joyce-woo]] — referenced alongside Alpen in onboarding-timeline discussions (Feb/March start)
 
 ## Sources
 

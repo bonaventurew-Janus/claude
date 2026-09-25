@@ -3,7 +3,7 @@ type: person
 title: Steve Monaghan
 slug: steve-monaghan
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,25 @@ sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 20260613-external-dra
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: 759fe96235ccd779
 ---
-# Steve Monaghan
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Steve Monaghan
 
 ## Role
 
-(Title, team, primary department.)
+CFO candidate under active recruitment — not yet a confirmed Janus hire. As of 2026-08-10, [[bonaventure-wong]] describes him as "seriously considering the CFO seat," with courting ongoing since at least the 2026-05-11 townhall. Tokyo-based.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Co-author, with [[rob-evans]], of a business non-fiction manuscript titled "Time Shapes Money" (draft v13.7, 2026-06-13), published under Human AI Pte Ltd (hai.capital), Singapore — a work on capital and payment-timing economics. Named alongside [[steve-grey]] and John as one of the incoming senior hires whose cost is expected to shape Janus's six-to-twelve month budget (2026-08-10 meeting). He is not described in any source as having started or holding a Janus title yet — treat as a recruiting target, not an org-chart entry.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]] — leading the CFO recruitment/courtship
+- [[steve-grey]] — named together as another incoming senior hire affecting budget
+- [[rob-evans]] — co-author of the "Time Shapes Money" manuscript
 
 ## Sources
 

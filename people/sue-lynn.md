@@ -3,7 +3,7 @@ type: person
 title: Sue Lynn
 slug: sue-lynn
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,32 @@ sources: [2025-12-08-janus-digital-transition-singapore-sync, 2025-12-11-singapo
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: c1cf603aad9e6abc
 ---
-# Sue Lynn
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Sue Lynn
 
 ## Role
 
-(Title, team, primary department.)
+Partner at 71 Capital and former General Counsel of DBS Bank. Not a Janus Digital employee — one meeting's notes flag that she is not listed in the company people roster, so she is tracked as an external contact rather than staff. As of 2026-05-12, she is described as giving Janus access to the Asia-Pac network.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Org/affiliation: 71 Capital (partner); previously General Counsel at DBS Bank.
+
+What she does: brings a legal/finance background plus a Singapore and Asia-Pac investor and corporate network — for example, offering to reach out to a capital-markets banker contact about Singapore real-estate groups.
+
+How Janus interacts with her: she is a recurring participant in Janus Digital's Singapore market-entry and leadership discussions — the 2025-11-17 Janus Digital group meeting, the 2025-12-02 global Singapore strategy session, the 2025-12-08 transition sync, and the 2025-12-11 Singapore offsite (entity/investor strategy and AI tooling policy). Action items touching her include: chasing Basim's signature on the 16-desk Singapore office lease; requesting the current Singapore business plan be resent to her; recommending Janus start Singapore entity incorporation before the country lead joins; researching Hong Leong and Far East group holdings across Singapore and Malaysia (relevant to the one-partner-per-market decision); and being the recipient of Rosa Wu's visa/relocation documents to help start the UAE visa process.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]]
+- [[michael-bruck]]
+- [[rosa-wu]]
+- [[euclid-wong]]
+- [[joyce-woo]]
+- [[singapore-office-lease-16-desks-upgrading-to-18]]
 
 ## Sources
 
