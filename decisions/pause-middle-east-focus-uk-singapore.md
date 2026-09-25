@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-25-rhc]
+sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: [uk-expansion, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Geopolitical circumstances in the Middle East make it the wrong moment to push t
 
 ## When
 
-2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
+2026-03-25 · meeting [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Geopolitical circumstances in the Middle East make it the wrong moment to push t
 
 ## Sources
 
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

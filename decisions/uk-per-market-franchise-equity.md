@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-05-uk, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
 related: [uk-expansion, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The structure lets Janus raise capital locally per market and keeps a fixed dilu
 
 ## When
 
-2026-03-05 · meeting [[2026-03-05-uk]] · decided by [[bonaventure-wong]]
+2026-03-05 · meeting [[2026-03-05-uk-market-entry-executive-search-briefing]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,5 +38,5 @@ The structure lets Janus raise capital locally per market and keeps a fixed dilu
 
 ## Sources
 
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

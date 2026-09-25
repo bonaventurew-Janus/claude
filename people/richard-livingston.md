@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-13-marketing]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-13-marketing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,7 +39,7 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
   - Evidence: ek - @bonaventure-wong Travel to London to meet family-office investors (Rubin brothers, Richard Livingston, Michael Bickford of Roundhill Capital) courting Janus. ## 🏔️ Long horiz
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`

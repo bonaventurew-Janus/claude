@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-01-uk-market]
-related: [uk-expansion, bonaventure-wong, william-aitken, 2026-03-25-rhc]
+related: [uk-expansion, bonaventure-wong, william-aitken, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -30,7 +30,7 @@ Richard asked for exclusivity and Bonaventure declined; locking the technology t
 
 ## When
 
-2026-03-25 · meeting [[2026-03-25-rhc]] · decided by [[bonaventure-wong]]
+2026-03-25 · meeting [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

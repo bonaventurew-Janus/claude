@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, ai-ipo-comps-analysis-request, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-rhc]
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, ai-ipo-comps-analysis-request, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
 - [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
 - [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

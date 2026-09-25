@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-05-05-singapore-market, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-10-druul-creative-presentation, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, janus-competitor-charts, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-05-05-singapore-market, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-10-druul-creative-presentation, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, janus-competitor-charts, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,8 +41,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
 - [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

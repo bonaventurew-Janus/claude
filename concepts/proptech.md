@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, 2026-03-25-rhc-janus, 2026-03-25-rhc]
+sources: [strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: []
 captured_by: claude
 ---
@@ -31,5 +31,5 @@ Understanding this category boundary is what lets Janus explain, in investor and
 ## Evidence
 
 - `people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-spain-commercial-real-estate-autonomous-bui.md`
-- `sources/meetings/2026-03-25-rhc-janus.md`
-- `sources/meetings/2026-03-25-rhc.md`
+- `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

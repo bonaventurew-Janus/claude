@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-03-25-rhc-janus, 2026-03-25-rhc]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,5 +32,5 @@ Ollie Bowring appears alongside [[tom-france]] as a Round Hill Capital represent
 
 ## Sources
 
-- [[2026-03-25-rhc-janus]] — `sources/meetings/2026-03-25-rhc-janus.md`
-- [[2026-03-25-rhc]] — `sources/meetings/2026-03-25-rhc.md`
+- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-03-05-uk, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -45,7 +45,7 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
 - [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`

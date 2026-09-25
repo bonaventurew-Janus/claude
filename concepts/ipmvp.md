@@ -7,7 +7,7 @@ related: []
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, janus-thread-handoff, singapore-energy-sector-breakdown]
+sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-cmo-candidate-marketing-strategy-presentation, janus-thread-handoff, singapore-energy-sector-breakdown]
 captured_by: bonaventure-wong
 updated: 2026-06-14
 ---
@@ -25,6 +25,6 @@ CMO candidate [[andrew-soane]] recommended building an independently verifiable 
 - [[janus-digital-country-head-of-commercial-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd.md`
 - [[janus-digital-country-head-of-commercial-jd-updated]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
-- [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
 - [[singapore-energy-sector-breakdown]] — `people/bonaventure-wong/sources/laptop/docs/singapore-energy-sector-breakdown.md`

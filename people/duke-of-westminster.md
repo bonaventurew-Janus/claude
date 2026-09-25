@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-03-05-uk, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-03-05-uk-market-entry-executive-search-briefing, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,7 +44,7 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
   - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: grosvenor — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: jll — global CEO offe
-- [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
   - Evidence: private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us into that market with all the r
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`

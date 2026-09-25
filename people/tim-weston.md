@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,4 +33,4 @@ External prospect contact, not a Janus employee. Received a cold introductory pi
 
 ## Sources
 
-- [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
