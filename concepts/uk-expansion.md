@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-30-uk-property-pipeline-london-trip, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-05-11-simar-bonaventure, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
+sources: [2026-07-30-uk-property-pipeline-london-trip, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-05-11-simar-bonaventure]
 captured_by: bonaventure-wong
 ---
 # Uk Expansion
@@ -20,4 +20,3 @@ Bickford's portfolio surfaced concrete proof-of-concept opportunities, notably a
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
 - [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
