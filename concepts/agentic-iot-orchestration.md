@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 related: []
+captured_by: claude
 ---
 
 # Agentic Iot Orchestration

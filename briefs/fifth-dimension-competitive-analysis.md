@@ -6,7 +6,7 @@ created: 2026-09-24
 updated: 2026-09-24
 status: active
 confidence: medium
-departments: [office-of-ceo, marketing, ai-office]
+departments: [ai-office, marketing, office-of-ceo]
 countries: [gb, sg]
 owner: bonaventure-wong
 sources: [fifth-dimension-website-and-series-a, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-18-singapore-funding-poc-strategy, 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-09-14-singapore-investor-round-platform-roadmap]

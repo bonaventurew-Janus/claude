@@ -5,7 +5,7 @@ author: Janus Digital
 date: 2026-09-24
 format: Text companion to the 5-slide deck "How Janus build Digital Twin.pptx"
 created: 2026-09-24
-related: [digital-twin, physics-based-ai, ai-native-operations, real-asset-intelligence]
+related: [vault-maintenance-review]
 updated: 2026-09-24
 ---
 # How Janus build Digital Twin
@@ -144,3 +144,9 @@ Providing efficient data computing and processing capabilities for different IoT
 - Computation rules: **90,000+**
 - IoT data: **10W+** (100,000+) projects
 - Collection-to-push time: twin data **< 1 s**; cloud historical data **2–3 s**
+
+## Review status
+This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
+Review ticket: `review/orphans/presentations-how-janus-build-digital-twin.md`
+
+Answer is required:

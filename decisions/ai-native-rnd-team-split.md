@@ -10,7 +10,7 @@ owner: bonaventure-wong
 owner_inferred: true
 owner_inference_reason: "Fireflies returned unlabelled speakers for this recording, so the recovery pass declined to attribute from the transcript. Owner set to the CEO/vault owner, who convened the meeting, to satisfy the decision schema. VERIFY AND CORRECT if another person owned this."
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: [ai-native, ai-native-operations]
+related: []
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: [b2b2b, physics-based-ai]
+related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

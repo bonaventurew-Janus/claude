@@ -9,7 +9,8 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-02-18-hiring-for-ai-native-office]
-related: [ai-native-operations, ai-native]
+related: []
+captured_by: claude
 ---
 
 # Ai Native Office Hiring
@@ -32,6 +33,3 @@ Hands-on tool evaluation cannot be automated and is the throughput bottleneck fo
 - `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
 
 ## Related
-
-- [[ai-native-operations]]
-- [[ai-native]]

@@ -10,7 +10,7 @@ sources: [2026-09-23-singapore-country-head-commercial-interview-jan-lau]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Altus Group

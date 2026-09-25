@@ -5,7 +5,7 @@ slug: janus-agent-suite
 created: 2026-09-24
 updated: 2026-09-24
 audience: department
-departments: ["office-of-ceo", "marketing"]
+departments: [marketing, office-of-ceo]
 status: active
 owner: bonaventure-wong
 captured_by: claude

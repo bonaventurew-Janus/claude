@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-17-druul-creative-work]
 related: []
+captured_by: claude
 ---
 
 # Ai Proofreading Process

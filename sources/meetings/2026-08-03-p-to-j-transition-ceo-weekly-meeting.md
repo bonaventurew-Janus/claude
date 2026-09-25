@@ -188,7 +188,6 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London
 - Project: [[persagy-janus-transition]] — the recurring Persagy-to-Janus transition weekly this meeting belongs to; the Keppel contract still sits on the legacy entity
 - Project: [[keppel-key-account]] — contract novation, partnership model and the reference UI rebuild all centre on Keppel
 - Project: [[ai-native-infrastructure]] — the ISO security lockdown, monitoring build and AWS cost reduction were reported in full
-- Project: [[iso-certification]] — the security lockdown is being done against ISO security certification requirements
 - Project: [[bim-productisation]] — Steve's 17 August BIM and platform mini-project and the customer onboarding funnel
 - Project: [[certification-programme]] — the specification going into Prime Radiant for Emma's review and used as a Keppel differentiator
 - Project: [[prime-radiant]] — named as the store for the finalised specification documents
@@ -207,7 +206,6 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London
 - Person: [[michael-bruck]] — returning on 17 August and bringing the tooling to Steve's BIM kickoff
 - Person: [[emma-mccall]] — reviewing the specification over the next two weeks; her training certification is a partner differentiator
 - Person: [[andrew-soane]] — finishing the private equity white paper that gates the second Wanda update; rendered as 'Android' in the transcript
-- Concept: [[outcome-based-pricing]] — the Keppel model is outcome-based, with Keppel sharing 70% with their own people and per-transaction charging on some features
 
 ## Related meetings
 

@@ -9,8 +9,8 @@ attendees: [michael-bruck, bonaventure-wong]
 duration_min: 25
 fireflies_id: 01KHQNXA2ZRENDQQRWJAV2X3NZ
 audience: department
-departments: [office-of-ceo, ai-office]
-dept_scope: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
+dept_scope: [ai-office, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-24T13:16:41Z"

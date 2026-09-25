@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-03-emma-mccall]
 related: []
+captured_by: claude
 ---
 
 # Ai Certification Program

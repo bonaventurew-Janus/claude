@@ -9,8 +9,8 @@ attendees: [bonaventurew@janusd.com, bonaventure-wong, michael-bruck, ann-greed]
 duration_min: 38
 fireflies_id: 01KYS82WN0YJPCYQ4GVZ8GM53A
 audience: department
-departments: [office-of-ceo, ai-office, finance]
-dept_scope: [office-of-ceo, ai-office, finance]
+departments: [ai-office, finance, office-of-ceo]
+dept_scope: [ai-office, finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T08:21:13Z"

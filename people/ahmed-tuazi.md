@@ -4,7 +4,7 @@ title: Ahmed Tuazi
 slug: ahmed-tuazi
 created: 2026-09-23
 updated: 2026-09-23
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

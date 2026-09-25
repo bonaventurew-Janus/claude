@@ -182,7 +182,6 @@ Bonaventure Wong (dialling from the DXB office room account) briefed Bjorn Nicla
 - Person: [[vincent]] — Bjorn's startup partner in San Francisco, working with him on winding the business down
 - Person: [[rubin-brothers]] — UK investor prospects Bonaventure will meet on the March European tour
 - Person: [[wallenberg-family]] — Swedish investor target Bjorn named and Bonaventure would approach via EQT
-- Concept: [[outcome-based-pricing]] — the commercial model: no savings means no fee, with Janus taking a ~30% delta of verified savings
 - Concept candidate: Engineer Marketplace — the 'Uber of engineers': KYC'd certified professional licences with dispatch, parts sourcing and payment rails
 - Concept candidate: Streaming Revenue — real-time payment and revenue thesis Bonaventure frames as a behavioural rather than technological change
 - Concept candidate: Country Level Capital Raising — uniform 10% equity per market with a local entity, local investors and a local board

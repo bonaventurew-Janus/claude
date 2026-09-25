@@ -19,7 +19,7 @@ stub_fill_body_sha: 1a5243e4b7b2a25c
 
 ## Role
 
-Described across several internal and pitch sources as a former Microsoft Global Chief AI Officer, later at Citadel, positioned as an AI-leadership addition to Janus. The exact framing shifts between sources: internal handover notes (laptop notes janus-project-handover and janus-knowledge-handover) list Li Deng as "incoming" alongside [[ahmed-altwazi]] with the title given as advisory-board / ex-Microsoft, while the 2026-08-20 Keppel NDA/POC meeting notes describe Li Deng as "joining the research board." The 2026-09-03 OUE pitch meeting repeats the same credential (there rendered "Lee D") but explicitly flags the claim as still unverified even as it is being used in front of a prospective client.
+Described across several internal and pitch sources as a former Microsoft Global Chief AI Officer, later at Citadel, positioned as an AI-leadership addition to Janus. The exact framing shifts between sources: internal handover notes (laptop notes janus-project-handover and janus-knowledge-handover) list Li Deng as "incoming" alongside ahmed-altwazi with the title given as advisory-board / ex-Microsoft, while the 2026-08-20 Keppel NDA/POC meeting notes describe Li Deng as "joining the research board." The 2026-09-03 OUE pitch meeting repeats the same credential (there rendered "Lee D") but explicitly flags the claim as still unverified even as it is being used in front of a prospective client.
 
 ## Context
 
@@ -27,7 +27,6 @@ A separate thread, from a 2026-07-16 recruitment/org-planning lunch conversation
 
 ## Related
 
-- [[ahmed-altwazi]] - paired as the other "incoming AI talent" addition in the handover notes
 - [[jehad-altoutou]] - board connection via Vatic Labs; source of the AI-leadership credential used in investor/client pitches
 - [[keppel]] - NDA/POC meeting where the Li Deng credential was cited to a partner
 

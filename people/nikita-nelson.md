@@ -4,7 +4,7 @@ title: nikita-nelson
 slug: nikita-nelson
 created: 2026-03-05
 updated: 2026-03-05
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

@@ -6,7 +6,7 @@ created: 2026-09-24
 updated: 2026-09-24
 status: active
 confidence: medium
-departments: [office-of-ceo, marketing, ai-office]
+departments: [ai-office, marketing, office-of-ceo]
 countries: [gb, sg]
 sources: [fifth-dimension-website-and-series-a]
 related: [fifth-dimension-competitive-analysis, brainbox-ai, lead-with-financial-data-layer, sell-to-fund-managers-not-facility-managers, uk-becomes-primary-market-over-singapore, adopt-data-rating-as-competitive-moat, iso-programme, janus-real-asset-intelligence, gb, sg]

@@ -4,7 +4,7 @@ title: Michael Riyadi
 slug: michael-riyadi
 created: 2026-09-22
 updated: 2026-09-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

@@ -6,7 +6,7 @@ created: 2026-09-22
 updated: 2026-09-22
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department

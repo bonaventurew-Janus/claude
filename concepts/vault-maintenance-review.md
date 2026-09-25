@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-09-24
+updated: 2026-09-25
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -75,6 +75,7 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/sheets/quotation-topersagy-2servers-202601222324]] - `review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md`
 - [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
 - [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
+- [[presentations/how-janus-build-digital-twin]] - `review/orphans/presentations-how-janus-build-digital-twin.md`
 - [[presentations/janus-singapore-investor-one-pager]] - `review/orphans/presentations-janus-singapore-investor-one-pager.md`
 - [[vendors/big-deer]] - `review/orphans/vendors-big-deer.md`
 - [[vendors/cordell]] - `review/orphans/vendors-cordell.md`

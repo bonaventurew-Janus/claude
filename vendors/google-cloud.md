@@ -10,7 +10,7 @@ sources: [2026-07-30-ai-office-budget-token-cost-forecast, 2026-07-21-cto-update
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Google Cloud

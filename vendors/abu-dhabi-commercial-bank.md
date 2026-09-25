@@ -10,7 +10,7 @@ sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Abu Dhabi Commercial Bank

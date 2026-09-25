@@ -9,7 +9,8 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-19-iso-discussion]
-related: [ai-native-operations]
+related: []
+captured_by: claude
 ---
 
 # Ai Management System
@@ -32,5 +33,3 @@ It's the trust and compliance foundation that lets Janus claim to be an ISO tech
 - `sources/meetings/2026-05-19-iso-discussion.md`
 
 ## Related
-
-- [[ai-native-operations]]

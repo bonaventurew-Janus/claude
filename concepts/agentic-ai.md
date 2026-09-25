@@ -9,7 +9,8 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-04-09-jll-ceo, janus-ai-native-video-script]
-related: [ai-native]
+related: []
+captured_by: claude
 ---
 
 # Agentic Ai
@@ -33,5 +34,3 @@ It's the differentiator Janus uses to position itself against incumbents like JL
 - `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
 
 ## Related
-
-- [[ai-native]]

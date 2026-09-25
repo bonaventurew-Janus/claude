@@ -4,7 +4,7 @@ title: Wallenberg Family
 slug: wallenberg-family
 created: 2026-02-19
 updated: 2026-02-19
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

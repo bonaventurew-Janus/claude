@@ -9,7 +9,8 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, introduction-of-building-simulator-and-hgtft-update, hgtft-neurips2025]
-related: [ai-native]
+related: []
+captured_by: claude
 ---
 
 # Ai For The Physical World
@@ -35,5 +36,3 @@ It's the unifying thesis behind both Janus's go-to-market brand architecture and
 - `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`
 
 ## Related
-
-- [[ai-native]]
