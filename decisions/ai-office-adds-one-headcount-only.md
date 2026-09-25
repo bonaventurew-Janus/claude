@@ -1,0 +1,38 @@
+---
+type: decision
+title: AI Office grows by exactly one headcount in this budget cycle
+slug: ai-office-adds-one-headcount-only
+created: 2026-07-30
+updated: 2026-07-30
+departments: [office-of-ceo]
+status: resolved
+owner: michael-bruck
+decided_by: bonaventure-wong
+sources: [2026-07-30-ai-office-budget-token-cost-forecast]
+related: []
+audience: department
+captured_by: bonaventure-wong
+confidence: medium
+---
+
+# AI Office grows by exactly one headcount in this budget cycle
+
+## Decision
+
+The AI Office adds one additional person (taking it from two to three including the lead) around September/October, rather than scaling one AI person per department served.
+
+## Why
+
+The CEO probed whether the model was one AI Office person per department served (marketing, finance, executive, training). The AI Office lead argued the workload is not proportional to the number of departments because AI coding is efficient and the forward roadmap is mostly the Prime Radiant knowledge layer plus one large item. Both settled on a single additional hire for the current horizon, with real build-up deferred to next year. Claude seats move from two to three when that person starts.
+
+## Evidence
+
+> Speaker 3 [20:17]: Yeah, one person.
+
+## When
+
+2026-07-30 · meeting [[2026-07-30-ai-office-budget-token-cost-forecast]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+
+## Implications
+
+- (to be populated by the owner)

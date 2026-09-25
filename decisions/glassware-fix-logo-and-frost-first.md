@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-02-admin-support-meeting]
+sources: [2026-03-02-office-admin-support-procurement-sync]
 related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The vendor had previously messed up the logo, so locking down a correct first sa
 
 ## When
 
-2026-03-02 · meeting [[2026-03-02-admin-support-meeting]] · decided by [[bonaventure-wong]]
+2026-03-02 · meeting [[2026-03-02-office-admin-support-procurement-sync]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The vendor had previously messed up the logo, so locking down a correct first sa
 
 ## Sources
 
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

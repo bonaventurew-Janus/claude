@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-03-05-call-bonaventure-wong-zaid-al-qaimi]
+sources: [2026-03-05-patrimium-family-office-partner-pitch]
 ---
 # Zaid Al Qaimi
 
@@ -16,4 +16,4 @@ _Auto-stub: referenced by meetings and people pages. Awaiting evidence-backed fi
 
 ## Sources
 
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
 related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The Middle East crisis grounded flights and made some candidates go quiet; frami
 
 ## When
 
-2026-03-05 · meeting [[2026-03-05-singapore-meeting]] · decided by [[bonaventure-wong]]
+2026-03-05 · meeting [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The Middle East crisis grounded flights and made some candidates go quiet; frami
 
 ## Sources
 
-- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

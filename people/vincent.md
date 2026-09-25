@@ -7,7 +7,7 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-19-sweden-call]
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

@@ -44,5 +44,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ---
 
-_Stub created from meeting [[2026-03-02-admin-support-meeting]] on 2026-03-02._
+_Stub created from meeting [[2026-03-02-office-admin-support-procurement-sync]] on 2026-03-02._
 _Mention context:_ an onboarding guidance video for Dubai was produced and will be trimmed after reviewer feedback

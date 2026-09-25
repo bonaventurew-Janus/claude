@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-05-11-townhall, 2026-02-19-sweden-call, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
+sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-05-11-townhall, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,7 +51,7 @@ Beyond the investment itself, Guang is valued for his Singapore network rather t
 - [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
   - Evidence: s. (due: 2026-05-14) - [ ] @joyce-woo Send Bonaventure feedback on proposed dates for the Guang and Dr. Shu meetings this week. (raised by @bonaventure-wong) ## 🎯 This week - @team
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

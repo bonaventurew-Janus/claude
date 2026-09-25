@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-24T13:33:05.548316+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-03-02-admin-support-meeting]
+sources: [2026-03-02-office-admin-support-procurement-sync]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-03-02-admin-support-meeting]]
+- [[2026-03-02-office-admin-support-procurement-sync]]

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-01-emergency-meeting]
+sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,7 @@ Singapore is already set up (office, bank account opening in progress), there is
 
 ## When
 
-2026-03-01 · meeting [[2026-03-01-emergency-meeting]] · decided by [[bonaventure-wong]]
+2026-03-01 · meeting [[2026-03-01-regional-crisis-business-continuity-singapore-base]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-01-emergency-meeting]
+sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
 related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Wonder is the least resource-intensive to close (just a proposal meeting) and Ke
 
 ## When
 
-2026-03-01 · meeting [[2026-03-01-emergency-meeting]] · decided by [[bonaventure-wong]]
+2026-03-01 · meeting [[2026-03-01-regional-crisis-business-continuity-singapore-base]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Wonder is the least resource-intensive to close (just a proposal meeting) and Ke
 
 ## Sources
 
-- [[2026-03-01-emergency-meeting]] — `sources/meetings/2026-03-01-emergency-meeting.md`
+- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, ai-ipo-comps-analysis-request, 2026-02-19-sweden-call, 2026-07-17-singapore-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
+sources: [2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 20260613-external-draft-research-book-timeshapesmoney, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, ai-ipo-comps-analysis-request, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-07-17-singapore-weekly-meeting, documentation-transfer-signoff-protocol-a-3-26-390p-1-1]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -24,7 +24,7 @@ No confirmed title, team, or department found in the sources. Charles does not a
 The backlinking sources contain two separate threads mentioning a "Charles," and it is not established whether they refer to the same person — neither gives a surname, firm, or other identifying detail that would link them:
 
 - As of 2026-07, Charles facilitated an informal meeting in Bali involving [[william]] and PE-side contacts, including Andrew (PE) and Yap (a Dutch CIO tied to ADQ, now under a new Abu Dhabi sovereign fund managed by the Crown Prince). This sits within the institutional/PE channel the group was building, alongside George Taylor (IB) and outreach to Brookfield and other infrastructure/real-estate funds. The same Bali meeting is also described as being with an ex–Morgan Stanley PE head. ([[2026-07-17-singapore-weekly-meeting]], [[2026-07-16-recruitment-org-planning-and-strategy-lunch]])
-- As of 2026-02, during Sweden-market planning, the group discussed [[bonaventure-wong]] engaging a 'Charles' to reach Swedish family offices (Wallenberg via EQT, H&M family), as part of the Sweden push led by [[bjorn-niclas]]. No firm commitments had been made as of that call. ([[2026-02-19-sweden-call]])
+- As of 2026-02, during Sweden-market planning, the group discussed [[bonaventure-wong]] engaging a 'Charles' to reach Swedish family offices (Wallenberg via EQT, H&M family), as part of the Sweden push led by [[bjorn-niclas]]. No firm commitments had been made as of that call. ([[2026-02-19-sweden-market-expansion-bjorn-niclas]])
 
 Given the lack of any confirming detail (surname, employer, prior relationship) tying these two threads together, this page treats them as possibly two distinct external contacts who happen to share the first name "Charles," rather than blending them into one profile.
 
@@ -48,7 +48,7 @@ Note: other same-name mentions surfaced during stub creation (e.g., "Charles Sta
   - Evidence: urs talking about it. So have you heard of Taka Solutions? At the time, are you aware of Charles? Oh, yeah. So he started Taka Solutions. I was his third hire. Very interested with
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
   - Evidence: /2026/05/ga_growth_equity_update_edition_50/) 23. UK IPOs in 2026: signs of a thaw? \| Charles Stanley, accessed June 2, 2026, [<u>https://www.charles-stanley.co.uk/insights/
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
 - [[2026-07-17-singapore-weekly-meeting]] — `sources/meetings/2026-07-17-singapore-weekly-meeting.md`
   - Evidence: (Dutch CIO of ADQ, now under a new Abu Dhabi sovereign fund managed by the Crown Prince); Charles facilitated an informal Bali meeting that went very well; George Taylor (IB) invol
 - [[documentation-transfer-signoff-protocol-a-3-26-390p-1-1]] — `people/bonaventure-wong/sources/laptop/pdfs/documentation-transfer-signoff-protocol-a-3-26-390p-1-1.md`

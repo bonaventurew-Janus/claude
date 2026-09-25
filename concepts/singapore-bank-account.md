@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-03-05-singapore-meeting]
+sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
 captured_by: bonaventure-wong
 ---
 # Singapore Bank Account
@@ -17,4 +17,4 @@ Responsibility for clearing the blocker sits with [[gwendolyn]] at [[citadel-cor
 
 ## Sources
 
-- [[2026-03-05-singapore-meeting]] — `sources/meetings/2026-03-05-singapore-meeting.md`
+- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

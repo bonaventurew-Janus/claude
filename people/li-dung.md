@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2026-03-05-uk, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-call, 2026-03-05-call-bonaventure-wong-zaid-al-qaimi, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
+sources: [2025-11-17-janus-digital-group-meeting, 2026-03-05-uk, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-bonaventureahmed, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,8 +37,8 @@ Appears in these sources as a name associated with sourcing, vetting, and potent
 - [[2026-03-05-uk]] — `sources/meetings/2026-03-05-uk.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-02-19-sweden-call]] — `sources/meetings/2026-02-19-sweden-call.md`
-- [[2026-03-05-call-bonaventure-wong-zaid-al-qaimi]] — `sources/meetings/2026-03-05-call-bonaventure-wong-zaid-al-qaimi.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
 - [[feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]] — `people/bonaventure-wong/sources/laptop/pdfs/feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25.md`

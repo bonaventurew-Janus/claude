@@ -230,7 +230,7 @@ _Updated: 2026-09-06_
 - [star-hill-global-capital](vendors/star-hill-global-capital.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [stripe](vendors/stripe.md) — Stripe is a payments platform referenced in Janus discussions as an architectural model rather than as a vendor… [active, 0.5]
 - [system-zero](vendors/system-zero.md) — System Zero is the accounting system Janus uses for its finances. It is connected to the [[airwallex]] banking… [active, 0.5]
-- [taobao](vendors/taobao.md) — Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-admin-support-meeting]], it was suggested as a channel for procuring… [active, 0.5]
+- [taobao](vendors/taobao.md) — Taobao is a Chinese online sourcing/e-commerce platform. In the [[2026-03-02-office-admin-support-procurement-sync]], it was suggested as a channel for procuring… [active, 0.5]
 - [temasek](vendors/temasek.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [temu](vendors/temu.md) — Temu is a Chinese e-commerce/sourcing platform. In Janus's context it surfaced as one of the cheaper procurement channels… [active, 0.5]
 - [tencent](vendors/tencent.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
