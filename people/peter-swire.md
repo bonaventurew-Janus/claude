@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md]
+related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 audience: department
 captured_by: bonaventure-wong
 ---

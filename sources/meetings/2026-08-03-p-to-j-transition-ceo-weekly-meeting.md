@@ -23,6 +23,12 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-21-cto-update-aws-security-and-cost-review]
 parent_meeting: 2026-07-21-cto-update-aws-security-and-cost-review
+meeting_qa_score: 0.6
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "other, person_merge, topic_merge"
+meeting_qa_blocked_count: 4
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # P to J Transition CEO Weekly Meeting
@@ -214,3 +220,21 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ3RGHN6Z0SWN8EK3SFZ75BS)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.6
+- Rationale: This is a second, independently-parsed Fireflies recording of a CEO weekly already canonical under sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md. The transcript coverage against this note's own raw transcript is solid, but the note is a duplicate whose ingestion has already spawned duplicate lesson, question, and decision pages elsewhere in the vault. No vault edits proposed beyond link/flag actions; a human must pick the canonical note.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - defer_review: lessons/meter-managed-cloud-services-before-adopting (0.9)
+  - defer_review: questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin (0.9)
+  - link_only: decisions/keppel-poc-as-reference-for-platform-ui-rebuild (0.75)
+  - link_only: projects/p-to-j-transition (0.75)
+- Rejected noise:
+  - finding: Room-account mic left open post-call; no semantic content, correctly excluded from the digest.
+- Review required:
+  - other: sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md vs sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md - Confirmed duplicate: two Fireflies bots recorded the same 2026-08-03 CEO weekly live call, not two different sessions. Recommendation: keep sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md (46 min, fireflies_id 01KYGEBCR2J6NCVH0TPW1M9G3B) as canonical because it is already the deeply-linked record across people/, projects/, decisions/, vendors/, and questions/ pages, while sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md (39 min, fireflies_id 01KZ3RGHN6Z0SWN8EK3SFZ75BS, this fire's note) is essentially isolated except for pages its own duplicate parse just created. Before any retirement decision, a human should manually carry over this note's two unique items into the canonical note: (1) the decision keppel-poc-as-reference-for-platform-ui-rebuild (evidenced in transcript, absent from canonical's Decisions list) and (2) the finding on Steve's immediate task being a 'more dynamic front-end UI/UX' using Keppel as the reference (absent from canonical's Findings list). Do not merge or delete either note automatically; do not move either to private/ — company meetings stay in the tracked tree per owner directive.
+  - topic_merge: lessons/meter-managed-cloud-services-before-adopting.md, lessons/meter-managed-cloud-services-before-adopting-e34cd9.md, lessons/meter-managed-cloud-services-before-adopting-357519.md - Three near-identical lesson pages for the same lesson, one of them freshly created by this duplicate meeting's parse. Needs a human/dedup pass to consolidate to a single slug once the meeting-duplicate question above is resolved.
+  - topic_merge: questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin.md vs questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin-f96989.md - Same open question spawned twice (once per meeting-note duplicate), with different raised_by attribution (rosa-wu vs bonaventure-wong) reflecting the two notes' differing speaker-attribution guesses for the same Dubai-room utterance. Consolidate once canonical meeting note is decided.
+  - person_merge: people/steve.md vs the new note's [[steve-gray]] wikilink (no steve-gray.md page exists) - Canonical note conservatively links [[steve]] and explicitly notes only a first name is given in the transcript. This note's Related section links [[steve-gray]], asserting a surname ('Steve Gray') that is not actually spoken anywhere in the raw transcript for this fireflies_id. That surname appears to be inferred from other meetings, not this one. A human should confirm the surname before treating steve-gray as authoritative from this meeting.

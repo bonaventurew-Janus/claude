@@ -21,6 +21,12 @@ decisions: [global-pays-all-with-monthly-intercompany-invoicing, trial-separate-
 action_items_count: 11
 confidence_overall: medium
 original_title: "Jul 28, 02:15 PM"
+meeting_qa_score: 0.83
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+meeting_qa_blocked_count: 4
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # CEO Finance Multi-Entity Airwallex and Xero Review
@@ -225,3 +231,31 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KYM3H2WS87YBMK253114B2T5)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.83
+- Rationale: Digest is accurate and well-evidenced (spot-checked ~35 evidence quotes across 0:00-143:04 against the raw transcript, all verbatim-correct) and correctly hedges the Speaker-2-to-Ann-Greed attribution and the unnamed CTO owner. No repair needed to decisions/actions/findings. The main gaps are vault-level: several near-duplicate decisions and open questions already exist from other meetings and should be linked/merged rather than left as parallel pages, and three stub vendor/project pages central to this meeting (Airwallex, Xero, the multi-entity-accounting project) are still empty templates this meeting could substantially fill.
+- Transcript coverage: full
+- Applied:
+  - linked vendors/airwallex.md to sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md
+  - linked vendors/xero.md to sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md
+  - linked projects/airwallex-xero-multi-entity-accounting.md to sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md
+  - linked people/peter-swire.md to sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md
+  - linked decisions/keppel-powered-by-janus-engine-model.md to sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md
+- Recommended knowledge updates:
+  - enrich_existing: vendors/airwallex (0.9)
+  - enrich_existing: vendors/xero (0.9)
+  - enrich_existing: vendors/aws (0.75)
+  - enrich_existing: projects/airwallex-xero-multi-entity-accounting (0.9)
+  - enrich_existing: projects/cayman-holding-company-setup (0.75)
+  - enrich_existing: people/peter-swire (0.85)
+  - link_only: decisions/keppel-powered-by-janus-engine-model (0.8)
+  - link_only: decisions/global-pays-all-with-monthly-intercompany-invoicing (0.6)
+  - link_only: decisions/partner-with-ex-morgan-stanley-apac-pe-team (0.65)
+  - close_question: questions/should-the-group-s-holding-company-sit-in-cayman-or-bvi (0.75)
+- Review required:
+  - person_merge: people/ann-greed.md - Fireflies did not resolve speaker names; Speaker 2 (the finance lead throughout this call) is matched to Ann Greed at medium confidence based on role alone. The existing ann-greed.md page independently corroborates the match (Financial Controller, owns Xero/Airwallex bank-feed and intercompany work, allocates Singapore AWS cost) so the match is very likely correct, but every action item assigned to her in this meeting should stay at medium/flagged confidence, not be asserted as fact, until Fireflies speaker labels are cleaned up or she confirms directly.
+  - ambiguous_source: sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md (142:17-143:19) - Speakers 3 and 4 are entirely unidentified and carry the legal/compliance exchange ('I've got some legal stuff... privacy stuff', 'We need compliance to sign off'). The digest correctly avoided attributing this to a named person, but if Fireflies speaker labels are ever re-resolved this exchange should be re-attributed rather than left generic.
+  - topic_merge: decisions/keppel-urban-solutions-single-contract-rollout.md and decisions/keppel-powered-by-janus-engine-model.md - Two 'resolved' decision pages, six weeks apart, describe the same Keppel Urban Solutions engine-not-brand / ~30-70 split commercial model. Needs a human call on which is canonical and whether the other should be redirected or archived.
+  - topic_merge: questions/should-the-entity-sitting-under-the-cayman-holding-company-be-incorporat.md, questions/in-which-jurisdiction-should-the-company-holding-the-employee-share-opti.md, decisions/esop-held-in-separate-pre-allocated-vehicle.md - Three pages across three meetings (2026-07-10 decision, 2026-07-10 question, 2026-07-28 this meeting) carry what looks like the same unresolved BVI-vs-UAE jurisdiction question for the entity sitting under Cayman. Needs confirmation it is one entity before merging the open questions.

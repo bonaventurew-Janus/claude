@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
-related: []
+sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md]
+related: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -7,8 +7,8 @@ updated: 2026-01-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-01-30-citadel-cdd-janus-digital-singapore, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
-related: []
+sources: [2026-01-30-citadel-cdd-janus-digital-singapore, 2026-03-05-singapore-office-search-entity-setup-investor-deck, sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md]
+related: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

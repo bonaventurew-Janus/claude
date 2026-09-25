@@ -3,7 +3,7 @@ type: person
 title: Brian Keppel
 slug: brian-keppel
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,40 @@ sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-to
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: 2e3797de0f44038c
 ---
-# Brian Keppel
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Brian Keppel
 
 ## Role
 
-(Title, team, primary department.)
+No surname or formal title is given in any source. He is consistently referred to only as "Brian" or "Brian at Keppel" / "Brian (Keppel)". One source (2026-07-13) places him in the C-suite group at Keppel that decides commercial and legal terms, and notes he previously worked at Microsoft. He is not the CEO of Keppel Urban Solutions — that role is separately attributed to Wong Liang Kit ([[wong-liang-kit]]).
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Keppel — he is a client-side counterpart, not a Janus employee. "Keppel" in the page slug and title refers to the company (see [[keppel]]), not a surname. The Keppel NDA he is chasing covers Keppel's entire real estate department and is countersigned by Keppel's CEO, which places him inside that department.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-09-21, Brian is the Keppel-side contact Joyce Woo deals with directly to get the long-delayed Keppel NDA (in legal review roughly two months) signed; he agreed to chase his own lawyers. Earlier sources describe him leading a small team at Keppel that is building its own internal digital tool and looking for an ecosystem partner beyond the proof-of-concept, but unable to show that work to Janus until the NDA is executed (2026-07-02). He is also the counterpart Janus is routing the Persagy-to-Janus contract-transfer conversation through, rather than escalating to lawyers (2026-08-03, two sources; see [[route-keppel-contract-transfer-through-joyce-and-brian]]), and the person expected to issue and countersign the Keppel POC extension request from Keppel Singapore to Janus Digital Singapore (2026-07-31; see [[keppel-poc-extension-must-originate-from-keppel-singapore]]). A 2026-07-20 source names him as the second Keppel-side session (after a contact named Wan Ling, not otherwise documented as an entity in this vault) that Bonaventure Wong intends to hold face to face. A 2026-08-24 source describes him as having "spoken openly" ahead of the NDA and expected to share more once it is signed.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External Keppel counterpart on Janus's largest Singapore account. [[joyce-woo]] owns the day-to-day relationship with him (NDA chasing, contract-transfer routing, POC extension email); [[bonaventure-wong]] intends to meet him in person in Singapore, after Wan Ling, to move the relationship from relationship-building to defined commercial terms. He recurs across the Keppel NDA workstream, the Persagy-to-Janus contract novation, and the Keppel POC extension — touching [[keppel-poc]], [[keppel-poc-extension]], and [[keppel-key-account]]. [[sammy-keppel]], a Shanghai-based legacy Keppel contact, is a separate person who wrongly initiated the POC extension request that should instead come from Brian's side in Singapore.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]]
+- [[joyce-woo]]
+- [[bonaventure-wong]]
+- [[sammy-keppel]]
+- [[wong-liang-kit]]
+- [[keppel-poc]]
+- [[keppel-poc-extension]]
+- [[keppel-key-account]]
+- [[route-keppel-contract-transfer-through-joyce-and-brian]]
+- [[keppel-poc-extension-must-originate-from-keppel-singapore]]
 
 ## Sources
 

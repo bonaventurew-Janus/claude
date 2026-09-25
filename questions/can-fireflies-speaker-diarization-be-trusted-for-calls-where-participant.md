@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-16T10:03:48.524673+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
-related: []
+sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, sources/meetings/2026-03-02-office-admin-support-procurement-sync.md]
+related: [2026-03-02-office-admin-support-procurement-sync]
 ---
 
 # Can Fireflies speaker diarization be trusted for calls where participants join from accounts registered under similar or identical names, and what check should run before a transcript is used as evidence?

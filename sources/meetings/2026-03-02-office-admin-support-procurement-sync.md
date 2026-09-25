@@ -21,6 +21,10 @@ decisions: [glassware-reprint-glass-one-as-template, plant-maintenance-define-sc
 action_items_count: 4
 confidence_overall: medium
 original_title: Admin Support Meeting
+meeting_qa_score: 0.9
+meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_status: pass
+meeting_qa_version: 1
 ---
 
 # Office Admin Support Procurement Sync
@@ -145,3 +149,16 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJ749192WS6D577W7H4EZERJ)
+
+## Meeting QA Enrichment
+- Status: pass
+- Quality score: 0.9
+- Rationale: v5 digest checks out against the raw transcript: all three decisions, all four action items, the this-week/long-horizon items, findings, blockers and tool mentions are accurate and evidence-grounded, and owner attribution is correctly hedged (low/medium confidence, 'unassigned') rather than guessed, given the transcript has zero real speaker diarisation (361/361 utterances labelled Speaker 1). The digest also correctly self-reports the ASR corruption (Janus->Janice, dirhams->theorems, lanyard->lineage, Euclid Rosa->Eclip Rosa) instead of silently trusting it. No durable content was missed and no placeholder decisions/actions were fabricated. The only open issue is vault-level, not digest-level: a duplicate open question left over from the prior v3 pass (see duplicate_checks/review_required) - that does not require reparsing this note.
+- Transcript coverage: full
+- Applied:
+  - linked questions/can-fireflies-speaker-diarization-be-trusted-for-calls-where-participant.md to sources/meetings/2026-03-02-office-admin-support-procurement-sync.md
+- Recommended knowledge updates:
+  - link_only: questions/can-fireflies-speaker-diarization-be-trusted-for-calls-where-participant (0.85)
+  - link_only: questions/should-fireflies-room-accounts-be-people-pages (0.75)
+- Review required:
+  - topic_merge: questions/should-the-dubai-office-main-line-be-a-mobile-number-or-a-landline.md and questions/should-the-dubai-office-use-a-landline-or-a-mobile-number-as-its-contact.md - Duplicate open questions about the same Dubai office phone-line decision, both sourced only from this meeting but created by two different parser passes (v3 on 2026-09-24, v5 on 2026-09-25) under the note's old and new names. A human or the evolution pass should pick one canonical slug, merge the evidence/context, and archive the other rather than leaving two open questions tracking the same unknown.

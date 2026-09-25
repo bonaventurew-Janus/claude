@@ -21,6 +21,12 @@ decisions: [remote-first-hiring-pivot, junior-marketing-hire-not-approved, depri
 action_items_count: 10
 confidence_overall: medium
 original_title: Finance
+meeting_qa_score: 0.65
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "missing_transcript, other, person_merge"
+meeting_qa_blocked_count: 4
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising
@@ -252,3 +258,31 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1AY056G)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.65
+- Rationale: Spot-checked against the full 2,923-line raw transcript across the hiring, Keppel/OUE, AWM/Hamad, fundraising, lease and finance-checklist segments; every sampled evidence quote and figure (Philippines/Slovakia hires, $3.5M vs $5M raise, Hamad's audit offer and exit, 66:31 mid-sentence cutoff) checked out accurately. The diarisation swap at ~08:00 was independently confirmed from content (pre-swap: Speaker1=Bonaventure/Speaker2=Ann; post-swap: Speaker1=Ann/Speaker2=Bonaventure) and the parser's content-based reattribution is internally consistent, so attribution is trustworthy despite generic Fireflies labels. The main problem is volume: the applier already created 12 standalone decision pages from a single finance review. Two are routine status confirmations that duplicate an existing vendor/person page rather than durable company decisions and should be archived in favour of enrichment; one is a real but narrow operational veto that should stay but be linked rather than treated as strategic; the Joyce Woo decision is a direct sequel to an existing August decision and needs cross-linking, not a fresh unrelated page. Several rich project stub pages (capital-raising, singapore-poc-programme, group-entity-restructuring) already exist and should absorb this meeting's runway/POC/fundraising content instead of leaving it siloed only in decision pages and blockers. Two blocker wikilinks ([[bim-workstream]], [[group-cash-position]]) point at project pages that don't exist. audience: ceo-only is a correct and proportionate label for this content (fundraising terms, shareholder exit, live litigation, named compensation) and the note correctly stays in the visible/tracked tree (sources/meetings, decisions/, projects/, etc.) rather than private/, consistent with the owner directive that ceo-only is an audience filter, not a storage location.
+- Transcript coverage: full
+- Applied:
+  - linked vendors/monday-com.md to sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md
+- Recommended knowledge updates:
+  - archive_noise: decisions/retain-monday-com-subscription (0.8)
+  - enrich_existing: vendors/monday-com (0.8)
+  - archive_noise: decisions/steve-bim-one-month-review (0.65)
+  - enrich_existing: people/steve (0.65)
+  - enrich_existing: decisions/junior-marketing-hire-not-approved (0.55)
+  - enrich_existing: decisions/move-joyce-woo-out-of-fundraising-role (0.75)
+  - enrich_existing: people/joyce-woo (0.75)
+  - enrich_existing: projects/capital-raising (0.75)
+  - enrich_existing: projects/singapore-poc-programme (0.7)
+  - enrich_existing: projects/group-entity-restructuring (0.7)
+  - link_only: projects/bim-productisation (0.55)
+- Rejected noise:
+  - decision: Routine SaaS cost-review confirmation with no lasting policy or architecture consequence; belongs on the vendor page as a status note, not as a standalone durable decision (see page_actions: archive_noise / enrich_existing).
+  - decision: Single-contractor performance-review timeline; a personnel-management status call, not durable company knowledge, policy or strategy. Belongs on the person page.
+- Review required:
+  - person_merge: people/steve.md vs steve-gray.md / steve-grey.md / steve-kramer.md / steve-monaghan.md / steve-monahan.md - This meeting's BIM lead 'Steve' has no surname in the transcript. The vault holds a bare 'steve' stub plus five distinct surnamed Steve stubs. Needs a human or a higher-confidence source to determine which (if any) is the same person before merging.
+  - person_merge: people/william.md vs william-aikens.md / william-aitken.md / william-higgins.md - 'William', the consultant who introduced Lord Cecil and Blackstone, has no surname in this transcript and matches three existing surnamed stubs plus the bare one. Cannot be auto-merged.
+  - missing_transcript: sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md - The Fireflies-captured transcript itself stops mid-sentence at 66:31 ('And then Harney's invoices, I don't know what they were.') against a recorded duration of 72.54 minutes. Roughly the last ~6 minutes of Ann's finance checklist (including the unresolved USD 17.5K invoice payment call) is missing from the source capture, not from this parse. The meeting note should keep stating this explicitly rather than implying full coverage.
+  - other: questions/who-takes-over-fundraising-and-investor-relations-once-joyce-woo-is-move.md - This open question and the move-joyce-woo-out-of-fundraising-role decision both note that all live pipeline relationships (PHG, OUE, CapitaLand, Cool, Genting) run through Bonaventure personally with no successor named. Worth a human check on whether this should also become a blocker on the capital-raising project rather than only a standalone question.

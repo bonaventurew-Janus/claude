@@ -21,6 +21,12 @@ decisions: [ai-vendor-budget-split-subscription-and-tokens, rolling-twelve-month
 action_items_count: 8
 confidence_overall: medium
 original_title: "Jul 30, 02:10 PM"
+meeting_qa_score: 0.8
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other"
+meeting_qa_blocked_count: 2
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # AI Office Budget and Token Cost Forecast
@@ -207,3 +213,18 @@ A three-way working session between the CEO, the AI Office lead and Finance to r
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KYS82WN0YJPCYQ4GVZ8GM53A)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: Content coverage is strong and all 7 decisions plus 4 open questions from this meeting already exist as correctly-sourced vault pages, so no content repair is needed. The revise is for two things: (1) confirming/qualifying the Speaker 1/2/3 identity mapping that 8 action items and several findings depend on, and (2) preventing an 11th near-duplicate 'who said what in this Fireflies meeting' question page from being created when the vault already has a large open cluster on the same root cause.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - defer_review: people/michael-bruck (0.6)
+  - defer_review: people/ann-greed (0.6)
+  - defer_review: people/bonaventure-wong (0.65)
+- Rejected noise:
+  - question: The vault already carries 10+ open, near-identical questions about Fireflies generic speaker labels across many meetings, with no resolution pattern applied yet. Adding an 11th per-meeting variant is noise; this meeting's specific attribution doubt is captured in review_required and the people-page defer_review actions instead, which is enough for a curator or the employee to act on.
+- Review required:
+  - ambiguous_source: sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md (Speaker 1 = Michael Bruck, Speaker 2 = Ann Greed, Speaker 3 = Bonaventure Wong, all MEDIUM confidence) - Independently re-tested the mapping against the full transcript. The Fireflies attendee list holds only bonaventurew@janusd.com and no speaker ever self-identifies. The parser's own flagged contradiction - Speaker 1 referring to 'bond venture' (Bonaventure) in the third person at 11:27 while saying 'It will provide to you the background knowledge... without having to go to bond venture to cheque' - does not actually break the mapping on closer reading: in context Speaker 1 is explaining Prime Radiant's benefit to Speaker 2 (who has just shown she doesn't know what the system is, 'Oh, like the wiki thing'), and referring to a third colleague present by name during a group conversation is normal, not self-reference. Independently found multiple, mutually reinforcing threads that support the existing mapping instead: Speaker 1 runs the daily standup with 'J'/Jehad and owns the Hostinger host and the original $1,000 token placeholder (AI Office lead); Speaker 2 is unfamiliar with Prime Radiant, reads budget line items off her own sheet, and admits 'I haven't been doing that' about reconciliation (Finance); Speaker 3 sets funding/headcount policy ('I need to know what we've got to prepare for funding'), tells Speaker 1 'Production is technology, nothing to do with you', and is the Fireflies account holder (CEO). Net conclusion: the mapping holds and is better-supported than the flagged contradiction suggested, but it is still purely content-inferred with zero explicit self-identification, and 8 action items plus several findings/quotes are attributed on this basis. Recommend the employee (a) confirm ownership of the 8 action items against the mapping in the meeting note before treating them as final for Monday assignment, and (b) rename the Speaker 1/2/3 labels to real names in Fireflies for this recording, and set up per-participant audio or enrolled voice profiles going forward so future AI Office/Finance/CEO meetings diarise correctly without this manual re-derivation.
+  - other: questions/ (Fireflies speaker-label / diarisation cluster - 10+ open pages, e.g. who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc.md, how-should-fireflies-speaker-labels-be-corrected-for-meetings-where-seve.md, how-should-fireflies-speaker-labels-be-corrected-so-that-meeting-attribu.md, can-fireflies-speaker-labels-be-corrected-so-that-contributions-from-the.md, should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr.md, who-are-speaker-1-and-speaker-2-in-this-recording-and-can-the-speaker-la.md, who-are-the-four-speakers-on-this-recording-and-can-the-speaker-labels-b.md, who-are-the-speakers-on-this-recording-and-can-they-be-relabelled-in-fir.md, who-will-rename-the-shared-conference-room-speaker-labels-in-fireflies-s.md) - This meeting adds a 10th-plus data point to a systemic, unresolved Fireflies attribution defect spanning at least a year of meetings (earliest dated source 2025-11-17) with none marked answered. A curator or evolution pass should consolidate this into a single canonical policy/decision (e.g. mandatory per-participant audio or enrolled voice profiles for leadership/finance meetings) rather than continuing to accumulate one open question per affected meeting.

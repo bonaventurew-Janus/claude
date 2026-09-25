@@ -23,6 +23,12 @@ confidence_overall: medium
 original_title: Singapore meeting
 related: [2026-03-01-emergency-meeting, 2026-01-30-citadel-cdd-janus-digital-singapore]
 parent_meeting: 2026-03-01-emergency-meeting
+meeting_qa_score: 0.88
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "person_merge, topic_merge"
+meeting_qa_blocked_count: 3
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck
@@ -212,3 +218,23 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.88
+- Rationale: Parser v5 digest is thorough and matches the full 747-line transcript with no missed high-value content; decisions, action items, findings, open questions, lessons and tool mentions the applier already created (singapore-as-temporary-remote-bridge, the two office-brief decisions, the two lesson pages, the three open questions, corppass/singapore-bank-account concepts) are all accurate and correctly evidenced. The remaining work is duplicate-prevention on the person graph this high-risk Singapore thread keeps re-triggering: a fresh 'Gwendolyn' stub was minted from this meeting instead of enriching the existing gwendolin-lee stub, the legacy 'j-woo' stub picked up this meeting as a second source instead of the real joyce-woo profile, and joyce-woo.md itself never got this meeting added despite her owning three of its workstreams. One open question this meeting raised (WeWork vs Executive Centre) is already answered by a later decision and should close.
+- Transcript coverage: full
+- Applied:
+  - closed answered question questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore.md
+  - linked people/gwendolin-lee.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
+  - linked people/joyce-woo.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
+- Recommended knowledge updates:
+  - close_question: questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore (0.95)
+  - enrich_existing: people/gwendolin-lee (0.85)
+  - archive_noise: people/gwendolyn (0.85)
+  - archive_noise: people/j-woo (0.9)
+  - enrich_existing: people/joyce-woo (0.9)
+- Review required:
+  - person_merge: people/gwendolin-lee.md, people/gwendolyn.md, people/gwendolyn-citadel.md - Three separate low-confidence stubs for what appears to be the same Citadel corporate-services contact, created across three different meetings (2026-01-30, 2026-03-05, 2026-06-04). This meeting's QA pass only redirects the newest ('gwendolyn') back to gwendolin-lee; a human (or a later high-confidence evolution pass) should confirm all three are the same person and consolidate, ideally getting a real surname/role for the canonical page.
+  - person_merge: people/rosa-wu.md, people/rosa.md - A pre-existing low-confidence 'rosa' stub duplicates the well-developed rosa-wu.md profile and has picked up sources (including this meeting, via a bare 'Rosa' mention) that arguably belong on rosa-wu instead. This meeting's own person link correctly points to rosa-wu, but the stray 'rosa' stub should be reviewed for merge or archival.
+  - topic_merge: vendors/citadel.md, vendors/citadel-corporate-services.md - Two vendor stubs for what looks like the same Singapore corporate-services provider (one titled 'Citadel', created 2026-06-04; one titled 'Citadel Corporate Services', created 2026-01-30 and correctly reused by this meeting). Worth confirming they are the same entity and merging onto one canonical slug.

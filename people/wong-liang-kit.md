@@ -3,7 +3,7 @@ type: person
 title: Wong Liang Kit
 slug: wong-liang-kit
 created: 2026-06-29
-updated: 2026-06-29
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,36 @@ sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-trans
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: cf95eb54e52d5104
 ---
-# Wong Liang Kit
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Wong Liang Kit
 
 ## Role
 
-(Title, team, primary department.)
+President, China and CEO, Keppel Urban Solutions (per the Janus-Keppel first-introduction meeting agendas, June 2026). He is the senior-most Keppel figure in the Janus-Keppel partnership discussions, leading the Keppel Real Estate and Keppel Urban Solutions team.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+External — an executive at [[keppel]] (Keppel Real Estate / Keppel Urban Solutions), not a Janus employee. Keppel is one of Janus's key accounts: as of 2026-06-29, the company-wide townhall confirmed the Keppel account transition to the new Janus entity was granted, with Keppel South Central designated the global POC lab for new features before rollout.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+In the 2026-06-25 first full introduction meeting between Janus Digital leadership (Bonaventure Wong, Andrew Soane, Joyce Woo, Rosa Wu, Euclid Wong) and the senior Keppel team (also including Bryan Ong on digital, Sean Pang on operational excellence, Shaw Xiao on China digital, and others), Wong Liang Kit opened with two pointed questions: the nature of the Janus-[[persagy]] relationship, and what "outcome-aligned" pricing actually means beyond chiller savings, since Keppel's prior Persagy work was fee-and-service based. He asked Janus directly for a written outcome-based proposal for the Keppel South Central (KSC) pilot, to be delivered to him and Bryan Ong, and pressed for the NDA (under Singapore law) to be signed quickly so both sides could open their technology stacks. He delegated the technical stack review to Bryan Ong (Keppel) and Rosa Wu (Janus). He is described as a frequent traveler — four trips to India in twelve months — and observed developers pivoting from residential to office there; during the week following the meeting he was scheduled to be in Sarawak, then India, while Bryan Ong and Joyce Woo remained available to meet.
+
+In the 2026-06-22 deck-review call, ahead of that introduction meeting, Bonaventure Wong explicitly refused to be positioned as Wong Liang Kit's peer or as an internal Keppel champion — Bonaventure's role was set as a short opening on why Janus exists, before handing to [[joyce-woo]], who as CEO of Singapore (where Keppel is headquartered) owns the Keppel global account end-to-end under Janus's account-ownership model. Who would serve as Bonaventure's counterpart on the Keppel side (given he would not pair with Wong Liang Kit) was left as an open question on the Janus side.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Wong Liang Kit sits on the Keppel side of a major Janus partnership, not the Janus side. He is the primary Keppel decision-influencer Janus is courting: his questions about the Persagy relationship and outcome-based pricing shaped the KSC proposal Janus committed to deliver, and his push for a fast NDA gates deeper technical engagement between the two companies. As of 2026-06-29, Keppel South Central — the pilot he requested a proposal for — was designated Janus's global proof-of-concept lab, with Keppel Urban Solutions' "real estate as a service" retrofit playbook cited as the main synergy and a possible route into Europe via UK assets.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]] — Wong Liang Kit's organization (Keppel Real Estate / Keppel Urban Solutions).
+- [[joyce-woo]] — Janus's designated account owner for Keppel (Singapore), the intended long-term counterpart to Wong Liang Kit.
+- [[bonaventure-wong]] — led the Janus side of the first introduction meeting; explicitly declined to be positioned as Wong Liang Kit's peer.
+- [[persagy]] — sister company whose relationship with Janus was Wong Liang Kit's first question, and the incumbent on Keppel's China work.
 
 ## Sources
 

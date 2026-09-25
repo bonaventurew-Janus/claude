@@ -21,6 +21,12 @@ decisions: [no-chinese-institutional-shareholders-on-global-cap-table, family-of
 action_items_count: 2
 confidence_overall: medium
 original_title: "Call: Bonaventure Wong / Zaid Al-Qaimi"
+meeting_qa_score: 0.83
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "person_merge, topic_merge"
+meeting_qa_blocked_count: 2
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # Patrimium Family-Office Partner Pitch
@@ -150,3 +156,19 @@ Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office throu
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJWBKP2QSRT933A4NF2GN51D)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.83
+- Rationale: The parser digest (v5) is unusually thorough and already correctly matches the full 750-line raw transcript: the four decisions, four open questions, and two lessons it produced are not new candidates but already exist in the vault as fully-written pages sourced from this exact meeting, so no digest repair is needed. The QA-level issues found instead live at the vault-dedup layer, which the parser cannot see: two duplicate stub pages for the same external entities (Patrimium the vendor, and Richard Livingston the person), one generated-noise person stub for a boardroom device account, and one under-filled high-confidence external contact (Zaid Al-Qaimi) that this meeting gives enough evidence to enrich.
+- Transcript coverage: full
+- Applied:
+  - linked people/zaid-al-qaimi.md to sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md
+- Recommended knowledge updates:
+  - enrich_existing: people/zaid-al-qaimi (0.85)
+  - archive_noise: people/patrimium-boardroom (0.85)
+- Rejected noise:
+  - finding: Illustrative color that duplicates the already-captured, more concrete Rich Source project finding (chiller underutilisation, AED 200,000 penalty); adds no new durable fact.
+- Review required:
+  - topic_merge: vendors/patrimium.md vs vendors/patrimium-mfo.md - Both are low-confidence auto-generated stubs for the same organisation; merging requires a human or the deterministic applier to reconcile frontmatter (sources, related, departments) before archiving the duplicate rather than a blind overwrite.
+  - person_merge: people/richard-livingstone.md vs people/richard-livingston.md - High-confidence spelling-variant duplicate of an actively-maintained person page with 11+ sources. Recommend redirecting/merging richard-livingstone.md into richard-livingston.md and updating this meeting's wikilink target, but the merge itself should be reviewed rather than auto-applied since richard-livingston.md is a substantial, human-curated profile.

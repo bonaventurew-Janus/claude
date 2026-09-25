@@ -24,7 +24,7 @@ original_title: hiring for AI Native office
 meeting_qa_status: revise
 meeting_qa_score: 0.88
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-24T13:31:11Z
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # Hiring for the AI-Native Office

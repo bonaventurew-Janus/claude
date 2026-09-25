@@ -3,13 +3,14 @@ type: question
 title: Should Janus take WeWork or The Executive Centre for its first Singapore office?
 slug: should-janus-take-wework-or-the-executive-centre-for-its-first-singapore
 created: 2026-03-05
-status: open
+status: answered
 audience: department
 captured_at: "2026-09-25T08:20:43.807922+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
+sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck, sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md]
 related: []
+answered_at: 2026-09-25T08:31:04Z
 ---
 
 # Should Janus take WeWork or The Executive Centre for its first Singapore office?
@@ -31,8 +32,9 @@ The choice sets Janus's Singapore cost base, determines whether in-person traini
 A decision by Bonaventure after reviewing both decks, the Collier Quay photos and video, against the 10-15 person brief, the training-facility criterion and the available move-in dates.
 
 ## Answer
+Resolved 2026-06-04: Janus Digital Singapore uses WeWork (see [[wework-singapore-office]]).
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Source: [[2026-03-05-singapore-office-search-entity-setup-investor-deck]]
 
 ## Sources
 

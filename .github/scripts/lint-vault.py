@@ -398,6 +398,148 @@ def lesson_quality_reasons(slug: str, fm: dict, body: str) -> list[str]:
     return reasons
 
 
+# ── Corruption signatures (2.18.1) ───────────────────────────────────────
+#
+# A reviewer traced real page corruption — a complete second document spliced
+# into the middle of a page's `## Sources`, and a frontmatter key `sources:`
+# renamed to `stub_filled_at:` — to Obsidian Sync's character-level three-way
+# merge running on the same files as Obsidian Git and janus-brain's writers.
+# Git is this vault's sync; a second, merge-happy sync layer on top of it has
+# no knowledge of either and resolves conflicts by splicing text. These rules
+# make the configuration and the damage visible (warn only; nothing is
+# rewritten).
+
+SYNC_CHECK = "obsidian-sync-enabled-on-git-vault"
+EMBEDDED_FM_CHECK = "embedded-frontmatter-block"
+REPEATED_H1_CHECK = "repeated-title-h1"
+_FENCE_LINE_RE = re.compile(r"^[ \t]{0,3}(```|~~~)")
+_FM_KEY_LINE_RE = re.compile(r"^([a-z_][a-z0-9_-]*):(?:[ \t]|$)")
+_FM_CONT_LINE_RE = re.compile(r"^(?:[ \t]+\S|-[ \t]+\S|-$)")
+_COMMON_FM_KEYS = {
+    "type", "slug", "title", "created", "updated", "sources", "related",
+    "status", "audience", "captured_by", "sensitivity", "aliases", "tags",
+    "source_type", "departments", "stub_filled_at", "stub_fill_body_sha",
+}
+_H1_LINE_RE = re.compile(r"^#[ \t]+(.+?)[ \t]*#*[ \t]*$")
+
+
+def obsidian_sync_on_git_vault(vault: Path) -> str | None:
+    """Warning text if Obsidian Sync is enabled on a git-synced vault."""
+    obsidian = vault / ".obsidian"
+    try:
+        core = json.loads((obsidian / "core-plugins.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    # Obsidian >= 1.x stores {"plugin-id": bool}; older builds a list of ids.
+    if isinstance(core, dict):
+        sync_on = core.get("sync") is True
+    elif isinstance(core, list):
+        sync_on = "sync" in core
+    else:
+        sync_on = False
+    if not sync_on:
+        return None
+    git_backed = (vault / ".git").exists()
+    if not git_backed:
+        try:
+            community = json.loads(
+                (obsidian / "community-plugins.json").read_text(encoding="utf-8"))
+            git_backed = isinstance(community, list) and "obsidian-git" in community
+        except (OSError, ValueError):
+            pass
+    if not git_backed:
+        return None
+    return ("Obsidian Sync is enabled on a git-synced vault. Obsidian Sync "
+            "merges edits character-by-character alongside Obsidian Git and "
+            "janus-brain, and has spliced whole documents into pages and "
+            "renamed frontmatter keys. Disable it (Settings -> Core plugins -> "
+            "Sync, off) on every machine that opens this vault; git is the "
+            "only sync this vault needs.")
+
+
+def corruption_exempt(rel_posix: str) -> bool:
+    """Extracted source notes legitimately hold several documents/H1s."""
+    parts = rel_posix.split("/")
+    if ".incoming" in parts:
+        return True
+    return len(parts) >= 3 and parts[0] == "people" and parts[2] == "sources"
+
+
+def _unfenced_lines(body: str) -> list[tuple[int, str]]:
+    out = []
+    in_fence = False
+    for n, line in enumerate(body.splitlines(), 1):
+        if _FENCE_LINE_RE.match(line):
+            in_fence = not in_fence
+            continue
+        if not in_fence:
+            out.append((n, line))
+    return out
+
+
+def embedded_frontmatter_line(body: str) -> int | None:
+    """Body line of a second frontmatter-shaped block (`---`, keys, `---`)."""
+    lines = _unfenced_lines(body)
+    for i, (n, line) in enumerate(lines):
+        if line.rstrip() != "---":
+            continue
+        keys: list[str] = []
+        closed = False
+        for _, nxt in lines[i + 1:i + 60]:
+            if nxt.rstrip() == "---":
+                closed = True
+                break
+            if not nxt.strip():
+                continue
+            m = _FM_KEY_LINE_RE.match(nxt)
+            if m:
+                keys.append(m.group(1))
+                continue
+            if keys and _FM_CONT_LINE_RE.match(nxt):
+                continue
+            break
+        if closed and len(keys) >= 2 and _COMMON_FM_KEYS.intersection(keys):
+            return n
+    return None
+
+
+def _norm_title(value: str) -> str:
+    return re.sub(r"\s+", " ", str(value or "").strip().strip("\"'")).casefold()
+
+
+def repeated_title_h1(fm: dict, body: str) -> int:
+    """How many H1 lines equal the page's own title (0 if the title is unknown)."""
+    h1s = [_norm_title(m.group(1)) for _, ln in _unfenced_lines(body)
+           for m in [_H1_LINE_RE.match(ln)] if m]
+    title = _norm_title(fm.get("title") or "") or (h1s[0] if h1s else "")
+    if not title:
+        return 0
+    return sum(1 for h in h1s if h == title)
+
+
+def corruption_issues(rel_posix: str, fm: dict, body: str, label: str = "") -> list["Issue"]:
+    label = label or rel_posix
+    if corruption_exempt(rel_posix):
+        return []
+    out = []
+    line = embedded_frontmatter_line(body)
+    if line is not None:
+        out.append(Issue(
+            "warn", EMBEDDED_FM_CHECK, label,
+            f"page body contains a second frontmatter block (body line {line}): "
+            "a `---` fence followed by `key: value` lines and another `---`. "
+            "This is the signature of a document spliced into the page by a "
+            "sync merge; review the page history and restore the original."))
+    count = repeated_title_h1(fm, body)
+    if count >= 2:
+        out.append(Issue(
+            "warn", REPEATED_H1_CHECK, label,
+            f"the page's own title appears as an H1 {count} times — the page "
+            "content has probably been duplicated (sync merge or a writer "
+            "appending its whole output again); review the page history."))
+    return out
+
+
 # ── Issue model ───────────────────────────────────────────────────────────
 
 # Path classification for per-section rule sets (Fix 2.15)
@@ -559,6 +701,10 @@ def lint(vault: Path) -> list[Issue]:
     except OSError:
         pass
 
+    sync_warning = obsidian_sync_on_git_vault(vault)
+    if sync_warning:
+        issues.append(Issue("warn", SYNC_CHECK, ".obsidian/core-plugins.json", sync_warning))
+
     # Transition check (Initiative A, 2026-06-11): if legacy log.md still
     # carries real entries (i.e. is not just a redirect stub), warn — don't
     # error. Migration is run by scripts/migrate-log-to-per-person.py.
@@ -644,6 +790,8 @@ def lint(vault: Path) -> list[Issue]:
         _rel_posix_check = rel.as_posix()
         if raw_excl and _matches_glob(_rel_posix_check, raw_excl):
             continue
+
+        issues.extend(corruption_issues(_rel_posix_check, fm, body, rel_str))
 
         # type_set + known
         if not ftype:

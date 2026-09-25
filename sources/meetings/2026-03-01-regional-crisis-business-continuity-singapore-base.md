@@ -21,6 +21,12 @@ decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-ov
 action_items_count: 3
 confidence_overall: medium
 original_title: Emergency Meeting
+meeting_qa_score: 0.9
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
+meeting_qa_blocked_count: 3
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # Regional Crisis Business Continuity Call
@@ -136,3 +142,13 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: The parser_version 5 reparse is thorough and well-evidenced: all three decisions, both open questions, the promoted lesson, and the linked projects/vendors already exist correctly in the vault, sourced from this meeting. The three verification targets (ASR garble resolution, CEO speech attribution, lesson promotion) all check out against the transcript. Revise only for small housekeeping: a stale duplicate attendee slug, a mismatched decision backlink, an overlapping lesson pair, and two open questions that are ~7 months stale and likely overtaken by a later decision.
+- Transcript coverage: full
+- Review required:
+  - person_merge: sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md (frontmatter attendees) - Frontmatter attendees list includes both 'rosa-wong' and 'rosa-wu' as separate people. 'rosa-wong' was already merged into rosa-wu (see _archive/merged-people/rosa-wong.md, and 'rosa-wong' is listed as an alias on people/rosa-wu.md). The attendee list should read just rosa-wu; this is stale duplication left over from before the merge, not a new identity to resolve.
+  - ambiguous_source: decisions/retain-uae-entity-and-revisit-in-a-year.md - The meeting note's Related section links this decision as 'UAE legal entities explicitly kept operating under the continuity plan', but the decision page itself is sourced only from a much later meeting (2026-09-01-cto-update-singapore-poc-bim-strategy, audience ceo-only) about a distinct strategic choice ('revisit UAE entity in a year' made 6 months later). The decision page's own sources field does not include this 2026-03-01 meeting, so the backlink is one-directional and the topical match may be a parser mismatch rather than a real relation. A human should confirm whether this wikilink belongs or should be removed.
+  - other: questions/will-iran-retaliate-against-the-united-states-and-does-the-conflict-esca.md and questions/can-a-uae-based-ceo-be-hired-within-the-remaining-30-days-so-that-janus.md - Both questions are still marked status: open but are now ~7 months stale (raised 2026-03-01; today is 2026-09-25). A later decision, decisions/pause-uae-market.md (created 2026-04-08, 'Pause the UAE market and shift capital allocation to Singapore'), likely overtakes both — the Iran-escalation trigger and the 30-day UAE-CEO hiring window this crisis meeting hinged on. No source in the vault explicitly answers either question, so they should not be auto-closed, but they are good candidates for a status check or closure in a later high-confidence pass.

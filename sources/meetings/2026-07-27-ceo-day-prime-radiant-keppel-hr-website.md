@@ -22,6 +22,12 @@ action_items_count: 14
 confidence_overall: medium
 original_title: "Jul 27, 03:05 PM"
 related: [2026-07-24-it-team-meeting, 2026-07-27-town-hall]
+meeting_qa_score: 0.62
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
+meeting_qa_blocked_count: 5
+meeting_qa_at: 2026-09-25T08:31:04Z
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website
@@ -303,3 +309,31 @@ A four-hour rolling recording of Bonaventure Wong's working day, covering four b
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHM0MTN1PS9H0RC1NX6W67R)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.62
+- Rationale: Transcript coverage and evidence-quote accuracy are strong (spot-checked ~10 quotes verbatim against the raw 7,357-line transcript, including the termination scene and the 'no free POCs' / 70,30 / Real Asset Intelligence lines). The parser over-produced first-class decision pages relative to the quality bar (11, several of them single-person staffing/scheduling calls or unpapered working positions rather than durable closed choices), created a fresh person stub (sammy.md) that duplicates an existing, better-sourced page (sammy-keppel.md), and left the pre-existing mariam-mahmood.md person page un-enriched with the one fact from this meeting that most needs to be on it (her exit), despite already listing this meeting as a source. Speaker attribution for the HR/exit thread (Speaker 3) is better supported than the parser's own 'low' self-rating suggests (transcript explicitly names 'Mariam' at 134:23 right after the termination, and the existing mariam-mahmood.md profile matches her HR role precisely), but the delivery/PM thread (Speaker 4, AWS back door) remains genuinely unresolved and should stay unassigned.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/monday-boards-by-department-not-person.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
+  - linked vendors/keppel.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
+  - linked people/sammy-keppel.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
+- Recommended knowledge updates:
+  - enrich_existing: decisions/monday-boards-by-department-not-person (0.9)
+  - archive_noise: decisions/steve-kramer-start-september-singapore (0.65)
+  - enrich_existing: vendors/keppel (0.85)
+  - enrich_existing: people/mariam-mahmood (0.75)
+  - enrich_existing: people/sammy-keppel (0.8)
+  - archive_noise: people/sammy (0.7)
+  - link_only: vendors/linkedin (0.7)
+- Rejected noise:
+  - other: No company content; correctly excluded by the parser and should stay out of the vault entirely, including out of any future re-parse.
+  - action: Object of the task is unrecoverable from the transcript; correctly rejected by the parser, no definition of done is possible.
+  - decision: Single-person staffing/deployment timing, not a durable company-level choice; see archive_noise action above.
+- Review required:
+  - privacy: sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md (action items section) and decisions/hr-exit-end-of-month-with-notice-in-lieu.md - The decision page itself correctly anonymises the subject as 'a named HR team member.' However, three unrelated action items in the same meeting note (org chart update, Singlife insurance quote, AI Software Engineer rubric) are assigned by name to @mariam-mahmood with owner_reasoning text that explicitly flags 'the same session contains that person's exit conversation.' Even though the identification is better supported than the parser's own low-confidence rating (see transcript_coverage.missed_high_value_items), a human/HR pass should confirm it is acceptable for her name to be linked to the termination inference in three routine task descriptions rather than confined to the decision page, and should reassign or reconfirm those three tasks given she is exiting.
+  - ambiguous_source: action item: Close the AWS back-door access opened for China-based developers - Owner is unresolved in the digest itself (assignee_raw 'Delivery/PM lead (unresolved speaker) with IT support', owner_confidence low, garbled 'Henry' as the daily-close-check name). This is a live security exposure per the meeting; recommend it get an explicit named owner from IT Ops before being tracked as a real Monday item, rather than being asserted to any current roster slug.
+  - other: decisions/keppel-commercial-joint-venture-70-30.md - Confirm this is being treated internally as a working position, not an external commitment: the split is explicitly 'not yet papered' per its own rationale, and the very next action item in the same meeting is to hold an informal meeting with the Keppel lead before any formal proposal is drafted. The decision page's status is 'resolved' with high confidence, which could read as more final than the CEO's own framing in the room.
+  - person_merge: people/peter.md, people/peter-lawyer.md, people/peter-legal-counsel.md, people/peter-sawaqed.md, people/peter-sawat.md, people/peter-swire.md - Six partial-name 'Peter' stubs exist vault-wide; this meeting's incoming-legal-counsel Peter most plausibly matches peter-legal-counsel.md (which already sources this meeting) but the meeting note wikilinks to the separate peter.md. Needs a human/high-confidence pass to consolidate; out of safe-merge territory for this QA pass.
+  - person_merge: people/theresa.md and people/theresa-wong.md - theresa.md is a low-confidence stub (single source, 2026-07-21) that duplicates the well-developed theresa-wong.md, which this meeting correctly uses as the HR-exit decision owner. Likely mergeable but not verified here.

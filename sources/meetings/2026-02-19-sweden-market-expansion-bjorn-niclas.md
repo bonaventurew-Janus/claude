@@ -21,6 +21,10 @@ decisions: [uniform-ten-percent-country-level-equity-raise, outcome-based-pricin
 action_items_count: 5
 confidence_overall: high
 original_title: Sweden call
+meeting_qa_score: 0.9
+meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_status: revise
+meeting_qa_version: 1
 ---
 
 # Sweden Market Expansion Call with Bjorn Niclas
@@ -189,3 +193,11 @@ Bonaventure Wong (dialling from the DXB office room account) briefed Bjorn Nicla
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KHT09VFZGDK15DRT0GSSMBHW)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: Digest is accurate and well-corroborated by the raw transcript across decisions, action items, findings, open questions, blockers and tool mentions. All six decisions, all matched projects/vendors/questions, and most named people already exist in the vault and already cite this meeting as a source - this is a stable, previously-integrated meeting being re-parsed at a newer parser version, not a first ingest. One small digest gap (cap-table ownership split) and one genuine enrichment opportunity (an unfilled person stub this meeting can seed) justify revise over pass.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: people/william (0.7)

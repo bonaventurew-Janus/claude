@@ -3,7 +3,7 @@ type: person
 title: Simon Tarskih
 slug: simon-tarskih
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -11,22 +11,34 @@ sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-town
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-25
+stub_fill_body_sha: e773637c79fe8090
 ---
-# Simon Tarskih
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Simon Tarskih
 
 ## Role
 
-(Title, team, primary department.)
+Head of ISO / management-systems lead, reporting directly to CEO Bonaventure Wong; sat on the legal & compliance side of the org (as of 2026-05-12 finance headcount review). Brought in as an external ISO/management-system consultant and candidate, assessed on 2026-03-27, then formally offered the role and relocated to Dubai following that assessment.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+Simon was hired to build Janus's ISO certification programme from the ground up as the company scaled into Singapore and the UK. His pitch during the 2026-03-27 assessment meeting was a single shared management system that lets a multi-entity group (Janus's many majority-owned entities) hold one certificate out of a Dubai headquarters, with branches implementing local variations and certification bodies auditing only a rotating sample of entities. Bonaventure framed the long-term ambition as turning ISO/standards from a cost centre into a profit centre — eventually certifying other companies — with certification driven in the near term by key accounts such as [[keppel]], which requires ISO 27001/14001/45001/9001 before vendor onboarding.
+
+Through April and May 2026 he acted as the ISO programme's facilitator: running department-by-department sessions where teams documented their own processes, working alongside [[michael-bruck]] and [[jehad-altoutou]] (AI Office) to encode those processes into an AI-native "skill" (source → input → activity → output, built on Obsidian and Claude Code), and piloting the source-first documentation approach with [[rosa-wu]]. By 2026-05-19 he had defined 41 processes, largely AI-drafted and manually checked, and was recommending tooling such as [[draw-io]] for process diagrams. He also fielded ISO questions from other functions, e.g. confirming the ISO 9001 requirement for Finance's payroll cross-check process.
+
+By mid-May 2026 the team recognized that routing everything through Simon for sign-off had made him a bottleneck, slowing departments that were otherwise ready to progress on their own ISO documentation — several workstreams (the AI Office ISO skill release, the PM workflow agent, Rosa's process-mapping pass) were explicitly waiting on his confirmation. As of the 2026-06-17 company townhall, Simon was let go — described as the company's first involuntary exit — leaving the legal and ISO workstreams of the "company-in-a-box" programme uncovered; an interim resource was engaged for a few weeks to cover the gap while the certification build was named the team's collective priority.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[extend-offer-to-simon-tarskih]] — decision to offer him the role and relocate him to Dubai
+- [[defer-simon-iso-mapping]] — let Simon run an AI-native pass before drilling into ISO mapping with Rosa
+- [[iso-start-with-one-sample-flow]] — start ISO mapping with one simple sample flow via Simon
+- [[source-first-iso-rollout]] — source-first ISO documentation approach he piloted
+- [[iso-documentation-top-priority]] / [[iso-certification]] / [[iso-compliance]] — the certification programme he led
+- [[keppel]] — key account whose ISO requirements drove urgency
+- [[draw-io]] — diagramming tool he recommended for process documentation
+- [[michael-bruck]], [[jehad-altoutou]], [[rosa-wu]], [[bonaventure-wong]] — worked most closely with on the ISO build
 
 ## Sources
 
