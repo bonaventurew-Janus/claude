@@ -25,7 +25,7 @@ related: [2026-02-02-janus-digital-singapore-cdd]
 child_meetings: [2026-02-02-janus-digital-singapore-cdd]
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_at: 2026-09-25T13:29:34Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: missing_transcript

@@ -7,8 +7,8 @@ updated: 2026-03-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-05-uk-market-entry-executive-search-briefing]
-related: []
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md]
+related: [2026-03-05-uk-market-entry-executive-search-briefing]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

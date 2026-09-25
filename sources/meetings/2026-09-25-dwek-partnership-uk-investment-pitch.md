@@ -21,6 +21,12 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: Janus Samy Dwek/Bonaventure
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.8
+meeting_qa_blocked_on: "ambiguous_source, topic_merge"
+meeting_qa_status: awaiting-curator
 ---
 
 # Dwek Partnership and UK Investment Pitch
@@ -132,3 +138,20 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: The digest and rendered note are accurate against the raw transcript. Zero decisions and zero action items are correct: Samy Dwek explicitly closed with 'give us a bit of time' and nothing was agreed. audience: ceo-only is also correct and matches vault precedent for solo CEO-led external investor/pitch calls that disclose capital-raise terms and deal economics (2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion all use ceo-only under the same pattern); the note correctly stays in sources/meetings/. What needs repair is enrichment-only: two existing stub project pages should absorb this meeting's concrete numbers, and the applier filed a fifth near-duplicate 'how is the outcome benchmark set' question instead of enriching the four that already exist.
+- Transcript coverage: full
+- Applied:
+  - linked projects/park-tower-knightsbridge-poc.md to sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md
+  - linked questions/how-will-janus-and-its-clients-jointly-set-the-performance-benchmark-tha.md to sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md
+- Recommended knowledge updates:
+  - enrich_existing: projects/park-tower-knightsbridge-poc (0.9)
+  - enrich_existing: projects/uk-market-entry (0.75)
+  - archive_noise: questions/how-is-the-outcome-benchmark-defined-for-a-new-build-where-there-is-no-h (0.85)
+  - enrich_existing: questions/how-will-janus-and-its-clients-jointly-set-the-performance-benchmark-tha (0.8)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md (attendees) and people/samy-dwek.md - Diarization is corrupted for long stretches and a probable third participant on the Dwek side (Samy's business partner, name garbled by ASR) is never resolved to an attendee. Some quotes and findings attributed to 'samy-dwek' (e.g. the client-portfolio detail: 160 buildings, Greystar) may actually belong to this unnamed partner. A human should confirm attribution before treating individual quoted claims as authoritative from Samy Dwek specifically, and before merging any future mention of this partner into the samy-dwek person page.
+  - topic_merge: questions/how-does-janus-establish-a-verified-benchmark-and-attribute-its-30-value.md, questions/how-will-janus-and-its-clients-jointly-set-the-performance-benchmark-tha.md, questions/how-will-the-performance-benchmark-be-set-and-governed-so-that-neither-p.md, questions/when-does-the-savings-benchmark-begin-and-how-is-the-baseline-measured-f.md - These four pre-existing pages (independent of this meeting) all ask essentially the same durable unknown -- how the 70/30 outcome-based benchmark is defined, verified and governed -- each filed separately from a different meeting rather than consolidated. Recommend a curator or evolution pass merge them into one canonical benchmark-methodology question with the per-account edge cases (external operator, new build, JV/fund, Keppel start date) folded in as context, to stop further proliferation.

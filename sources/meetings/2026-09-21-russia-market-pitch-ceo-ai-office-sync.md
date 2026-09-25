@@ -21,6 +21,12 @@ decisions: [russia-entry-via-three-building-discovery, per-market-local-model-an
 action_items_count: 9
 confidence_overall: medium
 original_title: "Sep 21, 11:28 AM"
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.9
+meeting_qa_blocked_on: person_merge
+meeting_qa_status: awaiting-curator
 ---
 
 # Russia Market Pitch and CEO AI Office Sync
@@ -212,3 +218,18 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M31DVJ1Y3PE0MCSZT7X2KF98)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: The parser digest is unusually thorough: it read all 4,039 transcript lines, correctly identified a 71-minute dead ambient region (109:00-180:00) with no extractable content, and the second working block (182:00-240:00) was independently re-checked against the raw transcript line by line and matches the digest's actions/findings/blockers closely with no missed decisions or action items. The main value-add here is duplicate-prevention: the applier already created two new open-question pages from this meeting (regulator licensing, multi/single tenancy) that closely duplicate pre-existing unresolved questions from earlier meetings, and two person stubs (jono, matt) referenced in this meeting by first name only were not enriched with this meeting's evidence, consistent with the parser's own noted identity-confidence caveat.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - link_only: questions/would-mas-or-an-equivalent-regulator-accept-a-regulated-knowledge-bank-f (0.75)
+  - link_only: questions/should-janus-deploy-single-tenant-or-multi-tenant-and-on-what-basis-does (0.7)
+- Rejected noise:
+  - other: Michael explicitly said he would not use it for anything; already correctly excluded by the parser.
+  - question: General-knowledge banking-analogy tangent with no bearing on a Janus decision; correctly excluded.
+- Review required:
+  - person_merge: people/jono.md - This meeting names 'Jono' as the technical interviewer gating the platform-engineer hire and the source of the Indonesian payments candidate, but the existing stub (created 2026-08-24, identity_confidence: low, first-name only) does not list this meeting as a source. Given the low identity confidence already flagged on the stub, a human or high-confidence evolution pass should confirm this is the same Jono before adding this meeting's evidence, rather than auto-merging on a bare first name.
+  - person_merge: people/matt.md - This meeting names 'Matt' as the recruiter who took over the candidate process after Michael Bruck's LinkedIn outreach, but the existing stub (created 2026-08-13, identity_confidence: low, first-name only, three unrelated prior sources) does not list this meeting. Same first-name-only ambiguity as Jono; route to review rather than auto-enrich.

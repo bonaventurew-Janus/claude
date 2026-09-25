@@ -21,6 +21,10 @@ decisions: [defer-janus-brand-name-disambiguation-to-incoming-cmo]
 action_items_count: 3
 confidence_overall: high
 original_title: Andrew x Bonaventure - CMO Presentation - Google Meet
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_score: 0.93
+meeting_qa_status: revise
 ---
 
 # CMO Candidate Marketing Strategy Presentation
@@ -171,3 +175,9 @@ Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami N
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.93
+- Rationale: The v6 re-parse (stale v3 digest re-extracted) is accurate and complete against the 820-line raw transcript: independently sampled the opening (lines 1-90), Andrew's presentation (90-545) and Bonaventure's reply (545-820), and every decision, finding, action item and long-horizon item in the digest is traceable to transcript evidence with no material distortion. The audience:department label survives scrutiny - see transcript_coverage/sensitivity reasoning below; no genuine ceo-only trigger fired. The andrew-soane identity resolution is safe, not ambiguous. Speaker attribution for 'jdg-cr02 DXB Office' to bonaventure-wong is well evidenced, not merely assumed. Revise (not pass) only because the meeting frontmatter carries one safe, mechanical fix: the attendees list double-counts Andrew Soane under two slugs.
+- Transcript coverage: full

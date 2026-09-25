@@ -26,7 +26,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_at: 2026-09-25T13:29:34Z
 ---
 
 # Regional Crisis Business Continuity Call

@@ -24,7 +24,7 @@ original_title: SG-PAG next steps
 related: [2026-09-08-pag-real-assets-ai-platform-intro]
 parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_at: 2026-09-25T13:29:35Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82

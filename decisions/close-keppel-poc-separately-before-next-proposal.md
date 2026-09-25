@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
-related: []
+sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
+related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

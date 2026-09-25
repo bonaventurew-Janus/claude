@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
-related: [uk-expansion, bonaventure-wong]
+sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch, sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md]
+related: [uk-expansion, bonaventure-wong, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

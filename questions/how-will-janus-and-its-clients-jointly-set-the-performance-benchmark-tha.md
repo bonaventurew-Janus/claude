@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-15T08:30:13.961260+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
-related: []
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md]
+related: [2026-09-25-dwek-partnership-uk-investment-pitch]
 ---
 
 # How will Janus and its clients jointly set the performance benchmark that the outcome share is measured against?

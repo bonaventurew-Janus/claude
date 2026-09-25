@@ -21,6 +21,12 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: "Jul 22, 02:02 PM"
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.85
+meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
+meeting_qa_status: awaiting-curator
 ---
 
 # Sustainable Business Summit Panel - Banyan Chairman
@@ -79,3 +85,22 @@ This recording is not a Janus internal meeting: it is a roughly 23 minute confer
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KY46NWD6KN8ZVX15E2HTFSQJ)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: Full transcript review confirms the parser's core call: this is a public conference fireside chat, not a Janus meeting. No Janus owner, task, decision or commitment appears anywhere in the 23-minute transcript, so 0 decisions / 0 action items is correct, not a parsing failure. Findings and long_horizon items are accurate, well-evidenced, and appropriately hedged. Two gaps: one missed macro finding (financialization/private-credit remark) and a vendor stub for Banyan Group that was created but left as an empty placeholder instead of being populated with the substantial evidence already sitting in the digest.
+- Transcript coverage: full
+- Applied:
+  - linked vendors/banyan-group.md to sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel.md
+- Recommended knowledge updates:
+  - enrich_existing: vendors/banyan-group (0.8)
+- Rejected noise:
+  - decision: A real, durable decision, but it belongs to an external, non-Janus company. Correctly kept out of decisions/ and carried instead as a finding and long_horizon item — agree with parser's noise_rejected entry.
+  - action: No Janus owner, no object, no definition of done, and the matter belongs to a third-party company. Correctly excluded from action_items.
+  - question: Deliberately left unanswered on a public panel about a third-party company; no Janus decision, architecture, cost or risk posture turns on the answer, so it fails the durable open-question bar. Correctly excluded from open_questions.
+  - other: Fireflies supplied only generic speaker labels; the chairman's identity, while plausible from internal transcript clues (Bunyan, KP, first Phuket resort, 15,000 associates, wife's '500-year-old company' quote, three children's roles), is not independently confirmed in this transcript. Seeding a person page from inference alone would risk an unverified identity entering the graph. Correctly kept out; identity detail stays in the vendor page/summary with hedged phrasing instead.
+- Review required:
+  - ambiguous_source: vendors/banyan-group.md - Company and chairman identity ('Banyan'/Bunyan, 'KP') is inferred from consistent but indirect transcript clues, not stated outright or independently confirmed. Keep the hedged phrasing already used ('moderator's phonetic rendering') until a human or a later meeting confirms the identity explicitly; do not let a future enrichment pass silently upgrade this to an unhedged factual claim.
+  - other: vendors/banyan-group.md - Banyan Group has no vendor or client relationship with Janus — this is pure external market intelligence from a public panel, filed under vendors/ only for lack of a better folder home (mirrors the existing precedent at vendors/pag.md, which is explicitly a client prospect, not a supplier). Worth a human call on whether recurring external-intelligence-only companies like this need a distinct home so they aren't mistaken for actual Janus vendor relationships during search/enrichment.
+  - topic_merge: concepts/rainbow-tourism (not yet created) - The chairman explicitly names and defines a 'rainbow tourism' demand-side thesis (multi-origin travel from Asia/Africa/Latin America replacing one-directional white Western outbound travel). It is definition-level and currently correctly held back as a related[] concept candidate rather than a full page, since it is a single external speaker's framing on one occasion. Promote to a full concepts/ page only if it recurs in a Janus strategy or BD conversation, not from this meeting alone.

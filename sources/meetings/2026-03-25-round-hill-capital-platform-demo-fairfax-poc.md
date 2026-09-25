@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: RHC / Janus
 related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-manchester-asset, 2026-04-20-roundhill-proposal]
 child_meetings: [2026-04-08-manchester-asset, 2026-04-20-roundhill-proposal]
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.88
+meeting_qa_blocked_on: topic_merge
+meeting_qa_status: awaiting-curator
 ---
 
 # Round Hill Capital Platform Demo and Fairfax POC
@@ -156,3 +162,16 @@ Bonaventure Wong ran Round Hill Capital (Tom France, Ollie Bowring) through a li
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KMD9Q0H4NP5CEFZTGCRYEBA4)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.88
+- Rationale: The v5 re-extraction is a strong, transcript-faithful digest: all 297 raw transcript lines are reflected, decisions/action items/findings/long-horizon/blockers/tool mentions are dense and evidence-backed, and every wikilinked person/vendor/concept/project page already exists in the vault. The parser's decision to emit zero decisions and instead link to the sibling recording is verified correct against both raw transcripts. Revise only because two duplicate open-question pages already exist in the vault from the sibling-recording overlap, and one existing decision page should cite this transcript as a second corroborating source.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/pause-middle-east-focus-uk-singapore.md to sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md
+- Recommended knowledge updates:
+  - enrich_existing: decisions/pause-middle-east-focus-uk-singapore (0.9)
+- Review required:
+  - topic_merge: questions/can-janus-deliver-value-on-portfolios-of-many-small-residential-building.md + questions/can-the-janus-value-case-work-on-round-hill-s-small-residential-assets-o.md - Two open-question pages capture the same durable unknown (can Janus's model work on small, low-instrumentation residential portfolios like Round Hill's Finnish stock), spawned independently from each Fireflies recording of the same call. They should be merged into one question page with both meetings as sources, or one closed as a duplicate pointing to the other. Not resolved here per instruction not to assert a merge.
+  - topic_merge: sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md + sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md - Confirmed via direct transcript comparison that these are two Fireflies captures of one call (identical closing exchange, identical Middle East pause line, overlapping demo/pricing/Fairfax content) already cross-linked via meeting_relationships/related frontmatter. The parser's zero-decisions and lesson-reuse choices in this note are correct given that framing. Flagging for a human/evolution pass to decide whether the pair should be formally merged into a single canonical meeting record given the growing number of independently-spawned duplicate artifacts (see the question-page duplicate above) this split is producing.

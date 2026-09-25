@@ -21,6 +21,10 @@ decisions: [platform-delivery-team-defined-by-function, ppre-on-its-own-row-keep
 action_items_count: 3
 confidence_overall: medium
 original_title: "Delivery Team Collaboration Jul 22, 02:06 PM"
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_score: 0.9
+meeting_qa_status: pass
 ---
 
 # Delivery Team Ecosystem Role Map
@@ -125,3 +129,16 @@ Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is buildi
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KY4MMAX2HPC7VD80X4Y6B0KR)
+
+## Meeting QA Enrichment
+- Status: pass
+- Quality score: 0.9
+- Rationale: The meeting note, decisions, findings, action items, open questions and the promoted lesson all check out against the raw Mandarin/English transcript line-by-line; the four decision pages and both open-question pages already exist with correct sources, and the promoted lesson (outsourcing-fails-on-missing-internal-standards) is well-formed and not a duplicate. The only material gap is a pre-existing person-identity tangle around 'Spike Zhao' that the parser correctly declined to resolve on its own; it is routed to review_required rather than silently applied.
+- Transcript coverage: full
+- Applied:
+  - linked lessons/outsourcing-fails-on-missing-internal-standards.md to sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md
+- Recommended knowledge updates:
+  - link_only: lessons/outsourcing-fails-on-missing-internal-standards (0.95)
+  - defer_review: people/spike-zhao (0.4)
+- Review required:
+  - person_merge: people/spike-zhao.md, people/spike.md, people/spike-z.md - Three internal-person pages plausibly describe the same individual (Spike Zhao / spikez@janusd.com / Deployment Engineer on Platform Delivery), and this meeting's transcript adds circumstantial evidence that 'Zhang Xin' (张鑫), the named holder of the modelling standard and family library, is also this same person (Lysander asks Zhang Xin the modelling-standard question at 07:16-08:25; Spike Zhao answers it starting 09:00). No transcript line confirms the Zhang Xin / Spike Zhao identity directly, and the three person pages have never been reconciled. A human or a dedicated identity-resolution pass should confirm whether these are 1, 2, or 3 distinct people before further enrichment is applied to any of them.

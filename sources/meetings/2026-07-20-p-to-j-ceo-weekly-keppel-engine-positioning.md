@@ -23,6 +23,12 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.87
+meeting_qa_blocked_on: "ambiguous_source, other"
+meeting_qa_status: awaiting-curator
 ---
 
 # P to J CEO Weekly - Keppel Engine Positioning
@@ -169,3 +175,24 @@ A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXZKS4E779P0ATZ760W5K0K4)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.87
+- Rationale: Digest is thorough and transcript-faithful: decisions, actions, findings, long-horizon items and tool mentions all trace to real transcript evidence, existing near-duplicate decisions/lessons were correctly cross-linked rather than re-emitted, and both open questions already exist as vault pages sourced from this meeting. The two flagged risks (unusable speaker attribution, a same-day parallel Fireflies recording) were verified against the raw transcript and the parallel note; the parser handled both cautiously (low owner_confidence, blocker entries) rather than asserting false certainty, so no repair is needed there. Remaining work is linking/reviewing, not content repair.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/close-keppel-poc-separately-before-next-proposal.md to sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+  - linked decisions/no-work-with-steve-until-he-formally-joins.md to sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+  - linked questions/what-does-janus-earn-when-it-introduces-retrofit-and-capital-deals-to-ke.md to sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+  - linked questions/what-exactly-is-being-closed-in-the-current-keppel-poc-and-what-is-delib.md to sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+  - linked questions/who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc.md to sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+- Recommended knowledge updates:
+  - link_only: decisions/close-keppel-poc-separately-before-next-proposal (0.98)
+  - link_only: decisions/no-work-with-steve-until-he-formally-joins (0.98)
+  - link_only: questions/what-does-janus-earn-when-it-introduces-retrofit-and-capital-deals-to-ke (0.95)
+  - link_only: questions/what-exactly-is-being-closed-in-the-current-keppel-poc-and-what-is-delib (0.95)
+  - enrich_existing: questions/who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc (0.85)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md - Two Fireflies recordings (01KXZKS4E779P0ATZ760W5K0K4, 14 min, this note; 01KXZMHFW7FPQ6D0JW2REZ9PNR, 34 min) share the same date, same four attendees and the same generic call title but carry different fireflies_ids and largely non-overlapping topical content. Route to a human/merge pass to decide: merge into a single canonical meeting note, or keep as two linked companion captures of one longer call. Do not auto-merge.
+  - other: fireflies (speaker diarization) - This is at least the second documented instance in the vault (alongside 2025-11-25-janus-digital-group-meeting) of Fireflies collapsing an entire multi-speaker transcript onto one organiser-account label. The parser handled it correctly here (low owner_confidence, explicit blocker), but the recurring pattern across the P-to-J weekly series means every action-item owner in this series is inferred, not confirmed. Worth escalating as a tooling/process fix (e.g. enforce verbal roll-call at meeting start, or evaluate a diarization-capable alternative) rather than re-litigating per meeting.

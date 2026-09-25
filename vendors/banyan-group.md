@@ -6,8 +6,8 @@ created: 2026-07-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: []
-related: []
+sources: [sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel.md]
+related: [2026-07-22-sustainable-business-summit-banyan-chairman-panel]
 audience: department
 captured_by: bonaventure-wong
 departments: []

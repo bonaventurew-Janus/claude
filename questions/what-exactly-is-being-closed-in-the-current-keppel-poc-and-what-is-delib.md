@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-25T13:22:12.786488+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
-related: []
+sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
+related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
 ---
 
 # What exactly is being closed in the current Keppel POC, and what is deliberately left open as a lead into the next POC?

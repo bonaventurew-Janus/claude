@@ -22,7 +22,7 @@ action_items_count: 5
 confidence_overall: high
 original_title: Sweden call
 meeting_qa_score: 0.9
-meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_at: 2026-09-25T13:29:34Z
 meeting_qa_status: revise
 meeting_qa_version: 1
 ---

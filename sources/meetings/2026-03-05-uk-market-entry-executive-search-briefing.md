@@ -21,6 +21,12 @@ decisions: [uk-market-spinout, uk-per-market-franchise-equity, in-country-data-a
 action_items_count: 3
 confidence_overall: high
 original_title: UK
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.75
+meeting_qa_blocked_on: "person_merge, privacy"
+meeting_qa_status: awaiting-curator
 ---
 
 # UK Market Entry and Executive Search Briefing
@@ -167,3 +173,20 @@ Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Lauren
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJYPRMMD02DHAZR266Q7AJ31)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.75
+- Rationale: Content extraction (decisions, findings, actions, blockers, long-horizon, tool mentions) is thorough and matches the raw transcript end to end - no material content gap. The re-parse's audience judgement is wrong: it reclassified a meeting containing named prospective investors, per-market equity/fundraising terms and IPO exit intent, disclosed to two external recruiters, as 'department' on the theory that voluntary CEO disclosure to an external party negates the restriction trigger. The parser subagent spec's own decision rule says the opposite - investor names, fundraising/deal terms and external-party disclosure of commercially sensitive terms ARE the trigger, not a mitigant - and two near-identical precedent meetings in this vault (CEO briefing an external prospective country partner on the same capital/equity/IPO model) are both audience: ceo-only. Also flagging two safe person-page enrichments and confirming the one promoted lesson is valid and non-duplicate.
+- Transcript coverage: full
+- Applied:
+  - linked lessons/public-footprint-must-support-third-party-diligence.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
+  - linked people/tracy-flowerday.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
+  - linked people/alex-laurent.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
+- Recommended knowledge updates:
+  - link_only: lessons/public-footprint-must-support-third-party-diligence (0.9)
+  - enrich_existing: people/tracy-flowerday (0.85)
+  - enrich_existing: people/alex-laurent (0.8)
+- Review required:
+  - privacy: sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md - Audience corrected from 'department' to 'ceo-only' in frontmatter_updates above on the strength of an explicit rule match and vault precedent, but a human should confirm this restriction is wanted rather than have it applied silently, per the parser spec's own guidance for restriction calls. The meeting names four prospective UK-market investors ahead of an imminent 19 March meeting, states the per-market 10% no-further-dilution equity mechanism, ~$50m raised to date, and a five-year IPO exit plan, all disclosed to two external recruiters - this matches the parser spec's ceo-only trigger list (investors, fundraising, commercially sensitive deal terms disclosed to an external party) more closely than it matches routine department-shared work. Two structurally identical precedent meetings (Bonaventure briefing an external prospective country partner on the same capital/equity/IPO model - 2026-02-19-sweden-market-expansion-bjorn-niclas and 2026-02-09-greece-market-entry-christos-vlachos) are both already audience: ceo-only. Note per vault rule: this is a label-only change - the note stays at its current sources/meetings/ path, it is never moved to private/.
+  - person_merge: people/richard-livingston.md vs people/richard-livingstone.md - Pre-existing, unrelated to this meeting's extraction quality but touches an entity this meeting references (Richard Livingston, one of the four prospective UK-market investors). richard-livingston.md is the actively enriched page (11 sources including this meeting); richard-livingstone.md is a separate low-confidence stub likely referring to the same person with a spelling variant. Flagging for a later merge pass rather than resolving here since it is out of this meeting's scope.

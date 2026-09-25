@@ -26,7 +26,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "missing_transcript, other, person_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-09-25T08:31:04Z
+meeting_qa_at: 2026-09-25T13:29:35Z
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising

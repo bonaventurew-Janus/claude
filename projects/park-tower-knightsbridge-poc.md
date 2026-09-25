@@ -7,8 +7,8 @@ updated: 2026-08-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]
-related: []
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md]
+related: [2026-09-25-dwek-partnership-uk-investment-pitch]
 audience: department
 captured_by: bonaventure-wong
 ---

@@ -22,6 +22,12 @@ action_items_count: 2
 confidence_overall: high
 original_title: Rhc
 related: [2026-03-25-rhc-janus]
+meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_version: 1
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.9
+meeting_qa_blocked_on: topic_merge
+meeting_qa_status: awaiting-curator
 ---
 
 # Round Hill Capital UK Market Entry Pitch
@@ -143,3 +149,16 @@ Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous buildin
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KMJ6FYXWCW2B9AFP7NMEMZX5)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: The v5 reparse is thorough (full 371-line transcript coverage, correct attendee resolution, well-sourced decisions/findings/tool mentions, all linked pages already exist in the vault). Two enrichment opportunities remain: an earlier-evidence edge for an existing lesson, and a review flag for the sibling-meeting merge candidate, neither of which the parser applied.
+- Transcript coverage: full
+- Applied:
+  - linked lessons/scope-energy-savings-to-the-landlord-metered-boundary.md to sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md
+- Recommended knowledge updates:
+  - enrich_existing: lessons/scope-energy-savings-to-the-landlord-metered-boundary (0.85)
+  - defer_review: departments/office-of-ceo (0.6)
+- Review required:
+  - topic_merge: sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md - Verified against the transcript: both notes capture the same 2026-03-25 Round Hill Capital call via two separate Fireflies recordings (this 38-min note is the fuller one with the opening pitch, Middle East pause, franchise model and scale stats; the 31-min sibling begins mid-demo and carries its own child_meetings chain). The parser's meeting_relationships link is accurate. A human should decide whether to merge/dedupe the pair or keep them as two permanently cross-linked source records, given the sibling's separate child-meeting chain. No merge or deletion is asserted here.
