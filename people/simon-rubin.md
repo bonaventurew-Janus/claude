@@ -7,7 +7,7 @@ updated: 2026-04-07
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-jll-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-jll-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`
 - [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

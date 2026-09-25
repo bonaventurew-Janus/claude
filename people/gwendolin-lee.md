@@ -7,7 +7,7 @@ updated: 2026-01-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-01-30-citadel-cdd-janus-digital-singapore]
+sources: [2026-01-30-citadel-cdd-janus-digital-singapore, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-01-30-citadel-cdd-janus-digital-singapore]] — `sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore.md`
+- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

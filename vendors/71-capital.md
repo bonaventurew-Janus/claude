@@ -6,7 +6,7 @@ created: 2026-06-05
 updated: 2026-06-05
 status: active
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-06-05-stanley]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-06-05-stanley, 2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

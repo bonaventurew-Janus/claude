@@ -6,7 +6,7 @@ created: 2026-03-27
 updated: 2026-03-27
 status: active
 confidence: low
-sources: [2026-03-27-tax-advice-janus-digital, 2026-04-07-bonaventureahmed]
+sources: [2026-03-27-tax-advice-janus-digital, 2026-04-07-bonaventureahmed, 2026-03-05-patrimium-family-office-partner-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[2026-03-27-tax-advice-janus-digital]] — `sources/meetings/2026-03-27-tax-advice-janus-digital.md`
 - [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

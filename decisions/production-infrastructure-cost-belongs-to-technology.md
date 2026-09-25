@@ -36,3 +36,7 @@ The AI Office lead asked whether the production HR system should be charged to h
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

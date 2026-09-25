@@ -6,7 +6,7 @@ created: 2026-09-14
 updated: 2026-09-14
 status: active
 confidence: low
-sources: [2026-09-14-singapore-investor-round-platform-roadmap]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

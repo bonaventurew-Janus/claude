@@ -36,3 +36,7 @@ Bonaventure argued the CRM is just a log of interactions and that Claude does a 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

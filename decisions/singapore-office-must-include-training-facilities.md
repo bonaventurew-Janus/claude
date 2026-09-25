@@ -36,3 +36,7 @@ Bonaventure stopped the office shortlist to insist that facilities, not just des
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

@@ -36,3 +36,7 @@ The model solves two problems at once: it funds market entry as working capital 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

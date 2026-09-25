@@ -36,3 +36,7 @@ The Keppel cycle has run about twelve months and the NDA and operating-model pap
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

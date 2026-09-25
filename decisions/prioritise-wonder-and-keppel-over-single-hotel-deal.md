@@ -36,3 +36,7 @@ Wonder needs the least resource to close (a meeting and a proposal between Bonav
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

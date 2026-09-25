@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-rhc-janus, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-intro, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md]
+sources: [2026-03-25-rhc-janus, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-intro, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
 captured_by: claude
 ---
@@ -33,3 +33,8 @@ It is the single most repeated commercial claim across investor and prospect con
 - `sources/meetings/2026-03-25-rhc-janus.md`
 - `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - `sources/meetings/2026-04-03-janus-intro.md`
+
+## Sources
+
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

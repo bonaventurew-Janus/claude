@@ -36,3 +36,7 @@ Airwallex confirmed to the finance lead that a separate Xero organisation requir
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`

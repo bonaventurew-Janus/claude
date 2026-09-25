@@ -36,3 +36,7 @@ Bonaventure judged there is nothing substantive to set up in August, that the le
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

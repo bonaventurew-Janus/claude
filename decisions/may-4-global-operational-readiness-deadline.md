@@ -36,3 +36,7 @@ Rollout demand is running ahead of capacity, and Keppel's deferral of the early-
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

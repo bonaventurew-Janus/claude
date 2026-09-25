@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-11-simar-bonaventure]
+sources: [2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-11-simar-bonaventure, 2026-07-30-ai-office-budget-token-cost-forecast]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -24,3 +24,4 @@ In the [[2026-05-11-simar-bonaventure]] briefing, OpenAI was cited as a market A
 - [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

@@ -36,3 +36,7 @@ Zaid directly asked why the Chinese institutions were not brought along for the 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

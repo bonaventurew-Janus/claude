@@ -36,3 +36,7 @@ Bonaventure treated it as a distraction from the platform business rather than a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

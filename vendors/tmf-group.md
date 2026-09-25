@@ -6,7 +6,7 @@ created: 2026-07-27
 updated: 2026-07-27
 status: active
 confidence: low
-sources: []
+sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
 
 ---
 

@@ -36,3 +36,7 @@ Asking clients for one building created a selection bottleneck, because an owner
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

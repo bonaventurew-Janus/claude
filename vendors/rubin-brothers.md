@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]
+sources: [2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: [jamie-rubin, simon-rubin, 2026-04-07-bonaventureahmed, 2026-04-09-jll-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet]] — `sources/meetings/2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

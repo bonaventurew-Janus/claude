@@ -36,3 +36,7 @@ Requiring relocation was identified as the root cause of a weak candidate pool, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

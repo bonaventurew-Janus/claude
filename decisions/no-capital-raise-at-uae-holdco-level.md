@@ -36,3 +36,7 @@ Asked point blank by Zaid whether the UAE entity was raising, Bonaventure answer
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

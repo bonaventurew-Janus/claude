@@ -36,3 +36,7 @@ Bonaventure's assessment is that every live relationship in the pipeline - PHG, 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

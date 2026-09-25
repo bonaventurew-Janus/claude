@@ -36,3 +36,7 @@ Per-entity Airwallex accounts would each have to be separately funded and predic
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`

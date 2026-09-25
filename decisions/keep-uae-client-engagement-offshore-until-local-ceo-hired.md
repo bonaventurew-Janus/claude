@@ -36,3 +36,7 @@ Stepping in directly would count as serving onshore and violate UAE onshore/offs
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

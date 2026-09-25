@@ -36,3 +36,7 @@ Singapore only requires an annual audit and the group is still early stage with 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`

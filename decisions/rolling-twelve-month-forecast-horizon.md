@@ -36,3 +36,7 @@ Finance had issued a template that ended in December, which the CEO called too s
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

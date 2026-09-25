@@ -36,3 +36,7 @@ Bonaventure's stated reasoning was a lack of synergy and fit rather than effort,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

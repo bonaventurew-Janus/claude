@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-08-03-p-to-j-transition-ceo-weekly]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Bonaventure's read is that nobody has yet agreed to move to the next stage, so i
 ## Sources
 
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

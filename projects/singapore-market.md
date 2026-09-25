@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-01-uk-market, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda]
+sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-01-uk-market, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,3 +48,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[meeting-agenda-janus-and-keppel]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel.md`
 - [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
 - [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

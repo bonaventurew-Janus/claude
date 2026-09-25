@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-06-11-meeting-discussion-with-jon, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ As of 2026-08-04, active. On 2026-06-11 Bonaventure introduced infrastructure ad
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

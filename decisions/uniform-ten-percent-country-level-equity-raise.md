@@ -36,3 +36,7 @@ Singapore closed 5M from a single family-office investor at 10%, which validated
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

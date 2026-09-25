@@ -7,7 +7,7 @@ updated: 2026-09-22
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 
 ---
 

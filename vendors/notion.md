@@ -6,7 +6,7 @@ created: 2026-04-06
 updated: 2026-04-06
 status: active
 confidence: low
-sources: [2026-05-18-ai-native-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-12-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-04-27-it-meeting]
+sources: [2026-05-18-ai-native-ceo, 2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo, 2026-03-12-andrew-x-bonaventure-cmo-presentation-google-meet, 2026-05-12-ai-native-ceo, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-05-08-iso-implentation, 2026-04-27-it-meeting, 2026-07-30-ai-office-budget-token-cost-forecast]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
 - [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

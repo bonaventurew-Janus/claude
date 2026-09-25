@@ -36,3 +36,7 @@ Keppel is the most advanced live interface Janus has, so rebuilding it gives a c
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

@@ -36,3 +36,7 @@ The source code and model are already operational, so the binding constraint on 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

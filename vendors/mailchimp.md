@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-18-marketing-ceo]
+sources: [2026-05-18-ai-native-ceo, 2026-05-12-ai-native-ceo, 2026-05-18-marketing-ceo, 2026-07-30-ai-office-budget-token-cost-forecast]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -22,3 +22,4 @@ The choice is not firmly settled. In earlier discussion it was characterised as 
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
 - [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

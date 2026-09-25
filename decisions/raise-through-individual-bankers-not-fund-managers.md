@@ -36,3 +36,7 @@ Fund managers carry their own compliance processes that slow and complicate a pe
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

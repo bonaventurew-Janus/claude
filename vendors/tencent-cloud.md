@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos]
+sources: [2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -23,3 +23,4 @@ Tencent Cloud is a cloud computing provider. In the [[2026-05-19-p-to-j-transiti
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

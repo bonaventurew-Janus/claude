@@ -6,7 +6,7 @@ created: 2026-07-30
 updated: 2026-07-30
 status: active
 confidence: low
-sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-30-platform-delivery-team-role-definitions, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

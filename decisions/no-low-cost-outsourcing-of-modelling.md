@@ -36,3 +36,7 @@ The delivery lead proposed outsourcing because Singapore headcount is expensive.
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

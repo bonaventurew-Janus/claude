@@ -36,3 +36,7 @@ Bonaventure's reasoning is that Keppel's manager keeps the client relationship a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

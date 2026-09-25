@@ -6,7 +6,7 @@ created: 2026-07-27
 updated: 2026-07-27
 departments: [office-of-ceo]
 status: resolved
-sources: [2026-07-27-p-to-j-transition-ceo-weekly]
+sources: [2026-07-27-p-to-j-transition-ceo-weekly, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 sensitivity: dept
@@ -40,3 +40,4 @@ Keppel agreed to pay for the POC and signed the phase-one closure requirement. T
 ## Sources
 
 - [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

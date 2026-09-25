@@ -6,7 +6,7 @@ created: 2026-05-08
 updated: 2026-05-08
 status: active
 confidence: low
-sources: [2026-06-04-catch-up, 2026-07-16-country-head-commercial-sg-first-interview, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: [2026-06-04-catch-up, 2026-07-16-country-head-commercial-sg-first-interview, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-05-08-iso-implentation, 2026-06-16-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-07-30-ai-office-budget-token-cost-forecast]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

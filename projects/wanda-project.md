@@ -7,7 +7,7 @@ updated: 2026-04-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2025-12-02-janus-digital-global-singapore-strategy, 2026-04-27-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2025-12-02-janus-digital-global-singapore-strategy, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [wanda-poc, wanda-pilot, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-22-stanley, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

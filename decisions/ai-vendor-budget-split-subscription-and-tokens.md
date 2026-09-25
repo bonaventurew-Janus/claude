@@ -36,3 +36,7 @@ AI spend has two structurally different shapes: a fixed per-seat licence that sc
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

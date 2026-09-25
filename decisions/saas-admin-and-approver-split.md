@@ -36,3 +36,7 @@ Finance queried why a marketing user has visibility of the payment card and budg
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

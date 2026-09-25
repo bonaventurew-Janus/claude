@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-04-singapore-setup-in-a-box, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, company-setup-weekly-deck-pptx, janus-digital-accountant-manager-jd]
+sources: [2026-06-04-singapore-setup-in-a-box, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, company-setup-weekly-deck-pptx, janus-digital-accountant-manager-jd, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-03-01-regional-crisis-business-continuity-singapore-base]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,6 @@ Stand up the Janus Digital Singapore legal entity — legal, finance, HR, IT, op
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
+- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

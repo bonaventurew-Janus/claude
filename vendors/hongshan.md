@@ -6,7 +6,7 @@ created: 2026-08-25
 updated: 2026-08-25
 status: active
 confidence: low
-sources: [2026-08-25-pag-private-equity-intro-real-estate-fit]
+sources: [2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-03-05-patrimium-family-office-partner-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

@@ -36,3 +36,7 @@ Local plastic holders were quoted at around 50 each, judged excessive for a plas
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

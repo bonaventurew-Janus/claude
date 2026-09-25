@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [gb]
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-14-ceo-roundtable, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-14-ceo-roundtable, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-05-11-simar-bonaventure, 2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-03-05-patrimium-family-office-partner-pitch, 2026-03-01-regional-crisis-business-continuity-singapore-base]
 related: [janus-uk-market-entry, uk-market, janus-digital-singapore, capital-raising, william-aitken]
 audience: department
 captured_by: bonaventure-wong
@@ -65,3 +65,6 @@ As of 2026-09-06, per `janus-uk-client-one-pager-aug-2026` (v11, 2026-09-01) and
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
 - [[2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle]] — `sources/meetings/2026-03-20-bonaventurewjanusdcom-fri-20-mar-2026-092250-gmt-untitle.md`
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
