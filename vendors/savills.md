@@ -6,7 +6,7 @@ created: 2026-04-03
 updated: 2026-04-03
 status: active
 confidence: low
-sources: [janus-uk-onepager-feb-1826, 2026-04-03-janus-intro, janus-digital-uk-country-ceo-job-description]
+sources: [janus-uk-onepager-feb-1826, 2026-04-03-janus-intro, janus-digital-uk-country-ceo-job-description, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
 - [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
 - [[janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
+- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

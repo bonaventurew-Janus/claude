@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ Roll out Janus's outcome-based AI platform country-by-country, targeting roughly
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

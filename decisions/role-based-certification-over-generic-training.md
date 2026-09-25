@@ -36,3 +36,7 @@ Bonaventure rejected the word 'training' outright as demeaning for experienced a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`

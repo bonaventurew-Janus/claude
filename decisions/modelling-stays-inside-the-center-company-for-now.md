@@ -36,3 +36,7 @@ Lysander argued that anything produced by the in-house team is guaranteed usable
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`

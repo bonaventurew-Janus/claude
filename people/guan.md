@@ -29,7 +29,7 @@ As of 2026-07-17, Guan is a prospective investor in Janus's ~US$5M Singapore fun
 
 - [[joyce-woo]] — Singapore market lead who has met with Guan directly and is driving the investment conversation
 - [[bonaventure-wong]] — CEO coordinating outreach and terms with Guan
-- [[2026-05-06-guang-malaysia-separate-equity-bucket]] — decision to carve out a separate equity bucket reflecting Guan's potential Malaysia introductions
+- [[guang-malaysia-separate-equity-bucket]] — decision to carve out a separate equity bucket reflecting Guan's potential Malaysia introductions
 
 ## Sources
 

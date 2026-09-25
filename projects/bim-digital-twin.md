@@ -7,7 +7,7 @@ updated: 2026-09-21
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-25-dwek-partnership-uk-investment-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 - [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
 - [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
+- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`

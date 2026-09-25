@@ -23,14 +23,13 @@ Targeted / incoming Chief AI Officer for [[janus]], expected to join around Q4 2
 
 ## Context
 
-Ahmed Tawazi is an external recruit, not yet a confirmed active participant in Janus meetings — every mention found is third-person, made by others describing him as a hire in progress. The participants (attributed to @bonaventure-wong in internal catch-ups) describe him as a priority AI-talent target, recruited alongside [[lee-deng]] (former Microsoft/Citadel AI officer, now on the Janus AI research board) to lead AI research and development. As of 2026-09-25, no source in this batch confirms he has formally joined Janus.
+Ahmed Tawazi is an external recruit, not yet a confirmed active participant in Janus meetings — every mention found is third-person, made by others describing him as a hire in progress. The participants (attributed to @bonaventure-wong in internal catch-ups) describe him as a priority AI-talent target, recruited alongside lee-deng (former Microsoft/Citadel AI officer, now on the Janus AI research board) to lead AI research and development. As of 2026-09-25, no source in this batch confirms he has formally joined Janus.
 
 Open identity question (unresolved, flagged by Phase 6.5, not acted on here): [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] notes that the decision page `decisions/defer-ahmed-transition-six-months.md` links its related field to `ahmed-tawazi`, but that meeting's own person reference and sources trail point instead to a separate `people/ahmed.md` stub (an "Ahmed" tied to AI research recruiting with a six-month transition). It is not established whether these are the same person under different Fireflies-derived names or two different people — see notes for detail.
 
 ## Related
 
 - [[janus]] — the company Ahmed Tawazi is being recruited to join, as Chief AI Officer.
-- [[lee-deng]] — fellow targeted/incoming AI-leadership hire and Janus AI research board member, repeatedly mentioned alongside Ahmed Tawazi as part of the same recruitment effort.
 
 ## Sources
 

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Keppel asked how it should evaluate the POC outcome, which is the point where a 
 ## Sources
 
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-20-p-to-j-transition-ceo-weekly]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ The transition only becomes real when operational control of the production envi
 ## Sources
 
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`

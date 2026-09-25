@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-04-13-marketing, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-31-ai-native-ceo, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-04-townhall, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-12-druul-proposals-reit-bd, 2026-06-08-marketing-ceo, 2026-04-13-marketing, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -37,3 +37,4 @@ LinkedIn is also used for recruiting: in the May 2026 HR weekly, a LinkedIn recr
 - [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`

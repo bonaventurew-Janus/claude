@@ -143,12 +143,7 @@ Bonaventure Wong ran Round Hill Capital (Tom France, Ollie Bowring) through a li
 - Vendor: [[cbre]] — named as a property-manager channel and a white-label target market
 - Vendor: [[jll]] — named among the large managers Round Hill could white-label Janus technology into
 - Vendor: [[savills]] — named among the large managers Round Hill could white-label Janus technology into
-- Concept: [[physics-based-ai]] — the tokenised thermodynamic model presented as the core differentiator
-- Concept: [[outcome-based-pricing]] — the delta-on-savings commercial model explained in answer to Tom's pricing questions
-- Concept: [[delta-profit-model]] — revenue defined as a share of the savings created, aligning Janus and the operator
 - Concept: [[engineer-light]] — the asset-light to engineer-light argument behind the on-demand work-order model
-- Concept: [[data-sovereignty]] — cited as the reason for localised infrastructure and legal structuring per market
-- Concept: [[proptech]] — Janus positioned as a new proptech asset class for a fund to take a stake in
 
 ## Related meetings
 

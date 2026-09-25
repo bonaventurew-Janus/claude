@@ -4,12 +4,12 @@ title: Spike Zhao
 slug: spike-zhao
 created: 2026-07-22
 updated: 2026-07-22
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-07-22-delivery-team-ecosystem-role-map]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,6 +43,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
 
 ---
 

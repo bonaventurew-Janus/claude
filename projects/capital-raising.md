@@ -8,7 +8,7 @@ status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
 countries: [sg, gb]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-12-finance, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-crm-rollout-marketing-priority-reset, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-12-finance, 2025-12-02-janus-digital-global-singapore-strategy, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-24-crm-rollout-marketing-priority-reset, janus-digital-singapore-investment-deck, jd-singapore-investment-deck-jan26, jd-singapore-investment-deck-16-jan, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-09-25-dwek-partnership-uk-investment-pitch]
 related: [janus-digital-singapore, uk-market-entry, investment-one-pager, 71-capital, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -65,3 +65,6 @@ As of 2026-09-06, per `janus-singapore-investor-deck-v21-with-cases` (cover June
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[jd-singapore-investment-deck-jan26]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-jan26.md`
 - [[jd-singapore-investment-deck-16-jan]] — `people/bonaventure-wong/sources/laptop/pdfs/jd-singapore-investment-deck-16-jan.md`
+- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
+- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`

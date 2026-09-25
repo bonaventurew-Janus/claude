@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-market, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-market, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -62,3 +62,4 @@ Note on aliasing: Fireflies attendee parsing has produced alias sprawl for this 
 - [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
 - [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
 - [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`

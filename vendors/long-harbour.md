@@ -6,11 +6,11 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: []
+sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Long Harbour
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
 
 ---
 

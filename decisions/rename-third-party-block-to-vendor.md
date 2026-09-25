@@ -36,3 +36,7 @@ Inside the delivery team 'third party' is shorthand for third-party equipment an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`

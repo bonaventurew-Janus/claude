@@ -36,3 +36,7 @@ Keppel asked for the two things to be separated so the completed POC is evaluate
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`

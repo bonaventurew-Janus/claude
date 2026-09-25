@@ -36,3 +36,7 @@ Andrew showed that several companies already trade under the Janus / Janus Digit
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`

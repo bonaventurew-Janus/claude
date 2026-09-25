@@ -99,7 +99,6 @@ Bonaventure and Steve had a wide-ranging conversation about AI, technology adopt
 - Vendor: [[adia]] — major Abu Dhabi institutional investor owning 4000+ properties managed by Janus model
 - Vendor: [[tencent]] — Steve's former employer, platform used for data analysis and telemetry research
 - Person: [[ahmed-tawazi]] — joining as Chief AI Officer, formerly Apple global AI/ML research head
-- Person: [[lee-deng]] — board member, former Microsoft and Citadel AI officer, now with Vatic
 - Person: [[lauren-lanning]] — game developer collaborator on Odd World projects
 - Person: [[michael-bruck]] — runs Janus AI office, manages tool evaluation and AI adoption initiatives
 

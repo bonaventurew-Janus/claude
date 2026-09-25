@@ -232,3 +232,7 @@ No candidates found.
 - `centralise-rnd-in-dubai-not-abu-dhabi-or-china` (`decisions/centralise-rnd-in-dubai-not-abu-dhabi-or-china.md`) missing: related
 - `centralised-shared-knowledge-vault-for-tech-stack` (`decisions/centralised-shared-knowledge-vault-for-tech-stack.md`) missing: related
 - `ceo-final-interview-for-marketing-number-two` (`decisions/ceo-final-interview-for-marketing-number-two.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

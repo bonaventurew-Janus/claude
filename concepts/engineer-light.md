@@ -5,7 +5,7 @@ slug: engineer-light
 created: 2026-06-11
 updated: 2026-06-11
 confidence: high
-sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -23,3 +23,4 @@ The concept is the unifying lens behind the Janus platform and its commercial pr
 ## Sources
 
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

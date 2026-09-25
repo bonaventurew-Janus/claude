@@ -164,9 +164,6 @@ Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami N
 - Project: [[uk-market-entry]] — UK positioned as the slower third launch and the subject of the Rubin brothers partner discussion
 - Project: [[janus-fundraising]] — approximately $50M market-equity pipeline and the capped ~10% group equity model discussed
 - Project: [[janus-digital-rebrand]] — brand-name collision, search disambiguation and trademark options discussed at length
-- Concept: [[outcome-based-pricing]] — the 'we are selling a bet, we only get paid when we deliver savings' model framed as the core marketing challenge
-- Concept: [[delta-profit-model]] — named as the narrative marketing must learn and carry into the positioning platform
-- Concept: [[b2b2b]] — property managers named as the primary B2B2B channel in every market
 - Concept: [[ipmvp]] — proposed as the independent verification standard underpinning the outcomes dashboard
 
 ---

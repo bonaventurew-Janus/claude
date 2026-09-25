@@ -6,11 +6,11 @@ created: 2026-09-25
 updated: 2026-09-25
 status: active
 confidence: low
-sources: []
+sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Prefect Controls
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
 
 ---
 

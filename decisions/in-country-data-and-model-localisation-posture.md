@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
-sources: [2026-07-21-cto-update-aws-security-and-cost-review]
+sources: [2026-07-21-cto-update-aws-security-and-cost-review, 2026-03-05-uk-market-entry-executive-search-briefing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Bonaventure framed localisation as a differentiator rather than a compliance cho
 ## Sources
 
 - [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`

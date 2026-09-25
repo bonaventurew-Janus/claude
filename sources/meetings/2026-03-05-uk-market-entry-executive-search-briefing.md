@@ -165,7 +165,6 @@ Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Lauren
 - Person: [[richard-livingston]] — prospective UK-market investor for the 19 March London meeting
 - Person: [[duke-of-westminster]] — prospective UK-market investor for the 19 March London meeting
 - Person: [[darren]] — mutual connection through whom the recruiters know Bonaventure
-- Concept: [[outcome-based-pricing]] — 30% of verified savings instead of a SaaS fee, at roughly 70% margin
 
 ---
 

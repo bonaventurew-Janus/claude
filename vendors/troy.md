@@ -6,11 +6,11 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 confidence: low
-sources: []
+sources: [2026-03-05-uk-market-entry-executive-search-briefing]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Troy
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 
 ---
 

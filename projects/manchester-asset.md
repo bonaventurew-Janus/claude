@@ -7,7 +7,7 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-08-manchester-asset]
+sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-08-manchester-asset, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 - [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
 - [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
+- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`

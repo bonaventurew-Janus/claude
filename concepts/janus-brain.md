@@ -9,7 +9,8 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-08-iso-implentation, 2026-05-11-townhall]
-related: [digital-twin, agent-as-a-service]
+related: []
+captured_by: claude
 ---
 
 # Janus Brain
@@ -33,6 +34,3 @@ It is Janus's mechanism for turning day-to-day work (meetings, decisions, docume
 - `sources/meetings/2026-05-11-townhall.md`
 
 ## Related
-
-- [[digital-twin]]
-- [[agent-as-a-service]]

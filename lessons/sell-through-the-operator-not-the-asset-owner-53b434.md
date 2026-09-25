@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: [janus-global-expansion, keppel, accor, outcome-based-pricing]
+related: [janus-global-expansion, keppel, accor]
 confidence: high
 ---
 

@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2025-11-17-janus-digital-group-meeting, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-01-regional-crisis-business-continuity-singapore-base]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2025-11-17-janus-digital-group-meeting, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-03-05-uk-market-entry-executive-search-briefing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,4 @@ No dedicated decision page has been filed against this project yet. Related hiri
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
 - [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
+- [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`

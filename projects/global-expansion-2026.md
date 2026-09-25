@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`

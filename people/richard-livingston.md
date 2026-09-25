@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-13-marketing]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-13-marketing, 2026-03-12-cmo-candidate-marketing-strategy-presentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,5 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
   - Evidence: -100B exit; UK launch (May/June operational readiness) is courted by the Reuben brothers, Richard Livingston and the Duke of Westminster. No raise is planned at the UAE HoldCo leve
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
   - Evidence: al raises (Singapore term sheet expected within ~4 weeks; UK courting Reuben Brothers and Richard Livingston/Round Hill) and transitioning the pitch from sister company Persegi to
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+  - Evidence: close them as the partner and investor taking Janus into the UK market; the Grosvenor and Richard Livingston conversation has been deferred to the April visit. ## 🏔️ Long horizon -

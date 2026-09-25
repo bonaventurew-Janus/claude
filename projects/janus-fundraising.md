@@ -7,7 +7,7 @@ updated: 2026-09-18
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-18-singapore-funding-poc-strategy]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`

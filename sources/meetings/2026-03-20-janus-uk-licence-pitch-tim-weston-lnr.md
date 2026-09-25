@@ -141,10 +141,6 @@ Bonaventure Wong gave a cold, end-to-end pitch of the Janus building-intelligenc
 - Vendor: [[tencent]] — largest shareholder of the China sister company
 - Vendor: [[sequoia]] — largest shareholder of the China sister company
 - Vendor: [[universal-studios]] — Universal Studios Beijing named as a platform client and global rollout candidate
-- Concept: [[physics-based-ai]] — the stated core differentiator - a model bound to thermodynamics and fluid mechanics at 94% realism
-- Concept: [[digital-twin]] — the millimetre-accurate 'MRI of the building' the whole delivery model starts from
-- Concept: [[outcome-based-pricing]] — Janus takes 30% of the verified savings delta and nothing if there are no savings
-- Concept: [[data-sovereignty]] — per-market local URL, local model and no data leaving the country, used to answer both geopolitics and GDPR
 
 ---
 

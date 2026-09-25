@@ -9,8 +9,8 @@ attendees: [lysander-liu, rosa-wu, spike-zhao]
 duration_min: 14
 fireflies_id: 01KY4MMAX2HPC7VD80X4Y6B0KR
 audience: department
-departments: [pm, office-of-ceo]
-dept_scope: [pm, office-of-ceo]
+departments: [office-of-ceo, pm]
+dept_scope: [office-of-ceo, pm]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T13:22:13Z"

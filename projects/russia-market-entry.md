@@ -6,8 +6,8 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 owner: bonaventure-wong
-departments: []
-sources: []
+departments: [office-of-ceo]
+sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
 
 ---
 

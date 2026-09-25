@@ -133,9 +133,6 @@ Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous buildin
 - Project: [[round-hill-uk-poc]] — the POC Bonaventure floated off the back of the Manchester asset
 - Project: [[uk-market-entry]] — UK entry is the purpose of the pitch
 - Project: [[janus-uk-market-entry]] — janusd.co.uk described as its own localised market model
-- Concept: [[outcome-based-pricing]] — the no-savings-no-pay delta-on-savings commercial model explained at length
-- Concept: [[physics-based-ai]] — thermodynamic rather than language-based model presented as the moat
-- Concept: [[proptech]] — the sector framing for the whole pitch
 - Concept: [[uk-expansion]] — Janus seeking a UK strategic investor and a second regional presence
 - Decision: [[pause-middle-east-focus-uk-singapore]] — stated on this call as the current market posture
 

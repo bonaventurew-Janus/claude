@@ -6,11 +6,11 @@ created: 2026-07-20
 updated: 2026-07-20
 status: active
 confidence: low
-sources: []
+sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Unreal Engine
@@ -32,6 +32,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
 
 ---
 

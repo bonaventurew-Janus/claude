@@ -6,11 +6,11 @@ created: 2026-03-20
 updated: 2026-03-20
 status: active
 confidence: low
-sources: []
+sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Lnr
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
 
 ---
 

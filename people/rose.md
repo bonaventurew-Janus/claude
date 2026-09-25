@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research]
+sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research, 2026-07-22-sustainable-business-summit-banyan-chairman-panel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,5 @@ Rose surfaces specifically around Keppel-facing marketing collateral (branding m
   - Evidence: eration increased by 2,232 GWh (a 3.9% year-on-year expansion), while peak system demand rose by 184 MW (a 2.3% increase) over 2023 figures.<sup>7</sup> The operational excellence
 - [[uk-energy-usage-breakdown-research]] — `people/bonaventure-wong/sources/laptop/docs/uk-energy-usage-breakdown-research.md`
   - Evidence: > ### Aggregate Demand and the 2024 Correction In 2024, domestic energy consumption rose by 3.8 percent to 34.0 mtoe.<sup>1</sup> To fully comprehend the significance of this ri
+- [[2026-07-22-sustainable-business-summit-banyan-chairman-panel]] — `sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel.md`
+  - Evidence: anging the experiences hotels must supply. (confidence: medium) - The group's share price rose about 80% last year and roughly 12% this year; the chairman attributes the level less
