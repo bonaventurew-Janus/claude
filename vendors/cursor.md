@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-08-clo-discussion, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
+sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,6 +21,6 @@ In the CLO discussion with [[simar-ghassane]] (2026-04-08), Cursor (~59x) alongs
 
 ## Sources
 
-- [[2026-04-08-clo-discussion]] — `sources/meetings/2026-04-08-clo-discussion.md`
-- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

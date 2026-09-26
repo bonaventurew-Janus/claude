@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-jll-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-04-09-jll-ceo, 2026-04-08-interview-for-the-role-of-cco-brian-mort-online, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-04-01-uk-second-market-plan-singapore-funding-close]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,7 @@ Likely the same real-world person as [[simon-ruben]] (see notes on identity belo
 - [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
 - [[2026-04-08-interview-for-the-role-of-cco-brian-mort-online]] — `sources/meetings/2026-04-08-interview-for-the-role-of-cco-brian-mort-online.md`
-- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

@@ -7,7 +7,7 @@ updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-08-bonaventureahmed, 2026-04-07-bonaventureahmed]
+sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,5 @@ As of 2026-04-08, Ahmed holds an open action item to help Bonaventure identify a
 
 ## Sources
 
-- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
-- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

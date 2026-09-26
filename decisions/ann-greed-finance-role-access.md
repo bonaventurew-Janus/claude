@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-04-07-finance-ceo]
+sources: [2026-06-09-finance, 2026-04-07-finance-airwallex-xero-bank-feed-setup]
 related: [ann-greed, xero, airwallex, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Ann could not perform the setup because she lacked permission; granting her the 
 
 ## When
 
-2026-04-07 · meeting [[2026-04-07-finance-ceo]] · decided by [[bonaventure-wong]]
+2026-04-07 · meeting [[2026-04-07-finance-airwallex-xero-bank-feed-setup]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ Ann could not perform the setup because she lacked permission; granting her the 
 ## Sources
 
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-04-07-finance-ceo]] — `sources/meetings/2026-04-07-finance-ceo.md`
+- [[2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`

@@ -111,7 +111,7 @@ _Updated: 2026-09-06_
 - [guildhall](vendors/guildhall.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [guildhall-agency](vendors/guildhall-agency.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [harney-company](vendors/harney-company.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
-- [harvey](vendors/harvey.md) — Harvey is a legal AI tool. In the [[2026-04-08-clo-discussion]], Bonaventure Wong cited Harvey as a high-multiple AI tooling… [active, 0.5]
+- [harvey](vendors/harvey.md) — Harvey is a legal AI tool. In the [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]], Bonaventure Wong cited Harvey as a high-multiple AI tooling… [active, 0.5]
 - [honeywell](vendors/honeywell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [honeywell-forge](vendors/honeywell-forge.md) — Honeywell Forge is an incumbent building-management AI/optimization platform for real estate assets. In the [[2026-04-13-marketing]] go-to-market discussion, Bonaventure… [active, 0.5]
 - [hostinger](vendors/hostinger.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]

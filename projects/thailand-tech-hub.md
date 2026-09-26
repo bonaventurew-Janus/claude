@@ -7,7 +7,7 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-08-bonaventureahmed]
+sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-04-08-bonaventureahmed]] — `sources/meetings/2026-04-08-bonaventureahmed.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

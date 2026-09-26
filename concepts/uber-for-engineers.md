@@ -1,0 +1,39 @@
+---
+type: concept
+title: "Uber for Engineers"
+slug: uber-for-engineers
+created: 2026-09-26
+updated: 2026-09-26
+status: active
+audience: department
+confidence: high
+created_by: concept-quality-review
+sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
+related: [ai-native]
+---
+
+# Uber for Engineers
+
+## Definition
+
+Janus's planned on-demand, outcome-based marketplace for certified building engineers: work orders are dispatched autonomously (driven by the AI platform and, in later framing, digital twins), matching client demand for maintenance/repair work with a liquid pool of certified integrator engineers, shifting clients from 'asset-light' to 'engineer-light.'
+
+## Why This Matters
+
+It recurs across multiple strategy and brand-positioning conversations as a named, distinct campaign/product line that Janus intends to launch (starting in Singapore) alongside its core AI platform, and it is explicitly referenced elsewhere in the vault (the ai-native concept) as part of the long-term company vision, so it needs to be tracked as its own concept rather than folded into general brand messaging.
+
+## Janus Examples
+
+- In the 2026-05-22 Bonaventure/Andrew brand-messaging meeting, they agreed to 'treat real estate, "Uber for engineers", and financial services as separate country-level campaigns that ladder up to the model,' with 'Uber for engineers' to launch as a distinct campaign likely starting in Singapore.
+- In the 2026-04-07 and 2026-04-08 briefings with external advisor Ahmed, Bonaventure described evolving the engineer/integrator model 'toward an "Uber for engineers" on-demand, outcome-based gig marketplace driven by autonomous work orders, digital twins, and just-in-time parts delivery,' built on certifying and training system integrators' engineers as a future sales channel.
+
+## Evidence
+
+- `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- `sources/meetings/2026-05-22-jng-yeau-gid.md`
+- `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+
+## Related
+
+- [[ai-native]]

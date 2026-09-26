@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-07-bonaventureahmed]
+sources: [2026-04-07-advisor-market-contingency-tech-org-design]
 related: [uk-expansion, emphasize-singapore-uk-pause-uae, pause-uae-market, pause-middle-east-focus-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Following Middle East disruption, the market (not the company) is not committed,
 
 ## When
 
-2026-04-07 · meeting [[2026-04-07-bonaventureahmed]] · decided by [[bonaventure-wong]]
+2026-04-07 · meeting [[2026-04-07-advisor-market-contingency-tech-org-design]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Following Middle East disruption, the market (not the company) is not committed,
 
 ## Sources
 
-- [[2026-04-07-bonaventureahmed]] — `sources/meetings/2026-04-07-bonaventureahmed.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
