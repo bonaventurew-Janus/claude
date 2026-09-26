@@ -45,6 +45,10 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - [[glassware-reprint-glass-one-as-template]] — Reprint glass-one logo and complete frosting before releasing the rest of the glassware order
 - [[plant-maintenance-define-scope-before-reselecting-vendor]] — Define the plant-maintenance scope with AI research before re-quoting, rather than picking from t...
 - [[source-id-card-holders-via-chinese-platforms]] — Shift ID card holder sourcing to Chinese e-commerce platforms
+- [[glassware-fix-logo-and-frost-first]] — Fix glass-one logo and do frosting first as template
+- [[research-plant-maintenance-with-gemini]] — Use Gemini to define plant-maintenance package before re-quoting
+- [[source-id-holders-china-platforms]] — Source ID card holders via Chinese platforms
+
 
 ## Action items
 
@@ -84,6 +88,11 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
   - Related existing tasks: Office plant maintenance quotations
   - Dedupe search terms: plant maintenance, Gemini, monthly package, One Central, re-quote
   - Evidence: Speaker 1: SO to go to Gemini Research on plant maintenance for an office. What we need as a package.
+- [ ] @Sunshine Get two more quotations for the ID card holders. (raised by @bonaventure-wong)
+- [ ] @Sunshine Send the ID card holder items/photos and the maintenance quotations to Slack (and email). (raised by @bonaventure-wong)
+- [ ] @unassigned Tell the glassware vendor to fix the first glass's logo and do the frosting first before producing the rest. (raised by @bonaventure-wong)
+- [ ] @unassigned Run a Gemini research pass on office plant-maintenance requirements to define the monthly package, then cross-check against existing quotations. (raised by @bonaventure-wong)
+
 
 ## 🎯 This week
 
@@ -91,6 +100,10 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - @unidentified speaker (in-office staff) Water the dying office plant immediately as a stopgap while the maintenance contract is being re-scoped.
 - @team Check back with Andrew/Andre on the conclusion for the office phone line before defaulting to either a mobile number or a landline.
 - @team Resolve the hotel extension for the relocating staff - the proposal on the table is a three-month extension, but the length was left open at the end of the discussion.
+- @team Amend the Dubai onboarding guidance video to trim unnecessary parts after feedback.
+- @team Water the dying office plant before it dies.
+- @team Double-check with Andrew/Andre on the phone/line conclusion before defaulting to a mobile or landline option.
+
 
 ## 🏔️ Long horizon
 
@@ -105,16 +118,26 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - The branded glassware vendor printed the logo incorrectly on an earlier run, and the reprint of glass one is being done at no cost - this rework history is why the order is being released in two stages rather than in full. (confidence: medium)
 - Travel payments were confirmed as complete during the pending-items sweep. (confidence: medium)
 - Fireflies returned this recording with zero speaker diarisation - all 361 utterances carry the single label 'Speaker 1' - and the automatic transcription also mangled proper nouns heavily (Janus as 'Janice', dirhams as 'theorems', lanyard as 'lineage', Euclid/Rosa as 'Eclip Rosa'), so nothing in this meeting can be attributed to a named individual from the source alone.
+- Plastic ID card holders are quoted at around 50 each locally, considered expensive; most alternative quotes come in around 15 each including Janus lanyard/printing. (confidence: medium)
+- Four coworking/office-space desk options were reviewed, all billed monthly with prices around 183 to 262 per month, with WeWork being the most expensive; the shortlisted options already host clients in the same building. (confidence: medium)
+- Office plant-maintenance quotations are very close in price, so the differentiator should be scope of responsibility rather than cost. (stated by @bonaventure-wong; confidence: medium)
+- Travel payments have been completed.
+
 
 ## Open questions
 
 - How many months should the hotel stay be extended for the staff currently housed in hotel accommodation?
 - Should the Dubai office main line be a mobile number or a landline?
+- How many months should the hotel stay be extended for the named guests?
+- Which of the four reviewed coworking/office-space desk options should be chosen?
+
 
 ## Blockers
 
 - One participant could not take part properly - her laptop camera was physically shuttered, her audio did not work through either laptop or phone for most of the call, and her connection was too slow to share her screen - so none of the ID card holder, frosting or plant-maintenance quotations could be reviewed live and all of it had to be pushed to Slack and email.
 - Fireflies produced no speaker diarisation for this recording - every utterance is labelled 'Speaker 1' - so decision owners and task assignees cannot be confirmed from the source and all ownership in this digest is inferred from who was addressed by name. Speaker labels need cleanup in Fireflies, or the room-device capture setup needs changing, before this meeting can be used for accountability. (blocks: [[2026-03-02-office-admin-support-procurement-sync]]; owner: @bonaventure-wong)
+- Sunshine could not participate properly due to blocked camera, muted/non-working audio and slow internet, preventing screen-sharing and review during the call.
+
 
 ## Tool mentions
 
@@ -125,6 +148,13 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - [[temu]] — Chinese sourcing platform named for cheaper ID card holders
 - [[alibaba]] — added to the Chinese sourcing platform shortlist for office procurement
 - [[wework]] — named once as the most expensive of the four monthly quotations - ambiguous, since the thread is plant maintenance and the Dubai office itself sits in a WeWork building with a WeWork room account on the invite; treat as unverified ASR, not as a vendor selection
+- [[gemini]] — to research office plant-maintenance requirements and build a package spec
+- [[taobao]] — Chinese sourcing platform suggested for cheaper ID card holders
+- [[temu]] — Chinese sourcing platform suggested for cheaper ID card holders
+- [[alibaba]] — Chinese sourcing platform suggested for procurement
+- [[wework]] — the most expensive of the reviewed coworking/office-space options
+- [[slack]] — channel for sending quotations, photos and items to the admin/CEO
+
 
 ## Topics
 
@@ -136,6 +166,7 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - vendor-sourcing
 - hotel-extension
 - meeting-capture-quality
+- coworking-space
 
 ## Related
 
@@ -144,6 +175,10 @@ A 35-minute Dubai office-admin procurement sync run out of the Office of the CEO
 - Person: [[andrew-soane]] — named (as 'Andrew'/'Andre') as holding the conclusion on the office phone line question; identification against the roster is uncertain
 
 ---
+- Person: [[euclid-wong]] — suggested as helper for setting up Chinese sourcing platforms
+- Person: [[andrew-soane]] — named as needing a check on the phone/line conclusion
+- Vendor: [[wework]] — reviewed as a coworking/office-space option
+
 
 ## Transcript
 

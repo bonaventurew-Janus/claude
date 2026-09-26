@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-02-office-admin-support-procurement-sync, 2026-03-02-admin-support-meeting]
+sources: [2026-03-02-office-admin-support-procurement-sync, 2026-03-02-office-admin-support-procurement-sync]
 related: [taobao, alibaba, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Local ID-card-holder quotations were considered too expensive (around 50 each, p
 ## Sources
 
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

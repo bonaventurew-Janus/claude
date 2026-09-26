@@ -7,7 +7,7 @@ updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-jll-ceo, 2026-04-03-janus-intro]
+sources: [2026-04-09-jll-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -17,7 +17,7 @@ stub_filled_at: 2026-09-15
 
 ## Role
 
-Richard Bloxham is described as JLL's #2 executive, leading technology and ESG investment at [[jll]] (source: [[2026-04-03-janus-intro]]).
+Richard Bloxham is described as JLL's #2 executive, leading technology and ESG investment at [[jll]] (source: [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]]).
 
 ## Context
 
@@ -27,9 +27,9 @@ As of 2026-04-03, Bloxham is not yet a direct Janus contact — he was named by 
 
 - [[jll]] — his employer, and a named real-estate services brand-account target for Janus
 - "M Meyer" — offered to make the introduction. Not linked: Fireflies attributed this speaker to the `jdg-cr02` meeting-room account, which is queued for deletion in `.review-queue/people-graph-cleanup-2026-09-15.md`. The real person needs a page first.
-- [[2026-04-03-janus-intro]] — sole source recording this potential introduction
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — sole source recording this potential introduction
 
 ## Sources
 
 - [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
-- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`

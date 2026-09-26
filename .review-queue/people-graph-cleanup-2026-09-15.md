@@ -295,7 +295,7 @@ next were garble twins. New evidence gathered this fire:
 - [ ] **`jdg-cr02` has absorbed a real person's identity.** Its `aliases:` list contains
       `m meyer` / `m-meyer` alongside `fireflies notetaker`. So deleting the room account
       would also delete the only trace of "M Meyer", who appears in
-      `2026-04-03-janus-intro` offering an introduction to Richard Bloxham (JLL).
+      `2026-04-03-janus-pitch-m-meyer-real-estate-introductions` offering an introduction to Richard Bloxham (JLL).
       **Before deleting `jdg-cr02`, split "M Meyer" out to their own page.**
       This fire removed the `[[jdg-cr02]]` wikilinks from the newly filled
       `people/richard-bloxham.md` so the fill does not entrench the room-as-person error.

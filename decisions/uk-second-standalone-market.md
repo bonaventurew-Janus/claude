@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-01-uk-market]
+sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
 related: [uk-expansion, bonaventure-wong, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,4 @@ Singapore is already self-sustained as a standalone infrastructure; replicating 
 
 ## Sources
 
-- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

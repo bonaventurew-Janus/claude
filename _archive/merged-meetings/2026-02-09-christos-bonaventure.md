@@ -2,7 +2,7 @@
 type: source
 source_type: meeting
 title: Christos - Bonaventure
-slug: 2026-02-09-christos-bonaventure
+slug: 2026-02-09-greece-market-entry-christos-vlachos
 created: 2026-02-09
 captured_by: bonaventure-wong
 attendees: [bonaventure-wong, christos-vlachos]
@@ -22,7 +22,7 @@ topics: [greece-market, company-origin, expansion-pipeline, physics-ai-model, as
 decisions: []
 action_items_count: 1
 confidence_overall: medium
-migrated_from: people/bonaventure-wong/meetings/2026-02-09-christos-bonaventure.md
+migrated_from: people/bonaventure-wong/meetings/2026-02-09-greece-market-entry-christos-vlachos.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 ---
 

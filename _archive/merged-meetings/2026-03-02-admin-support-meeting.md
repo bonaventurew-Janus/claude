@@ -2,7 +2,7 @@
 type: source
 source_type: meeting
 title: Admin Support Meeting
-slug: 2026-03-02-admin-support-meeting
+slug: 2026-03-02-office-admin-support-procurement-sync
 created: 2026-03-02
 captured_by: bonaventure-wong
 attendees: [sunshine-v, bonaventure-wong, wissam-e, dxb-wework-8-cr01-ideahub, jdg-cr02]
@@ -22,7 +22,7 @@ topics: [office-admin, procurement, glassware-branding, id-card-holders, plant-m
 decisions: [2026-03-02-glassware-fix-logo-and-frost-first, 2026-03-02-research-plant-maintenance-with-gemini, 2026-03-02-source-id-holders-china-platforms]
 action_items_count: 4
 confidence_overall: low
-migrated_from: people/bonaventure-wong/meetings/2026-03-02-admin-support-meeting.md
+migrated_from: people/bonaventure-wong/meetings/2026-03-02-office-admin-support-procurement-sync.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 ---
 

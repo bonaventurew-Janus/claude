@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-03-02-office-admin-support-procurement-sync, 2026-03-02-admin-support-meeting]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-03-02-office-admin-support-procurement-sync, 2026-03-02-office-admin-support-procurement-sync]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -22,4 +22,4 @@ During the [[2026-03-02-office-admin-support-procurement-sync]], the team found 
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
-- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
+- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

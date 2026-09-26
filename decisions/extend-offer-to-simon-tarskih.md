@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: mariam-mahmood
 decided_by: bonaventure-wong
-sources: [2026-03-27-meeting-to-discuss-assessment-report-simon]
-related: [simon-tarskih, mariam-mahmood, bonaventure-wong, 2026-03-27-tax-advice-janus-digital]
+sources: [2026-03-27-iso-standards-role-candidate-assessment]
+related: [simon-tarskih, mariam-mahmood, bonaventure-wong, 2026-03-27-ey-uae-tax-structuring-intro-call]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,7 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## When
 
-2026-03-27 · meeting [[2026-03-27-tax-advice-janus-digital]] · decided by [[bonaventure-wong]]
+2026-03-27 · meeting [[2026-03-27-ey-uae-tax-structuring-intro-call]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Bonaventure was impressed with Simon's written test and his out-of-the-box think
 
 ## Sources
 
-- [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — `sources/meetings/2026-03-27-meeting-to-discuss-assessment-report-simon.md`
+- [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`

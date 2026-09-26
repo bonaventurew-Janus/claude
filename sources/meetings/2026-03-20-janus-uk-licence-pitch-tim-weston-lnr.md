@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:21:44Z"
+parsed_at: "2026-09-26T08:27:25Z"
 parser_version: 5
 summary: "Bonaventure Wong gave a cold, end-to-end pitch of the Janus building-intelligence platform to Tim Weston, a UK real-estate and technical contact asked to evaluate it for Richard (Reuben Brothers / LNR circle), who had already floated taking the UK and Europe licence after only a brief description"
 topics: [janus-pitch, uk-market-entry, uk-europe-licence, data-sovereignty, outcome-based-pricing, digital-twin, bim-asset-tagging, family-office-partner]
@@ -21,12 +21,6 @@ decisions: []
 action_items_count: 1
 confidence_overall: high
 original_title: "bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled"
-meeting_qa_at: 2026-09-25T13:29:35Z
-meeting_qa_version: 1
-meeting_qa_blocked_count: 2
-meeting_qa_score: 0.85
-meeting_qa_blocked_on: "ambiguous_source, person_merge"
-meeting_qa_status: awaiting-curator
 ---
 
 # Janus UK Licence Pitch to Tim Weston (LNR)
@@ -141,6 +135,10 @@ Bonaventure Wong gave a cold, end-to-end pitch of the Janus building-intelligenc
 - Vendor: [[tencent]] — largest shareholder of the China sister company
 - Vendor: [[sequoia]] — largest shareholder of the China sister company
 - Vendor: [[universal-studios]] — Universal Studios Beijing named as a platform client and global rollout candidate
+- Concept: [[physics-based-ai]] — the stated core differentiator - a model bound to thermodynamics and fluid mechanics at 94% realism
+- Concept: [[digital-twin]] — the millimetre-accurate 'MRI of the building' the whole delivery model starts from
+- Concept: [[outcome-based-pricing]] — Janus takes 30% of the verified savings delta and nothing if there are no savings
+- Concept: [[data-sovereignty]] — per-market local URL, local model and no data leaving the country, used to answer both geopolitics and GDPR
 
 ---
 
@@ -148,17 +146,3 @@ Bonaventure Wong gave a cold, end-to-end pitch of the Janus building-intelligenc
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KM58VZD48XQFEPGGQQ774XN4)
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.85
-- Rationale: Verified against the raw transcript line by line: the shared-room-label problem ('16 Great Chapel St - 3A' carrying both Bonaventure and a Janus-side introducer) is real, and the v5 digest's restraint - keeping the introducer out of attendees_resolved, hedging William Aitken as 'related' not resolved, and separating the introducer's biography (lines ~152-166) from Bonaventure's first-person pitch (line ~171 onward) - matches the transcript. Two of the three digest open_questions were already materialised as vault question pages; the third (UK occupier-consent/GDPR) was not and is a genuine durable unknown distinct from the two existing data-sovereignty questions. William Aitken already has a real, low-confidence vault profile that should gain this meeting as a hedged source rather than any new page. No decisions, actions, or findings were misparsed; noise (pre-meeting small talk, a hiring tangent, garbled ADIA mall numbers, the unresolved 'Pojian' name, and 'FEMA' as a concept candidate) was correctly excluded.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - enrich_existing: people/william-aitken (0.55)
-  - create_candidate: questions/what-uk-data-protection-policy-must-govern-occupier-level-usage-and-occupancy-data (0.75)
-- Rejected noise:
-  - other: No company decision, owner or consequence; correctly excluded from the durable note by the parser.
-- Review required:
-  - person_merge: people/william-aitken.md - The opening speaker on this call (still under the shared room label '16 Great Chapel St - 3A', lines ~152-166 of the raw transcript) gives a biography - 10 years at Reuben Brothers, personal friendship with Richard including Ibiza holidays, familiarity with LNR, recent work with a Chinese AI-focused investment fund, and meeting Bonaventure in Abu Dhabi - that matches the existing William Aitken (ACRS Capital) profile, and Bonaventure later says 'As William mentioned' mid-pitch. This is pattern-matched from context, not a transcript-confirmed speaker attribution, because Fireflies never separates the two voices on this room account. A human or a later high-confidence evolution pass should confirm the identity before treating this meeting as a hard source for any of Aitken's biographical claims.
-  - ambiguous_source: sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md - The task asked me to confirm that this v5 re-parse genuinely corrected a prior v3-era misattribution of the introducer's lines to Bonaventure. The prior v3 note content is not retained anywhere accessible (it lived under the junk Fireflies filename before being overwritten), so no direct diff was possible. What I can confirm directly against the raw transcript is that the current file's Summary, Findings, blockers and Related sections correctly separate the introducer's biography from Bonaventure's first-person pitch narrative and use hedged language throughout ('probable', 'inferred ... not confirmed'). The historical-correction claim itself is therefore inferred from the current file's correctness, not verified by comparison to the superseded version.

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, ai-marketing-strategy-for-cmo, janus-digital-head-of-ai-office-jd, janus-digital-country-head-of-commercial-jd-june10, janus-digital-accountant-manager-jd, 2026-04-01-uk-market, 2026-04-03-janus-intro, janus-digital-singapore-investment-deck, bonaventure-wong-janus-bio-1, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
+sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, ai-marketing-strategy-for-cmo, janus-digital-head-of-ai-office-jd, janus-digital-country-head-of-commercial-jd-june10, janus-digital-accountant-manager-jd, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, janus-digital-singapore-investment-deck, bonaventure-wong-janus-bio-1, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
 captured_by: bonaventure-wong
 ---
 # Janus
@@ -27,8 +27,8 @@ Janus is structured locally-but-globally: each market is a standalone, self-sust
 - [[janus-digital-head-of-ai-office-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-ai-office-jd.md`
 - [[janus-digital-country-head-of-commercial-jd-june10]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
-- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
-- [[2026-04-03-janus-intro]] — `sources/meetings/2026-04-03-janus-intro.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
 - [[janus-digital-singapore-investment-deck]] — `people/bonaventure-wong/sources/laptop/slides/janus-digital-singapore-investment-deck.md`
 - [[bonaventure-wong-janus-bio-1]] — `people/bonaventure-wong/sources/laptop/pdfs/bonaventure-wong-janus-bio-1.md`
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`

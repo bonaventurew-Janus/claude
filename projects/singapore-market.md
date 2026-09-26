@@ -7,7 +7,7 @@ updated: 2026-04-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-01-uk-market, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-05-05-singapore-market, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, 2026-04-01-uk-second-market-plan-singapore-funding-close, singapore-building-inventory-statistics-v16, meeting-agenda-janus-and-keppel-1, meeting-agenda-janus-and-keppel, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-02-19-sweden-market-expansion-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,7 +42,7 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
 - [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[2026-04-01-uk-market]] — `sources/meetings/2026-04-01-uk-market.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
 - [[singapore-building-inventory-statistics-v16]] — `people/bonaventure-wong/sources/laptop/pdfs/singapore-building-inventory-statistics-v16.md`
 - [[meeting-agenda-janus-and-keppel-1]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel-1.md`
 - [[meeting-agenda-janus-and-keppel]] — `people/bonaventure-wong/sources/laptop/docs/meeting-agenda-janus-and-keppel.md`

@@ -21,8 +21,8 @@ decisions: [uk-outreach-targets-real-estate-investment-groups, architects-as-bim
 action_items_count: 6
 confidence_overall: high
 original_title: UK market
-related: [2026-04-01-uk-market]
-child_meetings: [2026-04-01-uk-market]
+related: [2026-04-01-uk-second-market-plan-singapore-funding-close]
+child_meetings: [2026-04-01-uk-second-market-plan-singapore-funding-close]
 ---
 
 # UK Property Owner Pipeline and London Trip
@@ -163,7 +163,7 @@ Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owne
 
 ## Related meetings
 
-- follow-up: [[2026-04-01-uk-market]] — the same two participants continuing the UK property-owner campaign begun there, including the Grosvenor, Livingston and Round Hill targets named in that meeting
+- follow-up: [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — the same two participants continuing the UK property-owner campaign begun there, including the Grosvenor, Livingston and Round Hill targets named in that meeting
 
 ---
 

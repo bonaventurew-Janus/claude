@@ -14,12 +14,13 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parser_version: 3
-parsed_at: "2026-06-06T13:19:10Z"
+parser_version: 5
+parsed_at: 2026-09-26T08:27:50Z
 transcript_status: empty
 skipped_reason: "Empty transcript: Fireflies meeting returned no sentences/speakers. Likely silent or unrecorded meeting."
 migrated_from: people/bonaventure-wong/meetings/2026-06-02-iso-discussion.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+transcript_unavailable: true
 ---
 
 # ISO Discussion
