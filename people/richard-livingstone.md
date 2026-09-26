@@ -3,7 +3,7 @@ type: person
 title: Richard Livingstone
 slug: richard-livingstone
 created: 2026-03-05
-updated: 2026-03-05
+updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,37 @@ sources: [2026-03-05-patrimium-family-office-partner-pitch, 03-11-ai-driven-busi
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-26
+stub_fill_body_sha: 457d51b4c73e9ce3
 ---
 
 # Richard Livingstone
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+External contact — a UK real-estate/property figure, not a Janus employee. He is named alongside the Reuben brothers and the Duke of Westminster as one of the prominent UK property figures Janus has courted for its UK market launch.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+No company, fund, or family-office name is given for him in the available sources. He is referenced only as one of several UK property figures alongside the Reuben brothers ("the largest private family in the real estate space") and the Duke of Westminster.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The available sources do not detail his professional role or remit. They record only that he — like the Reuben brothers and the Duke of Westminster — was personally interested in bringing Janus into the UK market, for reasons framed as policy, sustainability, and being seen as an early adopter/champion of AI in the real-estate space.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-03-05, in the Patrimium family-office partner pitch, Bonaventure Wong described Richard Livingstone as one of three UK property figures — with the Reuben brothers and the Duke of Westminster — courting a stake in the UK local entity Janus was preparing to launch (operationally ready May/June 2026, partner structure to be resolved by end of March 2026). An open question from that meeting was whether the UK entity should take all three courting parties together or select one exclusive partner, consistent with the franchise model used in other markets.
+
+Around the same period, in an internal strategy discussion (2026-03-11), Bonaventure Wong confirmed having met Richard Livingstone and the Duke of Westminster in person as part of the UK market-entry push, alongside an upcoming meeting with the Reuben brothers.
+
+No later developments involving him are recorded in the sources reviewed for this entity.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[reuben-brothers]] — fellow UK property figure courting a stake in the same UK entity
+- [[duke-of-westminster]] — fellow UK property figure courting a stake in the same UK entity
+- [[uk-market-entry]] — the UK market-entry effort he is a prospective partner/investor for
 
 ## Sources
 
