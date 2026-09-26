@@ -10,7 +10,7 @@ sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Far East Organization

@@ -9,8 +9,8 @@ attendees: [michael-bruck, bonaventure-wong, dxb-wework-cr02-ideahub]
 duration_min: 58
 fireflies_id: 01KMZ6F2SWDTZWDQ1SXM5F6ZJK
 audience: department
-departments: [office-of-ceo, ai-office]
-dept_scope: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
+dept_scope: [ai-office, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T13:21:00Z"

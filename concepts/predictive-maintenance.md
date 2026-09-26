@@ -9,7 +9,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-06-10-bitdeer-ai-data-centre-conversion]
-related: [outcome-based-pricing, esg-sustainability-reporting]
+related: []
 captured_by: claude
 ---
 
@@ -34,6 +34,3 @@ It is a named, quantified pillar of Janus's outcome-based pricing pitch — cite
 - `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
 
 ## Related
-
-- [[outcome-based-pricing]]
-- [[esg-sustainability-reporting]]

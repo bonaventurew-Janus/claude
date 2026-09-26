@@ -164,7 +164,6 @@ Bonaventure Wong and Joyce Woo ran their weekly Singapore review. Joyce reported
 
 ## Tool mentions
 
-- [[plaud]] — chosen as the roundtable recording method instead of hotel AV
 - [[wework]] — Singapore workspace; no dedicated space available, team to hot-desk on credits
 - [[grand-hyatt]] — roundtable venue whose AV rates and single-mic limit were rejected
 - [[monday-com]] — system of record the Singapore setup-in-a-box plan was migrated into

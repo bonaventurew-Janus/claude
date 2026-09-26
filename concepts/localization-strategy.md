@@ -9,7 +9,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-04-13-marketing, recording-102-transcript]
-related: [data-sovereignty]
+related: []
 captured_by: claude
 ---
 
@@ -34,5 +34,3 @@ It is the operating model behind Janus's country-by-country expansion (Singapore
 - `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript.md`
 
 ## Related
-
-- [[data-sovereignty]]

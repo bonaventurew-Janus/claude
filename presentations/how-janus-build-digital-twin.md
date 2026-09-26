@@ -1,11 +1,16 @@
 ---
+type: presentation
+slug: how-janus-build-digital-twin
 title: How Janus build Digital Twin
 subtitle: The AI that runs real buildings
 author: Janus Digital
 date: 2026-09-24
 format: Text companion to the 5-slide deck "How Janus build Digital Twin.pptx"
 created: 2026-09-24
-related: [vault-maintenance-review, digital-twin, physics-based-ai, ai-native-operations, real-asset-intelligence]
+related: [vault-maintenance-review]
+captured_by: bonaventure-wong
+audience: department
+status: active
 updated: 2026-09-26
 ---
 # How Janus build Digital Twin

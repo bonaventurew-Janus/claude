@@ -126,7 +126,7 @@ Bonaventure Wong briefed Simar Ghassane, the incoming Chief Legal Officer, on ho
 
 ## Blockers
 
-- Behavioural change is the stated obstacle to becoming AI-native: people treat AI as a search engine and do not see how it applies to their processes, which Bonaventure acknowledged the company is experiencing itself. (blocks: [[ai-native-operations]]; owner: @michael-bruck)
+- Behavioural change is the stated obstacle to becoming AI-native: people treat AI as a search engine and do not see how it applies to their processes, which Bonaventure acknowledged the company is experiencing itself. (blocks: ai-native-operations; owner: @michael-bruck)
 
 ## Tool mentions
 

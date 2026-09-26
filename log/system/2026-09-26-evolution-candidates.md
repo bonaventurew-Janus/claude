@@ -232,3 +232,7 @@ No candidates found.
 - `cayman-island-holding-company-setup` (`decisions/cayman-island-holding-company-setup.md`) missing: related
 - `centralise-rnd-in-dubai-not-abu-dhabi-or-china` (`decisions/centralise-rnd-in-dubai-not-abu-dhabi-or-china.md`) missing: related
 - `centralised-shared-knowledge-vault-for-tech-stack` (`decisions/centralised-shared-knowledge-vault-for-tech-stack.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

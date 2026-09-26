@@ -1,7 +1,7 @@
 ---
 type: concept
-title: "Janus Brain"
-slug: janus-brain
+title: "Janus Brain (Knowledge Architecture)"
+slug: janus-brain-knowledge-architecture
 created: 2026-09-25
 updated: 2026-09-25
 status: active

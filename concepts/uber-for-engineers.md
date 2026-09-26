@@ -9,7 +9,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
-related: [ai-native]
+related: []
 captured_by: claude
 ---
 
@@ -37,7 +37,6 @@ It recurs across multiple strategy and brand-positioning conversations as a name
 
 ## Related
 
-- [[ai-native]]
 
 ## Sources
 

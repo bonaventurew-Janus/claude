@@ -10,7 +10,7 @@ sources: [2026-04-07-advisor-market-contingency-tech-org-design]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Far East Principal

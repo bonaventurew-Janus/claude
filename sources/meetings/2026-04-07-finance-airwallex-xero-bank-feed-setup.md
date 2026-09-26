@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, ann-greed]
 duration_min: 20
 fireflies_id: 01KNKJGSPEKR2VBGZNNQXDCV2S
 audience: department
-departments: [office-of-ceo, finance]
-dept_scope: [office-of-ceo, finance]
+departments: [finance, office-of-ceo]
+dept_scope: [finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T13:21:02Z"

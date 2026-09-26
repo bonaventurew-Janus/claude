@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
-related: [bonaventure-wong, office-of-ceo, uber-for-engineers, streaming-capital]
+related: [bonaventure-wong, office-of-ceo]
 confidence: high
 ---
 

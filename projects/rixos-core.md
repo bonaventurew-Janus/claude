@@ -6,7 +6,7 @@ created: 2026-04-07
 updated: 2026-04-07
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-04-07-advisor-market-contingency-tech-org-design]
 related: []
 audience: department

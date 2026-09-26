@@ -129,7 +129,6 @@ Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's 
 - [[morgan-stanley]] — private equity arm spinning up a new fund in UAE and using Prime Radiant for portfolio-company work
 - [[nus]] — proposed university partner for sharing the Janus model with architects and civil engineers
 - [[cbre]] — named alongside JLL as buyers of per-building number verification at S$12,000 per building
-- [[google-meet]] — call platform; the link would not open from inside WeChat in China and delayed the meeting
 - [[wechat]] — channel used to send the meeting link; blocks Google links at app level in China
 - [[anthropic]] — cited as evidence that frontier models are already diverging into different strengths
 - [[gemini]] — named with ChatGPT as the LLM benchmark Janus positions its physics-based model against

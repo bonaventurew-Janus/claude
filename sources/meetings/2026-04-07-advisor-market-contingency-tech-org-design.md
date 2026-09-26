@@ -140,7 +140,6 @@ Bonaventure briefed Ahmed Tewfik, an external advisor and ex-Apple AI leader, on
 - Vendor: [[tsinghua-university]] — primary AI talent source; four Tsinghua PhDs already employed
 - Project: [[rixos-core]] — worked example of second-generation sponsorship converting a sceptical first-generation principal
 - Concept candidate: Streaming Capital — defined in the call as shifting markets from monthly to daily payment cycles to capture the time value of money
-- Concept: [[uber-for-engineers]] — defined as an on-demand outcome-based marketplace matching certified engineers to autonomous work orders
 
 ---
 

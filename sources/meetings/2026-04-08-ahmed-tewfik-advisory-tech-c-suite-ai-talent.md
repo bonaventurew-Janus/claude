@@ -137,7 +137,6 @@ Bonaventure briefed Ahmed Tewfik (external AI advisor, ex-Apple, based in Califo
 - Vendor: [[dwtc]] — UAE counterparty in initial discussions about grants for locally-trained models
 - Project: [[thailand-tech-hub]] — prepared but unexercised contingency tech hub with a UAE nexus
 - Concept candidate: Streaming Capital — the strategic arc away from proptech: shifting economies from monthly to daily payment and re-engineering client capital deployment
-- Concept: [[uber-for-engineers]] — on-demand outcome-based marketplace built on work-order liquidity and certified engineers
 - Concept: [[engineer-light]] — the proposed next evolution after asset-light, taking engineers off client balance sheets
 
 ## Related meetings

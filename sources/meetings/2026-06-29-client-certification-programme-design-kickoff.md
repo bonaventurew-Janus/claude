@@ -9,8 +9,8 @@ attendees: [euclidw@janusd.com, bonaventure-wong, euclid-wong, emma-mccall, rosa
 duration_min: 49
 fireflies_id: 01KW9DWNH7YYCAV42FGJF3P89V
 audience: department
-departments: [office-of-ceo, training, pm]
-dept_scope: [office-of-ceo, training, pm]
+departments: [office-of-ceo, pm, training]
+dept_scope: [office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T13:17:00Z"
