@@ -26,13 +26,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 ---
 
 # CEO Finance Multi-Entity Airwallex and Xero Review
 
 **Date:** 2026-07-28
-**Attendees:** [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[ann-greed]]
+**Attendees:** bonaventurew@janusd.com, [[bonaventure-wong]], [[ann-greed]]
 **Duration:** 240 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYM3H2WS87YBMK253114B2T5)
 

@@ -25,7 +25,7 @@ confidence_overall: medium
 # Janus Digital Group Meeting
 
 **Date:** 2025-11-25
-**Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[sue-k]]
+**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[sue-k]]
 **Duration:** 120 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KA86WHRH3M336H57H7V5F5ZF)
 

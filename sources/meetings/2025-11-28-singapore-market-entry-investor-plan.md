@@ -26,7 +26,7 @@ original_title: Singapore Janus
 # Singapore Market Entry and Investor Plan
 
 **Date:** 2025-11-28
-**Attendees:** [[myjwoo@gmail.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[joyce-woo]]
+**Attendees:** myjwoo@gmail.com, michaelb@janusd.com, bonaventurew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[joyce-woo]]
 **Duration:** 26 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KB40V9C24ENFEB9D1RR8D3M2)
 

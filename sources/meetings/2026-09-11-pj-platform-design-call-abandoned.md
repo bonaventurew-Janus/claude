@@ -21,6 +21,10 @@ decisions: []
 action_items_count: 0
 confidence_overall: low
 original_title: PJ-Platform Design (call abandoned — key attendee absent)
+meeting_qa_at: 2026-09-26T13:26:57Z
+meeting_qa_score: 0.78
+meeting_qa_status: pass
+meeting_qa_version: 1
 ---
 
 # PJ-Platform Design (Call Abandoned)
@@ -33,8 +37,7 @@ original_title: PJ-Platform Design (call abandoned — key attendee absent)
 ---
 
 ## Summary
-
-The scheduled PJ-Platform design session never took place. The first four minutes were spent waiting while the people in the Dubai room looked for Steve G, who had been unreachable since that morning; the remote participant concluded there was no reason to hold the session without him and asked the others to locate him first and reschedule the call. It was stated that HR had also been trying to reach him without success, that his company laptop was still in the office so he could not be working, and that he had been due to give fingerprints that morning — whether that happened was asked and never answered. The only other substantive thread was recording hygiene: because several people shared one room device, Fireflies could not separate speakers, and the recommendation was to record from a personal device or browser session instead. No platform or design content was discussed and no decisions were taken. Fireflies returned no speaker names for this call, so every attribution below is Speaker 1/2/3 and is explicitly low confidence.
+The scheduled PJ-Platform design session never started and was abandoned after roughly eight minutes; no platform or design content was discussed and no decisions were taken. The first four minutes were spent waiting while the Dubai room searched for Steve Gray and Euclid Wong; Euclid was eventually accounted for but Steve had been unreachable since that morning, so the remote participant concluded there was no reason to run the session without him and asked the in-room group to make contact before re-booking. Supporting facts stated on the call: HR had also been trying to reach Steve and was still waiting for a response, his company laptop was still in the office so he could not be working remotely, and he had been due to give fingerprints that morning - whether that happened was asked and the recording ends before any answer. The only other substantive thread was recording hygiene: because several people shared one Dubai room device, Fireflies could not separate voices, and the recommendation was to record from a personal phone app or browser session instead. Fireflies returned 'No speakers' for this call, so every sentence carries only a Speaker 1/2/3 label; from context the remote host is most likely Bonaventure Wong (the Fireflies organiser, who asks what time it is in Dubai), Speaker 3 is Michael Bruck (he answers to 'Michael' and to the mis-transcribed 'Michael Brooke'), and Speaker 1 is the Dubai room participant. Those are inferences, not Fireflies labels, and should be read as medium confidence.
 
 ## 🎯 This week
 
@@ -74,3 +77,24 @@ The scheduled PJ-Platform design session never took place. The first four minute
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M283M4ASVXV3DMNVBVT94VMB)
+
+## Meeting QA Enrichment
+- Status: pass
+- Quality score: 0.78
+- Rationale: The transcript was re-fetched in full (8-minute recording, 00:01-07:12) and the call was genuinely abandoned: the PJ-Platform design session never started because Steve Gray was unreachable, and the only other substantive thread was Fireflies room-recording hygiene. The existing note already represents that faithfully and contains no invented content; the reparse confirmed it rather than overturning it. The note was flagged low only because the call was thin and Fireflies returned 'No speakers' - not because the digest was wrong. Coverage is full, so the note should not carry a permanent low-quality flag. Remaining uncertainty is attribution, not content, and is stated explicitly in the note. Two safe link-only enrichments attach this meeting as further evidence to an existing lesson and an existing open question about room-account recordings.
+- Transcript coverage: full
+- Applied:
+  - linked lessons/room-account-recordings-collapse-speaker-identity.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
+  - linked questions/should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
+  - linked vendors/fireflies.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
+  - repaired meeting summary from transcript-aware QA
+- Recommended knowledge updates:
+  - link_only: lessons/room-account-recordings-collapse-speaker-identity (0.92)
+  - link_only: questions/should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou (0.9)
+  - link_only: vendors/fireflies (0.85)
+- Rejected noise:
+  - decision: Meeting logistics. It closes no company option and sets no direction; it belongs in the note's this-week and blockers sections, which is where it already sits.
+  - question: A status prompt about one person's errand, left unanswered only because the recording cuts off. It does not change a decision, architecture, policy, cost or strategy, so it stays in the meeting summary rather than becoming a questions/ page.
+  - finding: Explicitly speculative and contradicted later in the same call by the observation that his laptop was still in the office.
+  - action: Meeting-local logistics with no object, owner or outcome.
+  - finding: The transcript never defines or discusses PJ-Platform; the name appears only in the meeting title. No definition-level evidence exists in this recording.

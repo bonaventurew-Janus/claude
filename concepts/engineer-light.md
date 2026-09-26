@@ -5,8 +5,8 @@ slug: engineer-light
 created: 2026-06-11
 updated: 2026-06-11
 confidence: high
-sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
-related: []
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
+related: [2026-02-19-sweden-market-expansion-bjorn-niclas]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -24,3 +24,4 @@ The concept is the unifying lens behind the Janus platform and its commercial pr
 
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

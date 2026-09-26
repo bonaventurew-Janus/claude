@@ -26,7 +26,7 @@ original_title: Janus Digital Global Meeting
 # Janus Digital Global Singapore Rollout Strategy
 
 **Date:** 2025-12-02
-**Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[sue-lynn]], [[michael-bruck]], [[theresa-wong]]
+**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[sue-lynn]], [[michael-bruck]], [[theresa-wong]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KBEQ484RQB0WPQGJWGBD1C1Y)
 

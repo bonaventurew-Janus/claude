@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
-sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: [prime-radiant, fireflies, raw-transcript-over-vendor-summary]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md, sources/meetings/2026-04-08-dxb-room-capture-license-approval-request.md]
+related: [prime-radiant, fireflies, raw-transcript-over-vendor-summary, 2026-09-11-pj-platform-design-call-abandoned, 2026-04-08-dxb-room-capture-license-approval-request]
 confidence: high
 ---
 

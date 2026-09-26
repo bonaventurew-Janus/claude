@@ -23,7 +23,7 @@ confidence_overall: high
 original_title: Interview - Country Head of Commercial - Janus Digital - Singapore
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.92
 meeting_qa_blocked_on: person_merge
@@ -32,7 +32,7 @@ meeting_qa_blocked_on: person_merge
 # Singapore Country Head of Commercial Interview - Jan Lau
 
 **Date:** 2026-09-23
-**Attendees:** [[matthews@janusd.com]], [[bonaventurew@janusd.com]], [[janlau90@gmail.com]], [[jdg-cr01@janusd.com]], [[bonaventure-wong]], [[jan-lau]], [[matthew-s]], [[jdg-cr01-janusd]]
+**Attendees:** matthews@janusd.com, bonaventurew@janusd.com, janlau90@gmail.com, jdg-cr01@janusd.com, [[bonaventure-wong]], [[jan-lau]], [[matthew-s]], [[jdg-cr01-janusd]]
 **Duration:** 83 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2Q4P3SV9NNK4BQ7PMG8Z57B)
 

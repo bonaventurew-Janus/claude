@@ -9,7 +9,7 @@ captured_by: bonaventure-wong
 status: active
 confidence: 0.5
 stub: true
-sources: [ai-ipo-comps-analysis-request]
+sources: [ai-ipo-comps-analysis-request, 2026-04-06-ai-native-ceo]
 ---
 # Minimax
 
@@ -18,3 +18,4 @@ sources: [ai-ipo-comps-analysis-request]
 ## Sources
 
 - [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

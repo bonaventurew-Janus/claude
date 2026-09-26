@@ -7,7 +7,7 @@ updated: 2026-07-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
+sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-29-client-certification-programme-design-kickoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,5 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`

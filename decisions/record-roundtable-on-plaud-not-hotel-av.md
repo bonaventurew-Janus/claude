@@ -36,3 +36,7 @@ Grand Hyatt's quoted rates were judged disproportionate for a one-day event and 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

@@ -28,7 +28,7 @@ child_meetings: [2026-08-28-round-table-list]
 # Singapore AI Roundtable Planning
 
 **Date:** 2026-08-27
-**Attendees:** [[bonaventurew@janusd.com]], [[joyce-woo]], [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
+**Attendees:** bonaventurew@janusd.com, [[joyce-woo]], [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S)
 

@@ -26,13 +26,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "missing_transcript, other, person_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising
 
 **Date:** 2026-09-22
-**Attendees:** [[anng@janusd.com]], [[bonaventurew@janusd.com]], [[ann-greed]], [[bonaventure-wong]]
+**Attendees:** anng@janusd.com, bonaventurew@janusd.com, [[ann-greed]], [[bonaventure-wong]]
 **Duration:** 73 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1AY056G)
 

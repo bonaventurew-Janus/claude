@@ -27,13 +27,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website
 
 **Date:** 2026-07-27
-**Attendees:** [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[andrew-soane]], [[mariam-mahmood]]
+**Attendees:** bonaventurew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[andrew-soane]], [[mariam-mahmood]]
 **Duration:** 240 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYHM0MTN1PS9H0RC1NX6W67R)
 

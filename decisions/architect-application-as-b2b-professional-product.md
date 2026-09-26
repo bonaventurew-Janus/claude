@@ -3,13 +3,13 @@ type: decision
 title: Ship the architect application as a paid B2B professional product
 slug: architect-application-as-b2b-professional-product
 created: 2026-09-21
-updated: 2026-09-24
+updated: 2026-09-26
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [b2b2b, physics-based-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

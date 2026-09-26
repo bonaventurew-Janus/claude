@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-04-13-marketing, recording-102-transcript]
 related: [data-sovereignty]
+captured_by: claude
 ---
 
 # Localization Strategy

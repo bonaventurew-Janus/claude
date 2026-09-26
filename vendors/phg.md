@@ -6,8 +6,8 @@ created: 2026-07-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-07-22-uk-expansion-endura-ai-partnership]
-related: []
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`

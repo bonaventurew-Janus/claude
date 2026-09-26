@@ -6,8 +6,8 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, druul-creative-presentation-7fa4679f-efc5, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-10-druul-creative-presentation, passivelogic-technology-applications-and-market, janus-competitor-charts]
-related: []
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, druul-creative-presentation-7fa4679f-efc5, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-10-druul-creative-presentation, passivelogic-technology-applications-and-market, janus-competitor-charts, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -26,7 +26,7 @@ original_title: Janus Digital Group Meeting
 # Janus Digital 2026 Kickoff Strategy Briefing
 
 **Date:** 2026-01-05
-**Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[joycew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[theresa-wong]], [[joyce-woo]]
+**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[theresa-wong]], [[joyce-woo]]
 **Duration:** 134 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KDW6JM1B2JZQSPG8NS8KW94T)
 

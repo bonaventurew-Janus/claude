@@ -6,7 +6,7 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-26-guan-ong-singapore-investment-catch-up]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

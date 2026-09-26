@@ -57,7 +57,7 @@ Agreed next steps: an in-person meeting with [[bonaventure-wong]] in Singapore o
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
-  - Evidence: Date:** 2026-09-23 **Attendees:** [[matthews@janusd.com]], [[bonaventurew@janusd.com]], [[janlau90@gmail.com]], [[jdg-cr01@janusd.com]], [[bonaventure-wong]], [[jan-lau]], [[matthe
+  - Evidence: Date:** 2026-09-23 **Attendees:** matthews@janusd.com, bonaventurew@janusd.com, janlau90@gmail.com, jdg-cr01@janusd.com, [[bonaventure-wong]], [[jan-lau]], [[matthe
 
 ---
 

@@ -36,3 +36,7 @@ AI model sensitivity, data sovereignty rules and privacy acts increasingly requi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-21-cto-update-aws-security-and-cost-review]
+sources: [2026-07-21-cto-update-aws-security-and-cost-review, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`

@@ -26,7 +26,7 @@ original_title: Meet – Peter /Bonaventure
 # Peter Sawaqed Call – Aborted, Rescheduled
 
 **Date:** 2026-08-05
-**Attendees:** [[bonaventurew@janusd.com]], [[petersawaqed@hotmail.com]], [[bonaventure-wong]], [[peter-sawaqed]]
+**Attendees:** bonaventurew@janusd.com, petersawaqed@hotmail.com, [[bonaventure-wong]], [[peter-sawaqed]]
 **Duration:** 2 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ891WTR9W3ADYN232DM50KB)
 

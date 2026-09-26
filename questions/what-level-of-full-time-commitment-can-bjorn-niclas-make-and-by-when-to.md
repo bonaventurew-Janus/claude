@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-25T08:20:32.916222+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md]
+related: [2026-02-19-sweden-market-expansion-bjorn-niclas]
 ---
 
 # What level of full-time commitment can Bjorn Niclas make, and by when, to be ready to lead the Sweden market?

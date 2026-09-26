@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md]
+related: [2026-02-19-sweden-market-expansion-bjorn-niclas]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -28,7 +28,7 @@ child_meetings: [2025-11-10-janus-digital-group-meeting]
 # Janus Digital Leadership Group Meeting
 
 **Date:** 2025-11-17
-**Attendees:** [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[suek@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[sue-lynn-koo]], [[theresa-wong]]
+**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[sue-lynn-koo]], [[theresa-wong]]
 **Duration:** 101 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01K9XZ77DF2F8QM6P4EG0953CJ)
 

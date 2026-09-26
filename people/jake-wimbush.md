@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
-related: []
+sources: [sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
@@ -43,6 +43,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
 
 ---
 

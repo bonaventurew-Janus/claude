@@ -36,3 +36,7 @@ AI data sovereignty and privacy regimes are tightening and are enforced locally,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

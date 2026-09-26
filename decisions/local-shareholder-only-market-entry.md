@@ -36,3 +36,7 @@ Bonaventure explained that cross-border shareholder structures create exposure w
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

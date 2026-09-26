@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
-sources: [2026-02-18-hiring-for-ai-native-office]
-related: [ai-office-first-hire-not-senior, ai-office-hire-requirements]
+sources: [2026-02-18-hiring-for-ai-native-office, sources/meetings/2026-02-18-hiring-for-ai-native-office.md]
+related: [ai-office-first-hire-not-senior, ai-office-hire-requirements, 2026-02-18-hiring-for-ai-native-office]
 confidence: high
 ---
 

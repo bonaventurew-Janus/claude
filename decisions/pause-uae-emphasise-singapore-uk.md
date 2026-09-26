@@ -36,3 +36,7 @@ The pause is a read on the market, not on Janus's commitment: the UAE entity is 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

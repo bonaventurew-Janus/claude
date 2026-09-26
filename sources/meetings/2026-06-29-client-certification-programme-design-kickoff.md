@@ -21,12 +21,18 @@ decisions: [certification-not-training-terminology, client-enablement-delivery-m
 action_items_count: 4
 confidence_overall: high
 original_title: "Jun 29, 02:13 PM"
+meeting_qa_score: 0.74
+meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_blocked_count: 2
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "person_merge, topic_merge"
 ---
 
 # Client Certification Programme Design Kickoff
 
 **Date:** 2026-06-29
-**Attendees:** [[euclidw@janusd.com]], [[bonaventure-wong]], [[euclid-wong]], [[emma-mccall]], [[rosa-wu]], [[lysander-liu]]
+**Attendees:** euclidw@janusd.com, [[bonaventure-wong]], [[euclid-wong]], [[emma-mccall]], [[rosa-wu]], [[lysander-liu]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KW9DWNH7YYCAV42FGJF3P89V)
 
@@ -161,3 +167,21 @@ Bonaventure Wong walked Emma McCall, Head of Training and Certifications, throug
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KW9DWNH7YYCAV42FGJF3P89V)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.74
+- Rationale: Transcript extraction itself is strong: full 00:00-48:37 coverage, correct speaker attribution, correct acknowledgement of the mid-sentence recording cutoff, and a well-supported canonical title/slug given Emma McCall's first working day. The problem is not missed content but vault hygiene: the digest apply minted several new decisions/projects-adjacent pages that restate decisions already recorded from other meetings, which is exactly the kind of duplication the Prime Radiant is supposed to avoid. Revise to add cross-links and flag the duplicate decision pages for consolidation; no reject-level defects.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/certification-branding-shift.md to sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md
+  - linked decisions/singapore-test-market.md to sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md
+- Recommended knowledge updates:
+  - link_only: decisions/certification-branding-shift (0.85)
+  - link_only: decisions/singapore-test-market (0.8)
+  - link_only: decisions/certify-partner-engineers-to-connect-to-janus (0.7)
+  - enrich_existing: concepts/ai-certification-program (0.75)
+  - enrich_existing: people/emma-mccall (0.7)
+- Review required:
+  - topic_merge: decisions/ (certification-branding-shift.md, certification-not-training.md, role-based-certification-over-generic-training.md, certification-not-training-terminology.md, and related 20+ certification-* decision pages) - The decisions/ folder has accumulated well over a dozen separate pages that restate a small number of underlying certification-programme decisions (certify-not-train branding, Singapore-first, role/persona structure, advisory-only scope, sequencing) across many meetings from 2025-12 through 2026-09. This meeting's digest apply added at least 2-3 more near-duplicates on top of that pile. This is bigger than a single-meeting fix and needs a dedicated consolidation/evolution pass over the whole certification decision cluster, not just this meeting's four new pages.
+  - person_merge: people/matthew.md - This meeting's action item and long-horizon notes both depend on 'Matthew' as the Singapore proxy learner, but the vault holds eight distinct Matthew stubs (matthew.md, matthew-castro.md, matthew-dsouza.md, matthew-l.md, matthew-lai.md, matthew-pierce.md, matthew-s.md, matthews.md) and this meeting's digest already flagged that it fell back to the generic low-confidence matthew.md stub. A human or a high-confidence identity-resolution pass should confirm which Matthew is the Singapore solution architect before any people-page enrichment is auto-applied.

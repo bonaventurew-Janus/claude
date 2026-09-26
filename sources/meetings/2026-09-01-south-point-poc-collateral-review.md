@@ -26,7 +26,7 @@ original_title: Marketing -CEO
 # South Point POC Collateral and Positioning Review
 
 **Date:** 2026-09-01
-**Attendees:** [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** jdg-cr02@janusd.com, [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 89 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W)
 

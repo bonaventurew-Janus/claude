@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: "Aug 25, 03:09 PM"
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.55
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
@@ -32,7 +32,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 # Asset Owner BD Call: Singapore and Indonesia Expansion
 
 **Date:** 2026-08-25
-**Attendees:** [[joycew@janusd.com]], [[joyce-woo]]
+**Attendees:** joycew@janusd.com, [[joyce-woo]]
 **Duration:** 13 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJE1SVNH)
 

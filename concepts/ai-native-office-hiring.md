@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-02-18-hiring-for-ai-native-office]
-related: []
+sources: [2026-02-18-hiring-for-ai-native-office, sources/meetings/2026-02-18-hiring-for-ai-native-office.md]
+related: [2026-02-18-hiring-for-ai-native-office]
 captured_by: claude
 ---
 

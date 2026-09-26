@@ -36,3 +36,7 @@ Bonaventure's stated purpose for moving people is to support Keppel and to bring
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

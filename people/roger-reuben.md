@@ -7,7 +7,7 @@ updated: 2026-04-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-27-marketing-ceo, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-04-27-marketing-ceo, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`

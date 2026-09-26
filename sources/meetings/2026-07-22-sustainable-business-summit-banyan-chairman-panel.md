@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: "Jul 22, 02:02 PM"
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.85

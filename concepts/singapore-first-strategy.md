@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [singapore-first-then-template-markets, singapore-first-apac-market-sequencing, singapore-first-market-focus, focus-singapore-primary-market, singapore-launch]
 related: []
+captured_by: claude
 ---
 
 # Singapore-First Strategy

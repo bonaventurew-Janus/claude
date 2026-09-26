@@ -7,8 +7,8 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
-related: []
+sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

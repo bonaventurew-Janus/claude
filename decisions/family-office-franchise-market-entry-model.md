@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-05-patrimium-family-office-partner-pitch, 2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+sources: [2026-03-05-patrimium-family-office-partner-pitch, 2026-02-09-greece-market-entry-christos-vlachos, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

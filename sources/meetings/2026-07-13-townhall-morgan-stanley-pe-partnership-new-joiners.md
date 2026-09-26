@@ -22,12 +22,18 @@ action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
 related: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+meeting_qa_score: 0.7
+meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other"
 ---
 
 # Townhall: Morgan Stanley PE Partnership and New Joiners
 
 **Date:** 2026-07-13
-**Attendees:** [[joycew@janusd.com]], [[euclidw@janusd.com]], [[theresaw@janusd.com]], [[michaelb@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[sunshinev@janusd.com]], [[wissame@janusd.com]], [[andreyt@janusd.com]], [[lysanderl@janusd.com]], [[spikez@janusd.com]], [[jdg-cr03@janusd.com]], [[mariamm@janusd.com]], [[anng@janusd.com]], [[jehada@janusd.com]], [[andrews@janusd.com]], [[dhyeym@janusd.com]], [[matthewl@janusd.com]], [[emmam@janusd.com]], [[henrym@janusd.com]], [[matthews@janusd.com]], [[jona@janusd.com]], [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[jon-austin]], [[matthew-l]], [[matthew-s]], [[jdg-cr03-dxb-office]], [[matt-castro-da-silva]]
+**Attendees:** joycew@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[jon-austin]], [[matthew-l]], [[matthew-s]], [[jdg-cr03-dxb-office]], [[matt-castro-da-silva]]
 **Duration:** 24 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXD2B6YER71TD8EKXWZDSTH8)
 
@@ -136,3 +142,34 @@ Bonaventure Wong ran a company-wide townhall that was almost entirely a CEO stra
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXD2B6YER71TD8EKXWZDSTH8)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.7
+- Rationale: Substantively a legitimate, well-covered CEO townhall note (durable Morgan Stanley PE partnership decision, three new-joiner profiles, strategy findings). The parser itself flagged the hard issues correctly (Andrew ambiguity, Peter surname, jdg-cr03 dual speaker), but this recording is one of three overlapping 2026-07-13 Fireflies captures of what looks like the same company townhall, and the fuller capture already produced the canonical decision/question pages this note re-derives independently, creating an exact-duplicate open question and a mis-targeted Peter link that need correction rather than a fresh create.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/partner-with-ex-morgan-stanley-apac-pe-team.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked decisions/engage-peter-sawat-as-legal-support.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked concepts/morgan-stanley.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked people/george-taylor.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked people/matt-castro-da-silva.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked people/henry-m.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+  - linked questions/is-the-uae-a-viable-base-for-growing-technical-headcount-or-should-techn.md to sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md
+- Recommended knowledge updates:
+  - link_only: decisions/partner-with-ex-morgan-stanley-apac-pe-team (0.95)
+  - link_only: decisions/engage-peter-sawat-as-legal-support (0.9)
+  - link_only: people/peter-sawat (0.65)
+  - link_only: concepts/morgan-stanley (0.85)
+  - link_only: people/george-taylor (0.9)
+  - link_only: people/matt-castro-da-silva (0.85)
+  - link_only: people/henry-m (0.8)
+  - link_only: people/emma-mccall (0.75)
+  - link_only: questions/is-the-uae-a-viable-base-for-growing-technical-headcount-or-should-techn (0.9)
+- Rejected noise:
+  - finding: Passage is too garbled to state a reliable count or context; already correctly excluded by the parser.
+  - finding: Colour with no operational content beyond the already-captured onboarding language-gap point; belongs only in the meeting note.
+- Review required:
+  - other: sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md (fireflies_id 01KXD2B6YER71TD8EKXWZDSTH8, 24 min); sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md (fireflies_id 01KWTBKH6K5VQ8GS16W22VP4CG, 48 min); sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md (fireflies_id 01KXD1DQVJPMPMHPNHAV7TP1M9, 16 min) - Three separate 2026-07-13 vault meeting notes, three different Fireflies IDs, same attendee roster and overlapping content, are probable captures of the same company townhall (or adjoining segments of it). Evidence: (1) the china-pe-mandate note (48 min) already holds the canonical Morgan Stanley PE decision and Peter-engagement decision, both re-derived independently by this 24-min note with near-identical CEO quotes; (2) this note and china-pe-mandate both introduce the same three new joiners (Matthew Castro Da Silva, Henry M, Emma McCall) and the same George Taylor/Morgan Stanley narrative; (3) the china-pe-mandate note's own transcript opens with the Shanghai/PAG/Wanda material this note lacks, consistent with it being a longer, separately-started recording of the same event; (4) the 16-min ceo-all-hands note shares the identical attendee list and was itself flagged by its own parser pass as opening mid-conversation ('He's on mute' / 'Thank you very much, Joyce'), suggesting it is a continuation segment rather than a fully distinct meeting, even though its Keppel/Mubadala/Wonder content does not overlap topically with the Morgan Stanley material. A human or later high-confidence evolution pass should decide whether to keep all three as-is with clear cross-links (current state), formally mark two as duplicate/superseded, or reconcile the Fireflies recordings at the source. Do not delete, merge or archive any of the three files.
+  - ambiguous_source: text: 'So Andrew yesterday was. Who was the head of private equity for Morgan Stanley for Asia for 30 years.' (transcript 19:58-20:07) - Checked per instruction: the transcript's 'Andrew' at 19:58 is the parser's flagged likely-ASR artefact for the exited Morgan Stanley Asia-Pac PE head. Confirmed clean - neither the meeting note nor the digest JSON names this person as Andrew Soane or links him to [[andrew-soane]]; the note and the existing decision page both describe him only as 'their former head of Asia private equity' with no name attached. Note also that an earlier, separate mention of 'Andrew' at 05:54 ('when Rosa and Andrew went and saw the team') plausibly IS Andrew Soane (an internal colleague travelling with Rosa Wu), which is a second, unrelated reason not to conflate the two uses of the name. The true identity of the ex-Morgan Stanley PE head remains unverified and unnamed in the vault; flag for a future pass rather than inferring a name.
+  - other: sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md — speaker label 'jdg-cr03 DXB Office' - Confirmed the shared Dubai room account carries at least two distinct people in this recording: Matthew's first-day self-introduction (03:41-04:44) and, separately, a week-three status update given after Bonaventure addresses 'Emma' by name (14:09-14:40) plus a one-word 'Harry's here' aside (18:00). The digest and meeting note do not fabricate a named attribution for the labelled speaker turns themselves (they infer Emma's identity only from Bonaventure's preceding direct address, and correctly raised the unresolved mapping as an open question); no digest field states 'jdg-cr03 DXB Office = Emma' or '= Matthew' as fact. Routing to review so a human (or Fireflies relabeling) can confirm the voice-to-name mapping and so any future task/action attribution to this room account is checked against it.

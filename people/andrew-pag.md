@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-25-pag-private-equity-intro-real-estate-fit]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

@@ -26,13 +26,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 ---
 
 # AI Office Budget and Token Cost Forecast
 
 **Date:** 2026-07-30
-**Attendees:** [[bonaventurew@janusd.com]], [[bonaventure-wong]], [[michael-bruck]], [[ann-greed]]
+**Attendees:** bonaventurew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[ann-greed]]
 **Duration:** 38 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYS82WN0YJPCYQ4GVZ8GM53A)
 

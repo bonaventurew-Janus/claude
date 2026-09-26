@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-26T08:27:36.846121+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
-related: []
+sources: [2026-04-08-dxb-room-capture-license-approval-request, sources/meetings/2026-04-08-dxb-room-capture-license-approval-request.md]
+related: [2026-04-08-dxb-room-capture-license-approval-request]
 ---
 
 # Should Dubai in-room meetings recorded through the jdg-cr02 room device be reconfigured so Fireflies attributes utterances to named participants instead of the room account?
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-04-08-it-ops-approval-request-candidate-assessment]]
+- [[2026-04-08-dxb-room-capture-license-approval-request]]

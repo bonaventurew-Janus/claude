@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, sgreit-starhill-global-reit-real-time-financial-data-flow-de]
 related: []
+captured_by: claude
 ---
 
 # REIT Financial Intelligence

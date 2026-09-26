@@ -26,7 +26,7 @@ original_title: Meet – Marketing -CEO
 # Marketing-CEO Call (Failed Connection)
 
 **Date:** 2026-08-10
-**Attendees:** [[bonaventurew@janusd.com]], [[andrews@janusd.com]], [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]]
+**Attendees:** bonaventurew@janusd.com, andrews@janusd.com, jdg-cr02@janusd.com, [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]]
 **Duration:** 1 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZNCX8HCP8EGG4E7MVW37DPQ)
 

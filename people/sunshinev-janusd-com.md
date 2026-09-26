@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [sunshinev@janusd.com]
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-29-country-head-commercial-sg-second-interview]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-29-country-head-commercial-sg-second-interview, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
   - Evidence: om, michaelb@janusd.com, bonaventurew@janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z,
 - [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
+- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+  - Evidence: nusd.com]], michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysanderl@janusd

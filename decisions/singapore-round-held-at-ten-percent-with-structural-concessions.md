@@ -36,3 +36,7 @@ Guan argued Singapore investors take more risk because Singapore is the first ma
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

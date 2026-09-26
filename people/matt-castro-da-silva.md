@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy]
-related: []
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
@@ -50,3 +50,4 @@ Internal teammate in the Office of the CEO, functioning as the company's recruit
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`

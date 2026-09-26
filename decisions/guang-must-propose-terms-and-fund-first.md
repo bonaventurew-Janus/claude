@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
 related: []
 audience: ceo-only
 sensitivity: dept
@@ -41,3 +41,4 @@ Janus has already given Guang the price, the safe and the full package, and he h
 ## Sources
 
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

@@ -6,7 +6,7 @@ created: 2026-03-05
 updated: 2026-03-05
 status: active
 confidence: low
-sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

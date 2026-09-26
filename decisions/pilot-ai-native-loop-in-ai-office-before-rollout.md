@@ -36,3 +36,7 @@ Bonaventure asked whether the loop could be applied to any meeting immediately. 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

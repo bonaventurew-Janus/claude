@@ -5,8 +5,8 @@ author: Janus Digital
 date: 2026-09-24
 format: Text companion to the 5-slide deck "How Janus build Digital Twin.pptx"
 created: 2026-09-24
-related: [vault-maintenance-review]
-updated: 2026-09-24
+related: [vault-maintenance-review, digital-twin, physics-based-ai, ai-native-operations, real-asset-intelligence]
+updated: 2026-09-26
 ---
 # How Janus build Digital Twin
 

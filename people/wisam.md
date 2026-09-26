@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-11-cto-update-assurance-narrative-keppel-priority]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,4 @@ External or non-roster contact supporting Singapore market-entry logistics — e
   - Evidence: r the Q4 Singapore event (raised by @bonaventure-wong; owner confidence: medium) - Why: Wisam had a verbal green light for Artemis Grill but no official confirmation, holding up th
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
   - Evidence: policy in Jon's hands before he books Singapore travel. - Depends / related: Depends on Wisam and Sunshine Vundisa in HR, reachable on Slack. - Owner reasoning: Jon raised the need
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

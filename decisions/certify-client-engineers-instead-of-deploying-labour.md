@@ -36,3 +36,7 @@ Integration work is low-margin and labour-heavy, which is a structural non-start
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

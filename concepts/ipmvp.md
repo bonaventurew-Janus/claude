@@ -3,11 +3,11 @@ type: concept
 slug: ipmvp
 title: Ipmvp
 created: 2026-06-04
-related: []
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-cmo-candidate-marketing-strategy-presentation, janus-thread-handoff, singapore-energy-sector-breakdown]
+sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark, janus-digital-country-head-of-commercial-jd-june, janus-knowledge-handover, singapore-building-statistics-research-plan, janus-digital-country-head-of-commercial-jd, janus-digital-country-head-of-commercial-jd-updated, janus-digital-country-head-of-commercial-jd-june10, 2026-03-12-cmo-candidate-marketing-strategy-presentation, janus-thread-handoff, singapore-energy-sector-breakdown, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
 captured_by: bonaventure-wong
 updated: 2026-06-14
 ---

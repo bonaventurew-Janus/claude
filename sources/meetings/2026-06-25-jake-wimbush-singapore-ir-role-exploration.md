@@ -21,12 +21,18 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 original_title: Jake Wimbush
+meeting_qa_score: 0.88
+meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "person_merge, topic_merge"
 ---
 
 # Jake Wimbush Singapore IR Role Exploration
 
 **Date:** 2026-06-25
-**Attendees:** [[bonaventurew@janusd.com]], [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[jake-wimbush]]
+**Attendees:** bonaventurew@janusd.com, jdg-cr02@janusd.com, [[bonaventure-wong]], [[jake-wimbush]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVZ06TZK2XS6S440147S4WK3)
 
@@ -131,3 +137,44 @@ Bonaventure Wong (dialling in from the Dubai office room account, hence the 'jdg
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVZ06TZK2XS6S440147S4WK3)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.88
+- Rationale: Parser output is strong: full transcript coverage, correct rejection of non-decisions (Singapore choice, reconnect scheduling) as noise, and the room-account attribution to bonaventure-wong is verified correct against the raw transcript on independent grounds (Dubai location, operating CEO of Janus and Vatic Labs, names Joyce Woo/William [Aikens]/Keppel/PHG/ADIA/Mubadala/Reuben brothers, addresses Jake as the son of a colleague who asks 'how's your dad'). Revise only for safe link/enrich actions: nearly every person/vendor/project this meeting touches already has a home page, and one entity name almost certainly needs merging into an existing person page under a different spelling.
+- Transcript coverage: full
+- Applied:
+  - linked vendors/vatic-labs.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked decisions/joyce-woo-moves-to-investor-relations.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked people/joyce-woo.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked people/guang.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked people/howard-morgan.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked vendors/keppel.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked vendors/phg.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked vendors/adia.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked vendors/mubadala.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked projects/janus-digital-singapore.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked projects/uk-market-entry.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked questions/which-market-and-which-seat-does-jake-wimbush-fit-a-client-facing-invest.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+  - linked people/jake-wimbush.md to sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md
+- Recommended knowledge updates:
+  - enrich_existing: people/william-aitken (0.75)
+  - enrich_existing: vendors/vatic-labs (0.9)
+  - enrich_existing: decisions/joyce-woo-moves-to-investor-relations (0.8)
+  - link_only: people/joyce-woo (0.95)
+  - link_only: people/guang (0.9)
+  - link_only: people/howard-morgan (0.9)
+  - link_only: people/li-deng (0.55)
+  - link_only: people/richard-reuben (0.6)
+  - link_only: people/roger-reuben (0.6)
+  - link_only: vendors/keppel (0.9)
+  - link_only: vendors/phg (0.85)
+  - link_only: vendors/adia (0.85)
+- Rejected noise:
+  - action: Personal candidate detail, no company work; correctly captured only in the person-stub hint, not as a company action item.
+  - action: Social commitment with no business outcome or definition of done.
+  - decision: Not a durable decision — Bonaventure only floated Singapore and deferred the actual fit to the Singapore CEO; no option was closed.
+- Review required:
+  - person_merge: people/william-aikens.md (proposed slug in this meeting's parse) vs people/william-aitken.md (existing) - High-confidence phonetic name variant, but this meeting frames him as someone who 'runs our European market itself' (implying an internal/employee-like head-of-Europe role), while the existing page frames him as an external ACRS Capital introducer/broker, 'not a Janus employee.' A human or the evolution pass should reconcile the role description before treating the merge as final, rather than silently overwriting either framing.
+  - topic_merge: projects/global-expansion-2026.md vs projects/janus-global-expansion.md - Two separate project pages appear to cover the same ten-country rollout topic this meeting references via [[global-expansion-2026]] (janus-global-expansion is the richer, higher-scoring candidate page). Pre-existing duplication noticed while cross-referencing this meeting, not caused by it; flagging for a later dedupe pass rather than resolving here.
+  - topic_merge: vendors/vatic.md vs vendors/vatic-labs.md - Two separate vendor stub pages appear to reference the same entity (Bonaventure's second company, Vatic Labs). This meeting's content belongs on vendors/vatic-labs.md (the slug it uses), but the parallel vendors/vatic.md stub should be reconciled or merged in a later pass.

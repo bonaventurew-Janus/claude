@@ -6,7 +6,7 @@ created: 2026-04-07
 updated: 2026-04-07
 status: active
 confidence: low
-sources: []
+sources: [2026-04-07-advisor-market-contingency-tech-org-design]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,6 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
 
 ---
 

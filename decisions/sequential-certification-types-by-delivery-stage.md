@@ -36,3 +36,7 @@ The delivery lifecycle is itself sequential, so stage-aligned certifications fol
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`

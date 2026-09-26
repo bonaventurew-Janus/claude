@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design]
 related: [ai-native]
+captured_by: claude
 ---
 
 # Uber for Engineers
@@ -37,3 +38,8 @@ It recurs across multiple strategy and brand-positioning conversations as a name
 ## Related
 
 - [[ai-native]]
+
+## Sources
+
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

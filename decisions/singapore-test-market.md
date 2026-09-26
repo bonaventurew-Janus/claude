@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
-sources: [2026-06-03-emma-mccall]
-related: [focus-100pct-singapore, first-cohort-vms-engineers, certification-programme, singapore-expansion]
+sources: [2026-06-03-emma-mccall, sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md]
+related: [focus-100pct-singapore, first-cohort-vms-engineers, certification-programme, singapore-expansion, 2026-06-29-client-certification-programme-design-kickoff]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

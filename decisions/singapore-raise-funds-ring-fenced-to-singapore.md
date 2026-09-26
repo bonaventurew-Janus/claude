@@ -36,3 +36,7 @@ Guan asked directly whether Singapore funds would leak into other markets. Bonav
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

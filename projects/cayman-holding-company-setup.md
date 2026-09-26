@@ -3,7 +3,7 @@ type: project
 title: Cayman Holding Company Setup
 slug: cayman-holding-company-setup
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,32 +11,34 @@ sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-26
+stub_fill_body_sha: d48aefe02e51eb93
 ---
 
 # Cayman Holding Company Setup
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Consolidate Janus Digital's group corporate structure under a single Cayman holding company that the operating entities (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain and others as they come online) link up to, as the clean consolidation point for investors and future group-level reporting.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- No decision is linked from this project's own source material. The 2026-07-28 meeting reports the Cayman entity as already incorporated and awaiting certification — it does not itself record the incorporation decision, which appears to predate this stub's linked source.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- As of 2026-07-28, active. The Cayman holding company is incorporated and waiting on certified incorporation documents, which Bonaventure Wong expected to clear the regulator by end of August 2026; the structure cannot be connected up and used until certification lands.
+- The jurisdiction of the entity sitting below Cayman — BVI versus the UAE — is unresolved, pending advice from external legal counsel Peter Swire.
+- Blocker: Peter Swire cannot start advising until Mubadala signs off on his engagement, even though his NDA has already come back; this in turn delays the BVI-versus-UAE call.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Should the entity sitting under the Cayman holding company be incorporated in BVI or the UAE?
+- When will Mubadala's sign-off on Peter Swire's engagement land, so he can actually advise on the entity structure?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[airwallex-xero-multi-entity-accounting]] — the multi-entity accounting and Airwallex/Xero work this group structure wraps around.
 
 ## Sources
 

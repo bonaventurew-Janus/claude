@@ -36,3 +36,7 @@ Clients accept Janus doing the work for a proof of concept but will not fund Jan
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`

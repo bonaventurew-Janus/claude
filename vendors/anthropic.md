@@ -9,7 +9,7 @@ audience: department
 sensitivity: dept
 captured_by: claude
 confidence: high
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-14-ceo-roundtable, 2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-14-ceo-roundtable, 2026-08-31-ai-native-ceo, ai-ipo-comps-analysis-request, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-06-11-meeting-discussion-with-jon, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-09-26-guan-ong-singapore-investment-catch-up]
 related: [anthropic-api, claude, claude-code, claude-cowork, claude-projects, gic]
 departments: [office-of-ceo]
 ---
@@ -48,3 +48,4 @@ This page holds **company-level** facts (funding, offices, valuation, GIC linkag
 - [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
 - [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
 - [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Matthew L, matthewl]
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`

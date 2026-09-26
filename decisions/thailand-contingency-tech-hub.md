@@ -36,3 +36,7 @@ Thailand's nomad visa is issued within a week for $200 and runs five years, and 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`

@@ -6,8 +6,8 @@ created: 2026-02-09
 updated: 2026-02-09
 status: active
 confidence: low
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-greece-market-entry-christos-vlachos, 2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-greece-market-entry-christos-vlachos, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
@@ -35,3 +35,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
 - [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`

@@ -28,7 +28,7 @@ child_meetings: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 # Certification Programme CEO Sync
 
 **Date:** 2026-08-27
-**Attendees:** emmam@janusd.com, [[bonaventurew@janusd.com]], [[jdg-cr01]], [[emma-mccall]], [[bonaventure-wong]], [[jdg-cr01]]
+**Attendees:** emmam@janusd.com, bonaventurew@janusd.com, [[jdg-cr01]], [[emma-mccall]], [[bonaventure-wong]], [[jdg-cr01]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M10CA4AVA5TEWW2FK6NYM7E8)
 

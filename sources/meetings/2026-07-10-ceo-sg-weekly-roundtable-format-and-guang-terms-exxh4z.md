@@ -22,12 +22,18 @@ action_items_count: 7
 confidence_overall: high
 original_title: CEO - SG weekly update
 related: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
+meeting_qa_score: 0.62
+meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_status: awaiting-curator
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, other, privacy"
 ---
 
 # CEO-SG Weekly: Roundtable Format and Guang Terms
 
 **Date:** 2026-07-10
-**Attendees:** [[joycew@janusd.com]], [[bonaventurew@janusd.com]], [[joyce-woo]], [[bonaventure-wong]]
+**Attendees:** joycew@janusd.com, bonaventurew@janusd.com, [[joyce-woo]], [[bonaventure-wong]]
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KX4VSQY675CWK4JWK6EXXH4Z)
 
@@ -221,3 +227,16 @@ Bonaventure Wong and Joyce Woo ran their weekly Singapore review. Joyce reported
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KX4VSQY675CWK4JWK6EXXH4Z)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.62
+- Rationale: Transcript extraction is thorough and the parser correctly self-flagged its three attribution uncertainties (Andrew/George/Morgan Stanley, unsurnamed Peter, Temasek percent). Main problems are outside content quality: a probable duplicate-recording ingest of the same meeting, an audience label that should likely revert to ceo-only on vault precedent, and one open question already answered by a later, dated meeting.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - link_only: people/peter-sawat (0.65)
+  - close_question: questions/what-terms-would-actually-close-the-guang-investment-and-is-the-10-perce (0.7)
+- Review required:
+  - other: sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md and sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md - Duplicate-capture verdict: these are two recordings of ONE meeting, not two sessions. Evidence: matched quote pairs are offset by a consistent ~26 minutes across the whole call — e.g. 'Make a list of who we want...' at [10:59] in the 51-min capture (fireflies_id 01KX4X99HDHS51ZH2DPVJ1ZFMN) vs [36:52] in the 77-min capture (fireflies_id 01KX4VSQY675CWK4JWK6EXXH4Z); Bernard/Temasek Trust quote at [12:26] vs [38:18]; Straits Trading quote at [46:51] vs [72:40]; Peter/Monday quote at [45:38] vs [71:32]; fireside-speaker quote at [26:46] vs [52:37] — all approximately +25:50 to +25:58. The 77-min file's actual conversation only starts around its own [25:56] ('Hello? ... a little late to talk to Chief Platform Officer'), after ~26 minutes of silence/connection fragments; 77 - 26 = 51, matching the other capture's duration exactly. This is one Fireflies bot joining early (or a second bot) recording the same call as the other, cleaner 51-minute capture — a superset only in leading dead air, not in content. Do not delete, merge, or archive either page; a human or the evolution pass should pick a canonical capture (the 51-min file has no dead-air prefix and is otherwise the same content) and cross-link or retire the duplicate.
+  - ambiguous_source: people/andrew-pag.md, people/george-taylor.md, vendors/morgan-stanley.md - The transcript itself conflates two people. Bonaventure [41:03] separately names 'Andrew' (a PE/PAG contact) and 'George' (a Morgan Stanley contact, 'head of Morgan Stanley discussion'). But Joyce [55:03]-[55:10] later says 'whether it's Steve ... or Andrew ... From Morgan Stanley', attributing Morgan Stanley to Andrew instead of George. The existing note's split (andrew-pag vs george-taylor) follows Bonaventure's clearer statement and looks like the safer resolution, but this is not fully resolvable from the transcript alone — flagging rather than guessing or merging.
+  - privacy: sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md (frontmatter audience) - Disputing the parser's audience call. It set audience: department (overriding the older 51-min capture's ceo-only) on the grounds this is a routine recurring weekly, but the last ~10 minutes cover named-investor deal terms (Guang's 10% stake, ticket size, personal characterization: 'he has no money') and an active, undisclosed poach of a named individual (Peter) from his current employer (Mubadala) for a legal role. Vault precedent (sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md, sources/meetings/2026-06-23-singapore-go-to-market-tender-route-and-investor-deck.md) treats named prospective investors plus commercially sensitive deal/equity terms as the ceo-only trigger, not a mitigant, and the same-day duplicate-capture note carries ceo-only. The subsequent 2026-09-26-guan-ong-singapore-investment-catch-up meeting, covering the same Guang/terms thread, is also filed audience: ceo-only. Recommend reverting audience to ceo-only (see frontmatter_updates above). Per standing directive this is a label-only change: the note stays at sources/meetings/ under departments: [office-of-ceo] and is never moved to private/.

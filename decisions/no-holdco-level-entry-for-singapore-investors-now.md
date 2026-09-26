@@ -36,3 +36,7 @@ Bonaventure's reasoning was structural rather than relational: the capital is ne
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

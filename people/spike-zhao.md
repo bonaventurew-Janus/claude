@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-22-delivery-team-ecosystem-role-map]
+sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,6 +44,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
+- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
 
 ---
 

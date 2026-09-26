@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [data-integrity-auditing, data-integrity-auditing-2, 2026-04-27-ai-native-ceo]
 related: []
+captured_by: claude
 ---
 
 # Real-Time Audit

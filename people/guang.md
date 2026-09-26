@@ -7,8 +7,8 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-05-11-townhall, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
-related: []
+sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026-09-18-singapore-funding-poc-strategy, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-27-singapore-ai-roundtable-planning, 2026-05-11-townhall, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-17-druul-creative-work, 2026-05-22-stanley, 2026-05-12-marketing-ceo, 2026-05-12-ai-native-ceo, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-06-singapore, janus-thread-handoff, discuss-agree-latest-druul-creative-work-9675f679-2ce5, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-04-07-advisor-market-contingency-tech-org-design]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24
@@ -66,3 +66,8 @@ Beyond the investment itself, Guang is valued for his Singapore network rather t
   - Evidence: y savings | ### June agenda rows (current) - **Week 1** — Fundraise: close on Dr. Fu and Guang; confirm timing; line up follow-on investors → *Term clarity; timing locked* - **Week
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
   - Evidence: 't you? **\ 29:59**\ Bonaventure Wong\ Friday morning I'm down to Singapore so that Guang and I will meet in person. He wants to start introducing the other markets and he wants
+- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+  - Evidence: oice, and the external investor's identity is fragmented across three person pages (guan, guang, gong) that describe the same individual. - Transcript coverage: full - Applied: - l
+- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

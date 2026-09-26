@@ -36,3 +36,7 @@ Production must stay stable across ten to thirty countries on clouds that differ
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

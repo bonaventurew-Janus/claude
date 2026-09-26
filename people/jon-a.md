@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-09-08-ceo-platform-bim-productisation-strategy]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -58,3 +58,5 @@ As of 2026-09-08, an internal teammate who shows up consistently in company- and
 - [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
 - [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
   - Evidence: bonaventurew@janusd.com, michaelb@janusd.com, lysander-liu, andrew-soane, jona@janusd.com, bonaventure-wong, euclid-wong, michael-bruck, lysander-liu,
+- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+  - Evidence: ewl@janusd.com]], emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]],

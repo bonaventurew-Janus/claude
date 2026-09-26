@@ -20,10 +20,12 @@ decisions: [defer-janus-brand-name-disambiguation-to-incoming-cmo]
 action_items_count: 3
 confidence_overall: high
 original_title: Andrew x Bonaventure - CMO Presentation - Google Meet
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:26:57Z
 meeting_qa_version: 1
-meeting_qa_score: 0.93
-meeting_qa_status: revise
+meeting_qa_score: 0.96
+meeting_qa_status: pass
+meeting_qa_blocked_count: 1
+meeting_qa_blocked_on: other
 ---
 
 # CMO Candidate Marketing Strategy Presentation
@@ -173,7 +175,56 @@ Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZST3A4YX)
 
 ## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.93
-- Rationale: The v6 re-parse (stale v3 digest re-extracted) is accurate and complete against the 820-line raw transcript: independently sampled the opening (lines 1-90), Andrew's presentation (90-545) and Bonaventure's reply (545-820), and every decision, finding, action item and long-horizon item in the digest is traceable to transcript evidence with no material distortion. The audience:department label survives scrutiny - see transcript_coverage/sensitivity reasoning below; no genuine ceo-only trigger fired. The andrew-soane identity resolution is safe, not ambiguous. Speaker attribution for 'jdg-cr02 DXB Office' to bonaventure-wong is well evidenced, not merely assumed. Revise (not pass) only because the meeting frontmatter carries one safe, mechanical fix: the attendees list double-counts Andrew Soane under two slugs.
+- Status: pass
+- Quality score: 0.96
+- Rationale: Transcript-aware re-QA of the 2026-09-26 re-parse. The whole 840-line raw Fireflies response was read end to end in four sequential chunks and every decision, action item, this-week item, long-horizon item, finding, open question and blocker in the new digest traces to verbatim transcript evidence with no distortion. The new digest closes the substantive gap in the previous version: the earlier note recorded that a candidate presented, but thinly captured the strategy itself. It now carries the full 30/60/90 structure including the two 30-day outputs (internal messaging framework and the CMO strategic brief that Bonaventure signs off as the CMO's licence to operate), the four day-31-60 workstreams, the day-61-90 go-live list, the three credibility pillars stated as pillars, the per-market GTM logic (UAE ABM under Al Safat/Estidama with ADIA and Mubadala as pressuring owners plus the previously missed Rixos Saadiyat reference case; Singapore ABM-plus-network on 42 REITs and APAC HQ concentration; UK slower burn under MEES against DemandLogic, Siemens and Honeywell), the per-competitor battle-card requirement with the 29%-plus displacement claim, and the campaign-in-a-box component set. Five findings and one open question that the previous version omitted are now present (Rixos Saadiyat, the named regulatory instruments per market, Keppel's own UK footprint, Oman dropped on regulatory and market grounds, the CEO's stated assessment criterion of thought process and AI fluency over polish, and the unresolved interim Singapore C-suite base). Audience department is correct and survives scrutiny - see sensitivity reasoning below. The andrew-soane identity resolution is unambiguous, not a review case. The single defect carried over from the previous QA cycle is not in the digest: the note frontmatter still double-counts Andrew Soane under two slugs, which is an applier-level artifact that no re-parse can fix. Judged on its own merits the digest is faithful and complete, so this passes.
 - Transcript coverage: full
+- Applied:
+  - linked decisions/defer-janus-brand-name-disambiguation-to-incoming-cmo.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked projects/janus-digital-rebrand.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked concepts/outcome-based-model.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked concepts/ipmvp.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/demandlogic.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/passive-logic.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/75f.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/rubin-brothers.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/keppel.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked projects/janus-digital-singapore.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked projects/uk-market-entry.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked projects/janus-fundraising.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked decisions/family-office-franchise-market-entry-model.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked people/andrew-soane.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked people/rami-naim.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked people/joyce-woo.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked vendors/adia.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked questions/should-country-marketing-leads-sit-centrally-in-regional-pods-or-be-phys.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked questions/which-competitors-in-each-tier-are-hardware-agnostic-and-which-are-locke.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked questions/should-the-launch-stay-uae-and-singapore-concurrently-or-flip-to-singapo.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked questions/what-role-should-social-media-play-in-janus-s-communications-and-marketi.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+  - linked lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation.md to sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md
+- Recommended knowledge updates:
+  - enrich_existing: decisions/defer-janus-brand-name-disambiguation-to-incoming-cmo (0.95)
+  - enrich_existing: projects/janus-digital-rebrand (0.9)
+  - enrich_existing: concepts/outcome-based-model (0.92)
+  - enrich_existing: concepts/ipmvp (0.9)
+  - enrich_existing: vendors/demandlogic (0.9)
+  - enrich_existing: vendors/passive-logic (0.9)
+  - enrich_existing: vendors/75f (0.88)
+  - enrich_existing: vendors/rubin-brothers (0.85)
+  - enrich_existing: vendors/keppel (0.85)
+  - enrich_existing: projects/janus-digital-singapore (0.9)
+  - enrich_existing: projects/uk-market-entry (0.88)
+  - enrich_existing: projects/janus-fundraising (0.9)
+- Rejected noise:
+  - other: Meeting-local logistics and chatter with no durable company content.
+  - action: Recruiter-side logistics between two external parties; no Janus deliverable and nothing to track.
+  - decision: A candidate recommendation explicitly offered for discussion, not a choice Janus closed. Correctly held as a long-horizon item in the digest.
+  - decision: Reported by Bonaventure as an already-standing position rather than a choice made in this meeting. Correctly held as a finding plus a blocker.
+  - question: Asked by the candidate and answered in full during the meeting; the answer is captured as a finding.
+  - lesson: All twenty findings are market intelligence, competitor facts or company-specific operating positions tied to this moment. The two nearest generalisable patterns - that a pre-built second jurisdiction converts a regional shock into a relocation, and that independent verification is the cheapest differentiator where everyone claims unprovable savings - are already covered by existing lessons or belong to the outcome-based-model concept.
+  - finding: Too garbled in the transcript to record as a figure; recording it would put an unsupported valuation claim into durable memory.
+- Review required:
+  - other: sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md (frontmatter attendees) - The attendees list still carries both andrew-soane-cmo and andrew-soane. This is not a digest defect - the re-parse resolves him to the single canonical slug andrew-soane - but apply-meeting-digests.py merge_attendees() unions existing and new slugs and never drops a previously merged one, so the duplicate survives any re-parse. Needs an applier-level fix or a one-off manual frontmatter dedupe to drop andrew-soane-cmo, matching frontmatter_updates.attendees above. Do not route this to another reparse.
+  - privacy: audience: department - Confirmed, not escalated. Per the owner's standing directive, hiring and candidate meetings are company work and stay in the visible department tree. No individual compensation negotiation and no personnel-discipline detail is present - the candidate's single passing 'back to our stock options' remark is an aside, not a negotiation. The fundraising and market-equity content is strategic operating-model context the department needs rather than restricted deal terms, and the same model is already documented at department audience in decisions/family-office-franchise-market-entry-model.md. Noted here only so the judgement is auditable.
+  - other: Fireflies speaker vocabulary: 'jdg-cr02 DXB Office' - The Dubai room account carries all of Bonaventure's speech. Resolution to bonaventure-wong is high confidence on converging evidence (Rami's sign-off naming him, Andrew addressing him by name throughout, 'I'm in Dubai', organiser email bonaventurew@janusd.com), but the Fireflies speaker vocabulary should be corrected so future meetings from that room resolve automatically.
+  - ambiguous_source: Two earlier conversations referenced but not identified - Andrew refers to his first call with Rami and to a call with Bonaventure 'a couple of weeks ago' where the platform was demoed and the franchise-versus-network model discussed. Neither is named or dated, so no meeting_relationships were derived rather than guessing a slug. A later pass with the meeting index could link them.

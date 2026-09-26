@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-08-samer-geissah-investor-advisory-intro]
-related: []
+sources: [2026-09-08-samer-geissah-investor-advisory-intro, sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md]
+related: [2026-09-26-guan-ong-singapore-investment-catch-up]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

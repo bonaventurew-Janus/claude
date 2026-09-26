@@ -36,3 +36,7 @@ Bonaventure's constraint is that the company is growing faster than it can upski
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

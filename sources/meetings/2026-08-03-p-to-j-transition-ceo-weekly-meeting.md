@@ -28,13 +28,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-09-25T13:29:35Z
+meeting_qa_at: 2026-09-26T13:24:43Z
 ---
 
 # P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-08-03
-**Attendees:** [[jdg-cr02@janusd.com]], [[euclidw@janusd.com]], [[bonaventurew@janusd.com]], [[rosaw@janusd.com]], [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-room]]
+**Attendees:** jdg-cr02@janusd.com, euclidw@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-room]]
 **Duration:** 39 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ3RGHN6Z0SWN8EK3SFZ75BS)
 

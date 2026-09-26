@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
-related: []
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

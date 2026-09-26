@@ -7,7 +7,7 @@ updated: 2026-04-07
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-07-advisor-market-contingency-tech-org-design]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
 
 ---
 
