@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-03-02-office-admin-support-procurement-sync]
+sources: [2026-03-02-office-admin-support-procurement-sync, 2026-03-02-admin-support-meeting]
 related: [gemini, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ The maintenance quotations were very close in price and the stated requirement s
 ## Sources
 
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
+- [[2026-03-02-admin-support-meeting]] — `sources/meetings/2026-03-02-admin-support-meeting.md`
