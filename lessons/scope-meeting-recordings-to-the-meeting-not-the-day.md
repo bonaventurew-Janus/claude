@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: [fireflies, prime-radiant, janus-brain]
+related: [fireflies, prime-radiant]
 confidence: high
 ---
 

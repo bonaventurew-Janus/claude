@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-06-09-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-05-19-it-meeting, 2026-04-27-it-meeting]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-06-09-it-meeting, 2026-05-14-m365-licenses-invoice-approval-request, 2026-06-17-it-meeting, 2026-05-19-it-meeting, 2026-04-27-it-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
 - [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

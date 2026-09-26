@@ -36,3 +36,7 @@ The current Keppel POC exercises only around 1-2% of platform capability, so a s
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

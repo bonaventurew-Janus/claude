@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-09-06
 status: active
 confidence: low
-sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
 related: [rixos, meos-implementation-proposal-for-rixos-premium-saadiyat-island, rixos-software-platform-enhancements-functionality-and-expected-value, rixos-premium-accor-group-10-27-25, janus-oue-reit-value-brief-aug-2026]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Per `janus-cases` (Aug 2026 case deck, Case 03), Rixos Premium Saadiyat Island (
 ## Sources
 
 - [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`

@@ -36,3 +36,7 @@ William assumed a Dubai training hub with regional offices; Bonaventure correcte
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

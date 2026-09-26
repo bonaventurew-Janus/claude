@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
-related: [ai-native, ai-native-infrastructure, uk-market-entry, legacy-services-unit-caps-ai-native-margins]
+related: [ai-native-infrastructure, uk-market-entry, legacy-services-unit-caps-ai-native-margins]
 confidence: high
 ---
 

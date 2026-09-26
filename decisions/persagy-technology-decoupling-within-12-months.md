@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 sensitivity: dept
@@ -41,3 +41,4 @@ Janus is currently only a distributor of Persagy's stack and touches no code, wh
 ## Sources
 
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

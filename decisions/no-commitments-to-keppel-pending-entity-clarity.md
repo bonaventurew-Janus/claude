@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: bonaventure-wong
-sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Keppel was expected to press Rosa for answers at its own weekly meeting, three w
 ## Sources
 
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`

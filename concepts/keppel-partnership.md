@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-08-20-keppel-janus-partnership-nda-poc]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-27-certification-programme-ceo-sync, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
 related: [keppel, keppel-relationship, keppel-poc]
 ---
 # Keppel Partnership
@@ -31,3 +31,4 @@ Janus's commercial relationship with Keppel Corporation as an anchor Singapore c
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
 - [[2026-08-20-keppel-janus-partnership-nda-poc]] — `sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc.md`
+- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`

@@ -36,3 +36,7 @@ The sister company's training effort was not successful, and when Emma asked the
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

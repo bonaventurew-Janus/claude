@@ -121,12 +121,9 @@ This was the closing assessment conversation for the group standards/ISO hire, r
 - Person: [[mariam-mahmood]] — HR attendee and probable owner of the offer that was delegated to 'HR' without a name
 - Vendor: [[keppel]] — key account whose vendor-onboarding checklist gates engagement on ISO 27001, 14001, 45001 and 9001
 - Vendor: [[tuv-sud]] — cited as an example certification body with wide country coverage
-- Project: [[iso-certification]] — the certification programme whose scope, entity structure and timing were worked through here
 - Project: [[iso-compliance]] — the compliance function this role was being hired to run
 - Project: [[keppel-key-account]] — the account whose onboarding requirement is the commercial driver for certification
 - Project: [[janus-digital-hiring-plan]] — C-suite hires, technical-team transition and this standards hire were all discussed as one hiring picture
-- Concept: [[iso-9001]] — one of the four standards named as required for key-account onboarding
-- Concept: [[ai-management-system]] — the AI-operated management system Bonaventure and Simon described as the destination for the ISO work
 - Concept: [[uk-expansion]] — London office due within 60 days and the UK named as one of the two primary expansion markets
 
 ---

@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-18-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
+sources: [2026-05-18-ai-native-ceo, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,5 @@ Build and ship an ISO-style process-standard skill inside Prime Radiant, giving 
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`

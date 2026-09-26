@@ -36,3 +36,7 @@ Keppel has never done this because the relationship was historically a vendor re
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

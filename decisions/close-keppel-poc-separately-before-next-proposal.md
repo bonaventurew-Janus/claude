@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
+sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Keppel asked for the two things to be separated so the completed POC is evaluate
 ## Sources
 
 - [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

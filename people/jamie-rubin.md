@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-11-townhall, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-11-townhall, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close]
 related: [round-hill-uk-poc, jamie-ruben]
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,4 @@ No source states a formal title, firm name, or investment mandate for Jamie pers
 - [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

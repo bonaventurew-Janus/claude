@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -61,3 +61,4 @@ Henry sits inside the platform-engineering/infrastructure function, reporting op
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

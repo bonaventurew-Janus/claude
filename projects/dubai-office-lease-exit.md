@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-12-executive-centre-lease-exit-landlord-counsel]
+sources: [2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,4 @@ As of 2026-08-12, unresolved and pre-litigation.
 
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
 - [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

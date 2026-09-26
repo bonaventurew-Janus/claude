@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-05-14-m365-licenses-invoice-approval-request]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-05-14-m365-licenses-invoice-approval-request, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ As of the May 2026 M365 licensing review, Intune sits inside the broader licensi
 
 - [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
 - [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

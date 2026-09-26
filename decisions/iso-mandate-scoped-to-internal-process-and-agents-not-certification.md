@@ -36,3 +36,7 @@ The interviewer closed this option explicitly when the candidate asked whether t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`

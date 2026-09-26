@@ -36,3 +36,7 @@ The people being certified are incumbents in property, facilities and engineerin
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

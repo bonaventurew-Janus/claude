@@ -182,7 +182,6 @@ Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the se
 - Person: [[richard-reuben]] — the UK owner who asked for exclusivity and was refused; surname inferred from the 2026-03-20 licence pitch, transcript says only 'Richard'
 - Person: [[simon-rubin]] — back in London from 7 April and the route to Stefan and Roger; surname inferred from adjacent meetings, transcript says only 'Simon'
 - Person: [[roger-reuben]] — one of the two contacts William wants introduced to through Simon; surname inferred, transcript says only 'Roger'
-- Concept: [[ai-native]] — defined here as interoperable components that plug into any business like a travel adapter, and as the competitive moat
 
 ## Related meetings
 

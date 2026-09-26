@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Keppel is not one counterparty but an ecosystem of entities, funds and REITs wit
 
 - [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`

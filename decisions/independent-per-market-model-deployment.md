@@ -6,7 +6,7 @@ created: 2026-06-26
 updated: 2026-06-26
 departments: [office-of-ceo]
 status: resolved
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: ceo-only
 sensitivity: dept
@@ -40,3 +40,4 @@ Data sovereignty, provenance and verified data are the stated moat, and clients 
 ## Sources
 
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

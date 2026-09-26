@@ -13,7 +13,6 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:21:42Z"
 parser_version: 5
 summary: "Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami Naim, presented a 19-slide extract of a 34-35 slide marketing strategy answering five briefed questions: a 30/60/90-day plan, the Janus Digital brand-name collision, geographic go-to-market, the marketing hiring sequence,"
 topics: [cmo-hiring, marketing-strategy, go-to-market, competitive-differentiation, brand-name-disambiguation, outcome-based-model, pr-and-analyst-relations, market-equity-model]

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ The tier is applied per account rather than per user, so the board-level privacy
 ## Sources
 
 - [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
-sources: [2026-07-20-p-to-j-transition-ceo-weekly]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ The question was raised explicitly because Joyce had said weeks earlier that she
 ## Sources
 
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

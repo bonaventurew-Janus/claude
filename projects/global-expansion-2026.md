@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -45,3 +45,6 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

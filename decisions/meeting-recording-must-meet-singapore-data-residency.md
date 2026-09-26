@@ -36,3 +36,7 @@ The meeting intelligence layer is becoming a service Janus sells to clients who 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

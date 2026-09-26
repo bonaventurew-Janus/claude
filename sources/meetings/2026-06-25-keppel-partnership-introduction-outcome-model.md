@@ -26,7 +26,7 @@ original_title: "[PlaceHolder] Keppel: Janus digital catch up"
 # Keppel Partnership Introduction and Outcome Model
 
 **Date:** 2026-06-25
-**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]], [[wong-liang]], [[bryan-ong]], [[sean-pang]], [[shaw-xiao]], [[chern-shiong-ng]], [[diva-zhang]], [[sammy-keppel]], [[bc-11-meeting-room]], [[grace-zhu]], [[hao-wang]], [[raymond-koh]], [[sofia-fu]], [[joey-ho]], [[sokwei-yuan]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]], [[wong-liang]], bryan-ong, [[sean-pang]], [[shaw-xiao]], [[chern-shiong-ng]], [[diva-zhang]], [[sammy-keppel]], [[bc-11-meeting-room]], [[grace-zhu]], [[hao-wang]], [[raymond-koh]], [[sofia-fu]], [[joey-ho]], [[sokwei-yuan]]
 **Duration:** 64 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVDC0TQC82M3MKTX8YZNZJCM)
 

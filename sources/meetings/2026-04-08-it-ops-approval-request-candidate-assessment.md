@@ -9,11 +9,11 @@ attendees: [euclid-wong, bonaventure-wong, andrey-timokhov, jdg-cr02, jdg-cr02-d
 duration_min: 20
 fireflies_id: 01KNHJD95H37WN822621HD1716
 audience: department
-departments: [office-of-ceo, it-ops]
-dept_scope: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
+dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-26T08:27:37Z"
+parsed_at: "2026-09-26T08:33:44Z"
 parser_version: 5
 summary: "A short in-room session in the Dubai office (Google Meet room device jdg-cr02) with Bonaventure Wong, Euclid Wong and Andrey Timokhov listed as participants"
 topics: [approval-request, it-support-specialist-hiring, technical-assessment, it-ops, dxb-office, transcript-quality]

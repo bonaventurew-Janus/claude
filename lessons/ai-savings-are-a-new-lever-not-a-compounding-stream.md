@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
-related: [outcome-based-pricing, outcome-based-pricing-removes-capex-objection, sell-on-asset-value-uplift-not-cost-savings, delta-profit-model]
+related: [outcome-based-pricing-removes-capex-objection, sell-on-asset-value-uplift-not-cost-savings]
 confidence: high
 ---
 

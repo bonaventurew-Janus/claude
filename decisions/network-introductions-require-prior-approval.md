@@ -36,3 +36,7 @@ Janus runs different decks for different audiences and sequences markets deliber
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`

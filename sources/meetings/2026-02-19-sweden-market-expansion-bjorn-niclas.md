@@ -13,7 +13,6 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T08:20:31Z"
 parser_version: 5
 summary: "Bonaventure Wong (dialling from the DXB office room account) briefed Bjorn Niclas, a San Francisco-based prospective country lead for Sweden, on the full Janus Global operating and capital model"
 topics: [sweden-market, janus-global-expansion, country-level-capital-raising, outcome-based-pricing, real-estate-ai, engineer-marketplace, eu-energy-regulation, hiring-and-readiness]

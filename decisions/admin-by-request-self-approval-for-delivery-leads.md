@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrey-timokhov
 decided_by: andrey-timokhov
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: [microsoft-defender-for-endpoint-over-third-party-edr, monday-com-upgrade-to-pro-tier, monday-com-seat-for-every-employee]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Delivery engineers travelling to client sites in other time zones can be blocked
 ## Sources
 
 - [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

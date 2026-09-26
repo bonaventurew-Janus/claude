@@ -36,3 +36,7 @@ William brought an unsolicited oil-services AI mandate with a roughly USD 1M bud
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: simon-tarskih
 sources: [2026-03-27-iso-standards-role-candidate-assessment]
-related: [iso-certification, iso-compliance, ai-management-system, iso-9001, keppel-key-account]
+related: [iso-compliance, keppel-key-account]
 confidence: high
 ---
 

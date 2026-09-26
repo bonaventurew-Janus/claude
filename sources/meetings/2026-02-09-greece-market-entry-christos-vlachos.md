@@ -174,9 +174,6 @@ Bonaventure Wong used this 35-minute call with Christos Vlachos, an external con
 - Person: [[victor]] — associate relocating to Dubai to work on the project; named by Christos as the trigger for visiting
 - Person: [[li-deng]] — board member, former chief AI officer at Microsoft and Citadel, helping recruit the R&D team
 - Person: [[howard-morgan]] — Renaissance Technologies founder and fellow Vatic Labs board member, cited as a talent signal for the UAE centre of excellence
-- Concept: [[outcome-based-pricing]] — the company's core commercial model: no savings, no fee
-- Concept: [[physics-based-ai]] — the model is physics and thermodynamics based rather than language or number based, and therefore does not hallucinate
-- Concept: [[data-sovereignty]] — per-market sovereign deployments with their own URL, model and local execution
 - Decision: [[uae-owned-positioning-separate-from-china]] — answer to whether Chinese-origin software blocks business in pro-American countries: the company presents as a clean UAE company
 - Decision: [[persagy-technology-decoupling-within-12-months]] — the at-least-twelve-month technology transition off the acquired Chinese stack
 - Person: [[christos-vlachos]] — external counterpart for the Greece market discussion

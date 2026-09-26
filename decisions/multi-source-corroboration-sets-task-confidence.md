@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [hr, it-ops, office-of-ceo, training]
 status: resolved
 owner: bonaventure-wong
-sources: [2026-07-20-p-to-j-transition-ceo-weekly]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 sensitivity: dept
@@ -40,3 +40,4 @@ Fireflies cannot verify who actually spoke, so anything derived from it alone is
 ## Sources
 
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

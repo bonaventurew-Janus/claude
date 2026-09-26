@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
+sources: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 audience: department
 captured_by: bonaventure-wong
@@ -25,7 +25,7 @@ No formal title is given in any source. Sammy Keppel (rendered "Samuel" in the t
 
 ## Org / affiliation
 
-Keppel. Sources describe him specifically as a "Shanghai-based legacy Keppel contact" (2026-07-31), distinguishing him from the Singapore-based Keppel counterparts ([[brian-keppel]], [[wong-liang-kit]], [[bryan-ong]]) who own the account as Janus and Keppel formalised it around the Janus Digital Singapore entity. He attended the 2026-06-25 introduction meeting alongside the wider Keppel Real Estate / Keppel Urban Solutions team.
+Keppel. Sources describe him specifically as a "Shanghai-based legacy Keppel contact" (2026-07-31), distinguishing him from the Singapore-based Keppel counterparts ([[brian-keppel]], [[wong-liang-kit]], bryan-ong) who own the account as Janus and Keppel formalised it around the Janus Digital Singapore entity. He attended the 2026-06-25 introduction meeting alongside the wider Keppel Real Estate / Keppel Urban Solutions team.
 
 ## What they do
 
@@ -53,3 +53,4 @@ External Keppel counterpart, encountered through the Keppel key account. [[rosa-
 - [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

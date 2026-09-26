@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, michael-bruck, jehad-altoutou, andrey-timokhov, dh
 duration_min: 240
 fireflies_id: 01KXZ8ZR4KTJF4V0QGYHG5GHFB
 audience: department
-departments: [office-of-ceo, ai-office, it-ops, pm, training]
-dept_scope: [office-of-ceo, ai-office, it-ops, pm, training]
+departments: [ai-office, it-ops, office-of-ceo, pm, training]
+dept_scope: [ai-office, it-ops, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:28:00Z"
@@ -265,7 +265,6 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 - [[salesforce]] — cited as the worked example of a decision page, having been dropped as the CRM
 - [[logitech]] — room hardware blocked on a Google Meet licence that resellers have not supplied
 - [[cosmic-js]] — headless CMS subscription put on an Airwallex card against the marketing budget
-- [[resend]] — cited as the example of a team dropping a UI-led tool for an agent-driven stack
 - [[microsoft-365]] — the licence bundle found to already cover Defender for Endpoint
 
 ## Topics
@@ -284,7 +283,6 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 ## Related
 
 - Project: [[prime-radiant]] — the opening session was a walkthrough of the vault, its confidence model and the new digest sections
-- Project: [[janus-brain]] — enrolment release 2.2, self-healing and the quality-assurance layer over the parsing agents were demonstrated
 - Project: [[keppel-poc]] — POC closure, evaluation scorecard, NDA and the next proposal were discussed at length
 - Project: [[persagy-janus-transition]] — the four-phase plan to take the Gen production environment over from Persagy
 - Project: [[certification-programme]] — delivery-process documents closing this week and a role-based curriculum over the following two weeks

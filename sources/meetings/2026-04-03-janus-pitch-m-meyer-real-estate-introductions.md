@@ -147,9 +147,6 @@ Bonaventure Wong pitched Janus to M Meyer, an Italian real-estate investment ban
 - Vendor: [[shangri-la]] — hospitality brand account currently on hold
 - Vendor: [[cbre]] — named with JLL and Savills as the services firms operating most buildings
 - Vendor: [[savills]] — named as a global brand-fee account target in real-estate services
-- Concept: [[outcome-based-pricing]] — the commercial model explained end to end, including the pay-only-on-savings principle
-- Concept: [[delta-profit-model]] — Janus takes 30% of the savings Delta
-- Concept: [[digital-twin]] — live digital twin of Keppel South Central demonstrated during the call
 - Project: [[global-expansion-2026]] — ten-country plan for the year, UK and Singapore first, Middle East paused
 - Project: [[capital-raising]] — local working-capital investor per market, no global institutional round
 

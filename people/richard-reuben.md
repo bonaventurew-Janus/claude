@@ -7,7 +7,7 @@ updated: 2026-03-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
+sources: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-01-uk-second-market-plan-singapore-funding-close]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

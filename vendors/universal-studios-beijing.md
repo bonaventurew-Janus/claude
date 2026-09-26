@@ -6,7 +6,7 @@ created: 2026-09-25
 updated: 2026-09-25
 status: active
 confidence: low
-sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
+sources: [2026-09-25-dwek-partnership-uk-investment-pitch, 2026-02-09-greece-market-entry-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
+- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
 
 ---
 

@@ -6,8 +6,8 @@ created: 2026-07-13
 updated: 2026-07-13
 status: active
 owner: bonaventure-wong
-departments: []
-sources: []
+departments: [office-of-ceo]
+sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
 
 ---
 

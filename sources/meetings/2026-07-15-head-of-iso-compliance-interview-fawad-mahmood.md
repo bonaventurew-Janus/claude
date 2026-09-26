@@ -111,9 +111,7 @@ First-round interview for the Head of ISO & Compliance role, run by the Janus si
 
 - Project: [[iso-compliance]] — the vacancy being interviewed for owns this programme
 - Project: [[iso-programme]] — the interviewer described embedding ISO into Janus's agents as the core of the role
-- Project: [[iso-certification]] — the meeting left unresolved whether a formal certificate is pursued as validation
 - Project: [[iso-process-mapping]] — the first stage of the role is mapping every department's processes onto ISO 9001 structure
-- Concept: [[iso-9001]] — named as the foundation layer Janus wants its processes and agents built onto
 - Concept candidate: Iso 27001 — the candidate's core implementation experience, discussed in clause-level detail
 - Vendor: [[property-finder]] — candidate's current employer and the main case study for his ISO delivery
 - Vendor: [[bsi]] — certification body he engaged for the external audit
@@ -127,7 +125,7 @@ First-round interview for the Head of ISO & Compliance role, run by the Janus si
 
 ## Related meetings
 
-- related: [[2026-03-27-meeting-to-discuss-assessment-report-simon]] — inferred, not stated in the transcript: that meeting was the equivalent first-round assessment discussion for the same ISO/management-system function, with the same HR attendees
+- related: `2026-03-27-meeting-to-discuss-assessment-report-simon` — inferred, not stated in the transcript: that meeting was the equivalent first-round assessment discussion for the same ISO/management-system function, with the same HR attendees
 
 ---
 

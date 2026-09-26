@@ -36,3 +36,7 @@ Wong explicitly closed off a regional reading of the job - it is not a UAE or GC
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`

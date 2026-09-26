@@ -7,7 +7,7 @@ updated: 2026-05-19
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
