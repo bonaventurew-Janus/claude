@@ -3,7 +3,7 @@ type: person
 title: nikita-nelson
 slug: nikita-nelson
 created: 2026-03-05
-updated: 2026-03-05
+updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-26
+stub_fill_body_sha: d2d14e60f7b13439
 ---
 
 # nikita-nelson
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+As of 2026-03-05, unknown. Nikita Nelson appears only in the Fireflies attendee list for [[2026-03-05-patrimium-family-office-partner-pitch]] and is never named, addressed, or self-identified anywhere in the meeting digest captured in the vault. No title, team, or department can be established from the available source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unknown. That same attendee list mixes Janus-side participants and Patrimium-side participants, but nothing in the digest indicates which side Nikita Nelson was on.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No source material — no statement, decision, finding, or action item in the meeting digest is attributed to this person.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-03-05, this person's only footprint in the vault is as a silent attendee on the Patrimium family-office partner pitch call ([[2026-03-05-patrimium-family-office-partner-pitch]]). That meeting's own QA review flags other attendee-quality issues from the same call (a noise stub for a boardroom device account, a spelling-variant duplicate for another attendee) but does not flag Nikita Nelson, so there is no evidence this page is a duplicate or misclassification — it is simply an attendee with no recorded contribution.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[2026-03-05-patrimium-family-office-partner-pitch]] — the only source in which this person appears, as an unaddressed attendee
 
 ## Sources
 
