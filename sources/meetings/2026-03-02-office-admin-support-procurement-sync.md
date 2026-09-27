@@ -22,7 +22,7 @@ action_items_count: 4
 confidence_overall: medium
 original_title: Admin Support Meeting
 meeting_qa_score: 0.9
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:05Z
 meeting_qa_status: pass
 meeting_qa_version: 1
 ---

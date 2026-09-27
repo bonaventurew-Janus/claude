@@ -20,9 +20,9 @@ decisions: [uniform-ten-percent-country-level-equity-raise, outcome-based-pricin
 action_items_count: 5
 confidence_overall: high
 original_title: Sweden call
-meeting_qa_score: 0.94
-meeting_qa_at: 2026-09-26T13:26:57Z
-meeting_qa_status: pass
+meeting_qa_score: 0.9
+meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_status: revise
 meeting_qa_version: 1
 ---
 
@@ -193,35 +193,9 @@ Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KHT09VFZGDK15DRT0GSSMBHW)
 
 ## Meeting QA Enrichment
-- Status: pass
-- Quality score: 0.94
-- Rationale: Re-QA of a freshly re-parsed digest against the re-fetched raw transcript (892 lines, read end to end). The recorded objection from the 2026-09-25 pass was a single digest gap - the per-market cap-table ownership split and the legal-versus-unofficial chairman arrangement - plus an unfilled people/william stub. The gap is closed: the cap table is now a first-class decision (country-entity-cap-table-allocation) backed by two findings, and the governance split is stated explicitly. Every decision, action item, finding, blocker and open question in the new digest was re-verified line by line against the transcript and none contradicts it, so no digest repairs are emitted. What remains is vault-side enrichment and de-duplication, not digest defects.
+- Status: revise
+- Quality score: 0.9
+- Rationale: Digest is accurate and well-corroborated by the raw transcript across decisions, action items, findings, open questions, blockers and tool mentions. All six decisions, all matched projects/vendors/questions, and most named people already exist in the vault and already cite this meeting as a source - this is a stable, previously-integrated meeting being re-parsed at a newer parser version, not a first ingest. One small digest gap (cap-table ownership split) and one genuine enrichment opportunity (an unfilled person stub this meeting can seed) justify revise over pass.
 - Transcript coverage: full
-- Applied:
-  - linked decisions/country-entity-cap-table-allocation.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
-  - linked concepts/engineer-light.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
-  - linked projects/capital-raising.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
-  - linked projects/singapore-entity-setup.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
-  - linked questions/what-level-of-full-time-commitment-can-bjorn-niclas-make-and-by-when-to.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
 - Recommended knowledge updates:
-  - link_only: decisions/country-entity-cap-table-allocation (0.95)
   - enrich_existing: people/william (0.7)
-  - link_only: concepts/engineer-light (0.85)
-  - link_only: projects/capital-raising (0.8)
-  - link_only: concepts/delta-profit-model (0.7)
-  - link_only: projects/singapore-entity-setup (0.8)
-  - link_only: projects/uk-market-entry (0.75)
-  - defer_review: concepts/streaming-capital (0.6)
-  - enrich_existing: questions/what-level-of-full-time-commitment-can-bjorn-niclas-make-and-by-when-to (0.85)
-- Rejected noise:
-  - decision: An action, and a trivially small one - it is already in this_week. It closes no option and sets no direction.
-  - decision: Reported as an existing arrangement, not a choice made on this call. It is carried inside the R&D-deferral decision where it belongs.
-  - question: A direct ask inside the conversation, not a durable unknown. The underlying constraint is already recorded as a blocker.
-  - lesson: Kept as a finding, but the figures are unsourced conversational assertions with no corroboration - below the lesson bar, which requires high confidence and an evidenced, reusable pattern.
-  - finding: Rapport, not company knowledge.
-  - pulse: Meeting logistics.
-- Review required:
-  - person_merge: people/william.md vs people/william-aitken.md, people/william-aikens.md, people/william-higgins.md - Four William pages exist and this transcript gives only a first name plus role (incoming UK country CEO, UK tax-residency cap). That is enough to fill people/william.md but not enough to merge or to rule a merge out. A human should decide before any merge.
-  - ambiguous_source: Fireflies speaker label 'jdg-cr02 DXB Office' on transcript 01KHT09VFZGDK15DRT0GSSMBHW - One of the two speakers is a conference-room account, so every decision, action item and finding attributed to Bonaventure Wong rests on inference (two-person attendee list, host email bonaventurew@janusd.com, and self-identifying lines such as 'all of my CEOs arriving next week' and 'my GC for my 71 capital'). The inference is high-confidence, but the room account should be mapped to a named speaker in the Fireflies vocabulary so future meetings do not need it.
-  - other: concepts/jdg-cr02-janusd.md - Adjacent scope, flagged not actioned: an auto_stub concept page created from the same DXB room-account address that labels a speaker in this transcript. It is a room account, not a concept. This meeting is not one of its sources, so archival should be decided by a vault-maintenance pass rather than by this meeting's manifest.
-  - other: Bonaventure's second company, transcribed as 'Baddick', going live around end of April or May - Named only once and clearly ASR-garbled. Captured as a long-horizon item without the company name; a human should supply the real name before any entity page is created.

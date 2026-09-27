@@ -21,6 +21,12 @@ decisions: [keppel-entity-structure-full-transparency, asset-value-narrative-ove
 action_items_count: 6
 confidence_overall: medium
 original_title: "Jun 16, 09:09 AM"
+meeting_qa_blocked_count: 1
+meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_score: 0.82
+meeting_qa_blocked_on: missing_transcript
+meeting_qa_version: 1
+meeting_qa_status: awaiting-curator
 ---
 
 # Asia REIT Pipeline and Keppel Key Account Review
@@ -189,3 +195,16 @@ A long room-recorded session that opens with a ~42-minute commercial pipeline br
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KV7DAWATFTCVM402WQHDN87Z)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.82
+- Rationale: Given a four-hour room recording with only generic 'Speaker N' labels, the parser was right to withhold person attribution throughout (null decided_by_slug/stated_by_slug, low owner_confidence) rather than guess. Spot-checked quotes (500-asset rollout, Big Deer Malaysia/Norway, 10GW data-centre figure, master/slave-style Keppel dynamic) are verbatim in the transcript, not invented. One real gap: the digest treats 'OUE...owned by LI Capital' as a new fact without flagging that this is almost certainly the same systematic proper-noun garbling the digest itself documents elsewhere (Keppel->Apple, Janus->Genesis, REITs->weeds) — the vault already has an established vendor page and a dedicated prior meeting identifying Lippo Group as OUE's owner, and 'LI Capital' was never reconciled against it.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - link_only: vendors/lippo-group (0.75)
+- Rejected noise:
+  - action: Routine credential handling with no durable value; correctly excluded by the parser already.
+  - other: Room chatter with no operational content; correctly excluded by the parser already.
+- Review required:
+  - missing_transcript: OUE ownership — 'LI Capital' (this meeting) vs 'Lippo Group' (vendors/lippo-group.md, 2026-06-10-bonaventure-andrew-lippo-group-discussion) - The recording's systematic proper-noun garbling (confirmed elsewhere in this same transcript for Keppel, Janus and REITs) makes it likely 'LI Capital' is a mis-transcription of Lippo Group/Lippo Capital rather than a new fact, but this cannot be confirmed without a cleaner audio pass or asking the meeting owner directly.

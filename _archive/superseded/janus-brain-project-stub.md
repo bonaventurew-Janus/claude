@@ -1,10 +1,10 @@
 ---
 type: project
 title: Janus Brain
-slug: janus-brain
+slug: janus-brain-project-stub
 created: 2026-05-11
 updated: 2026-05-11
-status: active
+status: superseded
 owner: bonaventure-wong
 departments: [office-of-ceo]
 sources: []
@@ -46,3 +46,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 _Stub created from meeting [[2026-05-11-townhall]] on 2026-05-11._
 _Mention context:_ the internal knowledge-base/'brain' wiki, primary subject of the second half
+
+---
+
+_Superseded 2026-09-27 by `concepts/janus-brain.md`, which covers the same subject with definition-level content and cited evidence. This page was an empty project template with no sources, no related links and no inbound wikilinks. Archived rather than deleted; restore it if Janus Brain is later run as a tracked project distinct from the concept._

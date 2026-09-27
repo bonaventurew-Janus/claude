@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 meeting_qa_score: 0.7
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:06Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

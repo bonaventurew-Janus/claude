@@ -27,7 +27,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:06Z
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website

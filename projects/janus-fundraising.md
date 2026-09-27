@@ -3,7 +3,7 @@ type: project
 title: Janus Fundraising
 slug: janus-fundraising
 created: 2026-09-18
-updated: 2026-09-18
+updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,31 +11,55 @@ sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-ma
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: f3de93d924526408
 ---
+
 # Janus Fundraising
 
 Project stub. Replace this notice with real content as the project develops.
 
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Raise the capital Janus needs market by market rather than through a single global round: each market (Singapore, UK, and others as they open) raises its own capital against a capped group equity stake of roughly 10%, sized to that market's own ARR, so no single stalled market holds the group back. The Singapore raise is the current focus, alongside UK investor conversations and a bridge-debt option to keep POC delivery funded while equity conversations run their course.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- [[uk-becomes-primary-market-over-singapore]] — UK replaces Singapore as the priority market because decisions sit with one or two people there versus a committee-driven Singapore process.
+- [[bridge-the-gap-with-debt-not-equity]] — Bonaventure committed to raising USD 1-2M of bridge debt (possibly a convertible around 20% upside) rather than waiting on equity to close.
+- [[one-week-deadline-on-guang-investment]] — Give the prospective Singapore investor one more week (around his 26 September return) before ceasing to count on him.
+- [[limit-new-singapore-pocs-to-one]] and [[sell-paid-discovery-consultancy-instead-of-free-pocs]] — Singapore's near-term economics were reset around a paid discovery consultancy instead of self-funding further free POCs, since self-funding runs past a million dollars against the candidate set.
+- [[singapore-hiring-onboards-from-january]] — Singapore hiring stays on hold at interview stage regardless of the funding outcome.
+- [[singapore-raise-funds-ring-fenced-to-singapore]] — Singapore raise proceeds are ring-fenced to the Singapore market; the UK will be funded separately by its own future raise.
+- [[no-holdco-level-entry-for-singapore-investors-now]] — Holding-company-level entry is closed to Singapore investors for now; capital is needed in-market.
+- [[singapore-round-held-at-ten-percent-with-structural-concessions]] — Singapore round terms held near 10% with concessions offered on structure (discounted convertible, holdco advisory shares, smaller initial ticket topped up later, first right of refusal) rather than on valuation.
+- [[endura-family-pool-over-large-raise]] — Preference for a small family-investor pool (via Endura) over chasing one large raise.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+As of 2026-09-26, the named Singapore prospective investor — recorded across sources under the names Guan, Guang, and Gong, understood to be the same individual (son of a former Singapore president, sits on a REIT board) — has not committed a firm figure; he indicated an appetite below USD 1M pending clarity on how Singapore-entity capital rolls up into the holding company at listing, and committed to sending a consolidated written question list. Equity has stalled since August, so Bonaventure is pursuing USD 1-2M of bridge debt in parallel. The broader pipeline behind the raise includes Keppel (progressing, indicating appetite for an OS platform), an OUE meeting on two hotel assets, a PAG oil-terminal use case, and Endura offering market access and LP introductions in exchange for an early Prime Radiant proof-of-concept. UK momentum (Blackstone, the Rubens/Rubin family, Equinox, Richard Livingston signalling GBP 50M conditional on taking Europe) has made the UK the priority market; the UK is expected to fund itself via a future raise in the GBP 10-15M range rather than draw on Singapore proceeds. Earlier in the year (March 2026), the overall pipeline was described as roughly USD 50M of market equity at a capped ~10% group stake per market, with investor turnaround running at about 45 days, against a company-wide ARR target of USD 30M from three existing clients.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Why are investors not committing faster — is Janus too early, or do they not believe in it? (raised by Bonaventure Wong)
+- What ticket size will the Singapore prospective investor actually commit, and on what equity/roll-up structure?
+- How exactly is Singapore-entity capital valued and rolled up into the holding company at listing?
+- What is Singapore's true monthly running cost, to set the consultancy revenue target and funding ask against?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[singapore-market-entry]]
+- [[uk-market-entry]]
+- [[three-million-safe-raise]]
+- [[keppel-poc]]
+- [[keppel-poc-extension]]
+- [[capital-raising]]
+- [[prime-radiant]]
+- [[dubai-investor-event]]
+- [[company-budget-forecast]]
+- [[janus-business-plan]]
+- [[singapore-expansion]]
+- [[malaysia-market-entry]]
 
 ## Sources
 

@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:06Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.87

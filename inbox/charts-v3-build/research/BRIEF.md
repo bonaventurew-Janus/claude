@@ -1,3 +1,15 @@
+---
+type: source
+source_type: brief
+title: "Scoring brief - Janus Digital competitor comparison v3"
+slug: charts-v3-competitor-scoring-brief
+created: 2026-09-20
+captured_by: bonaventure-wong
+audience: department
+dept_scope: [office-of-ceo]
+sensitivity: dept
+---
+
 # Scoring brief — Janus Digital competitor comparison v3 (20 Sep 2026)
 
 You are re-verifying competitor scores for a client-facing comparison chart. Everything you

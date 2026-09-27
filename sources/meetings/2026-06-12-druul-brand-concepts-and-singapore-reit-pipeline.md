@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: Bonaventure / Andrew - discuss Druul proposals
 related: [2026-06-10-druul-creative-presentation, 2026-06-11-branding-concept-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-proposals]
 parent_meeting: 2026-06-10-druul-creative-presentation
+meeting_qa_blocked_count: 1
+meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_score: 0.9
+meeting_qa_blocked_on: topic_merge
+meeting_qa_version: 1
+meeting_qa_status: awaiting-curator
 ---
 
 # Druul Brand Concepts and Singapore REIT Pipeline
@@ -235,3 +241,15 @@ Bonaventure Wong and Andrew Soane covered two subjects: the Singapore REIT busin
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTX3JP2802KYSWVX6BFCXHRW)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: Digest is high-fidelity against the transcript (100-plus REITs, master/slave language, 70/30 split direction, Michael's Apple comment, glass-layer motif all verified verbatim). Almost all proposed decisions/questions/lessons already exist as vault pages from a prior applier pass. Two issues found: a byte-identical duplicate lesson page, and a likely duplicate decision pair spanning two consecutive days that should be reviewed for merge rather than kept as two separate decision records.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - archive_noise: lessons/choose-brand-systems-for-in-house-reproducibility-4f4489 (0.95)
+- Rejected noise:
+  - action: Aside during a digression about gradients; no owner, date or business outcome. Correctly excluded by the parser already; confirming this stays out of the graph.
+- Review required:
+  - topic_merge: decisions/lead-with-concept-one.md and decisions/druul-concept-1-creative-direction.md - Possible duplicate decision records for the same Concept-1-lead choice, dated 2026-06-11 and 2026-06-12 respectively. A human (or a higher-confidence later pass) should decide whether to merge into one canonical decision page or keep as a leaning-then-confirmation pair.

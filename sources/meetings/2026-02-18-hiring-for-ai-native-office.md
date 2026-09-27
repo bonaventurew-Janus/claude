@@ -20,10 +20,10 @@ decisions: [ai-office-first-hire-not-senior, ai-office-hire-requirements, develo
 action_items_count: 2
 confidence_overall: high
 original_title: hiring for AI Native office
-meeting_qa_status: pass
-meeting_qa_score: 0.93
+meeting_qa_status: revise
+meeting_qa_score: 0.9
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-26T13:26:57Z
+meeting_qa_at: 2026-09-27T08:30:05Z
 ---
 
 # Hiring for the AI-Native Office
@@ -129,32 +129,13 @@ Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KHQNXA2ZRENDQQRWJAV2X3NZ)
 
 ## Meeting QA Enrichment
-- Status: pass
-- Quality score: 0.93
-- Rationale: Re-reviewed the reparsed digest line by line against the raw Fireflies transcript fetched this run. Every evidence quote is verbatim with the correct speaker prefix; every decision, finding, action, open question and blocker traces to a real transcript passage; nothing is attributed to the wrong speaker and nothing is invented. The reparse also handles the two transcript defects correctly - it excludes the negation-dropped line 'That's something you can really automate' from evidence while still recording the meaning Michael clearly intended, and it never quotes the garbled fragments ('So we need a commuter', 'It has to be undock'). Against the previously published note the reparse adds four substantive items the first pass missed: Michael's concrete binary first filter (does it integrate with Google), his mechanism for why PDF fails (parsers fall back on image recognition while Word encodes heading levels), the SaaS-background disqualifier surfacing in the financial-control shortlist, and the headline-led scanning rationale behind the investment one-pager. It also fixes the one real defect the previous QA pass identified: both lessons this meeting produces already exist in the vault, so this digest sets promote_to_lesson false and links the existing lesson slugs instead of minting a third copy. The digest is faithful and complete on its merits; remaining recommendations are vault-hygiene links and the archival of the earlier double-apply duplicates, not repairs to the digest.
+- Status: revise
+- Quality score: 0.9
+- Rationale: Re-verified the full digest against the raw transcript line by line: all five decisions, all findings, both action items, this-week items, long-horizon items, the blocker, and both open questions match the transcript with no fabrication or misattribution. All five decision pages and the four tool-mention vendor/person pages exist except one. The note's own content is now solid, but the vault-level defect the prior verdict named is not actually resolved: the hash-suffixed duplicate lesson pages still exist alongside their canonical twins, and a new phantom wikilink was found ([[microsoft-word]] has no target page anywhere in the vault). These are bounded, mechanical fixes, not a re-parse of the note itself.
 - Transcript coverage: full
-- Applied:
-  - linked lessons/tool-evaluation-is-the-human-bottleneck.md to sources/meetings/2026-02-18-hiring-for-ai-native-office.md
-  - linked lessons/llm-document-workflows-avoid-pdf-source.md to sources/meetings/2026-02-18-hiring-for-ai-native-office.md
-  - linked projects/janus-digital-hiring-plan.md to sources/meetings/2026-02-18-hiring-for-ai-native-office.md
-  - linked concepts/ai-native-office-hiring.md to sources/meetings/2026-02-18-hiring-for-ai-native-office.md
 - Recommended knowledge updates:
-  - archive_noise: lessons/tool-evaluation-is-the-human-bottleneck-870549 (0.92)
-  - archive_noise: lessons/llm-document-workflows-avoid-pdf-source-597418 (0.92)
-  - link_only: lessons/tool-evaluation-is-the-human-bottleneck (0.9)
-  - link_only: lessons/llm-document-workflows-avoid-pdf-source (0.9)
-  - link_only: projects/janus-digital-hiring-plan (0.85)
-  - enrich_existing: concepts/ai-native-office-hiring (0.85)
-  - enrich_existing: people/shanley (0.75)
-  - link_only: vendors/microsoft-office (0.7)
-  - defer_review: concepts/weighted-candidate-scorecard (0.5)
+  - archive_noise: lessons/llm-document-workflows-avoid-pdf-source-597418 (0.95)
+  - archive_noise: lessons/tool-evaluation-is-the-human-bottleneck-870549 (0.95)
+  - link_only: vendors/microsoft-office (0.75)
 - Rejected noise:
-  - finding: Individual candidate and personal-circumstance detail about named external people, incidental to this meeting's subject. It belongs in the recruiting record, not in durable department knowledge.
-  - finding: Personal health remark with no operational consequence beyond the JD timing already captured.
-  - question: Asked and answered within the meeting; no durable knowledge value.
-  - decision: It qualifies the existing hire-requirements decision and is already recorded as a long-horizon entry; a separate page would fragment one choice across two records.
-  - finding: The negation was lost in transcription - the immediately following sentences state that you actually have to use the tool as a human. Quoting it would invert the meeting's central finding.
-  - blocker: Meeting logistics, not a blocker on any project, decision or person.
-- Review required:
-  - person_merge: people/shanley.md - This meeting establishes Shanley as an external tech recruiter. The same stub also cites the 2026-04-30 CCO interview, where the attendee string reads 'shanley-lucasash'. Confirm whether that is the same person before merging the two contexts into one profile; do not auto-merge on the partial name match.
-  - other: lessons/ - The duplicate hash-suffixed lesson pattern is not confined to this meeting - lessons/volume-hiring-needs-one-benchmarked-screen-2f77d8 and lessons/legacy-services-unit-caps-ai-native-margins-f0e837 pair with unsuffixed twins in the same way. This looks like a systemic double-apply artifact and warrants a vault-wide sweep rather than two one-off archives.
+  - finding: Off-topic personal banter and a different hiring thread (financial control candidates), not durable AI-Native Office knowledge; correctly excluded from the digest.

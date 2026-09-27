@@ -22,7 +22,7 @@ action_items_count: 4
 confidence_overall: high
 original_title: "Jun 29, 02:13 PM"
 meeting_qa_score: 0.74
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:05Z
 meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

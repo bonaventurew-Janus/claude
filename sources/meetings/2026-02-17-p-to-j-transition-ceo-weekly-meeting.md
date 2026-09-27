@@ -25,7 +25,7 @@ related: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
 meeting_qa_blocked_count: 3
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-26T13:24:43Z
+meeting_qa_at: 2026-09-27T08:30:05Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "privacy, topic_merge"

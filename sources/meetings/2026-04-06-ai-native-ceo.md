@@ -20,6 +20,12 @@ topics: [ai-native-operations, linear-registry, notion-logging, claude-skills, s
 decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold-ai-office-help-on-xero-one-week, 2026-04-06-n8n-and-nemo-claw-for-automation-and-agents]
 action_items_count: 0
 confidence_overall: high
+meeting_qa_blocked_count: 3
+meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_score: 0.8
+meeting_qa_blocked_on: "other, topic_merge"
+meeting_qa_version: 1
+meeting_qa_status: awaiting-curator
 ---
 
 # AI Native - CEO
@@ -32,7 +38,6 @@ confidence_overall: high
 ---
 
 ## Summary
-
 Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the operating stack (Google + Anthropic core, with n8n for workflow automation and NeMo Guardrails / Nemo Claw for enterprise agents), and the two systems of record now in use — Linear (53 tools/issues tracked in an AI Registry, plus an AIP projects board) and a Notion operations notebook that logs every standup. He demonstrated the AI-native loop: daily standups are transcribed via Fireflies, a custom Claude skill pulls the transcript, updates Linear, and keeps a running Notion log in about five minutes. Bonaventure pushed the conversation toward the bigger goal: not just capturing transcripts but turning them into actionable, correctly-routed tasks distributed across departments (finance, marketing, C-suite) while respecting confidentiality boundaries, with Slack as the eventual single front-end that hides the underlying tool complexity. They agreed Michael and Jehad will keep being the guinea pigs, extend the methodology to the weekly CEO meeting, and run a town-hall mini-project to showcase AI-native capability to the wider org. On Xero/Airwallex: Bonaventure asked the AI Office to hold off helping the finance setup for one week while the structure is populated; Airwallex begins handling outbound payments this week. Michael also flagged Artefact, a finance-focused AI/ERP layer that sits on top of Xero, as worth a deeper look.
 
 ## Decisions
@@ -123,3 +128,17 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM5F6ZJK)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: Content is faithful to the transcript and well-organized (decisions, findings, long-horizon items, open questions, tool mentions all check out against the recording), so this clears the quality backlog. But the frontmatter `summary` field is truncated mid-word and needs a repair, one attendee is a WeWork conference-room device carried as a person, and the vault already has a duplicate Asana decision page plus a corrupted sibling of one of this meeting's own decision pages that both need human review.
+- Transcript coverage: full
+- Applied:
+  - repaired meeting summary from transcript-aware QA
+- Recommended knowledge updates:
+  - defer_review: people/dxb-wework-cr02-ideahub (0.9)
+- Review required:
+  - other: people/dxb-wework-cr02-ideahub.md - Conference-room/device resource stub carried under the people/ namespace and wikilinked as a meeting attendee across four meetings. Should be retyped out of type: person (e.g. into a resources/devices entity) or otherwise handled by a maintainer; this pass will not merge, delete, or retype it.
+  - topic_merge: decisions/asana-stays-outside-ai-registry.md vs decisions/asana-not-ai-tool-excluded-from-registry.md - Duplicate decision pages for the same 2026-04-06 Asana-registry call. Needs a human decision on which slug is canonical and how to redirect/merge the other.
+  - other: decisions/hold-ai-office-help-on-xero-one-week.md - Existing page's title and decision text contain an injected fragment '2026-06-09-finance' (e.g. 'Hold AI Office support for Xero/2026-06-09-finance setup by one week') that does not appear in this meeting's evidence and looks like cross-contamination from an unrelated finance-dated meeting slug during a prior enrichment pass. The current digest's version of this decision is clean; the vault page needs manual text cleanup.
