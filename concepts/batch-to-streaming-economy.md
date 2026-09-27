@@ -3,6 +3,7 @@ type: concept
 title: "Batch-to-Streaming Economy"
 slug: batch-to-streaming-economy
 created: 2026-09-27
+captured_by: bonaventure-wong
 updated: 2026-09-27
 status: active
 audience: department

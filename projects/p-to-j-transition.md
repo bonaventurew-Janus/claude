@@ -8,7 +8,7 @@ updated: 2026-09-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-08-janus-digital-transition-singapore-sync, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-08-janus-digital-transition-singapore-sync, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-27-certification-programme-ceo-sync, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]
 related: [euclid-wong, rosa-wu, china-rd-team]
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,4 @@ Complete the transition from the previous Persegi-era leadership and technical s
 - [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md`

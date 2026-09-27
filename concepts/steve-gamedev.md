@@ -8,8 +8,14 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
+sources: [2026-09-08-ceo-platform-bim-productisation-strategy, 2026-06-04-catch-up]
 ---
 
 # Steve Gamedev
 
 _Auto-stub created because another page linked to this slug._
+
+## Sources
+
+- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`

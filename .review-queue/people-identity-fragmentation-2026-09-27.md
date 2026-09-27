@@ -129,3 +129,10 @@ pages. They should be deleted or moved out of `people/`, and the applier should
 stop creating them. See the matching `run-issues.jsonl` entry for the underlying
 capture fault: every meeting held in those rooms is transcribed with all speech
 attributed to the room account, so nothing in it can be owned.
+
+### 6. `emmanuel-ignite-selection` → fold into `emmanuel-ignite`
+Found during the post-run lint. `people/emmanuel-ignite-selection.md` is an empty stub
+(`sources: []`, `title: emmanuel-ignite-selection` — the slug used as a title).
+`people/emmanuel-ignite.md` is the same recruiter, titled "Emmanuel (Ignite Selection)",
+now filled from three sources. `merge-people-exact.py` will not match them because one
+title is a slug and the other is a human name. Keep `emmanuel-ignite`.

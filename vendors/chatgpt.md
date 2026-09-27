@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-10-steve-gray-role-platform-strategy-equity, 2025-11-17-janus-digital-group-meeting, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-05-05-singapore-market, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-21-russia-market-pitch-ceo-ai-office-sync]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-10-steve-gray-role-platform-strategy-equity, 2025-11-17-janus-digital-group-meeting, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-05-05-singapore-market, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-04-13-marketing-onboarding-go-to-market-strategy]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -32,3 +32,4 @@ confidence: 0.5
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
 - [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

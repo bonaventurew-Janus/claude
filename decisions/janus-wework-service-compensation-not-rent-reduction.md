@@ -36,3 +36,7 @@ WeWork had pre-empted the conversation by stating no landlord concession exists 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`

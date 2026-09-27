@@ -36,3 +36,7 @@ A single bundled POC makes every feature stand or fall together and gives Keppel
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md`

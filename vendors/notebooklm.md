@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-04-13-marketing-onboarding-go-to-market-strategy]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ NotebookLM is a tool Janus's incoming marketing lead [[andrew-soane]] is experim
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
 - [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

@@ -36,3 +36,7 @@ Capital is not the constraint - relationships, validation and market access are 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

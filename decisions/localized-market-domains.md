@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [localize-entities-per-market]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ AI is data-sovereignty sensitive, so to win critical-infrastructure business eac
 ## Sources
 
 - [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
+sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ As of 2026-07-27, Andrew Soane walked Bonaventure Wong through the rebuilt site 
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 
 ---
 

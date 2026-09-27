@@ -36,3 +36,7 @@ Keppel asked to push the POC from end of June to end of the year without any new
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md`

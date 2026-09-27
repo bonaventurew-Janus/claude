@@ -36,3 +36,7 @@ Michael and the team met Salesforce and came away with a flat rejection on both 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

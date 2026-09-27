@@ -3,6 +3,7 @@ type: concept
 title: "Consolidated Trial Balance"
 slug: consolidated-trial-balance
 created: 2026-09-27
+captured_by: bonaventure-wong
 updated: 2026-09-27
 status: active
 audience: department

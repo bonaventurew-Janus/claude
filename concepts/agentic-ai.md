@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, janus-ai-native-video-script]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, janus-ai-native-video-script, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: []
 captured_by: claude
 ---
@@ -34,3 +34,7 @@ It's the differentiator Janus uses to position itself against incumbents like JL
 - `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
 
 ## Related
+
+## Sources
+
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-08-samer-geissah-investor-advisory-intro, sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md]
+sources: [2026-09-08-samer-geissah-investor-advisory-intro, sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [2026-09-26-guan-ong-singapore-investment-catch-up]
 audience: ceo-only
 sensitivity: dept
@@ -41,3 +41,4 @@ Bonaventure Wong is deliberately managing dilution so the founder is not left wi
 ## Sources
 
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

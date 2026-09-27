@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 owner_inferred: true
 owner_inference_reason: "Fireflies returned unlabelled speakers for this recording, so the recovery pass declined to attribute from the transcript. Owner set to the CEO/vault owner, who convened the meeting, to satisfy the decision schema. VERIFY AND CORRECT if another person owned this."
-sources: [2026-01-01-persagy-partnership-janus-global-structure]
+sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: []
 audience: ceo-only
 sensitivity: dept
@@ -42,3 +42,4 @@ The figure was raised from three to five million after talking to the market and
 ## Sources
 
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

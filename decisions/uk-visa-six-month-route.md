@@ -36,3 +36,7 @@ The agent Bonaventure met advised against an aggressive first application; a six
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md`

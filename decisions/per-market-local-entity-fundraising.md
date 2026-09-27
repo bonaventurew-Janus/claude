@@ -6,7 +6,7 @@ created: 2026-06-26
 updated: 2026-06-26
 departments: [office-of-ceo]
 status: resolved
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: []
 audience: ceo-only
 sensitivity: dept
@@ -40,3 +40,4 @@ The group contributes the model, tech stack, know-how and management to each mar
 ## Sources
 
 - [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

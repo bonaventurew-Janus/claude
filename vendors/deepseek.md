@@ -6,7 +6,7 @@ created: 2025-12-08
 updated: 2025-12-08
 status: active
 confidence: low
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-01-01-wanda-saas-deal-white-label-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-09-08-samer-geissah-investor-advisory-intro]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-01-01-wanda-saas-deal-white-label-strategy, 2026-01-01-persagy-partnership-janus-global-structure, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 - [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-07-advisor-market-contingency-tech-org-design]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [uk-expansion, emphasize-singapore-uk-pause-uae]
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Decentralizing per market insulates the business from cross-border political ris
 
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

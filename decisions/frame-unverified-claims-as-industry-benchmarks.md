@@ -36,3 +36,7 @@ Round Hill supplied no operating data for the Manchester property, so every perc
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

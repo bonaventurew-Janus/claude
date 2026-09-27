@@ -36,3 +36,7 @@ A non-technical user has already broken the system once by working directly agai
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

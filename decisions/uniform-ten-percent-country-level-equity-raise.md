@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Singapore closed 5M from a single family-office investor at 10%, which validated
 ## Sources
 
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

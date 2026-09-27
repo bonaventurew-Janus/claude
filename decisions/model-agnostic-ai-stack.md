@@ -36,3 +36,7 @@ The AI Office treats other departments as internal clients and deploys agents in
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

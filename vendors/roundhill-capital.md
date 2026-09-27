@@ -6,7 +6,7 @@ created: 2026-04-21
 updated: 2026-04-21
 status: active
 confidence: low
-sources: [2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-21-marketing, 2026-04-08-cco-interview-brian-mort-first-round]
+sources: [2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-21-marketing, 2026-04-08-cco-interview-brian-mort-first-round, 2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
 - [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
 - [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`

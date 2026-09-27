@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-05-patrimium-family-office-partner-pitch]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-06-11-meeting-discussion-with-jon]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -27,3 +27,5 @@ Azure appears as a cloud option for certain markets rather than the primary plat
 - [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-06-ai-native-ceo]
+sources: [2026-04-06-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -18,3 +18,4 @@ Antigravity is a Google development environment / IDE that has been configured f
 ## Sources
 
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`

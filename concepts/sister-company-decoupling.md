@@ -3,6 +3,7 @@ type: concept
 title: "Sister Company Decoupling"
 slug: sister-company-decoupling
 created: 2026-09-27
+captured_by: bonaventure-wong
 updated: 2026-09-27
 status: active
 audience: department

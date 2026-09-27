@@ -36,3 +36,7 @@ Incumbent management contracts run 15 to 20 years, so head-on competition is not
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

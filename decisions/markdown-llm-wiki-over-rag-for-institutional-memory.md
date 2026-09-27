@@ -36,3 +36,7 @@ Michael Bruck had previously played with RAG and found it 'very dull' — semant
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
