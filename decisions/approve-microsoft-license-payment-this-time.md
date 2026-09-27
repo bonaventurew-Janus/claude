@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-you-approval-is-required-for-payment]
+sources: [2026-04-09-dubai-office-microsoft-license-approval]
 related: [microsoft, microsoft-365]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ He approved 'at this time' to unblock the immediate need, but flagged that the t
 
 ## When
 
-2026-04-09 · meeting [[2026-04-09-you-approval-is-required-for-payment]] · decided by [[bonaventure-wong]]
+2026-04-09 · meeting [[2026-04-09-dubai-office-microsoft-license-approval]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ He approved 'at this time' to unblock the immediate need, but flagged that the t
 
 ## Sources
 
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

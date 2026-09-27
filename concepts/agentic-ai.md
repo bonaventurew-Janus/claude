@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-09-jll-ceo, janus-ai-native-video-script]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, janus-ai-native-video-script]
 related: []
 captured_by: claude
 ---
@@ -30,7 +30,7 @@ It's the differentiator Janus uses to position itself against incumbents like JL
 
 ## Evidence
 
-- `sources/meetings/2026-04-09-jll-ceo.md`
+- `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
 - `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
 
 ## Related

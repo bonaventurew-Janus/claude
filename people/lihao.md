@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-jll-ceo, 2026-05-22-stanley, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-05-22-stanley, 2026-05-11-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,7 @@ As of 2026-05-22, Lihao is described as an ADIA contact who wants to join meetin
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
   - Evidence: o through layered introductions (via PAG as GP and its portfolio companies); a contact at Lihao reportedly has another ~1,000 department stores to route to Janus, partly because Ja
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

@@ -7,7 +7,7 @@ updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-jll-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,5 +31,5 @@ As of 2026-04-03, Bloxham is not yet a direct Janus contact — he was named by 
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
 - [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`

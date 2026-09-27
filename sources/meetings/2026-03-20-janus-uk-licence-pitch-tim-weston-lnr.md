@@ -1,7 +1,7 @@
 ---
 type: source
 source_type: meeting
-title: Janus UK Licence Pitch - Tim Weston (LNR)
+title: "bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled"
 slug: 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr
 created: 2026-03-20
 captured_by: bonaventure-wong
@@ -13,17 +13,16 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-26T13:30:47Z"
+parsed_at: "2026-09-27T08:17:19Z"
 parser_version: 5
 summary: "Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a real-estate/technical contact evaluating it on behalf of Richard (of LNR/Reuben brothers circle), who had floated taking a UK/Europe licence"
 topics: [janus-pitch, uk-market-entry, digital-twin, building-energy-optimization, outcome-based-pricing, data-sovereignty, go-to-market, family-office]
 decisions: []
 action_items_count: 2
 confidence_overall: high
-original_title: "bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled"
 ---
 
-# Janus UK Licence Pitch - Tim Weston (LNR)
+# bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled
 
 **Date:** 2026-03-20
 **Attendees:** [[bonaventure-wong]], [[tim-weston]]
@@ -103,6 +102,8 @@ Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus buil
 - Vendor: [[aws]] — cloud host for per-market models
 - Vendor: [[tencent]] — largest shareholder of the China sister company
 - Vendor: [[sequoia]] — largest shareholder of the China sister company
+- Concept: [[digital-twin]] — core 'MRI of the building' product concept
+- Concept: [[outcome-based-pricing]] — 30%-of-savings commercial model
 
 ---
 

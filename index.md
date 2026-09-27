@@ -60,7 +60,7 @@ _Updated: 2026-09-06_
 - [claude](vendors/claude.md) — Claude is Anthropic's AI model and product family, and the core AI vendor underpinning Janus's AI-native operating model.… [active, 0.5]
 - [claude-code](vendors/claude-code.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [claude-cowork](vendors/claude-cowork.md) — Claude Cowork is the primary agent interface the AI Office uses to chat with and operate the [[prime-radiant]]… [active, 0.5]
-- [claude-projects](vendors/claude-projects.md) — Claude Projects is the Claude feature/platform Janus uses to house marketing assets, discussed during the [[2026-04-09-jll-ceo]] onboarding briefing… [active, 0.5]
+- [claude-projects](vendors/claude-projects.md) — Claude Projects is the Claude feature/platform Janus uses to house marketing assets, discussed during the [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] onboarding briefing… [active, 0.5]
 - [cloudflare](vendors/cloudflare.md) — Cloudflare is a web infrastructure and hosting provider. It surfaced in the [[2026-05-19-it-meeting]] as a candidate host for… [active, 0.5]
 - [cordell](vendors/cordell.md) — Vendor stub. Replace this notice with real content as you learn more [active, low]
 - [cpf](vendors/cpf.md) — CPF (the Central Provident Fund) is Singapore's mandatory statutory contribution scheme for employees, surfaced as an operational item… [active, 0.5]

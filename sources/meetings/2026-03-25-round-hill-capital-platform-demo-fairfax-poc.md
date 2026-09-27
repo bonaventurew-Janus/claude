@@ -21,8 +21,8 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 original_title: RHC / Janus
-related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-manchester-asset, 2026-04-20-roundhill-proposal]
-child_meetings: [2026-04-08-manchester-asset, 2026-04-20-roundhill-proposal]
+related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-roundhill-proposal]
+child_meetings: [2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-roundhill-proposal]
 meeting_qa_at: 2026-09-26T13:24:43Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
@@ -148,7 +148,7 @@ Bonaventure Wong ran Round Hill Capital (Tom France, Ollie Bowring) through a li
 ## Related meetings
 
 - related: [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — the same 25 March Round Hill call captured by a second Fireflies recording (a different fireflies_id); this recording starts mid-way through the live platform demo and the two transcripts share an identical closing exchange, so the other note holds the opening pitch and this one the demo, pricing, Fairfax POC and partnership discussion
-- dedicated-follow-up: [[2026-04-08-manchester-asset]] — the internal session assessing the Manchester asset that Tom France put forward here as a possible POC and case study
+- dedicated-follow-up: [[2026-04-08-round-hill-manchester-asset-brief]] — the internal session assessing the Manchester asset that Tom France put forward here as a possible POC and case study
 - dedicated-follow-up: [[2026-04-20-roundhill-proposal]] — the internal prep session for the written Round Hill proposal that Tom France requested in this meeting
 
 ---

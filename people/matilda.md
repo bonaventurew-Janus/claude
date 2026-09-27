@@ -7,7 +7,7 @@ updated: 2026-04-09
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-jll-ceo]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 ## Sources
 
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-26T13:24:12.567660+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-04-08-dxb-room-capture-license-approval-request]
+sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-04-08-dxb-room-capture-license-approval-request]]
+- [[2026-04-08-it-ops-approval-request-candidate-assessment]]

@@ -3,7 +3,7 @@ type: person
 title: sunshinev@janusd.com
 slug: sunshinev-janusd-com
 created: 2026-07-29
-updated: 2026-07-29
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,35 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: d01b35058958129a
 ---
-# sunshinev@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# sunshinev@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+As of 2026-08-31, this mailbox resolves to Sunshine Vundisa, an Executive Assistant in Janus's Executive Office (office-of-ceo department). The attendee lines of the 2026-08-31, 2026-08-24 and 2026-07-13 townhalls each list both `sunshinev@janusd.com` and `[[sunshine-v]]` together, confirming this address and the existing [[sunshine-v]] profile ("Sunshine Vundisa") describe the same individual — the vault currently carries two separate person pages for one employee.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus employee, Executive Office / office of the CEO.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The sources backlinking to this specific page show Sunshine attending company-wide townhalls (data-as-capital/AI-native definition; Singapore pipeline and global hiring; Keppel buy-in and UK pipeline hiring; Morgan Stanley PE partnership and new joiners) and a hiring interview (Country Head of Commercial, Singapore — second interview with candidate Ivan Seah), consistent with an executive-assistant/administrative-support role that attends leadership meetings and hiring interviews rather than driving their substantive content. None of the sources backlinking to this page record Sunshine speaking or making a decision; the richer picture of the role (training & culture work with Wissam Essadki, following up on board signing authority for Joyce Woo) is sourced instead under the [[sunshine-v]] slug.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Internal teammate who sits in the CEO's office and recurs across the townhall cadence and hiring pipeline tracked in this vault. See [[sunshine-v]] for the fuller sourced picture of this person's remit, captured under the resolved slug.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[sunshine-v]] — same person; the resolved profile with fuller sourcing
+- [[joyce-woo]] — Janus Singapore CEO, referenced across the shared townhalls and named as the next interview stage in the shared Ivan Seah session
+- [[bonaventure-wong]] — meeting host/interviewer across the shared townhalls and the Ivan Seah interview
+- [[ivan-seah]] — external candidate interviewed in the shared Country Head of Commercial (SG) session
+- [[wissam-e]] — recurring co-attendee across the shared townhalls
 
 ## Sources
 

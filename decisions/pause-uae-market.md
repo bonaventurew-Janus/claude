@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
 related: [pause-uae-emphasize-singapore-uk, emphasize-singapore-uk-pause-uae, pause-uae-market-redeploy-capital]
 audience: department
 captured_by: bonaventure-wong
@@ -39,4 +39,4 @@ Customers in the UAE are not ready following the six-week geopolitical disruptio
 ## Sources
 
 - [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
+- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`

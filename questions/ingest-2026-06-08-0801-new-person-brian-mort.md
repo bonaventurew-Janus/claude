@@ -8,7 +8,7 @@ status: resolved
 owner: bonaventure-wong
 audience: [department]
 captured_by: bonaventure-wong
-sources: [2026-04-08-interview-for-the-role-of-cco-brian-mort-online]
+sources: [2026-04-08-cco-interview-brian-mort-first-round]
 ---
 ## Answer
 

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-manchester-asset]
+sources: [2026-04-08-round-hill-manchester-asset-brief]
 related: [round-hill-capital, uk-expansion]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The team has an evaluation structure for apartment operating income and cost but
 
 ## When
 
-2026-04-08 · meeting [[2026-04-08-manchester-asset]] · decided by [[bonaventure-wong]]
+2026-04-08 · meeting [[2026-04-08-round-hill-manchester-asset-brief]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The team has an evaluation structure for apartment operating income and cost but
 
 ## Sources
 
-- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: theresa-wong
 decided_by: andrew-soane
-sources: [2026-04-09-jll-ceo]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
 related: [build-marketing-on-company-claude-account, focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -32,7 +32,7 @@ Lawyers advised that the marketing executive title does not require degree attes
 
 ## When
 
-2026-04-09 · meeting [[2026-04-09-jll-ceo]] · decided by [[andrew-soane]] · owned by [[theresa-wong]]
+2026-04-09 · meeting [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] · decided by [[andrew-soane]] · owned by [[theresa-wong]]
 
 ## Implications
 

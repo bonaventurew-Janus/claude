@@ -7,7 +7,7 @@ updated: 2026-03-12
 status: active
 confidence: low
 sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-04-07-advisor-market-contingency-tech-org-design, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
-related: [jamie-rubin, simon-rubin, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-04-09-jll-ceo, 2026-03-12-cmo-candidate-marketing-strategy-presentation]
+related: [jamie-rubin, simon-rubin, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

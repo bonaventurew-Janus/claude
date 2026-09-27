@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-jll-ceo]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
 related: [uk-expansion, pause-uae-market, focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Regional geopolitics in February stalled real-estate clients' investment in the 
 
 ## When
 
-2026-04-09 · meeting [[2026-04-09-jll-ceo]] · decided by [[bonaventure-wong]]
+2026-04-09 · meeting [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

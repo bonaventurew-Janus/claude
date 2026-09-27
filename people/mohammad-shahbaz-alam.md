@@ -7,7 +7,7 @@ updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]
+sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,4 +37,4 @@ The role as discussed is Dubai-based (initially in-office, with hybrid possible 
 
 ## Sources
 
-- [[2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm]] — `sources/meetings/2026-04-09-interview-for-the-role-of-slack-community-manager-mohamm.md`
+- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`

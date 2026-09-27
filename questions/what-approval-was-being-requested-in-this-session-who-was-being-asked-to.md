@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-26T08:27:36.845124+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-04-08-dxb-room-capture-license-approval-request, sources/meetings/2026-04-08-dxb-room-capture-license-approval-request.md]
+sources: [2026-04-08-it-ops-approval-request-candidate-assessment, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md]
 related: []
 answered_at: 2026-09-26T13:26:57Z
 ---
@@ -34,8 +34,8 @@ Owner confirmation from the requester (Euclid Wong or Andrey Timokhov) or from B
 ## Answer
 The approval being requested was sign-off on the Microsoft Office/Windows licence purchase for new machines, and it was being asked of Bonaventure Wong. It is no longer outstanding in its immediate form: the same three participants reconvened in the same Dubai room the following day, 2026-04-09, under the identical invite subject, and Bonaventure approved the payment 'at this time' while holding the broader purchase pending a proper review (decision: approve-microsoft-license-payment-this-time). The 8 April recording did not capture the substance because the room-device microphone produced only two minutes of usable audio. Residual follow-ups - two further RFQs, the Singapore-versus-local pricing justification and the OEM laptop option - live on the 2026-04-09 note, and the standing licence approval process was later formalised in microsoft-office-request-approval-process.
 
-Source: [[2026-04-08-dxb-room-capture-license-approval-request]]
+Source: [[2026-04-08-it-ops-approval-request-candidate-assessment]]
 
 ## Sources
 
-- [[2026-04-08-dxb-room-capture-license-approval-request]]
+- [[2026-04-08-it-ops-approval-request-candidate-assessment]]

@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-you-approval-is-required-for-payment]
+sources: [2026-04-09-dubai-office-microsoft-license-approval]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -19,4 +19,4 @@ In the 2026-04-09 procurement-approval discussion, the Dubai office ([[jdg-cr02]
 
 ## Sources
 
-- [[2026-04-09-you-approval-is-required-for-payment]] — `sources/meetings/2026-04-09-you-approval-is-required-for-payment.md`
+- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

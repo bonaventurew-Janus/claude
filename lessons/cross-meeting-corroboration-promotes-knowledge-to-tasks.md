@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, sources/meetings/2026-04-08-dxb-room-capture-license-approval-request.md]
-related: [fireflies, it-ops, monday-com, 2026-04-08-dxb-room-capture-license-approval-request]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md]
+related: [fireflies, it-ops, monday-com, 2026-04-08-it-ops-approval-request-candidate-assessment]
 confidence: high
 ---
 

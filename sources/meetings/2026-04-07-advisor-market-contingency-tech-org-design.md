@@ -1,7 +1,7 @@
 ---
 type: source
 source_type: meeting
-title: Advisor Call on Market Contingency and Tech Org Design
+title: Bonaventure/Ahmed
 slug: 2026-04-07-advisor-market-contingency-tech-org-design
 created: 2026-04-07
 captured_by: bonaventure-wong
@@ -13,17 +13,16 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-26T13:21:01Z"
+parsed_at: "2026-09-27T08:17:22Z"
 parser_version: 5
-summary: "Bonaventure briefed Ahmed Tewfik, an external advisor and ex-Apple AI leader, on how the company executed its geopolitical contingency plan after the Middle East conflict: capital was moved out of the UAE, the UAE local business is paused (framed as the market not being committed rather than the com"
-topics: [geopolitical-contingency, market-localisation, singapore-launch, uk-expansion, tech-org-structure, talent-sourcing, engineer-certification, streaming-capital]
-decisions: [pause-uae-emphasize-singapore-uk, localize-entities-per-market, hire-only-citizens-or-permanent-residents-per-country, certify-integrators-not-deploy-hardware, thailand-as-contingency-tech-hub, dedicated-senior-head-of-infrastructure]
-action_items_count: 1
+summary: "Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption: money was moved out of the UAE, the local UAE business is paused (market-not-committed, not company-not-committed), and the company is emphasizing Singapore (subscr"
+topics: [geopolitical-contingency, market-strategy, singapore, uk-expansion, tech-org-structure, ai-native, talent-sourcing, streaming-capital]
+decisions: [2026-04-07-pause-uae-emphasize-singapore-uk, 2026-04-07-localize-entities-per-market, 2026-04-07-certify-integrators-not-deploy-hardware]
+action_items_count: 0
 confidence_overall: high
-original_title: Bonaventure/Ahmed
 ---
 
-# Advisor Call on Market Contingency and Tech Org Design
+# Bonaventure/Ahmed
 
 **Date:** 2026-04-07
 **Attendees:** [[bonaventure-wong]], [[ahmed-tewfik]]
@@ -34,112 +33,81 @@ original_title: Bonaventure/Ahmed
 
 ## Summary
 
-Bonaventure briefed Ahmed Tewfik, an external advisor and ex-Apple AI leader, on how the company executed its geopolitical contingency plan after the Middle East conflict: capital was moved out of the UAE, the UAE local business is paused (framed as the market not being committed rather than the company withdrawing), and emphasis has shifted to Singapore and the UK. Singapore is operationally live with its own URL and AWS supporting Keppel, the subscription agreement is signed and funds land by month end; in the UK the investment committee process is complete and the principals want to meet after Easter. Bonaventure explained the deliberately decentralised, localised-per-market entity structure with two Singapore investors (a former Singapore president's son and the Far East Principal family) held on a roughly five-year horizon toward a probable dual listing on an as-yet-undecided pair of exchanges, plus a policy of hiring only citizens or permanent residents in each country office to avoid data-sovereignty exposure. On go-to-market he described certifying and training third-party system integrators and engineers rather than deploying proprietary hardware or headcount, evolving toward an 'Uber for engineers' on-demand marketplace fed by autonomous work orders from a digital twin, and a longer arc from proptech toward 'streaming capital' (moving markets from monthly to daily payments). The second half was advisory work on the technology C-suite: Ahmed endorsed a dedicated senior infrastructure owner and a model-agnostic AI function kept separate from software, argued engineering headcount should stay small as AI productivity rises (citing Cursor at over $1M revenue per employee), and pressed Bonaventure to add a dedicated product owner, leaving open whether Bonaventure should hold that role himself. A Thailand tech hub (five-year visa, about $200, WeWork, UAE nexus preserving zero-tax IP treatment) is bought as insurance but not exercised, to be activated if the conflict persists into July or August; talent sourcing is narrowed to two Chinese universities after multiple advisors ruled Singapore out as a technical talent pool.
+Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption: money was moved out of the UAE, the local UAE business is paused (market-not-committed, not company-not-committed), and the company is emphasizing Singapore (subscription agreement signed, funds in by end of month, operating independently with its own URL on AWS/Keppel) and the UK (investment committee complete, principals supportive post-Easter). Bonaventure described the deliberately decentralized-per-market, AI-native structure with two new Singapore investors (a former Singapore president's son and the Far East Principal family) held over a ~5-year horizon toward a likely dual IPO listing. He outlined a go-to-market that certifies/trains system integrators and engineers rather than deploying proprietary hardware, evolving toward an 'Uber for engineers' gig marketplace driven by autonomous work orders and a digital twin, and a longer arc moving from proptech toward 'streaming capital' (daily vs monthly payments). The bulk of the second half was an advisory discussion on how to structure the technology C-suite: Ahmed strongly endorsed a dedicated infrastructure leader and a model-agnostic AI function (distinct from software), and urged adding a dedicated product owner. A contingency tech hub in Thailand (5-year visa, nexus to UAE for zero-tax IP) is in play if the conflict continues into July/August, with talent sourcing focused on two Chinese universities (Tsinghua plus a newer DeepMind-founded one).
 
 ## Decisions
 
-- [[pause-uae-emphasize-singapore-uk]] — Pause UAE local business and emphasise Singapore and UK
-- [[localize-entities-per-market]] — Localise entities per market instead of investing into the holding company
-- [[hire-only-citizens-or-permanent-residents-per-country]] — Hire only citizens or permanent residents in each country office
-- [[certify-integrators-not-deploy-hardware]] — Certify and train third-party engineers instead of deploying own people or hardware
-- [[thailand-as-contingency-tech-hub]] — Choose Thailand as the contingency technical hub
-- [[dedicated-senior-head-of-infrastructure]] — Create a dedicated senior head of infrastructure in the technology C-suite
-
-## Action items
-
-- [ ] @bonaventure-wong Meet JLL global CEO in London on technology partnership
-  - Why: JLL's global HQ is courting the company as a technology partner and its chief strategist has already engaged with the asset-light 'Uber for engineers' framing. Converting this into a defined partnership opens a global real-estate channel across the ten target markets.
-  - Definition of done: London meeting held with the JLL global CEO and a written partnership position agreed, including the positioning of the platform as a brain that takes client data and returns outcomes rather than a deployed ecosystem.
-  - Depends / related: Depends on JLL global CEO availability in London, the UK market entry process, and the CMO engagement to articulate positioning. Related to the ten-markets expansion plan and the engineer certification go-to-market.
-  - Owner reasoning: First-person commitment by Bonaventure in the transcript; JLL's global headquarters is courting the company directly at CEO level, so the relationship sits with the CEO and is not delegable at this stage.
-  - Parent task hint: UK market entry and partnerships
-  - Dedupe search terms: JLL, London, technology partner, global CEO
-  - Evidence: Bonaventure Wong: The CEO is based in. In London. I going to meet him.
-
-## 🎯 This week
-
-- @bonaventure-wong Meet the supportive UK principals now that the investment committee process has concluded, in the post-Easter window they requested.
-- @Singapore entity Close out the Singapore funding: the signed subscription agreement's funds land by end of month and Singapore proceeds as an independent operation. (raised by @bonaventure-wong)
-- @Singapore office Continue hiring Singaporean nationals for the Singapore office while the local layoff wave is producing a high volume of inbound CVs. (raised by @bonaventure-wong)
+- [[2026-04-07-pause-uae-emphasize-singapore-uk]] — Pause UAE local business, emphasize Singapore and UK
+- [[2026-04-07-localize-entities-per-market]] — Localize entities per market rather than holding-company investment
+- [[2026-04-07-certify-integrators-not-deploy-hardware]] — Certify integrators/engineers instead of deploying own people or hardware
 
 ## 🏔️ Long horizon
 
-- Enter ten markets this year, using Singapore as the validation case and the UK as the serious proof point before opening Europe. (owner: @bonaventure-wong; horizon: year)
-- Hold family and individual investors rather than institutions on a roughly five-year horizon toward a probable dual listing, with the exchanges still undecided. (owner: @bonaventure-wong; horizon: year)
-- Evolve the certified-engineer base into an 'Uber for engineers' on-demand, outcome-based marketplace fed by autonomous work orders from the digital twin, with just-in-time parts delivery from e-commerce partners. (owner: @bonaventure-wong)
-- Move the company's positioning from proptech toward 'streaming capital', re-engineering client cap tables and capital deployment from department-level data rather than selling transformation programmes. (owner: @bonaventure-wong)
-- Work with the UAE and Singapore governments to shift utilities, banks and payroll from monthly to daily payment cycles, capturing the time-value-of-money delta as societal savings and as a company revenue share. (owner: @bonaventure-wong; horizon: year)
-- Structure the technology C-suite as four roles: infrastructure, platform, AI research, and a dedicated product owner who integrates them and owns shipping priorities. (owner: @bonaventure-wong; horizon: quarter)
-- Share or lend the company's local models to the UAE DWTC and the Singapore government in exchange for grants and funding, then scale approved applications across every market through the platform's existing key accounts. (owner: @bonaventure-wong; horizon: quarter)
-- Hold the Thailand contingency unexercised and re-assess as regional political changes are expected over the next four weeks. (owner: @bonaventure-wong; horizon: weeks)
+- Expand into 10 markets this year, using Singapore as validation and the UK as the serious proof point before broader European expansion. (owner: @bonaventure-wong; horizon: year)
+- Hold investors (former Singapore president's son, Far East Principal family) over a ~5-year horizon toward a likely dual IPO listing, exchange undecided (Hong Kong, Singapore, India, UK, or US). (owner: @bonaventure-wong; horizon: year)
+- Evolve the engineer model toward an 'Uber for engineers' on-demand, outcome-based gig marketplace driven by autonomous work orders, digital twins, and just-in-time parts delivery. (owner: @bonaventure-wong)
+- Move strategically from proptech toward 'streaming capital' — shifting markets like UAE and Singapore from monthly to daily payments to capture savings from the time value of money, and re-engineering company cap tables via department-level data. (owner: @bonaventure-wong)
+- Stand up a tech hub in Thailand (5-year visa, ~$200, WeWork, UAE nexus for zero-tax IP) as a contingency if the Middle East conflict continues into July/August. (owner: @bonaventure-wong; horizon: quarter)
+- Structure the technology C-suite around a senior head of (AI-native) infrastructure, a platform/product lead, and an AI research function, with a dedicated product owner Ahmed recommended adding. (owner: @bonaventure-wong)
+- Pursue becoming a technology partner to JLL (CEO based in London courting the company) and share/lend AI models to UAE (DWTC) and Singapore governments to scale the platform across markets. (owner: @bonaventure-wong; horizon: quarter)
 
 ## Findings
 
-- Singapore is operationally live: its own URL, AWS supporting Keppel, subscription agreement signed, funds expected by end of month, running as an independent business sharing only global AI-native R&D. (stated by @bonaventure-wong)
-- The company won the ADIA project covering 500 shopping malls, has roughly 1,000 department stores in scope next, and is being asked to potentially oversee ADIA's $300 billion real-estate portfolio in real time from Abu Dhabi. (stated by @bonaventure-wong)
-- The same building data is worth far more when surfaced to pension funds and asset owners than at operator or engineer level, which is the pricing logic behind the ADIA win. (stated by @bonaventure-wong)
-- Family-office and principal buyers engage on failing assets where they have exhausted conventional levers, not on already-profitable assets where optimisation is merely nice to have. (stated by @bonaventure-wong)
-- Most technical staff are based in Asia and are unwilling to relocate to the UAE because of the conflict, which is what forced the contingency hub plan. (stated by @bonaventure-wong)
-- Multiple independent advisors, including Lee Dung and university professors, say Singapore has no usable AI talent pool at this stage; Lee Dung is the fourth serious talent assessor to say so. (stated by @bonaventure-wong; confidence: medium)
-- Only two Chinese universities are considered viable AI talent sources: Tsinghua, ranked first, and a roughly three-year-old institution founded largely by professors who left Google DeepMind. The company already employs four Tsinghua PhDs. (stated by @bonaventure-wong)
-- English proficiency of directly hired Chinese PhDs is good but below native level; the UAE's tolerance of second-language English measurably accelerated their confidence and usage. (stated by @bonaventure-wong; confidence: medium)
-- Thailand offers a five-year visa issued within roughly a week for about $200 with a UAE nexus preserving zero-tax IP treatment; Malaysia was rejected because its equivalent visa runs only twelve months. (stated by @bonaventure-wong)
-- Singapore is experiencing a large layoff wave, possibly AI-driven and compounded by rising oil prices, leaving the company inundated with CVs for its local office. (stated by @bonaventure-wong; confidence: medium)
-- AI-native software companies such as Cursor are producing more than $1 million of revenue per employee, which Ahmed offered as the staffing benchmark for the engineering organisation. (stated by @ahmed-tewfik)
-- Ahmed's view is that the AI 'secret sauce' is fitting the model to the physical reality it interacts with, not training new foundation models; the AI function should therefore be model-agnostic and focused on grounding, inference cost and hallucination engineering. (stated by @ahmed-tewfik)
-- A model that is around 90% accurate still forces a human check on every recommendation, so accuracy targets must be set against whether the workflow can tolerate being wrong rather than against a headline score. (stated by @ahmed-tewfik)
-- The platform positions as a model-agnostic brain that unifies legacy building systems which do not talk to each other, ingesting around 10,000 real-time data points and micro-adjusting across them, and benchmarking against the market rather than against a single vendor's own data. (stated by @bonaventure-wong)
-- Ahmed reports that at Apple the infrastructure team also owned the tooling, including data-ingestion tools, and that software teams were integrated with AI teams while a separate software-only organisation also existed. (stated by @ahmed-tewfik)
-- AI research output is concentrated in China; Ahmed, who tracks publication sources, confirmed there is almost nothing coming from India. (stated by @ahmed-tewfik)
+- Singapore is operationally live with its own URL, AWS supporting Keppel, subscription agreement signed, and funds expected by end of month — running as an independent business. (stated by @bonaventure-wong)
+- The company won the ADIA project covering 500 shopping malls and is being asked to potentially oversee ADIA's ~$300B real estate portfolio in real time, with another ~1,000 department stores in scope. (stated by @bonaventure-wong)
+- Most technical staff are based in Asia and are reluctant to relocate to the UAE due to the conflict, threatening the technical team's continuity. (stated by @bonaventure-wong)
+- Top AI talent is concentrated in two Chinese universities — Tsinghua (#1) and a newer university (~3 years old) founded largely by ex-Google DeepMind professors; the company already has four Tsinghua PhDs. (stated by @bonaventure-wong)
+- Singapore is not a viable technical talent source per multiple advisors (incl. Lee Dung and local professors); visas for non-residents are very hard and cost of living is high. (stated by @bonaventure-wong; confidence: medium)
+- There is a large ongoing layoff wave in Singapore (possibly AI-driven, compounded by rising oil prices), so the company is inundated with CVs for its local office. (stated by @bonaventure-wong; confidence: medium)
+- AI-native software companies like Cursor are producing more than $1M revenue per employee, a benchmark Ahmed cited for how lean engineering staffing should be. (stated by @ahmed-tewfik)
+- Ahmed's view: software needs will shrink over time as AI raises productivity, so the engineering headcount should be kept small; the AI 'secret sauce' is fitting the model to physical reality, not training new foundation models. (stated by @ahmed-tewfik)
+- The company positions itself as a model-agnostic 'brain' that unifies legacy building systems (Honeywell, etc.), ingesting ~10,000 real-time data points and micro-adjusting across systems that don't otherwise talk to each other. (stated by @bonaventure-wong)
+- Every employee in each country office is hired as a citizen or permanent resident of that country to avoid data-sovereignty and privacy-law exposure. (stated by @bonaventure-wong)
 
 ## Open questions
 
-- Which exchanges should the company dual-list on when it reaches IPO? (raised by @ahmed-tewfik)
-- Where should the permanent technical hub sit, given that Thailand has no local talent pipeline, Singapore has an academic system but near-impossible visas and high cost of living, and the UAE remains the best environment but is exposed to the conflict? (raised by @ahmed-tewfik)
-- Should Bonaventure take the dedicated product-owner role in the technology organisation himself, or hire a separate person for it? (raised by @ahmed-tewfik)
-- Is the current Singapore layoff wave driven by AI adoption, and what does that imply for hiring and for the company's own positioning there? (raised by @bonaventure-wong)
+- Which exchange(s) will the company list on for its dual IPO (Hong Kong, Singapore, India, UK, or US)? (raised by @ahmed-tewfik)
+- Should the technical/tech hub be located in Thailand or Singapore, given Singapore's stronger academic/talent system versus its visa and cost-of-living constraints? (raised by @ahmed-tewfik)
+- How well can engineers hired directly from Chinese universities communicate in English to work with globally distributed teams? (raised by @ahmed-tewfik)
+- Should Bonaventure himself take the dedicated product-owner role in the tech org, or hire a separate person for it? (raised by @ahmed-tewfik)
 
 ## Blockers
 
-- Asia-based technical staff are unwilling to relocate to the UAE because of the conflict, which threatens continuity of the technical team and forced the contingency hub plan. (owner: @bonaventure-wong)
-- Singapore is unusable as the technical hub because visas for non-citizens and non-permanent residents are effectively unobtainable and cost of living is too high for this year. (owner: @bonaventure-wong)
+- Asia-based technical staff are unwilling to relocate to the UAE because of the conflict, which is forcing a contingency tech hub plan. (owner: @bonaventure-wong)
+- Singapore is impractical as a tech hub for non-resident hires due to near-impossible visas and high cost of living. (owner: @bonaventure-wong)
 
 ## Tool mentions
 
-- [[aws]] — hosting the independent Singapore operation supporting Keppel
-- [[amazon-bedrock]] — suggested by Ahmed as a model catalogue for swapping between available models (transcribed as 'Bread. Rock on. On Amazon')
-- [[cursor]] — cited as the revenue-per-employee benchmark for lean AI-native staffing
-- [[claude]] — named as an interchangeable model the AI function would optimise around and swap
-- [[qwen]] — named alongside Claude as an interchangeable model option (transcribed as 'Quinn')
-- [[openai]] — cited as lacking the field-specific connective layer the company builds between models and building systems
-- [[honeywell]] — cited as the legacy single-hardware vendor type the agnostic brain unifies and benchmarks against
-- [[wework]] — the immediate office solution for standing up the Thailand contingency hub
+- [[aws]] — hosting Singapore's independent operation supporting Keppel
+- [[amazon-bedrock]] — Ahmed suggested using a model-catalog service to swap between available models
+- [[cursor]] — cited as a $1M-revenue-per-employee benchmark for lean AI-native staffing
+- [[claude]] — named as one interchangeable model the AI function would optimize and swap
+- [[honeywell]] — cited as a legacy single-hardware vendor the company's agnostic brain unifies and benchmarks against
 
 ## Topics
 
 - geopolitical-contingency
-- market-localisation
-- singapore-launch
+- market-strategy
+- singapore
 - uk-expansion
 - tech-org-structure
+- ai-native
 - talent-sourcing
-- engineer-certification
 - streaming-capital
 
 ## Related
 
-- Person: [[lee-dung]] — talent advisor who ruled out Singapore and named the two Chinese universities; offered to help with selection
-- Person: [[simon-rubin]] — Rubin brothers principal in the UK, AI-sceptic pitched on capturing fifty years of judgement as legacy
-- Person: [[guang]] — cited from a dinner conversation as the source on the Singapore labour-market shift; name spelling unverified
-- Vendor: [[jll]] — global headquarters courting the company as technology partner; CEO in London, chief strategist engaged on the asset-light model
-- Vendor: [[adia]] — sovereign fund; 500-mall project won, 1,000 department stores next, $300B portfolio in scope
-- Vendor: [[keppel]] — Singapore client (Keppel Core) supported on AWS; asked for its own engineers to be trained rather than buying headcount
-- Vendor: [[rubin-brothers]] — UK family with the largest data centre holding; route into UK real-estate investment
-- Vendor: [[far-east-principal]] — second largest family real-estate group in Singapore, incoming investor in the Singapore entity
-- Vendor: [[dwtc]] — UAE government body in initial discussions on model sharing and grants
-- Vendor: [[tsinghua-university]] — primary AI talent source; four Tsinghua PhDs already employed
-- Project: [[rixos-core]] — worked example of second-generation sponsorship converting a sceptical first-generation principal
-- Concept candidate: Streaming Capital — defined in the call as shifting markets from monthly to daily payment cycles to capture the time value of money
+- Person: [[ahmed-tewfik]] — external advisor, ex-Apple, co-participant advising on tech org structure
+- Person: [[lee-dung]] — advisor cited on China/Singapore talent sourcing, offered to help select hires
+- Person: [[simon-rubin]] — Rubin brothers principal (UK data centre), AI-skeptic Bonaventure is pitching
+- Vendor: [[jll]] — global HQ/London CEO courting the company as a technology partner
+- Vendor: [[adia]] — sovereign fund; won 500-mall project, $300B real-estate portfolio in scope
+- Vendor: [[keppel]] — Singapore operation (Keppel Core) supported on AWS; requested engineer training
+- Vendor: [[tsinghua-university]] — top AI talent source; company has four Tsinghua PhDs
+- Vendor: [[dwtc]] — UAE government body in initial model-sharing/grant discussions
+- Concept: [[uber-for-engineers]] — proposed on-demand outcome-based engineer marketplace
+- Concept candidate: Streaming Capital — strategic shift from proptech toward daily-payment streaming economy
+- Concept: [[digital-twin]] — maps building systems to auto-generate engineer work orders
 
 ---
 

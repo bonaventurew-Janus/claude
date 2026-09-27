@@ -1,0 +1,39 @@
+---
+type: question
+title: "Why was the in-house leave application requested and built in the first place, a"
+slug: why-was-the-in-house-leave-application-requested-and-built-in-the-first
+created: 2026-06-17
+status: open
+audience: department
+captured_at: "2026-09-27T08:17:58.316188+00:00"
+captured_by: bonaventure-wong
+raised_by: bonaventure-wong
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
+related: []
+---
+
+# Why was the in-house leave application requested and built in the first place, and who asked for it?
+
+## Context
+
+The AI office built a leave tracker that IT will not support and that duplicates off-the-shelf Slack apps. IT was never consulted, and the builder's account is that it was built because it was fun and because someone asked. Bonaventure treated the origin of the request as the key evidence for designing the new software adoption process. If the request came from a business owner with a real requirement, the replacement must meet that requirement; if it originated inside the build team, the intake gate is the fix rather than the requirement. It is the test case that calibrates the whole adoption process.
+
+## Why This Matters
+
+If the request came from a business owner with a real requirement, the replacement must meet that requirement; if it originated inside the build team, the intake gate is the fix rather than the requirement. It is the test case that calibrates the whole adoption process.
+
+## Evidence
+
+> Bonaventure Wong [56:26]: Why this request was even asked. For them to build. That's a question.
+
+## Expected Answer
+
+A traced origin of the request from HR and the AI office, plus a statement of the feature set the business owner actually needed.
+
+## Answer
+
+Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]]

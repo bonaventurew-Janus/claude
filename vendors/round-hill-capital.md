@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-04-09-jll-ceo, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-manchester-asset, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-12-singapore-ceo, 2026-05-11-townhall, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-20-roundhill-proposal, 2026-04-13-marketing, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-round-hill-manchester-asset-brief, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-01-uk-second-market-plan-singapore-funding-close]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,12 +37,12 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
 - [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-04-09-jll-ceo]] — `sources/meetings/2026-04-09-jll-ceo.md`
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
 - [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
 - [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
 - [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
-- [[2026-04-08-manchester-asset]] — `sources/meetings/2026-04-08-manchester-asset.md`
+- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
