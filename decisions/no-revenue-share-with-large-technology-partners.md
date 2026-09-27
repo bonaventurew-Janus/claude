@@ -36,3 +36,7 @@ Brian argued that a PLM or consulting partner with thousands of customers could 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

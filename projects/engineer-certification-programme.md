@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff]
+sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,5 @@ Build "Janus Certified" — a certification pathway for external integrators and
 - [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
 - [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
 - [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

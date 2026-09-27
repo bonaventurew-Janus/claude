@@ -37,9 +37,9 @@ Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's conti
 
 ## Decisions
 
-- [[2026-04-07-pause-uae-emphasize-singapore-uk]] — Pause UAE local business, emphasize Singapore and UK
-- [[2026-04-07-localize-entities-per-market]] — Localize entities per market rather than holding-company investment
-- [[2026-04-07-certify-integrators-not-deploy-hardware]] — Certify integrators/engineers instead of deploying own people or hardware
+- [[pause-uae-emphasize-singapore-uk]] — Pause UAE local business, emphasize Singapore and UK
+- [[localize-entities-per-market]] — Localize entities per market rather than holding-company investment
+- [[certify-integrators-not-deploy-hardware]] — Certify integrators/engineers instead of deploying own people or hardware
 
 ## 🏔️ Long horizon
 
@@ -105,9 +105,7 @@ Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's conti
 - Vendor: [[keppel]] — Singapore operation (Keppel Core) supported on AWS; requested engineer training
 - Vendor: [[tsinghua-university]] — top AI talent source; company has four Tsinghua PhDs
 - Vendor: [[dwtc]] — UAE government body in initial model-sharing/grant discussions
-- Concept: [[uber-for-engineers]] — proposed on-demand outcome-based engineer marketplace
 - Concept candidate: Streaming Capital — strategic shift from proptech toward daily-payment streaming economy
-- Concept: [[digital-twin]] — maps building systems to auto-generate engineer work orders
 
 ---
 

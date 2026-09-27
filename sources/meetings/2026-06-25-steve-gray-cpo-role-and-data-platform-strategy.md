@@ -21,7 +21,7 @@ decisions: [janus-does-not-sell-or-lease-client-properties, keppel-depth-over-sh
 action_items_count: 3
 confidence_overall: medium
 original_title: Catch up
-related: [2026-06-25-catch-up-a23d0e]
+related: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 ---
 
 # Steve Gray CPO Role and Data Platform Strategy
@@ -140,15 +140,13 @@ A 64-minute exploratory call between Bonaventure Wong (dialling in from the Janu
 - Vendor: [[tencent]] — Steve Gray's data-analytics track record there is the model Bonaventure wants applied to Janus's correlation work
 - Vendor: [[slack]] — cited as an example of a SaaS platform that cannot simulate what-if scenarios
 - Person: [[michael-bruck]] — pointed Steve at MCP and was due to speak with him immediately after this call
-- Concept: [[outcome-based-model]] — the commercial frame for the whole pricing discussion, targeting a 30 percent share of value created
 - Concept: [[green-mark]] — the five-year Singapore certification cycle Bonaventure contrasts with continuous verified reporting
-- Concept: [[uber-for-engineers]] — named as the evolution of the engineer certification programme into a marketplace
 - Concept: [[engineer-light]] — described as the successor model to asset-light property management
 - Project: [[engineer-certification-programme]] — certifying client engineering teams in electrical, HVAC and plumbing to connect to Janus, doubling as KYC and skills mapping
 
 ## Related meetings
 
-- related: [[2026-06-25-catch-up-a23d0e]] — Fireflies recorded the same conversation twice; meeting 01KVYK8KY5WTF0SZN7K1A23D0E started at 05:15 UTC and its opening lines are verbatim identical to this recording at the 15-minute mark, so it is an overlapping partial duplicate of this 64-minute capture rather than a separate meeting
+- related: [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — Fireflies recorded the same conversation twice; meeting 01KVYK8KY5WTF0SZN7K1A23D0E started at 05:15 UTC and its opening lines are verbatim identical to this recording at the 15-minute mark, so it is an overlapping partial duplicate of this 64-minute capture rather than a separate meeting
 
 ---
 

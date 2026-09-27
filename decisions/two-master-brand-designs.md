@@ -8,7 +8,7 @@ departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-17-druul-creative-work]
+sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [janus-digital-logo-lockup]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Druul offered too many variety executions; a hybrid and a web-carousel style do 
 ## Sources
 
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

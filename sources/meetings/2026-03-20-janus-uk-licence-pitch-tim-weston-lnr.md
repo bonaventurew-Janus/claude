@@ -102,8 +102,6 @@ Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus buil
 - Vendor: [[aws]] — cloud host for per-market models
 - Vendor: [[tencent]] — largest shareholder of the China sister company
 - Vendor: [[sequoia]] — largest shareholder of the China sister company
-- Concept: [[digital-twin]] — core 'MRI of the building' product concept
-- Concept: [[outcome-based-pricing]] — 30%-of-savings commercial model
 
 ---
 

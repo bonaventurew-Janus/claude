@@ -37,9 +37,9 @@ Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopoliti
 
 ## Decisions
 
-- [[2026-04-08-emphasize-singapore-uk-pause-uae]] — Pause local Middle East/UAE business; emphasize Singapore and UK
-- [[2026-04-08-thailand-tech-hub-contingency]] — Stand up a Thailand tech hub as contingency if conflict continues
-- [[2026-04-08-certify-train-integrator-engineers]] — Certify and train clients'/integrators' engineers rather than deploy own labor
+- [[emphasize-singapore-uk-pause-uae]] — Pause local Middle East/UAE business; emphasize Singapore and UK
+- [[thailand-tech-hub-contingency]] — Stand up a Thailand tech hub as contingency if conflict continues
+- [[certify-train-integrator-engineers]] — Certify and train clients'/integrators' engineers rather than deploy own labor
 
 ## Action items
 
@@ -108,8 +108,6 @@ Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopoliti
 - Vendor: [[reuben-brothers]] — UK family with the largest data centre; prospective investor and client
 - Vendor: [[honeywell]] — named as legacy single-hardware building-systems incumbent Janus unifies across
 - Concept candidate: Streaming Capital — strategic direction beyond proptech — daily-payment economies and capital re-engineering
-- Concept: [[uber-for-engineers]] — on-demand outcome-based engineer marketplace built on work-order liquidity
-- Concept: [[digital-twin]] — Janus building digital twin maps systems/relationships to auto-generate work orders
 - Project: [[thailand-tech-hub]] — contingency tech hub via nomad visa with UAE nexus
 
 ---

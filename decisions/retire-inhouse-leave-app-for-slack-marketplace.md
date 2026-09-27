@@ -36,3 +36,7 @@ IT ran the project's GitHub repository past Claude and concluded it is a home-cr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

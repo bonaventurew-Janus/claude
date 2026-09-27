@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-12-druul-proposals]
+sources: [2026-06-12-druul-proposals, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [lead-with-concept-one]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Andrew argued the chosen photography is complementary to that colour palette and
 ## Sources
 
 - [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

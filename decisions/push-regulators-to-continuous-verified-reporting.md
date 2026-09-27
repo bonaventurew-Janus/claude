@@ -36,3 +36,7 @@ Green Mark is awarded roughly every five years, which Bonaventure called explici
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`

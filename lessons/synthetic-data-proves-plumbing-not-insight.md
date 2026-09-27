@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: steve-gray
 sources: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]
-related: [steve-gray, keppel, outcome-based-model, janus]
+related: [steve-gray, keppel, janus]
 confidence: high
 ---
 

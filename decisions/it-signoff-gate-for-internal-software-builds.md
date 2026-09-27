@@ -36,3 +36,7 @@ The leave app was built without IT ever being consulted on whether it should be 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

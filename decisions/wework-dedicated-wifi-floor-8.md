@@ -36,3 +36,7 @@ WeWork banned Janus's own router and shut the port, leaving staff connecting thr
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

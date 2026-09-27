@@ -7,7 +7,7 @@ updated: 2026-06-11
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
-sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, jun-11-10-57-am-c1922fd5-c8d5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5]
+sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, jun-11-10-57-am-c1922fd5-c8d5, druul-2, discuss-agree-latest-druul-creative-work-9675f679-2ce5, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [druul-creative, druul-concept-1-creative-direction, real-asset-intelligence-tagline]
 ---
 # Druul Creative Brand Project
@@ -36,3 +36,4 @@ As of 2026-06-11, Janus chose to **lead with Concept 1, softened with white, car
 - [[jun-11-10-57-am-c1922fd5-c8d5]] — `people/bonaventure-wong/sources/laptop/docs/jun-11-10-57-am-c1922fd5-c8d5.md`
 - [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
 - [[discuss-agree-latest-druul-creative-work-9675f679-2ce5]] — `people/bonaventure-wong/sources/laptop/docs/discuss-agree-latest-druul-creative-work-9675f679-2ce5.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

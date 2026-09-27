@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,5 @@ As of 2026-08-10, the IT/Operations team was expected to start reporting to him 
 - [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
 - [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
   - Evidence: ental systems towards the Prime Radiant knowledge layer, hand production ownership to the incoming CTO's technology team, and eventually turn the memory system into a commercial pr
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+  - Evidence: a two-year DWTC lease) and a cheaper 12-month Thailand/Malaysia bridge site, because the incoming CTO needs a target architecture to rebuild the platform and UI by year end at ~10-

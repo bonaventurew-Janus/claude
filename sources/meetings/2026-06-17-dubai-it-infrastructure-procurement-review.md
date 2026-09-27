@@ -26,7 +26,7 @@ original_title: IT  Meeting
 # Dubai IT Infrastructure and Procurement Review
 
 **Date:** 2026-06-17
-**Attendees:** [[bonaventurew@janusd.com]], [[andreyt@janusd.com]], [[euclidw@janusd.com]], [[jdg-cr01@janusd.com]], [[dhyeym@janusd.com]], [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01-dxb-office]], [[dhyey-m]]
+**Attendees:** [[bonaventurew@janusd.com]], [[andreyt@janusd.com]], [[euclidw@janusd.com]], [[jdg-cr01@janusd.com]], [[dhyeym@janusd.com]], [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], jdg-cr01-dxb-office, [[dhyey-m]]
 **Duration:** 70 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVAD42KHEA27GGP5NH1XKS5K)
 
@@ -209,9 +209,7 @@ A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai of
 - [[logitech]] — meeting-room bar on trial; a smaller unit arrives for comparison before standardising
 - [[airwallex]] — expense platform through which IT will file Bonaventure's M365 licence reimbursement
 - [[slack]] — marketplace named as the source of the replacement leave tracker; also proposed for recruitment authorisation
-- [[logmein-resolve]] — remote-access tool; a third licence needed for the Singapore edge server
 - [[hostinger]] — hosting the in-house leave app, chosen for the builder's convenience rather than supportability
-- [[resend]] — email service the in-house leave app depends on, part of the patchwork IT refused to support
 - [[claude]] — used to review the leave app's GitHub repository and judge its production readiness
 - [[almoe]] — AV and hardware vendor; supplied the Logitech bar and quoted the enterprise-grade ASUS ExpertBook
 - [[microlabs]] — incumbent laptop supplier; price up from ~5k to 6-7k and still shipping Windows Home
@@ -249,7 +247,6 @@ A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai of
 - Vendor: [[logmein]] — remote-access licensing for Dubai, Lysander's team and the Singapore edge server
 - Vendor: [[airwallex]] — expense and reimbursement platform used for the M365 claim
 - Vendor: [[hostinger]] — hosts the in-house leave app being retired
-- Vendor: [[resend]] — email dependency of the in-house leave app being retired
 - Vendor: [[difc]] — offering rental, licensing and visa incentives as an alternative Dubai location
 - Concept candidate: Software Adoption Process — defined in the meeting as business-owner problem statement, SaaS-first check, IT evaluation and sign-off before any build
 

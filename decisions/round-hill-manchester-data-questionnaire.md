@@ -36,3 +36,7 @@ The Dubai team has an assessment structure for apartment revenue and operating c
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

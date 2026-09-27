@@ -37,8 +37,8 @@ A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CL
 
 ## Decisions
 
-- [[2026-04-08-pause-uae-market]] — Pause the UAE market and shift capital allocation to Singapore
-- [[2026-04-08-terminate-executive-centre-contract]] — Terminate the Executive Centre UAE contract
+- [[pause-uae-market]] — Pause the UAE market and shift capital allocation to Singapore
+- [[terminate-executive-centre-contract]] — Terminate the Executive Centre UAE contract
 
 ## Action items
 
@@ -101,7 +101,6 @@ A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CL
 - Vendor: [[executive-centre]] — UAE contract being terminated
 - Vendor: [[jll]] — global CEO requested a meeting in London
 - Vendor: [[brainbox]] — competitor discussed for product differentiation
-- Concept: [[digital-twin]] — core product unifying building data points
 - Concept candidate: Thailand Nomad Visa Contingency — engineering relocation contingency plan via UAE nexus
 
 ---

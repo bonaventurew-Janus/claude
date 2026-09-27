@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-10-druul-creative-presentation, 2026-04-21-marketing]
+sources: [2026-06-10-druul-creative-presentation, 2026-04-21-marketing, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ This distinction is used as a differentiation angle for Janus, which is being po
 
 - [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

@@ -36,3 +36,7 @@ Claude projects cannot be moved between a personal account and a company account
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

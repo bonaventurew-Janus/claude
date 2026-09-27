@@ -6,7 +6,7 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-04-09-dubai-office-microsoft-license-approval]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-04-09-dubai-office-microsoft-license-approval, 2026-06-17-dubai-it-infrastructure-procurement-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
 - [[2026-08-27-softbank-shieldbase-ai-adoption-seminar]] — `sources/meetings/2026-08-27-softbank-shieldbase-ai-adoption-seminar.md`
 - [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
-sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
+sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Janus doing the connection work itself made time to revenue too long and forced 
 ## Sources
 
 - [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`
+- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

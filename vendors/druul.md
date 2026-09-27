@@ -6,7 +6,7 @@ created: 2026-09-15
 updated: 2026-09-15
 status: active
 confidence: low
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-15-marketing-ceo-jv-poc-sales-enablement]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

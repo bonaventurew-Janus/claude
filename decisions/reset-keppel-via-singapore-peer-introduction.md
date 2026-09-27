@@ -36,3 +36,7 @@ The current contact's remit is China, so he cannot carry the Singapore opportuni
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

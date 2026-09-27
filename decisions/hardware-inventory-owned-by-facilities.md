@@ -36,3 +36,7 @@ Janus has no local IT presence in most markets; the only on-site person is an of
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

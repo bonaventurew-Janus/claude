@@ -26,7 +26,7 @@ original_title: Manchester asset
 # Round Hill Manchester Asset Brief
 
 **Date:** 2026-04-08
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wong]], [[rosa-wu]], [[jdg-cr01-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wong]], [[rosa-wu]], jdg-cr01-dxb-office
 **Duration:** 12 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67)
 

@@ -36,3 +36,7 @@ REITs are where the reframed value proposition lands hardest: their margins are 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

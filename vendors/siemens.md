@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-05-26
 status: active
 confidence: low
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-05-patrimium-family-office-partner-pitch, 2026-05-26-90-day-plan-presentation-jon-austin, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-05-patrimium-family-office-partner-pitch, 2026-05-26-90-day-plan-presentation-jon-austin, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-cco-interview-brian-mort-first-round]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo]] — `people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo.md`
 - [[janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
 - [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

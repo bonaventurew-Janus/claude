@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]
+sources: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,8 @@ His team saw Keppel - the sovereign-linked real estate and infrastructure fund -
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

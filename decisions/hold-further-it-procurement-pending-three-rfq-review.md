@@ -36,3 +36,7 @@ The justification offered for the chosen route was verbal rather than evidenced,
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

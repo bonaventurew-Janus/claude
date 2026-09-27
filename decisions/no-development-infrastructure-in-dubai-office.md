@@ -36,3 +36,7 @@ WeWork cannot interconnect its offices into one network and the available bandwi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

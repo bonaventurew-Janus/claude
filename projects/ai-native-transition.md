@@ -7,7 +7,7 @@ updated: 2026-04-09
 status: active
 owner: bonaventure-wong
 departments: []
-sources: []
+sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
 
 ---
 

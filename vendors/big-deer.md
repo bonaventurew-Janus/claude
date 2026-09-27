@@ -6,7 +6,7 @@ created: 2026-06-16
 updated: 2026-06-16
 status: active
 confidence: low
-sources: []
+sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,7 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/vendors-big-deer.md`
 
 Answer is required:
+
+## Sources
+
+- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

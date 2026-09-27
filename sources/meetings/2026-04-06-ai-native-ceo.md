@@ -37,9 +37,9 @@ Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of fou
 
 ## Decisions
 
-- [[2026-04-06-asana-not-ai-tool-excluded-from-registry]] — Leave Asana outside the AI registry
-- [[2026-04-06-hold-ai-office-help-on-xero-one-week]] — Hold AI Office support for Xero/finance setup by one week
-- [[2026-04-06-n8n-and-nemo-claw-for-automation-and-agents]] — Adopt n8n for workflow automation and Nemo Claw for enterprise agents
+- [[asana-not-ai-tool-excluded-from-registry]] — Leave Asana outside the AI registry
+- [[hold-ai-office-help-on-xero-one-week]] — Hold AI Office support for Xero/finance setup by one week
+- [[n8n-and-nemo-claw-for-automation-and-agents]] — Adopt n8n for workflow automation and Nemo Claw for enterprise agents
 
 ## 🎯 This week
 

@@ -36,3 +36,7 @@ Bonaventure likes the mark's originality and the typeface and judges the switchi
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

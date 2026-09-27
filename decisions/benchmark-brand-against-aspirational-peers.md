@@ -36,3 +36,7 @@ Bonaventure rejected the implied peer set, arguing BrainBox is an equipment-tied
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

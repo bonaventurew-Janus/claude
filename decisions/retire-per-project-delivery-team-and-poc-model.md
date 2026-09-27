@@ -36,3 +36,7 @@ Bonaventure said the per-PLC delivery model drives cost up non-linearly - each a
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

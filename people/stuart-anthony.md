@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf]
+sources: [druul-creative-presentation-7fa4679f-efc5, 2026-06-10-druul-creative-presentation, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ External vendor contact — part of Druul Creative, the agency engaged for the J
   - Evidence: merging all three source documents:* - **Presentation meeting** — Druul (Simon Phillips, Stuart Anthony) present to Bonaventure Wong (Global CEO) and Andrew Soane (CMO). Company co
 - [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
   - Evidence: Downloads/Druul-Creative-presentation-ce8ea09f-9bbf.docx` on 2026-06-19._ **\ 00:00**\ Stuart Anthony\ It. **\ 00:34**\ Andrew Soane\ Morning. **\ 00:35**\ Bonaventure Wong\ Good
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

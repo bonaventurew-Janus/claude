@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-10-druul-creative-presentation, janus-ai-native-video-script]
+sources: [2026-06-10-druul-creative-presentation, janus-ai-native-video-script, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: []
 captured_by: claude
 ---
@@ -32,3 +32,7 @@ As a deliberate, approved brand decision it must be used consistently in decks, 
 
 - `sources/meetings/2026-06-10-druul-creative-presentation.md`
 - `people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script.md`
+
+## Sources
+
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

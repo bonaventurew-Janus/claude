@@ -13,7 +13,7 @@ departments: [office-of-ceo, it-ops]
 dept_scope: [office-of-ceo, it-ops]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T08:17:31Z"
+parsed_at: "2026-09-27T08:19:00Z"
 parser_version: 5
 summary: "A short in-room session in the Dubai office (Google Meet room device jdg-cr02) with Bonaventure Wong, Euclid Wong and Andrey Timokhov listed as participants"
 topics: [approval-request, it-support-specialist-hiring, technical-assessment, it-ops, dxb-office, transcript-quality]

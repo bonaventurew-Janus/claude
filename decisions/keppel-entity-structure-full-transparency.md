@@ -36,3 +36,7 @@ Keppel's own due diligence already found Janus to be a small private company, an
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

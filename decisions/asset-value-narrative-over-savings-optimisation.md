@@ -36,3 +36,7 @@ Savings optimisation caps the value at a flat plateau and is easily dismissed by
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

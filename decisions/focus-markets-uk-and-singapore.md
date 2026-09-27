@@ -36,3 +36,7 @@ Both markets are where the live commercial threads sit: JLL reaches Janus throug
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

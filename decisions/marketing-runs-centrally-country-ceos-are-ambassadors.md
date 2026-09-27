@@ -36,3 +36,7 @@ Bonaventure is currently acting country CEO for every market himself and wants t
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

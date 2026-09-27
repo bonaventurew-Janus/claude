@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: [druul-rebranding, druul-creative-brand-project, janus-digital-rebrand, real-asset-intelligence]
+related: [druul-rebranding, druul-creative-brand-project, janus-digital-rebrand]
 confidence: high
 ---
 

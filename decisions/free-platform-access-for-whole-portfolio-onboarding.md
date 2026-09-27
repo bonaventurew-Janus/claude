@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-10-steve-gray-role-platform-strategy-equity]
+sources: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ The commercial goal is not the subscription but the breadth and depth of IoT dat
 ## Sources
 
 - [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
+- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

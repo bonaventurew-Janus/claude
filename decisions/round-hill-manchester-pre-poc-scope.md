@@ -36,3 +36,7 @@ Round Hill asked to see what Janus could do with the asset itself rather than to
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

@@ -152,7 +152,6 @@ A long room-recorded session that opens with a ~42-minute commercial pipeline br
 - [[zendesk]] — proposed as the canonical system of record for IT tickets, with classification and closure comments feeding a knowledge base
 - [[obsidian]] — linked to the internal wiki as the knowledge and onboarding layer
 - [[linear]] — cited as the internal equivalent for tracking issues, with its data fed back into the knowledge system
-- [[1password]] — used to distribute a rotated credential after the password reset
 - [[claude-code]] — scheduled-task creation failing on account-name mismatch, and long-running agent sessions requiring the machine to stay unlocked
 - [[nvidia-rtx]] — assessed as the safest local-inference hardware because models are trained on the Nvidia PyTorch stack
 

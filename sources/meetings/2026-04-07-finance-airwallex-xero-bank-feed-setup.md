@@ -37,8 +37,8 @@ Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the
 
 ## Decisions
 
-- [[2026-04-07-ann-greed-finance-role-access]] — Grant Ann Greed finance-role access in Xero
-- [[2026-04-07-ann-owns-xero-connection]] — Ann to take over completing the Xero connection
+- [[ann-greed-finance-role-access]] — Grant Ann Greed finance-role access in Xero
+- [[ann-owns-xero-connection]] — Ann to take over completing the Xero connection
 
 ## Action items
 

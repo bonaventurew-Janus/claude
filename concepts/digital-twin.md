@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-digital-internal-messaging-guide-draft-v1-2, passivelogic-technology-applications-and-market, 2026-05-11-townhall, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
 related: []
 captured_by: claude
 ---
@@ -35,3 +35,10 @@ Staff and marketing must avoid this term in client-facing material to protect Ja
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-internal-messaging-guide-draft-v1-2.md`
 - `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`
 - `sources/meetings/2026-05-11-townhall.md`
+
+## Sources
+
+- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`

@@ -138,7 +138,6 @@ First-round interview run by Bonaventure Wong (CEO) with Mohammad Shahbaz Alam, 
 
 - Person: [[michael-bruck]] — named as leader of the three-person sandboxed AI-native office the role would work alongside
 - Project: [[ai-native-transition]] — the 12-18 month programme to become AI-native via a vendor-agnostic interoperability layer
-- Project: [[global-entity-expansion]] — the 10/30/60 country rollout that drives the per-market Slack setup template the role would own
 - Vendor: [[slack]] — central platform of the role and the meeting
 - Vendor: [[asana]] — current project-management tool; AI Teammates discussed
 - Vendor: [[fireflies]] — transcription tool discussed as the model for avoiding vendor lock-in

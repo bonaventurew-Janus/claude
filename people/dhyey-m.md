@@ -7,7 +7,7 @@ updated: 2026-09-06
 departments: [it-ops]
 status: active
 confidence: medium
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-19-it-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-19-it-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-17-dubai-it-infrastructure-procurement-review]
 related: [it-ops]
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ Internal Janus employee, Dubai-based. Went through structured assessment includi
 - [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
   - Evidence: oning: Speaker 9 reports first-person on the reseller conversations and is inferred to be Dhyey Mehta from the parallel IT review attendee list; the attribution is not labelled by
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

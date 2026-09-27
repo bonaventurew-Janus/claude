@@ -8,7 +8,7 @@ departments: [marketing, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-12-druul-proposals-reit-bd]
+sources: [2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [keppel-poc, certification-programme]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Singapore represents a more mature market with clear demand signals, existing pa
 ## Sources
 
 - [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

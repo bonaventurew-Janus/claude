@@ -36,3 +36,7 @@ Keppel asked to be handled as a single key account across markets rather than de
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

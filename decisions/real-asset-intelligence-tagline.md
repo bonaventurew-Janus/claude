@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-06-10-druul-creative-presentation]
+sources: [2026-06-10-druul-creative-presentation, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [druul-concept-1-creative-direction, druul-creative]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Druul argued that 'intelligence' carries more credibility with Janus's instituti
 ## Sources
 
 - [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
+- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

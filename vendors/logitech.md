@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-24-company-townhall-singapore-market-hiring, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-19-it-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-24-company-townhall-singapore-market-hiring, 2026-07-13-it-meeting, 2026-06-17-it-meeting, 2026-05-19-it-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-17-dubai-it-infrastructure-procurement-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
 - [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
