@@ -3,7 +3,7 @@ type: person
 title: Minette
 slug: minette
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,40 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: 9d589bc508c49300
 ---
-# Minette
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Minette
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in either source. Minette appears only in the attendee lists of two Office-of-CEO meetings; neither meeting note attributes any quote, finding, decision or action item to her by name.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unknown from these sources. She is not identified as Janus staff, vendor, or client in either meeting note, and no company or team is named for her.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No responsibilities are described in either source. In both meetings she is listed as present but is not quoted or otherwise characterised in the summary, findings, decisions, action items or open questions.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-08-12, Minette attended the Morgan Stanley Janus Valuation and IPO Discussion — a CEO-only-audience, department-restricted call in which [[william-aitken]] (ACRS Capital) brokered an introduction between [[bonaventure-wong]] and [[george-taylor]] (head of investment banking, [[morgan-stanley]]), also attended by [[francisca-lau]], to discuss how Janus should be valued and its capital-raising/IPO roadmap.
+
+As of 2026-09-16, she also attended the Hummingbird Big-Box Energy Savings Benchmark call, a follow-up with Joe Ibbotson of [[hummingbird-capital]] (introduced by William Aitken of [[acrs-capital]]) on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware.
+
+Both meetings sit under the Office of CEO with restricted sensitivity and both are convened directly around Bonaventure Wong across otherwise unrelated external deal topics (an investment-bank valuation conversation and a technology-partner evaluation). This recurring pattern suggests she works closely with the CEO — for example as an assistant, coordinator, or notetaker — but that is an inference from attendance across meetings rather than a role either transcript states directly.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[bonaventure-wong]]
+- [[morgan-stanley]]
+- [[george-taylor]]
+- [[william-aitken]]
+- [[hummingbird-capital]]
+- [[acrs-capital]]
 
 ## Sources
 

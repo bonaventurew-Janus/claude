@@ -3,7 +3,7 @@ type: person
 title: Emmanuel (Ignite Selection)
 slug: emmanuel-ignite
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,35 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: 18dd33056247a2ac
 ---
 
 # Emmanuel (Ignite Selection)
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Recruiter/consultant at Ignite Selection, the external search firm running at least two Janus Digital hiring pipelines. Not a Janus employee.
 
-## Org / affiliation
+## Org or affiliation
 
-(Company, vendor, client, department, or unknown.)
+Ignite Selection (external recruitment agency), engaged by Janus as a third-party search vendor. Contact address given in one source as emmanuel@igniteselection.com.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-04-21, Emmanuel sources and coordinates candidates for Janus's executive and finance hiring. He originated the introduction that brought Chief Commercial Officer candidate Brian Mort into process — Brian told the panel directly that "when Emmanuel called me and talked to me about it" is what drew him to consider the role even though he wasn't job-hunting. Separately, Emmanuel coordinated the search that produced Associate Investment Banker candidate Wayne Ang. He attended both first-round interviews (2026-04-08 for Brian Mort, 2026-04-21 for Wayne Ang) as the recruiter-of-record; neither reviewed transcript excerpt shows him speaking.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Emmanuel is the external contact keeping two live Janus hiring pipelines moving: the CCO search (candidate Brian Mort, first round run by Bonaventure Wong on 2026-04-08) and the Associate Investment Banker search (candidate Wayne Ang, first round on 2026-04-21). On the CCO thread, Bonaventure's action item to issue Brian Mort a written test names both Mariam Mahmood (HR) and Emmanuel at Ignite Selection as possible administrative owners of sending that test, though the meeting record does not confirm which of the two actually executes it. Janus's interest in the relationship is straightforward: Ignite Selection is the recruiter channel Janus is relying on while it is short-staffed at the executive level and delaying contract signings as a result.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[ignite-selection]]
+- [[brian-mort]]
+- [[wayne-ang]]
+- [[mariam-mahmood]]
+- [[bonaventure-wong]]
 
 ## Sources
 

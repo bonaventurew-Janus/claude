@@ -3,7 +3,7 @@ type: project
 title: Bim Model Server
 slug: bim-model-server
 created: 2026-07-27
-updated: 2026-09-26
+updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,8 +11,8 @@ sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-26
-stub_fill_body_sha: 175fb77f28ebbd12
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: a5f68e345dc42543
 ---
 
 # Bim Model Server
@@ -27,7 +27,7 @@ Replace outsourced BIM production with an in-house model server that turns build
 
 ## Status
 
-- As of 2026-07-27, reported at the company townhall as already built and working: Steve Gray's BIM model server collapses building-model production from weeks to hours, at an estimated internal cost of about $3,000 per model against a market cost of $20,000-$500,000. Accuracy and QA still require human review — it is not yet a fully hands-off pipeline. Steve Gray himself was due to join formally around September 2026. The same meeting flagged an outstanding step: handing over the Tencent Cloud-hosted BIM family libraries and the data-dictionary code linking them, so that environment can be brought across onto Janus's own infrastructure.
+- As of 2026-07-27, reported at the company townhall as already built and working: [[steve-gray]]'s BIM model server collapses building-model production from weeks to hours, at an estimated internal cost of about $3,000 per model against a market cost of $20,000-$500,000. Accuracy and QA still require human review — it is not yet a fully hands-off pipeline. Steve Gray himself was due to join formally around September 2026. The same meeting flagged an outstanding step: handing over the Tencent Cloud-hosted BIM family libraries and the data-dictionary code linking them, so that environment can be brought across onto Janus's own infrastructure.
 
 ## Open questions
 

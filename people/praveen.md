@@ -3,7 +3,7 @@ type: person
 title: Praveen
 slug: praveen
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: bf882794b0f98ad1
 ---
-# Praveen
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Praveen
 
 ## Role
 
-(Title, team, primary department.)
+Regional chief executive.
 
-## Org / affiliation
+## Org or affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unit Trust of India ([[unit-trust-of-india]]), based in Dubai.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Leads Unit Trust of India's regional business out of Dubai. Joyce Woo, an independent director of a Unit Trust of India-linked ETF listed in Singapore (blessed by the Monetary Authority of Singapore, expected to list on 11 November 2026), was meeting him in person immediately after the 2026-07-10 call while he was in town from Dubai.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-07-10, Janus treats Praveen as a route to investor introductions for its capital raise: Bonaventure Wong approved putting an ask to Unit Trust of India, via Praveen, for introductions to investors, since India is being treated as a relationship-building market rather than a delivery market for Janus this year, with Europe seen as the stronger near-term market. The request was for Joyce to raise the ask with him directly after the call, with any named introduction or refusal logged against the Singapore capital raise.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[unit-trust-of-india]]
+- [[capital-raising]]
+- [[joyce-woo]]
+- [[bonaventure-wong]]
 
 ## Sources
 

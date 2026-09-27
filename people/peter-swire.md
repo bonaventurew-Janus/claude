@@ -3,7 +3,7 @@ type: person
 title: Peter Swire
 slug: peter-swire
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,34 @@ sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/mee
 related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-27
+stub_fill_body_sha: c7545ac6c87b31fa
 ---
 
 # Peter Swire
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+External legal counsel to Janus Digital, engaged on a hybrid, part-time basis.
 
-## Org / affiliation
+## Org or affiliation
 
-(Company, vendor, client, department, or unknown.)
+Based in Malaysia. As of 2026-07-28, his engagement with Janus is gated on sign-off from [[mubadala]] before he can start substantive work.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Advising Janus on the jurisdiction choice (BVI versus UAE) for the entity sitting beneath Janus's Cayman holding company. He is also positioned as the routing point for legal or privacy material, which is meant to go to the Janus legal address with compliance sign-off required. As of 2026-07-28, his NDA has come back, but he is blocked from starting work until Mubadala signs off on the arrangement.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Peter Swire sits inside Janus's group-structure and finance workstream: Bonaventure Wong committed to taking his advice on BVI-versus-UAE for the entity below the Cayman holding company, a decision still open as of 2026-07-28 and blocking completion of the group's incorporation work. Janus wants a written jurisdiction recommendation from him, and needs Mubadala's sign-off cleared so the engagement can actually begin.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[cayman-holding-company-setup]]
+- [[airwallex-xero-multi-entity-accounting]]
+- [[mubadala]]
+- [[bonaventure-wong]]
 
 ## Sources
 
