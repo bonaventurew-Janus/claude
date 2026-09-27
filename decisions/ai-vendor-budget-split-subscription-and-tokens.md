@@ -3,18 +3,17 @@ type: decision
 title: Budget every AI vendor as paired subscription and token line items
 slug: ai-vendor-budget-split-subscription-and-tokens
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
-related: []
+related: [bonaventure-wong, ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Budget every AI vendor as paired subscription and token line items
 
 ## Decision

@@ -3,18 +3,17 @@ type: decision
 title: Janus advises on on-site construction but does not perform it
 slug: advisory-only-scope-for-on-site-construction
 created: 2026-06-29
-updated: 2026-06-29
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [bonaventure-wong, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Janus advises on on-site construction but does not perform it
 
 ## Decision

@@ -3,13 +3,13 @@ type: decision
 title: "Adopt Bloom's Taxonomy as the learning framework for the knowledge system"
 slug: blooms-taxonomy-as-learning-framework
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [emma-mccall, jehad-altoutou]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

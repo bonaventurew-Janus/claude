@@ -3,14 +3,14 @@ type: decision
 title: "Split R&D Into a Small Traditional Data Team and a Large AI-Native Team"
 slug: ai-native-rnd-team-split
 created: 2026-01-01
-updated: 2026-09-26
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 owner_inferred: true
 owner_inference_reason: "Fireflies returned unlabelled speakers for this recording, so the recovery pass declined to attribute from the transcript. Owner set to the CEO/vault owner, who convened the meeting, to satisfy the decision schema. VERIFY AND CORRECT if another person owned this."
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: []
+related: [bonaventure-wong, wanda]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

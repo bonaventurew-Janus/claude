@@ -3,18 +3,17 @@ type: decision
 title: Keep Asana outside the AI registry
 slug: asana-stays-outside-ai-registry
 created: 2026-04-06
-updated: 2026-04-06
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [bonaventure-wong, michael-bruck, asana]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep Asana outside the AI registry
 
 ## Decision

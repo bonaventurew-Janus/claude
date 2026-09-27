@@ -3,18 +3,17 @@ type: decision
 title: "Build marketing assets on the company Claude account, not a personal one"
 slug: build-marketing-assets-on-company-claude-account
 created: 2026-04-09
-updated: 2026-04-09
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [bonaventure-wong, andrew-soane, claude]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Build marketing assets on the company Claude account, not a personal one
 
 ## Decision

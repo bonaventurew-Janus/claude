@@ -3,18 +3,17 @@ type: decision
 title: Approve the Dubai office Microsoft license payment as a one-off
 slug: approve-dubai-microsoft-license-payment
 created: 2026-04-09
-updated: 2026-04-09
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: []
+related: [bonaventure-wong, microsoft]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Approve the Dubai office Microsoft license payment as a one-off
 
 ## Decision

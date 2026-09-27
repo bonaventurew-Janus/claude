@@ -3,13 +3,13 @@ type: decision
 title: Amend the Brian NDA to drop financials and add the Janus digital platform
 slug: brian-nda-scope-amendment
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-09-27
 departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-14-singapore-investor-round-platform-roadmap]
-related: []
+related: [bonaventure-wong, brian, peter]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

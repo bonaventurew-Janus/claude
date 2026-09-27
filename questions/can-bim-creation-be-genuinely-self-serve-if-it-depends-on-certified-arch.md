@@ -9,9 +9,9 @@ captured_at: "2026-09-11T09:06:26.908670+00:00"
 captured_by: bonaventure-wong
 raised_by: jono-austin
 sources: [2026-09-08-ceo-platform-bim-productisation-strategy]
-related: []
+related: [certify-client-engineers-instead-of-deploying-labour]
+updated: 2026-09-27
 ---
-
 # Can BIM creation be genuinely self-serve if it depends on certified architects and engineers, and what happens when the counterparty is non-technical?
 
 ## Context

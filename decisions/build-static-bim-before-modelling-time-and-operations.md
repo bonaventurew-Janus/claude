@@ -3,13 +3,13 @@ type: decision
 title: "Build the static BIM before modelling time and operations"
 slug: build-static-bim-before-modelling-time-and-operations
 created: 2026-09-15
-updated: 2026-09-15
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: steve-gray
 decided_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
-related: []
+related: [bonaventure-wong, steve-gray]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

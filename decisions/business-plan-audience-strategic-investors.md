@@ -3,13 +3,13 @@ type: decision
 title: "Business Plan Is Written for Strategic Investors"
 slug: business-plan-audience-strategic-investors
 created: 2025-11-28
-updated: 2025-11-28
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2025-11-28-singapore-market-entry-investor-plan]
-related: []
+related: [bonaventure-wong, michael-bruck, joyce-woo]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

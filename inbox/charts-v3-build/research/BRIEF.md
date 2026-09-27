@@ -8,8 +8,9 @@ captured_by: bonaventure-wong
 audience: department
 dept_scope: [office-of-ceo]
 sensitivity: dept
+sources: [competitor-charts-v3-scoring-evidence-internal, janus-competitor-charts-article]
+updated: 2026-09-27
 ---
-
 # Scoring brief — Janus Digital competitor comparison v3 (20 Sep 2026)
 
 You are re-verifying competitor scores for a client-facing comparison chart. Everything you

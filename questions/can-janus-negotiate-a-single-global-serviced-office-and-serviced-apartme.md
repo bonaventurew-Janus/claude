@@ -9,9 +9,9 @@ captured_at: "2026-09-17T10:44:12.008992+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
-related: []
+related: [can-janus-negotiate-a-single-global-serviced-apartment-or-serviced-offic]
+updated: 2026-09-27
 ---
-
 # Can Janus negotiate a single global serviced-office and serviced-apartment contract covering every market at a better rate than booking market by market?
 
 ## Context

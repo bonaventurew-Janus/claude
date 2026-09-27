@@ -9,11 +9,11 @@ captured_at: "2026-09-21T08:32:28Z"
 sensitivity: dept
 sensitivity_confidence: 0.6
 topics: []
-related: []
+related: [janus-competitor-charts-article, charts-v3-competitor-scoring-brief]
 swept_from: JanusDigital_Global_CompetitorComparison_Charts_v3_20.09.26_scoring-evidence.md
 swept_at: "2026-09-21T08:32:28Z"
+updated: 2026-09-27
 ---
-
 # Competitor charts v3 — scoring evidence (internal)
 
 Reviewed 20 September 2026 against the six-theme definitions (docx, Sep 2026) plus a seventh theme, **Verified savings**, added for v3. Scale 0–3, NE = not established. Page marks: 3 = ●, 1–2 = ◐, 0 = ○, NE = ◌. System and vendor independence, Outcome alignment and Verified savings each show the lower of their two components.

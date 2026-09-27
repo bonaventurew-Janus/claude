@@ -3,18 +3,17 @@ type: decision
 title: AI Office grows by exactly one headcount in this budget cycle
 slug: ai-office-adds-one-headcount-only
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
-related: []
+related: [bonaventure-wong, michael-bruck]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # AI Office grows by exactly one headcount in this budget cycle
 
 ## Decision

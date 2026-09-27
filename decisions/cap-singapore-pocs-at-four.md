@@ -3,13 +3,13 @@ type: decision
 title: Cap the Singapore POC slate at four accounts
 slug: cap-singapore-pocs-at-four
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
-related: []
+related: [bonaventure-wong, keppel, oue, pag, cap-singapore-poc-portfolio-at-four]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

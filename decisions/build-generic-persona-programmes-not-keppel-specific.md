@@ -3,13 +3,13 @@ type: decision
 title: "Build persona-led learning programmes generically rather than Keppel-specific"
 slug: build-generic-persona-programmes-not-keppel-specific
 created: 2026-08-13
-updated: 2026-08-13
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: emma-m
 decided_by: emma-m
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
-related: []
+related: [emma-m, keppel]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

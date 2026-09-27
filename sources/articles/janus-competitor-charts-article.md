@@ -9,15 +9,15 @@ captured_at: "2026-06-22T00:50:15Z"
 sensitivity: dept
 sensitivity_confidence: 0.6
 topics: []
-related: []
+related: [competitor-charts-v3-scoring-evidence-internal, charts-v3-competitor-scoring-brief]
 swept_from: janus-competitor-charts.html
 swept_at: "2026-06-22T00:50:15Z"
 slug: janus-competitor-charts-article
 created: 2026-06-22
 captured_by: bonaventure-wong
 audience: department
+updated: 2026-09-27
 ---
-
 # janus-competitor-charts
 
 <!DOCTYPE html>

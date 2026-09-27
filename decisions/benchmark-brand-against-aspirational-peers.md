@@ -3,18 +3,17 @@ type: decision
 title: "Benchmark the brand against aspirational data platforms, not only point-solution rivals"
 slug: benchmark-brand-against-aspirational-peers
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: []
+related: [bonaventure-wong, andrew-soane, bloomberg, palantir, facilio, brainbox]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Benchmark the brand against aspirational data platforms, not only point-solution rivals
 
 ## Decision

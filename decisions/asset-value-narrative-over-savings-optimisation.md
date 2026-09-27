@@ -3,18 +3,17 @@ type: decision
 title: Reposition the commercial pitch from savings optimisation to asset value and capital growth
 slug: asset-value-narrative-over-savings-optimisation
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
-related: []
+related: [bonaventure-wong, jonathan, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Reposition the commercial pitch from savings optimisation to asset value and capital growth
 
 ## Decision

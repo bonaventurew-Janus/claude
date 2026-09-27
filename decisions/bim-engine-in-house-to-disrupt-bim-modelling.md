@@ -3,13 +3,13 @@ type: decision
 title: Build BIM models in-house and use the cost gap as a market wedge
 slug: bim-engine-in-house-to-disrupt-bim-modelling
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
-related: []
+related: [bonaventure-wong, steve-gray]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

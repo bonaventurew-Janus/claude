@@ -3,18 +3,17 @@ type: decision
 title: Buy and bridge existing AI models rather than build in-house
 slug: ai-native-buy-existing-models-not-build
 created: 2026-04-09
-updated: 2026-04-09
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
-related: []
+related: [bonaventure-wong, michael-bruck, chatgpt, claude, slack]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Buy and bridge existing AI models rather than build in-house
 
 ## Decision

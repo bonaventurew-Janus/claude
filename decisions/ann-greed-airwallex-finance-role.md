@@ -3,18 +3,17 @@ type: decision
 title: Move Ann Greed onto the Airwallex finance role
 slug: ann-greed-airwallex-finance-role
 created: 2026-04-07
-updated: 2026-04-07
+updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-07-finance-airwallex-xero-bank-feed-setup]
-related: []
+related: [bonaventure-wong, ann-greed, airwallex, xero]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Move Ann Greed onto the Airwallex finance role
 
 ## Decision

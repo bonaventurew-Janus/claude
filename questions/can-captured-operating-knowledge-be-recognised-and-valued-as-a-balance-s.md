@@ -9,9 +9,9 @@ captured_at: "2026-09-08T08:24:55.612829+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
-related: []
+related: [own-the-knowledge-vocabulary]
+updated: 2026-09-27
 ---
-
 # Can captured operating knowledge be recognised and valued as a balance-sheet asset rather than an expense, and by what valuation method?
 
 ## Context
