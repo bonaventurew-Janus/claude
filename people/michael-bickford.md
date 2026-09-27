@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-11-simar-bonaventure, 2026-04-16-christos-janus, 2026-05-14-adia, 2026-05-06-singapore, 2026-04-08-round-hill-manchester-asset-brief]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-05-14-adia, 2026-05-06-singapore, 2026-04-08-round-hill-manchester-asset-brief]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,12 +46,12 @@ As of 2026-05-11, no formal deal, investment or signed POC with Bickford or Roun
 - [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
   - Evidence: ong Travel to London to meet family-office investors (Rubin brothers, Richard Livingston, Michael Bickford of Roundhill Capital) courting Janus. ## 🏔️ Long horizon - Replicate the
 - [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
 - [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
 - [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
 - [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

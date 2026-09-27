@@ -7,7 +7,7 @@ updated: 2026-06-10
 status: active
 confidence: low
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: [2026-04-13-marketing, 2026-05-22-stanley, jll]
+related: [2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-05-22-stanley, jll]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

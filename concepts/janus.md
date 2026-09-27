@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-04-catch-up, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, ai-marketing-strategy-for-cmo, janus-digital-head-of-ai-office-jd, janus-digital-country-head-of-commercial-jd-june10, janus-digital-accountant-manager-jd, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, janus-digital-singapore-investment-deck, bonaventure-wong-janus-bio-1, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
+sources: [2026-06-04-catch-up, 2026-04-21-associate-investment-banker-interview-wayne-ang, janus-digital-country-head-of-commercial-jd-june, company-setup-weekly-deck-pptx, ai-marketing-strategy-for-cmo, janus-digital-head-of-ai-office-jd, janus-digital-country-head-of-commercial-jd-june10, janus-digital-accountant-manager-jd, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, janus-digital-singapore-investment-deck, bonaventure-wong-janus-bio-1, janus-digital-singapore-country-ceo-job-description, janus-digital-chief-sales-officer-jd, jd-singapore-investment-deck-16-jan]
 captured_by: bonaventure-wong
 ---
 # Janus
@@ -20,7 +20,7 @@ Janus is structured locally-but-globally: each market is a standalone, self-sust
 ## Sources
 
 - [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
 - [[janus-digital-country-head-of-commercial-jd-june]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-country-head-of-commercial-jd-june.md`
 - [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
 - [[ai-marketing-strategy-for-cmo]] — `people/bonaventure-wong/sources/laptop/pdfs/ai-marketing-strategy-for-cmo.md`

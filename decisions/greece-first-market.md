@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-16-christos-janus]
+sources: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [christos-vlachos, 2026-02-09-greece-market-entry-christos-vlachos]
 audience: department
 captured_by: bonaventure-wong
@@ -38,4 +38,4 @@ Christos knows all the institutional and family-office players in Greece and is 
 
 ## Sources
 
-- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

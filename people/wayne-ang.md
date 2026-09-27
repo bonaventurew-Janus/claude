@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,4 +35,4 @@ External job candidate, not a Janus employee. The first-round interview was cond
 
 ## Sources
 
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`

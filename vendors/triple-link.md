@@ -6,7 +6,7 @@ created: 2026-04-13
 updated: 2026-04-13
 status: active
 confidence: low
-sources: [2026-04-13-marketing]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

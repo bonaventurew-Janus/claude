@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-04-08-cco-interview-brian-mort-first-round, 2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
+sources: [2026-04-08-cco-interview-brian-mort-first-round, 2026-04-21-associate-investment-banker-interview-wayne-ang, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,7 +48,7 @@ Emmanuel is the external contact keeping two live Janus hiring pipelines moving:
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
   - Evidence: **Attendees:** [[bonaventure-wong]], [[mariam-mahmood]], [[sunshine-v]], [[wayne-ang]], [[emmanuel-ignite-selection]] **Duration:** 69 min **Fireflies:** [original meeting](https:/
 - [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
   - Evidence: someone on my team, but. I mean, look, I’ll tell you something. What drew me to so when Emmanuel called me and talked to me about it, I am not looking for a job. I am not really lo

@@ -21,8 +21,8 @@ decisions: [lippo-group-client-not-partner, ip-in-common-law-jurisdiction, indep
 action_items_count: 3
 confidence_overall: medium
 original_title: Christos - Bonaventure
-related: [2026-02-09-greece-market-entry-christos-vlachos, 2026-04-16-christos-janus]
-child_meetings: [2026-04-16-christos-janus]
+related: [2026-02-09-greece-market-entry-christos-vlachos, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
+child_meetings: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 meeting_qa_score: 0.83
 meeting_qa_at: 2026-09-27T08:30:05Z
 meeting_qa_blocked_count: 2
@@ -198,7 +198,7 @@ Bonaventure Wong used this 35-minute call with Christos Vlachos, an external con
 ## Related meetings
 
 - related: [[2026-02-09-greece-market-entry-christos-vlachos]] — duplicate vault note for the same Fireflies recording (identical fireflies_id 01KH0DQV25N192J78ZNC66ZQFE, same date, duration and attendees), already parsed at parser_version 5 under the canonical slug; this file is the stale v3 copy and the two should be merged rather than both retained
-- dedicated-follow-up: [[2026-04-16-christos-janus]] — Christos closed this call committing to review the product and have another chat; the 2026-04-16 meeting is that follow-up, where he agreed to focus on Greece as a possible non-executive board member
+- dedicated-follow-up: [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — Christos closed this call committing to review the product and have another chat; the 2026-04-16 meeting is that follow-up, where he agreed to focus on Greece as a possible non-executive board member
 
 ---
 

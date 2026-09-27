@@ -6,7 +6,7 @@ created: 2026-02-17
 updated: 2026-02-17
 status: active
 confidence: low
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-08-cco-interview-brian-mort-first-round, 2026-05-14-adia, 2026-04-13-marketing, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-08-cco-interview-brian-mort-first-round, 2026-05-14-adia, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
 - [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
 - [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

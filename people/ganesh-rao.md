@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-10-wework-janus-google-meet]
+sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,4 +33,4 @@ External vendor-side contact at [[wework]], Janus's office-space provider. On 20
 
 ## Sources
 
-- [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
+- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`

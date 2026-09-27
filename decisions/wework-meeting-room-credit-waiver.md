@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ganesh-rao
 decided_by: ganesh-rao
-sources: [2026-04-10-wework-janus-google-meet]
+sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
 related: [wework, ganesh-rao]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 
 ## When
 
-2026-04-10 · meeting [[2026-04-10-wework-janus-google-meet]] · decided by [[ganesh-rao]]
+2026-04-10 · meeting [[2026-04-10-wework-dubai-service-level-hvac-escalation]] · decided by [[ganesh-rao]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 
 ## Sources
 
-- [[2026-04-10-wework-janus-google-meet]] — `sources/meetings/2026-04-10-wework-janus-google-meet.md`
+- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`

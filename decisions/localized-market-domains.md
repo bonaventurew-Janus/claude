@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-13-marketing]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: [localize-entities-per-market]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ AI is data-sovereignty sensitive, so to win critical-infrastructure business eac
 
 ## When
 
-2026-04-13 · meeting [[2026-04-13-marketing]] · decided by [[bonaventure-wong]]
+2026-04-13 · meeting [[2026-04-13-marketing-onboarding-go-to-market-strategy]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ AI is data-sovereignty sensitive, so to win critical-infrastructure business eac
 
 ## Sources
 
-- [[2026-04-13-marketing]] — `sources/meetings/2026-04-13-marketing.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

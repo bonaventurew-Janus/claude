@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-20-roundhill-proposal]
+sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 related: [round-hill-capital, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Sending in advance risks the client forming assumptions without Janus's framing,
 
 ## When
 
-2026-04-20 · meeting [[2026-04-20-roundhill-proposal]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-04-20 · meeting [[2026-04-20-round-hill-capital-manchester-pitch-prep]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Sending in advance risks the client forming assumptions without Janus's framing,
 
 ## Sources
 
-- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

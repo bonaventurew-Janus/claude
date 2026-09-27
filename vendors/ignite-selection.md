@@ -6,7 +6,7 @@ created: 2026-04-08
 updated: 2026-04-08
 status: active
 confidence: low
-sources: [2026-04-21-interview-for-the-role-of-associate-investment-banker-wa, 2026-04-08-cco-interview-brian-mort-first-round]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-08-cco-interview-brian-mort-first-round]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -29,5 +29,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 ## Sources
 
-- [[2026-04-21-interview-for-the-role-of-associate-investment-banker-wa]] — `sources/meetings/2026-04-21-interview-for-the-role-of-associate-investment-banker-wa.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
 - [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

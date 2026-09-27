@@ -21,8 +21,8 @@ decisions: [drop-asset-light-framing-for-round-hill-fairfax-pitch, position-janu
 action_items_count: 6
 confidence_overall: medium
 original_title: Round Hill Capital / Fairfax - revised deck
-related: [2026-04-20-roundhill-proposal]
-child_meetings: [2026-04-20-roundhill-proposal]
+related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
+child_meetings: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 ---
 
 # Round Hill / Fairfax Revised Deck Review
@@ -169,7 +169,7 @@ Andrew Soane walked the team slide-by-slide through a completely rebuilt Round H
 
 ## Related meetings
 
-- follow-up: [[2026-04-20-roundhill-proposal]] — this session reviews the rebuilt version of the earlier Round Hill proposal deck, which the group referred to as 'the initial deck that we had'
+- follow-up: [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — this session reviews the rebuilt version of the earlier Round Hill proposal deck, which the group referred to as 'the initial deck that we had'
 
 ---
 

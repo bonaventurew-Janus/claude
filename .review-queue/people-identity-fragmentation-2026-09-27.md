@@ -64,3 +64,68 @@ Each item below names the page to keep, the pages to fold in, and the evidence.
 ## Related
 
 - [[vault-maintenance-review]]
+
+---
+
+## Second slice — added by the 2026-09-27 17:00 sync
+
+The afternoon people slice filled 12 more person pages and surfaced five further
+identity collisions. Same rule as above: `merge-people-exact.py` will not touch
+these because the titles are not exact matches. A human decides.
+
+### 1. `matthew-castro` → fold into `matt-castro-da-silva`
+Both source meetings give the full name "Matthew Castro Da Silva". Same person:
+a talent-acquisition hire sourcing referrals. `matt-castro-da-silva.md` is the
+fuller page — keep it.
+
+### 2. `gong` → probably `guan` / `guang`
+`gong.md` is a real Singapore REIT-board investor. The vault already carries
+`guan.md` and `guang.md`, and the 2026-09-26 catch-up page is titled
+"Guan Ong Singapore Investment Catch-up" — so `gong` is very likely an ASR
+rendering of **Guan Ong**, and `guang` may be a third rendering of the same man.
+Three pages, probably one person. Needs a human who knows him to confirm before
+merging; do not merge blind.
+
+### 3. `peter-swire` vs `peter`
+`peter-swire.md` (carrying `identity_confidence: low`) is a Malaysia-based
+external legal counsel advising on BVI-vs-UAE incorporation. `peter.md` is a
+Mubadala oil-and-gas lawyer being courted as part-time legal counsel. Plausibly
+the same person, but neither page's own sources establish the link. Left unmerged.
+
+### 4. `shanley` — second appearance unconfirmed
+`shanley.md` is an external tech recruiter engaged by Michael Bruck (2026-02-18).
+An attendee slug `shanley-lucasash` appears on the 2026-04-30 CCO interview with
+zero descriptive content. Same person? Probably, but the second source says
+nothing about her. Left unmerged.
+
+### 5. `michael-dxb-office` is a phantom — retire it
+The 2026-06-11 reparse proved from the transcript that the Fireflies speaker
+`jdg-cr02 DXB Office` on that call **is Michael Bruck** (Jono greets him by name;
+the Intel / Vacuum Labs / Dubai biography matches). The earlier v3 parse invented
+a separate person page for the room account. That page should be retired into
+`michael-bruck.md`.
+
+## Roster / transcription corrections found the same day
+
+These are data bugs, not merges — each is a one-line fix:
+
+- Meeting frontmatter attendee slug `rosa-wong` should be `rosa-wu` (roster and
+  email both resolve to Rosa Wu; the note body already uses `rosa-wu`).
+- Attendee "Michael Brooke" on the 2026-09-11 call is a mis-transcription of
+  **Michael Bruck** and duplicates the existing entry.
+- `steve-gray` has a `@janusd.com` address but is absent from
+  `config/departments.yaml`.
+- `sunshine-v` (`sunshinev@janusd.com`) has no roster match and never speaks in
+  any meeting it is listed on — confirm whether this is a person or a device
+  account before any page is enriched.
+
+## Not people — meeting-room and device accounts
+
+The Fireflies room devices have leaked into `people/` as pseudo-person pages:
+`jdg-cr01`, `jdg-cr02`, `jdg-cr03`, `jdg-cr03-dxb-office`, `dxb-wework-cr01`,
+`dxb-wework-cr02-ideahub`, `bc-11-meeting-room`, `patrimium-boardroom`.
+This sync excluded all of them from person-profile enrichment, but they are still
+pages. They should be deleted or moved out of `people/`, and the applier should
+stop creating them. See the matching `run-issues.jsonl` entry for the underlying
+capture fault: every meeting held in those rooms is transcribed with all speech
+attributed to the room account, so nothing in it can be owned.

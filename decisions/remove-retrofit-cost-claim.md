@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-04-20-roundhill-proposal]
+sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 related: [round-hill-capital, andrew-soane, scope-savings-example-to-utilities]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ As a new build it needs no retrofitting, so that benefit does not apply; the reg
 
 ## When
 
-2026-04-20 · meeting [[2026-04-20-roundhill-proposal]] · decided by [[andrew-soane]]
+2026-04-20 · meeting [[2026-04-20-round-hill-capital-manchester-pitch-prep]] · decided by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ As a new build it needs no retrofitting, so that benefit does not apply; the reg
 
 ## Sources
 
-- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-20-roundhill-proposal]
+sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 related: [round-hill-capital, andrew-soane, remove-retrofit-cost-claim]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The 2.01M baseline covers many line items (security, etc.) that cannot be cut 30
 
 ## When
 
-2026-04-20 · meeting [[2026-04-20-roundhill-proposal]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-04-20 · meeting [[2026-04-20-round-hill-capital-manchester-pitch-prep]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ The 2.01M baseline covers many line items (security, etc.) that cannot be cut 30
 
 ## Sources
 
-- [[2026-04-20-roundhill-proposal]] — `sources/meetings/2026-04-20-roundhill-proposal.md`
+- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

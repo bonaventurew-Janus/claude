@@ -21,8 +21,8 @@ decisions: [fairfax-next-step-is-systems-data-discovery-not-workshops, fairfax-n
 action_items_count: 4
 confidence_overall: high
 original_title: Fairfax project discussion
-related: [2026-04-20-roundhill-proposal]
-parent_meeting: 2026-04-20-roundhill-proposal
+related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
+parent_meeting: 2026-04-20-round-hill-capital-manchester-pitch-prep
 ---
 
 # Round Hill Fairfax NOI Proposal Review
@@ -154,7 +154,7 @@ Andrew Soane walked Tom France (Round Hill Capital, head of UK/Ireland acquisiti
 
 ## Related meetings
 
-- parent: [[2026-04-20-roundhill-proposal]] — Andrew Soane repeatedly referenced the April London meeting with Tom France and the question set sent afterwards as the origin of this session; the Round Hill proposal session is the corresponding vault meeting
+- parent: [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — Andrew Soane repeatedly referenced the April London meeting with Tom France and the question set sent afterwards as the origin of this session; the Round Hill proposal session is the corresponding vault meeting
 
 ---
 

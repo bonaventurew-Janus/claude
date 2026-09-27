@@ -7,7 +7,7 @@ updated: 2026-06-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-16-christos-janus]
+sources: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [jamie-rubin]
 audience: department
 captured_by: bonaventure-wong
@@ -22,4 +22,4 @@ Person stub. Likely the same individual as [[jamie-rubin]] (alternate spelling).
 
 ## Sources
 
-- [[2026-04-16-christos-janus]] — `sources/meetings/2026-04-16-christos-janus.md`
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
