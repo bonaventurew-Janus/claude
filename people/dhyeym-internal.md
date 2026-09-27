@@ -8,7 +8,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-17-it-meeting, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-06-17-it-meeting, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-17-it-meeting-1xks5k]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,5 @@ Listed as an attendee (variously `dhyeym`, `dhyeym-internal`, `dhyey-m-dhyeym-ja
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
   - Evidence: riamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com,
+- [[2026-06-17-it-meeting-1xks5k]] — `sources/meetings/2026-06-17-it-meeting-1xks5k.md`
+  - Evidence: :** bonaventurew@janusd.com, andreyt@janusd.com, euclidw@janusd.com, jdg-cr01@janusd.com, dhyeym@janusd.com **Duration:** 70 min **Fireflies:** [original meeting](https://app.firef
