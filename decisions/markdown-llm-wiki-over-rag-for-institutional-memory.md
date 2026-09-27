@@ -4,7 +4,7 @@ title: "Institutional memory built as a markdown LLM wiki, not RAG"
 slug: markdown-llm-wiki-over-rag-for-institutional-memory
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck

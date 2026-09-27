@@ -4,7 +4,7 @@ title: Salesforce ruled out for the marketing CRM
 slug: reject-salesforce-for-marketing-crm
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck

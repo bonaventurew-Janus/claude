@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, michael-dxb-office, jono-austin, michael-bruck, ri
 duration_min: 181
 fireflies_id: 01KTK75758K6MQQ42NZ6NE3F18
 audience: department
-departments: [office-of-ceo, ai-office, marketing]
-dept_scope: [office-of-ceo, ai-office, marketing]
+departments: [ai-office, marketing, office-of-ceo]
+dept_scope: [ai-office, marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:28Z"
@@ -156,7 +156,6 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - [[mythos]] — vulnerability-analysis capability given temporarily to a top-four Australian bank, which surfaced around 9,000 findings
 - [[claude-cowork]] — rejected as the direct interface for non-technical staff and criticised as token-inefficient for deck generation
 - [[claude-agent-sdk]] — intended integration target for Hermes so agents run outside Anthropic's own harness
-- [[hermes]] — open-source agent framework Jono recommended as a provider-agnostic abstraction with guardrails; Michael added it to the tracker
 - [[nanobot]] — containerized agent from ex-Wix engineers, prototyped in Docker as the sandboxed Slack front end to the memory system
 - [[openclaw]] — assessed and rejected as too dangerous to place in front of non-technical staff, though Jono runs an instance personally
 - [[obsidian]] — provides the link graph over the markdown vault on each user's disk
@@ -167,7 +166,6 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - [[gemini]] — the general AI tool given to all staff at the baseline level, and tested against the vault via Antigravity
 - [[antigravity]] — used to connect Gemini to the vault, requiring an AGENTS.md copy of the CLAUDE.md rulebook
 - [[deepseek]] — Jono's free daily driver for lower-stakes personal work; he expects V4 to be strong
-- [[twenty-crm]] — open-source CRM shortlisted for marketing; repository reviewed by Jehad and rated good, co-founder already contacted
 - [[attio]] — second shortlisted CRM with a headless-to-GUI range; demo still pending
 - [[salesforce]] — evaluated and rejected for the marketing CRM; perceived as arrogant and unclear on what it sells
 - [[odoo]] — Jono's own CRM of choice, raised as a comparison when Twenty came up
@@ -176,7 +174,6 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - [[aws]] — Jono's former employer and the reference point for over-engineered, expensive architectures; also unavailable in some sovereignty markets
 - [[azure]] — named as the likely alternative in markets with data-sovereignty rules and no AWS presence
 - [[terraform]] — Claude generates it successfully in Jono's experience but the output needed a human team in Colombo to fine-tune and clean up
-- [[temporal]] — cited as proof of the commercial open-source model — forked from Uber's Cadence, now valued at USD 5.5 billion
 - [[docker]] — runtime for the sandboxed Nanobot prototype
 - [[microsoft-teams]] — the gated interface a top-four Australian bank uses to give non-technical staff controlled Claude access
 - [[wordpress]] — raised and dismissed as a CMS option for the regional websites
@@ -202,12 +199,9 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - Project: [[marketing-crm-selection]] — Salesforce rejected; Twenty and Attio shortlisted with the Attio demo pending
 - Project: [[janus-website-rebuild]] — global plus per-market sites with local IP presence; Jono offered architecture review
 - Vendor: [[anthropic]] — Claude underpins the memory system, the deck skill and the enterprise benchmark discussed
-- Vendor: [[twenty-crm]] — open-source CRM whose repository Jehad reviewed and whose co-founder Janus has met
 - Vendor: [[attio]] — second shortlisted CRM with a demo still to run
-- Vendor: [[hermes]] — agent framework Jono recommended and Michael committed to evaluate
 - Vendor: [[nanobot]] — containerized agent being prototyped as the guarded Slack front end
 - Vendor: [[cloudflare]] — recommended hosting for the regional websites
-- Vendor: [[temporal]] — cited as the commercial open-source valuation proof point
 - Vendor: [[linear]] — project tracker feeding the continual-learning loop
 - Vendor: [[xero]] — finance system of record the memory layer must integrate with
 - Person: [[jehad-altoutou]] — referred to as 'J', the engineer working with Michael who found Twenty CRM and reviewed its code

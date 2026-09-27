@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-06-05-stanley]
-related: [real-asset-intelligence]
+related: []
 ---
 
 # Data Rating
@@ -34,5 +34,3 @@ Positions Janus as more than an AI vendor by turning verified, drift-checked sen
 - `sources/meetings/2026-06-05-stanley.md`
 
 ## Related
-
-- [[real-asset-intelligence]]

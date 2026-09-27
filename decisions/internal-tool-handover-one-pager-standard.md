@@ -4,11 +4,11 @@ title: Internal tool handovers are a one-page install and configuration sheet
 slug: internal-tool-handover-one-pager-standard
 created: 2026-06-08
 updated: 2026-06-08
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo-4r8dn7x8]
+sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,7 @@ Bonaventure ruled that the leave bot is an application, not infrastructure, so t
 
 ## When
 
-2026-06-08 · meeting [[2026-06-08-ai-native-ceo-4r8dn7x8]] · decided by [[bonaventure-wong]] · owned by [[jehad-altoutou]]
+2026-06-08 · meeting [[2026-06-08-ai-native-ceo]] · decided by [[bonaventure-wong]] · owned by [[jehad-altoutou]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ Bonaventure ruled that the leave bot is an application, not infrastructure, so t
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-4r8dn7x8]] — `sources/meetings/2026-06-08-ai-native-ceo-4r8dn7x8.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, mariam-mahmood, sunshine-v, wayne-ang, emmanuel-ig
 duration_min: 69
 fireflies_id: 01KPG3VN7GMM0Y2SV48HHAVN5P
 audience: department
-departments: [office-of-ceo, hr]
-dept_scope: [office-of-ceo, hr]
+departments: [hr, office-of-ceo]
+dept_scope: [hr, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:12Z"

@@ -4,11 +4,11 @@ title: Structure Keppel engagement as multiple discrete POCs rather than one bun
 slug: multiple-discrete-pocs-over-single-open-poc
 created: 2026-06-09
 updated: 2026-06-09
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,7 @@ A single bundled POC makes every feature stand or fall together and gives Keppel
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] · decided by [[bonaventure-wong]]
+2026-06-09 · meeting [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ A single bundled POC makes every feature stand or fall together and gives Keppel
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`

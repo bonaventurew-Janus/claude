@@ -4,7 +4,7 @@ title: "Sequence market rollout by time zone, within roughly eight hours of cent
 slug: time-zone-bounded-market-rollout
 created: 2026-04-13
 updated: 2026-04-13
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

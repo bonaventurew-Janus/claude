@@ -4,7 +4,7 @@ title: "Christos is an introducer and possible non-exec, not the Greece CEO"
 slug: christos-vlachos-introducer-not-country-ceo
 created: 2026-04-16
 updated: 2026-04-16
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: christos-vlachos

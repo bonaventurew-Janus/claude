@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-16-ai-native-ceo]
-related: [janus-brain, janus-brain-knowledge-architecture, agentic-ai]
+related: [janus-brain-knowledge-architecture]
 ---
 
 # Continual-Learning LLM Wiki
@@ -35,6 +35,4 @@ This is literally the operating principle of the vault this review is running in
 
 ## Related
 
-- [[janus-brain]]
 - [[janus-brain-knowledge-architecture]]
-- [[agentic-ai]]

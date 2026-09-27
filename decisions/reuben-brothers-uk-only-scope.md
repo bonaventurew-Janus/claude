@@ -4,7 +4,7 @@ title: Limit the Reuben Brothers deal to the UK rather than all of Europe
 slug: reuben-brothers-uk-only-scope
 created: 2026-04-13
 updated: 2026-04-13
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

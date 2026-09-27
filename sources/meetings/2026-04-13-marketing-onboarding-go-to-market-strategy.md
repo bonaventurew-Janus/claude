@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane]
 duration_min: 109
 fireflies_id: 01KP2MQ2QPS99XHMD08995HFE8
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:20:18Z"
@@ -278,7 +278,6 @@ Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CF
 - Concept candidate: Bin Model — the live, controlling building model Janus runs, contrasted with the static blueprint operators hold today
 - Concept candidate: Cost Recovery Fee — outcome-based pricing plus a recovery fee covering compute, support and service, deliberately not framed as a subscription
 - Concept candidate: Intelligence Travels Operations Do Not — the localisation firewall framing used in the UK deck to decouple the technology's origin from the local operating entity
-- Concept: [[uber-for-engineers]] — the field-engineer network Janus is building by converting BMS-domain hires into credible trainers
 - Concept candidate: Ai Native Office Internal Client Model — the AI Office treats other departments as its clients and deploys agents in whatever configuration suits them
 
 ---

@@ -10,7 +10,7 @@ sources: [2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Temporal

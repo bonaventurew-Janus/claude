@@ -10,7 +10,7 @@ sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Qia

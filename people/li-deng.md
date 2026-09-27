@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, janus-project-handover, janus-knowledge-handover, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-greece-market-entry-christos-vlachos, janus-thread-handoff, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-16-recruitment-org-planning-and-strategy-lunch, janus-project-handover, janus-knowledge-handover, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-02-09-greece-market-entry-christos-vlachos, janus-thread-handoff, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: [2026-09-23-singapore-country-head-commercial-interview-jan-lau]
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ A separate thread, from a 2026-07-16 recruitment/org-planning lunch conversation
   - Evidence: ategic investors. - Incoming AI talent: **Ahmed Altwazi** (ex-Apple, Chief AI Officer); **Li Deng** (ex-Microsoft, advisory) — announcement pending. --- ## 7. Platform architecture
 - [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
 - [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
+- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`

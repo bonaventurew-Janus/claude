@@ -4,7 +4,7 @@ title: "Stay model-agnostic across Claude, Gemini and ChatGPT"
 slug: model-agnostic-ai-stack
 created: 2026-04-13
 updated: 2026-04-13
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong

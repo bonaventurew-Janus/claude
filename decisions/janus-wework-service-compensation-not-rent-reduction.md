@@ -4,7 +4,7 @@ title: "Janus stays and pays full rent, seeking service compensation not rent re
 slug: janus-wework-service-compensation-not-rent-reduction
 created: 2026-04-10
 updated: 2026-04-10
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

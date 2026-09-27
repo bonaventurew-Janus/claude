@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: [real-asset-intelligence, delta-profit-model, outcome-based-pricing]
+related: []
 ---
 
 # NOI (Net Operating Income)
@@ -34,7 +34,3 @@ NOI is the common financial language Janus uses to talk to fund managers, REIT b
 - `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 
 ## Related
-
-- [[real-asset-intelligence]]
-- [[delta-profit-model]]
-- [[outcome-based-pricing]]

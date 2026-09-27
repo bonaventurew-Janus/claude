@@ -6,7 +6,7 @@ created: 2026-06-11
 updated: 2026-06-11
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon]

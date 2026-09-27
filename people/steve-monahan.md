@@ -7,7 +7,7 @@ updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-05-05-singapore-market, 2026-06-16-ai-native-ceo]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-05-05-singapore-market, 2026-06-16-ai-native-ceo, 2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ As of 2026-08-17, Steve Monahan is best understood as an external CFO candidate 
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

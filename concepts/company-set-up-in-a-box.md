@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-22-bonaventure-andrew, 2026-06-04-singapore-setup-in-a-box, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
-related: [singapore-first-strategy, singapore-bank-account]
+related: [singapore-bank-account]
 ---
 
 # Company Set-Up in a Box
@@ -37,5 +37,4 @@ Janus is deliberately expanding market-by-market (Singapore, UK, and beyond), an
 
 ## Related
 
-- [[singapore-first-strategy]]
 - [[singapore-bank-account]]

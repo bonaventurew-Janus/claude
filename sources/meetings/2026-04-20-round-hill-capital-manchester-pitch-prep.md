@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane, rosa-wong, rosa-wu]
 duration_min: 45
 fireflies_id: 01KPGR4B6ENH48DKSQTWDP66AP
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:10Z"
@@ -220,11 +220,10 @@ Internal dry-run and deck review ahead of the Thursday 2026-04-23 10:00 pitch to
 - Vendor: [[fairfax]] — source of the original deck this version was recast from, and referenced as a factor in the Manchester market
 - Vendor: [[honeywell]] — named as the OEM alignment Janus must avoid to stay independent
 - Vendor: [[ruben-brothers]] — separate counterparty Bonaventure had written to and was awaiting a response from, mentioned alongside the Round Hill meeting
-- Concept: [[digital-twin]] — the consolidation platform at the centre of the value proposition pitched to Round Hill
 
 ## Related meetings
 
-- dedicated-follow-up: [[2026-04-23-round-hill-capital-pitch]] — this session prepared for the Round Hill pitch confirmed for Thursday 10:00am at 16 Berkeley Street
+- dedicated-follow-up: [[round-hill-capital-pitch]] — this session prepared for the Round Hill pitch confirmed for Thursday 10:00am at 16 Berkeley Street
 - related: [[2026-04-21-marketing-one-to-one]] — Andrew referenced continuing the positioning discussion at the marketing one-to-one the following day
 
 ---

@@ -164,7 +164,6 @@ Bonaventure Wong walked Christos Vlachos through Janus's per-market expansion mo
 - Decision: [[cap-local-market-equity-dilution-at-ten-percent]] — the cap the garbled introducer percentages must be reconciled against
 - Decision: [[singapore-raise-target-five-million]] — the $5M per-market figure quoted to Christos matches the Singapore raise target
 - Decision: [[market-entry-sequence-singapore-london-malaysia-spain]] — Singapore closed and London in progress, consistent with the stated entry sequence
-- Concept: [[agentic-ai]] — cited as the justification for the 40-80x return projection put to market partners
 
 ## Related meetings
 

@@ -4,7 +4,7 @@ title: "Position Janus as a neutral technology partner to incumbents, not a comp
 slug: neutral-technology-partner-positioning
 created: 2026-04-13
 updated: 2026-04-13
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

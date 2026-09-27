@@ -6,7 +6,7 @@ created: 2026-04-16
 updated: 2026-04-16
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]

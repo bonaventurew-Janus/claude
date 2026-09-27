@@ -6,8 +6,8 @@ created: 2026-06-08
 updated: 2026-06-08
 status: active
 owner: bonaventure-wong
-departments: []
-sources: [2026-06-08-ai-native-ceo-4r8dn7x8]
+departments: [office-of-ceo]
+sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,9 +41,9 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-06-08-ai-native-ceo-4r8dn7x8]] — `sources/meetings/2026-06-08-ai-native-ceo-4r8dn7x8.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 
 ---
 
-_Stub created from meeting [[2026-06-08-ai-native-ceo-4r8dn7x8]] on 2026-06-08._
+_Stub created from meeting [[2026-06-08-ai-native-ceo]] on 2026-06-08._
 _Mention context:_ next client enrollment; three workstreams planned for the following day

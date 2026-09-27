@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-22-stanley]
-related: [singapore-first-strategy]
+related: []
 ---
 
 # REIT POC Lighthouse
@@ -33,5 +33,3 @@ It is Janus's core market-entry sequencing logic: rather than selling market-by-
 - `sources/meetings/2026-05-22-stanley.md`
 
 ## Related
-
-- [[singapore-first-strategy]]

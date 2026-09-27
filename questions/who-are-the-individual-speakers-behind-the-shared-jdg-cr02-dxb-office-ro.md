@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-27T13:17:28.167807+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh]]
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]]

@@ -4,11 +4,11 @@ title: Janus builds the client BIM/3D model; the client only connects sensors
 slug: janus-builds-client-bim-model-in-house
 created: 2026-06-08
 updated: 2026-06-08
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo-4r8dn7x8]
+sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,7 +31,7 @@ Bonaventure framed the delivery relationship as the client handing Janus whateve
 
 ## When
 
-2026-06-08 · meeting [[2026-06-08-ai-native-ceo-4r8dn7x8]] · decided by [[bonaventure-wong]]
+2026-06-08 · meeting [[2026-06-08-ai-native-ceo]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ Bonaventure framed the delivery relationship as the client handing Janus whateve
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-4r8dn7x8]] — `sources/meetings/2026-06-08-ai-native-ceo-4r8dn7x8.md`
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

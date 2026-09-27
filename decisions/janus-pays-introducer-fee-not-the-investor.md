@@ -4,7 +4,7 @@ title: "Janus pays the introducer fee, never the introduced investor"
 slug: janus-pays-introducer-fee-not-the-investor
 created: 2026-04-16
 updated: 2026-04-16
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

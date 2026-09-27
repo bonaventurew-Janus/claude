@@ -10,7 +10,7 @@ audience: department
 confidence: high
 created_by: concept-quality-review
 sources: [2026-05-26-90-day-plan-presentation-jon-austin, janus-knowledge-handover]
-related: [data-sovereignty]
+related: []
 ---
 
 # Sister Company Decoupling
@@ -34,5 +34,3 @@ Janus's China heritage is a recurring, sensitive question from regulators (MAS),
 - `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 
 ## Related
-
-- [[data-sovereignty]]

@@ -4,7 +4,7 @@ title: Present unverified performance claims as directional industry benchmarks
 slug: frame-unverified-claims-as-industry-benchmarks
 created: 2026-04-20
 updated: 2026-04-20
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

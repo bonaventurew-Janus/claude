@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-05-22-stanley, 2026-05-11-simar-bonaventure, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 related: [keppel-poc]
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Christina Ong appears across several meetings as part of the investor group anch
   - Evidence: ip (anchored by family investors including a former Singapore president's son, Dr. Fu and Christina Ong); Malaysia is ready but operations won't move until Singapore is proven; UK
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
   - Evidence: ~10% equity of each local entity, starting with Singapore (live, investors Guang Ong and Christina Ong/Dr Fu) then UK next, targeting 10 countries by year-end and 60 countries / $5
+- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

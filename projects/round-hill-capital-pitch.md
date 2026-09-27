@@ -7,7 +7,7 @@ updated: 2026-04-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-04-20-round-hill-capital-manchester-pitch-prep]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 - [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

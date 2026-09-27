@@ -4,12 +4,12 @@ title: David Reuben
 slug: david-reuben
 created: 2026-04-13
 updated: 2026-04-13
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
 
 ---
 

@@ -4,7 +4,7 @@ title: "Non-technical staff reach the memory system through a guarded agent, not
 slug: guard-non-technical-access-behind-containerized-agent
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck

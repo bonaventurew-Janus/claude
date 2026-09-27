@@ -4,7 +4,7 @@ title: "Presentations are generated as HTML by Claude, printed to PDF"
 slug: claude-generated-html-decks-replace-powerpoint
 created: 2026-06-11
 updated: 2026-06-11
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck

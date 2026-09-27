@@ -4,12 +4,12 @@ title: Alexander Arm
 slug: alexander-arm
 created: 2026-06-08
 updated: 2026-06-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,8 +42,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 
 ---
 
-_Stub created from meeting [[2026-06-08-ai-native-ceo-4r8dn7x8]] on 2026-06-08._
+_Stub created from meeting [[2026-06-08-ai-native-ceo]] on 2026-06-08._
 _Mention context:_ ARM contact meeting Bonaventure the next morning; specialises in AI-driven device provisioning, no NDA in place

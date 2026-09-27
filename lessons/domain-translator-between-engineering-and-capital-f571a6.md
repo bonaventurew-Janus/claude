@@ -6,7 +6,7 @@ created: 2026-04-21
 updated: 2026-04-21
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]

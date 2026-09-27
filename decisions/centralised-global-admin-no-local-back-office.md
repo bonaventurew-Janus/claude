@@ -4,7 +4,7 @@ title: No local back office in any market - admin stays centralised and AI-run
 slug: centralised-global-admin-no-local-back-office
 created: 2026-04-13
 updated: 2026-04-13
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

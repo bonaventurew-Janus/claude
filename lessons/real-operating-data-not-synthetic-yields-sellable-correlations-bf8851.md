@@ -6,11 +6,11 @@ created: 2026-06-25
 updated: 2026-06-25
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office]
+departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: steve-gray
 sources: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: [keppel, outcome-based-pricing, free-platform-access-for-whole-portfolio-onboarding, keppel-urban-solutions]
+related: [keppel, free-platform-access-for-whole-portfolio-onboarding, keppel-urban-solutions]
 confidence: high
 ---
 
