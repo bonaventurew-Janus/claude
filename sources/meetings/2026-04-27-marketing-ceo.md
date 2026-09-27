@@ -16,7 +16,7 @@ sensitivity_reason: "CEO and marketing lead session on go-to-market priorities, 
 task_tracker: none
 parsed_at: "2026-06-04T13:46:07Z"
 parser_version: 3
-summary: "Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and agreed to focus on Singapore as the primary market (anchored by Keppel, ADIA and Capital Land), with UK as the second flag, deferring the Roundhill/Fairfax UK opportunity until investor Michael personally confirms interest"
+summary: "Bonaventure (CEO) and Andrew (Marketing) reviewed go-to-market priorities and agreed to focus on Singapore as the primary market (anchored by Keppel, ADIA and Capital Land), with UK as the second flag, deferring the Roundhill/Fairfax UK opportunity until investor Michael personally confirms interest and the team is operationally ready."
 topics: [go-to-market, singapore-market, roundhill-fairfax, design-agency-rfp, crm-decision, ai-native, iso-governance, real-estate-data]
 decisions: [2026-04-27-focus-singapore-primary-market, 2026-04-27-defer-roundhill-until-michael-confirms, 2026-04-27-design-agency-rfq-three-quotes]
 action_items_count: 6

@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:18:56Z"
 parser_version: 5
-summary: "Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone status, Prashant Bedekar on transfer pricing) to scope corporate tax and entity structuring for Janus Digital before the company templates its structure across r"
+summary: "Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone status, Prashant Bedekar on transfer pricing) to scope corporate tax and entity structuring for Janus Digital before the company templates its structure across roughly ten country entities this year."
 topics: [uae-corporate-tax, free-zone-qfzp, transfer-pricing, ip-licensing, ifrs-revenue-recognition, adgm-holding-structure, ey-advisory-scoping, multi-country-entity-rollout]
 decisions: [start-uae-tax-work-with-free-zone-health-check, ifrs-revenue-recognition-before-tax-position]
 action_items_count: 3

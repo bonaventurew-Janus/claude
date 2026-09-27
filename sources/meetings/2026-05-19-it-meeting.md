@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
 parser_version: 3
-summary: "The Dubai IT team walked Bonaventure through their current workstream: M365 licensing is now reliably paid via bank invoice (a 6,700 invoice on Friday delivered licences same day) on a single global tenant covering all offices, with full migration off the credit card planned once the monthly trial l"
+summary: "The Dubai IT team walked Bonaventure through their current workstream: M365 licensing is now reliably paid via bank invoice (a 6,700 invoice on Friday delivered licences same day) on a single global tenant covering all offices, with full migration off the credit card planned once the monthly trial licences near expiry."
 topics: [m365-licensing, laptop-migration, zendesk-rollout, white-paper-form, av-procurement, singapore-onboarding, website-hosting, iso-priorities]
 decisions: [2026-05-19-single-global-m365-tenant, 2026-05-19-hold-white-paper-website, 2026-05-19-zendesk-rollout-this-week]
 action_items_count: 7

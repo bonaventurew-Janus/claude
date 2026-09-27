@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T08:27:53Z"
 parser_version: 5
-summary: "Janus pitched its physics-based real-estate AI platform to a UK commercial real-estate investor-manager (the transcript garbles the name as 'practise' / 'Praxi', almost certainly Praxis), whose principal described a vertically integrated business with just over GBP 1bn AUM, close to 700 group staff,"
+summary: "Janus pitched its physics-based real-estate AI platform to a UK commercial real-estate investor-manager (the transcript garbles the name as 'practise' / 'Praxi', almost certainly Praxis), whose principal described a vertically integrated business with just over GBP 1bn AUM, close to 700 group…"
 topics: [uk-market-entry, commercial-real-estate, digital-twin, physics-based-ai, building-management-systems, predictive-maintenance, energy-optimisation, capital-raising]
 decisions: [praxis-first-step-single-building-hvac-audit]
 action_items_count: 3

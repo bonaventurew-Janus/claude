@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T10:03:31Z"
 parser_version: 5
-summary: "Matthew Lai ran a company-wide update dominated by the Keppel Urban Solutions relationship: the NDA went out the same day, Keppel's innovation team has bought into janusd Digital's outcome-based proposition after rejecting the sister company's commercial model, and the engagement opens Singapore fir"
+summary: "Matthew Lai ran a company-wide update dominated by the Keppel Urban Solutions relationship: the NDA went out the same day, Keppel's innovation team has bought into janusd Digital's outcome-based proposition after rejecting the sister company's commercial model, and the engagement opens Singapore first, then Vietnam and Australia, with Korea written off as a lowest-cost-operator market with no appetite to improve."
 topics: [keppel, singapore market, uk pipeline, recruitment, certification, bim and platform, ai tooling, knowledge monetization]
 decisions: [sell-keppel-outcome-service-not-vendor-product, singapore-first-apac-market-sequencing, position-as-ai-and-data-company-not-proptech, single-building-poc-as-commercial-entry]
 action_items_count: 5

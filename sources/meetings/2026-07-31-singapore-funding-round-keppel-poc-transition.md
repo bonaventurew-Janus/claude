@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:36Z"
 parser_version: 5
-summary: "Joyce Woo briefed Bonaventure Wong on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed advisory group serving high- and ultra-high-net-worth clients) have engaged, Alex himself is considering a USD 500k ticket, and the pair immediately identified three mutua"
+summary: "Joyce Woo briefed Bonaventure Wong on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed advisory group serving high- and ultra-high-net-worth clients) have engaged, Alex himself is considering a USD 500k ticket, and the pair immediately identified three mutually-acquainted prospective investors, with Veron arranging meetings from next week."
 topics: [safe-fundraising, finexis, keppel-poc, entity-transition, malaysia-expansion, dubai-investor-event, singapore-climate-adaptation, hiring-and-migration]
 decisions: [keppel-poc-extension-must-originate-from-keppel-singapore, keppel-fee-waiver-only-after-poc-scope-defined, close-three-million-safe-before-other-workstreams, defer-finexis-referral-fees-until-investor-interest-gauged, joyce-front-runs-investor-meetings-before-bonaventure-closes]
 action_items_count: 9

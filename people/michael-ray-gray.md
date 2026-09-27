@@ -4,7 +4,7 @@ title: Michael Ray Gray
 slug: michael-ray-gray
 created: 2026-06-16
 updated: 2026-06-16
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

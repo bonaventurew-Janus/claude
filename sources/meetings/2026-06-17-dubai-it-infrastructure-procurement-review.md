@@ -9,8 +9,8 @@ attendees: [bonaventurew@janusd.com, andreyt@janusd.com, euclidw@janusd.com, jdg
 duration_min: 70
 fireflies_id: 01KVAD42KHEA27GGP5NH1XKS5K
 audience: department
-departments: [office-of-ceo, it-ops]
-dept_scope: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
+dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:56Z"

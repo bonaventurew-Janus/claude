@@ -24,7 +24,7 @@ Six pages, one effort.
 | `[[iso-workflow]]` | 2026-05-11 | earliest fragment — Rosa/Simon's colour-coded macro flowchart, layered-mapping directive |
 | `[[iso-process-mapping]]` | 2026-05-19, 2026-07-15 | Rosa's process-mapping pass, source-input-activity-output format correction, "audit 2.0" reframe |
 | `[[iso-process-standardization]]` | 2026-06-16 | decision to hire an ISO lead, Jehad's flowchart-template prep |
-| `[[iso-certification]]` | 2026-08-03, 2026-07-27 | ISO-aligned security lockdown, ISO 9001/27001 auditor plan |
+| `iso-certification` | 2026-08-03, 2026-07-27 | ISO-aligned security lockdown, ISO 9001/27001 auditor plan |
 | `[[iso-compliance]]` | still a stub | the Head of ISO & Compliance hiring pipeline specifically |
 
 ## Recommendation
@@ -41,7 +41,7 @@ the graph is already navigable while this decision is pending.
 
 ## One unresolved contradiction, deliberately not resolved
 
-`[[iso-certification]]` records an ISO 9001/27001 auditor plan (2026-07-27 townhall),
+`iso-certification` records an ISO 9001/27001 auditor plan (2026-07-27 townhall),
 but the 2026-07-15 Fawad Mahmood interview framed the position as "no certification
 needed". Both are in the sources. The page states the tension rather than picking a
 side — someone who knows the current intent should settle it.

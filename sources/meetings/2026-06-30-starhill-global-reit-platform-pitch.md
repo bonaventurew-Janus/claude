@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:23Z"
 parser_version: 5
-summary: "First discovery call between Janus Digital (Joyce Woo, CEO Singapore, with platform and project delivery co-heads Euclid Wong and Rosa Wu dialling in from Dubai) and Starhill Global REIT, represented by Jonathan Kuah and a sustainability colleague, following an earlier introduction by Bonaventure Wo"
+summary: "First discovery call between Janus Digital (Joyce Woo, CEO Singapore, with platform and project delivery co-heads Euclid Wong and Rosa Wu dialling in from Dubai) and Starhill Global REIT, represented by Jonathan Kuah and a sustainability colleague, following an earlier introduction by…"
 topics: [reit-asset-management, agentic-ai-platform, energy-performance-contract, outcome-based-pricing, singapore-market-entry, sustainability-reporting, data-ontology, client-discovery]
 decisions: [reposition-starhill-pitch-from-energy-savings-to-data-value, engage-incumbent-chiller-contractor-jointly-at-starhill]
 action_items_count: 4

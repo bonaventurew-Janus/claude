@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:35Z"
 parser_version: 5
-summary: "Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Manager, Digitalization Engineer, Solution Delivery Consultant) rewritten so they can be handed to par"
+summary: "Emma McCall walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Manager, Digitalization Engineer, Solution Delivery Consultant) rewritten so they can be handed to partners and clients rather than used for internal hiring."
 topics: [platform delivery roles, job descriptions, solution architect, keppel poc, certification design, bim onboarding, partner enablement, training paths]
 decisions: [solution-architect-stays-in-house, solution-architect-sits-with-technical-sales, delivery-role-map-drops-sister-company-block, share-full-pm-job-description-with-keppel, keppel-poc-as-partner-staffing-test-bed, certification-depth-per-delivery-role, keep-financial-data-scope-out-of-solution-architect-jd, de-process-unchanged-until-bim-server-matures]
 action_items_count: 6

@@ -4,7 +4,7 @@ title: Emmanuel (Ignite Selection)
 slug: emmanuel-ignite
 created: 2026-04-08
 updated: 2026-04-08
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

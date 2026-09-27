@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-11T02:13:02Z"
 parser_version: 3
-summary: "Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-data platform, focusing on three active prospects: Lippo Group (Singapore REIT angle), Star Hill Global Capital / YTL Corporation (43 shopping malls, REIT in Singapore), and Bitdeer (crypto mining / ASIC hardware, Malaysia"
+summary: "Bonaventure and Andrew reviewed the commercial pipeline for Janus's financial-data platform, focusing on three active prospects: Lippo Group (Singapore REIT angle), Star Hill Global Capital / YTL Corporation (43 shopping malls, REIT in Singapore), and Bitdeer (crypto mining / ASIC hardware, Malaysia and Norway POCs)."
 topics: [lippo-group, commercial-pipeline, reit-financial-data, investor-deck, poc-gating, pricing-model, ipo-readiness, agentic-iot]
 decisions: [2026-06-10-lead-with-financial-data-layer, 2026-06-10-poc-before-full-portfolio-rollout, 2026-06-10-phase1-free-phase2-charged, 2026-06-10-penalty-clause-for-delayed-asset-onboarding, 2026-06-10-andrew-builds-8-slide-investor-deck]
 action_items_count: 5

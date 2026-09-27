@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:30Z"
 parser_version: 5
-summary: "Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the sequencing of Janus's market rollout: the Singapore round is fully covered at roughly GBP 5M by the two investors Joyce Woo introduced - a Wong who holds a VCC and will act as fund manager, and Emily Fung of the Ong family"
+summary: "Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the sequencing of Janus's market rollout: the Singapore round is fully covered at roughly GBP 5M by the two investors Joyce Woo introduced - a Wong who holds a VCC and will act as fund manager, and Emily Fung of the Ong…"
 topics: [uk-market-entry, singapore-funding, market-playbook, certification-and-training, ai-native, vatic, property-owner-pipeline, investor-relations]
 decisions: [uk-second-standalone-market, uk-one-model-not-firewalled, no-uk-exclusivity, per-market-head-of-training-global-programme, free-certification-in-year-one, new-vertical-opportunities-decided-at-country-level, keep-circle-bonaventure-joyce]
 action_items_count: 5

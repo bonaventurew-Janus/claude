@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-08T13:19:48Z"
 parser_version: 5
-summary: "This recording captures an external AI-adoption seminar in Singapore hosted by SoftBank / SB Telecom Singapore, with Isao Inoue introducing SoftBank's ambition to be the world's number one artificial-super-intelligence platform provider, followed by Diego, founder and CEO of Shieldbase, presenting a"
+summary: "This recording captures an external AI-adoption seminar in Singapore hosted by SoftBank / SB Telecom Singapore, with Isao Inoue introducing SoftBank's ambition to be the world's number one artificial-super-intelligence platform provider, followed by Diego, founder and CEO of Shieldbase,…"
 topics: [ai-adoption, poc-failure-modes, data-governance, model-risk, ai-strategy-ownership, softbank, shieldbase, singapore]
 decisions: []
 action_items_count: 0

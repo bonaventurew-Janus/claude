@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-21T08:24:44Z"
 parser_version: 5
-summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI s"
+summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI solutions both in-house and across the firm's portfolio companies."
 topics: [uk-market-entry, fundraising, outcome-based-pricing, digital-twin, energy-savings-benchmarks, portfolio-company-introductions, client-references, investor-targeting]
 decisions: [janus-uk-pe-engagement-starts-with-portfolio-screening]
 action_items_count: 3

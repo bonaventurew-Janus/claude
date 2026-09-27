@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:56Z"
 parser_version: 5
-summary: "Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal compan"
+summary: "Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal…"
 topics: [keppel-poc-closure, bca-green-mark-scorecard, nda-and-entity-structure, master-agreement-and-sow, thailand-market-entry, knowledge-navigation-site, official-website, data-first-strategy]
 decisions: [keppel-poc-closure-via-green-mark-scorecard, keppel-master-agreement-plus-per-building-sow, no-client-work-before-nda-signed, delivery-team-scope-features-not-commercial, keppel-poc-extension-requires-official-letter, no-commitments-to-keppel-pending-entity-clarity, platform-repo-and-release-process-owned-by-john]
 action_items_count: 9

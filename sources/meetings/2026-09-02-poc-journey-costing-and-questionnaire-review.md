@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:25Z"
 parser_version: 5
-summary: "Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn into a one-page POC brochure and a 'POC Journey' document within hours, ahead of Bonaventure Wong's next-day meetings with OUE and Kuo International (the Foo family, majori"
+summary: "Andrew Soane and Rosa Wu worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn into a one-page POC brochure and a 'POC Journey' document within hours, ahead of Bonaventure Wong's next-day meetings with OUE and Kuo International (the Foo family, majority owners of South Point)."
 topics: [poc-journey, south-point-poc, poc-costing, client-questionnaire, bim-modelling, deployment-timeline, singapore-mcst, free-poc]
 decisions: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, allocate-aws-cost-across-five-singapore-pocs, poc-deployment-timeline-language]
 action_items_count: 6

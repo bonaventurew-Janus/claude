@@ -4,7 +4,7 @@ title: Richard Lindsay
 slug: richard-lindsay
 created: 2026-04-09
 updated: 2026-04-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

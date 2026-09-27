@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:08Z"
 parser_version: 3
-summary: "Bonaventure and a Dubai-office PJ team member reviewed the Singapore engineering candidate (Mathu), who returned a 17-page written test answering four gap-targeted questions; Bonaventure directed a follow-up video call where the candidate walks through his answers live to verify he understands what "
+summary: "Bonaventure and a Dubai-office PJ team member reviewed the Singapore engineering candidate (Mathu), who returned a 17-page written test answering four gap-targeted questions; Bonaventure directed a follow-up video call where the candidate walks through his answers live to verify he understands what he wrote rather than relying on AI."
 topics: [hiring, singapore-candidate, pm-workflow-automation, training-modules, iso-compliance, round-hill-pitch, product-vision, monetisation]
 decisions: [2026-04-27-candidate-live-walkthrough-call, 2026-04-27-cross-check-workflow-agent-with-iso, 2026-04-27-prioritise-translation-over-iso]
 action_items_count: 7

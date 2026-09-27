@@ -4,7 +4,7 @@ title: Matilda Rock Point
 slug: matilda-rock-point
 created: 2026-04-09
 updated: 2026-04-09
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

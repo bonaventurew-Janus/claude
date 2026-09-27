@@ -232,3 +232,7 @@ No candidates found.
 - `business-plan-audience-strategic-investors` (`decisions/business-plan-audience-strategic-investors.md`) missing: related
 - `cap-singapore-poc-portfolio-at-four` (`decisions/cap-singapore-poc-portfolio-at-four.md`) missing: related
 - `cap-singapore-pocs-at-four` (`decisions/cap-singapore-pocs-at-four.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

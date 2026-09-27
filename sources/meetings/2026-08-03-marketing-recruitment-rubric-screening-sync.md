@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:16Z"
 parser_version: 5
-summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assist"
+summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assisted reinstall before he can share the rubric engine he has already built."
 topics: [recruitment, candidate-screening, scoring-rubric, workable, marketing-hire, ai-tooling, claude-cowork, google-drive]
 decisions: [workable-rubric-as-interim-candidate-screening, benchmark-in-house-rubric-engine-against-workable-top-five]
 action_items_count: 4

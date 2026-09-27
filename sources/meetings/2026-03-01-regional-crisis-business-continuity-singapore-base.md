@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T08:20:33Z"
 parser_version: 5
-summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior"
+summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior leadership and left a leadership council in charge with the IRGC threatening retaliation."
 topics: [business-continuity, regional-crisis, singapore-fallback, overseas-hiring, remote-work-security, client-prioritisation, onshore-offshore-compliance, cash-runway]
 decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-over-single-hotel-deal, keep-uae-client-engagement-offshore-until-local-ceo-hired]
 action_items_count: 3

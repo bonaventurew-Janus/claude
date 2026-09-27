@@ -13,3 +13,7 @@ auto_stub: true
 # Steve Odd World
 
 _Auto-stub created because another page linked to this slug._
+
+---
+
+Archived by janus-brain curator: hollow generated concept without source evidence

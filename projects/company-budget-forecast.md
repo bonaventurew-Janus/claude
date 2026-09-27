@@ -14,7 +14,6 @@ captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
 stub_fill_body_sha: 45a4ccad2f7379be
 ---
-
 # Company Budget Forecast
 
 Project stub. Replace this notice with real content as the project develops.

@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:52Z"
 parser_version: 5
-summary: "Bonaventure Wong and Joyce Woo reviewed the Singapore pipeline against a hard funding constraint and concluded that Janus cannot self-fund more than one new Singapore POC, because each building costs roughly USD 250k and the candidate set (Keppel, OUE REIT, PAG, CDL International) would run past a m"
+summary: "Bonaventure Wong and Joyce Woo reviewed the Singapore pipeline against a hard funding constraint and concluded that Janus cannot self-fund more than one new Singapore POC, because each building costs roughly USD 250k and the candidate set (Keppel, OUE REIT, PAG, CDL International) would run past a million dollars."
 topics: [fundraising, bridge debt, poc economics, singapore pipeline, uk market entry, consultancy pricing, hiring timeline, cash flow]
 decisions: [limit-new-singapore-pocs-to-one, uk-becomes-primary-market-over-singapore, sell-paid-discovery-consultancy-instead-of-free-pocs, bridge-the-gap-with-debt-not-equity, one-week-deadline-on-guang-investment, singapore-hiring-onboards-from-january]
 action_items_count: 6

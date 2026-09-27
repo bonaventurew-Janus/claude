@@ -14,7 +14,6 @@ captured_by: bonaventure-wong
 stub_filled_at: 2026-09-27
 stub_fill_body_sha: 1b8d3bc05c3c35a1
 ---
-
 # Janus Ai Global Expansion
 
 ## Goal
@@ -27,7 +26,7 @@ Deploy the Janus AI building-management model across roughly 10 countries by end
 
 ## Status
 
-As of 2026-06-04, this is described in a casual catch-up between [[bonaventure-wong]] and an external contact ([[steve-odd-world]], a game-development founder), not a decision-making meeting, so it should be read as a status restatement rather than a new commitment. Bonaventure described the Janus model as physics-based, achieving 93% realism on building simulations without hallucination, deployed across 4,000+ properties globally (backed by [[adia]] as an institutional investor). The 10-country, Singapore-and-UK-first rollout target and the UAE-to-Thailand contingency plan were both restated in this conversation as already-set direction.
+As of 2026-06-04, this is described in a casual catch-up between [[bonaventure-wong]] and an external contact (steve-odd-world, a game-development founder), not a decision-making meeting, so it should be read as a status restatement rather than a new commitment. Bonaventure described the Janus model as physics-based, achieving 93% realism on building simulations without hallucination, deployed across 4,000+ properties globally (backed by [[adia]] as an institutional investor). The 10-country, Singapore-and-UK-first rollout target and the UAE-to-Thailand contingency plan were both restated in this conversation as already-set direction.
 
 ## Open questions
 

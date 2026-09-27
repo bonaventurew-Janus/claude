@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T08:32:18Z"
 parser_version: 5
-summary: "Bonaventure and Michael Long opened on two security items: Bonaventure's phone was snatched from his hand while he was running on the Embankment in London, and he locked and remote-wiped it through Samsung/Google before the thief got anywhere, though his Hong Kong physical SIM must be replaced in pe"
+summary: "Bonaventure and Michael Long opened on two security items: Bonaventure's phone was snatched from his hand while he was running on the Embankment in London, and he locked and remote-wiped it through Samsung/Google before the thief got anywhere, though his Hong Kong physical SIM must be replaced in person (Euclid will collect it) while the Dubai eSIM stayed locked."
 topics: [investor relations hire, compensation banding, equity structure, phantom shares, tax residency, cayman holdco, device security, phishing]
 decisions: [no-holdco-equity-for-regional-ir-hires, vested-equity-survives-departure, global-equity-on-cayman-local-equity-on-local-entity, hold-discretionary-equity-in-non-voting-spv, peter-engaged-as-consultancy-until-full-time]
 action_items_count: 7

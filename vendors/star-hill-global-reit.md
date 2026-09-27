@@ -10,7 +10,7 @@ sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Star Hill Global Reit

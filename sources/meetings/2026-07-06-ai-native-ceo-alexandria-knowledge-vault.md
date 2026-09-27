@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:11Z"
 parser_version: 5
-summary: "The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source cod"
+summary: "The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source code ever being exposed."
 topics: [shared knowledge vault, role-based access control, token efficiency, "bloom's taxonomy", xero airwallex entities, singapore cloud poc, hiring and headcount, data sovereignty]
 decisions: [centralised-shared-knowledge-vault-for-tech-stack, blooms-taxonomy-as-learning-framework, stay-on-xero-for-airwallex-compatibility, single-funding-account-not-per-country-floats, hire-external-xero-specialist-for-entity-setup, github-canonical-with-cloud-and-local-vaults, defer-uae-market-entry-keep-emaar-at-poc]
 action_items_count: 6

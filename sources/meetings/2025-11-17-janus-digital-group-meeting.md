@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-15T13:35:11Z"
 parser_version: 5
-summary: "Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo, framing the next 60 days around hiring and the transition of the acquired Chinese platform (rendered in the transcript as Persegi/Persige) into Janus Digital"
+summary: "Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo, framing the next 60 days around hiring and the transition of the acquired Chinese platform (rendered in the transcript as Persegi/Persige) into Janus Digital."
 topics: [persegi-transition, hiring, ai-tooling-standardization, investment-memo, uae-office-and-visas, office-of-ceo, go-to-market-strategy, white-label-partnerships]
 decisions: [michael-bruck-owns-company-ai-tooling, persegi-transition-routed-through-euclid-and-rosa, slack-as-record-wechat-as-side-channel, remote-ai-support-model-no-ai-lead-per-office, domain-and-developer-accounts-move-to-euclid, platform-branded-locally-per-market, uae-owned-positioning-separate-from-china, office-of-ceo-instead-of-a-coo, one-year-cliff-on-local-stock-options, one-month-relocation-accommodation-standard]
 action_items_count: 11

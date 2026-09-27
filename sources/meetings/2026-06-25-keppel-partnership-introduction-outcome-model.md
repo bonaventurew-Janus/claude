@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:15:17Z"
 parser_version: 5
-summary: "First full introduction meeting between Janus Digital's leadership (Bonaventure Wong, Andrew Soane, Joyce Woo, Rosa Wu, Euclid Wong) and the senior Keppel Real Estate and Keppel Urban Solutions team led by Wong Liang Kit, with Bryan Ong (digital), Sean Pang (operational excellence), Shaw Xiao (China"
+summary: "First full introduction meeting between Janus Digital's leadership (Bonaventure Wong, Andrew Soane, Joyce Woo, Rosa Wu, Euclid Wong) and the senior Keppel Real Estate and Keppel Urban Solutions team led by Wong Liang Kit, with Bryan Ong (digital), Sean Pang (operational excellence), Shaw Xiao (China digital), Chern Shiong Ng, Sammie Zheng and Diva Zhang."
 topics: [keppel-partnership, outcome-based-commercial-model, keppel-south-central-poc, persagy-decoupling, data-sovereignty, market-expansion, nda-singapore-law, real-estate-as-a-service]
 decisions: [keppel-south-central-as-outcome-based-pilot, keppel-nda-executed-under-singapore-law, singapore-law-governs-keppel-engagements, singapore-office-owns-keppel-global-account]
 action_items_count: 3

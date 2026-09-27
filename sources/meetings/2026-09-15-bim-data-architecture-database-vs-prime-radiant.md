@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T10:03:48Z"
 parser_version: 5
-summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI "
+summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI systems are strong at analytics but were never built to hold and re-traverse data at that volume."
 topics: [bim-data-architecture, database-vs-knowledge-graph, postgresql, prime-radiant, scale, static-bim, poc-programme, data-sovereignty]
 decisions: [test-prime-radiant-before-building-a-bim-database, build-static-bim-before-modelling-time-and-operations]
 action_items_count: 2

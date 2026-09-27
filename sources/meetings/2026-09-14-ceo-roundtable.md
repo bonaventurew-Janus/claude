@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-14T13:45:51Z"
 parser_version: 5
-summary: "Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an operating system for their real estate department), the UK pipeline (Round Hill, Reuben Brothers via Roger on Thursday, Khalid Saeed's Capgem multi-family office, Equino"
+summary: "Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an operating system for their real estate department), the UK pipeline (Round Hill, Reuben Brothers via Roger on Thursday, Khalid Saeed's Capgem multi-family office,…"
 topics: [keppel-nda, uk-investor-pipeline, design-construct-operate, bim-automation, knowledge-bank, platform-positioning, remote-hiring, token-economics]
 decisions: [retire-meos-name-for-janus-digital-platform, decouple-offering-into-design-construct-operate-stages, context-over-model-as-core-investment, open-hiring-to-remote-candidates, three-building-discovery-before-poc-selection]
 action_items_count: 8

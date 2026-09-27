@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:31:32Z"
 parser_version: 3
-summary: "CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month one for listening/diagnosis (1:1s, read-only access to code and AWS, tech-debt and spend audits, security posture, data-sovereignty point of view), month two for stabilisation and remediation pl"
+summary: "CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month one for listening/diagnosis (1:1s, read-only access to code and AWS, tech-debt and spend audits, security posture, data-sovereignty point of view), month two for stabilisation and…"
 topics: [cto-90-day-plan, data-sovereignty, security-compliance, multi-market-expansion, sister-company-decoupling, data-moat, internal-ai, mas-pathfin]
 decisions: []
 action_items_count: 3

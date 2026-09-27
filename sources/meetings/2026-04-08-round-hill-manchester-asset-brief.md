@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:29Z"
 parser_version: 5
-summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look "
+summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look at what could be done with the asset."
 topics: [round-hill-capital, manchester-apartment-asset, real-estate-operating-income, pre-poc-assessment, data-questionnaire, energy-and-operating-cost, uk-property-certification, client-pipeline]
 decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-questionnaire]
 action_items_count: 3

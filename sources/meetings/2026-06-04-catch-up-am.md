@@ -26,7 +26,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 # catch up
 
 **Date:** 2026-06-04
-**Attendees:** [[bonaventure-wong]], [[steve-odd-world]]
+**Attendees:** [[bonaventure-wong]], steve-odd-world
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KT9M3AYCSY4FVSG5DKKX1DX2)
 
 ---
@@ -69,7 +69,7 @@ Bonaventure and Steve had a wide-ranging conversation about AI, technology adopt
 
 ## Blockers
 
-- Half of Steve's game development team is actively resisting AI adoption despite its clear productivity benefits, creating internal conflict and slowing product development (blocks: [[steve-odd-world]])
+- Half of Steve's game development team is actively resisting AI adoption despite its clear productivity benefits, creating internal conflict and slowing product development (blocks: steve-odd-world)
 - UAE geopolitical situation and perceived security concerns are demoralizing engineering staff and creating recruitment challenges for Janus' operations (blocks: [[bonaventure-wong]]; owner: @bonaventure-wong)
 
 ## Tool mentions

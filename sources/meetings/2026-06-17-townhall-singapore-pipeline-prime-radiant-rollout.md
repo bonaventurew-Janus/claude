@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T13:21:05Z"
 parser_version: 5
-summary: "Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was promoted and later made COO at her own firm), and Simon was let go as the company's first involuntary exit, leaving the legal and ISO workstreams of company-in-a-box u"
+summary: "Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was promoted and later made COO at her own firm), and Simon was let go as the company's first involuntary exit, leaving the legal and ISO workstreams of…"
 topics: [singapore pipeline, reit go-to-market, prime radiant rollout, knowledge base, hiring and departures, certification programme, keppel, ai tooling policy]
 decisions: [reit-and-financial-owner-go-to-market, value-share-above-incumbent-savings-baseline, certification-build-as-first-company-priority, singapore-office-operational-from-9-august, prime-radiant-as-knowledge-system-over-notebooklm, ai-tool-proposals-through-ai-office-evaluation, prime-radiant-cloud-rearchitecture-before-broader-rollout, html-first-decks-converted-to-pdf-for-external-sharing, prime-radiant-and-monday-system-of-record-split]
 action_items_count: 8

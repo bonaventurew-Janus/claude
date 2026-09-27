@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:22Z"
 parser_version: 5
-summary: "Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopolitical contingency response: amid Middle East conflict the firm executed its continuity plan, moved money out, paused the UAE/local business, and is emphasizing Singapore (subscription agreement signed, funds in by month-en"
+summary: "Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopolitical contingency response: amid Middle East conflict the firm executed its continuity plan, moved money out, paused the UAE/local business, and is emphasizing Singapore (subscription agreement signed, funds in by…"
 topics: [geopolitical-contingency, market-strategy, ipo-structure, ai-platform, c-suite-design, talent-acquisition, uber-for-engineers, streaming-capital]
 decisions: [2026-04-08-emphasize-singapore-uk-pause-uae, 2026-04-08-thailand-tech-hub-contingency, 2026-04-08-certify-train-integrator-engineers]
 action_items_count: 1

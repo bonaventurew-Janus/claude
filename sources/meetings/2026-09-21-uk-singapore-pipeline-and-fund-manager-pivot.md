@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-21T08:22:36Z"
 parser_version: 5
-summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
+summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both the signature and a meal with Keppel during Bonaventure's Singapore visit next week."
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]
 decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-kpi-gated-pocs, round-hill-pilot-on-london-asset-not-manchester, architect-application-as-b2b-professional-product]
 action_items_count: 6

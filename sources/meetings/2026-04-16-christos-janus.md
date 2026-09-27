@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:06Z"
 parser_version: 3
-summary: "Bonaventure Wong briefed Christos Vlachos on Janus's market-expansion model: per-market joint ventures where a large local real-estate family office provides ~$5M working capital in exchange for exclusivity, each market runs as a fully localized entity (local CEO, local staff, local domain) sharing "
+summary: "Bonaventure Wong briefed Christos Vlachos on Janus's market-expansion model: per-market joint ventures where a large local real-estate family office provides ~$5M working capital in exchange for exclusivity, each market runs as a fully localized entity (local CEO, local staff, local domain) sharing only the brand and Janus's central R&D/knowledge base."
 topics: [market-expansion, family-offices, real-estate, introducer-deal, greece, uk-london, ipo, agentic-ai]
 decisions: [2026-04-16-greece-first-market]
 action_items_count: 3

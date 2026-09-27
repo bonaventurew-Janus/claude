@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T13:21:40Z"
 parser_version: 5
-summary: "Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with why the company is hard to research from outside: Tracy said the website looks strong but there is almost no depth on the business or on 71 Capital, his family-off"
+summary: "Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with why the company is hard to research from outside: Tracy said the website looks strong but there is almost no depth on the business or on 71 Capital, his family-office management company."
 topics: [uk-market-entry, executive-search, country-ceo-hire, cto-infrastructure-hire, per-market-franchise-equity, outcome-based-pricing, china-decoupling, sustainability-regulation]
 decisions: [uk-market-spinout, uk-per-market-franchise-equity, in-country-data-and-model-localisation-posture]
 action_items_count: 3
