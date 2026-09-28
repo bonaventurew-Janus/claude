@@ -65,6 +65,11 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 
 ## Merged Identity Notes
 

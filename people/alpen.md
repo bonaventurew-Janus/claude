@@ -52,6 +52,9 @@ Janus was preparing to issue Alpen's formal offer as of 2025-11-25, with Rixos e
   - Evidence: t level typically carry roughly six-month notice periods. (stated by @bonaventure-wong) - Alpen has already taken on the Rixos and Accor accounts and says he can deliver them, whic
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
+  - Evidence: port team Execute client projects with local expertise ONBOARDING STRATEGY Joyce & Alpan: Feb/March Start Their onboarding will trigger deeper discussions regarding Singapore-ba
 
 ## Merged Identity Notes
 

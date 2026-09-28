@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Emma M, emmam]
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-14-ceo-roundtable, 2026-08-27-certification-programme-ceo-sync, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-14-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,7 +54,3 @@ Internal teammate on the training/certification workstream that reports into the
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
-  - Evidence: # Certification Programme CEO Sync **Date:** 2026-08-27 **Attendees:** emmam@janusd.com, bonaventurew@janusd.com, jdg-cr01, emma-mccall,
-- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
-  - Evidence: a@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [

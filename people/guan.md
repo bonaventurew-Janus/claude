@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-12-singapore-ceo, 2026-05-05-singapore-market, 2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-06-singapore, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
+sources: [2026-05-12-singapore-ceo, 2026-05-05-singapore-market, 2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-06-singapore, 2026-09-26-guan-ong-singapore-investment-catch-up]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,5 +41,3 @@ As of 2026-07-17, Guan is a prospective investor in Janus's ~US$5M Singapore fun
 - [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
   - Evidence: fs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore investor, Guang ('Guan'), who is interested and wants an active role rather than a passive stake. Guang rais
 - [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
-- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
-  - Evidence: gant, and the same-day duplicate-capture note carries ceo-only. The subsequent 2026-09-26-guan-ong-singapore-investment-catch-up meeting, covering the same Guang/terms thread, is a

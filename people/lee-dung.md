@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-04-catch-up, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-02-09-greece-market-entry-christos-vlachos, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
+sources: [2026-06-04-catch-up, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -52,7 +52,5 @@ Per the 2026-06-04 and 2026-07-10 sources, this person is described as "joining 
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
-- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
-  - Evidence: nted for a real, pre-existing person/vendor duplicate this meeting reinforces (Li Deng vs Lee Dung; Vatic vs Vatic Labs) and two still-stub project pages (wonder-shopping-malls, gr
 - [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
 - [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

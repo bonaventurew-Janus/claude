@@ -7,7 +7,7 @@ updated: 2026-06-08
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-05-04-townhall, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-05-04-townhall, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-08-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ Internal Janus employee, Dubai-based. Hired via admin support process; has submi
   - Evidence: installation teams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

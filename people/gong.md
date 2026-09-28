@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-simar-bonaventure, 2026-09-26-guan-ong-singapore-investment-catch-up]
+sources: [2026-05-11-simar-bonaventure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,5 +43,3 @@ Gong is one of the external contacts in Janus's Singapore investor and REIT-rela
 ## Sources
 
 - [[2026-05-11-simar-bonaventure]] — `sources/meetings/2026-05-11-simar-bonaventure.md`
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
-  - Evidence: nd the external investor's identity is fragmented across three person pages (guan, guang, gong) that describe the same individual. - Transcript coverage: full - Applied: - linked d

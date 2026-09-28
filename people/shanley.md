@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-18-hiring-for-ai-native-office, 2026-04-30-interview-for-the-role-of-cco-alastair]
+sources: [2026-02-18-hiring-for-ai-native-office]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,5 +41,3 @@ Shanley is one channel in Janus's multi-recruiter sourcing strategy for technica
 ## Sources
 
 - [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
-- [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
-  - Evidence: enture-wong, mariam-mahmood, jdg-cr02, sunshine-v, alastair-sinclair, shanley-lucasash **Duration:** 69 min **Fireflies:** [original meeting](https://app.fireflies.a
