@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: [localization-strategy, andrew-soane, singapore-first-market-focus, time-zone-bounded-market-rollout]
+related: [andrew-soane, singapore-first-market-focus, time-zone-bounded-market-rollout]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

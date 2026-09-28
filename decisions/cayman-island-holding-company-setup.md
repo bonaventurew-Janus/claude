@@ -10,7 +10,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
-related: [cayman-holding-company-setup, ipo-positioning, ann-greed]
+related: [cayman-holding-company-setup, ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

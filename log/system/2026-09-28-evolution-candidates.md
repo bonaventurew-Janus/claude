@@ -232,3 +232,7 @@ No candidates found.
 - `certification-mandatory-singapore-pilot` (`decisions/certification-mandatory-singapore-pilot.md`) missing: related
 - `certification-not-training-terminology` (`decisions/certification-not-training-terminology.md`) missing: related
 - `certification-not-training` (`decisions/certification-not-training.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

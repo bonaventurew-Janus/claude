@@ -31,7 +31,7 @@ task_tracker: none
 
 ## Decisions
 
-(populated by meeting parser — list of `[[decision-slug]]` with one-line description)
+(populated by meeting parser — list of `decision-slug` with one-line description)
 
 ## Action items
 
