@@ -3,7 +3,7 @@ type: person
 title: Michael Ray Gray
 slug: michael-ray-gray
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,31 @@ sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 89111fe792a4a2ce
 ---
 
 # Michael Ray Gray
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+No source material yet — populate when context grows. The single mention does not give a title, team, or department.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not clearly established. The one mention places him in the family network around the Star Hill / Keppel / OUE relationship discussed in the 2026-06-16 Asia REIT pipeline review, but no company or formal affiliation is stated.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-06-16, the only grounded fact is that the meeting participants described him as "the grandson who will introduce his cousin running the OUE-related business" ([[oue]] — the Indonesia-route vendor owned by LI Capital). No other responsibilities or activities are attested.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+He surfaced once, in [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]], as a connector for a possible introduction into the [[oue]] business via his cousin. No direct Janus engagement, project ownership, or decision authority is documented.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[oue]] — the business his cousin reportedly runs, which he is positioned to introduce.
 
 ## Sources
 

@@ -3,7 +3,7 @@ type: person
 title: Nikolai (Nico)
 slug: nikolai-nico
 created: 2026-09-21
-updated: 2026-09-21
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: d9fc44efe276edcc
 ---
 
 # Nikolai (Nico)
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+No formal title is captured in the sources. He is referred to only as "Nikolai" ("Nico"); his surname was not captured in the transcript.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+External contact with no Janus or Monday.com account. As of 2026-09-21, he was a Russian-side principal engaged in the [[russia-market-entry]] discussion during a visit to Dubai. No company or organization name is given in the sources.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-09-21, in the [[russia-market-entry]] discussion, Nico asked the participants' group for a Russian-language POC document, case studies, and a nine-step roadmap, to be sent to him over WhatsApp with receipt confirmed before he left Dubai. He also committed, in the first person, to nominate three Russian buildings of differing ages plus a named site engineering contact for each, so a remote discovery questionnaire could start. That building-nomination task is sequenced behind the Russian-language POC pack being sent to him first.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External counterparty for Janus's [[russia-market-entry]] effort, tied to the [[russia-entry-via-three-building-discovery]] decision. [[bonaventure-wong]] is the internal owner coordinating deliverables with him (translating and sending the POC/case-study pack, then following up on the building nominations and site contact).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[russia-market-entry]]
+- [[russia-entry-via-three-building-discovery]]
+- [[bonaventure-wong]]
 
 ## Sources
 
