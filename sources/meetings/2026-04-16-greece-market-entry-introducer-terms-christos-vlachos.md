@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: Christos - Janus
 related: [2026-02-09-greece-market-entry-christos-vlachos]
 child_meetings: [2026-02-09-greece-market-entry-christos-vlachos]
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.9
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: ambiguous_source
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Greece Market Entry and Introducer Terms with Christos Vlachos
@@ -175,3 +181,17 @@ Bonaventure Wong walked Christos Vlachos through Janus's per-market expansion mo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPAEW9SZR5QS8SQS07T67965)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: Full 17-minute transcript checked line by line against the digest: every flagged uncertainty holds up. The garbled equity sentence ('my 71 capital, I have 7% which I share and for every introducer coming in, I give 1% of the stakeholding of the 10%') is exactly as confused in the raw audio as the digest describes, and the low-confidence, do-not-cite framing is correct — no repair needed. The Singapore family name ('Aung Sing Beng Ong Sen', 'Hara Cafe, the Four Season, the Metropolitan Como') is genuinely unrecoverable from the transcript alone; inferring Ong/COMO from the hotel-brand match and hedging at medium confidence is the right call, and it lines up with the existing christina-ong.md page (Ong family, COMO, Singapore raise) without overclaiming identity. The audience:department retention is verified against actual vault practice: multiple existing decision pages (e.g. decisions/value-extraction-focus.md) carry the same 2026-07-31 artifact-type-not-topic un-hiding note, confirming this is standing policy and not a one-off judgement call, and correctly no move to private/ was proposed. Revise (not pass) only because two safe, low-risk enrichments were found: the linked greece-market-entry project page is stale from the exploratory Feb call and should be updated to reflect that Christos is now a scoped introducer, and christina-ong.md should record this meeting as a hedged data point rather than leaving the identity link entirely outside the graph.
+- Transcript coverage: full
+- Applied:
+  - linked projects/greece-market-entry.md to sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md
+  - held people/christina-ong for review (identity unconfirmed)
+- Recommended knowledge updates:
+  - enrich_existing: projects/greece-market-entry (0.85)
+  - link_only: people/christina-ong (0.55)
+- Review required:
+  - ambiguous_source: people/christina-ong.md - Identity inferred only from hotel-brand ownership (Four Seasons, Metropolitan Como) plus a badly garbled transcript name. A human should confirm this is the same family before future meetings compound the assumption.

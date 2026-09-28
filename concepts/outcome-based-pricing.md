@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]
-related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md]
+related: [2026-08-25-asset-owner-bd-call-singapore-indonesia, 2026-04-21-associate-investment-banker-interview-wayne-ang]
 captured_by: claude
 ---
 

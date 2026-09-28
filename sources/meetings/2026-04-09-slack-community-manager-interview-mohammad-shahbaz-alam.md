@@ -21,6 +21,12 @@ decisions: [pause-uae-market, ai-native-buy-existing-models-not-build, slack-com
 action_items_count: 3
 confidence_overall: high
 original_title: Interview - for the role of Slack Community Manager - Mohammad Shahbaz (online)
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.85
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "other, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Slack Community Manager Interview - Mohammad Shahbaz Alam
@@ -155,3 +161,23 @@ First-round interview run by Bonaventure Wong (CEO) with Mohammad Shahbaz Alam, 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNRD5VP2K259RSHGXGFJJE64)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: Digest is thorough and accurate against the transcript (spot-checked the 91% fidelity claim, the Thailand nomad-visa contingency, the UAE pause, and the Slack Enterprise Plus detail - all verbatim in the transcript). Attribution is reliable since only two named speakers exist. Two vault-hygiene issues need attention: a blocker wikilinks a project page that does not exist ([[uae-market-entry]]), and this meeting's 'pause-uae-market' decision sits inside a wider cluster of near-duplicate 'pause UAE / focus Singapore-UK' decision pages left over from earlier parses - this meeting's own contribution was correctly merged as an added source rather than creating a new duplicate, but the cluster itself is a standing vault quality risk worth flagging.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/pause-uae-market.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
+  - linked decisions/ai-native-buy-existing-models-not-build.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
+  - linked decisions/slack-community-manager-dubai-onsite-first.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
+  - held people/mohammad-shahbaz-alam for review (identity unconfirmed)
+- Recommended knowledge updates:
+  - create_candidate: projects/uae-market-entry (0.55)
+  - link_only: decisions/pause-uae-market (0.9)
+  - link_only: decisions/ai-native-buy-existing-models-not-build (0.9)
+  - link_only: decisions/slack-community-manager-dubai-onsite-first (0.9)
+  - link_only: people/mohammad-shahbaz-alam (0.9)
+- Review required:
+  - topic_merge: decisions/emphasize-singapore-uk-pause-uae.md, decisions/pause-uae-emphasise-singapore-uk.md, decisions/pause-uae-emphasize-singapore-uk.md, decisions/pause-uae-market.md, decisions/pause-uae-market-redeploy-capital.md - Five-plus near-duplicate decision pages for the same 'pause UAE, focus Singapore/UK' decision, likely produced by repeated parser passes across several meetings that restate the same standing decision without checking for an existing page first. Needs a consolidation pass outside the scope of this single-meeting QA task; noted here so it is not lost.
+  - other: projects/uae-market-entry.md - Recommended as create_candidate in page_actions to fix a dead wikilink from this meeting's blocker; flagging since creating a new project page (rather than enriching an existing one) should have a quick human sanity check given how crowded the UAE-pause decision cluster already is.

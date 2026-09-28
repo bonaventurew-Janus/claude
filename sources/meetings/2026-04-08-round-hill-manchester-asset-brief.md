@@ -21,6 +21,12 @@ decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-ques
 action_items_count: 3
 confidence_overall: high
 original_title: Manchester asset
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.85
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, other"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Round Hill Manchester Asset Brief
@@ -126,3 +132,24 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: Digest is high quality and matches the transcript in full. The v5 repair of the two v3 errors is correct: no 'jdg-cr01-dxb-office' person page exists (room account correctly withheld from task ownership) and the roster person is genuinely rosa-wu, not rosa-wong (no rosa-wong.md exists; rosa-wu.md already carries 'rosa wong'/'rosa-wong' as aliases). Two clean-up items remain: the note's own frontmatter still lists both 'rosa-wong' and 'rosa-wu' as attendees, and an orphaned v3-era duplicate decision page sits alongside the canonical v5 decision page for the same questionnaire decision.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/round-hill-manchester-pre-poc-scope.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
+  - linked decisions/round-hill-manchester-data-questionnaire.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
+  - held people/rosa-wu for review (identity unconfirmed)
+  - held people/euclid-wong for review (identity unconfirmed)
+- Recommended knowledge updates:
+  - link_only: decisions/round-hill-manchester-pre-poc-scope (0.97)
+  - link_only: decisions/round-hill-manchester-data-questionnaire (0.95)
+  - archive_noise: decisions/manchester-asset-questionnaire (0.9)
+  - enrich_existing: projects/manchester-asset (0.75)
+  - link_only: people/rosa-wu (0.95)
+  - link_only: people/euclid-wong (0.9)
+- Review required:
+  - ambiguous_source: Speaker identity behind 'jdg-cr01 DXB Office' - Cannot be resolved from the transcript or Fireflies metadata; only Bonaventure Wong and the room account are labelled speakers, and participants list both Rosa Wu and Euclid Wong. Needs a human to relabel the Fireflies recording or confirm by asking directly before the two delegated action items (draft questionnaire, research UK certifications) can be assigned to a named owner.
+  - other: decisions/manchester-asset-questionnaire.md - Recommended for archive_noise as a duplicate of decisions/round-hill-manchester-data-questionnaire.md (see page_actions and duplicate_checks); flagging for human confirmation before removal from the live decisions/ folder since it is a full page archival, not a text patch.

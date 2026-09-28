@@ -26,7 +26,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "missing_transcript, other, person_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-09-27T08:30:06Z
+meeting_qa_at: 2026-09-28T13:31:05Z
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising
@@ -266,6 +266,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1
 - Transcript coverage: full
 - Applied:
   - linked vendors/monday-com.md to sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md
+  - held people/steve for review (identity unconfirmed)
 - Recommended knowledge updates:
   - archive_noise: decisions/retain-monday-com-subscription (0.8)
   - enrich_existing: vendors/monday-com (0.8)

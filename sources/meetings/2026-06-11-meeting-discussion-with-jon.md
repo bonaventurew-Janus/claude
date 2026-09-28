@@ -21,6 +21,12 @@ decisions: [markdown-llm-wiki-over-rag-for-institutional-memory, reject-salesfor
 action_items_count: 6
 confidence_overall: high
 original_title: Meeting/Discussion with Jon
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.75
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "other, person_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # AI-Native Strategy Discussion with Jono Austin
@@ -219,3 +225,21 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTK75758K6MQQ42NZ6NE3F18)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.75
+- Rationale: The canonical meeting note already reflects the corrected v5 digest well (summary, decisions, action items and findings all match), and both claimed corrections -- Michael Bruck's identity and the Salesforce/Twenty-Attio split -- check out cleanly against the transcript. What remains is vault hygiene: a phantom person page and three stale v3 decision pages tied to the old, wrong reading of this same meeting are still live alongside the corrected content, and the note's own attendee list still lists the phantom person separately from the real one.
+- Transcript coverage: full
+- Applied:
+  - linked questions/should-janus-standardise-on-twenty-or-attio-for-the-crm.md to sources/meetings/2026-06-11-meeting-discussion-with-jon.md
+- Recommended knowledge updates:
+  - archive_noise: people/michael-dxb-office (0.9)
+  - enrich_existing: people/jono-austin (0.75)
+  - defer_review: decisions/adopt-hermes-framework (0.85)
+  - defer_review: decisions/twenty-crm-over-salesforce (0.85)
+  - defer_review: decisions/llm-wiki-continual-learning (0.75)
+  - link_only: questions/should-janus-standardise-on-twenty-or-attio-for-the-crm (0.9)
+- Review required:
+  - person_merge: sources/meetings/2026-06-11-meeting-discussion-with-jon.md (frontmatter attendees + body attendee line) - The canonical meeting note lists both 'michael-dxb-office' and 'michael-bruck' as separate attendees, contradicting the digest's own high-confidence identity resolution. Once people/michael-dxb-office.md is archived/merged, the note's attendee list should be corrected to a single michael-bruck entry.
+  - other: duration_min: 181 in this meeting's frontmatter - Confirmed metadata artefact, not additional content: the digest cross-checked both Fireflies diarisations of this session and found spoken content ends at ~60:57 in both; the 181-minute figure includes an idle recording tail. No transcript content is missing, but any downstream reporting that treats duration_min as meeting length will overstate it roughly 3x.

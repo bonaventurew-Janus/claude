@@ -21,6 +21,12 @@ decisions: [wework-dedicated-wifi-floor-8, no-petty-cash-weekly-batched-it-purch
 action_items_count: 13
 confidence_overall: high
 original_title: IT  Meeting
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.85
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: other
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Dubai IT Infrastructure and Procurement Review
@@ -256,3 +262,19 @@ A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai of
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVAD42KHEA27GGP5NH1XKS5K)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: The digest itself is careful and high-fidelity: it correctly withholds individual attribution for the shared 'jdg-cr01 DXB Office' room account, flags every garbled proper noun (WeWork quote currency, leave-app name, unresolved colocation vendors) and reports three read-through passes. The one real problem is structural, not textual: this meeting and sources/meetings/2026-06-17-it-meeting.md (fireflies_id 01KTJSQ8K9A3RG4WQWAEMT5MJV) cover the same Dubai IT working session content — same attendees, same date, same topics (WeWork Wi-Fi/VLAN, no-petty-cash weekly batching, dropping the in-house leave app for a Slack tracker, August infra decision, third LogMeIn licence) — and produced duplicate decision pages in the vault with no cross-links. meeting_relationships is empty in this digest, so the parser never noticed the sibling meeting.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/no-petty-cash-weekly-batched-it-purchasing.md to sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md
+  - linked decisions/retire-inhouse-leave-app-for-slack-marketplace.md to sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md
+  - linked decisions/no-development-infrastructure-in-dubai-office.md to sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md
+- Recommended knowledge updates:
+  - link_only: decisions/no-petty-cash-weekly-batched-it-purchasing (0.95)
+  - link_only: decisions/retire-inhouse-leave-app-for-slack-marketplace (0.95)
+  - link_only: decisions/no-development-infrastructure-in-dubai-office (0.85)
+- Review required:
+  - other: sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md and sources/meetings/2026-06-17-it-meeting.md, plus the four decision-page pairs listed in duplicate_checks - A human (or a later high-confidence pass with access to both raw Fireflies recordings) should confirm whether these are genuinely two separate meetings on the same day or one conversation captured twice, and whether the near-duplicate decision pages (petty cash, leave app, infra timing, LogMeIn licence) should eventually be consolidated. No merge or archive is proposed here per instructions — only cross-linking.

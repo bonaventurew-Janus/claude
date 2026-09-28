@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: []
+sources: [2026-04-08-round-hill-manchester-asset-brief, sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md]
+related: [2026-04-08-round-hill-manchester-asset-brief]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

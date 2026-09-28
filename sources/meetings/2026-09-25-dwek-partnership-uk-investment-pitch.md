@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: Janus Samy Dwek/Bonaventure
-meeting_qa_at: 2026-09-27T08:30:06Z
+meeting_qa_at: 2026-09-28T13:31:05Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
@@ -145,6 +145,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21
 - Rationale: The digest and rendered note are accurate against the raw transcript. Zero decisions and zero action items are correct: Samy Dwek explicitly closed with 'give us a bit of time' and nothing was agreed. audience: ceo-only is also correct and matches vault precedent for solo CEO-led external investor/pitch calls that disclose capital-raise terms and deal economics (2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion all use ceo-only under the same pattern); the note correctly stays in sources/meetings/. What needs repair is enrichment-only: two existing stub project pages should absorb this meeting's concrete numbers, and the applier filed a fifth near-duplicate 'how is the outcome benchmark set' question instead of enriching the four that already exist.
 - Transcript coverage: full
 - Applied:
+  - withdrew inferred binding samy-dwek pending curator confirmation
   - linked projects/park-tower-knightsbridge-poc.md to sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md
   - linked questions/how-will-janus-and-its-clients-jointly-set-the-performance-benchmark-tha.md to sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md
 - Recommended knowledge updates:

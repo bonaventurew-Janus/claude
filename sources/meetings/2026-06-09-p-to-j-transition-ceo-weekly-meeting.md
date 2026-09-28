@@ -21,6 +21,12 @@ decisions: [keppel-poc-extension-counter-not-commit, multiple-discrete-pocs-over
 action_items_count: 5
 confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
+meeting_qa_blocked_count: 4
+meeting_qa_score: 0.55
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 > **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] (id `01KTNSJ37DA7TYYXH1AYF150DP`, 55 min) is the longer capture and carries 9 action items to this note's 5. Both are parser_version 5. Queued for curator merge — do not treat as two meetings.
@@ -35,8 +41,7 @@ original_title: P to J Transition CEO weekly meeting
 ---
 
 ## Summary
-
-Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard built for the Fairfax fund, the IT/OT ontology platform being built by the product team, and the state of the Keppel POC. Keppel has asked to push the POC from end of June out to the end of the year because its Green Mark application still needs an optimisation rate it has not reached, and under the extension Janus and Johnson Controls would take turns controlling the building's devices so Keppel can benchmark the two of them; Bonaventure's position is that Janus has not agreed, should counter rather than sign anything, should charge for the extension (the platform is priced around USD 10,000 per month and he put the cost of another six months at USD 60-70k), and should make the call at the end of June. He argued for replacing one open-ended POC with several discrete POCs covering AI reporting, NOI transparency, Green Mark support and verified data provenance for carbon credit with MAS, because Johnson Controls does not cover those, while deliberately holding the provenance story back until Janus understands why the engagement keeps slipping and whether it is being used as a free benchmark. In parallel the Singapore pipeline is being pushed hard: a Bit Deer meeting the next day about a 37 MW AI data centre, plus Radisson, Hotel 101, Shangri-La, Mandarin, Four Seasons, Universal Studios, Sentosa, a shopping mall and a hospital, an introduction meeting with Wong on 19 June, funding expected to close this month, and the Dubai team relocating to Singapore in August so Emma McCall can also observe a live installation and certification run. On mobility, the visa agent advised starting with a six-month UK visa rather than a two-year one, requiring a UK-company invitation letter with an expense undertaking and three months of individual bank statements, so the team is working to an end-of-July target. Left unresolved: what Johnson Controls actually offers that caused the delay, whether Green Mark is the real reason, and what Janus should demand in exchange for any extension.
+Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard for the Fairfax fund, the IT/OT ontology platform, and the state of the Keppel POC (not Capital Land -- Capital Land is a separate introduction target Bonaventure asked for after this call). Keppel asked to extend the POC from end of June to end of the year, citing an unmet Green Mark optimisation rate, with Janus and Johnson Controls alternating device control so Keppel can benchmark the two; Janus's position is to counter rather than agree, to charge for the extension (~USD 10,000/month platform price, ~USD 60-70k over six months), and to decide at end of June. Bonaventure wants to split the single bundled POC into several discrete POCs (AI reporting, NOI transparency, Green Mark support, verified data provenance for carbon credit with MAS) that Johnson Controls cannot match, while deliberately holding back the provenance story until Janus understands why the engagement keeps slipping. In parallel: a Bit Deer meeting on a 37MW AI data centre, a broad Singapore POC pipeline (Radisson, Hotel101, Shangri-La, Mandarin, Four Seasons, Universal Studios, Sentosa), funding expected to close this month, and the Dubai team relocating to Singapore (not the UAE) in August so Emma McCall can observe a live installation/certification run. On mobility, the team will apply for six-month UK visas (not two-year) targeting an end-of-July submission. Retained from the fuller 52-minute recording of this same session (not present in this shorter 41-minute recording, so not to be treated as dropped): the Wanda/PHE proposal-timing thread, the model-benchmark/NUS/Li Dung university-partnership thread, the Joyce Woo NOI-document action, and the Mohammed Bin Zayed University timing blocker.
 
 ## Decisions
 
@@ -177,3 +182,32 @@ Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard bu
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNTC4G2R3DT7B620P6TDRWH)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.55
+- Rationale: The new v5 digest (from a different, shorter recording of the same session) is high quality and both of its claimed corrections check out against the transcript. But the canonical meeting note on disk still carries the pre-correction v3 content (Capital Land framing, 'relocation to UAE'), and the vault already contains a duplicate canonical-looking meeting note plus a duplicate set of decisions for this same session created from that duplicate note. The manifest below repairs the canonical note's content and flags the vault duplication for a human/curator pass rather than silently merging or deleting pages.
+- Transcript coverage: partial
+- Applied:
+  - linked decisions/keppel-poc-extension-counter-not-commit.md to sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md
+  - linked decisions/multiple-discrete-pocs-over-single-open-poc.md to sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md
+  - linked decisions/uk-visa-six-month-route.md to sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md
+  - linked projects/keppel-poc.md to sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md
+  - linked questions/who-are-the-individual-speakers-behind-the-shared-jdg-cr02-dxb-office-ro.md to sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md
+  - repaired meeting summary from transcript-aware QA
+- Recommended knowledge updates:
+  - link_only: decisions/keppel-poc-extension-counter-not-commit (0.9)
+  - link_only: decisions/multiple-discrete-pocs-over-single-open-poc (0.85)
+  - link_only: decisions/uk-visa-six-month-route (0.8)
+  - link_only: projects/keppel-poc (0.85)
+  - link_only: questions/who-are-the-individual-speakers-behind-the-shared-jdg-cr02-dxb-office-ro (0.9)
+  - create_candidate: lessons/poc-without-kpis-becomes-free-benchmark (0.85)
+  - create_candidate: concepts/it-ot-ontology (0.7)
+  - create_candidate: concepts/data-verified-provenance (0.7)
+  - enrich_existing: vendors/arm (0.75)
+  - enrich_existing: vendors/johnson-control (0.75)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-0p6tdrwh.md - A second, fully-populated canonical-looking meeting note already exists for this same 2026-06-09 session (from Fireflies recording 01KTNTC4G2R3DT7B620P6TDRWH), and its decisions (keppel-poc-extension-counter-not-commit, multiple-discrete-pocs-over-single-open-poc, uk-visa-six-month-route) have already been applied to the vault. Meanwhile the canonical note reviewed here (fireflies_id 01KT3P5JGE5QWRD2VC5Z0TRZ61) still carries the stale, pre-correction v3 content. A human or evolution pass needs to decide which note is canonical for this session and merge/redirect the other rather than maintaining two parallel source-of-truth notes for one meeting.
+  - topic_merge: decisions/capital-land-poc-extension.md, projects/capital-land-poc.md, vendors/capital-land.md - Transcript confirms the 2026-06-09 POC-extension/Johnson-Controls-benchmark event described in these pages is actually about Keppel, not Capital Land; Capital Land appears only as a separate introduction target Bonaventure asked for after the call. The correct Keppel-attributed decisions already exist. These pages need a curator correction (strip the misattributed 2026-06-09 content, redirect to keppel-poc.md) rather than being archived outright, since Capital Land is independently documented as a real, separate vendor/target from other meetings. Note also projects/capital-land-poc.md links to a nonexistent [[capitaland]] instead of [[capital-land]] -- a broken wikilink.
+  - topic_merge: questions/who-are-the-individual-speakers-behind-the-shared-jdg-cr02-dxb-office-ro.md and its siblings (should-dubai-in-room-meetings-recorded-through-the-jdg-cr02-room-device*, should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr*, which-individual-is-behind-the-shared-jdg-cr02-dxb-office-account-that-f*, which-named-person-should-the-shared-fireflies-room-label-jdg-cr02-dxb-o*, who-should-the-fireflies-speaker-label-jdg-cr02-dxb-office-resolve-to-an*) - At least six near-duplicate open questions already exist asking who speaks under the shared 'jdg-cr02 DXB Office' label. IMPORTANT: do not resolve them all to the same person. The 2026-06-11 AI Office / Jono Austin call independently confirmed that speaker is Michael Bruck in THAT context, but in this CEO-weekly meeting series the speaker remains genuinely unresolved (Rosa Wu is addressed directly but her reply appears under Bonaventure's label; Euclid Wong has no separate speech). A consolidation pass must preserve this per-meeting-series ambiguity rather than assuming one universal answer, then merge the duplicate question pages.
+  - other: decisions/uk-visa-six-month.md vs decisions/uk-visa-six-month-route.md - Duplicate decision pages for the same six-month-vs-two-year UK visa choice, created from two different recordings of the same 2026-06-09 meeting. Should be merged into one canonical page by a curator.

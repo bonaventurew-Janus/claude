@@ -21,6 +21,12 @@ decisions: [approve-dubai-microsoft-license-payment, hold-further-it-procurement
 action_items_count: 5
 confidence_overall: medium
 original_title: You approval is required for payment
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.8
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: person_merge
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Dubai Office Microsoft License Purchase Approval
@@ -152,3 +158,22 @@ A short IT-Ops procurement approval call between Bonaventure Wong (joining remot
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNRPH10THK24MG9G5TYP00F4)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: Fetched and read the full 20-minute transcript directly (it is short enough to return inline). Both NOTE items are confirmed correct: (1) v5's withholding of individual attribution for 'jdg-cr02 DXB Office' is the honest reading - every in-room utterance including the quote presentation, the Singapore-pricing claim and the RFQ acceptance is attributed to the room device, and Euclid Wong/Andrey Timokhov cannot be distinguished from the transcript; leaving the requesting/owning party unnamed on a payment approval is accurate, not a parser failure. (2) The digest's own claim that two lines at 11:59-12:12 labelled 'Bonaventure Wong' are actually the Fireflies assistant is verified: those lines ('Based on the current participants only JDG CR02DXB office is in the meeting. Bonaventure is not listed as a current participant...') are a direct, mechanical answer to the room's 'Hey fireflies, is Bonaventure joining' query at 11:42-11:50, not something the real Bonaventure (who is heard starting substantive speech only from 14:01) would say about himself in the third person. v5 already disclosed this in digest_quality and excluded it from attribution - correct call, no repair needed. Main remaining issue is a duplicate decision page pair from an earlier parse.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/approve-dubai-microsoft-license-payment.md to sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md
+  - linked decisions/hold-further-it-procurement-pending-three-rfq-review.md to sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md
+  - linked vendors/microsoft.md to sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md
+- Recommended knowledge updates:
+  - link_only: decisions/approve-dubai-microsoft-license-payment (0.9)
+  - archive_noise: decisions/approve-microsoft-license-payment-this-time (0.85)
+  - link_only: decisions/hold-further-it-procurement-pending-three-rfq-review (0.9)
+  - link_only: vendors/microsoft (0.85)
+- Rejected noise:
+  - finding: Already correctly excluded by the digest as office fit-out small talk with no durable operational consequence; confirming this call was right rather than a miss.
+- Review required:
+  - person_merge: Speaker identity behind 'jdg-cr02 DXB Office' - Cannot be resolved from the transcript; both Euclid Wong and Andrey Timokhov are on the participant list and either could be the requester. This leaves a real payment approval with an unnamed counterparty on the requesting side - needs a human to relabel the Fireflies recording or confirm directly which of the two was in the room before the four delegated RFQ/benchmark action items can be assigned to a named owner in a tracker.

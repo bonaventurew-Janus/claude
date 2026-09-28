@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
@@ -121,6 +121,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KM58VZD48XQFEPGGQQ
 - Quality score: 0.85
 - Rationale: Verified against the raw transcript line by line: the shared-room-label problem ('16 Great Chapel St - 3A' carrying both Bonaventure and a Janus-side introducer) is real, and the v5 digest's restraint - keeping the introducer out of attendees_resolved, hedging William Aitken as 'related' not resolved, and separating the introducer's biography (lines ~152-166) from Bonaventure's first-person pitch (line ~171 onward) - matches the transcript. Two of the three digest open_questions were already materialised as vault question pages; the third (UK occupier-consent/GDPR) was not and is a genuine durable unknown distinct from the two existing data-sovereignty questions. William Aitken already has a real, low-confidence vault profile that should gain this meeting as a hedged source rather than any new page. No decisions, actions, or findings were misparsed; noise (pre-meeting small talk, a hiring tangent, garbled ADIA mall numbers, the unresolved 'Pojian' name, and 'FEMA' as a concept candidate) was correctly excluded.
 - Transcript coverage: full
+- Applied:
+  - held people/william-aitken for review (identity unconfirmed)
 - Recommended knowledge updates:
   - enrich_existing: people/william-aitken (0.55)
   - create_candidate: questions/what-uk-data-protection-policy-must-govern-occupier-level-usage-and-occupancy-data (0.75)

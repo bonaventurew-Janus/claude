@@ -21,8 +21,8 @@ decisions: []
 action_items_count: 0
 confidence_overall: low
 original_title: PJ-Platform Design (call abandoned — key attendee absent)
-meeting_qa_at: 2026-09-26T13:26:57Z
-meeting_qa_score: 0.78
+meeting_qa_at: 2026-09-28T13:31:05Z
+meeting_qa_score: 0.85
 meeting_qa_status: pass
 meeting_qa_version: 1
 ---
@@ -80,21 +80,10 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M283M4ASVXV3DMNVBV
 
 ## Meeting QA Enrichment
 - Status: pass
-- Quality score: 0.78
-- Rationale: The transcript was re-fetched in full (8-minute recording, 00:01-07:12) and the call was genuinely abandoned: the PJ-Platform design session never started because Steve Gray was unreachable, and the only other substantive thread was Fireflies room-recording hygiene. The existing note already represents that faithfully and contains no invented content; the reparse confirmed it rather than overturning it. The note was flagged low only because the call was thin and Fireflies returned 'No speakers' - not because the digest was wrong. Coverage is full, so the note should not carry a permanent low-quality flag. Remaining uncertainty is attribution, not content, and is stated explicitly in the note. Two safe link-only enrichments attach this meeting as further evidence to an existing lesson and an existing open question about room-account recordings.
+- Quality score: 0.85
+- Rationale: The full 8-minute transcript was independently re-fetched live via mcp__janus-fireflies__fireflies_get_transcript (transcriptId 01M283M4ASVXV3DMNVBVT94VMB) and read end-to-end. Every line in the digest and published note is supported: Fireflies returned 'No speakers' (generic Speaker 1/2/3 labels throughout), the first ~4 minutes are dead air/logistics hunting for Steve Gray and Euclid Wong, the only substantive content is the Fireflies room-recording-hygiene advice (record from a personal phone/browser instead of the shared room device), and 'PJ-Platform' never appears anywhere in the transcript - only in the calendar/meeting title. The call was genuinely abandoned; there is no platform or design content to extract. confidence_overall: low is caused entirely by the thinness of the source recording (abandoned call, no speaker diarisation), not by any parser or digest deficiency, so a faithful, deliberately small digest of this call correctly earns a 'pass', not a penalty for thinness. This is also the second independent confirmation of the same verdict: the meeting note already carries a 2026-09-26 QA pass (meeting_qa_status: pass, score 0.78) reaching the identical conclusion with the identical three link-only enrichments, all of which are verified already present in the vault (lessons/room-account-recordings-collapse-speaker-identity.md, questions/should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou.md, and vendors/fireflies.md all already list this meeting as a source). No further vault changes are needed.
 - Transcript coverage: full
-- Applied:
-  - linked lessons/room-account-recordings-collapse-speaker-identity.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
-  - linked questions/should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
-  - linked vendors/fireflies.md to sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md
-  - repaired meeting summary from transcript-aware QA
-- Recommended knowledge updates:
-  - link_only: lessons/room-account-recordings-collapse-speaker-identity (0.92)
-  - link_only: questions/should-the-dubai-meeting-rooms-keep-their-own-fireflies-and-google-accou (0.9)
-  - link_only: vendors/fireflies (0.85)
 - Rejected noise:
-  - decision: Meeting logistics. It closes no company option and sets no direction; it belongs in the note's this-week and blockers sections, which is where it already sits.
-  - question: A status prompt about one person's errand, left unanswered only because the recording cuts off. It does not change a decision, architecture, policy, cost or strategy, so it stays in the meeting summary rather than becoming a questions/ page.
-  - finding: Explicitly speculative and contradicted later in the same call by the observation that his laptop was still in the office.
-  - action: Meeting-local logistics with no object, owner or outcome.
-  - finding: The transcript never defines or discusses PJ-Platform; the name appears only in the meeting title. No definition-level evidence exists in this recording.
+  - finding: The transcript never defines, names, or discusses PJ-Platform in any of its 96 captured sentences; the term appears only in the calendar/Fireflies title. Correctly excluded from concepts and findings in the existing digest - confirmed on full transcript re-read.
+- Review required:
+  - other: sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md (fireflies_id 01M283M4ASVXV3DMNVBVT94VMB) - Recommend explicitly exempting this meeting from future quality-backlog reruns. It has now been independently re-QA'd twice - 2026-09-26 (score 0.78, pass) and this pass (score 0.85, pass) - both times via full live transcript fetch, both times reaching the identical conclusion: the low confidence_overall is caused by the recording itself (abandoned call, Fireflies 'No speakers'), not by under-extraction. The source will not change on a third re-parse; continuing to flag this page for the low-confidence quality backlog spends agent/reviewer cycles for zero incremental signal. A curator should mark this fireflies_id as QA-exempt (or otherwise remove it from the low-confidence rerun queue) rather than letting it recur on future fires.

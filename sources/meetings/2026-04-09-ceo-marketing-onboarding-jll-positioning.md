@@ -21,6 +21,12 @@ decisions: [build-marketing-assets-on-company-claude-account, focus-markets-uk-a
 action_items_count: 10
 confidence_overall: high
 original_title: JLL CEO
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.8
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "privacy, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # CEO Marketing Onboarding and JLL Positioning
@@ -234,3 +240,28 @@ Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of And
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJY7BC3D)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.8
+- Rationale: CEO-ONLY VERDICT: the ceo-only reclassification is justified, but one of the five reasons cited in the digest's sensitivity_note is not supported by the transcript and should be removed/corrected. Verified against the full 1,147-line transcript: (1) a term sheet is being finalised and another investor is being introduced into it - confirmed at 05:38-05:48; (2) Simon Rubin's group has committed to invest post-POC - confirmed at 03:11-03:34 ('let's do a poc... if it works, we'll put whatever you want in the company'); (3) equity is being offered to named partners Michael Bickford and Richard Lindsay - confirmed at 04:19-04:46; (4) Andrew Soane's individual compensation/dual-contract visa arrangement is real and named - confirmed by the retitle-visa-contract-to-marketing-executive decision itself (a separate, earlier-dated visa contract under a lower title with an admittedly unfavourable salary band). However, (5) 'a personnel decision to replace a named UK country CEO' has NO support anywhere in the transcript. The only UK-country-CEO passage (49:02-49:11) is Bonaventure stating that he himself currently holds every country CEO seat, including UK ('the CEO of country CEO UK - it's me actually, all of them') - the opposite of a replacement decision. This appears to be a fabricated justification. Net verdict: keep audience=ceo-only (reasons 1-4 are independently sufficient and this is a shared-repo visibility label, not a private-vault move), but strike the unsubstantiated fifth reason from the sensitivity_note. Aside from that, the digest is otherwise excellent, and the remaining issues are vault-hygiene duplicates from earlier parser passes.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/build-marketing-assets-on-company-claude-account.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
+  - linked decisions/retitle-visa-contract-to-marketing-executive.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
+  - linked decisions/defer-janus-logo-redesign-pending-exploration.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
+  - linked decisions/marketing-runs-centrally-country-ceos-are-ambassadors.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
+  - linked decisions/keppel-may-workshop-presented-by-ceo-or-marketing-lead.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
+  - held people/andrew-soane for review (identity unconfirmed)
+- Recommended knowledge updates:
+  - archive_noise: decisions/pause-uae-market-redeploy-capital (0.85)
+  - defer_review: decisions/focus-markets-uk-and-singapore (0.6)
+  - link_only: decisions/build-marketing-assets-on-company-claude-account (0.9)
+  - link_only: decisions/retitle-visa-contract-to-marketing-executive (0.9)
+  - link_only: decisions/defer-janus-logo-redesign-pending-exploration (0.85)
+  - link_only: decisions/marketing-runs-centrally-country-ceos-are-ambassadors (0.85)
+  - link_only: decisions/keppel-may-workshop-presented-by-ceo-or-marketing-lead (0.85)
+  - link_only: people/andrew-soane (0.9)
+- Review required:
+  - privacy: sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md frontmatter sensitivity_note - The ceo-only audience label is correct and should stay, but the sensitivity_note's fifth justification ('a personnel decision to replace a named UK country CEO') is not supported anywhere in the transcript and reads as fabricated - the only relevant passage has Bonaventure saying he holds every country CEO seat himself, including UK. Recommend a human confirm and apply the corrected sensitivity_note text supplied in frontmatter_updates before this is relied on elsewhere.
+  - topic_merge: concepts/three-pillar-operating-model.md, concepts/country-ceo-ambassador-model.md, concepts/equity-for-market-access-playbook.md - Digest flagged these three as 'concept candidates' but none exist yet. country-ceo-ambassador-model substantially overlaps decisions/marketing-runs-centrally-country-ceos-are-ambassadors.md and would likely be a near-duplicate if created. three-pillar-operating-model and equity-for-market-access-playbook are well-defined in this meeting but single-sourced so far; recommend checking other CEO strategy meetings for recurrence before creating standalone concept pages, per the concept quality bar.

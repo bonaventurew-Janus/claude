@@ -6,10 +6,11 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-dubai-office-microsoft-license-approval]
+sources: [2026-04-09-dubai-office-microsoft-license-approval, sources/meetings/2026-02-18-hiring-for-ai-native-office.md]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
+related: [2026-02-18-hiring-for-ai-native-office]
 ---
 # Microsoft Office
 

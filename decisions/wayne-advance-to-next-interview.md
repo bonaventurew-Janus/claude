@@ -9,8 +9,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
-related: [wayne-ang, joyce-woo]
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md]
+related: [wayne-ang, joyce-woo, 2026-04-21-associate-investment-banker-interview-wayne-ang]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

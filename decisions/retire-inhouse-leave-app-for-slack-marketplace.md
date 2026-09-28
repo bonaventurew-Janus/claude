@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md]
+related: [2026-06-17-dubai-it-infrastructure-procurement-review]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

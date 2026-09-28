@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-27T13:17:27.013353+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
-sources: [2026-06-08-ai-native-ceo]
-related: []
+sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md]
+related: [2026-06-08-ai-native-ceo-m93gj0]
 ---
 
 # Do the low-end ARM microcontrollers used in sensors actually include a secure enclave, and is that IP present in the parts Broadcom, MediaTek or Qualcomm ship?

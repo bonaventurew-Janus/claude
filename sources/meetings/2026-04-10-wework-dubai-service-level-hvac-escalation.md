@@ -21,6 +21,12 @@ decisions: [wework-meeting-room-credit-waiver, janus-wework-service-compensation
 action_items_count: 3
 confidence_overall: high
 original_title: WeWork / Janus _ Google Meet
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.93
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: ambiguous_source
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # WeWork Dubai Service Level and HVAC Escalation
@@ -122,3 +128,13 @@ Bonaventure Wong, dialling in from the Dubai office room account just back from 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNR8T83DT9PVK5JHS476ZK7T)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.93
+- Rationale: Read the full 13-minute raw Fireflies transcript end to end and checked it against the v5 digest and rendered page. Both decisions, all three action items, both this-week items, the one long-horizon item, all five findings, all three open questions and both blockers are verbatim-grounded with no fabrication or distortion found; nothing looks dropped versus what the transcript actually contains. All referenced pages (decisions/janus-wework-service-compensation-not-rent-reduction.md, decisions/wework-meeting-room-credit-waiver.md, people/salah-medhat.md, people/ganesh-rao.md, vendors/wtc-dubai.md, and the three questions/*.md pages) already exist and match the meeting content well. Revise rather than pass for three small reasons: the wtc-dubai vendor stub is still empty despite the meeting supplying one durable fact about it; the new jdg-cr01 speaker-mapping question duplicates the unresolved intent of an existing question raised from a different meeting about the same room account; and the jdg-cr01-to-Bonaventure-Wong attribution, while well hedged in the digest, should stay flagged as inference rather than fact given a documented precedent of the same room account being used by other people.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: vendors/wtc-dubai (0.7)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md (speaker attribution, jdg-cr01 DXB Office) - All Janus-side speech in this meeting is recorded under the hardware room account 'jdg-cr01 DXB Office', not a named person. The digest's attribution to Bonaventure Wong is a high-confidence inference (organizer email bonaventurew@janusd.com, Ganesh Rao directly addressing 'Bona' in the closing, first-person references to a Janus board trip to Singapore) and is already correctly hedged as inference in the page's own open question rather than asserted as fact - that hedge should be preserved. Do not treat it as settled: the same jdg-cr01 room account has separately been used by other Janus staff (Rosa Wu / Euclid Wong per the existing 2026-04-08 question who-actually-spoke-as-jdg-cr01-dxb-office-on-this-call-rosa-wu-or-euclid.md), so any future evolution pass that tries to hard-attribute this meeting's commitments to Bonaventure Wong specifically should first confirm the room-account mapping rather than assume it.

@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
-related: []
+sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md]
+related: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

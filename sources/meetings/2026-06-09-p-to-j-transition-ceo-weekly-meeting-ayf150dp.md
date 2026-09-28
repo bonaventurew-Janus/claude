@@ -24,7 +24,7 @@ original_title: P to J Transition CEO weekly meeting
 related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T08:33:43Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.85
 meeting_qa_version: 1

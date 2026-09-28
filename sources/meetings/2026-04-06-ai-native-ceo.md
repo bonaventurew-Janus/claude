@@ -21,7 +21,7 @@ decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold
 action_items_count: 0
 confidence_overall: high
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_version: 1
@@ -135,6 +135,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM
 - Rationale: Content is faithful to the transcript and well-organized (decisions, findings, long-horizon items, open questions, tool mentions all check out against the recording), so this clears the quality backlog. But the frontmatter `summary` field is truncated mid-word and needs a repair, one attendee is a WeWork conference-room device carried as a person, and the vault already has a duplicate Asana decision page plus a corrupted sibling of one of this meeting's own decision pages that both need human review.
 - Transcript coverage: full
 - Applied:
+  - held people/dxb-wework-cr02-ideahub for review (identity unconfirmed)
   - repaired meeting summary from transcript-aware QA
 - Recommended knowledge updates:
   - defer_review: people/dxb-wework-cr02-ideahub (0.9)

@@ -21,6 +21,12 @@ decisions: [singapore-first-market-focus, localized-market-domains, neutral-tech
 action_items_count: 12
 confidence_overall: high
 original_title: Marketing
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.92
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "person_merge, privacy"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Marketing Onboarding and Go-to-Market Strategy
@@ -286,3 +292,16 @@ Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CF
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KP2MQ2QPS99XHMD08995HFE8)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.92
+- Rationale: Read the entire 109-minute / 1,489-line raw Fireflies transcript end to end in sequential chunks (no gaps) and spot-checked every one of the 7 decisions, a majority of the 12 action items, and a large sample of the 18 findings against the transcript. All checked quotes are verbatim and all checked claims are accurately grounded; no fabricated content was found. The v3-superset claim (5 new decisions, 6 new action items, 12 new findings, nothing dropped) could not be diffed directly against a v3 JSON (not supplied), but every item that IS present is transcript-true, and the rendered page's Related/Decisions/vendor network already carries deep, consistent multi-meeting history for every named entity, which is inconsistent with material content having been silently dropped. Revise rather than pass for three reasons, none of which are grounding failures: two freshly-created person stubs (simon-reuben, david-reuben) were left as bare unfilled placeholders instead of being enriched with the specific, well-evidenced context this meeting supplies; the meeting's 'william' reference (China-AI-bridging dealmaker pitching Reuben Brothers and Richard Livingston) looks like it may be the same person as the separately-profiled 'william-aitken' (ACRS Capital broker already tied to Reuben/Livingston/Round Hill introductions in other meetings), which needs a human or evolution-pass decision rather than an automatic merge; and the parser's own sensitivity_note flags that a human should confirm the Reuben Brothers / Round Hill deal-term detail is acceptable at department-wide visibility, which is worth carrying forward rather than silently dropping.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: people/simon-reuben (0.75)
+  - enrich_existing: people/david-reuben (0.7)
+  - defer_review: people/william (0.55)
+- Review required:
+  - person_merge: people/william.md vs people/william-aitken.md - Likely the same external dealmaker (China-AI-bridging capital raiser working Reuben Brothers / Richard Livingston / Round Hill for Janus's UK-Europe expansion) tracked under two different vault entities - a thin 15-source generic stub ('william') and a detailed, well-sourced profile ('william-aitken'). This predates the current meeting (the generic stub's sources go back to 2026-02-19) and is not something this QA pass should resolve unilaterally; flagging for a curator or evolution pass to confirm identity and merge if warranted.
+  - privacy: sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md - The parser's own digest_quality/sensitivity_note already flags that this note carries specific capital-raising detail (Reuben Brothers' 50M offer, Round Hill Capital fund size, per-market raise economics and valuation multiples) at department-wide (office-of-ceo + marketing) visibility, and suggests a human confirm that level of detail is acceptable at that audience. Carrying this forward rather than silently accepting the current audience setting as final.

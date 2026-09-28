@@ -21,6 +21,12 @@ decisions: [janus-builds-client-bim-model-in-house, internal-tool-handover-one-p
 action_items_count: 5
 confidence_overall: high
 original_title: AI Native - CEO
+meeting_qa_blocked_count: 5
+meeting_qa_score: 0.72
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # CEO AI-Native Onboarding and Keppel Provenance
@@ -182,3 +188,19 @@ Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Al
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTK6B7EM4SCPZ5874R8DN7X8)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.72
+- Rationale: The v5 digest itself (re-parsed from the fuller recording 01KTK6B7EM4SCPZ5874R8DN7X8) is excellent and every spot-checked quote and timestamp matches the raw transcript exactly, including the BIM-ownership decision, the leave-bot one-pager ruling, the 'certified after three correct submissions' mechanism, and the Nomi naming collision. The deliberate drops (Monday.com deferral, noon/5pm times, Fireflies Android thread) are correctly not carried forward per the recording that actually supports them. The defect is not in the digest content but in how it landed in the vault: it was materialized as a NEW sibling file (sources/meetings/2026-06-08-ai-native-ceo-4r8dn7x8.md) instead of replacing the canonical sources/meetings/2026-06-08-ai-native-ceo.md, even though the digest's own coverage_notes state the intent was to hold canonical_slug at 'ai-native-ceo' precisely to avoid breaking backlinks. The canonical meeting file on disk is still the stale parser_version 3 content. This produced two live decision-page duplicate pairs and confirms a second instance (beyond the Wayne Ang meeting) of the hashed-slug lesson-duplication bug.
+- Transcript coverage: full
+- Applied:
+  - linked questions/who-actually-spoke-the-dubai-side-contributions-in-this-recording-jehad.md to sources/meetings/2026-06-08-ai-native-ceo.md
+- Recommended knowledge updates:
+  - link_only: questions/who-actually-spoke-the-dubai-side-contributions-in-this-recording-jehad (0.9)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-06-08-ai-native-ceo.md vs sources/meetings/2026-06-08-ai-native-ceo-4r8dn7x8.md - HIGH SEVERITY: two source meeting files now exist for the same real-world meeting (same date, same three attendees, same session), split by which of two Fireflies recordings (01KT080DKD04SW4S0PGRM93GJ0 old vs 01KTK6B7EM4SCPZ5874R8DN7X8 new/fuller) fed the parse. The canonical file (2026-06-08-ai-native-ceo.md) still carries stale parser_version 3 frontmatter and content; the fuller, better v5 parse was written to a sibling file with a fireflies-id-derived slug suffix instead of replacing the canonical page, contradicting the v5 digest's own stated intent ('canonical_slug is deliberately held at the existing ai-native-ceo so the canonical page and its backlinks are not broken by a rename'). Needs a human or maintenance pass to pick one canonical slug (recommend keeping the un-suffixed '2026-06-08-ai-native-ceo' and moving the v5 content into it, since that is the slug the digest itself declares canonical), then repoint every page currently sourced to '2026-06-08-ai-native-ceo-4r8dn7x8' (decisions, the lesson, questions, projects, vendor/person stubs) to the canonical slug, and retire the duplicate file (the old v3 content is already safely preserved at _archive/superseded-meeting-parses/2026-06-08-ai-native-ceo-parser-v3-20260927.md).
+  - other: decisions/defer-monday-integration.md - This v3-only decision has no counterpart in the v5 digest of the fuller recording - the v5 digest's own missing_or_uncertain notes state 'the v3 decision to defer the Monday.com integration until after Bonaventure's return does not appear anywhere in this recording.' Per the task's own guidance this drop is likely correct (not evidenced in the better recording), but the decision page is still live in decisions/ with status: resolved, sourced only to the now-superseded meeting slug. Needs a human to confirm whether it happened in some other, undocumented moment (e.g. off-recording) or should be marked superseded/retracted rather than left as an unqualified resolved decision.
+  - topic_merge: decisions/keppel-builds-3d-model-internally.md + decisions/janus-builds-client-bim-model-in-house.md - Duplicate decision pair caused by the sibling-meeting-file problem above; see duplicate_checks. Needs merging into a single canonical decision page once the meeting-file duplication is resolved.
+  - topic_merge: decisions/leave-bot-one-pager-handover.md + decisions/internal-tool-handover-one-pager-standard.md - Duplicate decision pair caused by the sibling-meeting-file problem above; see duplicate_checks. Needs merging into a single canonical decision page once the meeting-file duplication is resolved.
+  - topic_merge: lessons/agent-actions-bounded-by-platform-permissions.md + lessons/agent-actions-bounded-by-platform-permissions-299377.md - Byte-identical lesson pages differing only by a hashed slug suffix, both sourced from the same meeting. Same pipeline defect pattern flagged in the companion Wayne Ang manifest (lessons/domain-translator-between-engineering-and-capital + -f571a6); worth fixing as one systemic bug rather than two one-off merges. A broader vault sweep for other '<slug>-<6-hex>' duplicate pairs is also worth a maintenance pass - one more instance (questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin.md + -f96989) was noticed in passing while checking Keppel question pages, unrelated to either of these two meetings.

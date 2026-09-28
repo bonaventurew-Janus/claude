@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+sources: [2026-02-09-greece-market-entry-christos-vlachos, sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md]
+related: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

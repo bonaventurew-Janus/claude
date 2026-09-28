@@ -27,6 +27,12 @@ people_review: pending
 speaker_resolution: inferred
 merged_speaker_ids: [Jehad Altoutou]
 people_binding_sha: 409b86bfd0a9cff7
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.5
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 digest_body_sha: 3bedf1f4a0486d65
 ---
 
@@ -169,3 +175,34 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KT080DKD04SW4S0PGRM93GJ0)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.5
+- Rationale: The digest content itself is accurate: every decision, action item, finding, question and quote I spot-checked matches the raw transcript (00:04-54:57 read in full). The defect is duplicate suppression, not fidelity: this is the second of two independent Fireflies recordings of the same 2026-06-08 AI Native-CEO session (this file: 01KT080DKD04SW4S0PGRM93GJ0, 56min; canonical sibling sources/meetings/2026-06-08-ai-native-ceo.md: 01KTK6B7EM4SCPZ5874R8DN7X8, 45min), and the applier has already materialized a parallel decision page, a parallel lesson page, and five parallel question pages that each duplicate an existing page created from the sibling recording. None of that duplication was caught before landing in the vault.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/internal-tool-handover-one-pager-standard.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked lessons/agent-actions-bounded-by-platform-permissions.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked questions/do-the-low-end-arm-microcontrollers-used-in-sensors-actually-include-a-s.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked questions/is-anyone-in-the-market-already-building-tamper-proof-provenance-signing.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked questions/who-actually-spoke-the-dubai-side-contributions-in-this-recording-jehad.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked questions/does-keppel-want-certification-and-provenance-in-place-before-moving-to.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+  - linked questions/who-should-deliver-the-blueprint-and-sensor-data-to-janus-an-internal-te.md to sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+- Recommended knowledge updates:
+  - link_only: decisions/internal-tool-handover-one-pager-standard (0.95)
+  - archive_noise: decisions/internal-tool-handover-is-a-one-page-install-guide (0.95)
+  - enrich_existing: projects/lucena-onboarding (0.75)
+  - link_only: lessons/agent-actions-bounded-by-platform-permissions (0.95)
+  - archive_noise: lessons/calendar-agents-cannot-move-meetings-you-do-not-own (0.9)
+  - link_only: questions/do-the-low-end-arm-microcontrollers-used-in-sensors-actually-include-a-s (0.9)
+  - archive_noise: questions/do-low-end-arm-microcontrollers-include-a-secure-enclave-and-is-that-ip (0.9)
+  - link_only: questions/is-anyone-in-the-market-already-building-tamper-proof-provenance-signing (0.9)
+  - archive_noise: questions/is-anyone-in-the-market-already-offering-tamper-evident-cryptographicall (0.9)
+  - link_only: questions/who-actually-spoke-the-dubai-side-contributions-in-this-recording-jehad (0.9)
+  - archive_noise: questions/which-of-the-two-voices-sharing-the-jehad-altoutou-fireflies-label-said (0.9)
+  - link_only: questions/does-keppel-want-certification-and-provenance-in-place-before-moving-to (0.9)
+- Review required:
+  - person_merge: people/andrew-soane.md - The sibling meeting page sources/meetings/2026-06-08-ai-native-ceo.md links '[[andrew-soane]]' (CMO, brand/marketing owner) as 'town hall organiser blocking the calendar reschedule, installed the leave bot and took it down; referred to as Andre.' Nothing in either transcript ties Andrew Soane's known role (marketing/brand) to Town Hall organising, leave-bot installs or IT/Ops handovers, and andrew-soane.md's own confidence is 'low'. This looks like the same guest-vs-CMO misfile pattern flagged in issue #87. This meeting's own digest correctly leaves 'Andre'/'Andrew' unbound throughout (blocker owner, Town Hall organiser, 4pm branding call) and must not be merged into andrew-soane.md; a curator should re-examine and likely unlink the sibling page's binding too.
+  - topic_merge: decisions/leave-bot-one-pager-handover.md - Pre-existing third decision page for the same 'one-page install/config handover' ruling, sourced from the sibling recording, not created by this digest. Combined with decisions/internal-tool-handover-one-pager-standard.md and this meeting's decisions/internal-tool-handover-is-a-one-page-install-guide.md (see page_actions), there are now three pages for one decision; a curator should consolidate all three, not just the pair this manifest can address.
+  - ambiguous_source: sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md - This file and sources/meetings/2026-06-08-ai-native-ceo.md are two independent Fireflies recordings (01KT080DKD04SW4S0PGRM93GJ0 vs 01KTK6B7EM4SCPZ5874R8DN7X8) of the same real-world 2026-06-08 session, each parsed and applied as if a distinct meeting. This has now produced duplicate decision, lesson and question pages on both sides (see duplicate_checks/page_actions here, and the sibling meeting's own prior QA manifest 2026-06-08-ai-native-ceo.json which found the same pattern from its side). Recommend a pipeline-level fix - recording-level dedup keyed on date+attendees before parsing - rather than relying on per-meeting QA passes to catch every pair after the fact.

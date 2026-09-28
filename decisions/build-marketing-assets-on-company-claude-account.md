@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: [bonaventure-wong, andrew-soane, claude]
+sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md]
+related: [bonaventure-wong, andrew-soane, claude, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

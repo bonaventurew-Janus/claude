@@ -26,7 +26,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-09-27T08:30:06Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 ---
 
 # AI Office Budget and Token Cost Forecast
@@ -219,6 +219,9 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KYS82WN0YJPCYQ4GVZ
 - Quality score: 0.8
 - Rationale: Content coverage is strong and all 7 decisions plus 4 open questions from this meeting already exist as correctly-sourced vault pages, so no content repair is needed. The revise is for two things: (1) confirming/qualifying the Speaker 1/2/3 identity mapping that 8 action items and several findings depend on, and (2) preventing an 11th near-duplicate 'who said what in this Fireflies meeting' question page from being created when the vault already has a large open cluster on the same root cause.
 - Transcript coverage: full
+- Applied:
+  - held people/michael-bruck for review (identity unconfirmed)
+  - held people/ann-greed for review (identity unconfirmed)
 - Recommended knowledge updates:
   - defer_review: people/michael-bruck (0.6)
   - defer_review: people/ann-greed (0.6)

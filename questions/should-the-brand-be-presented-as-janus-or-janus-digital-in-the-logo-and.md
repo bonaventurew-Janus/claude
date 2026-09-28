@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-21-marketing-brand-positioning-messaging, sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md]
 related: []
-answered_at: 2026-09-28T08:33:42Z
+answered_at: 2026-09-28T13:31:04Z
 ---
 
 # Should the brand be presented as 'Janus' or 'Janus Digital' in the logo and identity?

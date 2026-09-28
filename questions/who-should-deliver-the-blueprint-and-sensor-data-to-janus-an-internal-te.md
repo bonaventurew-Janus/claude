@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-27T13:17:27.013353+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo]
-related: []
+sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md]
+related: [2026-06-08-ai-native-ceo-m93gj0]
 ---
 
 # Who should deliver the blueprint and sensor data to Janus - an internal team or an external party - and how is that work priced?

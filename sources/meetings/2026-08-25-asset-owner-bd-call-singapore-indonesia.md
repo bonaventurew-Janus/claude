@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: "Aug 25, 03:09 PM"
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-27T08:30:06Z
+meeting_qa_at: 2026-09-28T13:31:05Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.55
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
@@ -128,6 +128,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJ
   - linked concepts/physics-based-ai.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
   - linked concepts/outcome-based-pricing.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
   - linked questions/should-janus-enter-the-indonesian-market-through-the-riady-family-their.md to sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md
+  - held people/michael-riady for review (identity unconfirmed)
 - Recommended knowledge updates:
   - link_only: concepts/physics-based-ai (0.9)
   - link_only: concepts/outcome-based-pricing (0.9)

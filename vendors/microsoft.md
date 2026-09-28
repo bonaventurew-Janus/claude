@@ -6,8 +6,8 @@ created: 2026-04-09
 updated: 2026-04-09
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-04-09-dubai-office-microsoft-license-approval, 2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-softbank-shieldbase-ai-adoption-seminar, 2026-04-09-dubai-office-microsoft-license-approval, 2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md]
+related: [2026-04-09-dubai-office-microsoft-license-approval]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

@@ -21,6 +21,12 @@ decisions: [wayne-advance-to-next-interview]
 action_items_count: 3
 confidence_overall: high
 original_title: Interview - For the role of Associate Investment Banker - Wayne (online)
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.93
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "other, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Associate Investment Banker Interview - Wayne Ang
@@ -168,3 +174,26 @@ First-round screening interview for the Associate Investment Banker role at Janu
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPG3VN7GMM0Y2SV48HHAVN5P)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.93
+- Rationale: The v5 reparse is thorough and well-grounded: spot-checking the raw transcript against the digest confirms the Wanda $200K-to-$900M arithmetic, the $50M/$5M-for-10% market model, the REIT-gap exchange, and the closing hand-off are all faithfully transcribed and appropriately hedged. The existing decision page reused (not duplicated). The only gaps are downstream: three concept candidates in the digest duplicate existing pages, and a lesson the digest wants promoted already exists in the vault as two exact-duplicate copies.
+- Transcript coverage: full
+- Applied:
+  - linked decisions/wayne-advance-to-next-interview.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
+  - held people/wayne-ang for review (identity unconfirmed)
+  - linked decisions/family-office-franchise-market-entry-model.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
+  - linked concepts/outcome-based-pricing.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
+  - linked lessons/domain-translator-between-engineering-and-capital.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
+- Recommended knowledge updates:
+  - link_only: decisions/wayne-advance-to-next-interview (0.97)
+  - enrich_existing: people/wayne-ang (0.9)
+  - enrich_existing: decisions/family-office-franchise-market-entry-model (0.82)
+  - link_only: concepts/outcome-based-pricing (0.8)
+  - link_only: concepts/engineer-light (0.75)
+  - link_only: lessons/domain-translator-between-engineering-and-capital (0.9)
+  - create_candidate: lessons/legacy-owner-succession-as-proptech-sales-wedge (0.6)
+- Review required:
+  - topic_merge: lessons/domain-translator-between-engineering-and-capital.md vs lessons/domain-translator-between-engineering-and-capital-f571a6.md - Two lesson pages with byte-identical body content and the same single source meeting, differing only by a hashed slug suffix. Looks like a pipeline dedupe-key collision from an earlier run; needs a human (or a maintenance pass) to pick a canonical slug, redirect/delete the other, and repoint any incoming links.
+  - other: vendors/ (accor.md + accor-hotels.md; jll.md + jll-spark.md + jll-technology.md; roundhill.md + roundhill-capital.md; vatic.md + vatic-labs.md; wanda.md + wanda-commercial.md + wanda-group.md) - Pre-existing vendor-page duplicate clusters noticed while checking this meeting's vendor mentions against the vault; not created by this meeting (the parser correctly linked to one existing variant each time), but flagging for a future vendor-consolidation pass since the clusters will keep splitting new evidence across variants.

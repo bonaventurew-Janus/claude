@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: [bonaventure-wong, microsoft]
+sources: [2026-04-09-dubai-office-microsoft-license-approval, sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md]
+related: [bonaventure-wong, microsoft, 2026-04-09-dubai-office-microsoft-license-approval]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

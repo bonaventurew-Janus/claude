@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-27T13:17:28.167807+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 ---
 
 # Who are the individual speakers behind the shared 'jdg-cr02 DXB Office' room account, and can Fireflies speaker labels be mapped to named people?

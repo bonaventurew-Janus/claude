@@ -20,7 +20,7 @@ decisions: [defer-janus-brand-name-disambiguation-to-incoming-cmo]
 action_items_count: 3
 confidence_overall: high
 original_title: Andrew x Bonaventure - CMO Presentation - Google Meet
-meeting_qa_at: 2026-09-28T08:33:42Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 meeting_qa_version: 1
 meeting_qa_score: 0.94
 meeting_qa_status: awaiting-curator

@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-27T13:17:27.011338+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo]
-related: []
+sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md]
+related: [2026-06-08-ai-native-ceo-m93gj0]
 ---
 
 # Is anyone in the market already building tamper-proof provenance signing into IoT sensors?

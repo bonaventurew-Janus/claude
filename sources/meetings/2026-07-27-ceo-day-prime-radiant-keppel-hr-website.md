@@ -27,7 +27,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
-meeting_qa_at: 2026-09-27T08:30:06Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website
@@ -318,6 +318,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHM0MTN1PS9H0RC1N
 - Applied:
   - linked decisions/monday-boards-by-department-not-person.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
   - linked vendors/keppel.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
+  - held people/mariam-mahmood for review (identity unconfirmed)
   - linked people/sammy-keppel.md to sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md
 - Recommended knowledge updates:
   - enrich_existing: decisions/monday-boards-by-department-not-person (0.9)

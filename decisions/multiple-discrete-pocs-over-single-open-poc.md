@@ -8,8 +8,8 @@ departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
-related: []
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

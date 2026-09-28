@@ -23,6 +23,12 @@ confidence_overall: high
 original_title: Roundhill Proposal
 related: [2026-04-23-round-hill-capital-pitch, 2026-04-21-marketing-one-to-one]
 child_meetings: [2026-04-23-round-hill-capital-pitch]
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.87
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
+meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_version: 1
 ---
 
 # Round Hill Capital Manchester BTR Pitch Prep
@@ -232,3 +238,17 @@ Internal dry-run and deck review ahead of the Thursday 2026-04-23 10:00 pitch to
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPGR4B6ENH48DKSQTWDP66AP)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.87
+- Rationale: Read the full 45-minute transcript (00:00-44:51 plus trailing metadata) against the digest. Both flagged corrections from the brief are verified as correct, not regressions. (1) The open question 'send live vs in advance' was genuinely resolved in-meeting -- both parties explicitly agree to deliver live and send the package afterwards ('I'm more of a delivery and then leave behind kind of guy' / 'I would go with you and send it afterwards') -- so demoting it from open question to decision (deliver-deck-live-not-in-advance) is right. (2) The 'Michael... cough up some money' line at 29:58-30:02 carries zero surname, title, or affiliation in the transcript; asserting 'Michael Bruck' would have been an unsupported identity claim, and the v5 digest correctly removed it, recorded it as a low-confidence finding, and explicitly flagged 'watch_for: Assuming this is Michael Bruck.' That said, the stale link has a live footprint elsewhere in the vault: people/michael-bruck.md still lists this meeting in its own sources array (with a note on a near-identical prior meeting warning about exactly this false-positive pattern), so the correction needs to propagate outward, not just stay contained in this meeting's digest. Also independently confirmed the reported vault bug: the meeting frontmatter lists both 'rosa-wong' and 'rosa-wu' as attendees, but no people/rosa-wong.md page exists -- 'rosa-wong' is only ever an alias inside people/rosa-wu.md, and the Fireflies participant/organizer record for this call uses rosaw@janusd.com, which is Rosa Wu's address. Additionally found a pre-existing, unrelated data-hygiene issue while checking sources: projects/round-hill-proposal.md (created the same day as this meeting, listing it as a source) is still an empty template stub, while projects/fairfax-proposal.md and projects/manchester-asset.md are both fully written pages describing what appears to be the identical Round Hill / Fairfax Manchester BTR pursuit -- a three-way project duplication that predates this meeting and should not be resolved by silently filling in the stub.
+- Transcript coverage: full
+- Applied:
+  - held people/michael-bruck for review (identity unconfirmed)
+- Recommended knowledge updates:
+  - defer_review: people/michael-bruck (0.8)
+- Review required:
+  - other: sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md (frontmatter attendees) - Frontmatter lists attendees as [bonaventure-wong, andrew-soane, rosa-wong, rosa-wu] -- both slugs for what is one person. No people/rosa-wong.md page exists; 'rosa-wong' is recorded only as an alias inside people/rosa-wu.md, and the call's Fireflies participant/organizer email (rosaw@janusd.com) matches Rosa Wu. 'rosa-wong' should be dropped from the attendees list rather than treated as a second attendee.
+  - topic_merge: projects/round-hill-proposal.md vs projects/fairfax-proposal.md vs projects/manchester-asset.md - Three project pages appear to track the identical Round Hill / Fairfax Manchester BTR engagement at different levels of completeness. Needs a single canonical page and a decision on how the other two are merged or archived, before more meetings (including this one) keep adding sources to the thin stub instead of the developed pages.
+  - ambiguous_source: people/michael-bruck.md - Sources array still cites this meeting for an unaffiliated 'Michael' mention that the meeting's own v5 digest explicitly declined to attribute to him. The page already documents one prior instance of this exact false-positive pattern from a different meeting, so this is a recurring failure mode worth a standing rule, not just a one-off fix.

@@ -24,7 +24,7 @@ original_title: Christos - Bonaventure
 related: [2026-02-09-greece-market-entry-christos-vlachos, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 child_meetings: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 meeting_qa_score: 0.83
-meeting_qa_at: 2026-09-27T08:30:05Z
+meeting_qa_at: 2026-09-28T13:31:04Z
 meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
