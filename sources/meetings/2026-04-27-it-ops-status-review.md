@@ -21,6 +21,12 @@ decisions: [self-host-email-signature-images, per-vendor-payment-cards, microsof
 action_items_count: 9
 confidence_overall: high
 original_title: IT  Meeting
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:43Z
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.83
+meeting_qa_version: 1
+meeting_qa_blocked_on: "other, topic_merge"
 ---
 
 # IT Ops Status Review
@@ -209,3 +215,17 @@ Weekly IT review between Bonaventure Wong (CEO) and the Dubai IT team (Euclid Wo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPMP9WBYBQGD407DVNHYGCJJ)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.83
+- Rationale: The v5 digest and meeting note are high fidelity and the durable content (three decisions, the reseller-chain lesson, vendor/tool enrichments) is already correctly reflected in the vault, so no digest repair is needed. The rename to 'IT Ops Status Review' is well supported by the transcript's recurring weekly-review framing. Two concrete defects remain: the meeting frontmatter still lists two conference-room resource accounts as attendees (a known systemic issue already tracked elsewhere in the vault), and this meeting's Fireflies transcription of 'Persechi' likely duplicates the existing 'Persagy' vendor page under yet another misspelling variant.
+- Transcript coverage: full
+- Applied:
+  - linked questions/should-fireflies-room-accounts-be-people-pages.md to sources/meetings/2026-04-27-it-ops-status-review.md
+- Recommended knowledge updates:
+  - enrich_existing: questions/should-fireflies-room-accounts-be-people-pages (0.85)
+  - defer_review: vendors/persechi (0.55)
+- Review required:
+  - other: sources/meetings/2026-04-27-it-ops-status-review.md (frontmatter attendees) - Drop dxb-wework-cr01 and jdg-cr01 from the attendees list — both are Dubai conference-room resource-calendar accounts, not people. Confirmed by the digest's own attendees_resolved block ('not a person — do not create a person page') and consistent with the vault's existing open question questions/should-fireflies-room-accounts-be-people-pages.md. Do not create person pages for either slug; both already exist as low-confidence stubs from prior meetings and should stay that way pending the broader room-account cleanup tracked by that question.
+  - topic_merge: vendors/persechi.md vs vendors/persagy.md - Confirm whether 'Persechi' (this meeting's spelling, POC cost-recovery claim) and 'Persagy' (the established acquired-China-platform vendor page, already linked from projects/persegi-transition.md with documented Persegi/Persige/Persiggy transcription variants) are the same entity. If confirmed, merge the POC/cost-recovery finding into vendors/persagy.md and archive or redirect vendors/persechi.md.

@@ -9,7 +9,8 @@ captured_by: bonaventure-wong
 status: open
 confidence: high
 departments: [office-of-ceo]
-related: [jdg-cr01, jdg-cr02, jdg-cr03]
+related: [jdg-cr01, jdg-cr02, jdg-cr03, 2026-04-27-it-ops-status-review]
+sources: [sources/meetings/2026-04-27-it-ops-status-review.md]
 ---
 
 # Should Fireflies room accounts be people pages?

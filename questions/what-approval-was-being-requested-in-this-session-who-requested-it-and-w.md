@@ -3,13 +3,14 @@ type: question
 title: "What approval was being requested in this session, who requested it, and who was"
 slug: what-approval-was-being-requested-in-this-session-who-requested-it-and-w
 created: 2026-04-08
-status: open
+status: answered
 audience: department
 captured_at: "2026-09-28T08:19:22.655658+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
+sources: [2026-04-08-it-ops-approval-request-candidate-assessment, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md]
 related: []
+answered_at: 2026-09-28T08:33:42Z
 ---
 
 # What approval was being requested in this session, who requested it, and who was being asked to grant it?
@@ -31,8 +32,9 @@ This is an approval sought inside the Office of the CEO with no recorded subject
 Owner confirmation from Bonaventure Wong or Euclid Wong on what the 8 April approval covered, corroborated by the corresponding email, Monday item, or signed document from that week; or an explicit statement that no approval was granted and the thread lapsed.
 
 ## Answer
+The approval being requested was sign-off on the Microsoft Office/Windows licence purchase for new machines, asked of Bonaventure Wong. It was granted the following day (2026-04-09) per decisions/approve-microsoft-license-payment-this-time.md; see questions/what-approval-was-being-requested-in-this-session-who-was-being-asked-to.md for the full answer and duplicate this text there rather than tracking it separately.
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Source: [[2026-04-08-it-ops-approval-request-candidate-assessment]]
 
 ## Sources
 

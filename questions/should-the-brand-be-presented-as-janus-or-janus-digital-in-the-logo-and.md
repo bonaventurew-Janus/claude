@@ -3,13 +3,14 @@ type: question
 title: "Should the brand be presented as 'Janus' or 'Janus Digital' in the logo and iden"
 slug: should-the-brand-be-presented-as-janus-or-janus-digital-in-the-logo-and
 created: 2026-04-21
-status: open
+status: answered
 audience: department
 captured_at: "2026-09-28T08:19:24.993424+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-04-21-marketing-brand-positioning-messaging]
+sources: [2026-04-21-marketing-brand-positioning-messaging, sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md]
 related: []
+answered_at: 2026-09-28T08:33:42Z
 ---
 
 # Should the brand be presented as 'Janus' or 'Janus Digital' in the logo and identity?
@@ -31,8 +32,9 @@ The answer determines the logo lockup, the strap line that sits under it, domain
 A written naming recommendation from marketing with market-collision evidence and legal-entity alignment, confirmed as a decision by Bonaventure.
 
 ## Answer
+Resolved 2026-06-17: the brand adopted the 'Janus Digital' logo lockup (see [[janus-digital-logo-lockup]]).
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Source: [[2026-04-21-marketing-brand-positioning-messaging]]
 
 ## Sources
 

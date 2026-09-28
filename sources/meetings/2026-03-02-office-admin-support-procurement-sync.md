@@ -20,6 +20,12 @@ topics: [office-admin, procurement, glassware-branding, id-card-holders, plant-m
 decisions: [glassware-reprint-glass-one-as-approved-template, plant-maintenance-specify-scope-before-reselecting-vendor, source-office-consumables-via-chinese-platforms]
 action_items_count: 5
 confidence_overall: medium
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:42Z
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.9
+meeting_qa_version: 1
+meeting_qa_blocked_on: other
 ---
 
 # Office Admin Support Procurement Sync
@@ -156,3 +162,15 @@ A 35-minute Dubai office-admin procurement sync hosted by Bonaventure Wong out o
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KJ749192WS6D577W7H4EZERJ)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: Digest content itself is sound and unchanged in quality from the prior pass verdict: all three decisions (glassware-reprint-glass-one-as-approved-template, plant-maintenance-specify-scope-before-reselecting-vendor, source-office-consumables-via-chinese-platforms) exist as substantiated, resolved decision pages with transcript-grounded evidence quotes, verified directly against the 377-line raw transcript (frosting/reprint sequencing lines 61-135, Chinese-platform sourcing line 290-292, plant-maintenance scope-over-price reasoning lines 303-356). Owner attribution is honestly hedged throughout given Fireflies returned zero real diarisation (every line is 'Speaker 1'), and the digest self-reports the ASR corruption rather than silently trusting it. No content was missed and nothing fabricated. Decision is 'revise' rather than 'pass' only because the meeting's two open questions (hotel-extension length, mobile-vs-landline office line) have accumulated duplicate pages across the 2026-09-24 through 2026-09-28 reparse passes - three near-identical hotel-extension question pages and two near-identical landline question pages now exist, and today's reparse added one more of each. This is a vault-hygiene defect from repeated reparsing, not a fault in this meeting's content or capture.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - archive_noise: questions/how-many-months-should-the-hotel-stay-be-extended-for-the-two-relocating (0.85)
+  - archive_noise: questions/how-many-months-should-the-hotel-stay-be-extended-for-the-staff-currentl-1cabf3 (0.8)
+  - archive_noise: questions/should-the-dubai-office-main-line-be-a-mobile-number-or-a-landline (0.8)
+- Review required:
+  - other: apply-meeting-digests.py question dedup logic - Same systemic issue observed across all four meetings in this QA batch: repeated reparses of one meeting mint new near-duplicate open-question slugs instead of matching existing open questions from the same source. Worth a fix at the applier level rather than manual cleanup after every reparse.

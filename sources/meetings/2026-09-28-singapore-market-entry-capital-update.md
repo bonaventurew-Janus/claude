@@ -21,6 +21,12 @@ decisions: [guang-investment-as-convertible-not-equity, defer-singapore-local-sh
 action_items_count: 9
 confidence_overall: high
 original_title: Singapore update
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.9
+meeting_qa_version: 1
+meeting_qa_blocked_on: "person_merge, privacy"
 ---
 
 # Singapore Market Entry and Capital Update
@@ -230,3 +236,17 @@ Bonaventure Wong and Joyce Woo held a Singapore country review ahead of Bonavent
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M319NQHGC8XWGNNF8K3JHY2V)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.9
+- Rationale: Only two named speakers throughout, so attribution is reliable (confirmed by the digest's own coverage notes and consistent with the high confidence_overall rating). All five decision pages, both promoted lessons, and the relevant vendor/project pages already exist and are correctly sourced from this meeting. The one genuine QA question is the ceo-only audience override, which I have reviewed against the transcript content and confirm is justified, not over-restrictive (see review_required). Remaining gaps are person-page routing: several attendees mentioned by first name only (Peter, Brian, William) risk landing on the wrong one of several overlapping stub pages that already exist in the vault for those names.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: people/peter-legal-counsel (0.6)
+  - link_only: people/william (0.55)
+  - link_only: people/brian-keppel (0.6)
+- Review required:
+  - privacy: sources/meetings/2026-09-28-singapore-market-entry-capital-update.md (frontmatter: audience: ceo-only) - Reviewed the ceo-only override against the v5 default-to-department guidance and against the transcript. Ruling: justified, not over-restrictive. The meeting contains (1) investor ticket size and structuring — Guang's one-million floor and the explicit convertible-vs-equity decision made to avoid diluting the current valuation; (2) NDA-gated Keppel commercial terms — the 70/30 split tied to a live, uncommitted counterparty; (3) an ADIA sovereign-anchor fundraising strategy; and (4) a candid negative personnel assessment of a named colleague ('We're having a little bit of difficulty with Steve, unfortunately, so I'm not so happy about that' — he 'appears unlikely to come on board'). Any of these alone would be a plausible restriction; together they clear the bar even though the department (office-of-ceo) is already narrow. Confirmed the note correctly stays in sources/meetings/ and is not routed to private/ — ceo-only here is a label on an otherwise normal meeting note, exactly as intended. No frontmatter change recommended.
+  - person_merge: people/peter.md, people/peter-lawyer.md, people/peter-legal-counsel.md, people/peter-sawaqed.md, people/peter-swire.md - Five 'Peter' stub pages exist, at least three of which (peter-legal-counsel.md, peter-sawaqed.md, peter-swire.md) describe a Malaysia-based external legal counsel engaged around mid-2026 doing near-identical work (reviewing NDAs, advising on holding-company jurisdiction) — peter-legal-counsel.md's own body already flags this. This meeting's 'Peter' mention (routed here to peter-legal-counsel.md) makes a sixth touchpoint on an already-tangled cluster; recommend a dedicated identity-resolution pass before more sources attach to any of the five pages.
+  - person_merge: people/brian.md, people/brian-keppel.md - Both pages describe the same external Keppel-side contact managing the same NDA, with Bonaventure Wong and Joyce Woo as the same internal counterparts on both pages. This looks like a straightforward duplicate created by two different parser passes assigning different slugs ('brian' vs 'brian-keppel') to the same underlying person, not an ambiguous case needing new evidence. Recommend merging into brian-keppel.md (more complete, includes more Keppel-workstream detail) and redirecting brian.md.

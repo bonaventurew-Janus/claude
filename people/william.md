@@ -7,8 +7,8 @@ updated: 2026-02-19
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-10-finance-budget-entity-structure-review, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-12-marketing-ceo, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-13-marketing-onboarding-go-to-market-strategy, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md]
+related: [2026-02-19-sweden-market-expansion-bjorn-niclas]
 audience: department
 captured_by: bonaventure-wong
 ---

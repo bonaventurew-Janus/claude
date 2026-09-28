@@ -21,6 +21,12 @@ decisions: [ai-assisted-written-tests-verified-by-live-walkthrough, gate-pm-work
 action_items_count: 8
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.85
+meeting_qa_version: 1
+meeting_qa_blocked_on: "other, person_merge"
 ---
 
 # P to J Transition CEO Weekly
@@ -204,3 +210,15 @@ Bonaventure and the Dubai PJ lead ran the weekly transition review across hiring
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPMP9WC2AQYWVFA3VCT6PPJC)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: The v5 digest is a faithful, thorough conversion of a dense 51-minute transcript: all six decisions, all eight action items, findings, this-week/long-horizon items, blockers and tool mentions are already promoted to their own vault pages sourced solely from this meeting, so no new page_actions are needed there. Revise is warranted for vault-hygiene issues untouched by the parser: two conference-room resource accounts and one stale merged-person alias sitting in the attendees frontmatter, and a likely person-identity mismatch where the meeting links the ISO facilitator to a generic stub instead of the actual Head of ISO hire.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - defer_review: people/simon-tarskih (0.6)
+- Review required:
+  - other: sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md frontmatter attendees - attendees includes 'jdg-cr02-dxb' and 'dxb-wework-8-cr01-ideahub', both Dubai conference-room/Google-Calendar resource accounts rather than people (the candidate-context stub_hint explicitly says the wework room 'should be dropped from the attendee list rather than stubbed', and jdg-cr02-dxb is the same room account Fireflies mislabels as the speaker for rosa-wu). Recommend dropping both room-account entries from attendees; do not create person/candidate pages for either.
+  - person_merge: sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md frontmatter attendees — 'rosa-wong' entry - 'rosa-wong' is a stale duplicate slug for Rosa Wu, already resolved elsewhere in the vault: people/rosa-wu.md lists 'rosa wong'/'rosa-wong' as aliases and there is an archived stub at _archive/merged-people/rosa-wong.md. This meeting's attendees array lists both 'rosa-wong' and 'rosa-wu' for the same person. Recommend dropping the stale 'rosa-wong' entry and keeping only 'rosa-wu'.
+  - person_merge: people/simon.md vs people/simon-tarskih.md - See page_actions/duplicate_checks entry: the meeting's ISO facilitator 'Simon' is very likely simon-tarskih (Head of ISO), not the generic simon.md stub the note currently links to and describes as 'not on the people roster' (which is false for simon-tarskih). Needs human confirmation before merging or redirecting the link, since no surname is given in this transcript.

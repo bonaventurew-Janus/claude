@@ -21,6 +21,12 @@ decisions: [drop-monitor-from-messaging, prefer-messaging-variant-a, prefer-agen
 action_items_count: 7
 confidence_overall: high
 original_title: Marketing
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:42Z
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.92
+meeting_qa_version: 1
+meeting_qa_blocked_on: other
 ---
 
 # Marketing Brand Positioning and Messaging
@@ -190,3 +196,16 @@ Bonaventure Wong and Andrew Soane (six or seven days into the marketing role) wo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KPK30SSVRFRPT6MGWS9BZ1N9)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.92
+- Rationale: The v5 parse is thorough, faithful to the 76-minute transcript, and every decision/question/person/vendor/concept it produced was already enriched into the correct existing vault pages. Two of the four open questions this meeting raised have since been settled by later CEO decisions and should be closed with cross-links; everything else (rename, attendees, speaker attribution, audience) checks out clean.
+- Transcript coverage: full
+- Applied:
+  - closed answered question questions/should-the-brand-be-presented-as-janus-or-janus-digital-in-the-logo-and.md
+- Recommended knowledge updates:
+  - close_question: questions/should-the-brand-be-presented-as-janus-or-janus-digital-in-the-logo-and (0.85)
+  - close_question: questions/how-should-janus-keep-its-brand-present-on-a-client-facing-platform-with (0.75)
+- Review required:
+  - other: sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md speakers jdg-cr01/jdg-cr02 DXB Office - Informational, no action needed for this meeting: the parser's attribution of both room-account labels to Bonaventure Wong is well-supported here — Fireflies metadata confirms only two participants (bonaventurew@janusd.com, andrews@janusd.com) were on the call, Andrew addresses the room speaker directly by name ('The quick one, Bonaventure, is the CRM...'), and the split between jdg-cr01/jdg-cr02 lines up with an explicit mid-call audio dropout/reconnect (echo, 'I ran out of battery', 'let me call you back on another device'). However, people/rosa-wu.md documents that the same jdg-cr02 DXB Office account is also used by Rosa Wu and Euclid Wong in other meetings, so this label is not a stable per-person identity — future parses of other meetings using this account must re-verify attribution from that meeting's own content/metadata rather than assuming it is always Bonaventure.

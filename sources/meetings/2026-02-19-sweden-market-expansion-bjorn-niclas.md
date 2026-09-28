@@ -21,6 +21,12 @@ decisions: [uniform-ten-percent-country-level-equity-raise, country-ceo-options-
 action_items_count: 6
 confidence_overall: high
 original_title: Sweden Market Expansion Call with Bjorn Niclas
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:42Z
+meeting_qa_blocked_count: 2
+meeting_qa_score: 0.95
+meeting_qa_version: 1
+meeting_qa_blocked_on: "other, person_merge"
 ---
 
 # Sweden Market Entry Briefing with Bjorn Niclas
@@ -202,3 +208,21 @@ Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KHT09VFZGDK15DRT0GSSMBHW)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.95
+- Rationale: The prior backlog failure class is fixed: all seven decisions named in the digest (uniform-ten-percent-country-level-equity-raise, country-ceo-options-funded-from-janus-equity-not-local-ten-percent, outcome-based-pricing-thirty-percent-of-savings, sell-through-operators-behind-the-facility-management-contract, defer-engineering-rd-six-months-hire-business-units-first, may-4-global-operational-readiness-deadline, raise-through-individual-bankers-not-fund-managers) now exist as real decisions/*.md pages with status: resolved, an evidence quote, and a 'Why' section, not just unresolved wikilinks. Spot-checked three of the seven directly against the 892-line raw transcript (10% benchmark at line 152, May 4 deadline context lines 190-230, banker-vs-fund-manager routing at line 475-478, Sweden/Charles/Wallenberg thread at lines 453-461) - all grounded, no distortion. vendors/rubin-brothers.md, flagged as missing in the prior pass, now exists (created via the CMO-candidate meeting) and is correctly linked from this meeting's Related section, so that repair is also complete. Decision is 'revise' rather than 'pass' for two narrow, unrelated items: (1) people/william.md is still an empty auto-created stub despite this meeting and others carrying rich, ready-to-use profile facts (incoming UK country CEO, distinct from broker William Aitken, 6-month UK tax-residency cap, rotation model under discussion) - a safe, high-confidence enrichment; (2) this meeting's own open-questions set has accumulated duplicate pages across repeated reparses on 2026-09-25/27/28 (four groups: installation-rollout-time, UK-CEO-structuring, training/certification-model, regional-leadership-siting), each with a freshly re-worded near-duplicate slug from the newer parses sitting alongside the original 2026-09-25 page. Neither issue reflects a content or faithfulness problem in this reparse.
+- Transcript coverage: full
+- Applied:
+  - linked people/william.md to sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md
+- Recommended knowledge updates:
+  - enrich_existing: people/william (0.85)
+  - archive_noise: questions/how-long-does-a-full-installation-and-connection-rollout-take-for-a-prop-bf1b7d (0.85)
+  - archive_noise: questions/how-should-the-uk-country-ceo-role-be-structured-given-william-cannot-re-36b949 (0.85)
+  - archive_noise: questions/what-should-janus-s-internal-training-and-certification-model-be-e-learn (0.7)
+  - archive_noise: questions/what-should-the-internal-training-and-certification-model-be-e-learning-f65ba3 (0.7)
+  - archive_noise: questions/where-should-regional-leadership-sit-as-janus-rolls-out-20-more-countrie-e547b1 (0.85)
+- Review required:
+  - person_merge: people/ahmed.md, people/ahmed-atozi.md, people/ahmed-batwazi.md, people/ahmed-tawazi.md, people/ahmed-tewfik.md, people/ahmed-tuazi.md - The digest names the senior Apple PhD recruit only as 'the Apple guy' and, once, ambiguously, as 'Ahmed'. The vault already carries at least six similarly-spelled Ahmed person stubs, almost certainly ASR-garbled variants of one or more real names. Do not auto-link this meeting's Apple-PhD mention to any of them; a human or a high-confidence identity-resolution pass should confirm which page (if any) is the same person before merging.
+  - other: apply-meeting-digests.py question dedup logic - This meeting's open questions have been re-minted with new slugs on at least three separate reparse passes (2026-09-25, 2026-09-27, 2026-09-28), each time the wording shifted slightly. The same pattern appears on the other three meetings in this QA batch. Worth a fix at the applier level (fuzzy-match against existing open questions from the same source before creating a new page) rather than continuing to clean up duplicates by hand after each reparse.

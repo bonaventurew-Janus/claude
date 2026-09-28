@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-27-marketing-ceo-go-to-market-sync, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
-related: []
+sources: [2026-04-27-marketing-ceo-go-to-market-sync, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md, sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md]
+related: [2026-04-27-ceo-ai-native-iso-strategy, 2026-04-27-marketing-ceo-go-to-market-sync]
 captured_by: claude
 ---
 

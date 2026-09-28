@@ -21,6 +21,12 @@ decisions: [unbundle-janus-digital-into-three-priced-layers, bim-as-standalone-e
 action_items_count: 7
 confidence_overall: medium
 original_title: CEO RoundTable
+meeting_qa_status: awaiting-curator
+meeting_qa_at: 2026-09-28T08:33:43Z
+meeting_qa_blocked_count: 3
+meeting_qa_score: 0.92
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 ---
 
 # CEO Roundtable: Platform Unbundling and Singapore Pipeline
@@ -210,3 +216,15 @@ Weekly CEO roundtable spanning product architecture, the Singapore pipeline, the
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M30MKGWDRCD0SD7XAK164KG3)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.92
+- Rationale: Digest and note are unusually thorough (2,390-line transcript read in three passes per its own digest_quality note) and the applier has already created all seven decision pages, four lessons, and the relevant vendor/project pages from this meeting. Spot-checking the raw transcript against the two attribution concerns the parser flagged confirms both: (1) the Joyce Woo / Brian NDA exchange at [107:09]-[107:54] is genuinely Joyce (she reads Brian's WhatsApp reply aloud, interleaved with the room-account label), so that action item's confidence could be raised from medium to high in a later pass; (2) the certification-trial answer at [69:10], labelled 'Joyce Woo', follows immediately after the CEO says 'Emma, where are we with regards to the certification' at [68:56] with no intervening speaker change, which is strong evidence of a genuine label conflation, exactly as the digest describes. The medium confidence_overall rating is therefore correct and well-calibrated, not a coverage problem. Remaining gaps are narrow: the person stub for Jono has not yet had this meeting added as a source, and this meeting touches two pre-existing, already-flagged multi-page identity clusters (Spike, Steve G) that a future identity-resolution pass should resolve rather than this one re-litigating.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - link_only: people/jono (0.5)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md - Transcript spot-check corroborates the parser's medium confidence_overall: the room account 'jdg-cr03 DXB Office' absorbs ~95% of utterances, and the 'Joyce Woo' Fireflies label demonstrably absorbed at least one other speaker (the certification-trial answer at [69:10] follows the CEO's direct 'Emma, where are we with regards to the certification' at [68:56] with no visible speaker change). Recommend keeping the medium rating as-is; a future high-confidence identity/voice-matching pass could likely upgrade the Joyce-Woo/Brian-NDA action item to high confidence (verified genuinely Joyce) while leaving the two Emma McCall-attributed action items at medium until independently confirmed.
+  - person_merge: people/spike.md, people/spike-z.md, people/spike-zhao.md - This meeting's action item credits 'Spike' with completing the DE certification practice scenarios. The vault already carries an unresolved three-way identity cluster for Spike (spike.md, spike-z.md/spikez@janusd.com, spike-zhao.md), explicitly flagged inside people/spike-zhao.md as needing a dedicated identity-resolution pass. This meeting adds no new evidence disambiguating them; recommend routing any enrichment here to the existing spike.md (already the target used) and leaving the merge decision to that pending pass rather than creating a fourth variant.
+  - person_merge: people/steve-g.md, people/steve-gray.md, people/steve-grey.md - Attendee steveg@janusd.com is recorded here but 'never surfaces distinctly' in the transcript per the digest's own missing_or_uncertain list. people/steve-g.md already documents the likely overlap with steve-gray.md and steve-grey.md (same Chief Platform Officer hire, three spelling variants). No new disambiguating evidence from this meeting; flag for the same pending identity-resolution pass rather than acting here.
