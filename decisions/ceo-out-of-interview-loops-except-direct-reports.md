@@ -3,13 +3,13 @@ type: decision
 title: Bonaventure steps out of interview loops except for his own direct reports
 slug: ceo-out-of-interview-loops-except-direct-reports
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires]
-related: []
+related: [michael-long, andrew-soane, matt-castro-da-silva]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

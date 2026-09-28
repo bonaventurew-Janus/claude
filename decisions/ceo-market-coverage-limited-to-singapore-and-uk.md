@@ -3,13 +3,13 @@ type: decision
 title: Limit CEO personal market coverage to Singapore and the UK
 slug: ceo-market-coverage-limited-to-singapore-and-uk
 created: 2026-09-21
-updated: 2026-09-21
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
-related: []
+related: [blackstone, singapore-market-entry, uk-market-entry, joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

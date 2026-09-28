@@ -3,13 +3,13 @@ type: decision
 title: Certification levels set per delivery role
 slug: certification-depth-per-delivery-role
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: emma-mccall
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+related: [emma-mccall, spike, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

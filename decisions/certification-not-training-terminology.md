@@ -3,18 +3,17 @@ type: decision
 title: "Brand the programme as certification, never as training"
 slug: certification-not-training-terminology
 created: 2026-06-29
-updated: 2026-06-29
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [emma-mccall, engineer-certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Brand the programme as certification, never as training
 
 ## Decision

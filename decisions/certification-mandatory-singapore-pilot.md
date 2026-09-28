@@ -3,13 +3,13 @@ type: decision
 title: "Pilot the certification programme in Singapore and make it mandatory"
 slug: certification-mandatory-singapore-pilot
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-09-28
 departments: [marketing, office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-08-03-marketing-ceo-white-paper-website-hiring]
-related: []
+related: [emma-mccall, keppel, certification-programme]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

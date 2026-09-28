@@ -3,13 +3,13 @@ type: decision
 title: "Consolidate Under Cayman, Hold Malaysia and Thailand Incorporations"
 slug: cayman-holding-structure-malaysia-thailand-on-hold
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
-related: []
+related: [cayman-holding-company-setup, malaysia-market-entry, ann-greed]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

@@ -3,13 +3,13 @@ type: decision
 title: "Certification build is the whole company's first collective priority"
 slug: certification-build-as-first-company-priority
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-09-28
 departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]
-related: []
+related: [emma-mccall, certification-programme]
 audience: org
 sensitivity: dept
 captured_by: bonaventure-wong

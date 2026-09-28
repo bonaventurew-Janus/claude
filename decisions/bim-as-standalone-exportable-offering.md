@@ -9,12 +9,11 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [bim-digital-twin, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Deliver BIM as a standalone, exportable offering rather than an integrated module
 
 ## Decision

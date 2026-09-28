@@ -3,13 +3,13 @@ type: decision
 title: "Capital Raising Restricted to Two People"
 slug: capital-raising-restricted-to-two-people
 created: 2025-12-11
-updated: 2025-12-11
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [joyce-woo, sue-lynn-koo]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

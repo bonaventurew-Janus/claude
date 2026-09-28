@@ -3,14 +3,14 @@ type: decision
 title: "Centralise R&D in Dubai Rather Than Abu Dhabi or China"
 slug: centralise-rnd-in-dubai-not-abu-dhabi-or-china
 created: 2026-01-01
-updated: 2026-01-01
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 owner_inferred: true
 owner_inference_reason: "Fireflies returned unlabelled speakers for this recording, so the recovery pass declined to attribute from the transcript. Owner set to the CEO/vault owner, who convened the meeting, to satisfy the decision schema. VERIFY AND CORRECT if another person owned this."
 sources: [2026-01-01-persagy-partnership-janus-global-structure]
-related: []
+related: [china-rd-team, persagy]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

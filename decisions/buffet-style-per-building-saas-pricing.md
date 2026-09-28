@@ -3,13 +3,13 @@ type: decision
 title: "Start with buffet-style per-building SaaS pricing, unit-price features later"
 slug: buffet-style-per-building-saas-pricing
 created: 2026-01-01
-updated: 2026-01-01
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-01-persagy-partnership-janus-global-structure]
-related: []
+related: [persagy]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -3,13 +3,13 @@ type: decision
 title: CEO one-pager becomes the source content for recruitment collateral
 slug: ceo-one-pager-as-recruitment-collateral-source
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: matthews
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
-related: []
+related: [matthews, mikel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,12 +9,11 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: []
+related: [certification-programme, prime-radiant, joyce-woo, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Lead client engagement with certification inside the POC
 
 ## Decision

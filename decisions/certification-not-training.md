@@ -3,13 +3,13 @@ type: decision
 title: "Programme named 'certification', not 'training'"
 slug: certification-not-training
 created: 2026-06-10
-updated: 2026-06-14
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-09-08-ceo-platform-bim-productisation-strategy]
-related: []
+related: [certification-programme, bim-productisation]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

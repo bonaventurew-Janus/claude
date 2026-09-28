@@ -3,13 +3,13 @@ type: decision
 title: "Tech-stack knowledge goes in a centralised shared vault, not copied per person"
 slug: centralised-shared-knowledge-vault-for-tech-stack
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [jehad-altoutou, michael-bruck, janus-brain-knowledge-architecture]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

@@ -3,13 +3,13 @@ type: decision
 title: "Deliver certification and training through certified external integrators, off balance sheet"
 slug: certification-delivered-through-external-integrators
 created: 2025-12-02
-updated: 2025-12-02
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: []
+related: [certification-and-ecosystem-partners, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

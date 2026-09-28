@@ -3,18 +3,17 @@ type: decision
 title: No local back office in any market - admin stays centralised and AI-run
 slug: centralised-global-admin-no-local-back-office
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-09-28
 departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [localization-strategy, andrew-soane]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # No local back office in any market - admin stays centralised and AI-run
 
 ## Decision

@@ -3,18 +3,17 @@ type: decision
 title: AI use in written tests is allowed; comprehension is verified by a recorded walkthrough
 slug: ai-assisted-written-tests-verified-by-live-walkthrough
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [mathu, singapore-engineering-hire]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # AI use in written tests is allowed; comprehension is verified by a recorded walkthrough
 
 ## Decision
