@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-09-03-kuo-international-second-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[2026-09-03-kuo-international-second-meeting]] — `sources/meetings/2026-09-03-kuo-international-second-meeting.md`
+  - Evidence: ow named on the Kuo NDA, nor the Peter Fu of `janus-email-peter-fu-investment-poc`), and "Juanita" (relationship context for the introduction). Transcript renders the counterparty
 
 ---
 

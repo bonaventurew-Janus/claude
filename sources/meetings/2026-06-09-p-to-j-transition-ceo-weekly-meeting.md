@@ -23,6 +23,8 @@ confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
 ---
 
+> **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] (id `01KTNSJ37DA7TYYXH1AYF150DP`, 55 min) is the longer capture and carries 9 action items to this note's 5. Both are parser_version 5. Queued for curator merge — do not treat as two meetings.
+
 # P to J Transition CEO Weekly
 
 **Date:** 2026-06-09

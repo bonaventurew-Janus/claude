@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-28-singapore-market-entry-capital-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ External contact, not a Janus employee. Joyce Woo owns the relationship: she is 
 - [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
   - Evidence: you can present to them what that is and everything like that. - [ ] @joyce-woo Arrange a Winston meeting during the Singapore visit - Why: Bonaventure wants practitioner input fro
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
+- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`

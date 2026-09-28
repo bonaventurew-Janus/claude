@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2026-03-05-uk-market-entry-executive-search-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
+sources: [2025-11-17-janus-digital-group-meeting, 2026-03-05-uk-market-entry-executive-search-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ Appears in these sources as a name associated with sourcing, vetting, and potent
 - [[feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25]] — `people/bonaventure-wong/sources/laptop/pdfs/feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25.md`
   - Evidence: uilding up a team. But in my other company, the head of AI, the chief AI officer there is Li Dung. L I D E N G. He was the former AI officer for Microsoft Global. Speaker 3 - 45:34
 - [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

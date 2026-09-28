@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: []
+sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
 
 ---
 

@@ -25,6 +25,8 @@ related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-tra
 child_meetings: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 ---
 
+> **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] (id `01KTNTC4G2R3DT7B620P6TDRWH`, 52 min) was created first and is already linked from other pages. This note is the longer capture. Queued for curator merge — do not treat as two meetings.
+
 # P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-06-09

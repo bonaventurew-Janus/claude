@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
+sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
