@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:08Z"
-parser_version: 3
+parser_version: 5
 summary: "Interview for the Chief Commercial Officer role with external candidate Alastair Sinclair, conducted by the Janus founder/operating CEO"
 topics: [cco-hiring, go-to-market, prop-tech-ai, outcome-based-model, international-expansion, data-sovereignty, train-the-trainer, capital-raising]
 decisions: []

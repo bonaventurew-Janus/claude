@@ -8,7 +8,7 @@ departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, offic
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-06-24-company-townhall-singapore-market-hiring]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-08-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Monday.com is already the live system and the Asana transfer was confirmed to be
 ## Sources
 
 - [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

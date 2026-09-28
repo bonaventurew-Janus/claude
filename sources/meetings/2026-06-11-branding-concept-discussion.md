@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-18T08:27:16Z"
-parser_version: 3
+parser_version: 5
 summary: Bonaventure reviewed two branding concepts for Janus Real Asset Intelligence and decided on Concept One
 topics: [branding, visual-identity, design-concept, value-proposition, company-mission, real-asset-intelligence]
 decisions: [2026-06-11-branding-concept-selection]

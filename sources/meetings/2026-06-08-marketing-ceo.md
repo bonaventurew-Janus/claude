@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-08T21:13:54Z"
-parser_version: 3
+parser_version: 5
 summary: "Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 'the rubber hits the road' — building traction in H2 to launch Singapore (imminent) and the UK (boots on the ground for Q4)"
 topics: [h2-marketing-plan, marketing-budget, headcount, singapore-launch, uk-launch, executive-positioning, brand, linkedin]
 decisions: [2026-06-08-senior-generalist-marketing-roles]

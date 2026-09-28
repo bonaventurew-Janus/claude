@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:31:32Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the Singapore entity, line by line across 2026-06-09-finance, legal, IT, HR, operations, commercial and marketing"
 topics: [singapore-entity-setup, payment-gateway, cost-recovery-fee, data-privacy, wework, airwallex-spending-matrix, crm-selection, marketing-workstreams]
 decisions: [2026-06-04-drop-singapore-ip-filing, 2026-06-04-wework-singapore-office, 2026-06-04-retail-laptops-over-enterprise, 2026-06-04-singapore-ceo-physical-card, 2026-06-04-local-domain-for-compliance]

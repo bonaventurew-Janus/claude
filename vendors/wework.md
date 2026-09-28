@@ -3,7 +3,7 @@ type: vendor
 title: Wework
 slug: wework
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-06-24-company-townhall-singapore-market-hiring, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-04-finance-entity-structure-funding-review, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-finance, 2026-05-04-townhall, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-05-11-townhall, 2026-04-10-wework-dubai-service-level-hvac-escalation, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-06-17-it-meeting, 2026-06-10-two-pillar-organisational-strategy, 2026-05-19-it-meeting, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-03-02-office-admin-support-procurement-sync, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-06-17-dubai-it-infrastructure-procurement-review]
@@ -11,22 +11,28 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: a71337c6f532aac9
 ---
-# Wework
 
-Vendor stub. Replace this notice with real content as you learn more.
+# Wework
 
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- WeWork is the flexible-office/coworking provider hosting Janus's Dubai office presence. Meeting-room accounts named for WeWork locations (e.g. "dxb-wework-8-cr01-room", "dxb-wework-8-cr02", "dxb-wework-cr02-ideahub") recur as participants across a wide range of internal meetings — CEO transition syncs, office-admin/procurement syncs, Singapore market-entry calls, UK market-planning calls, and AI-native operations reviews — indicating Janus runs much of its Dubai-based call activity out of WeWork meeting rooms.
+- Janus applied its own brand identity (logo frosting) to glass/signage inside its WeWork office space.
+- WeWork was raised as a candidate model for a possible Thailand tech-hub contingency — paired with a 5-year visa route (~$200) and a UAE nexus for zero-tax IP — if the Middle East conflict continued into July/August.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- As of 2026-04-10, [[bonaventure-wong]] escalated service-level and facilities problems at Janus's WeWork Dubai office directly with WeWork staff — community manager [[salah-medhat]] and [[ganesh-rao]] — covering meeting-room noise and HVAC air-balancing issues. The escalation ended with WeWork agreeing to a meeting-room credit waiver.
+- Separately, the Janus logo frosting installed at the WeWork office was executed incorrectly; this was attributed to a lack of documented spacing and clear-space rules in Janus's own brand guidelines rather than to WeWork (stated by [[andrew-soane]]).
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- No pricing, contract terms, or named Janus-side account owner for the WeWork relationship appear in the available source material.
+- Janus's Dubai WeWork presence includes at least two bookable meeting spaces referenced across meetings — CR01 and CR02 — plus an "IdeaHub" space.
+- WeWork-side escalation contacts: [[ganesh-rao]] and community manager [[salah-medhat]].
 
 ## Sources
 

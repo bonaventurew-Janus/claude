@@ -24,6 +24,7 @@ meeting_qa_status: revise
 meeting_qa_score: 0.9
 meeting_qa_version: 1
 meeting_qa_at: 2026-09-27T08:30:05Z
+parsed_at: 2026-09-28T13:20:39Z
 ---
 
 # Hiring for the AI-Native Office

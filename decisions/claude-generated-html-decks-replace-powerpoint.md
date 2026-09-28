@@ -8,7 +8,7 @@ departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Claude Cowork can produce a PowerPoint but does it inefficiently, pulling down d
 ## Sources
 
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`

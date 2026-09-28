@@ -26,6 +26,7 @@ meeting_qa_score: 0.94
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 1
 meeting_qa_blocked_on: other
+parsed_at: 2026-09-28T13:20:39Z
 ---
 
 # CMO Candidate Marketing Strategy Presentation

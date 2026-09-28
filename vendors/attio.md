@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-06-04-singapore-setup-in-a-box, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-04-singapore-setup-in-a-box, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ The choice remains open: an action item commits Bonaventure to accelerate the CR
 
 - [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`

@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-27-singapore-ai-roundtable-planning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-27-singapore-ai-roundtable-planning, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-08-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
 - [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

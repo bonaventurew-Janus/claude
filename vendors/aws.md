@@ -3,7 +3,7 @@ type: vendor
 title: Aws
 slug: aws
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-09-18-singapore-funding-poc-strategy, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-06-24-company-townhall-singapore-market-hiring, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-21-cto-update-aws-security-and-cost-review, 2025-12-08-janus-digital-transition-singapore-sync, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-01-marketing-ceo-south-point-poc-collateral, 2025-11-17-janus-digital-group-meeting, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-03-27-ey-uae-tax-structuring-intro-call, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-08-27-certification-programme-ceo-sync, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-01-south-point-poc-collateral-review, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-09-09-pag-singapore-poc-next-steps, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-07-13-it-meeting, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-06-04-catch-up-am, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-04-08-cco-interview-brian-mort-first-round, 2026-03-05-patrimium-family-office-partner-pitch, 2026-06-10-two-pillar-organisational-strategy, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-02-09-greece-market-entry-christos-vlachos, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-27-it-ops-status-review, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-06-11-meeting-discussion-with-jon, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-04-27-ceo-ai-native-iso-strategy]
@@ -11,22 +11,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 4718371c04cb59a2
 ---
-# Aws
 
-Vendor stub. Replace this notice with real content as you learn more.
+# Aws
 
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+AWS runs Janus's core platform infrastructure; the 2025-11-17 group meeting cites "running AWS" as Bonaventure Wong's example of operational (as opposed to R&D) work, and notes that the Chinese R&D team works with an AWS partner. AWS is the target cloud for re-platforming the acquired China-based stack off [[tencent-cloud]], with the re-platformed codebase hosted on [[github]] (per the 2026-02-09 Greece market-entry call). It was also the platform used for the [[wanda]] proof of concept, which the client was comfortable with, and was floated as the model for card-on-file metered subscription billing after re-platforming (2026-01-01 Persagy partnership meeting). Separately, the 2025-11-25 group meeting raised a requirement to host the iOS app backend in the UAE region, with AWS's multi-region backup behaviour framing a data-sovereignty debate against [[microsoft-azure]], which was cited as the Abu Dhabi backup-region example.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+As of 2026-02-17, two AWS-related items are open and blocking the [[p-to-j-transition]] and [[china-rd-team]] tracks:
+- Root account ownership is being transferred from Michael Bruck to Janus, but the handover cannot proceed because Euclid Wong has no computer set up for it and it is not something to attempt on a mobile device; it was pushed to a later in-person window such as the Dubai visit after the Beijing trip (raised 2025-12-08).
+- The access route for a China-based devops contractor to reach Janus's AWS infrastructure (by shipped laptop or VPN) is unresolved, which is blocking the hiring of the temporary devops freelancer who would otherwise cover the infrastructure gap (raised 2026-02-17).
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+AWS was also the prior employer of a Janus hire: the newly hired head of training for Middle East, Africa and Europe came from AWS (per the 2026-02-06 Wanda pilot-acceptance meeting). No pricing terms or a named day-to-day account owner appear in the source material beyond the root-account transfer, whose owner is Euclid Wong per the 2025-12-08 blocker note.
 
 ## Sources
 

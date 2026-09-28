@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-27-ceo-ai-native-iso-strategy, 2026-05-12-ai-native-ceo]
+sources: [2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-27-ceo-ai-native-iso-strategy, 2026-05-12-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -22,3 +22,4 @@ The CRM question was largely framed skeptically. In the marketing review with [[
 - [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
 - [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`

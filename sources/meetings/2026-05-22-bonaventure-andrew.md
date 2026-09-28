@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
-parser_version: 3
+parser_version: 5
 summary: "Andrew raised four concerns about Bonaventure's V3 brand/messaging document"
 topics: [brand-strategy, message-house, ai-model-positioning, esg-pillar, platform-rename, singapore-gtm, campaign-architecture, verified-data]
 decisions: [2026-05-22-ai-model-at-brand-apex, 2026-05-22-industry-agnostic-brand-campaign-layer, 2026-05-22-esg-sustainability-own-pillar, 2026-05-22-sequence-brand-before-platform-name]

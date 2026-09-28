@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-08-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,4 @@ No decisions have been finalized yet in the sourced meetings. The 2026-02-17 CEO
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure and Simon reviewed progress on the ISO AI management system, where Simon has now defined 41 processes and met with Michael and Jihad, who found the material hard to grasp"
 topics: [iso-management-system, ai-management-system, process-documentation, source-and-input, skills, slack-as-source, departments, onboarding]
 decisions: [2026-05-19-source-first-iso-rollout, 2026-05-19-pilot-source-approach-with-rosa, 2026-05-19-standardize-input-output-capsule]

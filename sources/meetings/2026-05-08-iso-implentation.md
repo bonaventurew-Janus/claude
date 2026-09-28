@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "ISO implementation working session covering process encoding, document control, and AI-tool evaluation — operational, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
-parser_version: 3
+parser_version: 5
 summary: "An ISO-implementation working session reviewing how the AI Operations department is encoding its processes (task development, AI tool evaluation) into a structured, ISO-aligned system built on Obsidian vaults plus Claude Code, with Mermaid diagrams and a fixed process template…"
 topics: [iso-implementation, document-control, obsidian-vaults, markdown-first, ai-tool-evaluation, version-naming, process-templates, claude-code]
 decisions: [2026-05-08-shared-drive-interim-storage, 2026-05-08-avoid-word-powerpoint-formats]

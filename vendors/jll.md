@@ -3,30 +3,31 @@ type: vendor
 title: Jll
 slug: jll
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-16-country-head-commercial-sg-first-interview, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-06-15-catchup-grey-b, 2026-04-21-marketing-brand-positioning-messaging, 2026-04-20-round-hill-capital-manchester-pitch-prep, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-07-16-country-head-commercial-sg-first-interview, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-08-27-singapore-investor-pitch-referral-intro, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-09-09-pag-singapore-poc-next-steps, 2026-06-08-marketing-ceo, 2026-05-22-stanley, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-06-15-catchup-grey-b, 2026-04-21-marketing-brand-positioning-messaging, 2026-04-20-round-hill-capital-manchester-pitch-prep, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, bonaventure-andrew-discuss-druul-proposals-a9acea25-61b6, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-08-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: e4df46c86ae2a347
 ---
-# Jll
 
-Vendor stub. Replace this notice with real content as you learn more.
+# Jll
 
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+JLL appears in Janus's pitch and partnership conversations as a prospective technology-partner client and as an external market-data source, not yet as a deployed integration. In the Round Hill Capital platform demo, JLL was named alongside [[savills]] and [[cbre]] as one of the large property managers Round Hill could white-label Janus's technology into. In the M Meyer introductions call, JLL was described as both the "operator layer" Janus needs to partner with and the highest-leverage introduction available to Janus at that time. For the Round Hill Manchester pitch prep, JLL was named (alongside [[cbre]]) as a source for verifying Manchester cap-rate and market data — a data-consumption reference rather than a product deployment.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+As of 2026-04-20 (the latest of the reviewed sources), JLL is at the courtship stage as a prospective technology partner — no live deployment or signed terms appear in the sources reviewed. Two advisory sessions (with [[ahmed-tewfik]], and a 2026-04-08 incoming-CLO briefing) describe JLL's global, London-based CEO as actively courting Janus as a technology partner and requesting a meeting in London. A 2026-04-09 marketing-onboarding session names JLL as the "primary commercial subject" and a target technology-partner client in both the UK and Singapore. A 2026-04-13 go-to-market session frames JLL as an incumbent courting Janus, with the gap between JLL's static reporting and the manual actions operators still take described as the core wedge for the partnership pitch. Separately, a contact at [[rock-point]] — described as a former JLL Global advisory head — was cited as confirmation that the Janus message resonates with buyers.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+JLL is described as capturing data from legacy building systems such as [[honeywell]]; Honeywell is separately floated as a candidate ecosystem partner alongside the JLL relationship in the 2026-04-09 marketing-onboarding meeting. No pricing, named day-to-day contact, or contract terms appear anywhere in the reviewed sources — every mention is at the CEO-level courtship or market-data-reference stage. [[round-hill-capital]] separately treats JLL as one of several large managers it could white-label Janus into, which is a distinct thread from the direct JLL-Janus partnership conversation.
 
 ## Sources
 
@@ -76,3 +77,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
 - [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

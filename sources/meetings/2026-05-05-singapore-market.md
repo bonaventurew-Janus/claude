@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "Market-entry planning session for Singapore covering positioning, fundraising, and REIT client strategy — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Singapore market, agreeing to make Singapore the company's first flagship market ahead of the UK given the unstable situation in the UAE"
 topics: [singapore-market, market-entry, keppel, positioning, fundraising, real-estate-data, hiring, reits]
 decisions: [2026-05-05-singapore-first-flag-market, 2026-05-05-singapore-office-bd-not-rnd, 2026-05-05-singapore-company-dubai-rnd-positioning, 2026-05-05-slow-down-uk-roundhill]

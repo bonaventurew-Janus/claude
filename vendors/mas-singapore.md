@@ -3,7 +3,7 @@ type: vendor
 title: Mas Singapore
 slug: mas-singapore
 created: 2026-05-22
-updated: 2026-05-22
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami, druul-creative-presentation-7fa4679f-efc5, 2026-05-22-stanley]
@@ -11,22 +11,27 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: cc9fb3558a8613c7
 ---
-# Mas Singapore
 
-Vendor stub. Replace this notice with real content as you learn more.
+# Mas Singapore
 
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+MAS (the Monetary Authority of Singapore) is Janus's regulatory and market-development counterpart in Singapore, not a paid software vendor. As of 2026-05-22, the [[2026-05-22-stanley]] meeting records MAS requesting a proof-of-concept converting operational REIT data into financial reporting data, and offering to endorse the resulting work. This sits inside Janus's broader push into the [[singapore-market]], alongside other Singapore real-estate parties discussed in the same meeting, including [[temasek]] (Trustee owning 50 Singapore properties) and [[capital-land]] (Singapore REIT owning 70 China shopping malls).
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- Active, per current tracking.
+- As of 2026-05-22, MAS's request (REIT data POC plus a possible endorsement) has been raised but no outcome, timeline, or formal decision is recorded in the available sources.
+- The other two backlinking sources — a Druul Creative brand-presentation transcript and a public research note on Singapore's total final energy consumption — reference [[mas-singapore]] only as a related tag in their frontmatter and contain no substantive content about MAS itself.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Meeting context: the [[2026-05-22-stanley]] session, with [[stanley-wang]], covered fundraising, [[singapore-market]] entry, governance, and regional expansion; MAS's REIT POC request and endorsement offer were one thread among several Singapore-related vendor and investor conversations in that meeting (also touching [[jll]], [[wanda]], [[keppel]], [[adia]]).
+- Owner and integration touchpoints: no source material yet — populate when context grows.
+- Pricing/contract terms: not applicable — MAS is a government regulator, not a commercial vendor relationship.
 
 ## Sources
 

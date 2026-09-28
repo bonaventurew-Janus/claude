@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-18T08:27:16Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure discussed a productive week of REIT business development in Singapore, including a promising meeting with Star Hill Global REIT (backed by YTL Corporation) to explore building optimization and margin improvement through benchmarking and chiller efficiency"
 topics: [reit-business-development, druul-branding, singapore-focus, building-optimization, design-feedback, margin-improvement, linkedin-marketing]
 decisions: [2026-06-12-focus-singapore-poc, 2026-06-12-druul-design-concept-one, 2026-06-12-add-trademark-logo]

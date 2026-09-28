@@ -8,7 +8,7 @@ audience: department
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 ---
 
 # Claude Agent Sdk
@@ -19,3 +19,4 @@ _Auto-stub created because another page linked to this slug._
 
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`

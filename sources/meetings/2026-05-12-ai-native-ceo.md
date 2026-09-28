@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:11Z"
-parser_version: 3
+parser_version: 5
 summary: "Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 wiki pages from 79 source files), the federation/mesh model for connecting departments, and the plan to roll the system out beyond AI Office"
 topics: [prime-radiant, department-federation, marketing-rollout, crm-evaluation, singapore-strategy, iso-skill, html-output, contact-capture]
 decisions: [2026-05-12-training-first-rollout, 2026-05-12-crm-off-critical-path]

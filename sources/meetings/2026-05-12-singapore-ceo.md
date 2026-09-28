@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:12Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip arriving 18 May, agreeing to use that week and the week of 25 May to meet investors (Guan, Dr"
 topics: [singapore-launch, fundraising, safe-term-sheet, entity-structure, keppel, marketing-campaign, onboarding, asana-cleanup]
 decisions: [2026-05-12-deprioritize-keppel, 2026-05-12-keep-keppel-workshop-end-may, 2026-05-12-keep-term-sheet-simple]

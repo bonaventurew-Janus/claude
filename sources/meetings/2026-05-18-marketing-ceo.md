@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:14Z"
-parser_version: 3
+parser_version: 5
 summary: "Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a three-pillar 'message house' covering asset/data intelligence, sustainability, and the human workforce) ahead of the Singapore launch"
 topics: [brand-pillars, messaging, singapore-launch, white-paper, roundtable-timing, hiring, investors, demand-gen]
 decisions: [2026-05-18-reorder-message-house-pillars, 2026-05-18-push-roundtable-to-september, 2026-05-18-proceed-dril-branding-sow, 2026-05-18-global-recruitment-on-hold]

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:13Z"
-parser_version: 3
+parser_version: 5
 summary: "IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup: Janus currently pays for Intune and Entra (device/user management) plus five separate Microsoft Office licences, billed on Bonaventure's credit card, and IT is migrating billing to bank transfer"
 topics: [m365-licensing, intune, windows-pro-rollout, vendor-evaluation, it-budget, cost-allocation, invoice-approval]
 decisions: [2026-05-14-m365-monthly-trial-then-annual, 2026-05-14-focus-rollout-singapore-uae]

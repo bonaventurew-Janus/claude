@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-18-marketing-ceo]
+sources: [2026-05-18-marketing-ceo, 2026-06-08-townhall]
 related: [2026-05-18-marketing-ceo, singapore-first-recruitment-strategy, global-hires-require-ceo-permission, hire-head-of-commercial-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ The company is concentrating commercial effort on Singapore, where the market is
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

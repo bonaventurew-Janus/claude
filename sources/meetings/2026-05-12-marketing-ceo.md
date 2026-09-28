@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:12Z"
-parser_version: 3
+parser_version: 5
 summary: "Bonaventure and Andrew aligned on a go-to-market strategy for Janus in real estate that targets capital owners (LPs, GPs, REITs, family offices) at the board/fund level rather than facility/asset operators on the ground, positioning Janus as a data advisor that helps funds use agentic AI to drive NOI and asset-value upside."
 topics: [go-to-market, real-estate-funds, singapore-launch, hiring, naming-system, white-paper, adia-package, roundtable-events]
 decisions: [2026-05-12-target-capital-owners-not-operators, 2026-05-12-hire-local-commercial-lead-singapore, 2026-05-12-singapore-as-launch-market, 2026-05-12-adia-package-janus-summary-layer, 2026-05-12-adopt-naming-system-not-single-name]

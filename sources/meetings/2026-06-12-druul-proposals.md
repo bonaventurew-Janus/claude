@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-12T08:28:58Z"
-parser_version: 3
+parser_version: 5
 summary: Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions submitted by the vendor Druul (a creative agency)
 topics: [branding, creative-review, druul, brand-identity, photography, colour-palette, logo, ai-replication]
 decisions: [2026-06-12-lead-with-concept-one, 2026-06-12-photography-colour-palette]

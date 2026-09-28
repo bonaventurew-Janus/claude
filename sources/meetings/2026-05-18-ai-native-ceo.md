@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:13Z"
-parser_version: 3
+parser_version: 5
 summary: "Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through progress on the Prime Radiant knowledge platform"
 topics: [prime-radiant, knowledge-base, singapore-launch, website-redesign, iso-programme, slack-bots, standups, department-onboarding]
 decisions: [2026-05-18-github-synced-knowledge-base, 2026-05-18-redesign-janus-website, 2026-05-18-deprecate-notion, 2026-05-18-prioritize-departments-over-individuals, 2026-05-18-singapore-as-department-function]

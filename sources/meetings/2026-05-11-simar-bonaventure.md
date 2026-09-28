@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "Pre-start briefing of incoming CLO covering market strategy and investor pipeline — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:10Z"
-parser_version: 3
+parser_version: 5
 summary: Bonaventure gave Simar (joining July 1st) a market-expansion and strategy update ahead of her start
 topics: [market-expansion, singapore-flagship, uk-expansion, ai-native-operations, investor-pipeline, agentic-ai, onboarding, ai-as-a-service]
 decisions: []

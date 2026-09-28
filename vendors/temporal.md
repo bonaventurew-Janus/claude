@@ -6,7 +6,7 @@ created: 2026-06-11
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ stub_fill_body_sha: cb35a74f6743a0fc
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
 
 ---
 

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: [norman-foster, nus, university-of-westminster, bim-digital-twin, sell-to-fund-managers-not-facility-managers]
+related: [norman-foster, nus, university-of-westminster, bim-digital-twin, sell-to-fund-managers-not-facility-managers, physics-based-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

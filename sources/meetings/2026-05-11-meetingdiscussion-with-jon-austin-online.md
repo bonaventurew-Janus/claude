@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "External CTO candidate recruiting conversation covering role scope, proptech product, and go-to-market — business-confidential, no personal salary or compensation details."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:10Z"
-parser_version: 3
+parser_version: 5
 summary: "Intro/recruiting conversation between Bonaventure Wong (Janus global CEO, from a CTO background) and Jono Austin, an external CTO candidate, connected via Rishipal Singh at Mission Plus"
 topics: [recruiting, cto-role, proptech, agentic-ai, go-to-market, singapore-market, outcome-based-pricing, ai-native-ops]
 decisions: []
