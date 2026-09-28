@@ -3,7 +3,7 @@ type: person
 title: Chris Ash
 slug: chris-ash
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,31 @@ sources: [2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: b13cf0697720a3e9
 ---
 
 # Chris Ash
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Not stated beyond a single identifying phrase: a contact at MOX who introduced Michael Bruck into the network that eventually led to Janus.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+MOX (referenced in the source only by name; no vendor page exists yet and no further detail on the company is given).
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Not stated in the source beyond having made the introduction described above.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External, indirect: he does not appear as a participant in any Janus meeting. He is cited only in passing as the person who connected [[michael-bruck]] into the professional network that ultimately led to Michael's involvement with Janus.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[michael-bruck]] — the person he introduced into the network that led to Janus
 
 ## Sources
 

@@ -6,7 +6,7 @@ created: 2026-04-21
 updated: 2026-04-21
 status: active
 confidence: low
-sources: [2026-04-21-marketing]
+sources: [2026-04-21-marketing-brand-positioning-messaging]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

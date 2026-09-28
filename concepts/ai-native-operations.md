@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-27-marketing-ceo, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
+sources: [2026-04-27-marketing-ceo-go-to-market-sync, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-05-11-simar-bonaventure, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
 related: []
 captured_by: claude
 ---
@@ -30,7 +30,7 @@ It explains why Janus resists buying conventional CRM/ops software, guides the A
 
 ## Evidence
 
-- `sources/meetings/2026-04-27-marketing-ceo.md`
+- `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
 - `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - `sources/meetings/2026-05-11-simar-bonaventure.md`
 

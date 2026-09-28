@@ -30,7 +30,7 @@ Translation and bite-sized training modules are the immediate priority ahead of 
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-ceo-ai-native-iso-strategy]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

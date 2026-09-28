@@ -3,7 +3,7 @@ type: vendor
 title: Qia
 slug: qia
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
@@ -11,23 +11,24 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 0f3b25ef21cd7c21
 ---
 
 # Qia
 
-Vendor stub. Replace this notice with real content as you learn more.
-
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- Not a Janus vendor or counterparty. QIA (Qatar Investment Authority) is a sovereign wealth fund that Associate Investment Banker candidate [[wayne-ang]] has personally been in capital-raising conversations with for roughly two years — this is the candidate's own professional network, not a Janus relationship.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- No evidenced Janus relationship. Distinct from [[adia]], which does have a stated Janus tie (its CFO is a Janus partner-shareholder) — no equivalent link to QIA is stated anywhere in the source.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Type flag: mis-typed as `vendor`. No Janus-QIA business relationship is evidenced; mentioned only as background on a job candidate's fundraising network.
+- Single-source, thin evidence.
 
 ## Sources
 

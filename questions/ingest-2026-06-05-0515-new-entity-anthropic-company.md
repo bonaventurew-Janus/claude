@@ -38,4 +38,4 @@ Awaiting curator decision. The pulse entry and GIC update have been filed regard
 
 ## Answer
 
-Created `vendors/anthropic.md` (2026-06-06). The page holds company-level facts (valuation, GIC backing, Singapore office build-out) scoped separately from product pages. Evidence: [[anthropic-singapore-office]] (Business Times, 2026-06-04) and [[2026-04-27-ai-native-ceo]].
+Created `vendors/anthropic.md` (2026-06-06). The page holds company-level facts (valuation, GIC backing, Singapore office build-out) scoped separately from product pages. Evidence: [[anthropic-singapore-office]] (Business Times, 2026-06-04) and [[2026-04-27-ceo-ai-native-iso-strategy]].

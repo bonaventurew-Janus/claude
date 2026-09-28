@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,6 +46,7 @@ Take Janus through ISO 9001 and 27001 with an external auditor, converting proce
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 
 ---
 

@@ -3,7 +3,7 @@ type: vendor
 title: Twenty Crm
 slug: twenty-crm
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-06-11-meeting-discussion-with-jon]
@@ -11,23 +11,25 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 5f8dbcecd8c20438
 ---
 
 # Twenty Crm
 
-Vendor stub. Replace this notice with real content as you learn more.
-
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- Under evaluation as Janus's marketing CRM. Twenty is a fully open-source CRM built in stealth by French founders who previously sold a company to Airbnb. Janus downloaded and self-hosted it; AI Office engineer [[jehad-altoutou]] reviewed its repository and rated the code quality as genuinely good, with a strong, flexible UI. It runs both headless and with a GUI, which matters to Janus because agents can drive the CRM programmatically while humans keep a normal interface. Janus has already spoken to one of Twenty's co-founders.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- As of 2026-06-11, shortlisted alongside [[attio]] for the marketing CRM after [[salesforce]] was rejected outright (decision: [[reject-salesforce-for-marketing-crm]]). Not yet finalised — the Attio demo was still pending, with Michael Bruck tasked to run it and close out the Twenty-vs-Attio decision.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Twenty's founders themselves concede the open-source positioning is partly marketing.
+- Evaluation owner: Michael Bruck (AI Office), working with marketing requirements.
+- No pricing, contract, or hosting-cost detail is evidenced — only a code review and informal founder contact.
 
 ## Sources
 

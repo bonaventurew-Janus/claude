@@ -3,7 +3,7 @@ type: project
 title: Marketing Crm Selection
 slug: marketing-crm-selection
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,32 +11,31 @@ sources: [2026-06-11-meeting-discussion-with-jon]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: ae07ed491a416377
 ---
 
 # Marketing Crm Selection
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+Select and adopt an open-source CRM for Janus marketing that can also serve as the system of record the institutional-memory layer integrates with, in place of a proprietary enterprise suite.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+- [[reject-salesforce-for-marketing-crm]] — Salesforce ruled out for the marketing CRM
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- As of 2026-06-11, active. [[salesforce]] was rejected outright (perceived as arrogant and unclear on what it sells). The shortlist narrowed to twenty-crm (code-reviewed and rated good by [[jehad-altoutou]]; a co-founder already contacted) and [[attio]] (demo still pending). [[michael-bruck]] owns closing the decision — tasked with running the Attio demo and issuing a written recommendation with headless/agent-integration rationale.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Should Janus standardise on Twenty or Attio for the CRM?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+- [[ai-native-transformation]] — the broader build-vs-buy shift this selection is part of
 
 ## Sources
 

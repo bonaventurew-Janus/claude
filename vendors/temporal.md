@@ -3,7 +3,7 @@ type: vendor
 title: Temporal
 slug: temporal
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-06-11-meeting-discussion-with-jon]
@@ -11,23 +11,23 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: cb35a74f6743a0fc
 ---
 
 # Temporal
 
-Vendor stub. Replace this notice with real content as you learn more.
-
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- Not directly used or evaluated by Janus. Temporal (a durable workflow engine forked from Uber's Cadence by its original author) was cited by [[jono-austin]] only as a reference example during a discussion of commercial open-source business models.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- No Janus adoption or relationship. Mentioned once, as an illustrative comparison point, not as a tool under consideration.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Cited as proof that a company can stay free-to-use at its core while building a large valuation (USD 5.5 billion) on hosted customers — the same commercial model hermes follows. This is the only reason it appears in Janus's records.
 
 ## Sources
 

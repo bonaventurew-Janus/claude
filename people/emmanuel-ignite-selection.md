@@ -3,7 +3,7 @@ type: person
 title: emmanuel-ignite-selection
 slug: emmanuel-ignite-selection
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,32 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: ec6cbe15014cf0a6
 ---
 
 # emmanuel-ignite-selection
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Recruiter at [[ignite-selection]] (recruitment firm), first name Emmanuel only — surname not captured in the source. Reachable at emmanuel@igniteselection.com.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[ignite-selection]], the recruiting firm engaged to source Janus Digital's Associate Investment Banker role.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Sources the Associate Investment Banker candidate pipeline for Janus Digital on behalf of Ignite Selection.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External vendor contact. Attended the 2026-04-21 first-round screening interview for candidate Wayne Ang (Eastgate Capital) alongside HR (Mariam Mahmood) and Sunshine V, but did not speak during the call — evidence is limited to attendance.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[ignite-selection]] — the recruiting firm he represents
+- [[wayne-ang]] — the candidate whose interview he attended
 
 ## Sources
 

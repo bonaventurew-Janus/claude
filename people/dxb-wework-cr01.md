@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-05-04-townhall, 2026-04-27-it-meeting, 2026-03-02-office-admin-support-procurement-sync, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-05-04-townhall, 2026-04-27-it-ops-status-review, 2026-03-02-office-admin-support-procurement-sync, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,6 +34,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

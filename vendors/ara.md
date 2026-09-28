@@ -3,7 +3,7 @@ type: vendor
 title: Ara
 slug: ara
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
@@ -11,23 +11,24 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 9a7b9c06aa1798a9
 ---
 
 # Ara
 
-Vendor stub. Replace this notice with real content as you learn more.
-
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- Not a Janus vendor. ARA is the former employer of Associate Investment Banker candidate [[wayne-ang]] — a real-estate investment/private-equity firm where he worked in the funds/private-equity division under ex-Blackstone partners Stephen Tang and David Kim, before moving to CapitaLand and then Eastgate Capital.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- No Janus commercial relationship exists. Referenced only as résumé/background context during a hiring interview.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Type flag: mis-typed as `vendor`. No business relationship between ARA and Janus Digital is evidenced anywhere in the source — this is purely a candidate's employment history.
+- Single-source, thin evidence (one interview-meeting digest).
 
 ## Sources
 

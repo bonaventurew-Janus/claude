@@ -7,7 +7,7 @@ updated: 2026-06-10
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing]
+sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-04-21-marketing-brand-positioning-messaging]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,5 +34,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
   - Evidence: isation for the transition - Vendor: keppel — first major key account and white-label platform partner, discussed at length - Vendor: wanda-group — reference deployment at Beijing
 - [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
   - Evidence: detection request). (owner: @bonaventure-wong; horizon: year) - Position Janus as the OS/platform partner that licenses its 'AI native' capability and shares its model with governm

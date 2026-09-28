@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [data-integrity-auditing, data-integrity-auditing-2, 2026-04-27-ai-native-ceo]
+sources: [data-integrity-auditing, data-integrity-auditing-2, 2026-04-27-ceo-ai-native-iso-strategy]
 related: []
 captured_by: claude
 ---
@@ -32,4 +32,4 @@ It underwrites the credibility of the outcome-based model (clients and investors
 
 - `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing.md`
 - `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing-2.md`
-- `sources/meetings/2026-04-27-ai-native-ceo.md`
+- `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`

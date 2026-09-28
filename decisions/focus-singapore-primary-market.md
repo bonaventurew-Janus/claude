@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-04-27-marketing-ceo]
+sources: [2026-06-09-finance, 2026-04-27-marketing-ceo-go-to-market-sync]
 related: [singapore-market-launch, keppel-poc]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Janus has a finished Keppel POC and an existing Singapore presence with Joyce jo
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo-go-to-market-sync]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ Janus has a finished Keppel POC and an existing Singapore presence with Joyce jo
 ## Sources
 
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`

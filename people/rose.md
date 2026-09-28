@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research, 2026-07-22-sustainable-business-summit-banyan-chairman-panel]
+sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo-go-to-market-sync, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research, 2026-07-22-sustainable-business-summit-banyan-chairman-panel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,7 +35,7 @@ Rose surfaces specifically around Keppel-facing marketing collateral (branding m
 
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
   - Evidence: the owner does not know their budget. (stated by @bonaventure-wong) - Xero's global price rose to 75 because the promotional rate ended, and Singapore is currently at 15 on an 80 p
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
 - [[comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore]] — `people/bonaventure-wong/sources/laptop/pdfs/comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore.md`
   - Evidence: ibits continuous, dynamic shifts in supply and absorption. In Q1 2023, total office stock rose by 14,000 square meters (sqm), pushing the island-wide vacancy rate to 11.2%.30 By th
 - [[20260613-external-draft-research-book-timeshapesmoney]] — `people/bonaventure-wong/sources/laptop/pdfs/20260613-external-draft-research-book-timeshapesmoney.md`

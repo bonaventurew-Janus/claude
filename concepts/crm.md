@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-04-21-marketing]
+sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-04-21-marketing-brand-positioning-messaging]
 captured_by: bonaventure-wong
 ---
 # Crm
@@ -18,4 +18,4 @@ The CRM is treated as a near-term commercial decision: Andrew wants a CRM choice
 ## Sources
 
 - [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

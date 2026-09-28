@@ -3,7 +3,7 @@ type: person
 title: David Reuben
 slug: david-reuben
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,34 @@ sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: fa2a08a2737070ee
 ---
 
 # David Reuben
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Principal at [[reuben-brothers]], the UK/Europe real-estate investment family.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[reuben-brothers]].
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No specific responsibilities detailed beyond being a Reuben Brothers principal; the source notes only that he attended a Janus meeting "unusually in person."
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External investor-prospect contact. As of the 2026-04-13 source, Reuben Brothers is one of two candidate UK/Europe capital partners under evaluation (the other being Richard Livingston/Round Hill), with partner reputation rather than capital size as the stated selection criterion. His in-person attendance is flagged in the source as notable, implying a higher-than-usual level of engagement from the family side, though the source draws no further conclusion from it.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[reuben-brothers]] — the family investment vehicle he is a principal of
+- [[william]] — leads the Reuben Brothers and Round Hill pitches for Janus
+- [[simon-reuben]] — fellow Reuben Brothers principal named in the same meeting
+- [[jamie-rubin]] — younger, more socially active Reuben principal, distinguished in the source from the older principals
 
 ## Sources
 

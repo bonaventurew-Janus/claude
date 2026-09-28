@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing-ceo]
+sources: [2026-04-27-marketing-ceo-go-to-market-sync]
 related: [roundhill-fairfax, uk-market]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Bonaventure and William are engaging for Michael, not Tom's team, and Janus cann
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo-go-to-market-sync]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Bonaventure and William are engaging for Michael, not Tom's team, and Janus cann
 
 ## Sources
 
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`

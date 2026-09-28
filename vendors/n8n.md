@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-27-ai-native-ceo, 2026-04-06-ai-native-ceo]
+sources: [2026-04-27-ceo-ai-native-iso-strategy, 2026-04-06-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,5 +21,5 @@ The team intends to build reusable applets/workflows in n8n and is evaluating co
 
 ## Sources
 
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

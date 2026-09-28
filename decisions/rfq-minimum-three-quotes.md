@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-ai-native-ceo]
+sources: [2026-04-27-ceo-ai-native-iso-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ ISO 9004 does not permit selecting a vendor on a claimed best price alone; three
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-ceo-ai-native-iso-strategy]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ ISO 9004 does not permit selecting a vendor on a claimed best price alone; three
 
 ## Sources
 
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`

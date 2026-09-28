@@ -3,7 +3,7 @@ type: vendor
 title: Hermes
 slug: hermes
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 status: active
 confidence: low
 sources: [2026-06-11-meeting-discussion-with-jon]
@@ -11,23 +11,24 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: f69111c834a7d55c
 ---
 
 # Hermes
 
-Vendor stub. Replace this notice with real content as you learn more.
-
 ## Use cases
 
-- (To be populated — which Janus projects use this vendor and how)
+- Under evaluation by the AI Office as a provider-agnostic agent abstraction layer, sitting above the Claude Agent SDK so Janus's agents are not locked into Anthropic's own harness. [[jono-austin]] recommended it (rating it more enterprise-grade than Open Claw) and is already running his own Hermes experiments; Michael Bruck committed to trying it and logged the evaluation on the AI Office tracker.
 
 ## Status
 
-- (Active / under evaluation / deprecated — and why)
+- As of 2026-06-11, evaluation in progress, not yet adopted. Open question is whether Hermes can front the Prime Radiant vault via the Claude Agent SDK, what guardrails it provides, and how it compares against the [[nanobot]] prototype.
 
 ## Notes
 
-(Pricing, contact owner, integration touchpoints, gotchas.)
+- Hermes's commercial model (hosted customers on top of a free/open core) is cited by Jono Austin as following the same playbook as temporal, used as proof that commercial open source is a viable business model.
+- No pricing, contract, or formal go/no-go decision recorded yet.
 
 ## Sources
 

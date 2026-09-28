@@ -3,7 +3,7 @@ type: person
 title: Ahmed Atozi
 slug: ahmed-atozi
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,37 @@ sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 14319d3bfea32b02
 ---
 
 # Ahmed Atozi
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Prospective Chief AI Officer for Janus, described in the single available source only as "the Apple guy" — i.e., a candidate with an Apple background, named alongside CFO Steve Monahan as part of completing the C-suite so decisions stop routing through Bonaventure alone.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not yet Janus — as of the 2026-04-13 source he is a recruiting target, not a confirmed hire. Prior affiliation given only as Apple ("the Apple guy").
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No first-hand evidence of responsibilities exists in the sourced material — he had not joined as of the source date. Named area: chief AI officer function.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External recruiting target as of 2026-04-13, discussed in the context of completing Janus's C-suite (alongside a CTO, CFO Steve Monahan, an IB hire and a Slack community manager).
+
+Open flag: this page is very likely a duplicate of the same recurring "incoming, ex-Apple head of AI/ML research being recruited into senior Janus AI leadership" story that recurs under several other phonetic-spelling variants already in the vault — [[ahmed-tawazi]], [[ahmed-tewfik]], [[ahmed-tuazi]], and [[ahmed-batwazi]] — all of which independently describe a prospective/incoming Chief AI Officer or senior AI advisor with an Apple AI/ML research background. This page does not perform that merge; a human or the evolution pass should reconcile identity before consolidating.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[janus]] — the company he is a prospective hire for
+- [[ahmed-tawazi]] — likely duplicate identity (same Apple-background incoming Chief AI Officer story)
+- [[ahmed-tuazi]] — likely duplicate identity (same story)
+- [[ahmed-tewfik]] — likely duplicate identity (same story, framed as external advisor)
+- [[ahmed-batwazi]] — likely duplicate identity (same story)
 
 ## Sources
 

@@ -8,7 +8,7 @@ departments: [ai-office, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ A single bundled POC makes every feature stand or fall together and gives Keppel
 ## Sources
 
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

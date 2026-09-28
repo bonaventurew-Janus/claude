@@ -3,7 +3,7 @@ type: person
 title: David Kim
 slug: david-kim
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,33 @@ sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 1ce3ce453882d503
 ---
 
 # David Kim
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Ex-Blackstone partner at [[ara]], named alongside Stephen Tang as one of Wayne Ang's early mentors there.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[ara]] — buy-side real-estate/private-equity firm; previously Blackstone.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No specific responsibilities are detailed beyond being an ex-Blackstone partner at ARA who Wayne Ang worked under.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Not a Janus contact directly — named only as background: Wayne Ang, an Associate Investment Banker candidate interviewed by Janus Digital on 2026-04-21, cites David Kim (alongside Stephen Tang) as an ex-Blackstone partner he worked under during his time at ARA, part of his professional pedigree.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[ara]] — the firm where he worked as an ex-Blackstone partner
+- [[stephen-tang]] — named alongside him as Wayne Ang's mentor at ARA
+- [[wayne-ang]] — the Janus candidate who cites him as a former mentor
 
 ## Sources
 

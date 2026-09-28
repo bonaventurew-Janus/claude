@@ -3,7 +3,7 @@ type: person
 title: Alexander Arm
 slug: alexander-arm
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,33 @@ sources: [2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-28
+stub_fill_body_sha: 495cad07ef6dc2c2
 ---
 
 # Alexander Arm
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Contact at [[arm]] (the chip-IP licensor), first name Alexander only — surname not captured in the source. Explicitly described as "not senior management." His specialty is how AI can provision devices more automatically.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[arm]] — licenses chip IP (rather than selling finished chips) to manufacturers such as Broadcom, MediaTek and Qualcomm.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Works on AI-driven device provisioning at ARM. Was scheduled to have a recorded call with Bonaventure the morning of 2026-06-09 to probe whether ARM secure-enclave technology could provide cryptographic, tamper-proof sensor-data signing for Janus's sensor-provenance work — no NDA was in place for that call, so some topics were expected to be off-limits.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External vendor contact, explored as a potential technical partner for a long-horizon idea (raised by Jehad Altoutou) to use ARM secure enclaves to cryptographically prove sensor data has not been tampered with, in service of Janus's Keppel sensor-provenance/certification work. As of the 2026-06-08 source, this was a single scheduled exploratory call, not a live partnership.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[arm]] — his employer, proposed as a secure-enclave signing partner
+- [[jehad-altoutou]] — raised the idea and directed Bonaventure to have the conversation
+- [[bonaventure-wong]] — scheduled to hold the recorded call with him
 
 ## Sources
 

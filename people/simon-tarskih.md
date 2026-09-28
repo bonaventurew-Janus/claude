@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-iso-discussion, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo, 2026-04-27-ai-native-ceo, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-21-marketing, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-06-08-ai-native-ceo]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-24-company-townhall-singapore-market-hiring, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-06-04-singapore-setup-in-a-box, 2026-05-19-iso-discussion, 2026-05-19-finance, 2026-05-18-ai-native-ceo, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-27-ceo-ai-native-iso-strategy, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-05-12-ai-native-ceo, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-17-it-meeting, 2026-05-08-iso-implentation, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-04-29-joyce-call, 2026-04-21-marketing-brand-positioning-messaging, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-06-08-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,8 +53,8 @@ By mid-May 2026 the team recognized that routing everything through Simon for si
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
-- [[2026-04-27-ai-native-ceo]] — `sources/meetings/2026-04-27-ai-native-ceo.md`
+- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
+- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
 - [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
@@ -64,7 +64,7 @@ By mid-May 2026 the team recognized that routing everything through Simon for si
 - [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-- [[2026-04-21-marketing]] — `sources/meetings/2026-04-21-marketing.md`
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
 - [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
 - [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
 - [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

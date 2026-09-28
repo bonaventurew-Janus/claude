@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-04-27-marketing-ceo]
+sources: [2026-04-27-marketing-ceo-go-to-market-sync]
 related: [design-agency-rfp]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-marketing-ceo]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-04-27 · meeting [[2026-04-27-marketing-ceo-go-to-market-sync]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Bonaventure trusts Andrew to make the agency call (the work is a one-time brand-
 
 ## Sources
 
-- [[2026-04-27-marketing-ceo]] — `sources/meetings/2026-04-27-marketing-ceo.md`
+- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`

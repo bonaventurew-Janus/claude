@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-05-stanley]
+sources: [2026-06-05-stanley, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ No open questions specific to this project were raised in the meeting; the unres
 ## Sources
 
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

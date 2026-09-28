@@ -1,0 +1,21 @@
+---
+type: concept
+title: Claude Agent Sdk
+slug: claude-agent-sdk
+created: 2026-09-28
+updated: 2026-09-28
+audience: department
+captured_by: bonaventure-wong
+confidence: low
+auto_stub: true
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
+---
+
+# Claude Agent Sdk
+
+_Auto-stub created because another page linked to this slug._
+
+## Sources
+
+- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`

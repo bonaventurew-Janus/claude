@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-chief-marketing-officer-jd, janus-digital-chief-commercial-officer-jd]
+sources: [janus-digital-chief-marketing-officer-jd, janus-digital-chief-commercial-officer-jd, 2026-04-21-marketing-brand-positioning-messaging]
 related: []
 captured_by: claude
 ---
@@ -32,3 +32,7 @@ This model shapes hiring (the CMO, CCO and CSO job descriptions explicitly requi
 
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-marketing-officer-jd.md`
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
+
+## Sources
+
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

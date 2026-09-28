@@ -30,7 +30,7 @@ Bonaventure does not want the PM team (Lysander) to build too far ahead before I
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-ai-native-ceo]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-ceo-ai-native-iso-strategy]] · decided by [[bonaventure-wong]]
 
 ## Implications
 

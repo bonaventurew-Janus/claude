@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-27-it-meeting]
-related: [ann-greed, 2026-04-27-it-meeting, andrey-timokhov]
+sources: [2026-04-27-it-ops-status-review]
+related: [ann-greed, 2026-04-27-it-ops-status-review, andrey-timokhov]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -30,7 +30,7 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 
 ## When
 
-2026-04-27 · meeting [[2026-04-27-it-meeting]] · decided by [[bonaventure-wong]]
+2026-04-27 · meeting [[2026-04-27-it-ops-status-review]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ All vendor charges currently lump onto one card relying only on merchant-name ma
 
 ## Sources
 
-- [[2026-04-27-it-meeting]] — `sources/meetings/2026-04-27-it-meeting.md`
+- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`

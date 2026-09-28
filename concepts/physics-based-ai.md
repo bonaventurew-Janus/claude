@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, competitor-analysis-non-traditional-ai, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, competitor-analysis-non-traditional-ai, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-04-21-marketing-brand-positioning-messaging]
 related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
 captured_by: claude
 ---
@@ -33,3 +33,7 @@ This is Janus's core technical differentiator, cited in nearly every investor an
 - `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
 - `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`
+
+## Sources
+
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

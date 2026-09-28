@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-country-head-of-commercial-jd-updated, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [janus-digital-country-head-of-commercial-jd-updated, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-04-21-marketing-brand-positioning-messaging]
 related: []
 captured_by: claude
 ---
@@ -32,3 +32,7 @@ It is the stated basis for Janus's own competitive claim to roughly a 70% profit
 
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-updated.md`
 - `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+
+## Sources
+
+- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
