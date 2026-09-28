@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: [jehad-altoutou, michael-bruck, janus-brain-knowledge-architecture]
+related: [jehad-altoutou, michael-bruck, janus-brain-knowledge-architecture, github-canonical-with-cloud-and-local-vaults]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

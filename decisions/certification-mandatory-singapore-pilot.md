@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-08-03-marketing-ceo-white-paper-website-hiring]
-related: [emma-mccall, keppel, certification-programme]
+related: [emma-mccall, keppel, certification-programme, singapore-poc-programme]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

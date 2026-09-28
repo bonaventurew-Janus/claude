@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: [certification-programme, prime-radiant, joyce-woo, keppel]
+related: [certification-programme, prime-radiant, joyce-woo, keppel, singapore-market-entry, fu-family-poc-scope-singapore-only]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: emma-mccall
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: [emma-mccall, spike, certification-programme]
+related: [emma-mccall, spike, certification-programme, engineer-certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

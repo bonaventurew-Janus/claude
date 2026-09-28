@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-09-08-ceo-platform-bim-productisation-strategy]
-related: [certification-programme, bim-productisation]
+related: [certification-programme, bim-productisation, certification-not-training-terminology, obsidian-enterprise-not-individual]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

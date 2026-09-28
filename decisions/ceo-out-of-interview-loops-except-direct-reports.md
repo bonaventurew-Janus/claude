@@ -9,7 +9,7 @@ status: resolved
 owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires]
-related: [michael-long, andrew-soane, matt-castro-da-silva]
+related: [michael-long, andrew-soane, matt-castro-da-silva, head-of-marketing-hire, commercial-hire-target-consultancy-proptech-profile]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

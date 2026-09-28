@@ -9,7 +9,7 @@ status: resolved
 owner: matthews
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
-related: [matthews, mikel]
+related: [matthews, mikel, head-of-marketing-hire, ceo-final-interview-for-marketing-number-two]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

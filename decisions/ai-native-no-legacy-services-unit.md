@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: [ai-native]
+related: [ai-native, sister-company-decoupling]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

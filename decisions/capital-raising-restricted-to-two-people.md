@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: [joyce-woo, sue-lynn-koo]
+related: [joyce-woo, sue-lynn-koo, capital-raising]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

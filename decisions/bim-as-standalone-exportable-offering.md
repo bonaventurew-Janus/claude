@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: [bim-digital-twin, certification-programme]
+related: [bim-digital-twin, certification-programme, unbundle-janus-digital-into-three-priced-layers]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

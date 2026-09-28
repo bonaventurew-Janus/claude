@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: [emma-mccall, engineer-certification-programme]
+related: [emma-mccall, engineer-certification-programme, certification-not-training]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

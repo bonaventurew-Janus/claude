@@ -9,7 +9,7 @@ status: resolved
 owner: mikel
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
-related: [matthews, andrew-soane, mikel]
+related: [matthews, andrew-soane, mikel, head-of-marketing-hire, ceo-one-pager-as-recruitment-collateral-source, marketing-number-two-commercial-collateral-profile]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
