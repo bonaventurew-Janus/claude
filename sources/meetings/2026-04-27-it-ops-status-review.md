@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, euclid-wong, andrey-timokhov, dxb-wework-cr01, jdg
 duration_min: 57
 fireflies_id: 01KPMP9WBYBQGD407DVNHYGCJJ
 audience: department
-departments: [office-of-ceo, it-ops]
-dept_scope: [office-of-ceo, it-ops]
+departments: [it-ops, office-of-ceo]
+dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:27Z"
@@ -22,11 +22,12 @@ action_items_count: 9
 confidence_overall: high
 original_title: IT  Meeting
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.83
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, topic_merge"
+people_review: pending
 ---
 
 # IT Ops Status Review
@@ -229,3 +230,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KPMP9WBYBQGD407DVN
 - Review required:
   - other: sources/meetings/2026-04-27-it-ops-status-review.md (frontmatter attendees) - Drop dxb-wework-cr01 and jdg-cr01 from the attendees list — both are Dubai conference-room resource-calendar accounts, not people. Confirmed by the digest's own attendees_resolved block ('not a person — do not create a person page') and consistent with the vault's existing open question questions/should-fireflies-room-accounts-be-people-pages.md. Do not create person pages for either slug; both already exist as low-confidence stubs from prior meetings and should stay that way pending the broader room-account cleanup tracked by that question.
   - topic_merge: vendors/persechi.md vs vendors/persagy.md - Confirm whether 'Persechi' (this meeting's spelling, POC cost-recovery claim) and 'Persagy' (the established acquired-China-platform vendor page, already linked from projects/persegi-transition.md with documented Persegi/Persige/Persiggy transcription variants) are the same entity. If confirmed, merge the POC/cost-recovery finding into vendors/persagy.md and archive or redirect vendors/persechi.md.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- DXB Wework-8-CR01 (5) [Ideahub]: not confirmed by the transcript (inferred surname 'wework 8' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

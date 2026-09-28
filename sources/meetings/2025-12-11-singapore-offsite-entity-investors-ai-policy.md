@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: Janus Singapore Team Offsite
 related: [2025-12-10-keppel-poc-discussion]
 parent_meeting: 2025-12-10-keppel-poc-discussion
+people_review: pending
 ---
 
 # Singapore Offsite: Entity, Investors and AI Policy
@@ -232,3 +233,8 @@ Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KC5FQNW75Z8P6BRCJAYV99N5)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Fireflies gives 'joyce woo' to more than one voice.

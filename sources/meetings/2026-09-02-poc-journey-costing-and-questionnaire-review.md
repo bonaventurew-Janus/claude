@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Andrew / Rosa - POC questions
 related: [2026-09-01-south-point-poc-collateral-review, 2026-09-03-kuo-international-second-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms]
 parent_meeting: 2026-09-01-south-point-poc-collateral-review
+people_review: pending
 ---
 
 # POC Journey, Costing and Questionnaire Review

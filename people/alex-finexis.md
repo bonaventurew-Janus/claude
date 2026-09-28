@@ -3,14 +3,14 @@ type: person
 title: Alex Finexis
 slug: alex-finexis
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [finexis]
 audience: department
 captured_by: bonaventure-wong
 ---

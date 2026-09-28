@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 meeting_qa_score: 0.7
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
@@ -33,7 +33,7 @@ meeting_qa_blocked_on: "ambiguous_source, other"
 # Townhall: Morgan Stanley PE Partnership and New Joiners
 
 **Date:** 2026-07-13
-**Attendees:** joycew@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[jon-austin]], [[matthew-l]], [[matthew-s]], [[jdg-cr03-dxb-office]], [[matt-castro-da-silva]]
+**Attendees:** joycew@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[jon-austin]], [[matthew-lai]], [[matthew-s]], [[jdg-cr03-dxb-office]], [[matt-castro-da-silva]]
 **Duration:** 24 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXD2B6YER71TD8EKXWZDSTH8)
 

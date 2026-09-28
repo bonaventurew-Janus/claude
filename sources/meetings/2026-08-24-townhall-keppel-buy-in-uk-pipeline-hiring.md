@@ -22,12 +22,13 @@ action_items_count: 8
 confidence_overall: medium
 original_title: Townhall
 related: [2026-08-20-keppel-janus-partnership-nda-poc]
+people_review: pending
 ---
 
 # Townhall: Keppel Buy-In, UK Pipeline and Hiring
 
 **Date:** 2026-08-24
-**Attendees:** [[jdg-cr03]], [[euclid-wong]], theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, [[rosa-wu]], [[joyce-woo]], sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysander-liu]], [[spike-z]], mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@janusd.com, [[mike-l]], [[jdg-cr03]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[emma-m]], [[henry-m]], [[matthews]], [[jono-austin]], [[mikel]]
+**Attendees:** [[jdg-cr03]], [[euclid-wong]], theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, [[rosa-wu]], [[joyce-woo]], sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysander-liu]], [[spike-z]], mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@janusd.com, [[michael-long]], [[jdg-cr03]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[emma-m]], [[henry-m]], [[matthews]], [[jono-austin]], [[mikel]]
 **Duration:** 65 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0S5D0H2Q9RXAFF8NH8NANEZ)
 

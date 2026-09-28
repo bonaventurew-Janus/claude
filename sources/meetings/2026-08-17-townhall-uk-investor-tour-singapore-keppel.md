@@ -21,12 +21,13 @@ decisions: [keppel-single-master-contract-owned-by-singapore, ai-native-support-
 action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
+people_review: pending
 ---
 
 # Company Townhall: UK Investor Tour and Singapore Keppel Push
 
 **Date:** 2026-08-17
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[andrew-soane]], [[theresa-wong]], [[euclid-wong]], [[andrey-timokhov]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[michael-long]], [[matthew-l]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jon-a]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[michael-bruck]], [[andrew-soane]], [[theresa-wong]], [[euclid-wong]], [[andrey-timokhov]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[lysander-liu]], [[rosa-wu]], [[emma-mccall]], [[michael-long]], [[matthew-lai]], [[matthew-s]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jon-a]], [[jdg-cr03-dxb-office]]
 **Duration:** 97 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M076P4MMTMAAPSNFV3FAZKRJ)
 

@@ -24,7 +24,7 @@ Corporate-services contact at [[citadel-corporate-services]] (Citadel Corporate 
 
 ## Context
 
-Germaine Goh is external to Janus — a Citadel Corporate Services contact leading the CDD verification process for Janus Digital Singapore's entity setup. As of 2026-01-30, she was set to run a CDD session with [[bonaventure-wong]], [[j-woo]], [[daniel-huang]], and [[gwendolin-lee]], but the session did not get underway: Bonaventure lacked his passport for verification and his computer had crashed, so the group agreed to reschedule (see [[reschedule-cdd-to-monday]]) to the following Monday at 12:00pm Bonaventure's time. Germaine confirmed the new time directly on the call.
+Germaine Goh is external to Janus — a Citadel Corporate Services contact leading the CDD verification process for Janus Digital Singapore's entity setup. As of 2026-01-30, she was set to run a CDD session with [[bonaventure-wong]], [[joyce-woo]], [[daniel-huang]], and [[gwendolin-lee]], but the session did not get underway: Bonaventure lacked his passport for verification and his computer had crashed, so the group agreed to reschedule (see [[reschedule-cdd-to-monday]]) to the following Monday at 12:00pm Bonaventure's time. Germaine confirmed the new time directly on the call.
 
 ## Related
 

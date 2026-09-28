@@ -22,11 +22,12 @@ action_items_count: 6
 confidence_overall: high
 original_title: Sweden Market Expansion Call with Bjorn Niclas
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge"
+people_review: pending
 ---
 
 # Sweden Market Entry Briefing with Bjorn Niclas
@@ -226,3 +227,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KHT09VFZGDK15DRT0G
 - Review required:
   - person_merge: people/ahmed.md, people/ahmed-atozi.md, people/ahmed-batwazi.md, people/ahmed-tawazi.md, people/ahmed-tewfik.md, people/ahmed-tuazi.md - The digest names the senior Apple PhD recruit only as 'the Apple guy' and, once, ambiguously, as 'Ahmed'. The vault already carries at least six similarly-spelled Ahmed person stubs, almost certainly ASR-garbled variants of one or more real names. Do not auto-link this meeting's Apple-PhD mention to any of them; a human or a high-confidence identity-resolution pass should confirm which page (if any) is the same person before merging.
   - other: apply-meeting-digests.py question dedup logic - This meeting's open questions have been re-minted with new slugs on at least three separate reparse passes (2026-09-25, 2026-09-27, 2026-09-28), each time the wording shifted slightly. The same pattern appears on the other three meetings in this QA batch. Worth a fix at the applier level (fuzzy-match against existing open questions from the same source before creating a new page) rather than continuing to clean up duplicates by hand after each reparse.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Bonaventure Wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `bonaventure-wong`.

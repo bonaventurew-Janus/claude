@@ -21,6 +21,7 @@ decisions: [aws-ownership-transfer-via-role-based-root, separate-operating-and-h
 action_items_count: 8
 confidence_overall: medium
 original_title: Janus Digital Group Meeting
+people_review: pending
 ---
 
 # Janus Digital Transition and Singapore Trip Sync
@@ -219,3 +220,8 @@ Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK'
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KBY8NGV3A193NY8V4HYXT6RC)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `sue-lynn` is on the page, but Fireflies does not list them as a speaker.

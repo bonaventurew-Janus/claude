@@ -26,7 +26,7 @@ original_title: grx-pqsz-gjy
 # CEO All-Hands: Keppel Renewal and Mubadala Entry
 
 **Date:** 2026-07-13
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[andrey-timokhov]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[jon-austin]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[matthew-l]], [[matthew-s]], [[henry-m]], [[jdg-cr03]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[andrey-timokhov]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[jon-austin]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[matthew-lai]], [[matthew-s]], [[henry-m]], [[jdg-cr03]]
 **Duration:** 16 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXD1DQVJPMPMHPNHAV7TP1M9)
 

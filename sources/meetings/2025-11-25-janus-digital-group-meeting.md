@@ -5,7 +5,7 @@ title: Janus Digital Group Meeting
 slug: 2025-11-25-janus-digital-group-meeting
 created: 2025-11-25
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, theresa-wong, rosa-wu, sue-k]
+attendees: [euclid-wong, theresa-wong, bonaventure-wong, sue-lynn-koo, rosa-wu, michael-bruck, sue-k]
 duration_min: 120
 fireflies_id: 01KA86WHRH3M336H57H7V5F5ZF
 audience: ceo-only
@@ -20,12 +20,14 @@ topics: [global-hr-policy, entity-spin-up, travel-and-per-diem, data-sovereignty
 decisions: [company-pays-visa-not-document-attestation, global-team-naming-and-meeting-rename, monthly-saas-billing-until-headcount-scales, success-only-recruiting-fees, global-key-accounts-only-opportunity-filter, singapore-as-entity-spin-up-template, global-policy-set-centrally-adapted-locally, baseline-arr-pricing-with-bundled-features, uae-only-ios-release-and-data-separation, im-issued-by-janus-digital-not-senator-capital]
 action_items_count: 5
 confidence_overall: medium
+participant_emails: [michaelb@janusd.com]
+people_review: pending
 ---
 
 # Janus Digital Group Meeting
 
 **Date:** 2025-11-25
-**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[sue-k]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[sue-lynn-koo]], [[rosa-wu]], [[michael-bruck]], [[sue-k]]
 **Duration:** 120 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KA86WHRH3M336H57H7V5F5ZF)
 
@@ -209,3 +211,11 @@ A two-hour leadership session covering compensation and cash, global HR policy a
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KA86WHRH3M336H57H7V5F5ZF)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'michael bruck' to more than one voice.

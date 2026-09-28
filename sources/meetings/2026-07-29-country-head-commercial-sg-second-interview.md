@@ -28,7 +28,7 @@ parent_meeting: 2026-07-29-country-head-commercial-sg-first-interview
 # Country Head of Commercial SG Second Interview - Ivan Seah
 
 **Date:** 2026-07-29
-**Attendees:** [[bonaventure-wong]], [[ivan-seah]], [[mariam-mahmood]], [[matthews-janusd-com]], [[sunshinev-janusd-com]]
+**Attendees:** [[bonaventure-wong]], [[ivan-seah]], [[mariam-mahmood]], [[matthews-janusd-com]], [[sunshine-v]]
 **Duration:** 63 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KY9K6110H321D6MXDYG64Y5N)
 

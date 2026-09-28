@@ -5,7 +5,7 @@ title: CEO AI-Native Operating Model and ISO Strategy
 slug: 2026-04-27-ceo-ai-native-iso-strategy
 created: 2026-04-27
 captured_by: bonaventure-wong
-attendees: [michael-bruck, bonaventure-wong, dxb-wework-ideahub-room, dxb-wework-cr02-ideahub]
+attendees: [michael-bruck, bonaventure-wong, dxb-wework-cr02-ideahub]
 duration_min: 52
 fireflies_id: 01KPM38BM7KG01CN02JWTEKJTZ
 audience: department
@@ -23,17 +23,19 @@ confidence_overall: high
 original_title: AI Native - CEO
 related: [2026-04-27-crm-platform-selection]
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.78
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge, privacy"
+non_person_attendees: [dxb-wework-ideahub-room]
+people_review: pending
 ---
 
 # CEO AI-Native Operating Model and ISO Strategy
 
 **Date:** 2026-04-27
-**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[dxb-wework-ideahub-room]], [[dxb-wework-cr02-ideahub]]
+**Attendees:** [[michael-bruck]], [[bonaventure-wong]], [[dxb-wework-cr02-ideahub]]
 **Duration:** 52 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPM38BM7KG01CN02JWTEKJTZ)
 
@@ -208,3 +210,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KPM38BM7KG01CN02JW
   - other: sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md frontmatter attendees list - Frontmatter attendees list both 'dxb-wework-ideahub-room' and 'dxb-wework-cr02-ideahub' as if they were two distinct attendees. They are the same Google Calendar room resource (c_1884sqi5fjfuch7fmoromctbid992@resource.calendar.google.com, the Dubai WeWork IdeaHub room) — 'dxb-wework-ideahub-room' is only an alias absorbed into people/dxb-wework-cr02-ideahub.md, which is itself a non-person stub with person_status: external and confidence: low. The candidate-context attendee resolver already reached the same conclusion (status: unknown, stub_hint: 'Not a person ... should be filtered out of attendee lists'). Recommend dropping both entries from attendees; do not create or enrich any person page for either, and do not treat this as two separate resource accounts.
   - person_merge: people/lysander.md, people/lysander-liu.md, people/lysander-rosa.md - The transcript names only a bare first name, 'Lysander' (once mis-transcribed as 'Linzenda'), in the sensitive context of unexplained Anthropic API charges on Airwallex card 6076 pointing at the infrastructure team. The digest/meeting note resolved this to 'Lysander Liu' by surname inference from other meetings, but people/lysander-liu.md itself is marked identity_confidence: low, and a separate bare people/lysander.md stub also lists this exact meeting as a source — i.e. the same single mention has been attributed to two different person pages in parallel. A third page, people/lysander-rosa.md, adds a further possible identity. Given this is an active, unresolved financial-irregularity discussion naming an employee, the surname attribution should not be treated as settled; recommend a human identity-resolution pass to confirm whether lysander / lysander-liu / lysander-rosa are one, two, or three people before further enrichment or any action tied to spend accountability.
   - privacy: sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md frontmatter audience/sensitivity (currently audience: department, departments: [office-of-ceo], sensitivity: dept) - Per the v5 relaxed-classification guidance, routine internal syncs should default to department rather than ceo-only, and this meeting is already scoped to the narrow office-of-ceo department rather than broadcast company-wide, which is a reasonable reading. However the transcript contains two categories of genuinely CEO-sensitive content: (1) a live, unresolved suspected-misuse-of-company-card investigation naming a specific employee (Lysander) by first name, and (2) an unannounced major strategic pivot of the whole group away from PropTech toward an AI-native SaaS/HR-data business. Recommend a human check on whether department-level (office-of-ceo) audience is sufficiently restrictive for this specific meeting or whether ceo-only/restricted is more appropriate given the personnel-sensitive and pre-announcement strategic content; leaving as-is is defensible but not verified against the vault's audience taxonomy.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- DXB Wework-8-CR02 (5) [Ideahub]: not confirmed by the transcript (inferred surname 'wework 8 cr02' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

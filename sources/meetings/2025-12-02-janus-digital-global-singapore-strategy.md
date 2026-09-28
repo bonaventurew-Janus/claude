@@ -5,7 +5,7 @@ title: Janus Digital Global Singapore Rollout Strategy
 slug: 2025-12-02-janus-digital-global-singapore-strategy
 created: 2025-12-02
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, rosa-wu, euclid-wong, sue-lynn, michael-bruck, theresa-wong]
+attendees: [euclid-wong, theresa-wong, bonaventure-wong, sue-lynn-koo, rosa-wu, sue-lynn, michael-bruck]
 duration_min: 54
 fireflies_id: 01KBEQ484RQB0WPQGJWGBD1C1Y
 audience: ceo-only
@@ -21,12 +21,14 @@ decisions: [wanda-white-label-arr-over-technology-sale, one-partner-per-market-n
 action_items_count: 7
 confidence_overall: medium
 original_title: Janus Digital Global Meeting
+participant_emails: [michaelb@janusd.com]
+people_review: pending
 ---
 
 # Janus Digital Global Singapore Rollout Strategy
 
 **Date:** 2025-12-02
-**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[sue-lynn]], [[michael-bruck]], [[theresa-wong]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[sue-lynn-koo]], [[rosa-wu]], [[sue-lynn]], [[michael-bruck]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KBEQ484RQB0WPQGJWGBD1C1Y)
 
@@ -199,3 +201,11 @@ Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan f
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KBEQ484RQB0WPQGJWGBD1C1Y)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `sue-lynn` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `sue-lynn-koo` as a speaker, but the page does not.

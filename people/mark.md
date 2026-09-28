@@ -4,7 +4,7 @@ title: Mark
 slug: mark
 created: 2026-09-28
 updated: 2026-09-28
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

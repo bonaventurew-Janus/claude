@@ -26,7 +26,7 @@ original_title: Townhall
 # Townhall: Keppel, UK Pipeline and Recruitment
 
 **Date:** 2026-08-24
-**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[jdg-cr03-dxb-office]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[matthew-s]], [[jono]], [[mike-l]]
+**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[jdg-cr03-dxb-office]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[emma-mccall]], [[henry-m]], [[matthew-s]], [[jono]], [[michael-long]]
 **Duration:** 54 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0S61001QHH6DD8CJ8V8DK0J)
 

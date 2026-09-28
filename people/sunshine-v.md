@@ -3,17 +3,18 @@ type: person
 title: Sunshine Vundisa
 slug: sunshine-v
 created: 2026-03-02
-updated: 2026-07-20
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-04-townhall, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-04-30-interview-for-the-role-of-cco-alastair, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-04-townhall, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-04-30-interview-for-the-role-of-cco-alastair, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-11-meeting-discussion-with-jon, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-29-country-head-commercial-sg-second-interview]
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
 employee_id:
-aliases: [Sunshine Vundisa, sunshine janusd, sunshine-janusd]
+aliases: [Sunshine Vundisa, sunshine janusd, sunshine-janusd, sunshinev@janusd.com, sunshinev janusd com, sunshinev-janusd-com]
+merged_from: [sunshinev-janusd-com]
 ---
 # Sunshine Vundisa
 
@@ -64,3 +65,44 @@ Internal Janus employee. Dubai-based EA referenced across interviews, townhalls,
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
   - Evidence: plan, that the deck has gone to Straits Trading with a follow-up due next week, and that Sunshine Vundisa is pressing for an answer on whether the board has granted Joyce signing a
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+
+## Merged Identity Notes
+
+### Merged from people/sunshinev-janusd-com.md
+
+# sunshinev@janusd.com
+
+## Role
+
+As of 2026-08-31, this mailbox resolves to Sunshine Vundisa, an Executive Assistant in Janus's Executive Office (office-of-ceo department). The attendee lines of the 2026-08-31, 2026-08-24 and 2026-07-13 townhalls each list both `sunshinev@janusd.com` and `[[sunshine-v]]` together, confirming this address and the existing [[sunshine-v]] profile ("Sunshine Vundisa") describe the same individual — the vault currently carries two separate person pages for one employee.
+
+## Org / affiliation
+
+Internal Janus employee, Executive Office / office of the CEO.
+
+## What they do
+
+The sources backlinking to this specific page show Sunshine attending company-wide townhalls (data-as-capital/AI-native definition; Singapore pipeline and global hiring; Keppel buy-in and UK pipeline hiring; Morgan Stanley PE partnership and new joiners) and a hiring interview (Country Head of Commercial, Singapore — second interview with candidate Ivan Seah), consistent with an executive-assistant/administrative-support role that attends leadership meetings and hiring interviews rather than driving their substantive content. None of the sources backlinking to this page record Sunshine speaking or making a decision; the richer picture of the role (training & culture work with Wissam Essadki, following up on board signing authority for Joyce Woo) is sourced instead under the [[sunshine-v]] slug.
+
+## Janus context
+
+Internal teammate who sits in the CEO's office and recurs across the townhall cadence and hiring pipeline tracked in this vault. See [[sunshine-v]] for the fuller sourced picture of this person's remit, captured under the resolved slug.
+
+## Related
+
+- [[sunshine-v]] — same person; the resolved profile with fuller sourcing
+- [[joyce-woo]] — Janus Singapore CEO, referenced across the shared townhalls and named as the next interview stage in the shared Ivan Seah session
+- [[bonaventure-wong]] — meeting host/interviewer across the shared townhalls and the Ivan Seah interview
+- [[ivan-seah]] — external candidate interviewed in the shared Country Head of Commercial (SG) session
+- [[wissam-e]] — recurring co-attendee across the shared townhalls
+
+## Sources
+
+- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+  - Evidence: om, michaelb@janusd.com, bonaventurew@janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z, jdg-cr03
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+  - Evidence: om, michaelb@janusd.com, bonaventurew@janusd.com, rosa-wu, joyce-woo, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysander-liu, spike-z,
+- [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
+- [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+  - Evidence: nusd.com]], michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysanderl@janusd

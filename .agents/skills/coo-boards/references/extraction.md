@@ -82,7 +82,7 @@ a regex that matches one pair swallows every later pair into the first pair's va
 
 ```
 - CorpPass setup (owed by Gwendolyn/Citadel) is outstanding and is required before the
-  Singapore bank account can be opened. (blocks: [[singapore-bank-account]]; owner: @j-woo)
+  Singapore bank account can be opened. (blocks: [[singapore-bank-account]]; owner: @joyce-woo)
 ```
 
 `blocks:` is the most valuable annotation in the corpus. It names the project-level thing

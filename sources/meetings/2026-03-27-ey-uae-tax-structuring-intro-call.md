@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T13:21:58Z"
+parsed_at: "2026-09-28T13:36:12Z"
 parser_version: 5
 summary: "Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone status, Prashant Bedekar on transfer pricing) to scope corporate tax and entity structuring for Janus Digital before the company templates its structure across r"
 topics: [uae-corporate-tax, free-zone-qfzp, transfer-pricing, ip-licensing, ifrs-revenue-recognition, adgm-holding-structure, ey-advisory-scoping, multi-country-entity-rollout]
@@ -21,6 +21,11 @@ decisions: [start-uae-tax-work-with-free-zone-health-check, ifrs-revenue-recogni
 action_items_count: 3
 confidence_overall: high
 original_title: TAX advice - Janus Digital
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 28a4026ffe9654a1
+reparse_requested: people-labels
+digest_body_sha: 647a79cae6b227ca
 ---
 
 # EY UAE Tax Structuring Intro Call
@@ -140,6 +145,16 @@ Bonaventure Wong ran a short introductory call with three EY UAE advisers (Moham
 - Person: [[ann-greed]] — Janus finance lead to be introduced to EY as owner of the tax structuring workstream
 - Project: [[group-entity-restructuring]] — the holding/subsidiary and IP carve-out questions discussed belong to this workstream
 - Project: [[capital-raising]] — per-market capital raising with separate investors was raised as a constraint on transfer pricing
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Mohamed W Araji: inferred from context; currently `mohamed-araji`. Inferred name verified in transcript.
+- Gianmaria A Favaloro: inferred from context; currently `gianmaria-favaloro`. Inferred name verified in transcript.
+- Prashant D Bedekar: inferred from context; currently `prashant-bedekar`. Inferred name verified in transcript.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

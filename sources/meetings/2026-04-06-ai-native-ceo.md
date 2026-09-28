@@ -21,11 +21,12 @@ decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold
 action_items_count: 0
 confidence_overall: high
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
+people_review: pending
 ---
 
 # AI Native - CEO
@@ -143,3 +144,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM
   - other: people/dxb-wework-cr02-ideahub.md - Conference-room/device resource stub carried under the people/ namespace and wikilinked as a meeting attendee across four meetings. Should be retyped out of type: person (e.g. into a resources/devices entity) or otherwise handled by a maintainer; this pass will not merge, delete, or retype it.
   - topic_merge: decisions/asana-stays-outside-ai-registry.md vs decisions/asana-not-ai-tool-excluded-from-registry.md - Duplicate decision pages for the same 2026-04-06 Asana-registry call. Needs a human decision on which slug is canonical and how to redirect/merge the other.
   - other: decisions/hold-ai-office-help-on-xero-one-week.md - Existing page's title and decision text contain an injected fragment '2026-06-09-finance' (e.g. 'Hold AI Office support for Xero/2026-06-09-finance setup by one week') that does not appear in this meeting's evidence and looks like cross-contamination from an unrelated finance-dated meeting slug during a prior enrichment pass. The current digest's version of this decision is clean; the vault page needs manual text cleanup.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- DXB Wework-8-CR02 (5) [Ideahub]: not confirmed by the transcript (inferred surname 'wework 8' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

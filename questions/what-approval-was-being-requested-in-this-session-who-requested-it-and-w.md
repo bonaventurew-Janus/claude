@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-08-it-ops-approval-request-candidate-assessment, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md]
 related: []
-answered_at: 2026-09-28T13:31:04Z
+answered_at: 2026-09-28T13:31:15Z
 ---
 
 # What approval was being requested in this session, who requested it, and who was being asked to grant it?

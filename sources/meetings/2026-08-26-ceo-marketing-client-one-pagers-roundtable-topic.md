@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: Meet – Bonaventure / Andrew
 related: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-08-25-michael-riady-oue-reit-indonesia-intro]
 parent_meeting: 2026-08-24-crm-rollout-marketing-priority-reset
+people_review: pending
 ---
 
 # CEO/Marketing: Client One-Pagers and Roundtable Topic

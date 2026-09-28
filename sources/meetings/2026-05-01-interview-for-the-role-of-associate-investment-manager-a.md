@@ -21,6 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=dept"
+people_review: pending
 ---
 
 # Interview - For the role of Associate Investment Manager - Alwyn
@@ -81,3 +82,10 @@ First-round interview for an Associate Investment Manager role with candidate Al
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KQC1VRE7X4QQTMS11H495FCZ)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- mariam-mahmood: not confirmed by the transcript (inferred surname 'mahmood' is never said in the transcript); candidates: `mariam-mahmood`.
+- sunshine-v: not confirmed by the transcript (inferred surname 'v' is never said in the transcript); candidates: `sunshine-v`.
+- richard-candergroup: not confirmed by the transcript (inferred surname 'candergroup' is never said in the transcript); candidates: `richard-bloxham`, `richard-lindsay`, `richard-livingston`, `richard-livingstone`, `richard-reuben`.

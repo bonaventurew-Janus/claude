@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T08:20:37Z"
+parsed_at: "2026-09-28T13:35:58Z"
 parser_version: 5
 summary: "Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office through the Janus Digital story and the franchise go-to-market, with the explicit ask that Patrimium source family offices with large real-estate portfolios to become local-entity partners"
 topics: [family-office-franchise, market-entry-strategy, china-decoupling, per-market-valuation, uk-launch, physical-world-ai, outcome-based-pricing, ai-native-operating-model]
@@ -21,12 +21,17 @@ decisions: [no-chinese-institutional-shareholders-on-global-cap-table, family-of
 action_items_count: 2
 confidence_overall: medium
 original_title: "Call: Bonaventure Wong / Zaid Al-Qaimi"
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 73be1bf48ab916a7
 meeting_qa_score: 0.83
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
+reparse_requested: people-labels
+digest_body_sha: 37e3d70226a0d882
 ---
 
 # Patrimium Family-Office Partner Pitch
@@ -149,6 +154,16 @@ Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office throu
 - Concept candidate: Hybrid Franchise Market Entry — the core go-to-market model: one exclusive family office per market holding 10% of a locally domiciled entity with the HoldCo retaining ~90% and a pro-rata roll-up at exit
 - Concept candidate: Outcome Based Savings Pricing — Janus is paid from realised savings against a ~30% delta target and earns nothing if no savings are delivered
 - Concept candidate: Ai Native Operating Model — operating without a legacy services unit to hold ~70% margins, with roles recomposed around AI leverage
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- nikita-nelson: inferred from context; currently `nikita-nelson`. Inferred name verified in transcript.
+- sally-johns: inferred from context; currently `sally-johns`. Inferred name verified in transcript.
+- Boardroom: inferred from context; currently `patrimium-boardroom`. Inferred name verified in transcript.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

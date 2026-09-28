@@ -3,13 +3,13 @@ type: decision
 title: "Run the COO function as an office combining CFO, HR and legal"
 slug: coo-as-an-office-not-a-person
 created: 2026-01-01
-updated: 2026-01-01
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-01-persagy-partnership-janus-global-structure]
-related: []
+related: [cfo-first-hire-cto-delayed]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

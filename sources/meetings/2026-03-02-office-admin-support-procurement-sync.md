@@ -21,11 +21,12 @@ decisions: [glassware-reprint-glass-one-as-approved-template, plant-maintenance-
 action_items_count: 5
 confidence_overall: medium
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.9
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
+people_review: pending
 ---
 
 # Office Admin Support Procurement Sync
@@ -174,3 +175,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KJ749192WS6D577W7H
   - archive_noise: questions/should-the-dubai-office-main-line-be-a-mobile-number-or-a-landline (0.8)
 - Review required:
   - other: apply-meeting-digests.py question dedup logic - Same systemic issue observed across all four meetings in this QA batch: repeated reparses of one meeting mint new near-duplicate open-question slugs instead of matching existing open questions from the same source. Worth a fix at the applier level rather than manual cleanup after every reparse.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- dxb-wework-8-cr01-ideahub: not confirmed by the transcript (inferred surname '8 cr01 ideahub' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

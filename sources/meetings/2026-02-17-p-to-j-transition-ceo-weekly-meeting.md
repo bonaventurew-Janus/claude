@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly Meeting
 slug: 2026-02-17-p-to-j-transition-ceo-weekly-meeting
 created: 2026-02-17
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, rosa-wu, jdg-cr02-dxb-room, dxb-wework-8-cr01-room]
+attendees: [bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02, unidentified-dxb]
 duration_min: 33
 fireflies_id: 01KH7Y5W4A0JM85P9QPTK3BR44
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:19:33Z"
+parsed_at: "2026-09-28T13:35:50Z"
 parser_version: 5
 summary: "Bonaventure used the weekly transition slot, held over Chinese New Year with Rosa Wu dialling in from holiday, to set the operating structure for the China R&D handover rather than to review status"
 topics: [transition-handover, china-rd-team, outsourcing, hiring-constraints, technical-writer, ai-native, bilingual-platform, project-delivery]
@@ -23,18 +23,24 @@ confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
 related: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-02-24-p-to-j-transition-ceo-weekly-meeting]
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-dxb]
+people_binding_sha: 1c56da3cdc4a7d37
 meeting_qa_blocked_count: 3
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "privacy, topic_merge"
+reparse_requested: people-labels
+digest_body_sha: 5c364a148bb201b6
 ---
 
 # P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-02-17
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[jdg-cr02-dxb-room]], [[dxb-wework-8-cr01-room]]
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]], Unidentified speaker (unconfirmed: Dxb)
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPTK3BR44)
 
@@ -195,6 +201,15 @@ Bonaventure used the weekly transition slot, held over Chinese New Year with Ros
 ## Related meetings
 
 - dedicated-follow-up: [[2026-02-24-p-to-j-transition-ceo-weekly-meeting]] — the ownership split, hire profiles, AWS access route and the Rich Source and Keppel timelines were all explicitly deferred to the in-person session the following week
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Euclid Wong: inferred from context; currently `euclid-wong`. Inferred name verified in transcript.
+- Dxb: could be more than one person; candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`. Inferred surname 'wework 8 cr01 room' is never said in the transcript.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

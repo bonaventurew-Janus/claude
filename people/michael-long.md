@@ -3,17 +3,18 @@ type: person
 title: Michael Long
 slug: michael-long
 created: 2026-07-28
-updated: 2026-09-15
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout]
+aliases: [mikel@janusd.com, mike l, mike-l]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-15
+merged_from: [mike-l]
 ---
 # Michael Long
 
@@ -64,3 +65,37 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 - [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+
+## Merged Identity Notes
+
+### Merged from people/mike-l.md
+
+# mikel@janusd.com
+
+## Role
+
+Not confirmed. The 2026-09-15 UK recruitment meeting notes tentatively identify the Dubai recruitment lead room account (jdg-cr02, DXB office) as "most likely Mike L", but the source itself flags this with low owner confidence, and a separate open question in the same meeting asks which of the two Dubai attendees — Matt or Mike L — actually owns the UK and marketing head-hunting actions agreed there.
+
+## Org / affiliation
+
+Internal Janus teammate (`mikel@janusd.com`), apparently based out of the Dubai office.
+
+## What they do
+
+Possibly involved in UK/marketing recruitment and head-hunting actions, per the 2026-09-15 meeting — but the source leaves open whether Mike L or "Matt" owns these actions, and whether Mike L is the Dubai recruitment lead.
+
+## Janus context
+
+Attended multiple company townhalls (2026-08-24, 2026-08-31) covering Keppel pipeline, UK pipeline, and global hiring topics, and was discussed (not confirmed present) in the 2026-09-15 UK recruitment / senior marketing hire meeting in connection with Dubai-side hiring ownership and coordinating with [[theresa-wong]] on how HR runs the senior marketing recruitment.
+
+## Related
+
+- [[theresa-wong]]
+
+## Sources
+
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

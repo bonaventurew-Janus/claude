@@ -23,6 +23,7 @@ action_items_count: 5
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-04-29-joyce-call.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+people_review: pending
 ---
 
 # Joyce call
@@ -130,3 +131,8 @@ Bonaventure Wong briefed Joyce Woo (joining the company full-time the following 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KQBWM6N1Z2BVRQ0XK16W79RN)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office: the page's parse named `bonaventure-wong`; it is `jdg-cr02`.

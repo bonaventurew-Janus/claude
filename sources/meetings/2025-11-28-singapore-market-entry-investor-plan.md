@@ -5,7 +5,7 @@ title: Singapore Market Entry and Investor Plan
 slug: 2025-11-28-singapore-market-entry-investor-plan
 created: 2025-11-28
 captured_by: bonaventure-wong
-attendees: [myjwoo@gmail.com, michaelb@janusd.com, bonaventurew@janusd.com, bonaventure-wong, michael-bruck, joyce-woo]
+attendees: [bonaventure-wong, michael-bruck, joyce-woo]
 duration_min: 26
 fireflies_id: 01KB40V9C24ENFEB9D1RR8D3M2
 audience: ceo-only
@@ -21,12 +21,13 @@ decisions: [business-plan-audience-strategic-investors, singapore-business-plan-
 action_items_count: 8
 confidence_overall: medium
 original_title: Singapore Janus
+participant_emails: [myjwoo@gmail.com, michaelb@janusd.com]
 ---
 
 # Singapore Market Entry and Investor Plan
 
 **Date:** 2025-11-28
-**Attendees:** myjwoo@gmail.com, michaelb@janusd.com, bonaventurew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[joyce-woo]]
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[joyce-woo]]
 **Duration:** 26 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KB40V9C24ENFEB9D1RR8D3M2)
 

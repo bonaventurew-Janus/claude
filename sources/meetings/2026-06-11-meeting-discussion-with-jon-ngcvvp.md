@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, jdg-cr02, jono-austin]
 duration_min: 72
 fireflies_id: 01KTTQ3BMPBDZD60A1AZNGCVVP
 audience: department
-departments: [ai-office, office-of-ceo, marketing]
-dept_scope: [ai-office, office-of-ceo, marketing]
+departments: [ai-office, marketing, office-of-ceo]
+dept_scope: [ai-office, marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T13:23:36Z"
@@ -25,7 +25,7 @@ related: [2026-06-11-meeting-discussion-with-jon]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269
-digest_body_sha: 47f3a400a8d41ce4
+digest_body_sha: c4f35d3a1b489b2d
 ---
 
 # AI-Native Architecture Intro with Jono Austin
@@ -147,7 +147,6 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 
 ## Tool mentions
 
-- [[hermes]] — recommended by Jono as a provider-agnostic agent abstraction with guardrails
 - [[nanobot]] — containerised agent prototype trialled as the Slack-facing front end
 - [[openclaw]] — evaluated and rejected as too dangerous for non-technical access
 - [[claude-cowork]] — judged unsafe to expose directly to non-technical staff
@@ -155,7 +154,6 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - [[fable]] — released 48 hours earlier and cited as another step change in the build-versus-buy argument
 - [[mythos]] — AI vulnerability tooling a major bank ran across its estate, surfacing about 9,000 findings
 - [[linear]] — project tracker feeding the memory system, chosen over Jira
-- [[twenty-crm]] — open-source CRM shortlisted, repository reviewed by Jehad
 - [[attio]] — second CRM shortlist candidate, demo pending
 - [[salesforce]] — rejected for the marketing CRM
 - [[hubspot]] — rejected alongside Salesforce
@@ -166,7 +164,6 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - [[antigravity]] — used to run the markdown vault under Gemini with an AGENTS.md copy of the rulebook
 - [[notion]] — initially used for standup task output before the team moved it into the wiki
 - [[github]] — the push and pull sync mechanism for the shared vault, and the source of the locking problem
-- [[temporal]] — cited as the commercial open-source success case at a USD 5.5bn valuation
 
 ## Topics
 
@@ -188,12 +185,9 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - Project: [[ai-native-transformation]] — Michael's mandate and the framing for the whole conversation
 - Project: [[global-expansion-2026]] — Bonaventure's 10-countries-by-year-end target and the satellite-office knowledge problem
 - Person: [[jehad-altoutou]] — named as the engineer who reviewed Twenty's codebase and works alongside Michael
-- Vendor: [[hermes]] — recommended abstraction layer, now queued for evaluation
-- Vendor: [[twenty-crm]] — leading open-source CRM candidate
 - Vendor: [[attio]] — second CRM candidate, demo pending
 - Vendor: [[cloudflare]] — recommended hosting platform for agent-built sites
 - Vendor: [[vacuum-labs]] — Michael's alumni network being mined for the AI Office engineering hire
-- Concept: [[continual-learning-llm]] — the distillation loop Michael and Jono both described as the core of the system
 - Concept: [[claude-agent-sdk]] — the intended harness under a Hermes or Nanobot front end
 
 ## Related meetings

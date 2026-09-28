@@ -21,12 +21,13 @@ decisions: [market-entry-sequence-singapore-london-malaysia-spain, poc-positione
 action_items_count: 5
 confidence_overall: medium
 original_title: Townhall
+people_review: pending
 ---
 
 # Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant
 
 **Date:** 2026-08-31
-**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[matthew-s]], [[jon-a]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[mike-l]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[matthew-s]], [[jon-a]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[michael-long]], [[jdg-cr03-dxb-office]]
 **Duration:** 72 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1B71A7NTEC3SXBSVNE6BTG5)
 

@@ -28,7 +28,7 @@ child_meetings: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-25-
 # Townhall: UK Pipeline, Singapore Entry and Hiring
 
 **Date:** 2026-08-10
-**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[sunshine-v]], [[michael-long]], [[jon-austin]], [[matthew-l]], [[matthew-s]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[theresa-wong]], [[mariam-mahmood]], [[euclid-wong]], [[andrey-timokhov]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[sunshine-v]], [[michael-long]], [[jon-austin]], [[matthew-lai]], [[matthew-s]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[jdg-cr03-dxb-office]]
 **Duration:** 53 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ2ETC1CRZ98A423ZMK5PE5A)
 

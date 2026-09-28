@@ -10,7 +10,7 @@ sources: [2026-04-27-marketing-ceo-go-to-market-sync]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Ocado

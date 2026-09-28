@@ -3,13 +3,13 @@ type: decision
 title: "Finish the Cayman holdco setup before moving subsidiaries under it"
 slug: complete-cayman-holdco-before-subsidiary-migration
 created: 2026-08-04
-updated: 2026-08-04
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-08-04-finance-entity-structure-funding-review]
-related: []
+related: [set-up-cayman-holdco-now, cayman-holding-company-setup]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

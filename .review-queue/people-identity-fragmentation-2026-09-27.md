@@ -34,7 +34,7 @@ Each item below names the page to keep, the pages to fold in, and the evidence.
 ## 2. Sunshine Vundisa is stored twice
 
 - Candidate canonical: `[[sunshine-v]]`
-- Duplicate: `[[sunshinev-janusd-com]]` (an email-derived slug)
+- Duplicate: `[[sunshine-v]]` (an email-derived slug)
 - Evidence: three shared townhall attendee lines carry `sunshinev@janusd.com` and
   `[[sunshine-v]]` together, so they are the same Executive Assistant in the
   Executive Office.

@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\strategic-analysi
 language: en
 sensitivity_reason: "Public market-research report on Singapore energy consumption sourced from EMA, SingStat, and IEA data; no internal Janus financials."
 related: []
-updated: 2026-09-26
+updated: 2026-09-28
 ---
 > **Related:** digital-twin, predictive-maintenance
 

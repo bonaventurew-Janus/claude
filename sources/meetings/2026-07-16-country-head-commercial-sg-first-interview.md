@@ -21,6 +21,7 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 original_title: 1st interview/discussion - for the role of Country Head of Commercial - SG - Ivan
+people_review: pending
 ---
 
 # Country Head of Commercial SG - First Interview

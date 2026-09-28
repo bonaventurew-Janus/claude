@@ -5,7 +5,7 @@ title: Janus Digital Leadership Group Meeting
 slug: 2025-11-17-janus-digital-group-meeting
 created: 2025-11-17
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, rosa-wu, sue-lynn-koo, theresa-wong]
+attendees: [euclid-wong, theresa-wong, bonaventure-wong, sue-lynn-koo, rosa-wu, michael-bruck]
 duration_min: 101
 fireflies_id: 01K9XZ77DF2F8QM6P4EG0953CJ
 audience: ceo-only
@@ -23,12 +23,14 @@ confidence_overall: medium
 original_title: Janus Digital Group Meeting
 related: [2025-11-10-janus-digital-group-meeting]
 child_meetings: [2025-11-10-janus-digital-group-meeting]
+participant_emails: [michaelb@janusd.com]
+people_review: pending
 ---
 
 # Janus Digital Leadership Group Meeting
 
 **Date:** 2025-11-17
-**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, suek@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[sue-lynn-koo]], [[theresa-wong]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[sue-lynn-koo]], [[rosa-wu]], [[michael-bruck]]
 **Duration:** 101 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01K9XZ77DF2F8QM6P4EG0953CJ)
 
@@ -242,7 +244,7 @@ Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE wi
 - Vendor: [[radisson]] — introduction obtained to the owner for a white-label discussion in Shanghai
 - Vendor: [[71-capital]] — Bonaventure's current firm, source of the investor and operator relationships and of the equity arrangement he must close before joining
 - Person: [[joyce-woo]] — joining in about two months, February, and to be met during the Singapore trip
-- Person: [[alpan]] — incoming hire earmarked for one of the two available UAE visas, to present to Timur once on board
+- Person: [[alpen]] — incoming hire earmarked for one of the two available UAE visas, to present to Timur once on board
 - Person: [[dr-jiang]] — Chinese-side counterpart whose sign-off is required before Bonaventure's appointment, and the route into refinery opportunities
 - Person: [[kong-sheng-xiang]] — product leader at the Chinese company, the only person who can describe the whole product
 - Person: [[ibrahim]] — Abu Dhabi meeting scheduled for the day after this meeting
@@ -262,3 +264,8 @@ Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE wi
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01K9XZ77DF2F8QM6P4EG0953CJ)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.

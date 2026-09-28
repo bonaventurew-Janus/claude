@@ -22,7 +22,7 @@ action_items_count: 2
 confidence_overall: high
 original_title: Jake Wimbush
 meeting_qa_score: 0.88
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

@@ -9,8 +9,8 @@ captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
 sources: [2026-06-11-meeting-discussion-with-jon, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
+related: [claude-generated-html-decks-replace-powerpoint, prime-radiant]
 ---
-
 # Claude Agent Sdk
 
 _Auto-stub created because another page linked to this slug._

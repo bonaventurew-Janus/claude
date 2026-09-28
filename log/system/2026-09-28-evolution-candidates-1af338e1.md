@@ -232,3 +232,7 @@ No candidates found.
 - `continue-marketing-candidate-pipeline-despite-respec` (`decisions/continue-marketing-candidate-pipeline-despite-respec.md`) missing: related
 - `controls-vendors-positioned-as-channel-partners` (`decisions/controls-vendors-positioned-as-channel-partners.md`) missing: related
 - `coo-as-an-office-not-a-person` (`decisions/coo-as-an-office-not-a-person.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

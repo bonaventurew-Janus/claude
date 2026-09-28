@@ -5,15 +5,15 @@ title: Dubai Office Microsoft License Purchase Approval
 slug: 2026-04-09-dubai-office-microsoft-license-approval
 created: 2026-04-09
 captured_by: bonaventure-wong
-attendees: [euclid-wong, bonaventure-wong, andrey-timokhov, jdg-cr02-dxb-office]
+attendees: [bonaventure-wong, euclid-wong, andrey-timokhov, jdg-cr02]
 duration_min: 20
 fireflies_id: 01KNRPH10THK24MG9G5TYP00F4
 audience: department
-departments: [it-ops, office-of-ceo]
-dept_scope: [it-ops, office-of-ceo]
+departments: [office-of-ceo, it-ops]
+dept_scope: [office-of-ceo, it-ops]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T08:17:36Z"
+parsed_at: "2026-09-28T13:36:39Z"
 parser_version: 5
 summary: "A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room"
 topics: [microsoft-licensing, procurement-approval, three-rfq-rule, cross-border-tax, oem-laptops, budget-control, dubai-office-setup, it-provisioning]
@@ -21,18 +21,23 @@ decisions: [approve-dubai-microsoft-license-payment, hold-further-it-procurement
 action_items_count: 5
 confidence_overall: medium
 original_title: You approval is required for payment
+people_review: pending
+speaker_resolution: inferred
+merged_speaker_ids: [jdg-cr02@janusd.com]
+people_binding_sha: d4bbb3945732eb4c
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_version: 1
+digest_body_sha: 0680b6177471a868
 ---
 
 # Dubai Office Microsoft License Purchase Approval
 
 **Date:** 2026-04-09
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[andrey-timokhov]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[andrey-timokhov]], [[jdg-cr02]]
 **Duration:** 20 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNRPH10THK24MG9G5TYP00F4)
 
@@ -151,6 +156,14 @@ A short IT-Ops procurement approval call between Bonaventure Wong (joining remot
 - Vendor: [[microsoft]] — license vendor; bulk order routed through an official reseller
 - Person: [[euclid-wong]] — IT-Ops participant on the call; a likely but unconfirmed in-room requester
 - Person: [[andrey-timokhov]] — IT-Ops participant on the call; a likely but unconfirmed in-room requester
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

@@ -5,7 +5,7 @@ title: Janus Digital 2026 Kickoff Strategy Briefing
 slug: 2026-01-05-janus-digital-2026-kickoff-strategy-briefing
 created: 2026-01-05
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, bonaventure-wong, michael-bruck, euclid-wong, rosa-wu, theresa-wong, joyce-woo]
+attendees: [euclid-wong, theresa-wong, bonaventure-wong, rosa-wu, joyce-woo, michael-bruck]
 duration_min: 134
 fireflies_id: 01KDW6JM1B2JZQSPG8NS8KW94T
 audience: ceo-only
@@ -21,12 +21,14 @@ decisions: [singapore-recruit-uae-train-delivery-loop, senior-only-hiring-dna, a
 action_items_count: 8
 confidence_overall: medium
 original_title: Janus Digital Group Meeting
+participant_emails: [michaelb@janusd.com]
+people_review: pending
 ---
 
 # Janus Digital 2026 Kickoff Strategy Briefing
 
 **Date:** 2026-01-05
-**Attendees:** euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, [[bonaventure-wong]], [[michael-bruck]], [[euclid-wong]], [[rosa-wu]], [[theresa-wong]], [[joyce-woo]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[michael-bruck]]
 **Duration:** 134 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KDW6JM1B2JZQSPG8NS8KW94T)
 
@@ -205,3 +207,11 @@ Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled s
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KDW6JM1B2JZQSPG8NS8KW94T)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'bonaventure wong' to more than one voice.

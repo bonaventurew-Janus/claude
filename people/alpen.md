@@ -3,18 +3,19 @@ type: person
 title: Alpen
 slug: alpen
 created: 2026-01-01
-updated: 2026-09-25
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
-aliases: []
-sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
+aliases: [Alpan, alpan]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2025-11-17-janus-digital-group-meeting, ceo-strategic-briefing-pptx]
 related: []
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
 stub_fill_body_sha: 567e24163aab79e2
+merged_from: [alpan]
 ---
 
 # Alpen
@@ -25,7 +26,7 @@ Prospective UAE market lead / project manager for Janus Digital's Dubai and Abu 
 
 ## Org / affiliation
 
-Not a Janus Digital employee — an external recruit. Described as a prior Dubai/MEP (mechanical-electrical-plumbing) industry contact. He is also reported to have had his own current employer ("his current GM") at the time Janus was courting him. Note: an earlier, separate stub [[alpan]] may refer to the same person under a Fireflies transcription variant spelling — see notes.
+Not a Janus Digital employee — an external recruit. Described as a prior Dubai/MEP (mechanical-electrical-plumbing) industry contact. He is also reported to have had his own current employer ("his current GM") at the time Janus was courting him. Note: an earlier, separate stub [[alpen]] may refer to the same person under a Fireflies transcription variant spelling — see notes.
 
 ## What they do
 
@@ -51,3 +52,37 @@ Janus was preparing to issue Alpen's formal offer as of 2025-11-25, with Rixos e
   - Evidence: t level typically carry roughly six-month notice periods. (stated by @bonaventure-wong) - Alpen has already taken on the Rixos and Accor accounts and says he can deliver them, whic
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+
+## Merged Identity Notes
+
+### Merged from people/alpan.md
+
+# Alpan
+
+## Role
+
+As of 2025-11-17, Alpan is an incoming hire, not yet on board at Janus. No formal title is given in the available sources; only a first name ("Alpan") is recorded.
+
+## Org / affiliation
+
+Alpan is being recruited into Janus's own Singapore-to-UAE hiring pipeline rather than representing an outside company. Per the CEO strategic briefing, the model is "Recruit in Singapore → Train in UAE → Deploy to Singapore": technical hires are sourced from the Singapore talent pool and brought to Janus's UAE headquarters for training before returning to the field.
+
+## What they do
+
+Alpan's onboarding, alongside [[joyce-woo]], is slated to start Feb/March, per the CEO strategic briefing. That onboarding is expected to trigger deeper discussions of Singapore-based Proofs of Concept (POCs) and to help establish the operational template. Under the stated pipeline ("intensive training at UAE headquarters", then "return as on-the-ground support team" to "execute client projects with local expertise"), Alpan is positioned to become part of what the briefing calls the "First-Mover Support Team" once trained.
+
+## Janus context
+
+As of the 2025-11-17 group meeting, Alpan is one of two people provisionally earmarked for Janus's two available UAE visa slots, alongside [[rosa-wu]] — UAE headcount expansion is capped until the end of January, so the slots are contested. The group also deliberately deferred introducing [[timur]] until Alpan is on board and able to present, a plan reaffirmed as a carry-over commitment from the prior week's meeting. Bonaventure Wong is tracking both the onboarding timeline and the visa allocation.
+
+## Related
+
+- [[joyce-woo]] — joint onboarding target, Feb/March start
+- [[rosa-wu]] — competing for the same UAE visa allocation
+- [[timur]] — external contact whose introduction is being held until Alpan is on board
+
+## Sources
+
+- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
+  - Evidence: port team Execute client projects with local expertise ONBOARDING STRATEGY Joyce & Alpan: Feb/March Start Their onboarding will trigger deeper discussions regarding Singapore-ba

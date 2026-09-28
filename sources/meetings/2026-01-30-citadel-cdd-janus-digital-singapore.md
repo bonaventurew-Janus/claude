@@ -5,7 +5,7 @@ title: Citadel CDD Session - Janus Digital Singapore
 slug: 2026-01-30-citadel-cdd-janus-digital-singapore
 created: 2026-01-30
 captured_by: bonaventure-wong
-attendees: [j-woo, bonaventure-wong, daniel-huang, germaine-goh, gwendolin-lee]
+attendees: [bonaventure-wong, germaine-goh, gwendolin-lee, daniel-huang, unidentified-j]
 duration_min: 13
 fireflies_id: 01KG6Y1PTBZ1AVFXBA6VZR9DWR
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:19:31Z"
+parsed_at: "2026-09-28T13:35:41Z"
 parser_version: 5
 summary: "A client due diligence (CDD) session for Janus Digital Singapore, run by Germaine Goh and Gwendolin Lee of Citadel Corporate Services, which never got underway"
 topics: [client-due-diligence, citadel-corporate-services, janus-digital-singapore, passport-verification, rescheduled-session, fireflies-bot-confusion]
@@ -23,18 +23,24 @@ confidence_overall: high
 original_title: Janus Digital Singapore - CDD
 related: [2026-02-02-janus-digital-singapore-cdd]
 child_meetings: [2026-02-02-janus-digital-singapore-cdd]
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-j]
+people_binding_sha: e41feeb483582a78
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: missing_transcript
+reparse_requested: people-labels
+digest_body_sha: 8776549831eb2521
 ---
 
 # Citadel CDD Session - Janus Digital Singapore
 
 **Date:** 2026-01-30
-**Attendees:** [[j-woo]], [[bonaventure-wong]], [[daniel-huang]], [[germaine-goh]], [[gwendolin-lee]]
+**Attendees:** [[bonaventure-wong]], [[germaine-goh]], [[gwendolin-lee]], [[daniel-huang]], Unidentified speaker (unconfirmed: J)
 **Duration:** 13 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KG6Y1PTBZ1AVFXBA6VZR9DWR)
 
@@ -69,6 +75,15 @@ A client due diligence (CDD) session for Janus Digital Singapore, run by Germain
 ## Related meetings
 
 - dedicated-follow-up: [[2026-02-02-janus-digital-singapore-cdd]] — the session was moved wholesale to the following Monday at 12:00 in Bonaventure's local time, so any real CDD content belongs to that later meeting
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Daniel Huang: inferred from context; currently `daniel-huang`. Inferred name verified in transcript.
+- J: could be more than one person; candidates: `joyce-woo`. Inferred surname 'woo' is never said in the transcript.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

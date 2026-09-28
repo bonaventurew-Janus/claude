@@ -22,11 +22,12 @@ action_items_count: 6
 confidence_overall: high
 original_title: Marketing -CEO
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.88
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge"
+people_review: pending
 ---
 
 # Marketing-CEO Go-to-Market Sync
@@ -214,3 +215,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KPMXM8VS8Y3BM1KRCA
 - Review required:
   - other: sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md frontmatter attendees list - Frontmatter attendees include 'jdg-cr02' and 'dxb-wework-8-cr02-ideahub', neither of which is a person. Per the raw Fireflies transcript footer, jdg-cr02@janusd.com is listed under 'Fireflies Users' (a Janus Fireflies capture/bot account, not a meeting participant), and dxb-wework-8-cr02-ideahub corresponds to c_1884sqi5fjfuch7fmoromctbid992@resource.calendar.google.com, a Google Calendar room resource for the Dubai WeWork IdeaHub. The candidate-context attendee resolution independently reached the same conclusion (status: unknown, stub_hint: not a person for both). Recommend dropping both from the attendees list; do not create person or stub pages for either.
   - person_merge: rosa-wu (referenced via wikilink [[rosa-wu]] in this meeting's Related section and digest) - This meeting's raw transcript only ever refers to 'Rosa' by first name (00:02:01-02:17 and 00:54:16-26, re: a Claude-built Roundhill dashboard). The surname 'Wu' is not stated anywhere in this transcript; the identification as rosa-wu is inferred by cross-meeting consistency with the 2026-04-21 marketing-brand-positioning-messaging meeting (where [[rosa-wu]] is credited with the same Roundhill utilities/dashboard work) and an unrelated ADIA briefing extract naming 'Rosa Wu'. The inference is plausible and consistent across sources but is not directly supported by this meeting's own evidence, and no dedicated people/rosa-wu.md page was found in the candidate context to confirm a settled roster identity. Recommend confirming the rosa-wu identity (or creating/enriching a proper person page) before treating it as high-confidence in this meeting specifically, rather than auto-merging on first-name-only evidence.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- DXB Wework-8-CR02 (5) [Ideahub]: not confirmed by the transcript (inferred surname '8' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

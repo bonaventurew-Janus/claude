@@ -21,6 +21,7 @@ decisions: [janus-leads-china-pe-mandate-sister-company-subcontracts, sell-clien
 action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
+people_review: pending
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners

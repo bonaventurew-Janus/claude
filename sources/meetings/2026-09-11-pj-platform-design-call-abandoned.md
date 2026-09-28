@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: low
 original_title: PJ-Platform Design (call abandoned — key attendee absent)
-meeting_qa_at: 2026-09-28T13:31:05Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_score: 0.85
 meeting_qa_status: pass
 meeting_qa_version: 1

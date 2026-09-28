@@ -10,7 +10,7 @@ sources: [2026-09-28-singapore-market-entry-capital-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 ---
 
 # Marina Bay Sands

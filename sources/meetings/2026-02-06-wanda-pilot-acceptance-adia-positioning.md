@@ -5,7 +5,7 @@ title: Wanda Pilot Acceptance and ADIA Positioning
 slug: 2026-02-06-wanda-pilot-acceptance-adia-positioning
 created: 2026-02-06
 captured_by: bonaventure-wong
-attendees: [euclid-wong, bonaventure-wong, stanley-wang, rosa-w, jdg-cr01, jdg-cr02, rosa-wu]
+attendees: [bonaventure-wong, euclid-wong, rosa-wu, stanley-wang, jdg-cr01, jdg-cr02]
 duration_min: 44
 fireflies_id: 01KGMATGT5PWVPVFZ669KSYJ65
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:19:32Z"
+parsed_at: "2026-09-28T13:35:42Z"
 parser_version: 5
 summary: "Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting organiser) and Stanley Wang on the Persagy/Beijing side"
 topics: [wanda-pilot-acceptance, adia-positioning, saas-business-model, wanda-ipo, documentation-handover, oman-entry, fundraising, ai-research-recruiting]
@@ -21,18 +21,24 @@ decisions: [approach-wanda-chairman-after-internal-consensus, binder-handover-be
 action_items_count: 6
 confidence_overall: medium
 original_title: PJ Meeting
+people_review: pending
+speaker_resolution: inferred
+merged_speaker_ids: [Stanley Wang]
+people_binding_sha: 68f36d03ac565d64
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
+reparse_requested: people-labels
+digest_body_sha: 901f7d3eff5d719e
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning
 
 **Date:** 2026-02-06
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[stanley-wang]], [[rosa-w]], [[jdg-cr01]], [[jdg-cr02]], [[rosa-wu]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wu]], [[stanley-wang]], [[jdg-cr01]], [[jdg-cr02]]
 **Duration:** 44 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65)
 
@@ -109,7 +115,7 @@ Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office r
 - @bonaventure-wong Meet the Omani royal family member leading Oman's AI transformation, with his team, at 4pm today at Reuben Brothers to discuss investment and taking the platform into Oman.
 - @joyce-woo Close out the equity percentage with the Singapore investor, with the Janus side hoping for agreement at 10 percent and an outcome that becomes a flat round across investors. (raised by @bonaventure-wong)
 - @rosa-wu Rosa Wu and additional team members arrive in Dubai at the end of this week, increasing on-the-ground capacity. (raised by @bonaventure-wong)
-- @Wanda engineering leadership Wanda's head of engineering is expected to take the whole AI upgrade programme plan to the new group CEO before Chinese New Year, which gates the chairman approach. (raised by @stanley-wang)
+- @Wanda engineering leadership Wanda's head of engineering is expected to take the whole AI upgrade programme plan to the new group CEO before Chinese New Year, which gates the chairman approach. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -123,18 +129,18 @@ Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office r
 
 ## Findings
 
-- The Beijing Wanda plaza pilot passed final project acceptance on Friday 30 January 2026. The test team was led by the general manager of engineering operations for the whole group, who gave a very high appraisal. (stated by @stanley-wang)
-- Wanda confirmed the system will be installed in every new plaza, but the general manager said the group cannot fund a retrofit of the roughly 500 existing plazas at the 2 million RMB per plaza one-off price he assumes, which he computed to around 1 billion RMB, and he asked for a different business model. (stated by @stanley-wang)
-- Wanda's buying rationale has moved from energy and headcount savings to the platform being the base operating system for the whole group, a story for a possible IPO next year, and a way to price higher into the market. Their internal slogan at the acceptance meeting was one digital twin per mall. (stated by @stanley-wang)
-- Immediately after pilot acceptance, Wanda's head of engineering was moved to report directly to the new group CEO, and the AI upgrade programme plan is expected to be discussed with her before Chinese New Year. (stated by @stanley-wang; confidence: medium)
-- The sovereign investor consortium in the Wanda plaza assets (ADIA, Mubadala and a third investor transcribed as Phe) holds only a small minority stake; the Janus side argued the stake size is irrelevant because any minority holder still wants the multiple on exit. (stated by @stanley-wang; confidence: medium)
+- The Beijing Wanda plaza pilot passed final project acceptance on Friday 30 January 2026. The test team was led by the general manager of engineering operations for the whole group, who gave a very high appraisal. (speaker unconfirmed)
+- Wanda confirmed the system will be installed in every new plaza, but the general manager said the group cannot fund a retrofit of the roughly 500 existing plazas at the 2 million RMB per plaza one-off price he assumes, which he computed to around 1 billion RMB, and he asked for a different business model. (speaker unconfirmed)
+- Wanda's buying rationale has moved from energy and headcount savings to the platform being the base operating system for the whole group, a story for a possible IPO next year, and a way to price higher into the market. Their internal slogan at the acceptance meeting was one digital twin per mall. (speaker unconfirmed)
+- Immediately after pilot acceptance, Wanda's head of engineering was moved to report directly to the new group CEO, and the AI upgrade programme plan is expected to be discussed with her before Chinese New Year. (speaker unconfirmed; confidence: medium)
+- The sovereign investor consortium in the Wanda plaza assets (ADIA, Mubadala and a third investor transcribed as Phe) holds only a small minority stake; the Janus side argued the stake size is irrelevant because any minority holder still wants the multiple on exit. (speaker unconfirmed; confidence: medium)
 - Lee Dung's read on AI research talent: Tsinghua remains the number one source, a Beijing graduate academy founded in 2024 with ex-Google and ex-Microsoft Research professors is now producing strong researchers, and US candidates are motivated by money rather than by hunger to solve problems. (stated by @bonaventure-wong; confidence: medium)
 - Janus recruited the former head of AWS training for Middle East, Africa and Europe, who built that partner-enablement and certification system from scratch; she is Lebanese-French, relocating to Dubai, and chose Janus over AWS because AWS was too slow. (stated by @bonaventure-wong; confidence: medium)
 - Oman is actively reducing its dependence on expatriate labour, which makes autonomous AI operations a policy-aligned entry angle: Omani citizens manage the systems and move into higher-revenue roles rather than being replaced headcount for headcount. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
-- What commercial model can Wanda actually afford for the roughly 500 existing plazas, given the group rejects a 2 million RMB per plaza one-off? (raised by @stanley-wang)
+- What commercial model can Wanda actually afford for the roughly 500 existing plazas, given the group rejects a 2 million RMB per plaza one-off? (speaker unconfirmed)
 - How should the relationship between Persagy and Janus be presented to Keppel and other Singapore clients during the transition? (raised by @bonaventure-wong)
 
 ## Blockers
@@ -185,6 +191,17 @@ Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office r
 - Person: [[jamie-rubin]] — UK meeting booked for 8 March
 - Person: [[hamid]] — leads the Omani delegation meeting on AI transformation and investment into Oman
 - Person: [[sue-lynn-koo]] — referred to only as Sue; named to sit on the Singapore board and reach Keppel board members
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Stanley Wang: Fireflies gives this name to more than one voice; currently `stanley-wang`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- jdg-cr01@janusd.com: inferred from context; currently `jdg-cr01`. Inferred name verified in transcript.
+- jdg-cr02@janusd.com: inferred from context; currently `jdg-cr02`. Inferred name verified in transcript.
+- Unattributed until confirmed: 2 in decisions, 5 in findings, 1 in open questions, 1 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

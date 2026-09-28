@@ -20,13 +20,14 @@ decisions: [defer-janus-brand-name-disambiguation-to-incoming-cmo]
 action_items_count: 3
 confidence_overall: high
 original_title: Andrew x Bonaventure - CMO Presentation - Google Meet
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_version: 1
 meeting_qa_score: 0.94
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 1
 meeting_qa_blocked_on: other
 parsed_at: 2026-09-28T13:20:39Z
+people_review: pending
 ---
 
 # CMO Candidate Marketing Strategy Presentation
@@ -186,3 +187,10 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KKE29WQEPYXXYH3NZS
   - archive_noise: questions/what-role-should-social-media-play-in-janus-s-communications-and-marketi-e8677c (0.8)
 - Review required:
   - other: sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md frontmatter attendees - The andrew-soane-cmo / andrew-soane double-count cannot be fixed by reparsing the transcript; it needs a direct, one-time frontmatter correction (or a fix to apply-meeting-digests.py's merge_attendees() so it drops slugs that have since been resolved into an alias of another canonical person page).
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Bonaventure Wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `bonaventure-wong`.
+- Theresa Wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `theresa`, `theresa-wong`.
+- Mariam Mahmood: not confirmed by the transcript (inferred surname 'mahmood' is never said in the transcript); candidates: `mariam-mahmood`.

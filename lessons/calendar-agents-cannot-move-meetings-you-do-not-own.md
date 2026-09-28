@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-08-ai-native-ceo-m93gj0]
-related: [google-calendar, claude-cowork, gmail]
+related: [claude-cowork]
 confidence: high
 ---
 

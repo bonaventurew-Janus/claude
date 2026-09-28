@@ -3,18 +3,17 @@ type: decision
 title: Run scheduled and simple AI jobs on the cheapest capable model
 slug: cheapest-capable-model-for-scheduled-runs
 created: 2026-09-21
-updated: 2026-09-21
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: michael-bruck
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
-related: []
+related: [claude-agent-sdk, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Run scheduled and simple AI jobs on the cheapest capable model
 
 ## Decision

@@ -29,7 +29,7 @@ External — associated with [[rixos]], the Abu Dhabi hospitality group Janus is
 
 ## What they do
 
-As of 2025-11-17, Timur was awaiting a technical presentation of the Janus platform, which the group deliberately deferred until [[alpan]] was on board to give it. As of 2025-11-25, Timur was asking about progress, with the plan being for [[alpen]] to engage him directly once his offer was issued and he could begin selling into Rixos and the wider roughly 5,000-property Abu Dhabi rollout.
+As of 2025-11-17, Timur was awaiting a technical presentation of the Janus platform, which the group deliberately deferred until [[alpen]] was on board to give it. As of 2025-11-25, Timur was asking about progress, with the plan being for [[alpen]] to engage him directly once his offer was issued and he could begin selling into Rixos and the wider roughly 5,000-property Abu Dhabi rollout.
 
 ## Janus context
 
@@ -38,7 +38,7 @@ Timur sits on the client/counterparty side of Janus's Rixos pilot, which the gro
 ## Related
 
 - [[rixos]] — the hospitality account/pilot Timur is the counterparty contact for
-- [[alpan]] — incoming hire earmarked to present the Janus platform to Timur
+- [[alpen]] — incoming hire earmarked to present the Janus platform to Timur
 - [[alpen]] — same hire (alternate spelling used in the later meeting) tasked with engaging Timur once his offer issued
 
 ## Sources

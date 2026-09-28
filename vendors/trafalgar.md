@@ -25,7 +25,7 @@ stub_fill_body_sha: 529ebfb32895fa54
 ## Status
 
 - As of 2026-06-09, under evaluation — no provider has been selected. Bonaventure Wong asked [[ann-greed]] to benchmark Cayman corporate-services providers, comparing Trafalgar against Harney's (and at least one more, for a total of three), on fees and turnaround, since the CEO noted Harney's is "way expensive" and providers are seen as largely interchangeable.
-- This benchmarking task depends on the Cayman formation timeline and is related to the [[cayman-island-holding-company-setup]] decision track, including [[2026-06-03-set-up-cayman-holdco-now]] and [[2026-06-03-opco-revenue-rolls-up-to-cayman]].
+- This benchmarking task depends on the Cayman formation timeline and is related to the [[cayman-island-holding-company-setup]] decision track, including [[set-up-cayman-holdco-now]] and [[opco-revenue-rolls-up-to-cayman]].
 - The Trafalgar-via-Nelsons quote workstreams (restructuring, shareholders agreement) reportedly depend on an onshore lead counsel expected to start 1 July 2026; Joss Morris offered to match any better competing quote Janus obtains.
 
 ## Notes

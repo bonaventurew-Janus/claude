@@ -26,7 +26,7 @@ original_title: Recruitment UK
 # UK Recruitment and Senior Marketing Hire
 
 **Date:** 2026-09-15
-**Attendees:** [[bonaventure-wong]], [[mike-l]], [[matt-s]]
+**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matt-s]]
 **Duration:** 31 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2JD52W75BMF5ST99BBXD2NP)
 

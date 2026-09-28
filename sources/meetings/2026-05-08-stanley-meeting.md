@@ -7,7 +7,7 @@ created: 2026-05-08
 captured_by: bonaventure-wong
 fireflies_id: 01KQYV7PHJ5K4SPV9Q5XRN05Y6
 fireflies_url: "https://meet.google.com/bwt-kdmq-cfe"
-attendees: [bonaventurew@janusd.com, stanleyw@71capital.ae]
+attendees: [bonaventure-wong]
 duration_min: 16
 audience: department
 departments: [office-of-ceo]
@@ -25,12 +25,13 @@ transcript_status: unavailable
 transcript_checked_at: "2026-09-16T14:12:26Z"
 meeting_qa_status: skipped_no_transcript
 meeting_qa_note: "Verified via Fireflies API 2026-09-16: zero sentences returned — Fireflies recorded audio but never produced a transcription"
+participant_emails: [stanleyw@71capital.ae]
 ---
 
 # Stanley meeting
 
 **Date:** 2026-05-08
-**Attendees:** bonaventurew@janusd.com, stanleyw@71capital.ae
+**Attendees:** [[bonaventure-wong]]
 **Duration:** 16 min
 **Fireflies:** [original meeting](https://meet.google.com/bwt-kdmq-cfe)
 

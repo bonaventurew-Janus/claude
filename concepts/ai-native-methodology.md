@@ -10,7 +10,7 @@ confidence: high
 created_by: concept-quality-review
 captured_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo, janus-ai-native-video-script]
-related: [ai-native, janus-brain-knowledge-architecture]
+related: [janus-brain-knowledge-architecture]
 ---
 
 # AI-Native Methodology
@@ -35,5 +35,4 @@ It is the operational mechanism, not just the aspiration, behind Janus's AI-nati
 
 ## Related
 
-- [[ai-native]]
 - [[janus-brain-knowledge-architecture]]

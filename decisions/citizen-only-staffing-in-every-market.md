@@ -3,18 +3,17 @@ type: decision
 title: Staff every market entirely with citizens of that country
 slug: citizen-only-staffing-in-every-market
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [christos-vlachos-introducer-not-country-ceo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Staff every market entirely with citizens of that country
 
 ## Decision

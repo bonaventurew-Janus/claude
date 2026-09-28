@@ -5,7 +5,7 @@ title: Round Hill Manchester Asset Brief
 slug: 2026-04-08-round-hill-manchester-asset-brief
 created: 2026-04-08
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, rosa-wong, rosa-wu, jdg-cr01-dxb-office]
+attendees: [bonaventure-wong, rosa-wu, euclid-wong, unidentified-jdg-cr01]
 duration_min: 12
 fireflies_id: 01KNNFW1HFBZEFMKD284M8QE67
 audience: department
@@ -13,26 +13,32 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T08:17:29Z"
+parsed_at: "2026-09-28T13:36:30Z"
 parser_version: 5
-summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look at what could be done with the asset."
+summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look "
 topics: [round-hill-capital, manchester-apartment-asset, real-estate-operating-income, pre-poc-assessment, data-questionnaire, energy-and-operating-cost, uk-property-certification, client-pipeline]
 decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-questionnaire]
 action_items_count: 3
 confidence_overall: high
 original_title: Manchester asset
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-jdg-cr01]
+people_binding_sha: 8ee5237debb7553f
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other"
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_version: 1
+reparse_requested: people-labels
+digest_body_sha: e208ded339f1d283
 ---
 
 # Round Hill Manchester Asset Brief
 
 **Date:** 2026-04-08
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[rosa-wong]], [[rosa-wu]], jdg-cr01-dxb-office
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], Unidentified speaker (unconfirmed: Jdg Cr01 Dxb Office)
 **Duration:** 12 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67)
 
@@ -125,6 +131,14 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 - Person: [[michael-bickford]] — chairman and CEO of Round Hill Capital; Bonaventure meets him in London at the end of April
 - Project: [[manchester-asset]] — the brand-new Manchester apartment building Janus has been asked to assess
 - Person: [[bonaventure-wong]] — relationship owner for Round Hill Capital and the London meeting
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Jdg Cr01 Dxb Office: could be more than one person; candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office`. 'jdg cr01 dxb office' is close to 3 people: jdg-cr01, jdg-cr02, jdg-cr03-dxb-office.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

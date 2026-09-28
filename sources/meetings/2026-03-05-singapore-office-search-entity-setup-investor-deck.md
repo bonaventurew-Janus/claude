@@ -5,7 +5,7 @@ title: "Singapore Office Search, Entity Setup and Investor Deck"
 slug: 2026-03-05-singapore-office-search-entity-setup-investor-deck
 created: 2026-03-05
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, j-woo, dxb-wework-8-cr02-room, joyce-woo, jdg-cr02-dxb-office]
+attendees: [bonaventure-wong, joyce-woo, jdg-cr02]
 duration_min: 40
 fireflies_id: 01KJVZ586XGZ5BQT66M8W4NH5J
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T08:20:41Z"
+parsed_at: "2026-09-28T13:36:00Z"
 parser_version: 5
 summary: "Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground, held their weekly Singapore market-entry call while the Middle East crisis had Dubai airspace only just reopening"
 topics: [singapore-market-entry, office-selection, investor-collateral, entity-setup, recruitment, capital-raising, geopolitical-risk, business-continuity]
@@ -23,18 +23,22 @@ confidence_overall: medium
 original_title: Singapore meeting
 related: [2026-03-01-emergency-meeting, 2026-01-30-citadel-cdd-janus-digital-singapore]
 parent_meeting: 2026-03-01-emergency-meeting
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: f79a81940d36fdb0
 meeting_qa_score: 0.88
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
+digest_body_sha: 91f284120b3ad6a6
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck
 
 **Date:** 2026-03-05
-**Attendees:** [[bonaventure-wong]], [[j-woo]], [[dxb-wework-8-cr02-room]], [[joyce-woo]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[jdg-cr02]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J)
 

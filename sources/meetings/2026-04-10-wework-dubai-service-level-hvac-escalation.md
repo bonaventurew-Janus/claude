@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T13:17:07Z"
+parsed_at: "2026-09-28T13:36:45Z"
 parser_version: 5
 summary: "Bonaventure Wong, dialling in from the Dubai office room account just back from a Janus board meeting in Singapore, escalated service-level and facilities problems at Janus's WeWork Dubai office with WeWork's Ganesh Rao and community manager Salah Medhat"
 topics: [wework, office-services, meeting-room-noise, hvac-air-balancing, service-credits, vendor-escalation, dubai-office, lease-experience]
@@ -21,12 +21,16 @@ decisions: [wework-meeting-room-credit-waiver, janus-wework-service-compensation
 action_items_count: 3
 confidence_overall: high
 original_title: WeWork / Janus _ Google Meet
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 86355241115b1c80
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_version: 1
+digest_body_sha: 8bb3d9340e7b0500
 ---
 
 # WeWork Dubai Service Level and HVAC Escalation

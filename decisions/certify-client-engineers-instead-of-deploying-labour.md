@@ -3,18 +3,17 @@ type: decision
 title: Certify and train client and integrator engineers instead of deploying Janus labour
 slug: certify-client-engineers-instead-of-deploying-labour
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
-related: []
+related: [certify-partner-engineers-to-connect-to-janus, client-enablement-delivery-model]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Certify and train client and integrator engineers instead of deploying Janus labour
 
 ## Decision

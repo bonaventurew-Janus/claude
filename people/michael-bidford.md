@@ -4,7 +4,7 @@ title: Michael Bidford
 slug: michael-bidford
 created: 2026-04-27
 updated: 2026-04-27
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low

@@ -3,13 +3,13 @@ type: decision
 title: Target the commercial and country-CEO hire at strategy-consultancy proptech profiles
 slug: commercial-hire-target-consultancy-proptech-profile
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-23-singapore-country-head-commercial-interview-jan-lau]
-related: []
+related: [advance-jan-lau-to-singapore-in-person-interview, jan-lau]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

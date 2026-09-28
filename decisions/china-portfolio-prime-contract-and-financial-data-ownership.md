@@ -3,13 +3,13 @@ type: decision
 title: Janus holds the prime contract in China and owns the financial data layer
 slug: china-portfolio-prime-contract-and-financial-data-ownership
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
-related: []
+related: [persagy]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

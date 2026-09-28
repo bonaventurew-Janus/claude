@@ -21,6 +21,7 @@ decisions: [ivan-not-head-of-commercial, commercial-hire-target-consultancy-prop
 action_items_count: 10
 confidence_overall: high
 original_title: Recruitment update - Bonaventure/Mike/Matt
+people_review: pending
 ---
 
 # Recruitment Review: Commercial, CEO and Marketing Hires

@@ -3,18 +3,17 @@ type: decision
 title: "Invert the connection model: certify partner engineers to connect to Janus"
 slug: certify-partner-engineers-to-connect-to-janus
 created: 2026-07-15
-updated: 2026-07-15
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+related: [certify-client-engineers-instead-of-deploying-labour, client-enablement-delivery-model, emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Invert the connection model: certify partner engineers to connect to Janus
 
 ## Decision

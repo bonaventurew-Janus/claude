@@ -22,11 +22,12 @@ action_items_count: 0
 confidence_overall: low
 original_title: You approval is required for payment
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.75
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
+people_review: pending
 ---
 
 # IT Ops Approval Request and Candidate Assessment
@@ -76,3 +77,11 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621
   - archive_noise: questions/can-the-fireflies-speaker-labels-for-the-dubai-conference-room-device-be (0.7)
 - Review required:
   - other: apply-meeting-digests.py question dedup logic - Same systemic issue seen across all four meetings in this QA batch: repeated reparses mint new near-duplicate open-question slugs instead of matching existing ones from the same source, and in this case one duplicate re-opens a question the vault had already answered. Worth a fix at the applier level so a reparse checks existing questions/answered status for the same source before creating a new page.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- bonaventure-wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `bonaventure-wong`.
+- euclid-wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `euclid`, `euclid-wong`.
+- andrey-timokhov: not confirmed by the transcript (inferred surname 'timokhov' is never said in the transcript); candidates: `andrey-timokhov`.
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice.

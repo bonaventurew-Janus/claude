@@ -3,13 +3,13 @@ type: decision
 title: Context and knowledge take priority over model work
 slug: context-over-model-as-core-investment
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-09-28
 departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-14-ceo-roundtable]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

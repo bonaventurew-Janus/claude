@@ -28,7 +28,7 @@ child_meetings: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
 # Townhall: Data as Capital and AI-Native Definition
 
 **Date:** 2026-07-20
-**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jon-a]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[andrew-soane]], [[jehad-altoutou]], [[ann-greed]], [[mariam-mahmood]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[matthew-lai]], [[matthew-s]], [[henry-m]], [[emma-m]], [[dhyey-m]], [[wissam-e]], [[sunshinev-janusd-com]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[jon-a]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[rosa-wu]], [[andrew-soane]], [[jehad-altoutou]], [[ann-greed]], [[mariam-mahmood]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[matthew-lai]], [[matthew-s]], [[henry-m]], [[emma-m]], [[dhyey-m]], [[wissam-e]], [[sunshine-v]], [[jdg-cr03-dxb-office]]
 **Duration:** 74 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXZ1KT8QXJRF1BY3JW74D6J1)
 

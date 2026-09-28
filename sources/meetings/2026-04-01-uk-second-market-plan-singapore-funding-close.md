@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: UK Market
 related: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-05-uk-market-entry-executive-search-briefing]
 child_meetings: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
+people_review: pending
 ---
 
 # UK Second Market Plan and Singapore Funding Close
@@ -195,3 +196,8 @@ Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the se
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KN3T9KSCSP9TTS9J3H20AY2W)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- dxb-wework-8-cr02: not confirmed by the transcript (inferred surname 'wework 8' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.

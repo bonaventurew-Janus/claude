@@ -21,6 +21,7 @@ decisions: [extend-offer-to-simon-tarskih]
 action_items_count: 1
 confidence_overall: high
 original_title: "Meeting: To discuss Assessment Report - Simon"
+people_review: pending
 ---
 
 # ISO Standards Role Candidate Assessment
@@ -132,3 +133,8 @@ This was the closing assessment conversation for the group standards/ISO hire, r
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KMMGMAMDX0X1GY0FHS8A94HW)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- rnp-guildhall: the page's parse named `rnp-guildhall`; it is `rami-naim`.

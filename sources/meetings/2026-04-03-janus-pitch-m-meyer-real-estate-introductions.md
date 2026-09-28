@@ -21,6 +21,7 @@ decisions: [network-introductions-require-prior-approval]
 action_items_count: 3
 confidence_overall: high
 original_title: Janus Intro
+people_review: pending
 ---
 
 # Janus Pitch to M Meyer for Real-Estate Introductions
@@ -156,3 +157,8 @@ Bonaventure Wong pitched Janus to M Meyer, an Italian real-estate investment ban
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KN6326Q6Z1KK2BRJCGGV8H06)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- m-meyer: the page's parse named `m-meyer`; it is `jdg-cr02`.

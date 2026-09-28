@@ -3,18 +3,17 @@ type: decision
 title: "Presentations are generated as HTML by Claude, printed to PDF"
 slug: claude-generated-html-decks-replace-powerpoint
 created: 2026-06-11
-updated: 2026-06-11
+updated: 2026-09-28
 departments: [ai-office, office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: []
+related: [unify-deck-look-and-feel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Presentations are generated as HTML by Claude, printed to PDF
 
 ## Decision

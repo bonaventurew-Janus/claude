@@ -31,9 +31,9 @@ meeting_qa_blocked_count: 3
 meeting_qa_score: 0.5
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
 meeting_qa_version: 1
-digest_body_sha: 3bedf1f4a0486d65
+digest_body_sha: a516cffea633d391
 ---
 
 # AI Native CEO Onboarding and Keppel Scoping
@@ -128,9 +128,6 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 - [[claude-code]] — used to run the vault enrolment because it can execute shell commands
 - [[obsidian]] — vault front end; mobile sync needs a paid subscription and vault key
 - [[monday-com]] — stage two of the rollout - task management plus project templates
-- [[google-calendar]] — MCP connector used to reshuffle the Singapore travel week
-- [[plaud]] — raw transcripts dropped into the vault inbox for ingest
-- [[gmail]] — connector that would send the drafted note to the Town Hall organiser
 - [[arm]] — secure enclave in low-end chips proposed as the root of sensor provenance
 - [[azbil]] — Japanese building-management vendor whose existing sensors Keppel uses (transcribed 'Abyssal'/'Abzil'/'Asvil')
 - [[schneider-electric]] — prior building system where data was retyped by hand into a spreadsheet
@@ -151,7 +148,6 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 - Project: [[prime-radiant]] — state of the CEO vault and its rollout was the first half of the meeting
 - Vendor: [[keppel]] — prospective certification client; delivery split and contract sequencing discussed at length
 - Vendor: [[arm]] — proposed partner for hardware-rooted sensor provenance
-- Concept: [[data-provenance]] — central theme - manual entry today, certification as the current control, signed device identity as the target
 - Person: [[rosa-wu]] — named as holding the Keppel priorities and the internal contract discussion
 - Person: [[lysander-liu]] — named alongside Rosa as knowing the delivery priorities
 - Person: [[euclid-wong]] — named in the leave-bot handover disagreement and in the prioritisation ask

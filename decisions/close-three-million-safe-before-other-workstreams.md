@@ -3,13 +3,13 @@ type: decision
 title: "Close the USD 3 million SAFE before opening other workstreams"
 slug: close-three-million-safe-before-other-workstreams
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [finexis]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

@@ -5,7 +5,7 @@ title: Regional Crisis Business Continuity Call
 slug: 2026-03-01-regional-crisis-business-continuity-singapore-base
 created: 2026-03-01
 captured_by: bonaventure-wong
-attendees: [euclid-wong, theresa-wong, bonaventure-wong, michael-bruck, rosa-wong, rosa-wu]
+attendees: [bonaventure-wong, michael-bruck, theresa-wong, euclid-wong, rosa-wu]
 duration_min: 15
 fireflies_id: 01KJM2HE8M9TM2NYMD8R2TR4VE
 audience: department
@@ -13,26 +13,31 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T08:20:33Z"
+parsed_at: "2026-09-28T13:35:55Z"
 parser_version: 5
-summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior leadership and left a leadership council in charge with the IRGC threatening retaliation."
+summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior"
 topics: [business-continuity, regional-crisis, singapore-fallback, overseas-hiring, remote-work-security, client-prioritisation, onshore-offshore-compliance, cash-runway]
 decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-over-single-hotel-deal, keep-uae-client-engagement-offshore-until-local-ceo-hired]
 action_items_count: 3
 confidence_overall: medium
 original_title: Emergency Meeting
+people_review: pending
+speaker_resolution: inferred
+merged_speaker_ids: [Theresa Wong]
+people_binding_sha: 96b1c755d61edf0f
 meeting_qa_score: 0.9
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-28T13:31:04Z
+meeting_qa_at: 2026-09-28T13:31:15Z
+digest_body_sha: 450739125944a857
 ---
 
 # Regional Crisis Business Continuity Call
 
 **Date:** 2026-03-01
-**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[michael-bruck]], [[rosa-wong]], [[rosa-wu]]
+**Attendees:** [[bonaventure-wong]], [[michael-bruck]], [[theresa-wong]], [[euclid-wong]], [[rosa-wu]]
 **Duration:** 15 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE)
 
@@ -67,7 +72,7 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
   - Related existing tasks: C-suite / overseas hiring pipeline
   - Dedupe search terms: overseas candidates, Singapore plan B, C-suite interviews, candidate messaging, relocation
   - Evidence: jdg-cr02 DXB Office (Bonaventure Wong): Just to re show we have a plan B and temporarily it might be Singapore at this time
-- [ ] @theresa-wong Rework the overseas and technical hiring model for a remote-first contingency (raised by @bonaventure-wong; owner confidence: low)
+- [ ] (speaker unconfirmed) Rework the overseas and technical hiring model for a remote-first contingency (raised by @bonaventure-wong; owner confidence: low)
   - Why: Overseas recruitment is stalling because candidates will not relocate during the crisis and one C-suite candidate has already delayed about two weeks. Relocation-dependent hiring puts the six-month plan at risk.
   - Definition of done: An agreed revised hiring approach for overseas and technical roles: which roles can be remote or Singapore-based, the candidate messaging on the UAE situation, and the resulting changes to offers and onboarding.
   - Depends / related: Owner to confirm — the CEO said 'the top of HR' without naming a person; Theresa Wong is the likely owner. Depends on CEO sign-off, the IT remote-security work, and the Singapore continuity decision.
@@ -81,7 +86,7 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 - @bonaventure-wong Confirm at 3pm whether Dubai flights and airspace stay on schedule before making any movement decisions; changes are expected from 3pm onwards.
 - @bonaventure-wong Watch whether tomorrow's overseas interviews are cancelled and treat this week as the test of whether the hiring pipeline holds.
-- @theresa-wong Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina.
+- @Theresa Wong Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -103,7 +108,7 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 ## Open questions
 
-- Will Iran retaliate against the United States, and does the conflict escalate or de-escalate from here? (raised by @theresa-wong)
+- Will Iran retaliate against the United States, and does the conflict escalate or de-escalate from here? (speaker unconfirmed)
 - Can a UAE-based CEO be hired within the remaining ~30 days so that Janus can serve the UAE client without breaching onshore/offshore rules? (raised by @bonaventure-wong)
 
 ## Blockers
@@ -135,6 +140,15 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 - Person: [[euclid-wong]] — named as owner of IT security and code access for remote work; did not speak
 - Concept candidate: Uae Onshore Offshore Restriction — defined in the transcript as the rule preventing Janus from serving the UAE client directly without a UAE-based CEO
 - Decision: [[retain-uae-entity-and-revisit-in-a-year]] — UAE legal entities explicitly kept operating under the continuity plan
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Theresa Wong: Fireflies gives this name to more than one voice; currently `theresa-wong`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Unattributed until confirmed: 1 in action items, 1 in open questions, 2 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

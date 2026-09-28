@@ -5,7 +5,7 @@ title: CCO Candidate Interview - Brian Mort (First Round)
 slug: 2026-04-08-cco-interview-brian-mort-first-round
 created: 2026-04-08
 captured_by: bonaventure-wong
-attendees: [sunshine-janusd, mariam-mahmood, jdg-cr02-janusd, brian-mort, emmanuel-ignite, bonaventure-wong]
+attendees: [bonaventure-wong, brian-mort, mariam-mahmood, unidentified-emmanuel, sunshine-v, jdg-cr02]
 duration_min: 94
 fireflies_id: 01KNNQ7JZP2H40S5MQ6SJNHAT7
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T08:17:23Z"
+parsed_at: "2026-09-28T13:36:26Z"
 parser_version: 5
 summary: "First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with external candidate Brian Mort, who is Dubai-based at the DIFC AI campus"
 topics: [cco-hiring, candidate-assessment, outcome-based-pricing, market-by-market-spv, digital-twin-bim, capital-structure, partner-strategy, ai-native-operating-model]
@@ -21,12 +21,18 @@ decisions: [no-revenue-share-with-large-technology-partners, fund-market-expansi
 action_items_count: 1
 confidence_overall: high
 original_title: Interview - For the role of CCO - Brian Mort (online)
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emmanuel]
+people_binding_sha: 4906648643ece88d
+reparse_requested: people-labels
+digest_body_sha: 255fd5ddf9751c9d
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round)
 
 **Date:** 2026-04-08
-**Attendees:** [[sunshine-janusd]], [[mariam-mahmood]], [[jdg-cr02-janusd]], [[brian-mort]], [[emmanuel-ignite]], [[bonaventure-wong]]
+**Attendees:** [[bonaventure-wong]], [[brian-mort]], [[mariam-mahmood]], Unidentified speaker (unconfirmed: Emmanuel), [[sunshine-v]], [[jdg-cr02]]
 **Duration:** 94 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNNQ7JZP2H40S5MQ6SJNHAT7)
 
@@ -136,6 +142,14 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - Vendor: [[universal-studios]] — existing Janus theme-park client cited as proof the stack generalises beyond offices
 - Concept candidate: Outcome Based Delta Pricing — Janus takes 30% of measured savings Delta with a no-profit recovery cost fee; defined in detail in this conversation
 - Concept candidate: Market By Market Spv Model — each country is a local company funded by roughly USD 5M of investor working capital against a contributed tech stack, with local data sovereignty and citizen-only staffing
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Emmanuel: could be more than one person; candidates: `emmanuel-ignite`, `emmanuel-ignite-selection`. Inferred from context; 2 people are called Emmanuel.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 
