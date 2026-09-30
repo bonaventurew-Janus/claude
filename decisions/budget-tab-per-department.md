@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-05-12-finance]
+sources: [2026-05-12-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [ann-greed, salaries-paid-local-currency, 2026-05-12-singapore-ceo]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Per-department tabs make each function its own department to manage and let lead
 ## Sources
 
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

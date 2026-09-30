@@ -6,7 +6,7 @@ created: 2026-06-11
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,6 +35,7 @@ stub_fill_body_sha: f69111c834a7d55c
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
 
 ---
 

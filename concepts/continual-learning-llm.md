@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-16-ai-native-ceo, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: [janus-brain-knowledge-architecture]
 ---
 
@@ -40,3 +40,4 @@ This is literally the operating principle of the vault this review is running in
 ## Sources
 
 - [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

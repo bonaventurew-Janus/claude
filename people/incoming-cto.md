@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-09-29-cto-update-remote-policy-pe-partnership]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,7 @@ As of 2026-08-10, the IT/Operations team was expected to start reporting to him 
   - Evidence: a two-year DWTC lease) and a cheaper 12-month Thailand/Malaysia bridge site, because the incoming CTO needs a target architecture to rebuild the platform and UI by year end at ~10-
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
   - Evidence: placement as a byproduct and price it around 15% versus 20-25% for standard agencies; the incoming CTO is being sourced this way. - Definition of done: A list of fractional firms t
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
+  - Evidence: KX7VQQ6) --- ## Summary Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, external at this point) and the AI Office lead speaking from the Dubai room acc
+- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
+  - Evidence: A8Y9YWQ53M6GPXMJ3SA) --- ## Summary Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held while Bonaventure was flying to Singapore. Jon confirmed he had

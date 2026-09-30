@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Round Hill Capital / Fairfax - revised deck
 related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 child_meetings: [2026-04-20-round-hill-capital-manchester-pitch-prep]
+people_review: pending
 ---
 
 # Round Hill / Fairfax Revised Deck Review
@@ -177,3 +178,10 @@ Andrew Soane walked the team slide-by-slide through a completely rebuilt Round H
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTBC4402QK48Z8F8BC3GFEXD)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr01` is on the page, but Fireflies does not list them as a speaker.

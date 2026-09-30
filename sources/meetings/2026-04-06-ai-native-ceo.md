@@ -21,7 +21,7 @@ decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold
 action_items_count: 0
 confidence_overall: high
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_version: 1

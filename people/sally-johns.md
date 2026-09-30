@@ -3,7 +3,7 @@ type: person
 title: sally-johns
 slug: sally-johns
 created: 2026-03-05
-updated: 2026-03-05
+updated: 2026-09-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,31 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-09-30
+stub_fill_body_sha: 13aa8117ae330d2d
 ---
 
 # sally-johns
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Unknown. She appears only on the Fireflies attendee list for the 2026-03-05 Patrimium family-office partner pitch call and is never named or self-identified in the transcript, so her title, team, and even which side of the call she was on (Janus or Patrimium) cannot be established from this source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unknown — the source cannot establish whether she attended representing Janus or Patrimium.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No source material documents any responsibilities, ownership areas, or contribution. The meeting's own "People review" section notes her speaker identity was only inferred from context, and no statement, decision, finding, or action item in the digest is attributed to her.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-03-05, the only documented fact is attendance at the [[patrimium]] family-office partner pitch call between Bonaventure Wong and Zaid Al-Qaimi. Status: no source material yet — populate when context grows.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[patrimium]]
 
 ## Sources
 

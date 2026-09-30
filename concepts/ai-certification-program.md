@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-03-emma-mccall]
+sources: [2026-06-03-emma-mccall, 2026-06-03-training-certification-design-market-update]
 related: []
 captured_by: claude
 ---
@@ -31,3 +31,7 @@ It's a distinct commercial and workforce-development lever (separate from the co
 ## Evidence
 
 - `sources/meetings/2026-06-03-emma-mccall.md`
+
+## Sources
+
+- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

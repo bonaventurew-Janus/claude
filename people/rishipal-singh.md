@@ -7,7 +7,7 @@ updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon]
+sources: [2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,3 +34,4 @@ As of 2026-05-11, Rishipal Singh is known to Janus as the connector behind the i
 
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

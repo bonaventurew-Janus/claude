@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx, 2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3]
+sources: [2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx, 2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3, 2026-06-04-catch-up-am]
 related: []
 ---
 
@@ -32,3 +32,7 @@ It captures a recurring strategic pivot in how Janus's leadership describes the 
 
 - `.state/fireflies-raw/2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx.md`
 - `.state/fireflies-raw/2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3.md`
+
+## Sources
+
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

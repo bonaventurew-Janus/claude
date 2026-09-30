@@ -6,7 +6,7 @@ created: 2026-05-11
 updated: 2026-05-11
 status: active
 confidence: low
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-07-21-cto-update-aws-security-and-cost-review, janus-project-handover, janus-knowledge-handover, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-07-21-cto-update-aws-security-and-cost-review, janus-project-handover, janus-knowledge-handover, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-11-meetingdiscussion-with-jon-austin-online, janus-thread-handoff, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

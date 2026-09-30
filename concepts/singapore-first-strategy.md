@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [singapore-first-then-template-markets, singapore-first-apac-market-sequencing, singapore-first-market-focus, focus-singapore-primary-market, singapore-launch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [singapore-first-then-template-markets, singapore-first-apac-market-sequencing, singapore-first-market-focus, focus-singapore-primary-market, singapore-launch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 captured_by: claude
 ---
@@ -41,3 +41,4 @@ It is a standing prioritization rule invoked repeatedly across delivery, marketi
 ## Sources
 
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

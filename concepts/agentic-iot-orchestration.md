@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-06-04-catch-up-am]
 related: []
 captured_by: claude
 ---
@@ -31,3 +31,7 @@ It marks Janus's expansion beyond financial/data intelligence into direct physic
 ## Evidence
 
 - `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+
+## Sources
+
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
+sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ As of 2026-07-27, referenced only in passing: [[bonaventure-wong]] planned to si
 ## Sources
 
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

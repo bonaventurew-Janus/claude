@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: rosa-wu
-sources: [2026-06-03-emma-mccall]
-related: [certification-branding-shift, singapore-test-market, certification-programme, keppel-bim-certification]
+sources: [2026-06-03-emma-mccall, sources/meetings/2026-06-03-emma-mccall.md]
+related: [certification-branding-shift, singapore-test-market, certification-programme, keppel-bim-certification, 2026-06-03-emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -5,7 +5,7 @@ title: Associate Investment Banker Interview - Wayne Ang
 slug: 2026-04-21-associate-investment-banker-interview-wayne-ang
 created: 2026-04-21
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, mariam-mahmood, sunshine-v, wayne-ang, emmanuel-ignite-selection]
+attendees: [bonaventure-wong, mariam-mahmood, sunshine-v, wayne-ang, unidentified-emmanuel]
 duration_min: 69
 fireflies_id: 01KPG3VN7GMM0Y2SV48HHAVN5P
 audience: department
@@ -13,7 +13,7 @@ departments: [hr, office-of-ceo]
 dept_scope: [hr, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T13:17:12Z"
+parsed_at: "2026-09-30T04:06:48Z"
 parser_version: 5
 summary: "First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office (recorded under the generic room label 'jdg-cr02 DXB Office') with Singapore-based candidate Wayne Ang of Eastgate Capital; HR (Mariam Mahmood), Sunshine V and recru"
 topics: [hiring-interview, associate-investment-banker, real-estate-capital-markets, proptech-ai, go-to-market, esg-compliance, market-entry-structure, geopolitical-risk]
@@ -21,18 +21,24 @@ decisions: [wayne-advance-to-next-interview]
 action_items_count: 3
 confidence_overall: high
 original_title: Interview - For the role of Associate Investment Banker - Wayne (online)
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emmanuel]
+people_binding_sha: ca53be0d57abdb1c
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, topic_merge"
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
+reparse_requested: people-labels
+digest_body_sha: fd1c1a52d00647dc
 ---
 
 # Associate Investment Banker Interview - Wayne Ang
 
 **Date:** 2026-04-21
-**Attendees:** [[bonaventure-wong]], [[mariam-mahmood]], [[sunshine-v]], [[wayne-ang]], [[emmanuel-ignite-selection]]
+**Attendees:** [[bonaventure-wong]], [[mariam-mahmood]], [[sunshine-v]], [[wayne-ang]], Unidentified speaker (unconfirmed: Emmanuel)
 **Duration:** 69 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KPG3VN7GMM0Y2SV48HHAVN5P)
 
@@ -167,6 +173,14 @@ First-round screening interview for the Associate Investment Banker role at Janu
 - Concept candidate: Local Market Entity Model — the $50M-per-market technology valuation with $5M raised for 10% local working capital, local CEO and local URL, replicated across markets
 - Concept candidate: Outcome Based Ai Pricing — Janus's stated commercial model, described as unique versus other AI offerings
 - Concept candidate: Asset Light Engineer Light — the marketplace thesis that AI-generated work orders let owners drop engineers from payroll as well as assets
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Emmanuel: could be more than one person; candidates: `emmanuel-ignite`, `emmanuel-ignite-selection`. Inferred surname 'ignite selection' is never said in the transcript.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

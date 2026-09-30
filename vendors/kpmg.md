@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-09-finance, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-06-03-nelsons-legal, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
+sources: [2026-06-09-finance, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-06-04-singapore-setup-in-a-box, 2026-05-12-singapore-ceo, 2026-05-12-finance, 2026-06-03-nelsons-legal, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily t
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
 - [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-12-ai-native-ceo, readme-1]
+sources: [2026-05-12-ai-native-ceo, readme-1, 2026-06-03-training-certification-design-market-update]
 related: []
 captured_by: claude
 ---
@@ -32,3 +32,7 @@ It is a deliberate operating decision, not just a tool preference, that changed 
 
 - `sources/meetings/2026-05-12-ai-native-ceo.md`
 - `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
+
+## Sources
+
+- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

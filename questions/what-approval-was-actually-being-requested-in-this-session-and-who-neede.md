@@ -3,13 +3,14 @@ type: question
 title: "What approval was actually being requested in this session, and who needed to gr"
 slug: what-approval-was-actually-being-requested-in-this-session-and-who-neede
 created: 2026-04-08
-status: open
+status: answered
 audience: department
 captured_at: "2026-09-27T13:17:05.926219+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
+sources: [2026-04-08-it-ops-approval-request-candidate-assessment, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md]
 related: []
+answered_at: 2026-09-30T04:26:46Z
 ---
 
 # What approval was actually being requested in this session, and who needed to grant it?
@@ -31,8 +32,9 @@ An approval request left unrecorded may still be outstanding. Without knowing th
 Owner confirmation from Bonaventure Wong, Euclid Wong or Andrey Timokhov naming the approval subject and its current status, or a linked approval or payment record that independently evidences it.
 
 ## Answer
+The approval concerned the Microsoft licence payment. Bonaventure Wong approved it 'at this time' the next day (see decisions/approve-microsoft-license-payment-this-time.md, 2026-04-09), while deferring the broader purchase review. This session's own transcript never names the subject; the link is a curator hypothesis corroborated by the next-day meeting, already recorded as the answer on the sibling question page.
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Source: [[2026-04-08-it-ops-approval-request-candidate-assessment]]
 
 ## Sources
 

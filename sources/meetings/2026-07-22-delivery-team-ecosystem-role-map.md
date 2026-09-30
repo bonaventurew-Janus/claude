@@ -21,7 +21,7 @@ decisions: [platform-delivery-team-defined-by-function, ppre-on-its-own-row-keep
 action_items_count: 3
 confidence_overall: medium
 original_title: "Delivery Team Collaboration Jul 22, 02:06 PM"
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass

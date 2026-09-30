@@ -3,7 +3,7 @@ type: person
 title: Chen Hao
 slug: chen-hao
 created: 2026-09-18
-updated: 2026-09-18
+updated: 2026-09-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,33 @@ sources: [2026-09-18-singapore-funding-poc-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-30
+stub_fill_body_sha: 052f7b5ed56562e5
 ---
-# Chen Hao
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Chen Hao
 
 ## Role
 
-(Title, team, primary department.)
+Not established. The only source mention is a single Related-section line naming Chen Hao as a Singapore hiring candidate; no title, seniority or function is stated.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Unknown. Chen Hao appears as an external candidate in Janus's Singapore hiring pipeline, not yet an employee — no current employer or affiliation is named in the source.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Not stated beyond being a job candidate. The one concrete fact on record: as of 2026-09-18, Chen Hao was noted as the exception among the Singapore candidate set in having a short notice period, in contrast to the two-to-three month notice periods (plus the local convention of waiting for a 13th-month bonus) that Joyce Woo said would otherwise stop anyone from onboarding before January.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External prospective hire for the Singapore team build-out, referenced in a 2026-09-18 funding-and-hiring review between Bonaventure Wong and Joyce Woo ([[singapore-hiring]]). At that point two interviews had been completed but no offers were out, and Joyce was directed to hold the candidate pipeline at interview stage until Bonaventure settled Singapore's funding approach — so Chen Hao's status was still pre-offer as of that meeting.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[singapore-hiring]]
+- [[singapore-market-entry]]
+- [[singapore-hiring-onboards-from-january]]
 
 ## Sources
 

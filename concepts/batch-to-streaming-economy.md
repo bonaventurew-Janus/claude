@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-18-marketing-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-07-16-country-head-commercial-sg-first-interview, 2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-05-18-marketing-ceo, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-07-16-country-head-commercial-sg-first-interview, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-04-catch-up-am]
 related: []
 ---
 
@@ -41,3 +41,4 @@ This is the company's foundational purpose statement, repeated verbatim across i
 ## Sources
 
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

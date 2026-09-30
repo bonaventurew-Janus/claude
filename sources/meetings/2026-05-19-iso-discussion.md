@@ -5,7 +5,7 @@ title: ISO Discussion
 slug: 2026-05-19-iso-discussion
 created: 2026-05-19
 captured_by: bonaventure-wong
-attendees: [simon-tarskih, bonaventure-wong, fireflies-notetaker]
+attendees: [simon-tarskih, bonaventure-wong]
 duration_min: 30
 fireflies_id: 01KRGCB060KKXXDD2W6CVARA78
 audience: department
@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+non_person_attendees: [fireflies-notetaker]
 ---
 
 # ISO Discussion

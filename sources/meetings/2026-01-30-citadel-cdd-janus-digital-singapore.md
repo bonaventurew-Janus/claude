@@ -29,7 +29,7 @@ unresolved_speakers: [unidentified-j]
 people_binding_sha: e41feeb483582a78
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: missing_transcript

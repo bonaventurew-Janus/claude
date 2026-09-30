@@ -21,6 +21,7 @@ decisions: [persagy-technology-decoupling-within-12-months, persagy-clean-room-q
 action_items_count: 7
 confidence_overall: high
 original_title: Infrastructure meeting
+people_review: pending
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty

@@ -29,7 +29,7 @@ unresolved_speakers: [unidentified-dxb]
 people_binding_sha: 1c56da3cdc4a7d37
 meeting_qa_blocked_count: 3
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "privacy, topic_merge"

@@ -22,6 +22,7 @@ action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
+people_review: pending
 ---
 
 # P-to-J CEO Weekly: Thailand PE Entry and Keppel Contracting Model

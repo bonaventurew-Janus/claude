@@ -7,7 +7,7 @@ updated: 2026-03-05
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-03-05-singapore-office-search-entity-setup-investor-deck, janus-digital-singapore-country-ceo-job-description, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-08-townhall]
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-03-05-singapore-office-search-entity-setup-investor-deck, janus-digital-singapore-country-ceo-job-description, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-06-08-townhall, 2026-06-03-emma-mccall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[janus-digital-singapore-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-singapore-country-ceo-job-description.md`
 - [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

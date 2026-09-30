@@ -5,7 +5,7 @@ title: AI Native - CEO
 slug: 2026-05-18-ai-native-ceo
 created: 2026-05-18
 captured_by: bonaventure-wong
-attendees: [michael-bruck, bonaventure-wong, jehad-altoutou, joyce-woo, jdg-cr01-notetaker]
+attendees: [michael-bruck, bonaventure-wong, jehad-altoutou, joyce-woo]
 duration_min: 60
 fireflies_id: 01KRA6FQZ2WEX5WJ3EX1W3E3G8
 audience: department
@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-18-ai-native-ceo.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+non_person_attendees: [jdg-cr01-notetaker]
 ---
 
 # AI Native - CEO

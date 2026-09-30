@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-11-meeting-discussion-with-jon]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-ai-native-stack-intro-jono-austin]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,6 +43,7 @@ External, indirect: he does not appear as a participant in any Janus meeting. He
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
 
 ---
 

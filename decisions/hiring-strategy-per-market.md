@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance]
+sources: [2026-06-09-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [separate-entity-budgets, focus-singapore-primary-market]
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,4 @@ Market-by-market approach reduces cash burn and allows for flexible headcount. S
 ## Sources
 
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

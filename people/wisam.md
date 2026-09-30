@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-05-12-finance]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ External or non-roster contact supporting Singapore market-entry logistics — e
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
   - Evidence: policy in Jon's hands before he books Singapore travel. - Depends / related: Depends on Wisam and Sunshine Vundisa in HR, reachable on Slack. - Owner reasoning: Jon raised the need
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

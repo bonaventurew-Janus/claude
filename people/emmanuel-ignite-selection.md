@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
+sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,7 +44,6 @@ External vendor contact. Attended the 2026-04-21 first-round screening interview
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
 
 ---
 

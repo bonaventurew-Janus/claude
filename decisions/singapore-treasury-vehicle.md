@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review]
+sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Singapore provides regulatory advantage for treasury operations, enables multi-c
 
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
 - [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

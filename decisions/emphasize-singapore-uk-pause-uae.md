@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
+sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-06-04-catch-up, 2026-06-04-catch-up-am]
 related: [uk-expansion, pause-uae-emphasize-singapore-uk, pause-uae-market, focus-markets-uk-singapore]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,5 @@ Amid Middle East conflict, the market (not Janus) is not committed, so capital d
 ## Sources
 
 - [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

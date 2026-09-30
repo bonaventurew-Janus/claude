@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2025-11-17-janus-digital-group-meeting, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-03-27-iso-standards-role-candidate-assessment, sources/meetings/2026-02-18-hiring-for-ai-native-office.md, 2026-06-08-townhall]
+sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2025-11-17-janus-digital-group-meeting, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-03-27-iso-standards-role-candidate-assessment, sources/meetings/2026-02-18-hiring-for-ai-native-office.md, 2026-06-08-townhall, 2026-09-29-cto-update-remote-policy-pe-partnership]
 related: [2026-02-18-hiring-for-ai-native-office]
 audience: department
 captured_by: bonaventure-wong
@@ -58,3 +58,4 @@ No dedicated decision page has been filed against this project yet. Related hiri
 - [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
 - [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`

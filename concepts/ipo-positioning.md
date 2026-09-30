@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
+sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 ---
 
@@ -32,3 +32,7 @@ Several of Janus's biggest strategic bets (the Wanda/ADIA relationship, the Morg
 
 - `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+
+## Sources
+
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

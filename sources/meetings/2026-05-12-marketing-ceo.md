@@ -5,7 +5,7 @@ title: Marketing -CEO
 slug: 2026-05-12-marketing-ceo
 created: 2026-05-12
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, andrew-soane, fireflies-notetaker]
+attendees: [bonaventure-wong, andrew-soane]
 duration_min: 64
 fireflies_id: 01KQRX7PZVARW56HR9F00YR9Y6
 audience: department
@@ -22,6 +22,7 @@ action_items_count: 6
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-05-12-marketing-ceo.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+non_person_attendees: [fireflies-notetaker]
 ---
 
 # Marketing -CEO

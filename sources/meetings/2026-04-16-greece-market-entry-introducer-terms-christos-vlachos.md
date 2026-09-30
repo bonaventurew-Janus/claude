@@ -27,8 +27,9 @@ meeting_qa_blocked_count: 1
 meeting_qa_score: 0.9
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
+people_review: pending
 ---
 
 # Greece Market Entry and Introducer Terms with Christos Vlachos
@@ -195,3 +196,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KPAEW9SZR5QS8SQS07
   - link_only: people/christina-ong (0.55)
 - Review required:
   - ambiguous_source: people/christina-ong.md - Identity inferred only from hotel-brand ownership (Four Seasons, Metropolitan Como) plus a badly garbled transcript name. A human should confirm this is the same family before future meetings compound the assumption.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office: the page's parse named `bonaventure-wong`; it is `jdg-cr02`.

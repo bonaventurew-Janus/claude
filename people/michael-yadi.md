@@ -3,7 +3,7 @@ type: person
 title: Michael Yadi
 slug: michael-yadi
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-09-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,34 @@ sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-30
+stub_fill_body_sha: ccc8bfa7fb5c6984
 ---
 
 # Michael Yadi
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Described in the single available source as board chairman of the OUE family group — an external contact, not a Janus employee.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+OUE, a Singapore-based family group. A diversification note in the same meeting ties OUE, alongside the Fu family and named hotel/mall properties, to Janus's push beyond commercial buildings into malls and hotels.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No responsibilities beyond board chairmanship of OUE are documented in this source.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-09-28, Bonaventure Wong scheduled a meeting with Michael Yadi during a Singapore trip beginning 29 September, run alongside pushing the [[keppel-poc]] NDA over the line. The meeting sits inside Janus's push to diversify its target asset mix beyond commercial buildings into malls and hotels, with [[oue]] named as one of the target groups. No outcome of the meeting or commercial terms are recorded in this source — see the duplicate-identity note below.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[oue]]
+- [[keppel-poc]]
+- [[keppel]]
+- [[michael-riady]]
 
 ## Sources
 

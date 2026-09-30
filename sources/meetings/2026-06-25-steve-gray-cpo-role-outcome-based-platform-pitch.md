@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: Catch up
 related: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-10-steve-gray-role-platform-strategy-equity]
 child_meetings: [2026-07-10-steve-gray-role-platform-strategy-equity]
+people_review: pending
 ---
 
 # Steve Gray CPO Role and Outcome-Based Platform Pitch

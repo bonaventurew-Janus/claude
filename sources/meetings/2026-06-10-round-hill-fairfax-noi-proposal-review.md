@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: Fairfax project discussion
 related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 parent_meeting: 2026-04-20-round-hill-capital-manchester-pitch-prep
+people_review: pending
 ---
 
 # Round Hill Fairfax NOI Proposal Review
@@ -162,3 +163,11 @@ Andrew Soane walked Tom France (Round Hill Capital, head of UK/Ireland acquisiti
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KT5Z6RQFX5XV7J42TRPXDBB2)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `harry-round-hill` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

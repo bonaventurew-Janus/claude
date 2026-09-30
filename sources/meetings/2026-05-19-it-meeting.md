@@ -5,7 +5,7 @@ title: IT  Meeting
 slug: 2026-05-19-it-meeting
 created: 2026-05-19
 captured_by: bonaventure-wong
-attendees: [andrey-timokhov, euclid-wong, jdg-cr01-dxb-room, dhyey-m, joyce-w]
+attendees: [andrey-timokhov, euclid-wong, dhyey-m, joyce-w]
 duration_min: 32
 fireflies_id: 01KRZR05RBZR615G1HVKG3VCED
 audience: department
@@ -22,6 +22,7 @@ action_items_count: 7
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-19-it-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+non_person_attendees: [jdg-cr01-dxb-room]
 ---
 
 # IT  Meeting

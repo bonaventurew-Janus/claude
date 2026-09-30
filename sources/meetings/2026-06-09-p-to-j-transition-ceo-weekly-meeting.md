@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly
 slug: 2026-06-09-p-to-j-transition-ceo-weekly-meeting
 created: 2026-06-09
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, jdg-cr02-dxb-office, rosa-wu, euclid-wong, jdg-cr02-dxb-room]
+attendees: [bonaventure-wong, jdg-cr02-dxb-office, rosa-wu, euclid-wong]
 duration_min: 52
 fireflies_id: 01KTNTC4G2R3DT7B620P6TDRWH
 audience: department
@@ -25,8 +25,10 @@ meeting_qa_blocked_count: 4
 meeting_qa_score: 0.55
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
+non_person_attendees: [jdg-cr02-dxb-room]
+people_review: pending
 ---
 
 > **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] (id `01KTNSJ37DA7TYYXH1AYF150DP`, 55 min) is the longer capture and carries 9 action items to this note's 5. Both are parser_version 5. Queued for curator merge — do not treat as two meetings.
@@ -34,7 +36,7 @@ meeting_qa_version: 1
 # P to J Transition CEO Weekly
 
 **Date:** 2026-06-09
-**Attendees:** [[bonaventure-wong]], [[jdg-cr02-dxb-office]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-room]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02-dxb-office]], [[rosa-wu]], [[euclid-wong]]
 **Duration:** 52 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTNTC4G2R3DT7B620P6TDRWH)
 
@@ -211,3 +213,9 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNTC4G2R3DT7B620P
   - topic_merge: decisions/capital-land-poc-extension.md, projects/capital-land-poc.md, vendors/capital-land.md - Transcript confirms the 2026-06-09 POC-extension/Johnson-Controls-benchmark event described in these pages is actually about Keppel, not Capital Land; Capital Land appears only as a separate introduction target Bonaventure asked for after the call. The correct Keppel-attributed decisions already exist. These pages need a curator correction (strip the misattributed 2026-06-09 content, redirect to keppel-poc.md) rather than being archived outright, since Capital Land is independently documented as a real, separate vendor/target from other meetings. Note also projects/capital-land-poc.md links to a nonexistent [[capitaland]] instead of [[capital-land]] -- a broken wikilink.
   - topic_merge: questions/who-are-the-individual-speakers-behind-the-shared-jdg-cr02-dxb-office-ro.md and its siblings (should-dubai-in-room-meetings-recorded-through-the-jdg-cr02-room-device*, should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr*, which-individual-is-behind-the-shared-jdg-cr02-dxb-office-account-that-f*, which-named-person-should-the-shared-fireflies-room-label-jdg-cr02-dxb-o*, who-should-the-fireflies-speaker-label-jdg-cr02-dxb-office-resolve-to-an*) - At least six near-duplicate open questions already exist asking who speaks under the shared 'jdg-cr02 DXB Office' label. IMPORTANT: do not resolve them all to the same person. The 2026-06-11 AI Office / Jono Austin call independently confirmed that speaker is Michael Bruck in THAT context, but in this CEO-weekly meeting series the speaker remains genuinely unresolved (Rosa Wu is addressed directly but her reply appears under Bonaventure's label; Euclid Wong has no separate speech). A consolidation pass must preserve this per-meeting-series ambiguity rather than assuming one universal answer, then merge the duplicate question pages.
   - other: decisions/uk-visa-six-month.md vs decisions/uk-visa-six-month-route.md - Duplicate decision pages for the same six-month-vs-two-year UK visa choice, created from two different recordings of the same 2026-06-09 meeting. Should be merged into one canonical page by a curator.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Rosa Wu: not confirmed by the transcript (inferred surname 'wu' is never said in the transcript); candidates: `rosa`, `rosa-wu`.
+- jdg-cr02 DXB Office: the page's parse named `jdg-cr02-dxb-room`; it is `jdg-cr02`.

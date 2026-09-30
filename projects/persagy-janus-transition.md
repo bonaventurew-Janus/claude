@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
+sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-06-04-catch-up-am]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -61,3 +61,4 @@ As of 2026-08-03, active and mid-transition. The relationship began as a January
 - [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
 - [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

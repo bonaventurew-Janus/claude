@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-18-ai-native-ceo]
+sources: [2026-05-18-ai-native-ceo, 2026-06-11-ai-native-stack-intro-jono-austin]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,3 +20,4 @@ The approach is owned by [[michael-bruck]] as a longer-horizon item tied to the 
 ## Sources
 
 - [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

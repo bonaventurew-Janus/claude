@@ -6,7 +6,7 @@ created: 2026-09-14
 updated: 2026-09-14
 status: active
 confidence: low
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-09-29-cto-update-remote-policy-pe-partnership]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`

@@ -22,7 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: Catch up Janus/Guan
 meeting_qa_score: 0.68
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

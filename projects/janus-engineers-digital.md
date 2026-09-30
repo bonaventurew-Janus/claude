@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-06-04-catch-up-am]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ As of 2026-07-27, active. Joyce Woo had given the latest investor deck to Veron,
 ## Sources
 
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

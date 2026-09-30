@@ -22,6 +22,7 @@ action_items_count: 5
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-06-09-it-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+people_review: pending
 ---
 
 # IT Meeting
@@ -119,3 +120,9 @@ IT team presented monthly M365 licensing costs ($2,385 for 30 seats) and budget 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KT0VV5TZCGHQ53Q37FGK8MQA)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'jdg cr01 dxb office' to more than one voice.

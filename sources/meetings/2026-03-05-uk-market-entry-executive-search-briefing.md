@@ -21,7 +21,7 @@ decisions: [uk-market-spinout, uk-per-market-franchise-equity, in-country-data-a
 action_items_count: 3
 confidence_overall: high
 original_title: UK
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.75

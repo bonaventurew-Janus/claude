@@ -25,8 +25,9 @@ meeting_qa_blocked_count: 5
 meeting_qa_score: 0.72
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_version: 1
+people_review: pending
 ---
 
 # CEO AI-Native Onboarding and Keppel Provenance
@@ -204,3 +205,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KTK6B7EM4SCPZ5874R
   - topic_merge: decisions/keppel-builds-3d-model-internally.md + decisions/janus-builds-client-bim-model-in-house.md - Duplicate decision pair caused by the sibling-meeting-file problem above; see duplicate_checks. Needs merging into a single canonical decision page once the meeting-file duplication is resolved.
   - topic_merge: decisions/leave-bot-one-pager-handover.md + decisions/internal-tool-handover-one-pager-standard.md - Duplicate decision pair caused by the sibling-meeting-file problem above; see duplicate_checks. Needs merging into a single canonical decision page once the meeting-file duplication is resolved.
   - topic_merge: lessons/agent-actions-bounded-by-platform-permissions.md + lessons/agent-actions-bounded-by-platform-permissions-299377.md - Byte-identical lesson pages differing only by a hashed slug suffix, both sourced from the same meeting. Same pipeline defect pattern flagged in the companion Wayne Ang manifest (lessons/domain-translator-between-engineering-and-capital + -f571a6); worth fixing as one systemic bug rather than two one-off merges. A broader vault sweep for other '<slug>-<6-hex>' duplicate pairs is also worth a maintenance pass - one more instance (questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin.md + -f96989) was noticed in passing while checking Keppel question pages, unrelated to either of these two meetings.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Michael Bruck: not confirmed by the transcript (inferred surname 'bruck' is never said in the transcript); candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`.

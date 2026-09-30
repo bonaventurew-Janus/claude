@@ -21,6 +21,7 @@ decisions: [bonaventure-wong, christophe-lai-wai]
 action_items_count: 5
 confidence_overall: 0.92
 sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=dept"
+people_review: pending
 ---
 
 # Call with Christophe Wai / Bonaventure Wong
@@ -111,3 +112,8 @@ Bonaventure Wong and Christophe Lai Wai discussed a prospective hybrid consultin
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.

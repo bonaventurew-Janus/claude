@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly Meeting
 slug: 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp
 created: 2026-06-09
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, jdg-cr02-dxb-office, rosa-wu, euclid-wong, jdg-cr02-dxb-room]
+attendees: [bonaventure-wong, jdg-cr02-dxb-office, rosa-wu, euclid-wong]
 duration_min: 55
 fireflies_id: 01KTNSJ37DA7TYYXH1AYF150DP
 audience: department
@@ -24,11 +24,13 @@ original_title: P to J Transition CEO weekly meeting
 related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.85
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, topic_merge"
+non_person_attendees: [jdg-cr02-dxb-room]
+people_review: pending
 ---
 
 > **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] (id `01KTNTC4G2R3DT7B620P6TDRWH`, 52 min) was created first and is already linked from other pages. This note is the longer capture. Queued for curator merge — do not treat as two meetings.
@@ -36,7 +38,7 @@ meeting_qa_blocked_on: "other, topic_merge"
 # P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-06-09
-**Attendees:** [[bonaventure-wong]], [[jdg-cr02-dxb-office]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-room]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02-dxb-office]], [[rosa-wu]], [[euclid-wong]]
 **Duration:** 55 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTNSJ37DA7TYYXH1AYF150DP)
 
@@ -242,3 +244,10 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNSJ37DA7TYYXH1AY
   - topic_merge: decisions/uk-visa-six-month.md, decisions/uk-visa-six-month-route.md, decisions/uk-visa-six-month-route-first.md - Three pages for one decision. Recommend keeping decisions/uk-visa-six-month.md as the surviving canonical page: it was created first (2026-06-09), was updated again on 2026-06-14 (implying it has already accumulated some post-creation attention), and its title/body are the most concretely worded of the three. Merge steps for the curator: (1) add both meeting slugs (2026-06-09-p-to-j-transition-ceo-weekly-meeting and 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp) to uk-visa-six-month.md's sources list; (2) fold in the slightly more precise rationale text from uk-visa-six-month-route-first.md (it names the risk of an aggressive two-year request causing refusal, which the canonical page's current 'Why' section omits); (3) convert uk-visa-six-month-route.md and uk-visa-six-month-route-first.md into redirect stubs pointing to uk-visa-six-month.md rather than deleting them outright, since both carry direct transcript evidence quotes that should not simply vanish; (4) search the vault for any inbound wikilinks to the two losing slugs and repoint them to uk-visa-six-month.
   - other: sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md (sibling, 52 min) vs sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md (this note, 55 min) - Precise action-item merge map for the curator, built by comparing both notes line by line. Decisions keppel-poc-extension-counter-not-commit and multiple-discrete-pocs-over-single-open-poc are already correctly merged (both list both meeting slugs as sources) — no action needed there. Action items differ as follows. UNIQUE TO THIS (longer, ayf150dp) NOTE, not present in the sibling at all: (a) 'Escalate stalled Wanda and China PE meeting requests via Hamis' (due 2026-06-12), (b) 'Ask Joyce Woo for university contacts for the benchmark's first academic joiners', (c) 'Ask Guang on 19 June for an introduction to the NUS dean', (d) 'Share Dr. Jiang's four-layer IT/OT ontology architecture with Michael Bruck' (due 2026-06-09). These four are genuine content, not duplicates, and must survive the merge. UNIQUE TO THE SIBLING NOTE, not present in this longer note: 'Finish the UK investor deck from the verified-slides session' — this note jumps straight from nothing to 'Circulate finished investor deck to chairman' without an explicit deck-completion step; the sibling's version is more complete on this thread and its item should be preserved. SAME CONTENT, DIFFERENT GRANULARITY: the sibling's single combined item 'Obtain UK visa invitation-letter sample and assemble UK-company sponsorship pack' is split in this note into two items ('Obtain sample UK visa invitation letter wording' + 'Assemble UK visa document pack for end-of-July filing'); recommend keeping this note's two-item split (clearer operationally) and treating the sibling's version as the same work, not a third item. NET RECOMMENDATION: whichever note the curator keeps canonical, the merged action-item list should total 10 items (this note's 9, plus the sibling's one unique deck-completion item, inserted immediately before 'Circulate finished investor deck to chairman' since circulation depends on it) — not 14, which is what a naive union would produce.
   - other: sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md vs -ayf150dp.md — which becomes canonical - The sibling note's own frontmatter callout states it 'was created first and is already linked from other pages,' which argues for keeping it canonical. However, this (ayf150dp) note is the more complete capture (55 vs 52 minutes, 9 vs 5 action items in the original parser output, and it alone carries the related/child_meetings frontmatter linking to the 2026-05-19 and 2026-06-16 instances of this recurring weekly). Two downstream pages currently cite only this note's slug and not the sibling's: projects/keppel-poc-extension.md and projects/fairfax-proposal.md. Whichever note the curator designates canonical, it should end up with: both fireflies IDs cross-referenced, the full 10-item merged action list from the item above, the related/child_meetings links preserved, and both projects/keppel-poc-extension.md and projects/fairfax-proposal.md repointed or dual-linked so neither loses its only source reference. The losing note should become a short redirect/duplicate-notice stub rather than be deleted, consistent with both notes already choosing that pattern for each other.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

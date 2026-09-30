@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, recording-102-transcript]
+sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, recording-102-transcript, 2026-06-04-catch-up-am]
 related: []
 captured_by: claude
 ---
@@ -34,3 +34,7 @@ It reconciles Janus's data-sovereignty and per-country regulatory requirements w
 - `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript.md`
 
 ## Related
+
+## Sources
+
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

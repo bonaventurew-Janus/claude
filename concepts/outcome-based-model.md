@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, 2026-06-10-druul-creative-presentation, ai-marketing-strategy-for-cmo, janus-digital-chief-commercial-officer-jd, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, janus-brand-message-house-final-05-06-26, 2026-06-10-druul-creative-presentation, ai-marketing-strategy-for-cmo, janus-digital-chief-commercial-officer-jd, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-04-catch-up-am]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 captured_by: claude
 ---
@@ -42,3 +42,4 @@ It is the load-bearing commercial thesis behind Janus's brand messaging, investo
 
 - [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

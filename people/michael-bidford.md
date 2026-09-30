@@ -3,7 +3,7 @@ type: person
 title: Michael Bidford
 slug: michael-bidford
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-09-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,38 @@ sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-09-30
+stub_fill_body_sha: 6d424fa9f93b6464
 ---
 
 # Michael Bidford
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Described in the single available source as chairman and CEO of Round Hill Capital — an external investor contact, not a Janus employee.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Round Hill Capital. Note: the vault already carries an extensively sourced, active profile for "Michael Bickford," also chairman/CEO of Round Hill Capital, tied to the same Manchester asset and UK market-entry pitch — see the duplicate-identity note below.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The only documented fact is that anchoring the Round Hill relationship at his (chairman) level, rather than through the existing contact [[tom]], determines who drives the relationship going forward. No broader remit or authority is evidenced in this source.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-04-27, Round Hill Capital is explicitly pursued as an investor for Janus, not a client ([[round-hill-targeted-as-investor-not-client]]). Bonaventure Wong committed to emailing Bidford directly to clarify the relationship and confirm the Manchester and utility focus shaping the pitch. The product-vision deck prepared for this chairman-level audience was directed to drop the word "agent," carry Janus branding via [[andrew-soane]], and reposition Janus as a non-autonomous portfolio overlay rather than an operating agent ([[position-product-as-portfolio-overlay-not-agent]]), priced on a usage matrix rather than subscription ([[usage-matrix-pricing-not-subscription]]). Bonaventure's stated interest in Round Hill is that it manages other people's money (cited at roughly USD 50 billion) with an ambition to grow toward roughly USD 400 billion, where Janus data and platform quality would play a part.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[round-hill-capital-pitch]]
+- [[round-hill-capital]]
+- [[tom]]
+- [[andrew-soane]]
+- [[round-hill-targeted-as-investor-not-client]]
+- [[position-product-as-portfolio-overlay-not-agent]]
+- [[usage-matrix-pricing-not-subscription]]
+- [[michael-bickford]]
 
 ## Sources
 

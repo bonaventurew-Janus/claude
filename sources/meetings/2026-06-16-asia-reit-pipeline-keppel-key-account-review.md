@@ -22,7 +22,7 @@ action_items_count: 6
 confidence_overall: medium
 original_title: "Jun 16, 09:09 AM"
 meeting_qa_blocked_count: 1
-meeting_qa_at: 2026-09-28T13:31:15Z
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: missing_transcript
 meeting_qa_version: 1

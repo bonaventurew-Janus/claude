@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-04-catch-up-am]
+sources: [2026-06-04-catch-up-am, 2026-06-04-catch-up]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ UAE currently experiencing psychological demoralisation from geopolitical events
 ## Sources
 
 - [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`

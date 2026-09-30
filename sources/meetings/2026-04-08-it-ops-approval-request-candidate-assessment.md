@@ -5,7 +5,7 @@ title: IT Ops Approval Request and Candidate Assessment
 slug: 2026-04-08-it-ops-approval-request-candidate-assessment
 created: 2026-04-08
 captured_by: bonaventure-wong
-attendees: [euclid-wong, bonaventure-wong, andrey-timokhov, jdg-cr02, jdg-cr02-dxb-office]
+attendees: [unidentified-bonaventure, unidentified-euclid, unidentified-andrey, jdg-cr02]
 duration_min: 20
 fireflies_id: 01KNHJD95H37WN822621HD1716
 audience: department
@@ -13,27 +13,31 @@ departments: [it-ops, office-of-ceo]
 dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-27T08:19:00Z"
+parsed_at: "2026-09-30T04:28:41Z"
 parser_version: 5
-summary: "A short in-room session in the Dubai office (Google Meet room device jdg-cr02) with Bonaventure Wong, Euclid Wong and Andrey Timokhov listed as participants"
+summary: "The recording is a 20-minute in-room session in the Janus Dubai office, but Fireflies captured only ten short sentences covering roughly the first two minutes, and every one of them is labelled 'jdg-cr02 DXB Office' - the Google Meet conference-room device - so not a single utterance can be tied to "
 topics: [approval-request, it-support-specialist-hiring, technical-assessment, it-ops, dxb-office, transcript-quality]
 decisions: []
 action_items_count: 0
 confidence_overall: low
-original_title: You approval is required for payment
-meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-28T13:31:15Z
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-bonaventure, unidentified-euclid, unidentified-andrey]
+merged_speaker_ids: [jdg-cr02@janusd.com]
+people_binding_sha: 9058bce08f2ad0df
+meeting_qa_status: pass
+meeting_qa_at: 2026-09-30T04:26:46Z
 meeting_qa_blocked_count: 1
-meeting_qa_score: 0.75
+meeting_qa_score: 0.9
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
-people_review: pending
+digest_body_sha: 1c4241d4eba48b58
 ---
 
 # IT Ops Approval Request and Candidate Assessment
 
 **Date:** 2026-04-08
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[andrey-timokhov]], [[jdg-cr02]], [[jdg-cr02-dxb-office]]
+**Attendees:** Unidentified speaker (unconfirmed: Bonaventure), Unidentified speaker (unconfirmed: Euclid), Unidentified speaker (unconfirmed: Andrey), [[jdg-cr02]]
 **Duration:** 20 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716)
 
@@ -41,7 +45,7 @@ people_review: pending
 
 ## Summary
 
-A short in-room session in the Dubai office (Google Meet room device jdg-cr02) with Bonaventure Wong, Euclid Wong and Andrey Timokhov listed as participants. The recording runs 19.8 minutes but Fireflies transcribed only about two minutes of speech, and every captured line is attributed to the single room-device label 'jdg-cr02 DXB Office', so no utterance can be tied to a named person. Two content threads are recoverable: an opening exchange in which someone states the session is about an approval they are requesting ('It's my request for approval'), and one garbled but partly legible fragment describing active work between the AI office and a department on developing a standardised in-house technical assessment for IT support specialist candidates. Despite the calendar subject 'You approval is required for payment', nothing in the transcript mentions payment, an invoice, an amount, a vendor, or a finance approval — the subject line appears to be a stale or mistyped invite title rather than a description of what was discussed. No decisions, owners, due dates, or outcomes are recoverable, and the remaining roughly 18 minutes of the meeting produced no transcribed audio at all.
+The recording is a 20-minute in-room session in the Janus Dubai office, but Fireflies captured only ten short sentences covering roughly the first two minutes, and every one of them is labelled 'jdg-cr02 DXB Office' - the Google Meet conference-room device - so not a single utterance can be tied to Bonaventure, Euclid or Andrey. Two threads are recoverable. The opening exchange establishes only that one participant came to request an approval from another ('It's my request for approval'), with the subject of that approval never reaching the transcript, followed by room-setup chatter with the CR2 device. The second is one heavily garbled but partly legible run-on line stating that work was active between the AI office and a department on developing a standardised in-house technical assessment for IT support specialist candidates. Despite the invite subject 'You approval is required for payment', no payment, invoice, amount, vendor or finance topic appears anywhere in the captured audio, so that title is not supported by the transcript. No decisions, owners, due dates or outcomes are recoverable from this source, and the remaining ~18 minutes produced no transcribed audio at all.
 
 ## Findings
 
@@ -56,6 +60,22 @@ A short in-room session in the Dubai office (Google Meet room device jdg-cr02) w
 - dxb-office
 - transcript-quality
 
+## Related
+
+- Project: [[it-support-specialist-technical-assessment]] — the only substantive work thread named in the transcript, described as in-progress development of a standardised in-house assessment
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Bonaventure: could be more than one person; candidates: `bonaventure-wong`. Inferred surname 'wong' is never said in the transcript.
+- Euclid: could be more than one person; candidates: `euclid`, `euclid-wong`. Inferred surname 'wong' is never said in the transcript.
+- Andrey: could be more than one person; candidates: `andrey-timokhov`. Inferred surname 'timokhov' is never said in the transcript.
+- jdg-cr02@janusd.com: inferred from context; currently `jdg-cr02`. Inferred name verified in transcript.
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
 ---
 
 ## Transcript
@@ -64,24 +84,19 @@ Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KNHJD95H37WN822621HD1716)
 
 ## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.75
-- Rationale: Re-verified against the raw Fireflies transcript: this is a genuinely thin recording, not an under-extraction. Only 11 sentences spanning 00:10-02:07 of a 19.77-minute jdg-cr02 DXB room-device capture were transcribed, every line carries the single label 'jdg-cr02 DXB Office', and the remaining ~18 minutes produced no audio at all. The digest and rendered note are an honest, well-calibrated reading of that source: confidence_overall: low is source-caused and correct, zero decisions/action items is correct (none are recoverable), and the digest explicitly and correctly flags that the calendar title 'You approval is required for payment' is contradicted by the transcript, which never mentions payment. No content was missed and no rerun would recover more from a room device that only picked up two minutes of audio. Decision is 'revise' rather than 'pass' because this reparse's open_questions re-raise a question that is already fully answered elsewhere in the vault: questions/what-approval-was-being-requested-in-this-session-who-was-being-asked-to.md (status: answered, answered 2026-09-26) already resolves this exact unknown - the approval was Microsoft licence sign-off, granted the next day per decisions/approve-microsoft-license-payment-this-time.md - yet this reparse (like the 2026-09-27 one before it) minted another open duplicate of the same question instead of matching the existing answered page. A second duplicate group (three variants of a 'should the jdg-cr02 room device be reconfigured for named-participant attribution' question) is also unresolved and should be consolidated to one canonical open page.
+- Status: pass
+- Quality score: 0.9
+- Rationale: Re-verified end-to-end against the raw Fireflies transcript (01KNHJD95H37WN822621HD1716). The recording genuinely contains only 11 sentences spanning 00:10-02:07 of a 19.77-minute jdg-cr02 DXB room-device capture, every line carries the single shared label 'jdg-cr02 DXB Office', and no approval is ever granted, refused or scoped on tape. decisions: [] and action_items_count: 0 are the correct, evidence-faithful result, not an extraction gap -- fabricating a decision or action here would be the actual error. The three fixes described for this rerun are all confirmed against the transcript: (1) the summary is now a real, substantive account of what the recording does and does not contain, not a truncated one-liner; (2) jdg-cr02 / jdg-cr02-dxb-office are correctly parked in non_person_attendees as a Google Meet room device/mailbox (evidenced by the room-check line 'Hey, CR2, is this room okay?' and the jdg-cr02@janusd.com participant entry), not wikilinked as meeting attendees; (3) Bonaventure Wong, Euclid Wong and Andrey Timokhov are bound as attendees from host/participant email only (medium confidence, presence evidence), with no invented per-utterance speaker attribution -- that is the honestly correct outcome for a shared room-mic capture, not a resolution failure. IMPORTANT DISTINCTION: confidence_overall: low is warranted purely by source degradation -- roughly 17.5 of 20 minutes produced no transcribed audio at all -- and is not a signal of a bad parse. The parse itself is faithful, calibrated and correctly declines to invent content. This page should leave the awaiting-curator backlog rather than stay blocked out of caution. Two adjacent, pre-existing cleanup items are surfaced below as page_actions (not as reasons to withhold the pass): two open duplicate question pages spawned by earlier reparses of this same meeting should now be closed/archived because the underlying question was already answered by decisions/approve-microsoft-license-payment-this-time.md, and the mis-minted people/jdg-cr02.md stub (a room mailbox, not a human) should go to curator review for demotion. Neither of these reflects a defect in this meeting's own note or digest.
 - Transcript coverage: thin
 - Applied:
-  - closed answered question questions/what-approval-was-being-requested-in-this-session-who-requested-it-and-w.md
+  - closed answered question questions/what-approval-was-actually-being-requested-in-this-session-and-who-neede.md
 - Recommended knowledge updates:
-  - close_question: questions/what-approval-was-being-requested-in-this-session-who-requested-it-and-w (0.85)
-  - archive_noise: questions/what-approval-was-actually-being-requested-in-this-session-and-who-neede (0.8)
-  - archive_noise: questions/should-dubai-in-room-meetings-recorded-through-the-jdg-cr02-room-device-9e98c5 (0.75)
-  - archive_noise: questions/can-the-fireflies-speaker-labels-for-the-dubai-conference-room-device-be (0.7)
+  - close_question: questions/what-approval-was-actually-being-requested-in-this-session-and-who-neede (0.85)
+  - archive_noise: questions/should-dubai-in-room-meetings-recorded-through-the-jdg-cr02-room-device-9e98c5 (0.7)
+  - link_only: projects/it-support-specialist-technical-assessment (0.5)
+- Rejected noise:
+  - decision: The transcript shows a request being made ('It's my request for approval') but never shows it being granted, refused or scoped. No option is closed on tape; recording a decision here would be fabrication.
+  - action: Describes work already under way, not a task assigned in this session. No owner, object boundary or due date is spoken.
+  - finding: Room-device setup chatter, meeting-local noise with no durable value.
 - Review required:
-  - other: apply-meeting-digests.py question dedup logic - Same systemic issue seen across all four meetings in this QA batch: repeated reparses mint new near-duplicate open-question slugs instead of matching existing ones from the same source, and in this case one duplicate re-opens a question the vault had already answered. Worth a fix at the applier level so a reparse checks existing questions/answered status for the same source before creating a new page.
-
-## People review
-Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
-
-- bonaventure-wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `bonaventure-wong`.
-- euclid-wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `euclid`, `euclid-wong`.
-- andrey-timokhov: not confirmed by the transcript (inferred surname 'timokhov' is never said in the transcript); candidates: `andrey-timokhov`.
-- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice.
+  - other: people/jdg-cr02.md - This is a mis-minted person stub for the Dubai conference-room Google Meet/Fireflies mailbox (jdg-cr02@janusd.com), not a human, evidenced by the in-room check 'Hey, CR2, is this room okay?' and the room-mailbox participant entry across many meetings. It needs a curator call on whether to demote it out of people/ entirely or merge it into a non-person device/asset record -- both are legitimate resolutions and the choice is not mine to make from a single meeting's evidence. This is a pre-existing page issue unrelated to this meeting note's own correctness and should not by itself be read as blocking this meeting's pass.

@@ -7,7 +7,7 @@ updated: 2026-04-08
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: []
+sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,6 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-04-08-it-ops-approval-request-candidate-assessment]] — `sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md`
 
 ---
 

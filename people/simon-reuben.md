@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-06-04-catch-up-am, 2026-06-04-catch-up]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,6 +46,8 @@ External investor-prospect contact. As of the 2026-04-13 source, Reuben Brothers
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
 
 ---
 

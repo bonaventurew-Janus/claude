@@ -16,6 +16,7 @@ sensitivity: dept
 task_tracker: none
 recovered_at: 2026-09-11
 recovery_reason: "Cited as source by decisions/present-900m-as-capital-uplift.md but never ingested; recovered 2026-09-11."
+people_review: pending
 ---
 
 # ADIA / Wanda: Persegi deck, capital uplift and ESG reporting
@@ -34,3 +35,9 @@ recovery_reason: "Cited as source by decisions/present-900m-as-capital-uplift.md
 ## Transcript
 
 [View the full transcript in Fireflies](https://app.fireflies.ai/view/01KS1XR2VVC18CM766ABX2DRG3)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Fireflies lists `andrew-soane` as a speaker, but the page does not.
+- Fireflies lists `bonaventure-wong` as a speaker, but the page does not.
