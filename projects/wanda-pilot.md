@@ -7,7 +7,7 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, janus-brand-message-house-final-05-06-26]
+sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning, janus-brand-message-house-final-05-06-26, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-20-adia-wanda]
 captured_by: bonaventure-wong
 status: active
 owner: bonaventure-wong
@@ -29,3 +29,5 @@ Per `janus-cases` (Aug 2026 case deck, Case 01), the Beijing Tongzhou Wanda Plaz
 
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[janus-brand-message-house-final-05-06-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-brand-message-house-final-05-06-26.md`
+- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

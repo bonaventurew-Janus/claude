@@ -7,8 +7,8 @@ updated: 2026-06-09
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
-related: []
+sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
+related: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

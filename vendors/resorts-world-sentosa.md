@@ -1,0 +1,53 @@
+---
+type: vendor
+title: Resorts World Sentosa
+slug: resorts-world-sentosa
+created: 2026-10-01
+updated: 2026-10-02
+status: active
+confidence: low
+sources: [2026-10-01-singapore-market-entry-advisory-meeting]
+related: []
+audience: department
+captured_by: bonaventure-wong
+departments: []
+stub_filled_at: 2026-10-02
+stub_fill_body_sha: df898a7635ae7486
+---
+
+# Resorts World Sentosa
+
+Vendor stub. Replace this notice with real content as you learn more.
+
+## Use cases
+
+Resorts World Sentosa is a named prospect surfaced through Janus's Singapore market-entry advisor, not an active engagement: at the 2026-10-01 Singapore market-entry advisory meeting, the advisor said he chairs its development committee for a US$6.8 billion development and offered Janus an introduction.
+
+## Status
+
+As of 2026-10-01, an advisor-sourced lead with no further contact recorded — one of several Singapore targets (alongside Changi Airport, NUS, Marina Bay Sands and Universal Studios Beijing) raised in the same meeting as paths into the market via the advisor's network.
+
+## Owner
+
+bonaventure-wong (Singapore market entry).
+
+## Risks
+
+The lead depends entirely on the advisor making the introduction — the same meeting notes that Janus currently has no established contacts of its own in the Singapore market to reach decision makers directly.
+
+## Related
+
+- [[keppel-south-central]] — reference account used throughout the same advisory meeting
+- [[changi-airport]], [[nus]], [[marina-bay-sands]], [[universal-studios-beijing]] — other Singapore targets named in the same meeting
+- [[sam-graham]] — advisor contact offered as an introduction route
+- [[outcome-based-pricing]] — the roughly 30/70 commercial model discussed in the same meeting
+
+## Sources
+
+(Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
+- [[2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
+
+---
+
+_Stub created from meeting [[2026-10-01-singapore-market-entry-advisory-meeting]] on 2026-10-01._
+_Mention context:_ advisor chairs its development committee for a 6.8 billion dollar development and offered an introduction

@@ -1,33 +1,42 @@
 ---
 type: source
 source_type: meeting
-title: Call with Christophe Wai / Bonaventure Wong
+title: Christophe Lai Wai ISO Compliance Engagement
 slug: 2026-06-09-call-with-christophe-wai-bonaventure-wong
 created: 2026-06-09
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, christophe-lai-wai, michael-bruck]
+attendees: [bonaventure-wong, christophe-lai-wai]
 duration_min: 39
 fireflies_id: 01KTNJZXG7C4FBEAK67K31YWEK
-audience: personal
+audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-06-10T02:15:46Z"
-parser_version: 3
-summary: Bonaventure Wong and Christophe Lai Wai discussed a prospective hybrid consulting engagement focused on ISO compliance and data-sovereignty-based AI agent deployment
-topics: [ISO compliance and information management systems, Data sovereignty and privacy-first architecture, AI agents as a service (cloud offering), Hybrid consulting arrangement (onsite + remote), Geographic pivot from UAE to Singapore and Asia, Data rating concept for financial transparency, Building regulatory relationships on standards]
-decisions: [bonaventure-wong, christophe-lai-wai]
-action_items_count: 5
-confidence_overall: 0.92
-sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tree (artifact-type-not-topic policy); was sensitivity=dept"
-people_review: pending
+parsed_at: "2026-10-02T03:07:11Z"
+parser_version: 5
+summary: "Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory role after an earlier conversation stalled"
+topics: [iso-compliance, data-sovereignty, ai-agent-as-a-service, singapore-pivot, hybrid-engagement, tech-hiring, data-rating, regulatory-engagement]
+decisions: [move-all-poc-work-from-uae-to-singapore, engage-external-iso-advisor-on-hybrid-basis]
+action_items_count: 3
+confidence_overall: high
+original_title: Call with Christophe Wai / Bonaventure Wong
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 086e65d4d564c91d
+meeting_qa_at: 2026-10-02T03:18:13Z
+meeting_qa_blocked_count: 1
+meeting_qa_score: 0.93
+meeting_qa_status: awaiting-curator
+meeting_qa_blocked_on: ambiguous_source
+meeting_qa_version: 1
+digest_body_sha: 475d20e48b49096d
 ---
 
-# Call with Christophe Wai / Bonaventure Wong
+# Christophe Lai Wai ISO Compliance Engagement
 
 **Date:** 2026-06-09
-**Attendees:** [[bonaventure-wong]], [[christophe-lai-wai]], [[michael-bruck]]
+**Attendees:** [[bonaventure-wong]], [[christophe-lai-wai]]
 **Duration:** 39 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK)
 
@@ -35,76 +44,97 @@ people_review: pending
 
 ## Summary
 
-Bonaventure Wong and Christophe Lai Wai discussed a prospective hybrid consulting engagement focused on ISO compliance and data-sovereignty-based AI agent deployment. Janus is pivoting toward Singapore to escape Middle East geopolitical uncertainty, scaling AI agents as a service with strict data governance. Christophe, a Mauritius-based hotel executive, explored a phased approach: one-week onsite in Singapore plus remote work, starting with documenting ISO processes and expanding to regulatory collaboration. Both agreed hybrid minimizes risk and enables rapid value validation before formal scope commitment.
+Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory role after an earlier conversation stalled. Bonaventure gave a state-of-play update: the knowledge base and process documentation exist but are not in ISO format, which is the stated bottleneck before Janus can claim conformance, while the data layer has moved from operating data to financial data, with sensor provenance, drift verification and per-market local models underpinning a data-sovereignty position he describes as the company's moat. He explained the Singapore focus - the Monetary Authority of Singapore wants verifiable IoT-derived data to detect greenwashing in self-reported carbon credits - and confirmed that all proof-of-concept work has been moved out of the UAE to Singapore targets (Shangri-La, CapitaLand, Ascott, Frasers, plus theme parks and casinos) because Middle East conflict has made returns unpredictable and collapsed the Dubai tech-hiring shortlist. Christophe played back his understanding, pressed on whether a client could insist their data stays physically on their own property rather than in the cloud, and questioned whether a recognised 'data rating' KPI exists in the ISO world today; neither point was closed. Both agreed a phased hybrid arrangement - a block onsite plus remote delivery - is the lowest-risk structure, because an agreed scope makes non-delivery visible within about 30 days. Next steps are for Bonaventure to send a brief and connect Christophe to Michael Bruck, head of the AI office, after which Christophe returns a signable scope document. The August decision on relocating the tech hub to Thailand or Malaysia, and the UK launch that is funded but has nobody to deploy, were both left open.
 
 ## Decisions
 
-- [[bonaventure-wong]] — 
-- [[christophe-lai-wai]] — 
+- [[move-all-poc-work-from-uae-to-singapore]] — Move all proof-of-concept work from the UAE to Singapore
+- [[engage-external-iso-advisor-on-hybrid-basis]] — Structure the ISO advisory engagement as a phased hybrid, not a relocation
 
 ## Action items
 
-- [ ] @bonaventure-wong Send role brief and scope outline to Christophe Lai Wai detailing ISO documentation phase and deliverables (due: 2026-06-16)
-- [ ] @bonaventure-wong Introduce Christophe to Michael Bruck (head of AI office) for scope refinement call (due: 2026-06-16)
-- [ ] @christophe-lai-wai Review Janus role brief and prepare for call with Michael Bruck and/or Bonaventure Wong (due: 2026-06-23; raised by @bonaventure-wong)
-- [ ] @christophe-lai-wai Draft and sign scope document defining delivery expectations, cost, and allocation of time (due: 2026-06-30; raised by @bonaventure-wong)
-- [ ] @bonaventure-wong Coordinate timing for Christophe's one-week onsite visit to Singapore (long weekend or full week) (due: 2026-07-14)
-
-## 🎯 This week
-
-- @team Initial role brief and Michael introduction (target 2026-06-16)
+- [ ] @bonaventure-wong Send ISO advisory engagement brief to Christophe Lai Wai
+  - Why: Christophe Lai Wai made every further step conditional on receiving this brief; the engagement cannot progress to a scope document without it.
+  - Definition of done: Brief covering role, phases, deliverables and onsite commitment has been sent to Christophe Lai Wai.
+  - Depends / related: Depends on AI office input from Michael Bruck and on settling phase 1 ISO documentation scope and onsite duration.
+  - Owner reasoning: First-person commitment by Bonaventure Wong, repeated at the close of the call ('I will send you and let's hopefully we can come to a mutual agreement'). No delegation was mentioned.
+  - Parent task hint: Christophe Lai Wai ISO compliance engagement
+  - Dedupe search terms: christophe lai wai, iso brief, hybrid engagement, advisory scope
+  - Evidence: Bonaventure Wong: And I, I'll put a brief together, I can send it to you.
+- [ ] @bonaventure-wong Connect Michael Bruck with Christophe Lai Wai on ISO scope
+  - Why: Phase one is converting existing documentation into ISO format inside the AI office, so its lead must define the work before any scope can be signed.
+  - Definition of done: Michael Bruck and Christophe Lai Wai have spoken about the ISO documentation scope.
+  - Depends / related: Depends on the brief being sent first and on Michael Bruck's availability.
+  - Owner reasoning: First-person commitment by Bonaventure Wong to make the introduction. Michael Bruck was not on the call and did not accept the task himself, so the arranging sits with Bonaventure.
+  - Parent task hint: Christophe Lai Wai ISO compliance engagement
+  - Dedupe search terms: michael bruck, christophe lai wai, ai office, iso documentation
+  - Evidence: Bonaventure Wong: I'll get Michael also talk to you, who's our head of our AI office.
+- [ ] @Christophe Lai Wai Return a signable scope document after reviewing the brief (raised by @christophe-lai-wai)
+  - Why: An agreed written scope is what makes the hybrid arrangement low-risk: it fixes deliverables and cost so misfit surfaces within roughly 30 days.
+  - Definition of done: Scope document naming deliverables, expectations and cost circulated and ready for signature.
+  - Depends / related: External owner (Christophe Lai Wai, Mauritius). Depends on Bonaventure Wong's brief and a call with Michael Bruck.
+  - Owner reasoning: Explicit first-person commitment by Christophe Lai Wai. assignee_slug is left null because he is an external party with no internal task-tracker account; ownership is carried narratively in assignee_raw.
+  - Parent task hint: Christophe Lai Wai ISO compliance engagement
+  - Dedupe search terms: scope document, christophe lai wai, iso advisory, deliverables and cost
+  - Evidence: Christophe Lai Wai: Within some kind of a scope document.
 
 ## 🏔️ Long horizon
 
-- Phase 1: ISO documentation and formatting using AI agents and skills (month 1)
-- Phase 2: On-ground support in Singapore market with existing clients (Shangri-La, Capital Land, Ascott, Fraser, theme parks, casinos)
-- Phase 3: Global rollout and regulatory compliance for larger clients
-- 12-month vision: 'AI agent as a service' cloud offering with data-sovereignty guardrails
-- Building 'data rating' framework with regulators (sustainability, carbon credits)
-- Collaborating with ISO committee on real-time compliance and standards evolution
+- Launch AI agent as a service within roughly 12 months: instead of going in and transforming a client's legacy systems, Janus takes their data, returns it in the format they need, and sells the capability as a cloud service - with the first client pool being buildings already connected to the platform. (owner: @bonaventure-wong; horizon: year)
+- Bring the knowledge base and process documentation into ISO conformance next year, driving the conversion systematically with AI skills and agents, and building the ISO policy layer into the agents as the guardrail for how all future agents are constructed. (owner: @bonaventure-wong; horizon: year)
+- If Dubai technical hiring has not improved by the August decision point on standing up the technical team, relocate the tech hub to Thailand or Malaysia, whose freelance / digital-nomad visas preserve the nexus to the existing company structure and keep the expansion tax-efficient. (owner: @bonaventure-wong; horizon: quarter)
+- Stand up the UK market next: funding and operational setup are in place, but deployment waits on people and on mapping local regulatory, security and compliance requirements into the company's governance standard. (owner: @bonaventure-wong)
+- Work directly with ISO committees and sustainability regulators to move standards and sustainability reporting from annual audit cycles to continuous real-time evidence drawn from live data, and to translate regulators' standards into the formats Janus consumes. (owner: @bonaventure-wong)
+- Establish 'data rating' as a market category - the data equivalent of a credit rating - so asset owners, REITs and sovereign funds can judge whether the data behind a financial decision is trustworthy, shifting the business from a batch economy to a streaming economy. (owner: @bonaventure-wong)
 
 ## Findings
 
-- Janus is shifting geographic focus from UAE to Singapore/Asia due to Middle East market uncertainty and geopolitical risk (confidence: medium)
-- Core bottleneck is ISO documentation: processes exist but not in ISO-conformant format (confidence: medium)
-- Data sovereignty is Janus's competitive moat: refusing to ingest privacy data (credit cards, PII) while competitors do (confidence: medium)
-- Business unit recruitment is constrained by conflict-related risk perception in Europe and Middle East (confidence: medium)
-- Christophe's hotel business is unexpectedly benefiting from Dubai-to-Asia leisure migration (confidence: medium)
+- The blocker on the knowledge base is format, not content: the processes are documented but not in ISO format, so Janus cannot benchmark against the standard or claim conformance. Phase one of any advisory engagement is therefore a conversion and conformance-mapping exercise driven by AI skills, not documentation from scratch. (stated by @bonaventure-wong)
+- Janus deploys a separate model per market sitting on a local domain rather than an international one, does not ingest client data directly (the operator decides what is sent), and declines personally identifying and payment data in almost all cases - keeping only the user IDs needed for just-in-time services such as turning on a room's air conditioning as the guest enters the lobby. (stated by @bonaventure-wong)
+- The Monetary Authority of Singapore wants the verified operational data Janus produces because carbon-credit reporting is currently self-reported and therefore open to greenwashing; Bonaventure claims nobody else in the market delivers this today. (stated by @bonaventure-wong; confidence: medium)
+- The data layer has shifted from operating data to financial data: provenance of every sensor stream is captured (MAC address, location, what it actually measures), data is verified against drift across a large inventory of datasets, and the output flows up through operators and asset managers to owners and REITs so net operating income can be seen in real time instead of a quarter late. (stated by @bonaventure-wong)
+- Dubai technical recruiting has effectively stalled - the shortlist keeps shrinking and candidates are no longer interested - which Bonaventure attributes to Middle East conflict coverage. By contrast, three European hires relocated to Dubai without any problem, their first time in the UAE. (stated by @bonaventure-wong)
+- A scope-bounded hybrid trial caps the downside of a senior external engagement at roughly 30 days: with an agreed scope and cost, non-delivery becomes visible within a month, so neither side carries relocation risk, large up-front investment, or a long unwinding. (stated by @christophe-lai-wai)
+- Janus's stated AI positioning is capacity expansion rather than headcount reduction: with 500 shopping malls run autonomously and faults traced to the exact component, the same ten engineers should cover more properties instead of being laid off. (stated by @bonaventure-wong; confidence: medium)
+- Conventional ISO implementation takes six months or more; Bonaventure's target with agent-driven documentation is within a month, and he frames that speed as the basis for Janus's credibility with standards bodies and the market. (stated by @bonaventure-wong; confidence: medium)
+- Middle East disruption is redirecting luxury hospitality demand to Asia and the Indian Ocean: Christophe reports his Mauritius hotels are booming on guests cancelling Dubai bookings, while Bonaventure expects the UAE convention and exhibition calendar to stay weak through Q4 with 2027 also at risk because families have already pre-booked elsewhere. (stated by @christophe-lai-wai; confidence: medium)
 
 ## Open questions
 
-- What specific compliance/security standards differ between Singapore, UK, UAE, Malaysia, and Europe for the AI agent platform?
-- How will Janus translate and stack compliance requirements when operating across multiple jurisdictions?
-- What is the timeline and cost model for the initial ISO documentation phase?
-- How will the 'data rating' concept integrate with existing credit/carbon rating frameworks?
+- Can a client require that their data stays physically on their own property and never leaves it, and if so how does the per-market local-model architecture satisfy that? (raised by @christophe-lai-wai)
+- Does an internationally recognised 'data rating' standard or KPI already exist in the ISO or AI standards world, and if not should Janus work with standards bodies to create one? (raised by @christophe-lai-wai)
+- If Dubai technical hiring has not improved by the August decision point, should the tech hub move to Thailand or Malaysia? (raised by @bonaventure-wong)
 
 ## Blockers
 
-- Middle East geopolitical uncertainty affecting recruitment and client returns in UAE
-- No personnel deployed in UK operational area despite funded offering
-- ISO documentation backlog requires systematic reformatting before compliance claims can be made
+- Process documentation exists but is not in ISO format, so Janus cannot benchmark against the standard or claim conformance - which is what gates the larger clients. (owner: @bonaventure-wong)
+- Technical hiring into Dubai has stalled because of Middle East conflict coverage, holding up the build-out of the technical team. (owner: @bonaventure-wong)
+- The UK launch is funded and operationally ready but has nobody to deploy there, and still needs local regulatory and security requirements mapped into the company's governance standard. (owner: @bonaventure-wong)
 
 ## Tool mentions
 
-- [[ai-agents-for-data-collection-and-service-delivery]] — AI agents for data collection and service delivery
-- [[slack-metadata-time-date-user-id-for-tool-evaluation]] — Slack metadata (time, date, user ID) for tool evaluation
-- [[local-models-deployed-at-market-level-singapore-model-exampl]] — Local models deployed at market level (Singapore model example)
-- [[knowledge-base-and-documentation-systems]] — Knowledge base and documentation systems
+- [[slack]] — cited as a richer input channel for agent workflows because its metadata carries time, date and user ID alongside the content
 
 ## Topics
 
-- ISO compliance and information management systems
-- Data sovereignty and privacy-first architecture
-- AI agents as a service (cloud offering)
-- Hybrid consulting arrangement (onsite + remote)
-- Geographic pivot from UAE to Singapore and Asia
-- Data rating concept for financial transparency
-- Building regulatory relationships on standards
+- iso-compliance
+- data-sovereignty
+- ai-agent-as-a-service
+- singapore-pivot
+- hybrid-engagement
+- tech-hiring
+- data-rating
+- regulatory-engagement
 
 ## Related
 
-- Concept: [[iso-compliance]] — bottleneck is the ISO stuff — documenting processes...ISO conformant
-- Person: [[michael-bruck]] — get Michael (head of AI office) to talk to you
+- Person: [[michael-bruck]] — named as head of the AI office and the person Bonaventure will put in front of Christophe; mentioned in the third person, not a participant in this call
+- Vendor: [[shangri-la]] — named as a Singapore proof-of-concept target after the move out of the UAE
+- Vendor: [[capitaland]] — named as a Singapore proof-of-concept target after the move out of the UAE
+- Vendor: [[ascott]] — named as a Singapore proof-of-concept target after the move out of the UAE
+- Vendor: [[frasers-property]] — named as a Singapore proof-of-concept target after the move out of the UAE
+- Vendor: [[keppel]] — cited as the Singapore sovereign-fund-scale client archetype that would ask whether the data behind decisions is AAA
+- Vendor: [[adia]] — cited alongside Keppel as an asset owner whose managed malls generate the data used for financial decisions
 
 ---
 
@@ -113,7 +143,14 @@ Bonaventure Wong and Christophe Lai Wai discussed a prospective hybrid consultin
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK)
 
-## People review
-Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
-
-- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.93
+- Rationale: The v5 re-parse and its already-applied vault state (decisions, action items, lesson, questions, concepts, vendor stubs) check out against the raw transcript line by line: the Speakers line is only Bonaventure Wong and Christophe Lai Wai, Michael Bruck is referred to only in the third person ('I'll get Michael also talk to you, who's our head of our AI office') and was correctly dropped from attendees to related[], Theresa Wong is correctly excluded despite being a calendar invitee, audience=department is correct (routine external BD call, no board/investor/legal/personnel content), and all three surviving action items are explicit first-person commitments with owner+object+outcome. The only gap is a stale, generic person stub that should be enriched now that the transcript gives a clear role.
+- Transcript coverage: full
+- Applied:
+  - linked people/christophe-lai-wai.md to sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md
+- Recommended knowledge updates:
+  - enrich_existing: people/christophe-lai-wai (0.9)
+- Review required:
+  - ambiguous_source: sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md - Three transcript fragments remain unresolved and should stay unresolved rather than be guessed at in a later pass: (1) 'well, John Lucas coming back' at 35:23 with no surrounding context - could be a name, a mis-transcription, or a reference to the earlier unnamed mutual friend; (2) the 'common friend' returning from Saudi to Dubai is never named; (3) the firm he is rejoining is transcribed as 'Kirsner', which does not match any known vault entity. No person or vendor page should be created from any of these without a curator confirming a referent.

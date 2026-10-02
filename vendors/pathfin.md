@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-26-90-day-plan-presentation-jon-austin]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,3 +20,4 @@ In that context, MAS offered to sponsor Janus to get validated in the REIT space
 ## Sources
 
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`

@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-03-emma-mccall]
+sources: [2026-06-10-janus-obsidian-ai-architecture, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-06-03-emma-mccall, 2026-05-20-adia-wanda, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
 related: []
 captured_by: claude
 ---
@@ -38,3 +38,5 @@ It reframes Janus's AI investment as a second revenue line beyond real-estate op
 ## Sources
 
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`

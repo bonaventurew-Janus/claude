@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-22-stanley]
+sources: [2026-05-22-stanley, 2026-06-01-townhall]
 related: []
 ---
 
@@ -33,3 +33,7 @@ It is Janus's core market-entry sequencing logic: rather than selling market-by-
 - `sources/meetings/2026-05-22-stanley.md`
 
 ## Related
+
+## Sources
+
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

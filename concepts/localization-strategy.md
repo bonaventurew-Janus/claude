@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript]
+sources: [2026-04-13-marketing-onboarding-go-to-market-strategy, recording-102-transcript, 2026-06-01-townhall]
 related: []
 captured_by: claude
 ---
@@ -34,3 +34,7 @@ It is the operating model behind Janus's country-by-country expansion (Singapore
 - `people/bonaventure-wong/sources/laptop/notes/recording-102-transcript.md`
 
 ## Related
+
+## Sources
+
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

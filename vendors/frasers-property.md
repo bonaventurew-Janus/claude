@@ -6,7 +6,7 @@ created: 2026-07-27
 updated: 2026-07-27
 status: active
 confidence: low
-sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
+sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-06-03-singapore-mas-pathfin-ai-programme, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`

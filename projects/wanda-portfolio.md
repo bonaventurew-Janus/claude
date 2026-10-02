@@ -7,7 +7,7 @@ updated: 2026-06-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-09-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,3 +42,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

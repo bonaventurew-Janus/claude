@@ -7,7 +7,7 @@ updated: 2026-09-26
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-04-townhall, 2026-05-11-townhall]
+sources: [2026-05-04-townhall, 2026-05-11-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ No projects, decisions, or vendors are attributed to him in the available source
 
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`

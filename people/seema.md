@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-05-11-townhall]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-05-11-townhall, 2026-06-03-singapore-mas-pathfin-ai-programme]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,5 @@ On 2026-05-11, Seema was named as Janus's incoming chief legal officer, expected
 
 - [[2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+  - Evidence: - Frasers Centrepoint, CapitaLand Investment and Hong Leong - plus Emma starting 29 June, Seema on 1 July and Matthew picking up local legwork, were named as the capacity that make

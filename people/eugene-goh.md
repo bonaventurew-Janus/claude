@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [janus-project-handover, janus-knowledge-handover, 2026-04-29-joyce-call, janus-thread-handoff]
+sources: [janus-project-handover, janus-knowledge-handover, 2026-04-29-joyce-call, janus-thread-handoff, 2026-06-03-singapore-mas-pathfin-ai-programme]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ External contact — a regulatory/government relationship, not an internal teamm
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
 - [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
   - Evidence: **Will** — BD. **Ned Lowe** — MISSION+ (CTO search partner). **Mohamed** — EY/legal. - **Eugene Goh** — MAS Deputy Director (existing relationship). - **Keppel Corporation** — anch
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`

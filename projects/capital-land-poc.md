@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [capitaland-singapore-ai-buildings, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
+sources: [capitaland-singapore-ai-buildings, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,4 @@ Prove out Janus's device-control and AI reporting capability on a CapitaLand bui
 - [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
+- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

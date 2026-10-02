@@ -7,7 +7,7 @@ updated: 2026-09-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-26-90-day-plan-presentation-jon-austin]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-06-03-singapore-mas-pathfin-ai-programme]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,4 @@ As of 2026-07-13, the launch is active and in its legal/contracting phase:
 ## Sources
 
 - [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`

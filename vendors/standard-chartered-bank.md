@@ -6,7 +6,7 @@ created: 2026-06-09
 updated: 2026-06-09
 status: active
 confidence: low
-sources: [2026-06-09-finance]
+sources: [2026-06-09-finance, 2026-05-24-global-commercial-structure-country-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,3 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[2026-05-24-global-commercial-structure-country-hiring]] — `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`

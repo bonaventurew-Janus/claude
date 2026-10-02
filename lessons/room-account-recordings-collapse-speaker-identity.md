@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
-sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md, sources/meetings/2026-06-08-townhall.md]
-related: [prime-radiant, fireflies, raw-transcript-over-vendor-summary, 2026-09-11-pj-platform-design-call-abandoned, 2026-04-08-it-ops-approval-request-candidate-assessment, 2026-06-08-townhall]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md, sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md, sources/meetings/2026-06-08-townhall.md, sources/meetings/2026-06-09-it-meeting.md]
+related: [prime-radiant, fireflies, raw-transcript-over-vendor-summary, 2026-09-11-pj-platform-design-call-abandoned, 2026-04-08-it-ops-approval-request-candidate-assessment, 2026-06-08-townhall, 2026-06-09-it-meeting]
 confidence: high
 ---
 

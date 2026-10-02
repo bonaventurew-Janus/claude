@@ -7,7 +7,7 @@ updated: 2026-05-20
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close]
+sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-06-03-singapore-mas-pathfin-ai-programme, 2026-06-01-townhall, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-05-20-adia-wanda]
 related: [vault-maintenance-review]
 audience: department
 captured_by: bonaventure-wong
@@ -48,3 +48,7 @@ Answer is required:
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
 - [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

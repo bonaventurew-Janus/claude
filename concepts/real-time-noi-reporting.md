@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-14-adia, sgreit-starhill-global-reit-real-time-financial-data-flow-de, noi-transparency-dashboard-standalone]
+sources: [2026-05-14-adia, sgreit-starhill-global-reit-real-time-financial-data-flow-de, noi-transparency-dashboard-standalone, 2026-06-02-round-hill-capital-next-steps]
 related: []
 captured_by: claude
 ---
@@ -36,3 +36,7 @@ It is the strategic pitch used to open sovereign and institutional capital relat
 - `people/bonaventure-wong/sources/laptop/html/noi-transparency-dashboard-standalone.md`
 
 ## Related
+
+## Sources
+
+- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

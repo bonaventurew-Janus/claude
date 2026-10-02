@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-06-02-round-hill-capital-next-steps]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ As of 2026-06-11, Tom France was reported to have refused even a discovery call 
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
 - [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
 - [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
+- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

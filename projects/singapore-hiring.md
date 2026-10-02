@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, sg-health-accident-insurance-final-recommendation-aia, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-06-08-townhall]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, sg-health-accident-insurance-final-recommendation-aia, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-06-08-townhall, 2026-05-24-global-commercial-structure-country-hiring]
 related: [hire-head-of-commercial-singapore, sector-driven-commercial-directors, two-pillar-org-structure, lead-with-financial-data-layer, singapore-market-entry]
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,4 @@ As of 2026-06-09 there is an updated JD ([[country-head-of-commercial-jd]]). Not
 - [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
 - [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[2026-05-24-global-commercial-structure-country-hiring]] — `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`

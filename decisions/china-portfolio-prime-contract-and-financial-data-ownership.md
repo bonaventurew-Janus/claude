@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
+sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
 related: [persagy]
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Persagy has the team on the ground and owns operations, but owning the contract 
 ## Sources
 
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

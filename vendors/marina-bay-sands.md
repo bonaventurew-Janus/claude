@@ -6,7 +6,7 @@ created: 2026-09-28
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-09-28-singapore-market-entry-capital-update]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-01-townhall, 2026-10-01-singapore-market-entry-advisory-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
 
 ---
 

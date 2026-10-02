@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Steve G, steveg]
-sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-11-pj-platform-design-call-abandoned, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,6 +53,4 @@ Appears only in office-of-ceo meetings as an internal technical hire on the BIM/
 - [[2026-09-09-platform-direction]] — `sources/meetings/2026-09-09-platform-direction.md`
   - Evidence: # Platform direction **Date:** 2026-09-09 **Attendees:** Bonaventurew, Euclidw, Steveg, Rosaw, JDG-CR01 **Duration:** 12 min > This meeting has no transcript available in Fire
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-- [[2026-09-11-pj-platform-design-call-abandoned]] — `sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md`
-  - Evidence: . The first four minutes were spent waiting while the people in the Dubai room looked for Steve G, who had been unreachable since that morning; the remote participant concluded the
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`

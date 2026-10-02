@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-10-finance-budget-entity-structure-review]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-10-finance-budget-entity-structure-review, 2026-06-01-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -53,3 +53,4 @@ In the 2026-07-10 finance/entity-structure review, he is separately confirmed as
 - [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
 - [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
 - [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

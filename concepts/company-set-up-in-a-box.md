@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-22-bonaventure-andrew, 2026-06-04-singapore-setup-in-a-box, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
+sources: [2026-05-22-bonaventure-andrew, 2026-06-04-singapore-setup-in-a-box, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-06-01-townhall]
 related: [singapore-bank-account]
 ---
 
@@ -38,3 +38,7 @@ Janus is deliberately expanding market-by-market (Singapore, UK, and beyond), an
 ## Related
 
 - [[singapore-bank-account]]
+
+## Sources
+
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

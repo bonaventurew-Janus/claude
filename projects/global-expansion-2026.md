@@ -7,7 +7,7 @@ updated: 2026-06-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-06-11-ai-native-stack-intro-jono-austin]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-11-meeting-discussion-with-jon, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-06-01-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
 - [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
 - [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
+- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

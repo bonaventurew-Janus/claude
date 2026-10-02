@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-16-country-head-commercial-sg-first-interview]
+sources: [2026-07-16-country-head-commercial-sg-first-interview, 2026-10-01-singapore-market-entry-advisory-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ As of 2026-07-16, Keppel South Central was described as roughly 20% occupied and
 ## Sources
 
 - [[2026-07-16-country-head-commercial-sg-first-interview]] — `sources/meetings/2026-07-16-country-head-commercial-sg-first-interview.md`
+- [[2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`

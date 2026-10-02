@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: []
+sources: [2026-05-20-adia-wanda]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,7 @@ The figure is not operating savings (those are ~213M yuan / $46M); the $900M is 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

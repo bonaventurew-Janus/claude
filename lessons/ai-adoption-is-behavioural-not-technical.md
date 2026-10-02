@@ -3,14 +3,14 @@ type: lesson
 title: "AI transformation is gated by adoption behaviour, not model capability"
 slug: ai-adoption-is-behavioural-not-technical
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-10-02
 captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-04-catch-up-am]
-related: []
+related: [ai-certification-program, ai-native-office]
 confidence: high
 ---
 
@@ -35,6 +35,11 @@ Lead every Janus adoption engagement, internal and client-side, with the displac
 ## Watch for
 
 The counter-message can curdle into a threat and harden resistance rather than dissolve it. Watch for the point Bonaventure named, where 'we help them get over this' becomes 'enough is enough, move on' - past that line you are managing attrition, not adoption. Also watch for the reverse failure: assuming a high-adoption market like Asia needs no change management at all.
+
+## Related
+
+- [[ai-certification-program]] - the certification-and-progression mechanism this lesson prescribes for making adoption raise an individual's market value
+- [[ai-native-office]] - the internal adoption programme the same displacement-first framing applies to
 
 ## Source
 

@@ -7,7 +7,7 @@ updated: 2026-06-05
 departments: [it-ops, marketing, office-of-ceo, pm]
 status: resolved
 owner: andrew-soane
-sources: [2026-06-05-round-hill-fairfax-revised-deck]
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-02-round-hill-capital-next-steps]
 related: []
 audience: department
 sensitivity: dept
@@ -40,3 +40,4 @@ The client tracks only NOI and IRR, both of which are periodically modelled figu
 ## Sources
 
 - [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
+- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

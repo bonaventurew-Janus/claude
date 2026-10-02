@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-06-10-bitdeer-ai-data-centre-conversion]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-06-10-bitdeer-ai-data-centre-conversion, 2026-06-02-round-hill-capital-next-steps]
 related: []
 captured_by: claude
 ---
@@ -34,3 +34,7 @@ It is a named, quantified pillar of Janus's outcome-based pricing pitch — cite
 - `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
 
 ## Related
+
+## Sources
+
+- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`
