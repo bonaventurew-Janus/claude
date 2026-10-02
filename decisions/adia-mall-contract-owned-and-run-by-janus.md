@@ -3,18 +3,17 @@ type: decision
 title: "The ADIA mall contract is owned and run by Janus, with the sister company kept to a minimum"
 slug: adia-mall-contract-owned-and-run-by-janus
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-10-02
 departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: []
+related: [book-500-mall-contract-in-uae-entity, adia-partnership]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # The ADIA mall contract is owned and run by Janus, with the sister company kept to a minimum
 
 ## Decision

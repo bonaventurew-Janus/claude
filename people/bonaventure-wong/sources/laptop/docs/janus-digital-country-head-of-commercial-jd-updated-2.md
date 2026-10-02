@@ -17,9 +17,9 @@ extracted_at: '2026-06-09T08:03:52Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-country-head-of-commercial-jd-updated'
 language: en
-related: ["janus-digital-country-head-of-commercial-jd-updated"]
+related: [janus-digital-country-head-of-commercial-jd-updated, head-of-commercial-financial-data-profile, hire-head-of-commercial-singapore]
+updated: 2026-10-02
 ---
-
 # Downloads — Janus_Digital_Country_Head_of_Commercial_JD_Updated
 
 _Extracted from `Downloads/Janus_Digital_Country_Head_of_Commercial_JD_Updated.docx` on 2026-06-09._

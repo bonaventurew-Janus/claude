@@ -3,18 +3,17 @@ type: decision
 title: Transfer delivery work to certified client teams rather than scaling Janus delivery
 slug: client-enablement-delivery-model
 created: 2026-06-29
-updated: 2026-06-29
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [certification-not-training, certification-programme, client-owned-platform-powered-by-janus]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Transfer delivery work to certified client teams rather than scaling Janus delivery
 
 ## Decision

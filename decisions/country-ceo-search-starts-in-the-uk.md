@@ -3,13 +3,13 @@ type: decision
 title: Start the country-CEO search in the UK
 slug: country-ceo-search-starts-in-the-uk
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]
-related: []
+related: [uk-becomes-primary-market-over-singapore, joyce-woo-moves-to-investor-relations]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

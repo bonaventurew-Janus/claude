@@ -3,18 +3,17 @@ type: decision
 title: Apps handed to IT must ship with install and usage docs and a policy check
 slug: app-handover-requires-docs-and-policy-check
 created: 2026-05-25
-updated: 2026-05-25
+updated: 2026-10-02
 departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-05-25-it-meeting]
-related: []
+related: [remove-and-reonboard-unapproved-slack-app, internal-tool-handover-is-a-one-page-install-guide, it-signoff-gate-for-internal-software-builds]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Apps handed to IT must ship with install and usage docs and a policy check
 
 ## Decision

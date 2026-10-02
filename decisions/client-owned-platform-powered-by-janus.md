@@ -3,13 +3,13 @@ type: decision
 title: "Position engagements as the client's own platform, powered by Janus"
 slug: client-owned-platform-powered-by-janus
 created: 2026-07-13
-updated: 2026-07-13
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
-related: []
+related: [keppel-powered-by-janus-engine-model, keppel-as-white-label-technology-partner, client-enablement-delivery-model]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

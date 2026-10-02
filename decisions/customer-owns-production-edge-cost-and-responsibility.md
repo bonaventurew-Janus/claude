@@ -3,13 +3,13 @@ type: decision
 title: "Production edge hardware is the customer's cost and responsibility"
 slug: customer-owns-production-edge-cost-and-responsibility
 created: 2026-07-21
-updated: 2026-07-21
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-07-21-cto-update-aws-security-and-cost-review]
-related: []
+related: [edge-infrastructure-responsibility-sits-with-operator, in-country-data-and-model-localisation-posture]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

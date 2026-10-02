@@ -3,18 +3,17 @@ type: decision
 title: "Persagy owns the China operating layer, Janus owns the IC layer"
 slug: china-operating-layer-persagy-ic-layer-janus
 created: 2026-05-25
-updated: 2026-05-25
+updated: 2026-10-02
 departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [persagy, lead-with-financial-data-layer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Persagy owns the China operating layer, Janus owns the IC layer
 
 ## Decision

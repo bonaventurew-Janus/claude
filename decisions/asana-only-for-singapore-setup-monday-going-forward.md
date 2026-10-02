@@ -3,18 +3,17 @@ type: decision
 title: Keep Asana only for the Singapore setup-in-a-box board; everything else on Monday
 slug: asana-only-for-singapore-setup-monday-going-forward
 created: 2026-05-25
-updated: 2026-05-25
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
-related: []
+related: [asana-not-ai-tool-excluded-from-registry, tool-evaluation-gate-before-adoption]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Keep Asana only for the Singapore setup-in-a-box board; everything else on Monday
 
 ## Decision

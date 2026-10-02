@@ -17,9 +17,9 @@ extracted_at: '2026-06-08T20:49:17Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-slack-community-manager-jd'
 language: en
-related: ["janus-digital-slack-community-manager-jd-1"]
+related: [janus-digital-slack-community-manager-jd-1, slack-community-manager-dubai-onsite-first, hire-slack-specialist-it-stays-on-infrastructure]
+updated: 2026-10-02
 ---
-
 # Janus_Digital_Slack_Community_Manager_JD
 
 _Extracted from `Downloads/Janus Slack Download/Janus_Digital_Slack_Community_Manager_JD.docx` on 2026-06-08._

@@ -9,7 +9,8 @@ audience: department
 dept_scope: [office-of-ceo]
 sensitivity: dept
 sources: [competitor-charts-v3-scoring-evidence-internal, janus-competitor-charts-article]
-updated: 2026-09-27
+updated: 2026-10-02
+related: [fifth-dimension-competitive-analysis]
 ---
 # Scoring brief — Janus Digital competitor comparison v3 (20 Sep 2026)
 

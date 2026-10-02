@@ -8,8 +8,8 @@ sensitivity: dept
 stub: false
 sources: [2026-08-24-crm-rollout-marketing-priority-reset, 2026-04-21-marketing-brand-positioning-messaging]
 captured_by: bonaventure-wong
-related: [andrew-soane]
-updated: 2026-09-28
+related: [andrew-soane, crm-as-single-source-of-truth-for-client-data, no-new-crm-licences-until-capture-proves-value]
+updated: 2026-10-02
 ---
 # Crm
 

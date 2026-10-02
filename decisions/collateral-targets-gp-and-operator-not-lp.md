@@ -3,13 +3,13 @@ type: decision
 title: "Collateral addresses GPs and asset operators, not LPs"
 slug: collateral-targets-gp-and-operator-not-lp
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: []
+related: [sell-to-fund-managers-not-facility-managers, fund-and-asset-managers-as-primary-gtm]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

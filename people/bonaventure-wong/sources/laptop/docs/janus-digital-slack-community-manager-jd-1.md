@@ -17,7 +17,8 @@ extracted_at: '2026-06-08T20:49:17Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-slack-community-manager-jd-1'
 language: en
-related: [vault-maintenance-review]
+related: [vault-maintenance-review, slack-community-manager-dubai-onsite-first, hire-slack-specialist-it-stays-on-infrastructure]
+updated: 2026-10-02
 ---
 # Janus_Digital_Slack_Community_Manager_JD (1)
 

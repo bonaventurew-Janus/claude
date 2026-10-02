@@ -3,13 +3,13 @@ type: decision
 title: Build AI-native with no legacy services business unit
 slug: ai-native-no-legacy-services-unit
 created: 2026-03-05
-updated: 2026-09-28
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+related: [ai-native, janus-positions-as-data-company-not-consultancy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

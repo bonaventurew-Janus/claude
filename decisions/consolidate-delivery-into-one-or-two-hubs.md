@@ -3,13 +3,13 @@ type: decision
 title: "Consolidate Delivery Into One or Two Hubs"
 slug: consolidate-delivery-into-one-or-two-hubs
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
-related: []
+related: [retain-uae-entity-and-revisit-in-a-year, no-on-premise-deployment-red-line]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

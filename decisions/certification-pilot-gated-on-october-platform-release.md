@@ -3,18 +3,17 @@ type: decision
 title: Run the certification pilot only on the October platform release
 slug: certification-pilot-gated-on-october-platform-release
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: emma-mccall
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [certification-not-training, certification-programme, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Run the certification pilot only on the October platform release
 
 ## Decision

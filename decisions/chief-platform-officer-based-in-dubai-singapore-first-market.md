@@ -3,18 +3,17 @@ type: decision
 title: Chief Platform Officer role is based in Dubai with Singapore as the first market
 slug: chief-platform-officer-based-in-dubai-singapore-first-market
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+related: [steve-gray, steve-owns-customer-facing-platform-and-bim-funnel, steve-gray-owns-ui-ux-and-data-presentation-layer]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Chief Platform Officer role is based in Dubai with Singapore as the first market
 
 ## Decision

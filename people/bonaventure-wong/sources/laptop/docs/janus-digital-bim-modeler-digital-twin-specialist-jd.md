@@ -17,7 +17,8 @@ extracted_at: '2026-06-08T20:49:16Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-bim-modeler-digital-twin-specialist-jd'
 language: en
-related: [vault-maintenance-review]
+related: [vault-maintenance-review, janus-builds-client-bim-model-in-house, outsource-bim-modelling-for-pocs]
+updated: 2026-10-02
 ---
 # Janus_Digital_BIM_Modeler_Digital_Twin_Specialist_JD
 

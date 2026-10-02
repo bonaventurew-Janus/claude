@@ -3,18 +3,17 @@ type: decision
 title: "Fund country-CEO stock options from Janus's own equity, not the local 10%"
 slug: country-ceo-options-funded-from-janus-equity-not-local-ten-percent
 created: 2026-02-19
-updated: 2026-02-19
+updated: 2026-10-02
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [cap-local-market-equity-dilution-at-ten-percent, per-market-local-entity-fundraising, global-equity-on-cayman-local-equity-on-local-entity]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Fund country-CEO stock options from Janus's own equity, not the local 10%
 
 ## Decision
