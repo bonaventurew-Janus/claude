@@ -3,13 +3,16 @@ type: question
 title: "At what point, and at what capital cost, should Janus restructure to meet the Si"
 slug: at-what-point-and-at-what-capital-cost-should-janus-restructure-to-meet
 created: 2026-09-28
-status: open
+status: resolved
 audience: department
 captured_at: "2026-09-28T08:19:34.828437+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-09-28-singapore-market-entry-capital-update]
 related: []
+updated: 2026-10-02
+resolved_at: 2026-10-02
+resolved_by: evolution-pass
 ---
 
 # At what point, and at what capital cost, should Janus restructure to meet the Singapore 30% local-shareholding and half-million-dollar paid-up capital thresholds?
@@ -32,7 +35,13 @@ A decision with a trigger condition and an estimated capital requirement, ideall
 
 ## Answer
 
-Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator input.
+Settled on 2026-09-28: Janus does not restructure now. The capital cost is already quantified - the Singapore Business Federation requires paid-up capital above SGD 500,000, and ASME, IMDA and SMU each require at least 30% local shareholding. Bonaventure Wong decided to defer on the grounds that Janus cannot attract even one percent of local investment at this juncture, and to reposition the pitch as a 24-person global team with a Singapore office instead. The accepted cost is deferred access to government-linked platforms, so Singapore go-to-market runs through private and corporate channels for now. No dated trigger was set - the stated trigger is only 'when the time comes' - so the timing half of the question is an owner decision for Joyce Woo rather than a gap in the record.
+
+### Evidence
+
+- [[defer-singapore-local-shareholding-restructure]] - `decisions/defer-singapore-local-shareholding-restructure.md`
+- [[singapore-market-access-gated-on-local-shareholding]] - `lessons/singapore-market-access-gated-on-local-shareholding.md`
+- [[2026-09-28-singapore-market-entry-capital-update]] - `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
 
 ## Sources
 
