@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-2, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-06-12-druul-proposals-reit-bd, druul-creative-topics, druul-creative-presentation-ce8ea09f-9bbf, druul-2, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,4 @@ As of 2026-09-15, active. On 2026-06-12 Bonaventure Wong and Andrew Soane conver
 - [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
 - [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

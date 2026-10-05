@@ -10,7 +10,7 @@ sources: [2026-10-01-singapore-market-entry-advisory-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
 stub_fill_body_sha: 9c3abbec35ef24a1
 ---

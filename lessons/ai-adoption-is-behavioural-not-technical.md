@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-04-catch-up-am]
-related: [ai-certification-program, ai-native-office]
+related: []
 confidence: high
 ---
 
@@ -38,8 +38,6 @@ The counter-message can curdle into a threat and harden resistance rather than d
 
 ## Related
 
-- [[ai-certification-program]] - the certification-and-progression mechanism this lesson prescribes for making adoption raise an individual's market value
-- [[ai-native-office]] - the internal adoption programme the same displacement-first framing applies to
 
 ## Source
 

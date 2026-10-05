@@ -25,7 +25,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, topic_merge"
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 ---
 
@@ -171,7 +171,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KNRD5VP2K259RSHGXG
   - linked decisions/pause-uae-market.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
   - linked decisions/ai-native-buy-existing-models-not-build.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
   - linked decisions/slack-community-manager-dubai-onsite-first.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
-  - held people/mohammad-shahbaz-alam for review (identity unconfirmed)
+  - linked people/mohammad-shahbaz-alam.md to sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md
 - Recommended knowledge updates:
   - create_candidate: projects/uae-market-entry (0.55)
   - link_only: decisions/pause-uae-market (0.9)

@@ -6,7 +6,7 @@ created: 2026-06-02
 updated: 2026-06-02
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by:
 sources: [2026-06-02-round-hill-capital-next-steps]

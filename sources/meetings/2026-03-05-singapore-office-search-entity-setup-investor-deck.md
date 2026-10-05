@@ -31,7 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 digest_body_sha: 91f284120b3ad6a6
 ---
 
@@ -231,7 +231,6 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8
 - Applied:
   - closed answered question questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore.md
   - linked people/gwendolin-lee.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
-  - held people/j-woo for review (identity unconfirmed)
   - linked people/joyce-woo.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
 - Recommended knowledge updates:
   - close_question: questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore (0.95)

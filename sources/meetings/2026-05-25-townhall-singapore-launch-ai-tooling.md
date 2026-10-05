@@ -9,8 +9,8 @@ attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, 
 duration_min: 79
 fireflies_id: 01KSEVE2J8Z4SXMJH648ECSM0B
 audience: org
-departments: [office-of-ceo, marketing, ai-office, hr, finance, it-ops, pm, training]
-dept_scope: [office-of-ceo, marketing, ai-office, hr, finance, it-ops, pm, training]
+departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-02T03:07:10Z"
@@ -28,12 +28,13 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-myjwoo, unidentified-spikez]
 merged_speaker_ids: [jdg-cr03 DXB Office (jdg-cr03@janusd.com)]
 people_binding_sha: 9d994f4cc872f919
-meeting_qa_at: 2026-10-02T03:18:13Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_blocked_count: 8
 meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
+reparse_requested: people-labels
 digest_body_sha: 6e678aca23864fbb
 ---
 

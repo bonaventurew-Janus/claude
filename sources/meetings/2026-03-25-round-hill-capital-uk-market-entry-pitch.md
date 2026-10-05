@@ -22,7 +22,7 @@ action_items_count: 2
 confidence_overall: high
 original_title: Rhc
 related: [2026-03-25-rhc-janus]
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.9

@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Note: the vault already carries a separate, more detailed person page at [[matt-
 
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
   - Evidence: rincipal technologist, focused on platform stability, reliability, security and privacy), Matthew Castro Da Silva (talent acquisition specialist, first day, previously the SME for
+- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

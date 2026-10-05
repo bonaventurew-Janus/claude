@@ -6,7 +6,7 @@ created: 2026-06-01
 updated: 2026-06-01
 captured_by: bonaventure-wong
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-01-townhall]

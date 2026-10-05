@@ -29,7 +29,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "privacy, topic_merge"
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 digest_body_sha: 8284662456e86886
 ---
@@ -266,7 +266,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KNR92RN7Q8JZKKJ3AJ
   - linked decisions/defer-janus-logo-redesign-pending-exploration.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
   - linked decisions/marketing-runs-centrally-country-ceos-are-ambassadors.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
   - linked decisions/keppel-may-workshop-presented-by-ceo-or-marketing-lead.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
-  - held people/andrew-soane for review (identity unconfirmed)
+  - linked people/andrew-soane.md to sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md
 - Recommended knowledge updates:
   - archive_noise: decisions/pause-uae-market-redeploy-capital (0.85)
   - defer_review: decisions/focus-markets-uk-and-singapore (0.6)

@@ -10,7 +10,7 @@ sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
 stub_fill_body_sha: 0e7b61bdd69df6c2
 ---

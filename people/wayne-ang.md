@@ -7,8 +7,8 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
-related: []
+sources: [2026-04-21-associate-investment-banker-interview-wayne-ang, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md]
+related: [2026-04-21-associate-investment-banker-interview-wayne-ang]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

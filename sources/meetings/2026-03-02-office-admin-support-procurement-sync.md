@@ -21,7 +21,7 @@ decisions: [glassware-reprint-glass-one-as-approved-template, plant-maintenance-
 action_items_count: 5
 confidence_overall: medium
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.9
 meeting_qa_version: 1

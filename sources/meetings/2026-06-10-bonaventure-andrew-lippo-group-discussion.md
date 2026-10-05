@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane]
 duration_min: 35
 fireflies_id: 01KTQY5A187TDSZG4C0VEBESBP
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-02T03:07:13Z"
@@ -24,7 +24,7 @@ original_title: Bonaventure / Andrew - Lippo Group discussion
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c02916395e92ecd4
-meeting_qa_at: 2026-10-02T03:18:13Z
+meeting_qa_at: 2026-10-05T01:55:06Z
 meeting_qa_blocked_count: 4
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator

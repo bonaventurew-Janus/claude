@@ -3,7 +3,7 @@ type: person
 title: Mark
 slug: mark
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-10-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,33 @@ sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-bra
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-10-05
+stub_fill_body_sha: 1c92dd0fcebeb86a
 ---
 
 # Mark
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+As of 2026-09-28, Mark is the newly installed chairperson of the Singapore Business Federation (SBF).
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+External — Singapore Business Federation, one of the government-linked bodies (alongside ASME, IMDA and SMU) that gates local market access in Singapore on local-company status.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As SBF chairperson he controls eligibility and admission decisions for the federation. In this capacity he explained the eligibility blockers to [[joyce-woo]] — Singapore Business Federation membership requires paid-up capital above half a million Singapore dollars and at least 30% local shareholding, thresholds Janus does not meet.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's platform-listing proposal as part of [[singapore-market-entry]]. Bonaventure Wong's response was to defer any local-shareholding restructuring and instead reposition the Janus pitch as a 24-person global team with a Singapore office, rather than pursue SBF membership further in the near term.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[singapore-market-entry]] — the project whose platform-listing route Mark's SBF decision blocked.
+- [[joyce-woo]] — Janus's Singapore country lead, who raised the SBF eligibility blockers after meeting Mark.
+- [[bonaventure-wong]] — decided to defer restructuring rather than pursue SBF membership after this blocker surfaced.
 
 ## Sources
 

@@ -4,7 +4,7 @@ title: Fix naming conventions before submitting the ISO application
 slug: fix-naming-conventions-before-iso-application
 created: 2026-05-25
 updated: 2026-05-25
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

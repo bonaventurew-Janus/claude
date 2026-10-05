@@ -29,7 +29,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 reparse_requested: people-labels
 digest_body_sha: 37e3d70226a0d882
 ---
@@ -178,8 +178,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KJWBKP2QSRT933A4NF
 - Rationale: The parser digest (v5) is unusually thorough and already correctly matches the full 750-line raw transcript: the four decisions, four open questions, and two lessons it produced are not new candidates but already exist in the vault as fully-written pages sourced from this exact meeting, so no digest repair is needed. The QA-level issues found instead live at the vault-dedup layer, which the parser cannot see: two duplicate stub pages for the same external entities (Patrimium the vendor, and Richard Livingston the person), one generated-noise person stub for a boardroom device account, and one under-filled high-confidence external contact (Zaid Al-Qaimi) that this meeting gives enough evidence to enrich.
 - Transcript coverage: full
 - Applied:
-  - held people/zaid-al-qaimi for review (identity unconfirmed)
-  - held people/patrimium-boardroom for review (identity unconfirmed)
+  - linked people/zaid-al-qaimi.md to sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md
 - Recommended knowledge updates:
   - enrich_existing: people/zaid-al-qaimi (0.85)
   - archive_noise: people/patrimium-boardroom (0.85)

@@ -4,7 +4,7 @@ title: "Run the Keppel workshop with or without Wong Liang Kit's sponsorship"
 slug: run-keppel-workshop-regardless-of-sponsor-support
 created: 2026-05-25
 updated: 2026-05-25
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu

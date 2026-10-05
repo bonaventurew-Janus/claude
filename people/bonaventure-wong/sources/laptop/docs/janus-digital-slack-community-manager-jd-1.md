@@ -17,7 +17,7 @@ extracted_at: '2026-06-08T20:49:17Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-slack-community-manager-jd-1'
 language: en
-related: [vault-maintenance-review, slack-community-manager-dubai-onsite-first, hire-slack-specialist-it-stays-on-infrastructure]
+related: [slack-community-manager-dubai-onsite-first, hire-slack-specialist-it-stays-on-infrastructure]
 updated: 2026-10-02
 ---
 # Janus_Digital_Slack_Community_Manager_JD (1)
@@ -929,9 +929,3 @@ applications from candidates of all backgrounds who share our passion
 for transforming the built environment through aligned-incentive AI
 
 partnerships.
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-slack-community-manager-jd-1.md`
-
-Answer is required:

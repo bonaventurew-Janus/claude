@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, skill-3, skill-2, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, skill-3, skill-2, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
@@ -52,3 +52,4 @@ As of 2026-06-19, active. On 2026-06-17 Bonaventure Wong and Andrew Soane review
 - [[template-2]] — `people/bonaventure-wong/sources/laptop/html/template-2.md`
 - [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
 - [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

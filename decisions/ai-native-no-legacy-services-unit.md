@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: [ai-native, janus-positions-as-data-company-not-consultancy]
+related: [janus-positions-as-data-company-not-consultancy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

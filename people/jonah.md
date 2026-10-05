@@ -3,7 +3,7 @@ type: person
 title: Jonah
 slug: jonah
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-10-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,33 @@ sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-10-05
+stub_fill_body_sha: fe775976796fdc97
 ---
 
 # Jonah
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+Person stub. Surname not given in available sources.
 
 ## Role
 
-(Title, team, primary department.)
+Infrastructure and cybersecurity lead, joining Janus remotely from 1 October 2026 (as of the 2026-09-22 CEO finance review, this was a forward-looking onboarding plan rather than a confirmed start).
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Janus (internal hire). Only a first name is recorded in the source; no prior employer or vendor affiliation is documented.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Owns infrastructure and cybersecurity. The stated purpose of the hire is to decouple this function from the core delivery team, which at the time was a small, overstretched group holding most of the domain knowledge needed for delivery.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Internal teammate (planned). The onboarding was raised as a this-week action item by [[bonaventure-wong]] in the 2026-09-22 CEO-to-finance review, in the same meeting as the broader shift to remote-first hiring for delivery roles. No later meeting in the current sources confirms the 1 October start actually happened or describes Jonah's work after onboarding.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- No specific project, vendor, or decision links are established in current sources beyond the onboarding context above; revisit as more meetings reference Jonah directly.
 
 ## Sources
 

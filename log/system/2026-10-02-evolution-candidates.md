@@ -232,3 +232,7 @@ No candidates found.
 - `cto-priority-keppel-delivery-over-website-overhaul` (`decisions/cto-priority-keppel-delivery-over-website-overhaul.md`) missing: related
 - `customer-owns-production-edge-cost-and-responsibility` (`decisions/customer-owns-production-edge-cost-and-responsibility.md`) missing: related
 - `da-handled-without-joint-legal-meeting` (`decisions/da-handled-without-joint-legal-meeting.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

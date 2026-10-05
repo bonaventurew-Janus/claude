@@ -3,7 +3,7 @@ type: person
 title: Mathu
 slug: mathu
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-10-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,33 @@ sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-10-05
+stub_fill_body_sha: b451e961be8feb00
 ---
 
 # Mathu
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+External candidate for the [[singapore-engineering-hire]] role at Janus. Not a Janus employee as of 2026-04-27 — still in the hiring pipeline, pending a go/no-go decision.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Candidate based in Singapore; no employer or prior affiliation stated in the source. Org is otherwise unknown.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As part of the Singapore engineering hire process, Mathu was given four gap-targeted interview questions and returned a 17-page written response within a 48-hour window. The PJ lead's review and an AI check both scored the response well, judging it accurate, well-structured and logically sequenced.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Mathu is a candidate in the [[singapore-engineering-hire]] pipeline, discussed in the 2026-04-27 P-to-J transition CEO weekly meeting. Bonaventure Wong set the policy that AI-assisted answers are not penalized, but candidate comprehension must be proven via a recorded live walkthrough call before any offer decision. As of that meeting, Rosa Wu was tasked with running the recorded walkthrough call with Mathu and sending Bonaventure the four interview questions; the walkthrough's outcome was to feed a go/no-go hiring recommendation owned by Bonaventure Wong. No outcome of the walkthrough call is recorded in the available sources.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[singapore-engineering-hire]]
+- [[bonaventure-wong]] — final decision owner on the hire
+- [[rosa-wu]] — owns the walkthrough call and interview-question handoff
 
 ## Sources
 

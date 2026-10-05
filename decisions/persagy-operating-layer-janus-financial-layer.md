@@ -4,7 +4,7 @@ title: Fix Persagy as the operating data layer and Janus as the financial layer 
 slug: persagy-operating-layer-janus-financial-layer
 created: 2026-05-20
 updated: 2026-05-20
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

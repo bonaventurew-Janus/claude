@@ -9,8 +9,8 @@ attendees: [Bonaventure Wong, Andrew Soane, Rosa Wu, Euclid Wong, bonaventure-wo
 duration_min: 36
 fireflies_id: 01KS1XR2VVC18CM766ABX2DRG3
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-01T01:13:46Z"
@@ -27,6 +27,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rosa]
 people_binding_sha: d8489261db30b018
+reparse_requested: people-labels
 digest_body_sha: abbea316edcb5afa
 ---
 

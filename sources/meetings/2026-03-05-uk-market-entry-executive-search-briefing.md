@@ -21,7 +21,7 @@ decisions: [uk-market-spinout, uk-per-market-franchise-equity, in-country-data-a
 action_items_count: 3
 confidence_overall: high
 original_title: UK
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.75
@@ -180,8 +180,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KJYPRMMD02DHAZR266
 - Transcript coverage: full
 - Applied:
   - linked lessons/public-footprint-must-support-third-party-diligence.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
-  - held people/tracy-flowerday for review (identity unconfirmed)
-  - held people/alex-laurent for review (identity unconfirmed)
+  - linked people/tracy-flowerday.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
+  - linked people/alex-laurent.md to sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md
 - Recommended knowledge updates:
   - link_only: lessons/public-footprint-must-support-third-party-diligence (0.9)
   - enrich_existing: people/tracy-flowerday (0.85)

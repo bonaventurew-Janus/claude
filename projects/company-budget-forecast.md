@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-12-finance]
+sources: [2026-05-12-finance, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,4 @@ As of 2026-05-12, Ann Greed and Bonaventure Wong agreed the workbook's structure
 ## Sources
 
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

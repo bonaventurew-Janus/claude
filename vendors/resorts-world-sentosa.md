@@ -10,7 +10,7 @@ sources: [2026-10-01-singapore-market-entry-advisory-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
 stub_fill_body_sha: df898a7635ae7486
 ---
@@ -40,7 +40,6 @@ The lead depends entirely on the advisor making the introduction — the same me
 - [[keppel-south-central]] — reference account used throughout the same advisory meeting
 - [[changi-airport]], [[nus]], [[marina-bay-sands]], [[universal-studios-beijing]] — other Singapore targets named in the same meeting
 - [[sam-graham]] — advisor contact offered as an introduction route
-- [[outcome-based-pricing]] — the roughly 30/70 commercial model discussed in the same meeting
 
 ## Sources
 

@@ -6,7 +6,7 @@ created: 2026-05-25
 updated: 2026-10-02
 status: active
 owner: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
 related: []
 audience: department

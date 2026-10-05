@@ -9,8 +9,8 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: andrew-soane
-sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
-related: [andrew-soane, guildhall-agency]
+sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
+related: [andrew-soane, guildhall-agency, 2026-03-12-cmo-candidate-marketing-strategy-presentation]
 confidence: high
 ---
 

@@ -23,7 +23,7 @@ confidence_overall: high
 original_title: RHC / Janus
 related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-round-hill-capital-manchester-pitch-prep]
 child_meetings: [2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-round-hill-capital-manchester-pitch-prep]
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.88

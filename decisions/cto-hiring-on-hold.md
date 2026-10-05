@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-19-hr-weekly]
 related: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,7 @@ Bonaventure wants a banking-core CTO focused on data security, and that role onl
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

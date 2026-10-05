@@ -4,7 +4,7 @@ title: "Aim the Janus layer at the investment committee, not the board"
 slug: target-investment-committee-not-board
 created: 2026-05-20
 updated: 2026-05-20
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong

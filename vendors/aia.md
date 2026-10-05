@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [sg-health-accident-insurance-final-recommendation-aia, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
+sources: [sg-health-accident-insurance-final-recommendation-aia, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

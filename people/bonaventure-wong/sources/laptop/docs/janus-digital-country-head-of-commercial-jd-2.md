@@ -17,7 +17,7 @@ extracted_at: '2026-06-09T08:03:52Z'
 media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-country-head-of-commercial-jd'
 language: en
-related: [vault-maintenance-review, head-of-commercial-financial-data-profile, hire-head-of-commercial-singapore]
+related: [head-of-commercial-financial-data-profile, hire-head-of-commercial-singapore]
 updated: 2026-10-02
 ---
 # Downloads — Janus_Digital_Country_Head_of_Commercial_JD
@@ -1071,9 +1071,3 @@ applications from candidates of all backgrounds who share our passion
 for transforming the built environment through aligned-incentive AI
 
 partnerships.*
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-country-head-of-commercial-jd-2.md`
-
-Answer is required:

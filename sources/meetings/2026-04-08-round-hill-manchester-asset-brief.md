@@ -29,7 +29,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other"
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 digest_body_sha: e208ded339f1d283
@@ -155,8 +155,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284
 - Applied:
   - linked decisions/round-hill-manchester-pre-poc-scope.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
   - linked decisions/round-hill-manchester-data-questionnaire.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
-  - held people/rosa-wu for review (identity unconfirmed)
-  - held people/euclid-wong for review (identity unconfirmed)
+  - linked people/rosa-wu.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
+  - linked people/euclid-wong.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
 - Recommended knowledge updates:
   - link_only: decisions/round-hill-manchester-pre-poc-scope (0.97)
   - link_only: decisions/round-hill-manchester-data-questionnaire (0.95)

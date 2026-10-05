@@ -4,7 +4,7 @@ title: Keep one global subscription card instead of a Singapore-specific card
 slug: single-global-subscription-card-no-singapore-card
 created: 2026-05-25
 updated: 2026-05-25
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong

@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-08-iso-implentation, 2026-05-11-townhall, 2026-06-03-training-certification-design-market-update]
+sources: [2026-05-08-iso-implentation, 2026-05-11-townhall, 2026-06-03-training-certification-design-market-update, 2026-06-10-from-tacit-expertise-to-scalable-knowledge]
 related: []
 captured_by: claude
 ---
@@ -38,3 +38,4 @@ It is Janus's mechanism for turning day-to-day work (meetings, decisions, docume
 ## Sources
 
 - [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`

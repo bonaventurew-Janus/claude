@@ -40,3 +40,4 @@ It reframes Janus's AI investment as a second revenue line beyond real-estate op
 - [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
 - [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
 - [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

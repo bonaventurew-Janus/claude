@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-09-30
+updated: 2026-10-05
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -30,16 +30,13 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-ai-native-video-script.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-ai-software-engineer]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-ai-software-engineer.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-associate-investment-banker-reib]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-associate-investment-banker-reib.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-bim-modeler-digital-twin-specialist-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-bim-modeler-digital-twin-specialist-jd.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-technology-officer-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-chief-technology-officer-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-2]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-country-head-of-commercial-jd-2.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-infrastructure-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-infrastructure-jd.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-it-administration-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-it-administration-jd.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-human-resource-manager-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-human-resource-manager-jd.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-privacy-policy-combo]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-privacy-policy-combo.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-devops-engineer-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-devops-engineer-jd.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-project-manager-global-delivery-sg]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-project-manager-global-delivery-sg.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-slack-community-manager-jd-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-slack-community-manager-jd-1.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-solutions-architect-global-markets-sg]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-solutions-architect-global-markets-sg.md`
 - [[people/bonaventure-wong/sources/laptop/docs/janus-digital-value-realization-business-consultant-vrm-sg-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-value-realization-business-consultant-vrm-sg-1.md`
 - [[people/bonaventure-wong/sources/laptop/docs/reply-for-motcomb-estates]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-reply-for-motcomb-estates.md`
@@ -77,7 +74,6 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
 - [[presentations/how-janus-build-digital-twin]] - `review/orphans/presentations-how-janus-build-digital-twin.md`
 - [[presentations/janus-singapore-investor-one-pager]] - `review/orphans/presentations-janus-singapore-investor-one-pager.md`
-- [[vendors/cordell]] - `review/orphans/vendors-cordell.md`
 - [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
 - [[vendors/dubai-innovation-city]] - `review/orphans/vendors-dubai-innovation-city.md`
 - [[vendors/forester]] - `review/orphans/vendors-forester.md`

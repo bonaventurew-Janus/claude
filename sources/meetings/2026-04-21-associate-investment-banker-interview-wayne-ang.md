@@ -29,7 +29,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, topic_merge"
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 digest_body_sha: fd1c1a52d00647dc
@@ -196,7 +196,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KPG3VN7GMM0Y2SV48H
 - Transcript coverage: full
 - Applied:
   - linked decisions/wayne-advance-to-next-interview.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
-  - held people/wayne-ang for review (identity unconfirmed)
+  - linked people/wayne-ang.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
   - linked decisions/family-office-franchise-market-entry-model.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
   - linked concepts/outcome-based-pricing.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md
   - linked lessons/domain-translator-between-engineering-and-capital.md to sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md

@@ -4,7 +4,7 @@ title: Take eight WeWork desks in Singapore rather than two
 slug: singapore-wework-eight-desks
 created: 2026-05-25
 updated: 2026-05-25
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong

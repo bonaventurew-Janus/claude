@@ -27,7 +27,7 @@ merged_speaker_ids: [Stanley Wang]
 people_binding_sha: 68f36d03ac565d64
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-09-30T04:26:46Z
+meeting_qa_at: 2026-10-05T01:55:05Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
@@ -215,8 +215,6 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669
 - Quality score: 0.82
 - Rationale: The v5 digest is thorough and transcript-faithful on the two flagged items: the Alpen/Ahmed correction is verified correct against the raw transcript, and the DXB-room attribution is well hedged. Revise is warranted for three smaller issues: a duplicate open question that should link to two existing Keppel/Persagy transition questions instead of risking a third near-duplicate page, a pre-existing inconsistency in decisions/defer-ahmed-transition-six-months.md whose related field points at the wrong Ahmed stub, and a still-stub wanda-portfolio project page that should absorb this meeting's blocker/finding content.
 - Transcript coverage: full
-- Applied:
-  - held people/bonaventure-wong for review (identity unconfirmed)
 - Recommended knowledge updates:
   - enrich_existing: questions/how-does-the-keppel-relationship-transfer-contractually-from-persige-to (0.72)
   - create_candidate: questions/what-commercial-model-can-wanda-actually-afford-for-the-500-existing-plazas (0.78)

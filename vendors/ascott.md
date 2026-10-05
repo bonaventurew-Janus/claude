@@ -10,7 +10,7 @@ sources: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
 related: []
 audience: department
 captured_by: bonaventure-wong
-departments: []
+departments: [office-of-ceo]
 stub_filled_at: 2026-10-02
 stub_fill_body_sha: b333ff31bc2b0dff
 ---

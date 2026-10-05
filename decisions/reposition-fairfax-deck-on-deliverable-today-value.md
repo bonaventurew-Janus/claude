@@ -4,7 +4,7 @@ title: Lead the Fairfax deck with value Janus can deliver today
 slug: reposition-fairfax-deck-on-deliverable-today-value
 created: 2026-06-02
 updated: 2026-06-02
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by:

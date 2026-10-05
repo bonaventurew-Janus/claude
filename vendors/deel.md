@@ -6,7 +6,7 @@ created: 2026-05-19
 updated: 2026-05-19
 status: active
 confidence: low
-sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-04-06-ai-native-ceo]
+sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-05-05-singapore-market, 2026-05-04-townhall, 2026-04-27-marketing-ceo-go-to-market-sync, 2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-04-06-ai-native-ceo, 2026-05-19-hr-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
 - [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
 - [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

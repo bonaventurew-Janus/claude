@@ -4,7 +4,7 @@ title: Move all POCs from the UAE to Singapore
 slug: move-all-pocs-from-uae-to-singapore
 created: 2026-06-01
 updated: 2026-06-01
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
