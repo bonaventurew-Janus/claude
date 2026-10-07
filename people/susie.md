@@ -7,7 +7,7 @@ updated: 2026-09-15
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-12-finance, 2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-05-12-finance, 2026-05-19-p-to-j-transition-ceo-weekly-meeting, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Internal teammate, captured under the office-of-ceo department. Her backfill and
 
 - [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

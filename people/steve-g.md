@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Steve G, steveg]
-sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,4 @@ Appears only in office-of-ceo meetings as an internal technical hire on the BIM/
   - Evidence: # Platform direction **Date:** 2026-09-09 **Attendees:** Bonaventurew, Euclidw, Steveg, Rosaw, JDG-CR01 **Duration:** 12 min > This meeting has no transcript available in Fire
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
