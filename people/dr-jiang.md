@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-05-stanley]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-07-07-pag-wanda-commercial-ai-partnership-briefing, 2025-11-17-janus-digital-group-meeting, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-02-09-greece-market-entry-christos-vlachos, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-05-stanley, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,4 @@ As of 2026-07-07, Dr Jiang ran a live platform demo of the Janus Digital / Persa
 - [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

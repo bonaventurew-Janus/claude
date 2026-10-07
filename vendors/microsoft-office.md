@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-04-09-dubai-office-microsoft-license-approval, sources/meetings/2026-02-18-hiring-for-ai-native-office.md]
+sources: [2026-04-09-dubai-office-microsoft-license-approval, sources/meetings/2026-02-18-hiring-for-ai-native-office.md, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -21,3 +21,4 @@ The 2026-04-09 procurement discussion centred on buying Office/Windows licences 
 ## Sources
 
 - [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

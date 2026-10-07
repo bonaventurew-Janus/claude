@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-05-19-hr-weekly]
+sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-04-finance-entity-structure-funding-review, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-08-11-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-05-19-hr-weekly, 2026-06-16-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -69,3 +69,4 @@ Internal teammate — incoming/transitioning CTO, tracked as one of the senior-b
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
 - [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
 - [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

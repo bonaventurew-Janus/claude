@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
+people_review: pending
 ---
 
 # P to J Transition CEO Weekly
@@ -220,3 +221,9 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXZMHFW7FPQ6D0JW2REZ9PNR)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.

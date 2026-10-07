@@ -5,7 +5,7 @@ title: P to J CEO Weekly - Keppel Engine Positioning
 slug: 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning
 created: 2026-07-20
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02-dxb-office]
+attendees: [bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02]
 duration_min: 14
 fireflies_id: 01KXZKS4E779P0ATZ760W5K0K4
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:22:12Z"
+parsed_at: "2026-10-07T01:23:42Z"
 parser_version: 5
 summary: "A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's pending arrival, the Keppel POC close-out, the partnership model and the Dubai operations-and-reliability plan"
 topics: [keppel poc closure, janus as the engine positioning, steve onboarding, operations and reliability plan, production environment takeover, keppel partnership model, faq knowledge capture, speaker attribution defect]
@@ -23,18 +23,22 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
-meeting_qa_at: 2026-10-05T01:55:06Z
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: fc454fed22b30a49
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.87
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_status: awaiting-curator
+digest_body_sha: 2f981e0195ae0aab
 ---
 
 # P to J CEO Weekly - Keppel Engine Positioning
 
 **Date:** 2026-07-20
-**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02]]
 **Duration:** 14 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXZKS4E779P0ATZ760W5K0K4)
 

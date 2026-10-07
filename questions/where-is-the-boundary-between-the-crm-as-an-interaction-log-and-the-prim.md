@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
 captured_by: bonaventure-wong
-raised_by: michael-bruck
+raised_by:
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
+people_review: pending
 ---
 
 # Where is the boundary between the CRM as an interaction log and the Prime Radiant as the store of understanding, once a prospect converts into a delivery project?

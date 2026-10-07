@@ -25,7 +25,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
 meeting_qa_score: 0.87
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge

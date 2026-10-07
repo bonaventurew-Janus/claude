@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-16T14:21:35.743264+00:00"
 captured_by: bonaventure-wong
-raised_by: emma-mccall
+raised_by:
 sources: [2026-07-30-platform-delivery-team-role-definitions]
 related: []
+people_review: pending
 ---
 
 # What inputs will the in-house BIM modelling engine require, and how will that change what the Digitalization Engineer has to collect?

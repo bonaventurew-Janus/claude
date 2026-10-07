@@ -21,6 +21,7 @@ decisions: [remediate-aws-security-gaps-before-client-audit, singapore-first-the
 action_items_count: 7
 confidence_overall: high
 original_title: CTO update
+people_review: pending
 ---
 
 # CTO Update: AWS Security and Cost Review
@@ -174,3 +175,9 @@ First structured weekly CTO one-to-one between Jon Austin and Bonaventure Wong, 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXWFREXX5Y50C9F1TJS0XXXT)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

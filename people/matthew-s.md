@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -58,3 +58,5 @@ Touches Janus's hiring pipeline directly — the Singapore Country Head of Comme
   - Evidence: ore Country Head of Commercial Interview - Jan Lau **Date:** 2026-09-23 **Attendees:** matthews@janusd.com, bonaventurew@janusd.com, janlau90@gmail.com, [[jdg-cr01@janu
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
   - Evidence: eym@janusd.com]], matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, [[bonaventure-wong]], [[joyce-woo]], [[euclid-
+- [[2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`

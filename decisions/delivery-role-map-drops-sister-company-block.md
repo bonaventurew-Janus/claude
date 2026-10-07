@@ -6,7 +6,7 @@ created: 2026-07-30
 updated: 2026-07-30
 departments: [it-ops, office-of-ceo, pm, training]
 status: resolved
-owner: emma-mccall
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
 related: []
@@ -15,6 +15,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+people_review: pending
 ---
 # Sister-company block folded into the Janus delivery support team
 
@@ -32,7 +33,7 @@ How Janus engages its sister entity is an internal arrangement that partners and
 
 ## When
 
-2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[bonaventure-wong]] · owned by [[emma-mccall]]
+2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

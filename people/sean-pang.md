@@ -3,7 +3,7 @@ type: person
 title: Sean Pang
 slug: sean-pang
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-10-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,36 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-10-05
+stub_fill_body_sha: d07ce0dfdf648f70
 ---
-# Sean Pang
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Sean Pang
 
 ## Role
 
-(Title, team, primary department.)
+Operational excellence function at Keppel, per the meeting summary, which lists Sean Pang among the senior Keppel Real Estate / Keppel Urban Solutions attendees as "Sean Pang (operational excellence)". No more specific title is given in the source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Keppel Real Estate and Keppel Urban Solutions. Attended as part of the senior Keppel delegation led by [[wong-liang]], alongside Bryan Ong (digital), Shaw Xiao (China digital), [[chern-shiong-ng]], Sammie Zheng and [[diva-zhang]].
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The source tags Sean Pang's function as operational excellence but does not record any statement, finding, or action item attributed to him individually; the substantive discussion in this meeting was carried by Wong Liang Kit for Keppel and Bonaventure Wong for Janus Digital. As of 2026-06-25, no specific responsibility or decision authority beyond that functional tag is established.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External Keppel counterparty contact. Attended the 2026-06-25 first full introduction meeting between Janus Digital leadership ([[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]]) and Keppel's senior team, in which Keppel asked Janus to convert the [[keppel-south-central-poc]] into an outcome-based commercial proposal ([[keppel-south-central-as-outcome-based-pilot]]) and the two sides agreed to execute a mutual NDA under Singapore law ([[keppel-nda-executed-under-singapore-law]]) before opening their full technology stacks.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]]
+- [[keppel-south-central-poc]]
+- [[keppel-key-account]]
+- [[keppel-south-central-as-outcome-based-pilot]]
+- [[wong-liang]]
+- [[bonaventure-wong]]
 
 ## Sources
 

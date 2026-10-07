@@ -5,7 +5,7 @@ title: Steve Gray CPO Role and Outcome-Based Platform Pitch
 slug: 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch
 created: 2026-06-25
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, bonaventurew@janusd.com, wwgsteve@gmail.com, bonaventure-wong, steve-gray]
+attendees: [jdg-cr02, bonaventure-wong, steve-gray]
 duration_min: 47
 fireflies_id: 01KVYK8KY5WTF0SZN7K1A23D0E
 audience: department
@@ -24,12 +24,13 @@ original_title: Catch up
 related: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-10-steve-gray-role-platform-strategy-equity]
 child_meetings: [2026-07-10-steve-gray-role-platform-strategy-equity]
 people_review: pending
+participant_emails: [wwgsteve@gmail.com]
 ---
 
 # Steve Gray CPO Role and Outcome-Based Platform Pitch
 
 **Date:** 2026-06-25
-**Attendees:** [[jdg-cr02@janusd.com]], [[bonaventurew@janusd.com]], [[wwgsteve@gmail.com]], [[bonaventure-wong]], [[steve-gray]]
+**Attendees:** [[jdg-cr02]], [[bonaventure-wong]], [[steve-gray]]
 **Duration:** 47 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVYK8KY5WTF0SZN7K1A23D0E)
 
@@ -157,3 +158,8 @@ A 47-minute recruiting-and-strategy call between Bonaventure Wong (speaking from
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVYK8KY5WTF0SZN7K1A23D0E)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02@janusd.com: the page's parse named `bonaventure-wong`; it is `jdg-cr02`.

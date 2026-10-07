@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Keppel Deck - Discussion
 related: [2026-06-25-keppel-partnership-introduction-outcome-model]
 child_meetings: [2026-06-25-keppel-partnership-introduction-outcome-model]
+people_review: pending
 ---
 
 # Keppel Transition Deck Review
@@ -130,3 +131,11 @@ Bonaventure Wong reviewed a draft Keppel deck presented from the Dubai office ro
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVG18H447B0XZ9Y4K1FEJ14E)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr01` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.

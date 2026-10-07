@@ -5,7 +5,7 @@ title: Client Certification Programme Design Kickoff
 slug: 2026-06-29-client-certification-programme-design-kickoff
 created: 2026-06-29
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, bonaventure-wong, euclid-wong, emma-mccall, rosa-wu, lysander-liu]
+attendees: [euclid-wong, bonaventure-wong, emma-mccall, rosa-wu, lysander-liu]
 duration_min: 49
 fireflies_id: 01KW9DWNH7YYCAV42FGJF3P89V
 audience: department
@@ -22,7 +22,7 @@ action_items_count: 4
 confidence_overall: high
 original_title: "Jun 29, 02:13 PM"
 meeting_qa_score: 0.74
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
@@ -32,7 +32,7 @@ meeting_qa_blocked_on: "person_merge, topic_merge"
 # Client Certification Programme Design Kickoff
 
 **Date:** 2026-06-29
-**Attendees:** euclidw@janusd.com, [[bonaventure-wong]], [[euclid-wong]], [[emma-mccall]], [[rosa-wu]], [[lysander-liu]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[emma-mccall]], [[rosa-wu]], [[lysander-liu]]
 **Duration:** 49 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KW9DWNH7YYCAV42FGJF3P89V)
 

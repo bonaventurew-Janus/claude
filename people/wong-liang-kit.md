@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md]
+related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25

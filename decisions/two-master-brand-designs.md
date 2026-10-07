@@ -8,8 +8,8 @@ departments: [it-ops, office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
-sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: [janus-digital-logo-lockup]
+sources: [2026-06-17-druul-creative-work, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, sources/meetings/2026-06-17-druul-creative-work.md]
+related: [janus-digital-logo-lockup, 2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

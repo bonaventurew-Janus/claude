@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, skill-3, skill-2, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, skill-3, skill-2, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-17-druul-creative-work.md]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

@@ -21,6 +21,7 @@ decisions: [keppel-south-central-as-outcome-based-pilot, keppel-nda-executed-und
 action_items_count: 3
 confidence_overall: high
 original_title: "[PlaceHolder] Keppel: Janus digital catch up"
+people_review: pending
 ---
 
 # Keppel Partnership Introduction and Outcome Model
@@ -146,3 +147,25 @@ First full introduction meeting between Janus Digital's leadership (Bonaventure 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVDC0TQC82M3MKTX8YZNZJCM)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `chern-shiong-ng` is on the page, but Fireflies does not list them as a speaker.
+- `diva-zhang` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `grace-zhu` is on the page, but Fireflies does not list them as a speaker.
+- `hao-wang` is on the page, but Fireflies does not list them as a speaker.
+- `joey-ho` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `raymond-koh` is on the page, but Fireflies does not list them as a speaker.
+- `sammy-keppel` is on the page, but Fireflies does not list them as a speaker.
+- `sean-pang` is on the page, but Fireflies does not list them as a speaker.
+- `shaw-xiao` is on the page, but Fireflies does not list them as a speaker.
+- `sofia-fu` is on the page, but Fireflies does not list them as a speaker.
+- `sokwei-yuan` is on the page, but Fireflies does not list them as a speaker.
+- `wong-liang` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'bc 11' to more than one voice.
+- Fireflies gives 'rosa wu' to more than one voice.

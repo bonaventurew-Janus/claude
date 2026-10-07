@@ -28,7 +28,7 @@ meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
 digest_body_sha: 08773c5efde2a1f2
 ---

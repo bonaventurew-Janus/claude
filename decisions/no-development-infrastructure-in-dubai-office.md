@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md]
-related: [2026-06-17-dubai-it-infrastructure-procurement-review]
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md, sources/meetings/2026-06-17-it-meeting.md, 2026-06-17-it-meeting]
+related: [2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-17-it-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -40,3 +40,4 @@ WeWork cannot interconnect its offices into one network and the available bandwi
 ## Sources
 
 - [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

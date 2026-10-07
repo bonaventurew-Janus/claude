@@ -6,13 +6,14 @@ created: 2026-07-28
 updated: 2026-07-28
 departments: [office-of-ceo]
 status: resolved
-owner: ann-greed
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # Run unaudited actuals for this year and next
@@ -31,7 +32,7 @@ Singapore only requires an annual audit and the group is still early stage with 
 
 ## When
 
-2026-07-28 · meeting [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
+2026-07-28 · meeting [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

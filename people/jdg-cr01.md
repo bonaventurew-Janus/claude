@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-17-it-meeting, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-ops-status-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-05-18-ai-native-ceo, 2026-05-14-m365-licenses-invoice-approval-request, 2026-08-27-certification-programme-ceo-sync, 2026-05-11-townhall, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-06-05-stanley, 2026-05-19-it-meeting, 2026-04-27-it-ops-status-review, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,7 +42,6 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
 - [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 - [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
 - [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
 - [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
@@ -50,3 +49,7 @@ Person stub. Created automatically when this person was first mentioned in a mee
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
 - [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 - [[2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
+- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

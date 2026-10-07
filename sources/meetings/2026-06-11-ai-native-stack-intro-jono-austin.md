@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: be342fb84cd9e050
 meeting_qa_score: 0.84
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "person_merge, topic_merge"

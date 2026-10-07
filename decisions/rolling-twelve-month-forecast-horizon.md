@@ -6,13 +6,14 @@ created: 2026-07-30
 updated: 2026-07-30
 departments: [office-of-ceo]
 status: resolved
-owner: ann-greed
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 
 # Extend the budget forecast horizon from December to a rolling 12 months
@@ -31,7 +32,7 @@ Finance had issued a template that ended in December, which the CEO called too s
 
 ## When
 
-2026-07-30 · meeting [[2026-07-30-ai-office-budget-token-cost-forecast]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
+2026-07-30 · meeting [[2026-07-30-ai-office-budget-token-cost-forecast]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

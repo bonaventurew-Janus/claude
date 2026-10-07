@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T14:21:34Z"
+parsed_at: "2026-10-07T01:23:45Z"
 parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform positioning"
 topics: [singapore-fundraising, investor-referral-terms, starhill-platform-strategy, keppel, bim-engine, bitdeer-poc, thailand-tech-hub, real-estate-pipeline]
@@ -21,6 +21,10 @@ decisions: [joyce-leads-first-adviser-meeting-alone, starhill-platform-not-vendo
 action_items_count: 8
 confidence_overall: high
 original_title: Singapore catch-up
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: c4981241a34a1257
+digest_body_sha: cfd5edf571c42eb4
 ---
 
 # Singapore Fundraising Advisors and Starhill Pitch

@@ -6,13 +6,14 @@ created: 2026-07-27
 updated: 2026-07-27
 departments: [office-of-ceo]
 status: resolved
-owner: mariam-mahmood
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # LinkedIn six-month pilot package approved for hiring
@@ -31,7 +32,7 @@ HR selected this package over alternatives; it is a trial contract rather than a
 
 ## When
 
-2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[bonaventure-wong]] · owned by [[mariam-mahmood]]
+2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

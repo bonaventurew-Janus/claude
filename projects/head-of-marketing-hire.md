@@ -7,8 +7,8 @@ updated: 2026-08-10
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-29-cto-update-remote-policy-pe-partnership]
-related: []
+sources: [2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-marketing-ceo-jv-poc-sales-enablement, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-29-cto-update-remote-policy-pe-partnership, sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
+related: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -46,3 +46,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
+- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`

@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly
 slug: 2026-07-27-p-to-j-transition-ceo-weekly
 created: 2026-07-27
 captured_by: bonaventure-wong
-attendees: [euclid-wong, bonaventure-wong, rosa-wu, jdg-cr02-dxb-office]
+attendees: [euclid-wong, bonaventure-wong, rosa-wu, jdg-cr02]
 duration_min: 33
 fireflies_id: 01KYHR4M24RJY7HD47V59DD1Z2
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T14:21:33Z"
+parsed_at: "2026-10-07T01:23:44Z"
 parser_version: 5
 summary: "Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the Keppel commercial model"
 topics: [aws-migration, tencent-cloud-exit, cloud-security, keppel-partnership, poc-commercials, bim-ai-modeling, delivery-org-structure, morgan-stanley]
@@ -21,12 +21,16 @@ decisions: [aws-developer-backdoor-treated-as-housekeeping, tencent-cloud-assets
 action_items_count: 8
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 3b812a654f4e248d
+digest_body_sha: 63e745d7eb5f7025
 ---
 
 # P to J Transition CEO Weekly
 
 **Date:** 2026-07-27
-**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]], [[jdg-cr02]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYHR4M24RJY7HD47V59DD1Z2)
 

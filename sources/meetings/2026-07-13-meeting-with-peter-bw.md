@@ -15,6 +15,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 task_tracker: none
 parser_version: 3
 parsed_at: 2026-07-14
+people_review: pending
 ---
 
 # Meeting with Peter/BW
@@ -106,3 +107,9 @@ Bonaventure and Peter reviewed the state of Janus's Asia expansion: a China PE i
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXCK1VWZ1166KW4VJFMY9ESH)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Fireflies lists `bonaventure-wong` as a speaker, but the page does not.
+- Fireflies lists `peter-sawaqed` as a speaker, but the page does not.

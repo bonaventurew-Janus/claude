@@ -6,7 +6,7 @@ created: 2026-03-27
 updated: 2026-03-27
 status: active
 confidence: low
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-03-27-ey-uae-tax-structuring-intro-call]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-03-27-ey-uae-tax-structuring-intro-call, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

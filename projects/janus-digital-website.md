@@ -7,8 +7,8 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work]
-related: []
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md]
+related: [2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-24

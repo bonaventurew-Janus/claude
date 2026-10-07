@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T08:21:13.111220+00:00"
 captured_by: bonaventure-wong
-raised_by: ann-greed
+raised_by:
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 related: []
+people_review: pending
 ---
 
 # Should Janus Digital continue using Xero at all, or build its own finance and reporting layer?

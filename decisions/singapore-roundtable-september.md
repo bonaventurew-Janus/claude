@@ -6,13 +6,14 @@ created: 2026-07-27
 updated: 2026-07-27
 departments: [office-of-ceo]
 status: resolved
-owner: andrew-soane
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 
 # Singapore roundtable stays in September
@@ -31,7 +32,7 @@ Andrew argued for November because the event has already been pushed back twice 
 
 ## When
 
-2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[bonaventure-wong]] · owned by [[andrew-soane]]
+2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

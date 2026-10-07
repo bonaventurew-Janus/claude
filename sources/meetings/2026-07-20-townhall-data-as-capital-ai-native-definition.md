@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 child_meetings: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+people_review: pending
 ---
 
 # Townhall: Data as Capital and AI-Native Definition
@@ -167,3 +168,30 @@ Company-wide townhall led by Bonaventure Wong, reporting back from a two-week tr
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXZ1KT8QXJRF1BY3JW74D6J1)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- `ann-greed` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `dhyey-m` is on the page, but Fireflies does not list them as a speaker.
+- `emma-m` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `henry-m` is on the page, but Fireflies does not list them as a speaker.
+- `jehad-altoutou` is on the page, but Fireflies does not list them as a speaker.
+- `jon-a` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `lysander-liu` is on the page, but Fireflies does not list them as a speaker.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `matthew-lai` is on the page, but Fireflies does not list them as a speaker.
+- `matthew-s` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `spike-z` is on the page, but Fireflies does not list them as a speaker.
+- `sunshinev-janusd-com` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- `wissam-e` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jon-austin` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr03 dxb office' to more than one voice.

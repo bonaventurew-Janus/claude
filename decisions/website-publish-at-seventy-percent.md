@@ -6,13 +6,14 @@ created: 2026-07-27
 updated: 2026-07-27
 departments: [office-of-ceo]
 status: resolved
-owner: andrew-soane
-decided_by: andrew-soane
+owner: bonaventure-wong
+decided_by:
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # Publish the website at ~70% and iterate
@@ -31,7 +32,7 @@ Andrew argued the site cannot be solved overnight and will keep evolving as the 
 
 ## When
 
-2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[andrew-soane]]
+2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by an unconfirmed speaker
 
 ## Implications
 

@@ -21,7 +21,7 @@ decisions: [russia-entry-via-three-building-discovery, per-market-local-model-an
 action_items_count: 9
 confidence_overall: medium
 original_title: "Sep 21, 11:28 AM"
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9

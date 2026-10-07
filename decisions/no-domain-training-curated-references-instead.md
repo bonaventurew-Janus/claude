@@ -6,13 +6,14 @@ created: 2026-07-15
 updated: 2026-07-15
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
-decided_by: emma-mccall
+owner: bonaventure-wong
+decided_by:
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # The programme will not teach domain knowledge, only supply current references
@@ -31,7 +32,7 @@ The people being certified are incumbents in property, facilities and engineerin
 
 ## When
 
-2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by [[emma-mccall]]
+2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by an unconfirmed speaker
 
 ## Implications
 

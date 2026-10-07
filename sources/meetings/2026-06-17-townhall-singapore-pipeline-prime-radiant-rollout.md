@@ -21,6 +21,7 @@ decisions: [reit-and-financial-owner-go-to-market, value-share-above-incumbent-s
 action_items_count: 8
 confidence_overall: medium
 original_title: Townhall
+people_review: pending
 ---
 
 # Townhall: Singapore Pipeline and Prime Radiant Rollout
@@ -239,3 +240,22 @@ Company-wide townhall chaired from Bangkok, opening with two people losses: Seem
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVA2HFWDZ4HBZSGA8RKZRW2F)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- `ann-greed` is on the page, but Fireflies does not list them as a speaker.
+- `dhyey-m` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jehad-altoutou` is on the page, but Fireflies does not list them as a speaker.
+- `lysander-liu` is on the page, but Fireflies does not list them as a speaker.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `simon-tarskih` is on the page, but Fireflies does not list them as a speaker.
+- `spike-z` is on the page, but Fireflies does not list them as a speaker.
+- `sunshine-v` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- `wissam-e` is on the page, but Fireflies does not list them as a speaker.

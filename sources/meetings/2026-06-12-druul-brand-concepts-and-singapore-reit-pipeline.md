@@ -5,7 +5,7 @@ title: Druul Brand Concepts and Singapore REIT Pipeline
 slug: 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline
 created: 2026-06-12
 captured_by: bonaventure-wong
-attendees: [jdg-cr01@janusd.com, bonaventurew@janusd.com, andrews@janusd.com, bonaventure-wong, andrew-soane, jdg-cr01]
+attendees: [jdg-cr01, bonaventure-wong, andrew-soane]
 duration_min: 38
 fireflies_id: 01KTX3JP2802KYSWVX6BFCXHRW
 audience: department
@@ -24,7 +24,7 @@ original_title: Bonaventure / Andrew - discuss Druul proposals
 related: [2026-06-10-druul-creative-presentation, 2026-06-11-branding-concept-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-proposals]
 parent_meeting: 2026-06-10-druul-creative-presentation
 meeting_qa_blocked_count: 1
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: topic_merge
 meeting_qa_version: 1
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 # Druul Brand Concepts and Singapore REIT Pipeline
 
 **Date:** 2026-06-12
-**Attendees:** [[jdg-cr01@janusd.com]], [[bonaventurew@janusd.com]], [[andrews@janusd.com]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr01]]
+**Attendees:** [[jdg-cr01]], [[bonaventure-wong]], [[andrew-soane]]
 **Duration:** 38 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTX3JP2802KYSWVX6BFCXHRW)
 

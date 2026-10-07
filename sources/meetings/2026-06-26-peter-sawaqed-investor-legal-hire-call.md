@@ -22,6 +22,7 @@ action_items_count: 0
 confidence_overall: medium
 original_title: VC with Peter Sawaqed/Bonaventure Wong
 related: [2026-06-25-keppel-urban-solutions-meeting]
+people_review: pending
 ---
 
 # Peter Sawaqed Investor and Legal Hire Call
@@ -131,3 +132,10 @@ An external call between the Janus side (joined from the shared jdg-cr02 DXB Off
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVWQX2S31M46E8B8MNVACEEB)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

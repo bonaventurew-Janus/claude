@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: UK market
 related: [2026-04-01-uk-second-market-plan-singapore-funding-close]
 child_meetings: [2026-04-01-uk-second-market-plan-singapore-funding-close]
+people_review: pending
 ---
 
 # UK Property Owner Pipeline and London Trip
@@ -171,3 +172,9 @@ Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owne
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KYRZS2NZT39H2R8VRE33TQAD)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office: the page's parse named `bonaventure-wong`; it is `jdg-cr02`.
+- William Aitken: Fireflies gives this name to more than one voice.

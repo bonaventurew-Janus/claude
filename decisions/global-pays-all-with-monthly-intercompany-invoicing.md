@@ -6,13 +6,14 @@ created: 2026-07-28
 updated: 2026-07-28
 departments: [office-of-ceo]
 status: resolved
-owner: ann-greed
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 
 # Fund everything from Janus Global and settle entities by monthly intercompany invoice
@@ -31,7 +32,7 @@ Per-entity Airwallex accounts would each have to be separately funded and predic
 
 ## When
 
-2026-07-28 · meeting [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
+2026-07-28 · meeting [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

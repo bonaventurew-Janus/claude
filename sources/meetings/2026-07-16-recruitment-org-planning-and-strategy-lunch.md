@@ -7,7 +7,7 @@ created: 2026-07-16
 captured_by: bonaventure-wong
 fireflies_id: 01KXMZTG339FT1GGA759A7C8CX
 fireflies_url: https://app.fireflies.ai/view/01KXMZTG339FT1GGA759A7C8CX
-attendees: [Jehad (CEO), Bonaventure Wong, in-house recruiter, HR candidate (prospective)]
+attendees: [Jehad (CEO), Bonaventure Wong, in-house recruiter]
 duration_min: 240
 audience: department
 sensitivity: dept
@@ -15,6 +15,7 @@ sensitivity_reason: "un-hidden 2026-07-31: company content restored to shared tr
 task_tracker: none
 parser_version: hand
 parsed_at: 2026-07-17
+non_person_attendees: [HR candidate (prospective)]
 ---
 
 # Recruitment & org-planning review + strategy lunch

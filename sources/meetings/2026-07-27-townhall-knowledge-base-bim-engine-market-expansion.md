@@ -21,6 +21,7 @@ decisions: [bim-engine-in-house-to-disrupt-bim-modelling, virtual-coo-instead-of
 action_items_count: 3
 confidence_overall: medium
 original_title: Townhall
+people_review: pending
 ---
 
 # Townhall: Knowledge Base, BIM Engine, Market Expansion
@@ -157,3 +158,11 @@ Company-wide townhall led by the CEO, covering the shift to an AI-native operati
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXYD9AYXMZ05JF3FB3EFGR0D)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Michael Bruck: not confirmed by the transcript (inferred surname 'bruck' is never said in the transcript); candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`.
+- Emma McCall: not confirmed by the transcript (inferred surname 'mccall' is never said in the transcript); candidates: `emma`, `emma-m`, `emma-mccall`.
+- Matthew L: not confirmed by the transcript (inferred surname 'l' is never said in the transcript); candidates: `matthew`, `matthew-castro`, `matthew-dsouza`, `matthew-lai`, `matthew-pierce`, `matthew-s`.
+- Spike Z: not confirmed by the transcript (inferred surname 'z' is never said in the transcript); candidates: `spike`, `spike-z`, `spike-zhao`.

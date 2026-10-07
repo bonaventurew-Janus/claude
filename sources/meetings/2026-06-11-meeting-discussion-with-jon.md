@@ -25,7 +25,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.75
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, person_merge"
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 people_review: pending
 ---
@@ -244,3 +244,10 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KTK75758K6MQQ42NZ6
 - Review required:
   - person_merge: sources/meetings/2026-06-11-meeting-discussion-with-jon.md (frontmatter attendees + body attendee line) - The canonical meeting note lists both 'michael-dxb-office' and 'michael-bruck' as separate attendees, contradicting the digest's own high-confidence identity resolution. Once people/michael-dxb-office.md is archived/merged, the note's attendee list should be corrected to a single michael-bruck entry.
   - other: duration_min: 181 in this meeting's frontmatter - Confirmed metadata artefact, not additional content: the digest cross-checked both Fireflies diarisations of this session and found spoken content ends at ~60:57 in both; the 181-minute figure includes an idle recording tail. No transcript content is missing, but any downstream reporting that treats duration_min as meeting length will overstate it roughly 3x.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office: the page's parse named `michael-bruck`; it is `jdg-cr02`.
+- Rishipal Singh: not confirmed by the transcript (inferred surname 'singh' is never said in the transcript); candidates: `rishipal-singh`.
+- Mariam Mahmood: not confirmed by the transcript (inferred surname 'mahmood' is never said in the transcript); candidates: `mariam-mahmood`.

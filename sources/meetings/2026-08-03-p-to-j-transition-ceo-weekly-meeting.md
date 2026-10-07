@@ -5,7 +5,7 @@ title: P to J Transition CEO Weekly Meeting
 slug: 2026-08-03-p-to-j-transition-ceo-weekly-meeting
 created: 2026-08-03
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, euclidw@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02-dxb-room]
+attendees: [jdg-cr02, euclid-wong, bonaventure-wong, rosa-wu]
 duration_min: 39
 fireflies_id: 01KZ3RGHN6Z0SWN8EK3SFZ75BS
 audience: department
@@ -28,13 +28,15 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_blocked_count: 4
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
+non_person_attendees: [jdg-cr02-dxb-room]
+people_review: pending
 ---
 
 # P to J Transition CEO Weekly Meeting
 
 **Date:** 2026-08-03
-**Attendees:** jdg-cr02@janusd.com, euclidw@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr02-dxb-room]]
+**Attendees:** [[jdg-cr02]], [[euclid-wong]], [[bonaventure-wong]], [[rosa-wu]]
 **Duration:** 39 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ3RGHN6Z0SWN8EK3SFZ75BS)
 
@@ -236,3 +238,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ3RGHN6Z0SWN8EK3S
   - topic_merge: lessons/meter-managed-cloud-services-before-adopting.md, lessons/meter-managed-cloud-services-before-adopting-e34cd9.md, lessons/meter-managed-cloud-services-before-adopting-357519.md - Three near-identical lesson pages for the same lesson, one of them freshly created by this duplicate meeting's parse. Needs a human/dedup pass to consolidate to a single slug once the meeting-duplicate question above is resolved.
   - topic_merge: questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin.md vs questions/what-procedure-will-keppel-s-legal-group-require-to-transfer-the-existin-f96989.md - Same open question spawned twice (once per meeting-note duplicate), with different raised_by attribution (rosa-wu vs bonaventure-wong) reflecting the two notes' differing speaker-attribution guesses for the same Dubai-room utterance. Consolidate once canonical meeting note is decided.
   - person_merge: people/steve.md vs the new note's [[steve-gray]] wikilink (no steve-gray.md page exists) - Canonical note conservatively links [[steve]] and explicitly notes only a first name is given in the transcript. This note's Related section links [[steve-gray]], asserting a surname ('Steve Gray') that is not actually spoken anywhere in the raw transcript for this fireflies_id. That surname appears to be inferred from other meetings, not this one. A human should confirm the surname before treating steve-gray as authoritative from this meeting.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice.

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, oue-reit-singapore-real-estate-analysis, druul-creative-presentation-7fa4679f-efc5, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, skill-3, druul-creative-topics, janus-competitor-charts, druul-creative-presentation-ce8ea09f-9bbf]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, oue-reit-singapore-real-estate-analysis, druul-creative-presentation-7fa4679f-efc5, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, skill-3, druul-creative-topics, janus-competitor-charts, druul-creative-presentation-ce8ea09f-9bbf, 2026-06-17-druul-creative-work]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -83,6 +83,8 @@ Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's pl
   - Evidence: ame">Janus Digital HGTFT <span>Building Generative Operation Simulator</span></td> <td><mark class="m-full">●</mark></td> <td><mark class="m-full">●</mark></td> <td><mark class="m-
 - [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
   - Evidence: ew it. **\ 01:21:55**\ Stuart Anthony\ But please, if there's any. You can, you can mark labels on there as well, on the mirror as well. So if there's anything that's like, oh,
+- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+  - Evidence: o lockup, including the gold 'Making Real Asset Intelligence' strapline and the trademark mark, subject to a colour check: Bonaventure wants the brand yellow pulled closer to Chine
 
 ---
 

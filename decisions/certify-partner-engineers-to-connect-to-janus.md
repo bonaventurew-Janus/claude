@@ -6,13 +6,14 @@ created: 2026-07-15
 updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
 related: [certify-client-engineers-instead-of-deploying-labour, client-enablement-delivery-model, emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # Invert the connection model: certify partner engineers to connect to Janus
 
@@ -30,7 +31,7 @@ Janus doing the connection work itself made time to revenue too long and forced 
 
 ## When
 
-2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by [[bonaventure-wong]] · owned by [[emma-mccall]]
+2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

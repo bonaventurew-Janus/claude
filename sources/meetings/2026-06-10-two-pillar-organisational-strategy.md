@@ -28,7 +28,7 @@ meeting_qa_score: 0.68
 meeting_qa_blocked_on: "ambiguous_source, missing_transcript"
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 8
 digest_body_sha: f5b63b65cd6ae7dc
 ---

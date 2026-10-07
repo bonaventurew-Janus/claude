@@ -8,8 +8,8 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-17-druul-creative-work]
-related: []
+sources: [2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md]
+related: [2026-06-17-druul-creative-work]
 captured_by: claude
 ---
 

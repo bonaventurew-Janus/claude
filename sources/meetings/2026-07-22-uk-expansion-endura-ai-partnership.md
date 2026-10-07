@@ -21,6 +21,7 @@ decisions: [phased-uk-entry-groundwork-then-joint-week, single-asset-poc-before-
 action_items_count: 5
 confidence_overall: medium
 original_title: William UK
+people_review: pending
 ---
 
 # UK Expansion and Endura AI Partnership
@@ -160,3 +161,11 @@ Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KY44JJN6PCDQP9BV1W5HQ13P)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr02 dxb office' to more than one voice.
+- Fireflies gives 'william aitken' to more than one voice.

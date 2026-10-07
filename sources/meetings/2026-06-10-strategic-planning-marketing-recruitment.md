@@ -22,6 +22,7 @@ action_items_count: 14
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-06-10-strategic-planning-marketing-recruitment.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+people_review: pending
 ---
 
 # Strategic Planning for Marketing, Recruitment
@@ -138,3 +139,9 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9Q8WVZSGAYZ78JTQ42RPN)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Speaker 2: not confirmed by the transcript (inferred surname 'soane' is never said in the transcript); candidates: `andrew-endura`, `andrew-hawkyard`, `andrew-hockyard`, `andrew-mtr`, `andrew-pag`, `andrew-soane`.
+- Speaker 3: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.

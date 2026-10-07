@@ -6,13 +6,14 @@ created: 2026-07-27
 updated: 2026-07-27
 departments: [office-of-ceo]
 status: resolved
-owner: michael-bruck
-decided_by: michael-bruck
+owner: bonaventure-wong
+decided_by:
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # Prime Radiant, not CRM or Monday, holds the reasoning
@@ -31,7 +32,7 @@ Bonaventure argued the CRM is just a log of interactions and that Claude does a 
 
 ## When
 
-2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by [[michael-bruck]]
+2026-07-27 · meeting [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] · decided by an unconfirmed speaker
 
 ## Implications
 

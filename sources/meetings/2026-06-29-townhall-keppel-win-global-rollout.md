@@ -24,6 +24,7 @@ original_title: Townhall
 related: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-30-starhill-global-reit-platform-pitch]
 parent_meeting: 2026-06-25-keppel-partnership-introduction-outcome-model
 child_meetings: [2026-06-30-starhill-global-reit-platform-pitch]
+people_review: pending
 ---
 
 # Townhall: Keppel Win and Global Rollout
@@ -156,3 +157,22 @@ Company-wide townhall led from the Dubai office, opening with confirmation that 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVPA7CF041FDSAKMSZB50K3D)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- `ann-greed` is on the page, but Fireflies does not list them as a speaker.
+- `emma-mccall` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr03` is on the page, but Fireflies does not list them as a speaker.
+- `jehad-altoutou` is on the page, but Fireflies does not list them as a speaker.
+- `lysander-liu` is on the page, but Fireflies does not list them as a speaker.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `simon-tarskih` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr03-dxb-office` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr03 dxb office' to more than one voice.

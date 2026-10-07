@@ -27,7 +27,7 @@ speaker_resolution: labelled
 people_binding_sha: 813c823f35c8ba02
 meeting_qa_status: pass
 meeting_qa_score: 0.93
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 digest_body_sha: d1a44ffd2275724d
 ---

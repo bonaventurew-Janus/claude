@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: emma-mccall
+stated_by:
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 related: [prime-radiant, certification-programme, institutional-memory-wiki]
 confidence: high
+people_review: pending
 ---
 
 # Version overwrite is not a substitute for auditing what enters the knowledge base

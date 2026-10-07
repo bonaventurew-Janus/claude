@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: michael-bruck
+stated_by:
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
 related: [anthropic, openai, prime-radiant, ai-office-budget-token-cost-forecast]
 confidence: high
+people_review: pending
 ---
 
 # AI token budgets must be re-baselined on actuals, not defended as first estimates

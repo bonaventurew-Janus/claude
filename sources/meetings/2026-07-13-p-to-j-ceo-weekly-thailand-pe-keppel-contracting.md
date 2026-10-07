@@ -5,7 +5,7 @@ title: "P-to-J CEO Weekly: Thailand PE Entry and Keppel Contracting Model"
 slug: 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting
 created: 2026-07-13
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, rosa-wu, euclid-wong]
+attendees: [bonaventure-wong, jdg-cr02, euclid-wong]
 duration_min: 48
 fireflies_id: 01KXD4KN5BCF4CQDA44XTV0SWS
 audience: department
@@ -13,9 +13,9 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-26T08:27:56Z"
+parsed_at: "2026-10-07T01:23:41Z"
 parser_version: 5
-summary: "Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal…"
+summary: "Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal compan"
 topics: [keppel-poc-closure, bca-green-mark-scorecard, nda-and-entity-structure, master-agreement-and-sow, thailand-market-entry, knowledge-navigation-site, official-website, data-first-strategy]
 decisions: [keppel-poc-closure-via-green-mark-scorecard, keppel-master-agreement-plus-per-building-sow, no-client-work-before-nda-signed, delivery-team-scope-features-not-commercial, keppel-poc-extension-requires-official-letter, no-commitments-to-keppel-pending-entity-clarity, platform-repo-and-release-process-owned-by-john]
 action_items_count: 9
@@ -23,12 +23,15 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 3d31b9a242fdfe92
+digest_body_sha: 8ba0d8ddeb7f1d5e
 ---
 
 # P-to-J CEO Weekly: Thailand PE Entry and Keppel Contracting Model
 
 **Date:** 2026-07-13
-**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[euclid-wong]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[euclid-wong]]
 **Duration:** 48 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXD4KN5BCF4CQDA44XTV0SWS)
 
@@ -36,7 +39,7 @@ people_review: pending
 
 ## Summary
 
-Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal company-evaluation and data-ingestion capability; he also flagged he is away to the UK from the 27th and that the unresponsive counterparties are simply in a board meeting, with the Morgan Stanley contact offering to push only if something is actually wrong. On Keppel, he reported that all NDAs went to Peter (Malaysia-based) that day, that two different Keppel NDAs are in circulation with no clarity on which is the correct instrument, that a KPMG NDA is also outstanding, and that the POC is officially and legally over while work continues on a verbal extension - meaning Janus is engaging from a company with no legal right to engage, which could expose Keppel's own compliance function. He therefore required an official extension letter plus working sessions to itemise scope, instructed Rosa Wu to make no commitments at Keppel's own weekly meeting later that day and to route entity and contracting questions into the internal legal process, and set the contracting architecture: one master MSA covering the overall relationship, then a separate SOW per building, entity, fund or REIT, with the outcome-based 70/30 savings share blocked on an agreed benchmark start point since the client currently captures 100 percent. Rosa presented a BCA Green Mark scorecard mapping platform capability to the five operating dimensions Keppel can actually score (energy efficiency, intelligence, carbon emission, maintenance, resilience), having deleted the design and construction dimensions as unrelated and identified the client's existing firewall as the only intelligent-operation point Janus cannot supply; Keppel accepted Green Mark as the POC evaluation framework, so the scorecard plus a digital-twin evidence pack for Keppel's consultants becomes the closure artefact and a reusable template for any Singapore building. Bonaventure pushed the delivery team toward features and showcase and reserved commercial and legal to the C-suite (Joyce, himself, Monica and Brian), restated that no client work including Starhill starts before an NDA is signed, and framed the longer play as an assurance layer sitting over third-party HVAC vendors - ingesting the contract, auditing savings claims and flagging problems before the client notices - funded by a data-first strategy in which he would accept six months with Keppel and Starhill on recovery fees alone in exchange for deeper data ingestion. Rosa also demonstrated a human-readable role-by-process navigation site built over the AI-facing Obsidian knowledge base, which Emma confirmed made the business easier to understand and which will become trainer material, and flagged that the platform still has no GitHub repository or deployment and release procedure - Bonaventure assigned that to John and told Rosa's team to hand over cleaned code instead. Left unresolved: when the savings benchmark begins, whether Janus participates in Keppel's new developments, which legal entity engages each market without forcing a renegotiated contract per fund and REIT, who owns business development, and whether Keppel pays for the platform after the POC or Janus exits.
+Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal company-evaluation and data-ingestion capability; he also flagged he is away to the UK from the 27th and that the unresponsive counterparties are simply in a board meeting, with the Morgan Stanley contact offering to push only if something is actually wrong. On Keppel, he reported that all NDAs went to Peter (Malaysia-based) that day, that two different Keppel NDAs are in circulation with no clarity on which is the correct instrument, that a KPMG NDA is also outstanding, and that the POC is officially and legally over while work continues on a verbal extension - meaning Janus is engaging from a company with no legal right to engage, which could expose Keppel's own compliance function. He therefore required an official extension letter plus working sessions to itemise scope, instructed jdg-cr02@janusd.com to make no commitments at Keppel's own weekly meeting later that day and to route entity and contracting questions into the internal legal process, and set the contracting architecture: one master MSA covering the overall relationship, then a separate SOW per building, entity, fund or REIT, with the outcome-based 70/30 savings share blocked on an agreed benchmark start point since the client currently captures 100 percent. Rosa presented a BCA Green Mark scorecard mapping platform capability to the five operating dimensions Keppel can actually score (energy efficiency, intelligence, carbon emission, maintenance, resilience), having deleted the design and construction dimensions as unrelated and identified the client's existing firewall as the only intelligent-operation point Janus cannot supply; Keppel accepted Green Mark as the POC evaluation framework, so the scorecard plus a digital-twin evidence pack for Keppel's consultants becomes the closure artefact and a reusable template for any Singapore building. Bonaventure pushed the delivery team toward features and showcase and reserved commercial and legal to the C-suite (Joyce, himself, Monica and Brian), restated that no client work including Starhill starts before an NDA is signed, and framed the longer play as an assurance layer sitting over third-party HVAC vendors - ingesting the contract, auditing savings claims and flagging problems before the client notices - funded by a data-first strategy in which he would accept six months with Keppel and Starhill on recovery fees alone in exchange for deeper data ingestion. Rosa also demonstrated a human-readable role-by-process navigation site built over the AI-facing Obsidian knowledge base, which Emma confirmed made the business easier to understand and which will become trainer material, and flagged that the platform still has no GitHub repository or deployment and release procedure - Bonaventure assigned that to John and told Rosa's team to hand over cleaned code instead. Left unresolved: when the savings benchmark begins, whether Janus participates in Keppel's new developments, which legal entity engages each market without forcing a renegotiated contract per fund and REIT, who owns business development, and whether Keppel pays for the platform after the POC or Janus exits.
 
 ## Decisions
 
@@ -50,7 +53,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 
 ## Action items
 
-- [ ] @rosa-wu Request official POC extension letter from Keppel at today's weekly (due: 2026-07-13; raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Request official POC extension letter from Keppel at today's weekly (due: 2026-07-13; raised by @bonaventure-wong)
   - Why: The Keppel POC is officially and legally over while work continues on a verbal extension. Janus is engaging from a company with no legal right to engage, which risks Keppel's compliance function as well as Janus liability.
   - Definition of done: Official letter received from Keppel confirming intent to extend the POC and itemising what the extension covers.
   - Depends / related: Depends on the Keppel weekly meeting, Peter's review of the liability wording, and the unresolved question of which Janus entity engages. Related to the master MSA plus per-building SOW structure.
@@ -59,7 +62,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
   - Related existing tasks: Keppel South Central POC closure
   - Dedupe search terms: Keppel, POC extension letter, official letter, South Central
   - Evidence: Bonaventure Wong: We need an official letter from them that they will. They're looking to extend.
-- [ ] @rosa-wu Hold Keppel weekly with no commitments and route entity questions to legal (due: 2026-07-13; raised by @bonaventure-wong)
+- [ ] @jdg-cr02 Hold Keppel weekly with no commitments and route entity questions to legal (due: 2026-07-13; raised by @bonaventure-wong)
   - Why: Keppel is pushing for answers three weeks after the last meeting while the correct NDA and the engaging legal entity are both unresolved. Any commitment risks binding Janus through the wrong structure.
   - Definition of done: Meeting held with no commitments given; contracting and entity questions deferred to the internal legal process and the Joyce and Brian channel.
   - Depends / related: Depends on Joyce Woo and Brian owning the commercial conversation. Related to the two outstanding Keppel NDAs and the decision on the engaging entity.
@@ -86,7 +89,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
   - Related existing tasks: Keppel commercial engagement, Keppel master agreement
   - Dedupe search terms: Keppel, Joyce Woo, Brian, partnership proposal, business development ownership
   - Evidence: Bonaventure Wong: also who's responsible for the business development.
-- [ ] @rosa-wu Complete the Green Mark evidence pack for Keppel's consultants
+- [ ] @jdg-cr02 Complete the Green Mark evidence pack for Keppel's consultants
   - Why: Keppel's consultants need substantiating evidence for each Green Mark point Janus claims or the scorecard cannot close the POC. The pack is reusable across all Singapore buildings.
   - Definition of done: Consultant-usable evidence deck covering every claimed Green Mark point, with platform and digital-twin proofs.
   - Depends / related: Depends on the Green Mark scorecard mapping and Keppel's consultants. Blocked in part by the platform still having no final product name.
@@ -94,8 +97,8 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
   - Parent task hint: Keppel South Central POC closure
   - Related existing tasks: Keppel South Central POC closure, Green Mark scorecard
   - Dedupe search terms: Green Mark, evidence pack, digital twin, Keppel consultants
-  - Evidence: jdg-cr02 DXB Office [Rosa Wu]: we're providing those like Digital Trend the proof for their consultants to provide the evidence
-- [ ] @rosa-wu Prepare website capability content package for Bonaventure's review
+  - Evidence: jdg-cr02 DXB Office [jdg-cr02@janusd.com]: we're providing those like Digital Trend the proof for their consultants to provide the evidence
+- [ ] @jdg-cr02 Prepare website capability content package for Bonaventure's review
   - Why: Website content is AI-generated and must be verified against real platform capability so prospects read it as a real running platform. Disclosure is also constrained by the client agreements.
   - Definition of done: Verified content package on capability, delivery and integration submitted to Bonaventure for a publish decision.
   - Depends / related: Depends on Andrew Soane's website build and on the NDA limits over what client work can be shown.
@@ -103,7 +106,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
   - Parent task hint: Official Janus website
   - Related existing tasks: Official Janus website
   - Dedupe search terms: official website, functional capabilities, system integration, Andrew Soane
-  - Evidence: jdg-cr02 DXB Office [Rosa Wu]: we are working on tracking the outcomes of the contents to make sure that we are putting the right thing on the website
+  - Evidence: jdg-cr02 DXB Office [jdg-cr02@janusd.com]: we are working on tracking the outcomes of the contents to make sure that we are putting the right thing on the website
 - [ ] @bonaventure-wong Brief Andrew Soane on website positioning and per-audience disclosure limits
   - Why: Website messaging is weak on the core claim that the platform is built to serve the client's business, and what can be published is constrained per audience by the client agreements. The framing may also open a consultancy SOW.
   - Definition of done: Agreed positioning brief for Andrew covering the core message and per-audience disclosure limits.
@@ -113,7 +116,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
   - Related existing tasks: Official Janus website
   - Dedupe search terms: Andrew Soane, website messaging, disclosure limits, fund manager, asset manager
   - Evidence: Bonaventure Wong: What are we allowed to show.
-- [ ] @rosa-wu Clean up platform code and hand over to John for repository setup (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @jdg-cr02 Clean up platform code and hand over to John for repository setup (raised by @bonaventure-wong; owner confidence: medium)
   - Why: The platform has no repository and Rosa's team wanted to build one. Bonaventure kept them on features and made cleaned-up code the handover artefact so John can own the repository and access model.
   - Definition of done: Cleaned platform codebase packaged and handed to John with enough context to decide the repository and access model.
   - Depends / related: Depends on John taking the repository decision. Related to the platform GitHub and release procedure task. The bar for 'cleaned up' was not defined in the meeting.
@@ -138,7 +141,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 - @bonaventure-wong Expect Peter's NDA review to come back this week, then sequence everything else behind it one step at a time.
 - @bonaventure-wong Wait rather than chase the contacts who have not replied to the email; they are in a board meeting, and the Morgan Stanley contact will only push if something is actually wrong.
 - @Peter Get Peter moving on Singapore once the NDAs are reviewed; he is Malaysia-based and can fly in to start the Keppel relationship directly. (raised by @bonaventure-wong)
-- @rosa-wu Continue the near-daily sessions with Emma on the human-readable knowledge navigation site, then pass it to the trainers as training material.
+- @jdg-cr02 Continue the near-daily sessions with Emma on the human-readable knowledge navigation site, then pass it to the trainers as training material.
 
 ## 🏔️ Long horizon
 
@@ -147,18 +150,18 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 - Position the platform as an assurance and oversight layer over third-party vendors rather than a point solution - ingesting the vendor contract, watching HVAC performance, auditing savings claims and flagging issues before the client notices - with how to charge for it treated as the secondary question. (owner: @bonaventure-wong)
 - Build the Keppel relationship as a joint venture that rolls out market by market, deliberately avoiding a vendor relationship because a vendor posture will not let Janus grow into new markets. (owner: @bonaventure-wong; horizon: quarter)
 - Stand up the Singapore team to run the Singapore accounts autonomously, with the global team in a support role rather than delivering the next step. (owner: @bonaventure-wong; horizon: quarter)
-- Consolidate all company knowledge into a single human-readable website that serves both onboarding and trainer material, layered over the AI-facing Obsidian knowledge base. (owner: @rosa-wu; horizon: weeks)
+- Consolidate all company knowledge into a single human-readable website that serves both onboarding and trainer material, layered over the AI-facing Obsidian knowledge base. (owner: @jdg-cr02; horizon: weeks)
 
 ## Findings
 
-- The BCA Green Mark scheme has five dimensions that map to the Janus platform - energy efficiency, intelligence, carbon emission, maintenance and resilience - while its design and construction dimensions have no relationship to the platform and were deleted from the scorecard. Keppel had been asking how to evaluate the POC outcome, accepted Green Mark because it is familiar and widely accepted in Singapore, and the same scorecard is reusable for any building in Singapore. (stated by @rosa-wu)
-- On the Green Mark scorecard the firewall of the client's current system is the only intelligent-operation point the Janus platform cannot supply; every other dimension related to intelligent operation is nearly fully covered. The scorecard also distinguishes points the platform can provide in principle from the narrower set achievable within the limited POC scope. (stated by @rosa-wu; confidence: medium)
+- The BCA Green Mark scheme has five dimensions that map to the Janus platform - energy efficiency, intelligence, carbon emission, maintenance and resilience - while its design and construction dimensions have no relationship to the platform and were deleted from the scorecard. Keppel had been asking how to evaluate the POC outcome, accepted Green Mark because it is familiar and widely accepted in Singapore, and the same scorecard is reusable for any building in Singapore. (stated by @jdg-cr02)
+- On the Green Mark scorecard the firewall of the client's current system is the only intelligent-operation point the Janus platform cannot supply; every other dimension related to intelligent operation is nearly fully covered. The scorecard also distinguishes points the platform can provide in principle from the narrower set achievable within the limited POC scope. (stated by @jdg-cr02; confidence: medium)
 - The Keppel POC is officially and legally over while delivery work continues on a verbally agreed extension, which means Janus is engaging from a company that has no legal right to engage at this time and could drag Keppel's own compliance function into trouble. (stated by @bonaventure-wong)
 - The chiller-as-a-service style savings share, framed as 70/30, has no agreed benchmark start point. The client currently captures 100 percent of the savings and would be giving up 30 percent, so the baseline definition determines the entire economics of the deal and has to be settled before any detail work. (stated by @bonaventure-wong)
 - Keppel has not settled its own AI strategy and is hoping Janus will supply the answer. Bonaventure's stated position is that there is no answer without a POC, and that the platform's value is finding correlations specific to each individual building rather than producing a universal optimisation percentage - which requires the client to hand over all relevant data, including non-obvious feeds such as foot-traffic counts. (stated by @bonaventure-wong; confidence: medium)
-- The Obsidian knowledge base is built for AI consumption and is not readable by people, so a separate human-facing navigation layer was built over it: a role-by-process map showing who is the expert and who only needs awareness for each process, with input, action and output per step and links down to the underlying documents. Emma confirmed it made the whole business easier to understand, and it will be handed to the trainers as training material. (stated by @rosa-wu)
-- The platform still has no final product name, so the client-facing Green Mark scorecard is carrying the older name that Keppel is already familiar with. (stated by @rosa-wu; confidence: medium)
-- The platform has no GitHub repository, access model or deployment and release procedure of any kind; the only existing GitHub is the one with Jehad, which holds the AI and knowledge work rather than the platform. (stated by @rosa-wu)
+- The Obsidian knowledge base is built for AI consumption and is not readable by people, so a separate human-facing navigation layer was built over it: a role-by-process map showing who is the expert and who only needs awareness for each process, with input, action and output per step and links down to the underlying documents. Emma confirmed it made the whole business easier to understand, and it will be handed to the trainers as training material. (stated by @jdg-cr02)
+- The platform still has no final product name, so the client-facing Green Mark scorecard is carrying the older name that Keppel is already familiar with. (stated by @jdg-cr02; confidence: medium)
+- The platform has no GitHub repository, access model or deployment and release procedure of any kind; the only existing GitHub is the one with Jehad, which holds the AI and knowledge work rather than the platform. (stated by @jdg-cr02)
 - Keppel wants to act both as a service consumer and as the group that sells the platform into its own existing portfolios, covering retrofitting rather than only new development. Bonaventure's position is that the relationship will not be exclusive, but who owns business development in each market is undefined. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
@@ -167,15 +170,15 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 - Does Janus participate in Keppel's new developments, or only in existing operating assets? (raised by @bonaventure-wong)
 - Which legal entity engages Keppel in each market, and how can that be structured so Keppel does not have to sign and renegotiate a separate contract with every entity, fund and REIT? (raised by @bonaventure-wong)
 - Who is responsible for business development in the Keppel partnership, and will the relationship be exclusive? (raised by @bonaventure-wong)
-- After the POC closes, will Keppel pay to use the Janus platform across its buildings, or does Janus exit the relationship? (raised by @rosa-wu)
+- After the POC closes, will Keppel pay to use the Janus platform across its buildings, or does Janus exit the relationship? (raised by @jdg-cr02)
 - Is this recording the same 2026-07-13 session as the existing note 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, captured by a second Fireflies bot, and which recording should be canonical? (raised by @bonaventure-wong)
 
 ## Blockers
 
 - Two different Keppel NDAs are in circulation and nobody knows which is the correct instrument to execute; no work on the Starhill solution or the Keppel outcome-based solution starts until an NDA is signed. (blocks: [[starhill]]; owner: @joyce-woo)
-- The Keppel POC has legally expired and delivery work is continuing without contractual cover, pending an official extension letter from Keppel. (blocks: [[keppel-south-central-poc]]; owner: @rosa-wu)
-- The planned energy-saving comparison cannot run until Keppel receives its Green Mark result; the comparison counterparty name was garbled in the recording and needs confirming. (blocks: [[keppel-south-central-poc]]; owner: @rosa-wu)
-- Keppel requires Janus to pass a vendor registration or certification step before it can issue any agreement or contract, and the route through that process is unknown. (blocks: [[keppel-south-central-poc]]; owner: @rosa-wu)
+- The Keppel POC has legally expired and delivery work is continuing without contractual cover, pending an official extension letter from Keppel. (blocks: [[keppel-south-central-poc]]; owner: @jdg-cr02)
+- The planned energy-saving comparison cannot run until Keppel receives its Green Mark result; the comparison counterparty name was garbled in the recording and needs confirming. (blocks: [[keppel-south-central-poc]]; owner: @jdg-cr02)
+- Keppel requires Janus to pass a vendor registration or certification step before it can issue any agreement or contract, and the route through that process is unknown. (blocks: [[keppel-south-central-poc]]; owner: @jdg-cr02)
 - The counterparties Bonaventure is courting have not replied to the email because they are in a board meeting, so that thread cannot move this week. (owner: @bonaventure-wong)
 
 ## Tool mentions
@@ -219,6 +222,13 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 ## Related meetings
 
 - related: [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — Same date, same attendee list and verbatim-identical utterances in the same order; almost certainly the same session captured by a second Fireflies bot under a different id (01KXD48MAXEAZ4T2H9SQ5PMBN8, 54 min versus 01KXD4KN5BCF4CQDA44XTV0SWS, 48 min). Flagged for reconciliation rather than merged here.
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

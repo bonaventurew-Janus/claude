@@ -22,6 +22,7 @@ action_items_count: 15
 confidence_overall: medium
 original_title: "Jul 20, 12:06 PM"
 related: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-townhall-data-as-capital-ai-native-definition]
+people_review: pending
 ---
 
 # CEO Day: Prime Radiant Enrolment, IT Ops and Keppel
@@ -322,3 +323,12 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXZ8ZR4KTJF4V0QGYHG5GHFB)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Speaker 1: not confirmed by the transcript (inferred surname 'bruck' is never said in the transcript); candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`.
+- Speaker 5: not confirmed by the transcript (inferred surname 'altoutou' is never said in the transcript); candidates: `jehad-altoutou`.
+- Speaker 8: not confirmed by the transcript (inferred surname 'timokhov' is never said in the transcript); candidates: `andrey-timokhov`.
+- Speaker 9: not confirmed by the transcript (inferred surname 'mehta' is never said in the transcript); candidates: `dhyey-m`.
+- Speaker 6: not confirmed by the transcript (inferred surname 'wu' is never said in the transcript); candidates: `rosa`, `rosa-wu`.

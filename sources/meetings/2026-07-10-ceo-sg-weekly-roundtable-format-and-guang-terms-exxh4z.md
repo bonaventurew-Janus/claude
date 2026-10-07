@@ -5,7 +5,7 @@ title: "CEO-SG Weekly: Roundtable Format and Guang Terms"
 slug: 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z
 created: 2026-07-10
 captured_by: bonaventure-wong
-attendees: [joycew@janusd.com, bonaventurew@janusd.com, joyce-woo, bonaventure-wong]
+attendees: [joyce-woo, bonaventure-wong]
 duration_min: 77
 fireflies_id: 01KX4VSQY675CWK4JWK6EXXH4Z
 audience: department
@@ -23,7 +23,7 @@ confidence_overall: high
 original_title: CEO - SG weekly update
 related: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
 meeting_qa_score: 0.62
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
@@ -33,7 +33,7 @@ meeting_qa_blocked_on: "ambiguous_source, other, privacy"
 # CEO-SG Weekly: Roundtable Format and Guang Terms
 
 **Date:** 2026-07-10
-**Attendees:** joycew@janusd.com, bonaventurew@janusd.com, [[joyce-woo]], [[bonaventure-wong]]
+**Attendees:** [[joyce-woo]], [[bonaventure-wong]]
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KX4VSQY675CWK4JWK6EXXH4Z)
 

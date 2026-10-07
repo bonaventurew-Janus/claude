@@ -5,7 +5,7 @@ title: "Infrastructure Brief: Market Forks, Edge, Data Sovereignty"
 slug: 2026-07-10-infrastructure-market-forks-edge-data-sovereignty
 created: 2026-07-10
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, jon-austin, rosa-wu, euclid-wong, dxb-wework-cr01]
+attendees: [bonaventure-wong, jon-austin, rosa-wu, euclid-wong, jdg-cr01]
 duration_min: 80
 fireflies_id: 01KWX221V31XD9QXA0NGEX83PE
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-17T10:44:12Z"
+parsed_at: "2026-10-07T01:23:40Z"
 parser_version: 5
 summary: "Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff, translating Janus commercial strategy into an infrastructure mandate"
 topics: [infrastructure architecture, data sovereignty, persagy decoupling, edge computing, aws multi-market, keppel singapore poc, clean room governance, connectivity pricing]
@@ -22,12 +22,16 @@ action_items_count: 7
 confidence_overall: high
 original_title: Infrastructure meeting
 people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 857195bfc04904b2
+reparse_requested: people-labels
+digest_body_sha: 6339ba3c8dab944f
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty
 
 **Date:** 2026-07-10
-**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[rosa-wu]], [[euclid-wong]], [[dxb-wework-cr01]]
+**Attendees:** [[bonaventure-wong]], [[jon-austin]], [[rosa-wu]], [[euclid-wong]], [[jdg-cr01]]
 **Duration:** 80 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KWX221V31XD9QXA0NGEX83PE)
 
@@ -189,6 +193,14 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 - Person: [[michael-bruck]] — holds the tooling that connects to Janus infrastructure; Jon to review proposals and designs with him
 - Person: [[andrew-soane]] — reached out to Jon Austin; introductory call set for Monday
 - Person: [[emma-mccall]] — her certification programme knowledge already runs on the Obsidian memory and was cited as proof it works
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Jona: inferred from context; currently `jon-austin`. Email jona@janusd.com is on no person page; jon-austin is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

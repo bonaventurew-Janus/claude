@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: bonaventure-wong
+stated_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: [keppel]
 confidence: high
+people_review: pending
 ---
 
 # Price the waiver: itemise free services so the client acknowledges the value given

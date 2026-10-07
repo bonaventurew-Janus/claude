@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Fairfax - Internal Follow-up discussion
 related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
 parent_meeting: 2026-06-10-bonaventure-andrew-lippo-group-discussion
+people_review: pending
 ---
 
 # Fairfax / Round Hill and Keppel POC Strategy
@@ -200,3 +201,12 @@ Internal follow-up on two stalled POC conversations, run across a Singapore WeWo
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTTGP2VHCEKR1QHEZPXNZRQ4)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.

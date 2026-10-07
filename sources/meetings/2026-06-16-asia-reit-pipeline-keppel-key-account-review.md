@@ -5,7 +5,7 @@ title: Asia REIT Pipeline and Keppel Key Account Review
 slug: 2026-06-16-asia-reit-pipeline-keppel-key-account-review
 created: 2026-06-16
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, euclid-wong]
+attendees: [euclid-wong]
 duration_min: 240
 fireflies_id: 01KV7DAWATFTCVM402WQHDN87Z
 audience: department
@@ -22,7 +22,7 @@ action_items_count: 6
 confidence_overall: medium
 original_title: "Jun 16, 09:09 AM"
 meeting_qa_blocked_count: 1
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: missing_transcript
 meeting_qa_version: 1
@@ -32,7 +32,7 @@ meeting_qa_status: awaiting-curator
 # Asia REIT Pipeline and Keppel Key Account Review
 
 **Date:** 2026-06-16
-**Attendees:** [[euclidw@janusd.com]], [[euclid-wong]]
+**Attendees:** [[euclid-wong]]
 **Duration:** 240 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KV7DAWATFTCVM402WQHDN87Z)
 

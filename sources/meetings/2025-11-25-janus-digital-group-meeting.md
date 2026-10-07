@@ -217,5 +217,6 @@ Checked against Fireflies' current speaker labels (people retrofit). This page w
 
 - `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
 - `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `sue-lynn-koo` is on the page, but Fireflies does not list them as a speaker.
 - `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
 - Fireflies gives 'michael bruck' to more than one voice.

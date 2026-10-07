@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:22:13Z"
+parsed_at: "2026-10-07T01:23:43Z"
 parser_version: 5
 summary: "This recording is not a Janus internal meeting: it is a roughly 23 minute conference fireside chat at a \"Sustainable Business Summit\", captured on Joyce Woo's account"
 topics: [sustainability, climate-adaptation, esg-retreat, geopolitics, hospitality-industry, family-business-succession, ai-and-jobs, capital-markets]
@@ -21,12 +21,16 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: "Jul 22, 02:02 PM"
-meeting_qa_at: 2026-10-05T01:55:06Z
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 618fdc42184ddbf0
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
 meeting_qa_status: awaiting-curator
+digest_body_sha: 46ecaa62edcac018
 ---
 
 # Sustainable Business Summit Panel - Banyan Chairman

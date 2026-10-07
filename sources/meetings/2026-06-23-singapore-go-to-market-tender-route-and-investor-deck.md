@@ -24,6 +24,7 @@ topics: [singapore-go-to-market, town-council-tender-model, hdb-pricing, investo
 action_items_count: 8
 confidence_overall: 0.9
 renamed_from: 2026-06-23-singapore-2
+people_review: pending
 ---
 
 # Singapore go-to-market: town-council tender route and investor deck
@@ -83,3 +84,8 @@ Joyce Woo, Guang (investor), Keppel (Urban Solutions; HDB cooling), Shangri La, 
 ## Transcript
 
 [Original meeting in Fireflies](https://app.fireflies.ai/view/01KVSB18HNPZE6WAVFN02DWPRG) (owner-private recording).
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.

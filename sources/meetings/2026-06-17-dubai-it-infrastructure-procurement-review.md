@@ -5,7 +5,7 @@ title: Dubai IT Infrastructure and Procurement Review
 slug: 2026-06-17-dubai-it-infrastructure-procurement-review
 created: 2026-06-17
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, andreyt@janusd.com, euclidw@janusd.com, jdg-cr01@janusd.com, dhyeym@janusd.com, bonaventure-wong, andrey-timokhov, euclid-wong, jdg-cr01-dxb-office, dhyey-m]
+attendees: [bonaventure-wong, andrey-timokhov, euclid-wong, jdg-cr01, dhyey-m, jdg-cr01-dxb-office]
 duration_min: 70
 fireflies_id: 01KVAD42KHEA27GGP5NH1XKS5K
 audience: department
@@ -25,14 +25,14 @@ meeting_qa_blocked_count: 1
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: other
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 ---
 
 # Dubai IT Infrastructure and Procurement Review
 
 **Date:** 2026-06-17
-**Attendees:** [[bonaventurew@janusd.com]], [[andreyt@janusd.com]], [[euclidw@janusd.com]], [[jdg-cr01@janusd.com]], [[dhyeym@janusd.com]], [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], jdg-cr01-dxb-office, [[dhyey-m]]
+**Attendees:** [[bonaventure-wong]], [[andrey-timokhov]], [[euclid-wong]], [[jdg-cr01]], [[dhyey-m]], jdg-cr01-dxb-office
 **Duration:** 70 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVAD42KHEA27GGP5NH1XKS5K)
 

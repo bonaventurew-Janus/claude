@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: michael-bruck
+stated_by:
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: [prime-radiant, fireflies, monday-com]
 confidence: high
+people_review: pending
 ---
 
 # Meeting intelligence must be built from raw transcripts, not vendor summaries

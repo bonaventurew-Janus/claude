@@ -6,7 +6,7 @@ created: 2026-06-17
 updated: 2026-06-17
 status: active
 confidence: low
-sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-17-it-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
 
 ---
 

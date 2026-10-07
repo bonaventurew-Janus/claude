@@ -21,6 +21,7 @@ decisions: [keppel-poc-closure-via-green-mark-scorecard, keppel-master-agreement
 action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
+people_review: pending
 ---
 
 # P-to-J CEO Weekly: Keppel POC Closure and NDA Gating
@@ -212,3 +213,10 @@ Bonaventure Wong and Rosa Wu worked the Persagy-to-Janus transition through the 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXD48MAXEAZ4T2H9SQ5PMBN8)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T14:21:37Z"
+parsed_at: "2026-10-07T01:23:52Z"
 parser_version: 5
 summary: "Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room"
 topics: [keppel contract novation, persagy to janus transition, cloud cost optimisation, monitoring and reliability, iso security lockdown, platform and bim ownership, uk and singapore pipeline, training certification]
@@ -21,6 +21,11 @@ decisions: [route-keppel-contract-transfer-through-joyce-and-brian, self-built-m
 action_items_count: 8
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
+people_review: pending
+speaker_resolution: inferred
+merged_speaker_ids: [Bonaventure Wong]
+people_binding_sha: 8b2737a05edb3938
+digest_body_sha: 80d2e6dd5d9d33c3
 ---
 
 # P to J Transition CEO Weekly
@@ -46,7 +51,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 
 ## Action items
 
-- [ ] @rosa-wu Coordinate Keppel contract transfer request with Joyce Woo (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @rosa-wu Coordinate Keppel contract transfer request with Joyce Woo (raised by an unconfirmed speaker; owner confidence: medium)
   - Why: Keppel's signed agreement is with Persagy, not Janus. Until it is novated, a key account's commercial relationship sits on the legacy entity.
   - Definition of done: Joyce Woo owns the conversation with Brian at Keppel and Keppel has issued a written letter of request describing the transfer procedure it requires.
   - Depends / related: Depends on Joyce Woo, Brian at Keppel and Keppel's legal team. Bonaventure explicitly ruled out involving Sammy or Janus legal at this stage.
@@ -64,7 +69,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: Certification programme, Training modules
   - Dedupe search terms: training specification, prime radiant, emma mccall, certification
   - Evidence: jdg-cr02 DXB Office: We can put everything into his radiant and wait for Emma to review this.
-- [ ] @rosa-wu Validate a no-upfront AWS savings plan option with John before committing (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @rosa-wu Validate a no-upfront AWS savings plan option with John before committing (raised by an unconfirmed speaker; owner confidence: medium)
   - Why: The savings plan is the biggest lever in the cloud cost programme, but the 52% discount tier requires a three-year commitment that was rejected.
   - Definition of done: A no-upfront, shorter-term AWS savings plan option is confirmed with John and put forward for approval before anything is purchased.
   - Depends / related: Depends on John for the plan analysis and on Bonaventure Wong for approval. Hard constraint: no upfront payment.
@@ -73,7 +78,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: Cloud cost optimisation
   - Dedupe search terms: aws savings plan, no upfront, cloud cost, john
   - Evidence: Bonaventure Wong: No upfront pay, no upfront pay.
-- [ ] @rosa-wu Package platform features, Persagy libraries and white papers for Steve's 17 August session (due: 2026-08-17; raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @rosa-wu Package platform features, Persagy libraries and white papers for Steve's 17 August session (due: 2026-08-17; raised by an unconfirmed speaker; owner confidence: medium)
   - Why: Steve starts the BIM/platform mini-project on 17 August with Michael Bruck and needs the inherited Persagy libraries, current platform features and white papers as his starting inventory.
   - Definition of done: Material pack (libraries, tooling, platform features, white papers) delivered to Steve before 17 August.
   - Depends / related: Depends on Michael Bruck being back on 17 August and on the Persagy-side library inventory.
@@ -82,7 +87,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: BIM productisation, BIM model engine
   - Dedupe search terms: steve, bim libraries, platform features, white paper, 17 august kickoff
   - Evidence: Bonaventure Wong: The key thing is right now is to just prepare something for him for that day.
-- [ ] @bonaventure-wong Send a follow-up email to Wanda (due: 2026-08-05)
+- [ ] (speaker unconfirmed) Send a follow-up email to Wanda (due: 2026-08-05; raised by an unconfirmed speaker)
   - Why: Wanda has not replied to the first email and the account is stalled on that single missing response.
   - Definition of done: Second follow-up email sent within a couple of days of 3 August and the reply tracked.
   - Depends / related: Related to the Morgan Stanley escalation and to the private equity white paper, which is intended as the substantive second update.
@@ -91,7 +96,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: Wanda project, Wanda PoC
   - Dedupe search terms: wanda, follow-up email, non-reply
   - Evidence: Bonaventure Wong: I wrote an email, she hasn't replied.
-- [ ] @bonaventure-wong Raise the Wanda delay with the Morgan Stanley contacts in London (due: 2026-08-03)
+- [ ] (speaker unconfirmed) Raise the Wanda delay with the Morgan Stanley contacts in London (due: 2026-08-03; raised by an unconfirmed speaker)
   - Why: Wanda is unresponsive by email; Morgan Stanley contacts being met in London the same day offer an alternative route to move it.
   - Definition of done: Wanda delay raised in the Morgan Stanley London meeting and the outcome captured.
   - Depends / related: Depends on the 3 August London meeting; related to the Wanda follow-up email.
@@ -100,7 +105,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: Wanda project
   - Dedupe search terms: morgan stanley, wanda, london meeting, escalation
   - Evidence: Bonaventure Wong: I'm seeing the Morgan Stanley people today in London.
-- [ ] @bonaventure-wong Confirm with Joyce whether Shangri-La was contacted for the Singapore PoC (due: 2026-08-04)
+- [ ] (speaker unconfirmed) Confirm with Joyce whether Shangri-La was contacted for the Singapore PoC (due: 2026-08-04; raised by an unconfirmed speaker)
   - Why: Singapore PoCs are the only market currently receiving spend; the Shangri-La lead may be sitting idle after information was passed to Joyce.
   - Definition of done: Confirmed on the 4 August call whether Joyce contacted Shangri-La, with a next step agreed if she has not.
   - Depends / related: Depends on Joyce Woo and the scheduled 4 August call.
@@ -109,7 +114,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
   - Related existing tasks: Singapore PoC programme
   - Dedupe search terms: shangri-la, singapore poc, joyce woo
   - Evidence: Bonaventure Wong: Any PoC for Singapore, make it happen like Shangri La.
-- [ ] @andrew-soane Finish the private equity white paper for the Wanda follow-up (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @andrew-soane Finish the private equity white paper for the Wanda follow-up (raised by an unconfirmed speaker; owner confidence: medium)
   - Why: Bonaventure is holding the second Wanda update until the private equity white paper is finished; a separate paper aimed at portfolio managers/investors is also in progress.
   - Definition of done: Private equity white paper finished and delivered to Bonaventure to send onward.
   - Depends / related: Blocks the second Wanda follow-up. Distinct from the portfolio-manager/investor paper, which is a separate piece.
@@ -128,9 +133,9 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 
 ## 🏔️ Long horizon
 
-- Position Keppel as a partner running a whole building platform that is powered by Janus, with outcome-based elements and per-transaction charging rather than a one-off software sale. (owner: @bonaventure-wong; horizon: quarter)
-- Meet Brian and the Keppel team in Singapore between mid and end of August, arranged via Joyce Woo, to open the partnership conversation directly. (owner: @bonaventure-wong; horizon: weeks)
-- Open the UK retrofitting market through the largest government housing operator and bring Keppel in as the delivery partner, so Keppel can build real estate as a service while integrating Janus into its offering. (owner: @bonaventure-wong; horizon: quarter)
+- Position Keppel as a partner running a whole building platform that is powered by Janus, with outcome-based elements and per-transaction charging rather than a one-off software sale. (horizon: quarter; speaker unconfirmed)
+- Meet Brian and the Keppel team in Singapore between mid and end of August, arranged via Joyce Woo, to open the partnership conversation directly. (horizon: weeks; speaker unconfirmed)
+- Open the UK retrofitting market through the largest government housing operator and bring Keppel in as the delivery partner, so Keppel can build real estate as a service while integrating Janus into its offering. (horizon: quarter; speaker unconfirmed)
 - Use Emma McCall's training certification as an additional reason for Keppel to choose Janus as its partner. (owner: @emma-mccall; horizon: weeks)
 - Build a single customer funnel from the platform interfaces into CRM and the customer knowledge base, able to carry engagements from one asset up to 500 assets. (horizon: quarter)
 
@@ -141,16 +146,16 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 - The cloud/internet environment runs at roughly US$12,000 per month, with an identified path to saving up to about US$4,000 per month across quick wins, larger moves and a commitment plan. (stated by @rosa-wu)
 - Before this workstream there was no backup and no monitoring on the infrastructure; reliability is now being built alongside an ISO-aligned security lockdown. (stated by @rosa-wu)
 - AWS savings plans reach a maximum discount of about 52% only on a three-year commitment, which was judged too long a tie-in for Janus. (stated by @rosa-wu)
-- The UK government housing operator Bonaventure is meeting has over 700,000 properties and close to a million including armed forces housing and facilities, and is looking for retrofitting. (stated by @bonaventure-wong; confidence: medium)
+- The UK government housing operator Bonaventure is meeting has over 700,000 properties and close to a million including armed forces housing and facilities, and is looking for retrofitting. (speaker unconfirmed; confidence: medium)
 
 ## Open questions
 
 - What procedure will Keppel's legal group require to transfer the existing agreement from Persagy to Janus, and will Janus accept it? (raised by @rosa-wu)
-- Which AWS commitment term and coverage level should Janus take, given that upfront payment and the three-year term are both ruled out? (raised by @bonaventure-wong)
+- Which AWS commitment term and coverage level should Janus take, given that upfront payment and the three-year term are both ruled out? (speaker unconfirmed)
 
 ## Blockers
 
-- The Wanda engagement is stalled because Wanda has not replied to Bonaventure's email. (blocks: [[wanda]]; owner: @bonaventure-wong)
+- The Wanda engagement is stalled because Wanda has not replied to Bonaventure's email. (blocks: [[wanda]]; speaker unconfirmed)
 - The Keppel contract transfer cannot proceed until Keppel's own legal group states the procedure for moving the agreement off Persagy. (blocks: [[keppel]])
 - The substantive second update to Wanda is waiting on Andrew Soane finishing the private equity white paper. (blocks: [[wanda]]; owner: @andrew-soane)
 
@@ -196,6 +201,15 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 - Person: [[emma-mccall]] — reviewing the training specification and filming over the next two weeks
 - Person: [[andrew-soane]] — finishing the private equity white paper
 - Person: [[john-cto]] — proposed the AWS CloudWatch monitoring and is to be consulted on the savings plan; identity inferred from first name only
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Bonaventure Wong: Fireflies gives this name to more than one voice; currently `bonaventure-wong`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Unattributed until confirmed: 10 in action items, 1 in blockers, 7 in decisions, 1 in findings, 3 in long horizon, 1 in open questions
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

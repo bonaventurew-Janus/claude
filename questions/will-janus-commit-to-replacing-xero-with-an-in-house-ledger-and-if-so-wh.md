@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T08:21:15.284330+00:00"
 captured_by: bonaventure-wong
-raised_by: michael-bruck
+raised_by:
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
 related: []
+people_review: pending
 ---
 
 # Will Janus commit to replacing Xero with an in-house ledger, and if so when and at what resourcing cost?

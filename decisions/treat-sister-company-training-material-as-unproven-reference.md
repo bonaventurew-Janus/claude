@@ -6,13 +6,14 @@ created: 2026-07-15
 updated: 2026-07-15
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 
 # Treat the sister company's training material as unproven reference, not a template
@@ -31,7 +32,7 @@ The sister company's training effort was not successful, and when Emma asked the
 
 ## When
 
-2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by [[bonaventure-wong]] · owned by [[emma-mccall]]
+2026-07-15 · meeting [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

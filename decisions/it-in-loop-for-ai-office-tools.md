@@ -8,8 +8,8 @@ departments: [it-ops, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-17-druul-creative-work]
-related: [defer-major-infra-to-august]
+sources: [2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md]
+related: [defer-major-infra-to-august, 2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

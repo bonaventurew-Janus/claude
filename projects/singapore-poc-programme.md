@@ -7,7 +7,7 @@ updated: 2026-09-01
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-06-01-townhall]
+sources: [2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline, 2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-09-09-pag-singapore-poc-process-next-steps, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-06-01-townhall, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -54,3 +54,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
 - [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
 - [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`

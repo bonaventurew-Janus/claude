@@ -3,7 +3,7 @@ type: person
 title: Sofia Fu
 slug: sofia-fu
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-10-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-10-05
+stub_fill_body_sha: 0ee201788ba81b56
 ---
-# Sofia Fu
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Sofia Fu
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in the source. Sofia Fu appears only in the attendee list of the 2026-06-25 Keppel partnership introduction meeting; no statement, finding, decision, or action item in the source is attributed to this person.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not stated in the source. The meeting's named Janus Digital attendees are [[bonaventure-wong]], [[andrew-soane]], [[joyce-woo]], [[rosa-wu]] and [[euclid-wong]], and the named senior Keppel delegation is [[wong-liang]], Bryan Ong, [[sean-pang]], [[shaw-xiao]], [[chern-shiong-ng]], Sammie Zheng and [[diva-zhang]] — Sofia Fu is not among either named group in the source text, so no organisation can be confirmed from this source alone. Janus's own records mark this person `person_status: external`.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+No source material beyond meeting attendance — populate when more context is available.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Sofia Fu attended the 2026-06-25 first full introduction meeting between Janus Digital leadership and Keppel's senior team, in which the parties agreed to convert the [[keppel-south-central-poc]] into an outcome-based proposal and to execute an NDA under Singapore law. As of 2026-06-25, the source does not establish what role, if any, Sofia Fu played in that discussion.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel-key-account]] — the broader Keppel relationship this meeting advanced; Sofia Fu's specific role in it is not established in the source.
 
 ## Sources
 

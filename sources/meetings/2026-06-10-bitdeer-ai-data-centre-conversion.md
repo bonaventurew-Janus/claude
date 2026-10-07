@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3]
 people_binding_sha: 97d694e97ebba27d
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.91
 meeting_qa_status: awaiting-curator

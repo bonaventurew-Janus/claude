@@ -5,7 +5,7 @@ title: "Townhall: China PE Mandate, Keppel Renewal, New Joiners"
 slug: 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
 created: 2026-07-13
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, emma-mccall, jon-austin, matt-castro-da-silva, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03-dxb-office]
+attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, emma-mccall, jon-austin, matthew-s, henry-m, matthew-lai, sunshine-v, wissam-e, spike-z, dhyey-m, jdg-cr03]
 duration_min: 48
 fireflies_id: 01KWTBKH6K5VQ8GS16W22VP4CG
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-17T10:44:14Z"
+parsed_at: "2026-10-07T01:23:41Z"
 parser_version: 5
 summary: Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update
 topics: [china pe mandate, wanda portfolio, keppel poc renewal, new joiner onboarding, singapore launch, sovereign fund lps, recruitment, morgan stanley pe partnership]
@@ -22,12 +22,16 @@ action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+speaker_resolution: inferred
+people_binding_sha: e571810881ceed18
+reparse_requested: people-labels
+digest_body_sha: 015e291e51e7e123
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners
 
 **Date:** 2026-07-13
-**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[joyce-woo]], [[andrey-timokhov]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[jon-austin]], [[matt-castro-da-silva]], [[henry-m]], [[matthew-lai]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[rosa-wu]], [[joyce-woo]], [[andrey-timokhov]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[jon-austin]], [[matthew-s]], [[henry-m]], [[matthew-lai]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[jdg-cr03]]
 **Duration:** 48 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG)
 
@@ -50,7 +54,7 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
   - Why: The CEO's position is that AI-freed budget should be recycled into top talent and that every incoming C-suite hire brings an untapped network. Referral sourcing from those networks is treated as the highest-yield channel as Janus scales toward ten markets.
   - Definition of done: A referral list exists naming candidates sourced from each incoming C-suite hire's network, with an owner and a next contact step per name.
   - Depends / related: Depends on incoming C-suite hires making introductions, HR (Theresa Wong) for process, and the CEO for approval to approach senior names. Related to the Janus Digital hiring plan and Singapore hiring.
-  - Owner reasoning: Direct delegation by name from the CEO to Matthew Castro Da Silva, the talent acquisition specialist who introduced himself in the same meeting. assignee_slug is null only because he is not yet on the departments.yaml roster (first day); his vault person page is matt-castro-da-silva.
+  - Owner reasoning: Direct delegation by name from the CEO to Matthew Castro Da Silva, the talent acquisition specialist who introduced himself in the same meeting. assignee_slug is null only because he is not yet on the departments.yaml roster (first day); his vault person page is matthew-s.
   - Parent task hint: janus-digital-hiring-plan
   - Related existing tasks: Janus Digital hiring plan, Singapore hiring
   - Dedupe search terms: candidate referrals, c-suite network, talent acquisition, Matthew Castro Da Silva, executive sourcing
@@ -143,8 +147,18 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - Project: [[capital-raising]] — the ex-Morgan Stanley team's Middle East fundraising ask and the new PE vehicle
 - Person: [[peter-sawat]] — former global head of legal at Mubadala, being taken on for legal support; not present
 - Person: [[george-taylor]] — Morgan Stanley Asia-Pac head of investment banking supporting the PE partnership; not present
-- Person: [[matt-castro-da-silva]] — new talent acquisition specialist, first day, delegated the C-suite referral sourcing
 - Person: [[joyce-woo]] — named as the Keppel engagement counterpart and the person Jon Austin will meet in Singapore
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
+- Jona: inferred from context; currently `jon-austin`. Email jona@janusd.com is on no person page; jon-austin is the parser's choice.
+- spikez@janusd.com: inferred from context; currently `spike-z`. Email spikez@janusd.com is on no person page; spike-z is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

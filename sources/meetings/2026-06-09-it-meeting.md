@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jdg-cr01, unidentified-andrey]
 people_binding_sha: db6866da349014b7
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.84
 meeting_qa_status: awaiting-curator

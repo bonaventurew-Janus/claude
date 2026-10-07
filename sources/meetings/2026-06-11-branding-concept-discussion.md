@@ -22,6 +22,7 @@ action_items_count: 0
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-06-11-branding-concept-discussion.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+people_review: pending
 ---
 
 # Branding concept discussion (Janus Real Asset Intelligence)
@@ -70,3 +71,8 @@ Bonaventure reviewed two branding concepts for Janus Real Asset Intelligence and
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KTT9SVZYHMPJABQQN4EVH2FX)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Bonaventure Wong: not confirmed by the transcript (inferred surname 'wong' is never said in the transcript); candidates: `bonaventure-wong`.

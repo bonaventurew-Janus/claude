@@ -6,13 +6,14 @@ created: 2026-07-31
 updated: 2026-07-31
 departments: [office-of-ceo]
 status: resolved
-owner: bonaventure-wong
-decided_by: bonaventure-wong
+owner: jdg-cr02
+decided_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # Consider the Keppel service-fee waiver only after the extended POC scope is defined and priced
 
@@ -30,7 +31,7 @@ Keppel asked for a waiver of service costs for an extension of roughly ten month
 
 ## When
 
-2026-07-31 · meeting [[2026-07-31-singapore-funding-round-keppel-poc-transition]] · decided by [[bonaventure-wong]]
+2026-07-31 · meeting [[2026-07-31-singapore-funding-round-keppel-poc-transition]] · decided by [[jdg-cr02]]
 
 ## Implications
 

@@ -5,7 +5,7 @@ title: "Emma Sync: Persona-Led Certification and Keppel White-Label Model"
 slug: 2026-07-15-emma-sync-persona-certification-keppel-white-label-model
 created: 2026-07-15
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, emma-mccall]
+attendees: [bonaventure-wong, unidentified-emma]
 duration_min: 45
 fireflies_id: 01KXJKX41PZNAECRJ8QM4P2PAV
 audience: department
@@ -13,20 +13,25 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-26T08:27:58Z"
+parsed_at: "2026-10-07T01:23:41Z"
 parser_version: 5
-summary: "Bonaventure Wong's first proper catch-up with Emma McCall since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership"
+summary: "Bonaventure Wong's first proper catch-up with Emma since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership"
 topics: [certification-programme, persona-led-learning, keppel-partnership, white-label-certification, prime-radiant-corpus, poc-capacity, ai-skills-framework, singapore-delivery-team]
 decisions: [certify-partner-engineers-to-connect-to-janus, persona-led-certification-not-generic-modules, no-domain-training-curated-references-instead, delivery-roles-move-to-customers-and-third-parties, treat-sister-company-training-material-as-unproven-reference, keppel-singapore-building-as-feature-lab, share-role-personas-and-job-descriptions-with-keppel]
 action_items_count: 5
 confidence_overall: medium
 original_title: Emma 15 July
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emma]
+people_binding_sha: 435bf75022686446
+digest_body_sha: d3ca8da0e6416d62
 ---
 
 # Emma Sync: Persona-Led Certification and Keppel White-Label Model
 
 **Date:** 2026-07-15
-**Attendees:** [[bonaventure-wong]], [[emma-mccall]]
+**Attendees:** [[bonaventure-wong]], Unidentified speaker (unconfirmed: Emma)
 **Duration:** 45 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KXJKX41PZNAECRJ8QM4P2PAV)
 
@@ -34,7 +39,7 @@ original_title: Emma 15 July
 
 ## Summary
 
-Bonaventure Wong's first proper catch-up with Emma McCall since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership. Emma reported she has been in near-daily sessions with Euclid Wong, Lysander Liu and Spike, deliberately asking naive questions alongside Euclid to force the team to redesign its process flows rather than simply hand over what it already does, and she set out her core design principle: the programme is persona-led - Project Manager, IT, Digitalization Engineer and a new Solution Delivery Consultant role - not a set of generic modules, with a shared 'who Janus Digital is' foundation layer first, then delivery-phase tracks, then platform training for building and facilities managers. She has three job descriptions ready and will not teach domain knowledge, only supply current references and articles. Bonaventure confirmed the model inversion that drives all of it: rather than Janus connecting to each client's IoT, Janus certifies the partner's own engineers to connect to Janus on their account, because time to revenue was too long; the certification is then white-labelled so partners such as Keppel train their own people, powered by Janus, without Janus adding headcount. He warned Emma not to assume the sister company's existing training material worked - it was never proposed as a white-label platform and the business side never matched, since that market kept chasing new developments - so it can be leaned on but not trusted. Both agreed the future-state delivery roles should sit with customers and third parties rather than inside Janus Digital, and that Keppel should be handed the role personas and job descriptions so it can staff from its own organisation, shifting the relationship from vendor to partner. On the Keppel commercial shape, Bonaventure described an outcome-based 70/30 split where Keppel keeps 70 and champions the platform to market, engineers drawn from a third company are trained jointly with shared cost and profit, and one Singapore building - currently around 20% occupied, with the POC exercising only 1-2% of platform features - is now agreed as the feature lab; he called it structurally a joint venture rather than a full one. Two hard constraints surfaced: the Singapore team can absorb only one to two POCs per month while every prospect insists on its own single-building POC, and the weekly Keppel Q&A currently run over video calls will not survive 10 or 20 clients without written instruction and an FAQ. Emma flagged that outdated sister-company material is being fed into Prime Radiant and that Michael Bruck's assumption of automatic overwrite on new versions does not hold for content that will never be superseded, so an audit of what goes in is needed; Bonaventure conceded Janus has never done that audit and has focused on translation quality instead, which Singapore forgives and European markets will not. He pushed Emma to codify the training structures she has used before as an AI 'skill', arguing a 50% skill beats none and improves as context accumulates, the way the presentation skill already produces consistent output. Left open: whether the platform's UI/UX can be reconfigured dynamically per client KPI set and audience, what solution-architect responsibilities remain with Janus after the POC stage, how data entering Prime Radiant is validated, and the commercial terms of the Keppel lab, which Bonaventure explicitly deferred. He also approved using the existing town hall slot for Emma's 15-20 minute awareness session on Andrew Soane's marketing-messaging Claude skill and Gemini gem.
+Bonaventure Wong's first proper catch-up with Emma since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership. Emma reported she has been in near-daily sessions with Euclid Wong, Lysander Liu and Spike, deliberately asking naive questions alongside Euclid to force the team to redesign its process flows rather than simply hand over what it already does, and she set out her core design principle: the programme is persona-led - Project Manager, IT, Digitalization Engineer and a new Solution Delivery Consultant role - not a set of generic modules, with a shared 'who Janus Digital is' foundation layer first, then delivery-phase tracks, then platform training for building and facilities managers. She has three job descriptions ready and will not teach domain knowledge, only supply current references and articles. Bonaventure confirmed the model inversion that drives all of it: rather than Janus connecting to each client's IoT, Janus certifies the partner's own engineers to connect to Janus on their account, because time to revenue was too long; the certification is then white-labelled so partners such as Keppel train their own people, powered by Janus, without Janus adding headcount. He warned Emma not to assume the sister company's existing training material worked - it was never proposed as a white-label platform and the business side never matched, since that market kept chasing new developments - so it can be leaned on but not trusted. Both agreed the future-state delivery roles should sit with customers and third parties rather than inside Janus Digital, and that Keppel should be handed the role personas and job descriptions so it can staff from its own organisation, shifting the relationship from vendor to partner. On the Keppel commercial shape, Bonaventure described an outcome-based 70/30 split where Keppel keeps 70 and champions the platform to market, engineers drawn from a third company are trained jointly with shared cost and profit, and one Singapore building - currently around 20% occupied, with the POC exercising only 1-2% of platform features - is now agreed as the feature lab; he called it structurally a joint venture rather than a full one. Two hard constraints surfaced: the Singapore team can absorb only one to two POCs per month while every prospect insists on its own single-building POC, and the weekly Keppel Q&A currently run over video calls will not survive 10 or 20 clients without written instruction and an FAQ. Emma flagged that outdated sister-company material is being fed into Prime Radiant and that Michael Bruck's assumption of automatic overwrite on new versions does not hold for content that will never be superseded, so an audit of what goes in is needed; Bonaventure conceded Janus has never done that audit and has focused on translation quality instead, which Singapore forgives and European markets will not. He pushed Emma to codify the training structures she has used before as an AI 'skill', arguing a 50% skill beats none and improves as context accumulates, the way the presentation skill already produces consistent output. Left open: whether the platform's UI/UX can be reconfigured dynamically per client KPI set and audience, what solution-architect responsibilities remain with Janus after the POC stage, how data entering Prime Radiant is validated, and the commercial terms of the Keppel lab, which Bonaventure explicitly deferred. He also approved using the existing town hall slot for Emma's 15-20 minute awareness session on Andrew Soane's marketing-messaging Claude skill and Gemini gem.
 
 ## Decisions
 
@@ -48,16 +53,16 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
 
 ## Action items
 
-- [ ] @Euclid Wong and the team feeding Prime Radiant Audit the Prime Radiant corpus for outdated sister-company content (raised by @emma-mccall; owner confidence: low)
-  - Why: Emma McCall wants to use Prime Radiant as the source for building certification content, but part of what has been loaded is old sister-company material describing the previous way of working. The assumption that a new version automatically overwrites the old one does not hold where no newer version will ever exist.
+- [ ] @Euclid Wong and the team feeding Prime Radiant Audit the Prime Radiant corpus for outdated sister-company content (raised by an unconfirmed speaker; owner confidence: low)
+  - Why: Emma wants to use Prime Radiant as the source for building certification content, but part of what has been loaded is old sister-company material describing the previous way of working. The assumption that a new version automatically overwrites the old one does not hold where no newer version will ever exist.
   - Definition of done: A reviewed inventory of Prime Radiant ingested content, with superseded or sister-company-era items removed or marked as historical, plus an agreed rule for what may be ingested going forward.
   - Depends / related: Depends on Euclid Wong and the project team who feed the corpus, on Michael Bruck for actual versioning behaviour, and on the technical specifications and training documentation already handed over. Owner not stated in the meeting - needs confirmation before assignment.
   - Owner reasoning: Emma raised the need and Bonaventure confirmed Janus has never done it, but nobody took ownership out loud. Euclid Wong and the team are named as the ones feeding the information in, and Michael Bruck is named as the source of the auto-overwrite assumption, so ownership sits with the Prime Radiant content side rather than with Emma. Left unassigned for human confirmation.
   - Parent task hint: Prime Radiant knowledge base curation
   - Related existing tasks: Prime Radiant content ingestion, Certification programme source material
   - Dedupe search terms: Prime Radiant, corpus audit, sister company, legacy documentation, Euclid Wong
-  - Evidence: Emma McCall: "So there just needs to be an audit, I think, on that. As to what's going in."
-- [ ] @emma-mccall Run a 15-20 minute town hall awareness session on the marketing messaging skill (raised by @bonaventure-wong)
+  - Evidence: Emma: "So there just needs to be an audit, I think, on that. As to what's going in."
+- [ ] (speaker unconfirmed) Run a 15-20 minute town hall awareness session on the marketing messaging skill (raised by @bonaventure-wong)
   - Why: Andrew Soane turned the internal marketing messaging into a Claude skill and a Gemini gem. Staff need awareness of what it does and when to use it before it can be adopted for documents and outbound work. Emma framed it explicitly as awareness, not training.
   - Definition of done: A 15-20 minute awareness segment scheduled into a town hall agenda and delivered, with the marketing messaging skill demonstrated and usage guidance given.
   - Depends / related: Depends on Andrew Soane as author of the skill and on Jehad Altoutou and Michael Bruck who are preparing it with Emma. Bonaventure approved using the town hall slot rather than a separate session, while noting the town hall itself may not continue indefinitely.
@@ -66,7 +71,7 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
   - Related existing tasks: Internal AI tooling enablement, Marketing messaging skill rollout
   - Dedupe search terms: town hall, marketing messaging skill, Gemini gem, Andrew Soane, awareness session
   - Evidence: Bonaventure Wong: "Use the town hall, that's fine because this is the time everyone's going to come in."
-- [ ] @bonaventure-wong Give Emma the Keppel roster and seniority levels in scope for training (raised by @emma-mccall; owner confidence: medium)
+- [ ] @bonaventure-wong Give Emma the Keppel roster and seniority levels in scope for training (raised by an unconfirmed speaker; owner confidence: medium)
   - Why: Emma is designing certification tracks without knowing who at Keppel is in scope or at what level, which risks pitching the material at the wrong depth for the audience that will actually take it.
   - Definition of done: Emma holds a written list of Keppel roles and individuals in scope for POC-stage training with seniority levels, and can map each to a persona track.
   - Depends / related: Depends on the official Janus transition kickoff with Keppel and on Keppel naming the people it will put forward. Bonaventure said the current focus is the POC side and that there is a list to go through, but gave no date.
@@ -74,17 +79,17 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
   - Parent task hint: Keppel POC
   - Related existing tasks: Keppel POC, Certification programme persona tracks
   - Dedupe search terms: Keppel, trainee roster, seniority level, persona track, POC kickoff
-  - Evidence: Emma McCall: "who is it talking of that we're actually training? That would be really helpful as well"
-- [ ] @emma-mccall Codify prior training programme structures as a reusable AI skill (raised by @bonaventure-wong; owner confidence: medium)
+  - Evidence: Emma: "who is it talking of that we're actually training? That would be really helpful as well"
+- [ ] (speaker unconfirmed) Codify prior training programme structures as a reusable AI skill (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Bonaventure argues the skills framework matters more than the content: once a structure is encoded as a skill, the AI produces the same shape every time and market or module nuances can be layered on top. He cites the presentation skill, which has produced consistent output every time, and argues a 50% skill beats 0% and improves as context accumulates.
   - Definition of done: A written skill definition capturing the training programme structure and required formats exists, has generated at least one module or programme draft, and its output has been assessed against the manual baseline.
   - Depends / related: Depends on Michael Bruck and Jehad Altoutou for the Prime Radiant and skill mechanics, on the existing presentation skill as precedent, and on Emma's prior training programme templates. Raised by Bonaventure as a way of working rather than a hard assignment.
   - Owner reasoning: Bonaventure directed this at Emma as a way of working rather than a formal assignment, and Emma did not verbally accept it. She is the only person who holds the prior programme structures he is referring to, so she is the de facto owner, but the soft framing keeps confidence at medium.
   - Parent task hint: Certification programme design
   - Related existing tasks: Certification programme design, Prime Radiant skills framework
-  - Dedupe search terms: skills framework, training programme structure, Prime Radiant, module generation, Emma McCall
+  - Dedupe search terms: skills framework, training programme structure, Prime Radiant, module generation, Emma
   - Evidence: Bonaventure Wong: "That structure becomes a skill and that skill becomes how AI understands how to deliver it."
-- [ ] @emma-mccall Turn the recurring Keppel Q&A into written instruction and an FAQ (raised by @bonaventure-wong; owner confidence: low)
+- [ ] (speaker unconfirmed) Turn the recurring Keppel Q&A into written instruction and an FAQ (raised by @bonaventure-wong; owner confidence: low)
   - Why: Keppel asks its questions live in the weekly video call because they do not yet know what the platform does. Bonaventure says that is fine for a couple of weeks in early stage, but becomes daunting at 10 or 20 clients, and the questions themselves are a useful data point for the programme.
   - Definition of done: Recurring Keppel questions captured and published as written instruction or an FAQ module inside the certification programme, so the weekly call no longer has to cover them from scratch.
   - Depends / related: Depends on the weekly Keppel call question log, the persona track structure the FAQ will sit in, and Bonaventure on commercial sensitivity. Owner was not explicitly named - Bonaventure said Janus can take care of it and that it builds into Emma's programme.
@@ -96,8 +101,8 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
 
 ## 🎯 This week
 
-- @emma-mccall Emma runs another large workshop with the project team the following day to push the learning-track structure to the next level, with Lysander Liu and Spike each working their own parts.
-- @emma-mccall Emma continues working through the process flows and persona requirements with the team so the underlying content is correct and legible before it is fed into Prime Radiant.
+- @Emma Emma runs another large workshop with the project team the following day to push the learning-track structure to the next level, with Lysander Liu and Spike each working their own parts. (speaker unconfirmed)
+- @Emma Emma continues working through the process flows and persona requirements with the team so the underlying content is correct and legible before it is fed into Prime Radiant. (speaker unconfirmed)
 - @bonaventure-wong Bonaventure and Emma to hold a joint session on tooling to check where Emma is and where support is needed.
 - @bonaventure-wong Bonaventure runs the official Janus kickoff for the Keppel transition, covering the broader commercial working model and then the POC-stage list of people and requirements.
 
@@ -112,20 +117,20 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
 ## Findings
 
 - The sister company's training and certification effort was not successful, and the team there could not say whether it had worked. Bonaventure attributes the failure to the business side never matching up - that market kept chasing new developments because they were easy - and to the material never being positioned as a white-label platform. (stated by @bonaventure-wong)
-- Outdated sister-company material has been loaded into Prime Radiant, and the working assumption that a newer version automatically overwrites the old one does not hold for content that will never be superseded. Emma flagged that the certification content risks referencing the old way of doing things; Bonaventure confirmed no audit of what goes in has ever been done. (stated by @emma-mccall)
+- Outdated sister-company material has been loaded into Prime Radiant, and the working assumption that a newer version automatically overwrites the old one does not hold for content that will never be superseded. Emma flagged that the certification content risks referencing the old way of doing things; Bonaventure confirmed no audit of what goes in has ever been done. (speaker unconfirmed)
 - Quality effort on the knowledge base so far has gone into translation rather than currency of content, and the tolerance for that differs sharply by market: Singapore was forgiving on both sides because neither party is precise in its own languages, whereas European markets will be far less so. (stated by @bonaventure-wong; confidence: medium)
 - The AI and digital departments inside large property groups such as Keppel are newly formed because of AI and are staffed from software backgrounds rather than property or real-estate management. That is why they repeatedly ask whether Janus is giving them all the technical support - they are still working out what they are supposed to do. (stated by @bonaventure-wong; confidence: medium)
 - The Keppel POC is live but exercises only around 1-2% of platform features, and the building now agreed as the lab is only about 20% occupied. (stated by @bonaventure-wong)
 - Delivery throughput, not demand, is the binding constraint: the Singapore team can absorb only one to two POCs per month, while every prospect - airport, commercial buildings, theme parks - insists on running its own single-building POC first because each has its own learning curve. (stated by @bonaventure-wong)
 - Client onboarding knowledge is currently transferred through live Q&A on the weekly Keppel video call rather than written instruction, which Bonaventure says will not hold once there are 10 or 20 clients. (stated by @bonaventure-wong)
-- The project team holds deep expertise confined to individual domains and has been working in geographic isolation, so it is not used to sharing or thinking beyond its own role. Emma and Euclid Wong have been deliberately asking naive, probing questions that send the team back to the drawing board and force process flows to be redesigned rather than simply documented. (stated by @emma-mccall)
-- Emma already has three job descriptions written for the key delivery roles, which define the required skills and anchor the certification design, and she is also working from an existing Keppel training document that breaks modules down by who should be trained on what to which level. (stated by @emma-mccall)
+- The project team holds deep expertise confined to individual domains and has been working in geographic isolation, so it is not used to sharing or thinking beyond its own role. Emma and Euclid Wong have been deliberately asking naive, probing questions that send the team back to the drawing board and force process flows to be redesigned rather than simply documented. (speaker unconfirmed)
+- Emma already has three job descriptions written for the key delivery roles, which define the required skills and anchor the certification design, and she is also working from an existing Keppel training document that breaks modules down by who should be trained on what to which level. (speaker unconfirmed)
 - Bonaventure's working theory of AI delivery is that encoded structure beats content volume: a documented structure becomes a skill, the skill becomes how the AI delivers, and the presentation skill has produced a consistent result every time. He argues a 50% skill beats 0% and improves as context accumulates, which is why he tells teams not to conclude it is not working. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
 - Can the platform's UI and UX be reconfigured dynamically to match each client's own KPIs and audience, and how hard is it for partner engineers to reach that level of configuration? (raised by @bonaventure-wong)
-- Which solution-architect responsibilities remain with Janus after the POC stage, and where do the residual skills land in the persona set if there is no standalone solution-architect role? (raised by @emma-mccall)
+- Which solution-architect responsibilities remain with Janus after the POC stage, and where do the residual skills land in the persona set if there is no standalone solution-architect role? (speaker unconfirmed)
 - How is the data being fed into Prime Radiant validated as correct before it is used as the source for certification content? (raised by @bonaventure-wong)
 - What are the commercial terms for the Keppel lab building and the certification that runs alongside it? (raised by @bonaventure-wong)
 
@@ -165,6 +170,15 @@ Bonaventure Wong's first proper catch-up with Emma McCall since she joined, cove
 - Person: [[spike]] — digitalization engineer working his part of the tracks; cited as the example of deep single-domain expertise
 - Person: [[matt]] — named as the solution architect with domain knowledge for the first certification stage; first name only in the transcript
 - Concept candidate: Persona Led Certification — the design methodology Emma set out: role personas drive the tracks and certification levels, not generic modules
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Emma: could be more than one person; candidates: `emma`, `emma-m`, `emma-mccall`. Inferred surname 'mccall' is never said in the transcript.
+- Unattributed until confirmed: 5 in action items, 10 in decisions, 3 in findings, 1 in open questions, 4 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

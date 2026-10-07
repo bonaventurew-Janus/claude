@@ -5,7 +5,7 @@ title: Steve Gray CPO Role and Data Platform Strategy
 slug: 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy
 created: 2026-06-25
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, wwgsteve@gmail.com, jdg-cr02@janusd.com, bonaventure-wong, steve-gray, jdg-cr02-janusd-com]
+attendees: [bonaventure-wong, jdg-cr02, steve-gray, jdg-cr02-janusd-com]
 duration_min: 64
 fireflies_id: 01KVR2QEPDSG4TAVBK2701PDKW
 audience: department
@@ -22,12 +22,13 @@ action_items_count: 3
 confidence_overall: medium
 original_title: Catch up
 related: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
+participant_emails: [wwgsteve@gmail.com]
 ---
 
 # Steve Gray CPO Role and Data Platform Strategy
 
 **Date:** 2026-06-25
-**Attendees:** [[bonaventurew@janusd.com]], [[wwgsteve@gmail.com]], [[jdg-cr02@janusd.com]], [[bonaventure-wong]], [[steve-gray]], [[jdg-cr02-janusd-com]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[steve-gray]], [[jdg-cr02-janusd-com]]
 **Duration:** 64 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVR2QEPDSG4TAVBK2701PDKW)
 

@@ -7,7 +7,7 @@ updated: 2026-07-31
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
-decided_by: bonaventure-wong
+decided_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
 audience: department
@@ -15,6 +15,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+people_review: pending
 ---
 # Keppel POC extension request must come from Keppel Singapore to Janus Digital Singapore
 
@@ -32,7 +33,7 @@ The original POC belonged to a different entity and the relationship is being tr
 
 ## When
 
-2026-07-31 · meeting [[2026-07-31-singapore-funding-round-keppel-poc-transition]] · decided by [[bonaventure-wong]] · owned by [[joyce-woo]]
+2026-07-31 · meeting [[2026-07-31-singapore-funding-round-keppel-poc-transition]] · decided by [[jdg-cr02]] · owned by [[joyce-woo]]
 
 ## Implications
 

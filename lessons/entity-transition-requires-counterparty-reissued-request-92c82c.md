@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: bonaventure-wong
+stated_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: [keppel, janus-digital-singapore]
 confidence: high
+people_review: pending
 ---
 
 # Entity transitions need the counterparty to re-issue the request, not a reply on the old thread

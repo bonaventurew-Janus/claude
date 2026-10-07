@@ -6,13 +6,14 @@ created: 2026-07-30
 updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
-decided_by: emma-mccall
+owner: bonaventure-wong
+decided_by:
 sources: [2026-07-30-platform-delivery-team-role-definitions]
 related: [emma-mccall, spike, certification-programme, engineer-certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 # Certification levels set per delivery role
 
@@ -30,7 +31,7 @@ The Digitalization Engineer work splits naturally between a junior executing dat
 
 ## When
 
-2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[emma-mccall]]
+2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by an unconfirmed speaker
 
 ## Implications
 

@@ -6,13 +6,14 @@ created: 2026-07-30
 updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
-owner: michael-bruck
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
 related: [bonaventure-wong, michael-bruck]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 # AI Office grows by exactly one headcount in this budget cycle
 
@@ -30,7 +31,7 @@ The CEO probed whether the model was one AI Office person per department served 
 
 ## When
 
-2026-07-30 · meeting [[2026-07-30-ai-office-budget-token-cost-forecast]] · decided by [[bonaventure-wong]] · owned by [[michael-bruck]]
+2026-07-30 · meeting [[2026-07-30-ai-office-budget-token-cost-forecast]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

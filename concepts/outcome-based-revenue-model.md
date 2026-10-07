@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, janus-digital-chief-marketing-officer-jd]
+sources: [janus-digital-internal-messaging-guide-v1-0-19-6-26, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, janus-digital-chief-marketing-officer-jd, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 captured_by: claude
 ---
@@ -35,3 +35,7 @@ It is Janus's core go-to-market differentiator and appears repeatedly across bra
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-marketing-officer-jd.md`
 
 ## Related
+
+## Sources
+
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

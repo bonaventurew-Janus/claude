@@ -9,11 +9,11 @@ attendees: [bonaventure-wong, andrew-soane, jdg-cr02]
 duration_min: 46.67
 fireflies_id: 01KYGEBCQXVGJ4NMAJE16TEXN1
 audience: department
-departments: [marketing, office-of-ceo]
-dept_scope: [marketing, office-of-ceo]
+departments: [office-of-ceo, marketing]
+dept_scope: [office-of-ceo, marketing]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:22Z"
+parsed_at: "2026-10-07T01:23:50Z"
 parser_version: 5
 summary: "Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams"
 topics: [investor white paper, case study anonymisation, market positioning, candidate screening, marketing hiring, singapore roundtable, website launch, fundraising, certification programme]
@@ -21,6 +21,11 @@ decisions: [single-unified-candidate-screening-process, white-paper-drop-pag-wan
 action_items_count: 7
 confidence_overall: high
 original_title: Marketing -CEO
+people_review: pending
+speaker_resolution: labelled
+merged_speaker_ids: [Bonaventure Wong]
+people_binding_sha: 523a51fccf7a80a1
+digest_body_sha: 91e491869674542e
 ---
 
 # CEO-Marketing Sync: White Paper, Website, Hiring
@@ -46,7 +51,7 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 
 ## Action items
 
-- [ ] @bonaventure-wong Rewrite white paper knowledge and AI-readiness section (due: 2026-08-04)
+- [ ] (speaker unconfirmed) Rewrite white paper knowledge and AI-readiness section (due: 2026-08-04; raised by an unconfirmed speaker)
   - Why: Bonaventure wants to use the rewritten paper to re-engage the private-equity prospect; the knowledge-preparation angle is the differentiator the current draft under-plays, and the PAG-Wanda case study is a relationship risk.
   - Definition of done: Revised draft with a new AI-readiness and knowledge section and a replacement case study, shared back to Andrew for review.
   - Depends / related: Andrew Soane's inline comments; investor white paper draft; choice of replacement case study (Blackstone-Hilton proposed).
@@ -64,7 +69,7 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
   - Related existing tasks: Singapore AI roundtable
   - Dedupe search terms: roundtable topic, roundtable questions, Singapore event, Joyce Woo, sustainability angle
   - Evidence: Andrew Soane: An adapted redraft of the topic, the questions and so forth for you and Joyce
-- [ ] @andrew-soane Meet Emma McCall to review certification programme content (due: 2026-08-04; raised by @bonaventure-wong)
+- [ ] @andrew-soane Meet Emma McCall to review certification programme content (due: 2026-08-04; raised by an unconfirmed speaker)
   - Why: Bonaventure wants to push certification and AI-persona work to Keppel and other prospects; Andrew needs the content walkthrough before he can carry that narrative.
   - Definition of done: Walkthrough completed and Andrew can describe the certification content and its place in the client-facing AI-readiness story.
   - Depends / related: Emma McCall availability; certification programme materials; Keppel positioning.
@@ -91,7 +96,7 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
   - Related existing tasks: Head of Marketing hire, Marketing recruitment screening
   - Dedupe search terms: rejection letters, holding letter, candidate communication, marketing applicants
   - Evidence: Andrew Soane: That by the close of play tomorrow, the reject letters have gone out to those people who don't get shortlisted
-- [ ] @andrew-soane Confirm which Claude surfaces the recruiting pair are using for screening (raised by @bonaventure-wong)
+- [ ] @andrew-soane Confirm which Claude surfaces the recruiting pair are using for screening (raised by an unconfirmed speaker)
   - Why: Bonaventure thinks screening is easy if the team is connected to the right AI tooling; the answer decides whether he runs a hands-on session with them.
   - Definition of done: Confirmation of which Claude surface Matt and Mike each use, relayed to Bonaventure.
   - Depends / related: Matt; Mike; Janus AI tooling access and group AI tooling policy.
@@ -100,7 +105,7 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
   - Related existing tasks: Group AI tooling policy, Marketing recruitment screening
   - Dedupe search terms: Claude Projects, claude coworker, AI tooling access, recruiting screening tooling
   - Evidence: Andrew Soane: He specifically mentioned project. Actually, he mentioned projects.
-- [ ] @bonaventure-wong Run a working session with Matt and Mike on AI-assisted screening
+- [ ] (speaker unconfirmed) Run a working session with Matt and Mike on AI-assisted screening (raised by an unconfirmed speaker)
   - Why: Bonaventure considers the current screening approach wrong and believes the work is straightforward once the pair are connected to the AI tooling.
   - Definition of done: Session held and the pair are running the candidate screen with AI assistance instead of manual review.
   - Depends / related: Andrew's 24-hour review window before CEO escalation; Matt and Mike availability; AI tooling access.
@@ -114,18 +119,18 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 
 - @andrew-soane Lock the roundtable topic this week and begin issuing invitations, staying ahead of the roughly six-week runway to the event on the 17th.
 - @andrew-soane Keep the website build as the top priority and strengthen the AI-model section in response to Joyce's feedback, without letting the extra depth delay launch.
-- @bonaventure-wong Work through the London meeting block - the head of the King's Cross development, Pinnacle, the Hyde group, the owner of the Sheraton tower in Knightsbridge, and Richard and Jamie - to open up the UK.
+- @Bonaventure Wong Work through the London meeting block - the head of the King's Cross development, Pinnacle, the Hyde group, the owner of the Sheraton tower in Knightsbridge, and Richard and Jamie - to open up the UK. (speaker unconfirmed)
 - @andrew-soane Write up what he wants to achieve on the ground in Singapore towards the end of this week or early next week, so he and Bonaventure can align the trip objectives.
-- @bonaventure-wong Wait for Joyce's confirmation on the Singapore meeting schedule, then work out how to get Andrew out there alongside him rather than shadowing Joyce.
+- @Bonaventure Wong Wait for Joyce's confirmation on the Singapore meeting schedule, then work out how to get Andrew out there alongside him rather than shadowing Joyce. (speaker unconfirmed)
 - @team Revisit Andrew's Singapore travel dates on Monday or next week, once Bonaventure is back in town and his own schedule is clear. (raised by @andrew-soane)
 
 ## 🏔️ Long horizon
 
-- Close the current fundraising round and get the funds in before the end of August; the amount is already spoken for, and the timing shapes how much Singapore sales activity can be run. (owner: @bonaventure-wong; horizon: weeks)
-- Spin up the UK market now and Malaysia by September, with Singapore continuing through the Keppel and OUE relationships, so expansion runs across three new markets in parallel. (owner: @bonaventure-wong; horizon: quarter)
+- Close the current fundraising round and get the funds in before the end of August; the amount is already spoken for, and the timing shapes how much Singapore sales activity can be run. (horizon: weeks; speaker unconfirmed)
+- Spin up the UK market now and Malaysia by September, with Singapore continuing through the Keppel and OUE relationships, so expansion runs across three new markets in parallel. (horizon: quarter; speaker unconfirmed)
 - Build out the certification and training programme using the Singapore team as the internal test bed before rolling it to clients as the answer to how they get their people AI-ready. (owner: @emma-mccall; horizon: quarter)
-- Build a front-end client ownership and CRM portal that carries a client through the whole journey from BIM creation to managing the asset in the Janus portal. (owner: @bonaventure-wong)
-- Develop asset AI-readiness - structuring an owner's knowledge so a model can use it, instead of ingesting contracts into a RAG pipeline - into a named part of the Janus proposition for private-equity firms and asset owners. (owner: @bonaventure-wong; horizon: quarter)
+- Build a front-end client ownership and CRM portal that carries a client through the whole journey from BIM creation to managing the asset in the Janus portal. (speaker unconfirmed)
+- Develop asset AI-readiness - structuring an owner's knowledge so a model can use it, instead of ingesting contracts into a RAG pipeline - into a named part of the Janus proposition for private-equity firms and asset owners. (horizon: quarter; speaker unconfirmed)
 - Specialise across multiple domains and industries over time while keeping the specialist rather than generalist identity that differentiates Janus. (owner: @andrew-soane; horizon: year)
 
 ## Findings
@@ -134,8 +139,8 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 - Anonymising the white paper case study is ineffective because the retained data points - the retail unit counts and the China context - identify the parties without naming them. (stated by @andrew-soane)
 - The screening-criteria notes Andrew sent on Friday - roughly an hour's work - were not incorporated at all; the team instead evolved a rubric based largely on what Mariam already had. (stated by @andrew-soane)
 - Joyce's review of the website found that the AI-model section describes commercialisation - the 70/30 outcome-based split, setup and deployment - rather than how the model actually works, so a reader clicking through for technical substance does not find it. (stated by @andrew-soane)
-- There is no front-end client ownership or CRM portal carrying a client from BIM creation through to managing the asset; the journey is currently discontinuous and the existing systems company has nothing comparable. (stated by @bonaventure-wong; confidence: medium)
-- Bonaventure assesses Joyce as an account manager rather than a business developer - effective at managing relationships and at capital-raising conversations, but not confident enough to lead client meetings while the proposition is still iterating. (stated by @bonaventure-wong; confidence: medium)
+- There is no front-end client ownership or CRM portal carrying a client from BIM creation through to managing the asset; the journey is currently discontinuous and the existing systems company has nothing comparable. (speaker unconfirmed; confidence: medium)
+- Bonaventure assesses Joyce as an account manager rather than a business developer - effective at managing relationships and at capital-raising conversations, but not confident enough to lead client meetings while the proposition is still iterating. (speaker unconfirmed; confidence: medium)
 - Fundraising timing gates Singapore commercial activity: if funding is completely locked in by the end of August, Joyce goes into overdrive on sales meetings and there is more in the diary for Andrew to join; if not, the shape of his trip changes, though the event on the 17th proceeds either way. (stated by @andrew-soane)
 
 ## Open questions
@@ -146,7 +151,7 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 ## Blockers
 
 - No rejection or holding letters have gone out to any of the ~120 marketing applicants, several weeks after they applied, which stalls the shortlist and the interview stage. (blocks: [[head-of-marketing-hire]]; owner: @andrew-soane)
-- Andrew's Singapore travel plan cannot be firmed up until Joyce confirms the client meeting schedule and Bonaventure's own calendar for that period is clear. (blocks: [[janus-digital-singapore]]; owner: @bonaventure-wong)
+- Andrew's Singapore travel plan cannot be firmed up until Joyce confirms the client meeting schedule and Bonaventure's own calendar for that period is clear. (blocks: [[janus-digital-singapore]]; speaker unconfirmed)
 
 ## Tool mentions
 
@@ -197,6 +202,15 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 - Person: [[mariam-mahmood]] — the existing screening rubric was largely inherited from her earlier work
 - Person: [[steve-grey]] — arriving 1 September; Andrew wants to understand more about the BIM side from him
 - Concept candidate: Asset Ai Readiness — Bonaventure's proposed new white paper section - preparing an owner's knowledge so a model can use it rather than ingesting contracts into RAG
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Bonaventure Wong: Fireflies gives this name to more than one voice; currently `bonaventure-wong`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Unattributed until confirmed: 6 in action items, 1 in blockers, 7 in decisions, 2 in findings, 4 in long horizon, 4 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

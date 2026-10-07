@@ -13,14 +13,19 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-17T10:44:11Z"
+parsed_at: "2026-10-07T01:23:40Z"
 parser_version: 5
-summary: "The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source code ever being exposed."
+summary: "The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source cod"
 topics: [shared knowledge vault, role-based access control, token efficiency, "bloom's taxonomy", xero airwallex entities, singapore cloud poc, hiring and headcount, data sovereignty]
 decisions: [centralised-shared-knowledge-vault-for-tech-stack, blooms-taxonomy-as-learning-framework, stay-on-xero-for-airwallex-compatibility, single-funding-account-not-per-country-floats, hire-external-xero-specialist-for-entity-setup, github-canonical-with-cloud-and-local-vaults, defer-uae-market-entry-keep-emaar-at-poc]
 action_items_count: 6
 confidence_overall: medium
 original_title: AI Native - CEO
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: c4c015ff4c48a39a
+reparse_requested: people-labels
+digest_body_sha: c725089198cc216d
 ---
 
 # AI Native CEO: Alexandria Shared Knowledge Vault
@@ -220,6 +225,14 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 - Person: [[john]] — new Singapore AWS hire, read-only on AWS, should query the knowledge base instead of reading documents -- surname not stated
 - Person: [[steve]] — candidate whose sensor-data question was used to test the expert system; scope alignment underway -- surname not stated
 - Person: [[alpen]] — prior Dubai/MEP contact who disappeared, motivating interest in the Emaar executive as a hire
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

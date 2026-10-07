@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-21-marketing-brand-positioning-messaging, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-04-catch-up-am]
+sources: [2026-05-22-bonaventure-andrew, 2026-05-22-jng-yeau-gid, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-21-marketing-brand-positioning-messaging, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-04-catch-up-am, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 captured_by: claude
 ---
@@ -49,3 +49,4 @@ It recurs across multiple strategy and brand-positioning conversations as a name
 - [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
 - [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

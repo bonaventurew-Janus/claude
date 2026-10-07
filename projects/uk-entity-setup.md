@@ -7,7 +7,7 @@ updated: 2026-07-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-uk-market-entry-executive-search-briefing]
+sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,6 +43,7 @@ Project stub. Replace this notice with real content as the project develops.
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
 - [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
+- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
 
 ---
 

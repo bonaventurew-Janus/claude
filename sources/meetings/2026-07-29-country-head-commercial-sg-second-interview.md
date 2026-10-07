@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: 2nd Interview - For the role of Country Head of Commercial (SG)- Ivan
 related: [2026-07-29-country-head-commercial-sg-first-interview]
 parent_meeting: 2026-07-29-country-head-commercial-sg-first-interview
+people_review: pending
 ---
 
 # Country Head of Commercial SG Second Interview - Ivan Seah
@@ -130,3 +131,8 @@ Second-round interview between Bonaventure Wong and external candidate Ivan (Iva
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KY9K6110H321D6MXDYG64Y5N)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Ivan: not confirmed by the transcript (2 people are called Ivan: ivan, ivan-seah); candidates: `ivan`, `ivan-seah`.

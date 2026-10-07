@@ -21,6 +21,7 @@ decisions: [steve-gray-offer-with-early-august-start, singapore-keppel-launch-mo
 action_items_count: 4
 confidence_overall: medium
 original_title: Steve Grey catchup
+people_review: pending
 ---
 
 # Steve Gray Hiring and Keppel Strategy Catchup
@@ -154,3 +155,9 @@ A one-to-one catchup between Bonaventure Wong (speaking through the Dubai office
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KY1GRCNCPGGM36DACQVEBAA8)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

@@ -21,6 +21,7 @@ decisions: [reposition-starhill-pitch-from-energy-savings-to-data-value, engage-
 action_items_count: 4
 confidence_overall: high
 original_title: Starhill Global & JanusD
+people_review: pending
 ---
 
 # Starhill Global REIT Platform Pitch
@@ -141,3 +142,9 @@ First discovery call between Janus Digital (Joyce Woo, CEO Singapore, with platf
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KWB24GXYATAKXSNE7TVZWW80)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `yun-starhill` is on the page, but Fireflies does not list them as a speaker.

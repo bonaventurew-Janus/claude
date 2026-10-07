@@ -208,4 +208,3 @@ Checked against Fireflies' current speaker labels (people retrofit). This page w
 - `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
 - `sue-lynn` is on the page, but Fireflies does not list them as a speaker.
 - `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
-- Fireflies lists `sue-lynn-koo` as a speaker, but the page does not.

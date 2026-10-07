@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-06-17-it-meeting.md, 2026-06-17-it-meeting]
+related: [2026-06-17-it-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -40,3 +40,4 @@ Janus has no local IT presence in most markets; the only on-site person is an of
 ## Sources
 
 - [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

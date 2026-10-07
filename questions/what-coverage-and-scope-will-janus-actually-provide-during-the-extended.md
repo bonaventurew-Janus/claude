@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-16T14:21:36.319285+00:00"
 captured_by: bonaventure-wong
-raised_by: bonaventure-wong
+raised_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
 related: []
+people_review: pending
 ---
 
 # What coverage and scope will Janus actually provide during the extended Keppel POC, and what does that cost to deliver?

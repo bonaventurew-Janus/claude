@@ -23,7 +23,7 @@ confidence_overall: high
 original_title: AI Native - CEO
 related: [2026-04-27-crm-platform-selection]
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-10-05T01:55:05Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.78
 meeting_qa_version: 1

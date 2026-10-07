@@ -9,11 +9,11 @@ attendees: [lysander-liu, rosa-wu, spike-zhao]
 duration_min: 14
 fireflies_id: 01KY4MMAX2HPC7VD80X4Y6B0KR
 audience: department
-departments: [office-of-ceo, pm]
-dept_scope: [office-of-ceo, pm]
+departments: [pm, office-of-ceo]
+dept_scope: [pm, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:22:13Z"
+parsed_at: "2026-10-07T01:23:42Z"
 parser_version: 5
 summary: "Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is building, layer by layer, with Spike Zhao joining to answer modelling questions"
 topics: [delivery role ecosystem map, platform delivery team, global delivery experts, ppre placement, sister company boundary, bim modelling outsourcing, revit family library standard, vendor terminology]
@@ -21,10 +21,14 @@ decisions: [platform-delivery-team-defined-by-function, ppre-on-its-own-row-keep
 action_items_count: 3
 confidence_overall: medium
 original_title: "Delivery Team Collaboration Jul 22, 02:06 PM"
-meeting_qa_at: 2026-10-05T01:55:06Z
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 2e81d6819bfada7d
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass
+digest_body_sha: e98818f2820ba102
 ---
 
 # Delivery Team Ecosystem Role Map

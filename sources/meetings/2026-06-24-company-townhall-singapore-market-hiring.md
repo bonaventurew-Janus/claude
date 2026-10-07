@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-06-25-keppel-transition-meeting, 2026-08-27-singapore-market-entry-roundtable]
 child_meetings: [2026-06-25-keppel-transition-meeting, 2026-08-27-singapore-market-entry-roundtable]
+people_review: pending
 ---
 
 # Company Townhall: Singapore Market and Hiring
@@ -227,3 +228,20 @@ Company-wide townhall run from the Dubai office room account, with Joyce Woo dia
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KVW37X2GX6DRWHT8BHW25R7B)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- `ann-greed` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jehad-altoutou` is on the page, but Fireflies does not list them as a speaker.
+- `lysander-liu` is on the page, but Fireflies does not list them as a speaker.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `simon-tarskih` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'jdg cr03 dxb office' to more than one voice.

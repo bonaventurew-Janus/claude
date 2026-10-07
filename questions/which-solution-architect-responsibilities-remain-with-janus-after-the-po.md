@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-26T08:27:58.595729+00:00"
 captured_by: bonaventure-wong
-raised_by: emma-mccall
+raised_by:
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
 related: []
+people_review: pending
 ---
 
 # Which solution-architect responsibilities remain with Janus after the POC stage, and where do the residual skills land in the persona set if there is no standalone solution-architect role?

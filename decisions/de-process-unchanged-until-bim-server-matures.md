@@ -6,13 +6,14 @@ created: 2026-07-30
 updated: 2026-07-30
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
+owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 # Digitalization Engineer process stays unchanged until the in-house BIM engine matures
 
@@ -30,7 +31,7 @@ The in-house BIM engine replaces the external modelling vendor but not the prepa
 
 ## When
 
-2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[bonaventure-wong]] · owned by [[emma-mccall]]
+2026-07-30 · meeting [[2026-07-30-platform-delivery-team-role-definitions]] · decided by [[bonaventure-wong]] · owned by an unconfirmed speaker
 
 ## Implications
 

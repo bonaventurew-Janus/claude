@@ -5,7 +5,7 @@ title: Marketing Recruitment Rubric Screening Sync
 slug: 2026-08-03-marketing-recruitment-rubric-screening-sync
 created: 2026-08-03
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, michael-long, matthews-janus]
+attendees: [bonaventure-wong, michael-long, matthew-s]
 duration_min: 11
 fireflies_id: 01KZ3ZB038B9QY57P10BF7E2W5
 audience: department
@@ -13,20 +13,24 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-17T10:44:16Z"
+parsed_at: "2026-10-07T01:23:51Z"
 parser_version: 5
-summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assisted reinstall before he can share the rubric engine he has already built."
+summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assist"
 topics: [recruitment, candidate-screening, scoring-rubric, workable, marketing-hire, ai-tooling, claude-cowork, google-drive]
 decisions: [workable-rubric-as-interim-candidate-screening, benchmark-in-house-rubric-engine-against-workable-top-five]
 action_items_count: 4
 confidence_overall: medium
 original_title: Recruitment call - Mike/Matt/Bonaventure
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 8d76b13400eaea06
+digest_body_sha: 238c8913eba24996
 ---
 
 # Marketing Recruitment Rubric Screening Sync
 
 **Date:** 2026-08-03
-**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matthews-janus]]
+**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matthew-s]]
 **Duration:** 11 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZ3ZB038B9QY57P10BF7E2W5)
 

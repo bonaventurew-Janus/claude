@@ -136,3 +136,9 @@ First-round interview between Bonaventure Wong (joining from the Dubai office ro
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KXMVRMRCC36B8WT306SQMX56)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office: the page's parse named `bonaventure-wong`; it is `jdg-cr02`.
+- Ivan: not confirmed by the transcript (2 people are called Ivan: ivan, ivan-seah); candidates: `ivan`, `ivan-seah`.

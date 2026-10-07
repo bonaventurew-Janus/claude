@@ -1,36 +1,37 @@
 ---
 type: concept
-title: Global Entity Expansion
+title: "Global Entity Expansion"
 slug: global-entity-expansion
-created: 2026-04-09
-updated: 2026-04-09
-confidence: low
-sources: [ceo-strategic-briefing-pptx]
-related: []
+created: 2026-10-05
+updated: 2026-10-05
+status: active
 audience: department
-captured_by: bonaventure-wong
-departments: []
+confidence: high
+created_by: concept-quality-review
+sources: [ceo-strategic-briefing-pptx, 2026-03-27-ey-uae-tax-structuring-intro-call]
+related: [ipo-positioning]
 ---
-# Global Entity Expansion
 
-Concept stub. Replace this notice with a real definition once the idea crystallises.
+# Global Entity Expansion
 
 ## Definition
 
-(One paragraph — what is this concept and what work does it do?)
+Janus's templated strategy for standing up new country legal entities in sequence: prove the model in pilot markets (Singapore and UAE), then replicate a standard entity, tax and leadership structure into each subsequent country to hit a 10-country target, rather than designing each new market's structure from scratch.
 
-## Examples
+## Why This Matters
 
-- (Where in Janus does this concept apply concretely?)
+Multi-country scaling is central to Janus's growth plan and investor narrative. Without a repeatable entity template, every new market would re-litigate legal, tax and leadership structure from zero, slowing expansion, multiplying advisory cost, and risking inconsistent tax positions across jurisdictions.
 
-## Related concepts
+## Janus Examples
 
-- (Wikilinks to adjacent `concepts/<slug>` pages.)
+- The CEO Strategic Briefing deck lays out a '10-Country Scaling Template' moving from Singapore+UAE pilot markets through a Q1-Q4 expansion timeline to a year-end 10-country target, allocating capital to prove the process in pilot markets before broader expansion, with a Leadership Layer of Global CFO, Country CEOs and Regional heads.
+- In the EY UAE tax structuring intro call, Bonaventure Wong told EY's advisers Janus intends to roll out 'roughly ten country entities this year...on a single templated entity and tax structure so each new market can be replicated rather than designed from scratch.'
 
-## Sources
+## Evidence
 
-- [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
+- `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
+- `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
 
----
+## Related
 
-Archived by janus-brain curator: hollow generated concept with source evidence
+- [[ipo-positioning]]

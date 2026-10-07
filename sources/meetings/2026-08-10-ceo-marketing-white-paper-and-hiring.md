@@ -23,6 +23,7 @@ confidence_overall: high
 original_title: Marketing -CEO
 related: [2026-08-07-marketing-ceo]
 parent_meeting: 2026-08-07-marketing-ceo
+people_review: pending
 ---
 
 # CEO Marketing Sync: White Paper and Hiring
@@ -211,3 +212,8 @@ Weekly CEO-Marketing 1:1 between Bonaventure Wong and Andrew Soane covering thre
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ2F486TZ9S68NBHA0DRPQAD)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `jdg-cr02` is on the page, but Fireflies does not list them as a speaker.

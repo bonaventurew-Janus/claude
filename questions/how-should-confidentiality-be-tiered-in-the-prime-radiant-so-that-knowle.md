@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T08:21:09.363154+00:00"
 captured_by: bonaventure-wong
-raised_by: michael-bruck
+raised_by:
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
 related: []
+people_review: pending
 ---
 
 # How should confidentiality be tiered in the Prime Radiant so that knowledge reaches the people and systems that need it without exposing genuinely sensitive material?

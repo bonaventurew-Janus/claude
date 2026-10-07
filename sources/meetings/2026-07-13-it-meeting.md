@@ -19,6 +19,7 @@ migrated_from: people/bonaventure-wong/meetings/2026-07-13-it-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 created: 2026-06-08
 captured_by: bonaventure-wong
+people_review: pending
 ---
 
 # IT Meeting (2026-07-13)
@@ -55,3 +56,8 @@ SaaS budget / cost control · Monday.com Pro · Wi-Fi network isolation · hardw
 
 ## Related
 [[monday-com]] · [[zendesk]] · [[logitech]] · [[obsidian]] · claude-api · [[slack]] · [[aws]]
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `jdg-cr01` is on the page, but Fireflies does not list them as a speaker.

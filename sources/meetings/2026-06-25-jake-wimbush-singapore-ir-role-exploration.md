@@ -5,7 +5,7 @@ title: Jake Wimbush Singapore IR Role Exploration
 slug: 2026-06-25-jake-wimbush-singapore-ir-role-exploration
 created: 2026-06-25
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, jdg-cr02@janusd.com, bonaventure-wong, jake-wimbush]
+attendees: [bonaventure-wong, jdg-cr02, jake-wimbush]
 duration_min: 33
 fireflies_id: 01KVZ06TZK2XS6S440147S4WK3
 audience: ceo-only
@@ -22,17 +22,18 @@ action_items_count: 2
 confidence_overall: high
 original_title: Jake Wimbush
 meeting_qa_score: 0.88
-meeting_qa_at: 2026-10-05T01:55:06Z
+meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
+people_review: pending
 ---
 
 # Jake Wimbush Singapore IR Role Exploration
 
 **Date:** 2026-06-25
-**Attendees:** bonaventurew@janusd.com, jdg-cr02@janusd.com, [[bonaventure-wong]], [[jake-wimbush]]
+**Attendees:** [[bonaventure-wong]], [[jdg-cr02]], [[jake-wimbush]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KVZ06TZK2XS6S440147S4WK3)
 
@@ -178,3 +179,10 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KVZ06TZK2XS6S44014
   - person_merge: people/william-aikens.md (proposed slug in this meeting's parse) vs people/william-aitken.md (existing) - High-confidence phonetic name variant, but this meeting frames him as someone who 'runs our European market itself' (implying an internal/employee-like head-of-Europe role), while the existing page frames him as an external ACRS Capital introducer/broker, 'not a Janus employee.' A human or the evolution pass should reconcile the role description before treating the merge as final, rather than silently overwriting either framing.
   - topic_merge: projects/global-expansion-2026.md vs projects/janus-global-expansion.md - Two separate project pages appear to cover the same ten-country rollout topic this meeting references via [[global-expansion-2026]] (janus-global-expansion is the richer, higher-scoring candidate page). Pre-existing duplication noticed while cross-referencing this meeting, not caused by it; flagging for a later dedupe pass rather than resolving here.
   - topic_merge: vendors/vatic.md vs vendors/vatic-labs.md - Two separate vendor stub pages appear to reference the same entity (Bonaventure's second company, Vatic Labs). This meeting's content belongs on vendors/vatic-labs.md (the slug it uses), but the parallel vendors/vatic.md stub should be reconciled or merged in a later pass.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr02 dxb office' to more than one voice.
