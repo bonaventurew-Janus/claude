@@ -154,3 +154,8 @@ Company-wide townhall dominated by the CEO's readout of a two-week UK business-d
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M076P4MMTMAAPSNFV3FAZKRJ)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr03@janusd.com: the page's parse named `jdg-cr03-dxb-office`; it is `jdg-cr03`.

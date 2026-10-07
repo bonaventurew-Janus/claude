@@ -16,6 +16,7 @@ sensitivity: dept
 task_tracker: none
 recovered_at: 2026-09-11
 recovery_reason: "Present in Fireflies with a full transcript but never ingested; recovered by gap reconciliation 2026-09-11."
+people_review: pending
 ---
 
 # CTO update
@@ -34,3 +35,8 @@ recovery_reason: "Present in Fireflies with a full transcript but never ingested
 ## Transcript
 
 [View the full transcript in Fireflies](https://app.fireflies.ai/view/01KZVAPB4E0C8NVHHK16F7YSE6)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Fireflies lists `jon-austin` as a speaker, but the page does not.

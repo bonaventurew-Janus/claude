@@ -6,13 +6,14 @@ created: 2026-08-14
 updated: 2026-08-14
 departments: [office-of-ceo]
 status: resolved
-owner: matt-castro-da-silva
+owner: matthew-s
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # Put an embedded AI-fluent builder in each function, piloting in marketing
 
@@ -30,7 +31,7 @@ The constraint across teams is not strategy but production throughput: function 
 
 ## When
 
-2026-08-14 · meeting [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] · decided by [[bonaventure-wong]] · owned by [[matt-castro-da-silva]]
+2026-08-14 · meeting [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] · decided by [[bonaventure-wong]] · owned by [[matthew-s]]
 
 ## Implications
 

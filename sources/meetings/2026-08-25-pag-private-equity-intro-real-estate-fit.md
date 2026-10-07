@@ -5,7 +5,7 @@ title: PAG Private Equity Intro and Real Estate Fit
 slug: 2026-08-25-pag-private-equity-intro-real-estate-fit
 created: 2026-08-25
 captured_by: bonaventure-wong
-attendees: [joycew@janusd.com, bonaventure-wong, joyce-woo, andrew-pag]
+attendees: [joyce-woo, bonaventure-wong, andrew-pag]
 duration_min: 41
 fireflies_id: 01M0VHYZQGCJ5HK936F32YBKN3
 audience: department
@@ -23,12 +23,13 @@ confidence_overall: medium
 original_title: "Aug 25, 12:13 PM"
 related: [2026-09-08-pag-real-assets-ai-platform-intro]
 child_meetings: [2026-09-08-pag-real-assets-ai-platform-intro]
+people_review: pending
 ---
 
 # PAG Private Equity Intro and Real Estate Fit
 
 **Date:** 2026-08-25
-**Attendees:** [[joyce-woo]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-pag]]
+**Attendees:** [[joyce-woo]], [[bonaventure-wong]], [[andrew-pag]]
 **Duration:** 41 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VHYZQGCJ5HK936F32YBKN3)
 
@@ -150,3 +151,8 @@ First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0VHYZQGCJ5HK936F32YBKN3)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Andrew: not confirmed by the transcript (6 people are called Andrew: andrew-endura, andrew-hawkyard, andrew-hockyard, andrew-mtr, andrew-pag, andrew-soane); candidates: `andrew-endura`, `andrew-hawkyard`, `andrew-hockyard`, `andrew-mtr`, `andrew-pag`, `andrew-soane`.

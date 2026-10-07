@@ -21,6 +21,7 @@ decisions: [no-chief-operating-officer-role, replace-weekly-ceo-updates-with-con
 action_items_count: 4
 confidence_overall: high
 original_title: AI Native - CEO
+people_review: pending
 ---
 
 # CEO / AI Office Operating Model Sync
@@ -161,3 +162,9 @@ Bonaventure Wong and Jehad Altoutou ran a wide-ranging CEO / AI Office one-to-on
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ5VP38GDPGV0GNZ2685T1DE)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'bonaventure wong' to more than one voice.

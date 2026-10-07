@@ -5,7 +5,7 @@ title: "Townhall: Keppel Buy-In, UK Pipeline and Hiring"
 slug: 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring
 created: 2026-08-24
 captured_by: bonaventure-wong
-attendees: [jdg-cr03@janusd.com, euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, jdg-cr03, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, sunshine-v, wissam-e, andrey-timokhov, lysander-liu, spike-z, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, emma-m, henry-m, matthews, jono-austin, mikel]
+attendees: [jdg-cr03, euclid-wong, theresa-wong, bonaventure-wong, rosa-wu, joyce-woo, sunshinev@janusd.com@janusd.com, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, henry-m, matthew-s, michael-long, michael-bruck, sunshine-v, wissam-e, spike-z, emma-m, matthews, jono-austin, mikel]
 duration_min: 65
 fireflies_id: 01M0S5D0H2Q9RXAFF8NH8NANEZ
 audience: department
@@ -23,12 +23,13 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-08-20-keppel-janus-partnership-nda-poc]
 people_review: pending
+participant_emails: [michaelb@janusd.com, spikez@janusd.com, emmam@janusd.com, jona@janusd.com]
 ---
 
 # Townhall: Keppel Buy-In, UK Pipeline and Hiring
 
 **Date:** 2026-08-24
-**Attendees:** [[jdg-cr03]], [[euclid-wong]], theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, [[rosa-wu]], [[joyce-woo]], sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysander-liu]], [[spike-z]], mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@janusd.com, [[michael-long]], [[jdg-cr03]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[emma-m]], [[henry-m]], [[matthews]], [[jono-austin]], [[mikel]]
+**Attendees:** [[jdg-cr03]], [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[henry-m]], [[matthew-s]], [[michael-long]], [[michael-bruck]], [[emma-m]], [[matthews]], [[jono-austin]], [[mikel]]
 **Duration:** 65 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0S5D0H2Q9RXAFF8NH8NANEZ)
 
@@ -223,3 +224,9 @@ Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0S5D0H2Q9RXAFF8NH8NANEZ)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- matthews@janusd.com: the page's parse named `matthews`; it is `matthew-s`.
+- mikel@janusd.com: the page's parse named `mikel`; it is `michael-long`.

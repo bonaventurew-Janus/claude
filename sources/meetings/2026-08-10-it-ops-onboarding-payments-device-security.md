@@ -21,6 +21,7 @@ decisions: [provision-steve-gray-ahead-of-september-start]
 action_items_count: 6
 confidence_overall: medium
 original_title: IT  Meeting
+people_review: pending
 ---
 
 # IT Ops Onboarding, Payments and Device Security
@@ -159,3 +160,9 @@ Bonaventure ran his standing IT/Operations check-in with Euclid Wong and the Dub
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZNHRQG1VSDQR6F71G39EZG4)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

@@ -1,3 +1,19 @@
+---
+type: source
+source_type: article
+kind: article
+title: Janus Digital ™ — Before and After Case Study
+source_url: 
+authors: []
+captured_at: "2026-10-07T13:03:37Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: JanusDigital_LongHarbour_BeforeAfter_CaseStudy_07.10.26.md
+swept_at: "2026-10-07T13:03:37Z"
+---
+
 # Janus Digital ™ — Before and After Case Study
 
 Real Asset Intelligence · Prepared for Long Harbour · October 2026 · Verified on live assets

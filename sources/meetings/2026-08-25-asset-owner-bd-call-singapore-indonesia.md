@@ -5,7 +5,7 @@ title: "Asset Owner BD Call: Singapore and Indonesia Expansion"
 slug: 2026-08-25-asset-owner-bd-call-singapore-indonesia
 created: 2026-08-25
 captured_by: bonaventure-wong
-attendees: [joycew@janusd.com, joyce-woo]
+attendees: [joyce-woo]
 duration_min: 13
 fireflies_id: 01M0VW1JTRTC8X9DMDWJE1SVNH
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:17:19Z"
+parsed_at: "2026-10-07T13:05:00Z"
 parser_version: 5
 summary: "A business-development call between the Janus Digital side (unlabelled Speaker 1) and an external principal addressed as Michael (Speaker 2) who controls hotels, hospitals and a new private equity fund"
 topics: [business development, physical-world ai, singapore market entry, indonesia expansion, proof of concept, real estate and reits, private equity, outcome-based pricing]
@@ -21,18 +21,22 @@ decisions: []
 action_items_count: 2
 confidence_overall: medium
 original_title: "Aug 25, 03:09 PM"
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 618fdc42184ddbf0
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.55
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
+digest_body_sha: 61ce56f2857d2376
 ---
 
 # Asset Owner BD Call: Singapore and Indonesia Expansion
 
 **Date:** 2026-08-25
-**Attendees:** joycew@janusd.com, [[joyce-woo]]
+**Attendees:** [[joyce-woo]]
 **Duration:** 13 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0VW1JTRTC8X9DMDWJE1SVNH)
 

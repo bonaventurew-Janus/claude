@@ -21,6 +21,7 @@ decisions: [park-tower-engagement-gated-on-operator-selection]
 action_items_count: 5
 confidence_overall: medium
 original_title: "Janus Digital & Al Tajir Group: Park Tower discussion"
+people_review: pending
 ---
 
 # Al Tajir Park Tower Platform Discussion
@@ -141,3 +142,17 @@ Janus Digital met Marcus Whibley of Al Tajir Group, the owner of Park Tower in K
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M09VFE20N8H8HVZN10F1C216)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `amer-al-tajir` is on the page, but Fireflies does not list them as a speaker.
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `marcus-whibley` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `william-aitken` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.
+- Fireflies lists `marcus` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr02 dxb office' to more than one voice.

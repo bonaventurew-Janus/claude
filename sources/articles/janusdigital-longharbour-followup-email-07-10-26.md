@@ -1,3 +1,21 @@
+---
+type: source
+source_type: article
+kind: article
+title: JanusDigital_LongHarbour_FollowUp_Email_07.10.26
+source_url: 
+authors: []
+captured_at: "2026-10-07T13:03:37Z"
+sensitivity: dept
+sensitivity_confidence: 0.6
+topics: []
+related: []
+swept_from: JanusDigital_LongHarbour_FollowUp_Email_07.10.26.md
+swept_at: "2026-10-07T13:03:37Z"
+---
+
+# JanusDigital_LongHarbour_FollowUp_Email_07.10.26
+
 **To:** Joe Middleton; Christian Garcia (Long Harbour)
 **Cc:** William Aitken (Janus Digital GB)
 **Attachment:** JanusDigital_LongHarbour_BeforeAfter_CaseStudy_07.10.26.pdf

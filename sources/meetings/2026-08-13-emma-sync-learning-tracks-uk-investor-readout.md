@@ -21,6 +21,7 @@ decisions: [market-facing-entity-separation-with-independent-audit, hold-no-dilu
 action_items_count: 5
 confidence_overall: high
 original_title: Emma
+people_review: pending
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout
@@ -169,3 +170,8 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Emmam: not confirmed by the transcript (inferred from context; candidate: emma-m); candidates: `emma-m`.

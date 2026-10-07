@@ -21,6 +21,7 @@ decisions: [reject-proprietary-llm-knowledge-embedding, lock-in-through-tools-no
 action_items_count: 3
 confidence_overall: high
 original_title: AI Native - CEO
+people_review: pending
 ---
 
 # CEO Knowledge Platform Commercialization Strategy
@@ -171,3 +172,8 @@ Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0SGGWKGSGZ19TZ32FM94D3F)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.

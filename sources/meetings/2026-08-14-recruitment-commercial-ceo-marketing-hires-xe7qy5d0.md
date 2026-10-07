@@ -5,7 +5,7 @@ title: "Recruitment Review: Commercial, CEO and Marketing Hires"
 slug: 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0
 created: 2026-08-14
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, michael-long, matt-castro-da-silva]
+attendees: [bonaventure-wong, michael-long, matthew-s]
 duration_min: 53
 fireflies_id: 01KZZPTZSE30Y4ECYCXE7QY5D0
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:26Z"
+parsed_at: "2026-10-07T13:04:59Z"
 parser_version: 5
 summary: "Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role specifications"
 topics: [hiring, commercial-hire, country-ceo, marketing-hire, org-design, ai-fluency, candidate-pipeline, titles]
@@ -21,13 +21,16 @@ decisions: [ivan-not-head-of-commercial, commercial-hire-target-consultancy-prop
 action_items_count: 10
 confidence_overall: high
 original_title: Recruitment update - Bonaventure/Mike/Matt
-people_review: pending
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: e9c455749f8909e5
+digest_body_sha: 44069fa03c2d0b62
 ---
 
 # Recruitment Review: Commercial, CEO and Marketing Hires
 
 **Date:** 2026-08-14
-**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matt-castro-da-silva]]
+**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matthew-s]]
 **Duration:** 53 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZZPTZSE30Y4ECYCXE7QY5D0)
 
@@ -50,7 +53,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 
 ## Action items
 
-- [ ] @matt-castro-da-silva Decline Ivan for the commercial role (raised by @bonaventure-wong)
+- [ ] @matthew-s Decline Ivan for the commercial role (raised by @bonaventure-wong)
   - Why: Ivan was ruled out as Head of Commercial for lacking startup experience, AI exposure and a market network; keeping him in process blocks the redefined search.
   - Definition of done: Ivan formally declined and his candidate record closed.
   - Depends / related: Depends on Joyce Woo's feedback and Bonaventure Wong's ruling. Related to the commercial and country-CEO search.
@@ -59,7 +62,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Commercial hire / Head of Commercial search
   - Dedupe search terms: Ivan, head of commercial, candidate decline, commercial hire
   - Evidence: Matthew De Castro Silva: We're gonna decline him based on the feedback that we've already got from yourself and from Joyce.
-- [ ] @matt-castro-da-silva Send second-stage assessments to the two progressing marketing candidates
+- [ ] @matthew-s Send second-stage assessments to the two progressing marketing candidates
   - Why: The assessment gates entry to the on-site second round for the two candidates who cleared first interview.
   - Definition of done: Assessments sent and results returned before the second-round panel.
   - Depends / related: Depends on Andrew Soane's role brief. Related to the marketing hire pipeline.
@@ -68,7 +71,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Marketing hire pipeline
   - Dedupe search terms: marketing hire, second-stage assessment, candidate assessment, Andrew Soane
   - Evidence: Matthew De Castro Silva: Those two candidates will be sent the assessment.
-- [ ] @matt-castro-da-silva Organise the on-site second-round marketing interview panel (due: 2026-08-14)
+- [ ] @matthew-s Organise the on-site second-round marketing interview panel (due: 2026-08-14)
   - Why: The second round is the last gate before Andrew Soane selects, now that the CEO is out of the loop.
   - Definition of done: On-site second-round panel booked with Matthew, Andrew Soane and Michael Long for the week of 17 August.
   - Depends / related: Depends on assessment results and panel availability. Related to the marketing hire pipeline.
@@ -86,7 +89,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Country CEO search, Singapore market priority
   - Dedupe search terms: Joyce Woo, Asia fundraising, country CEO, Singapore priority market
   - Evidence: Bonaventure Wong: I'm going to go and talk to Joyce on my trip there on the 19th.
-- [ ] @matt-castro-da-silva Stand up head-hunting for the UK CEO and commercial roles (raised by @bonaventure-wong)
+- [ ] @matthew-s Stand up head-hunting for the UK CEO and commercial roles (raised by @bonaventure-wong)
   - Why: The redefined consultancy prop-tech profile will not arrive inbound, so active sourcing is required for the UK CEO and commercial roles.
   - Definition of done: Sourcing pipeline and head-hunt target list live for both roles.
   - Depends / related: Depends on Michael Long's reference profile and the UK and London prioritisation. Related to UK market entry.
@@ -95,7 +98,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Commercial hire / Head of Commercial search, UK market entry leadership
   - Dedupe search terms: head hunting, UK CEO, commercial hire, consultancy profile
   - Evidence: Matthew De Castro Silva: And head hunting techniques going on so that we can find some good candidates.
-- [ ] @matt-castro-da-silva Assess Michael Long's shared ex-EY and Accenture profile for the UK role (raised by @michael-long)
+- [ ] @matthew-s Assess Michael Long's shared ex-EY and Accenture profile for the UK role (raised by @michael-long)
   - Why: The shared profile anchors the calibre bar and the CEO versus Head of Commercial title question for the UK hire.
   - Definition of done: Profile assessed against both specs with a recommendation on which role to approach him for.
   - Depends / related: Depends on Michael Long's reference and the unresolved title question. Related to UK market entry leadership.
@@ -104,7 +107,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Commercial hire / Head of Commercial search
   - Dedupe search terms: reference profile, Accenture, EY, UK CEO candidate
   - Evidence: Michael Long: And so have a look at the the profile I just shared.
-- [ ] @matt-castro-da-silva Re-screen previously overlooked marketing profiles against the builder criteria (raised by @michael-long)
+- [ ] @matthew-s Re-screen previously overlooked marketing profiles against the builder criteria (raised by @michael-long)
   - Why: The spec changed mid-search, so candidates rejected as too junior under the old requirement may fit the builder profile.
   - Definition of done: Previously rejected applicants re-reviewed against the builder criteria with matches returned to the pipeline.
   - Depends / related: Depends on the revised profile agreed with Andrew Soane. Related to the marketing hire pipeline.
@@ -113,7 +116,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Marketing hire pipeline
   - Dedupe search terms: marketing analyst, re-screen, overlooked profiles, builder profile
   - Evidence: Matthew De Castro Silva: There are some profiles I've overlooked based on the previous requirement.
-- [ ] @andrew-soane Hold a transparent conversation with Helen about pace and the Dubai move (raised by @matt-castro-da-silva; owner confidence: medium)
+- [ ] @andrew-soane Hold a transparent conversation with Helen about pace and the Dubai move (raised by @matthew-s; owner confidence: medium)
   - Why: Helen's two-month notice and hesitancy about Dubai conflict with the hiring pace while stronger candidates are in process.
   - Definition of done: Conversation held and Helen either committed or closed out.
   - Depends / related: Depends on Andrew Soane's availability. Related to the marketing hire pipeline.
@@ -131,7 +134,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
   - Related existing tasks: Marketing hire pipeline, Marketing operating model
   - Dedupe search terms: Andrew Soane, marketing analyst remit, role overlap, marketing operating model
   - Evidence: Bonaventure Wong: If it's all about strategy and content and all that kind of stuff, that's him, really.
-- [ ] @matt-castro-da-silva Run Keppel candidate CVs through the persona and certification engine (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @matthew-s Run Keppel candidate CVs through the persona and certification engine (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Expands the Keppel relationship beyond AI strategy support and is the first concrete step towards commercialising the HR platform.
   - Definition of done: Keppel CVs scored against certification personas and a buddy shortlist shared with Keppel.
   - Depends / related: Depends on Emma McCall and Keppel supplying CVs. Related to the Keppel key account and the certification programme.
@@ -143,8 +146,8 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 
 ## 🎯 This week
 
-- @matt-castro-da-silva Run the three remaining first-stage marketing interviews on Monday and Tuesday, then hold the assessments and the second round at the back end of the week.
-- @matt-castro-da-silva Interview the AI software developer candidates alongside Jehad Altoutou this afternoon, including several who have built marketing and HR platforms.
+- @matthew-s Run the three remaining first-stage marketing interviews on Monday and Tuesday, then hold the assessments and the second round at the back end of the week.
+- @matthew-s Interview the AI software developer candidates alongside Jehad Altoutou this afternoon, including several who have built marketing and HR platforms.
 - @bonaventure-wong Brief Andrew Soane on the marketing materials needed for the Keppel persona and certification offer.
 - @Michael Long and Matthew De Castro Silva Re-evaluate the marketing role profile with Andrew Soane and decide whether to repost the role alongside the existing candidates. (raised by @michael-long)
 
@@ -166,7 +169,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 - Henry and Spike are the current bottleneck because domain knowledge is concentrated in them, and the rest of the team are domain novices dependent on their availability. (stated by @bonaventure-wong; confidence: medium)
 - The internal grading framework inflated the seniority the report assigned to the role, and Michael Long judged the framework itself needs rebuilding. (stated by @michael-long; confidence: medium)
 - Tapping the existing technical bench on the training and certification side for commercial work would require sharing fees and creating commission on the commercial side; Bonaventure judged an extra headcount would cost less and be easier to add. (stated by @bonaventure-wong; confidence: medium)
-- Two marketing candidates withdrew: Stacey, at PwC, wanted more flexibility than the role can commit to and refused work travel because of a young family; Helen, in the UK on a two-month notice period, is undecided about relocating to Dubai. (stated by @matt-castro-da-silva)
+- Two marketing candidates withdrew: Stacey, at PwC, wanted more flexibility than the role can commit to and refused work travel because of a young family; Helen, in the UK on a two-month notice period, is undecided about relocating to Dubai. (stated by @matthew-s)
 - Ivan's gaps are structural rather than incidental: only big-corporate experience so he would need hand-holding in a startup, a sales record in Dun & Bradstreet style data rather than financial products, no AI exposure, and per Matthew and Joyce no established relationships in the market. (stated by @bonaventure-wong)
 - The target background for the financial play is someone who has sold Bloomberg or Reuters to banks, or a fintech stack to a bank, because they can articulate Janus operating data as financial data. (stated by @bonaventure-wong; confidence: medium)
 - Michael Long's Consensus precedent: when selling new enterprise technology, generalist regional-director profiles from consultancy outperformed domain specialists, because there were a hundred different versions of the solution across industries and no single expertise transferred. (stated by @michael-long; confidence: medium)
@@ -175,7 +178,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 ## Open questions
 
 - What does the new marketing analyst role actually own, and what changes in Andrew Soane's remit, so that the two do not overlap? (raised by @bonaventure-wong)
-- How do we assess whether a candidate from a large, institutionalised organisation can operate hands-on without the corporate support functions they are used to? (raised by @matt-castro-da-silva)
+- How do we assess whether a candidate from a large, institutionalised organisation can operate hands-on without the corporate support functions they are used to? (raised by @matthew-s)
 - How will fees or commission be shared if the commercial team draws on the certification and training technical bench? (raised by @bonaventure-wong)
 - Should the ex-EY and Accenture profile Michael Long shared be approached as the UK country CEO or as Head of Commercial? (raised by @bonaventure-wong)
 - When and where should the real-estate fund manager be hired, given one hire is expected to serve all markets? (raised by @bonaventure-wong)

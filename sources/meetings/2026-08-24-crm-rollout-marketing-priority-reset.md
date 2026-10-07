@@ -5,7 +5,7 @@ title: CRM Rollout and Marketing Priority Reset
 slug: 2026-08-24-crm-rollout-marketing-priority-reset
 created: 2026-08-24
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
+attendees: [jdg-cr02, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
 duration_min: 80
 fireflies_id: 01M06GGER5QJBAPSQ44CPZMPGW
 audience: ceo-only
@@ -21,12 +21,13 @@ decisions: [tier-one-criteria-set-centrally-accounts-named-locally, no-new-crm-l
 action_items_count: 11
 confidence_overall: high
 original_title: Marketing -CEO
+people_review: pending
 ---
 
 # CRM Rollout and Marketing Priority Reset
 
 **Date:** 2026-08-24
-**Attendees:** jdg-cr02@janusd.com, [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[jdg-cr02]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 80 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW)
 
@@ -219,3 +220,9 @@ Bonaventure Wong and Andrew Soane held an 80-minute CEO/marketing 1:1 covering t
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M06GGER5QJBAPSQ44CPZMPGW)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

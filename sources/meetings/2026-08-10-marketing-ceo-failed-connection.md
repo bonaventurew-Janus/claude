@@ -5,7 +5,7 @@ title: Marketing-CEO Call (Failed Connection)
 slug: 2026-08-10-marketing-ceo-failed-connection
 created: 2026-08-10
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, andrews@janusd.com, jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02]
+attendees: [bonaventure-wong, andrew-soane, jdg-cr02]
 duration_min: 1
 fireflies_id: 01KZNCX8HCP8EGG4E7MVW37DPQ
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:17:14Z"
+parsed_at: "2026-10-07T13:04:58Z"
 parser_version: 5
 summary: "This was a 1-minute recording of a call between Bonaventure Wong, Andrew Soane, and a third participant (jdg-cr02@janusd.com) that did not connect"
 topics: [connection-failure]
@@ -21,12 +21,16 @@ decisions: []
 action_items_count: 0
 confidence_overall: high
 original_title: Meet – Marketing -CEO
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: aed2b03b7be7e64a
+digest_body_sha: 3ff0e45a95eaccb1
 ---
 
 # Marketing-CEO Call (Failed Connection)
 
 **Date:** 2026-08-10
-**Attendees:** bonaventurew@janusd.com, andrews@janusd.com, jdg-cr02@janusd.com, [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]]
+**Attendees:** [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02]]
 **Duration:** 1 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZNCX8HCP8EGG4E7MVW37DPQ)
 

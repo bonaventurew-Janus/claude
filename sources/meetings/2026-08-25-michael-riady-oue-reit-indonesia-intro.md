@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: OUE Meeting
 related: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
+people_review: pending
 ---
 
 # Michael Riady Intro Call - OUE REIT and Indonesia
@@ -129,3 +130,8 @@ Despite the Fireflies title, no OUE personnel were on this call: it was a 25-min
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0RYT03JN6XYWJ30NZ0QRDZ6)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Mriady: not confirmed by the transcript (first name only (Mriady); no page, and a first name is not enough to create one); candidates: no matching page.

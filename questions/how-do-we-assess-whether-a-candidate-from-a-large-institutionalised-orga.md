@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-16T10:03:26.905122+00:00"
 captured_by: bonaventure-wong
-raised_by: matt-castro-da-silva
+raised_by: matthew-s
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]
 related: []
+people_review: pending
 ---
 
 # How do we assess whether a candidate from a large, institutionalised organisation can operate hands-on without the corporate support functions they are used to?

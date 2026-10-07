@@ -21,6 +21,7 @@ decisions: [keppel-client-before-investor, keppel-urban-solutions-single-contrac
 action_items_count: 3
 confidence_overall: high
 original_title: Meeting with George and Bonaventure
+people_review: pending
 ---
 
 # Morgan Stanley Janus Valuation and IPO Discussion
@@ -178,3 +179,9 @@ William Aitken (ACRS Capital) brokered an introduction call between Bonaventure 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZSQK371D0ZGSSSWT3SPZBMD)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Minette: not confirmed by the transcript (inferred from context; candidate: minette); candidates: `minette`.
+- Waitken: not confirmed by the transcript (first name only (Waitken); no page, and a first name is not enough to create one); candidates: no matching page.

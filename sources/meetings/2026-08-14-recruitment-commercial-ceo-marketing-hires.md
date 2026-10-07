@@ -21,6 +21,7 @@ decisions: [drop-managing-director-title-for-head-co-head, defer-pj-title-reposi
 action_items_count: 7
 confidence_overall: high
 original_title: Recruitment update - Bonaventure/Mike/Matt
+people_review: pending
 ---
 
 # Recruitment Review: Commercial, CEO and Marketing Hires
@@ -195,3 +196,8 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZZPNCRZ31CCZJH1737X6K2R)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `matt-castro-da-silva` is on the page, but Fireflies does not list them as a speaker.

@@ -22,6 +22,7 @@ action_items_count: 7
 confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
 related: [2026-08-11-ceo-ai-office-operating-model-sync]
+people_review: pending
 ---
 
 # P to J Transition CEO Weekly
@@ -210,3 +211,8 @@ Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZQXA0HS856HZY2RA6SVPK2D)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `jdg-cr02` is on the page, but Fireflies does not list them as a speaker.
