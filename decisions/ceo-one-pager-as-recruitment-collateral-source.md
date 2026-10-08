@@ -6,13 +6,14 @@ created: 2026-09-02
 updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
-owner: matthews
+owner: matthew-s
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: [matthews, mikel, head-of-marketing-hire, ceo-final-interview-for-marketing-number-two]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # CEO one-pager becomes the source content for recruitment collateral
 
@@ -30,7 +31,7 @@ Approved marketing collateral does not exist and the assets on the shared drive 
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[matthews]]
+2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[matthew-s]]
 
 ## Implications
 

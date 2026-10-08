@@ -6,7 +6,7 @@ created: 2026-09-02
 updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
-owner: mikel
+owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: [matthews, andrew-soane, mikel, head-of-marketing-hire, ceo-one-pager-as-recruitment-collateral-source, marketing-number-two-commercial-collateral-profile]
@@ -15,6 +15,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: high
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+people_review: pending
 ---
 # CEO takes the final interview stage for the marketing number two hire
 
@@ -32,7 +33,7 @@ He had originally delegated this hire entirely and reversed that after seeing th
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[mikel]]
+2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[michael-long]]
 
 ## Implications
 

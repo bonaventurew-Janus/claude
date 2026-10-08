@@ -5,7 +5,7 @@ title: "CEO/Marketing: Client One-Pagers and Roundtable Topic"
 slug: 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic
 created: 2026-08-26
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, andrews@janusd.com, bonaventure-wong, andrew-soane]
+attendees: [jdg-cr02, andrew-soane, bonaventure-wong]
 duration_min: 44
 fireflies_id: 01M0YP93W1S7GJ2K9462C6R5V5
 audience: department
@@ -29,7 +29,7 @@ people_review: pending
 # CEO/Marketing: Client One-Pagers and Roundtable Topic
 
 **Date:** 2026-08-26
-**Attendees:** [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[andrew-soane]]
+**Attendees:** [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]]
 **Duration:** 44 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0YP93W1S7GJ2K9462C6R5V5)
 
@@ -200,3 +200,8 @@ Bonaventure Wong and Andrew Soane (dialling in from the Dubai office room accoun
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0YP93W1S7GJ2K9462C6R5V5)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr02 DXB Office (andrews@janusd.com): the page's parse named `andrew-soane`; it is `jdg-cr02`.

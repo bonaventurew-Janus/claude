@@ -6,13 +6,14 @@ created: 2026-09-21
 updated: 2026-09-21
 departments: [office-of-ceo]
 status: resolved
-owner: emma-mccall
-decided_by: emma-mccall
+owner:
+decided_by:
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 
 # Certify client engineers by role rather than run generic training
@@ -31,7 +32,7 @@ Bonaventure rejected the word 'training' outright as demeaning for experienced a
 
 ## When
 
-2026-09-21 · meeting [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] · decided by [[emma-mccall]]
+2026-09-21 · meeting [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] · decided by an unconfirmed speaker
 
 ## Implications
 

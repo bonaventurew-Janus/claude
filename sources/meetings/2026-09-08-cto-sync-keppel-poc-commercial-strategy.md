@@ -24,6 +24,7 @@ original_title: CTO update
 related: [2026-09-01-cto-update, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 child_meetings: [2026-09-01-cto-update]
+people_review: pending
 ---
 
 # CTO Sync: Keppel POC and Commercial Strategy
@@ -188,3 +189,9 @@ Bonaventure Wong and Jono Austin ran their recurring CTO sync across the Keppel 
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M1GGVD04AHPRM3T6AGFP34X1)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `jono-austin` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jon-austin` as a speaker, but the page does not.

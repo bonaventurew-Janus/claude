@@ -21,6 +21,7 @@ decisions: [train-certification-against-current-platform, pilot-certification-on
 action_items_count: 8
 confidence_overall: high
 original_title: AI Native - CEO
+people_review: pending
 ---
 
 # AI Native CEO Strategy Session
@@ -230,3 +231,8 @@ Weekly CEO strategy session covering the in-house Accessify HR/recruiting/payrol
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0RHDY33869VFZ24WRD2GFY8)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.

@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-09-07-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-09-07-p-to-j-transition-ceo-weekly-meeting]
+people_review: pending
 ---
 
 # P to J Transition CEO Weekly
@@ -178,3 +179,9 @@ Bonaventure Wong briefed Rosa Wu on the Keppel Real Estate NDA, which has been r
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M2FDATY335ZDRXHM7RER300X)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr02` is on the page, but Fireflies does not list them as a speaker.

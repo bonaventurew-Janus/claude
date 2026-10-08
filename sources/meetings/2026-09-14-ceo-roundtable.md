@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: CEO RoundTable
 related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 child_meetings: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+people_review: pending
 ---
 
 # CEO Roundtable
@@ -225,3 +226,17 @@ Bonaventure walked the leadership team through the Keppel NDA (now essentially c
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M1WK15GG0CN0E08X5Y1GE9Q4)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `emma-m` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr03` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `steve-g` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'jdg cr03 dxb office' to more than one voice.

@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: jono-austin
+stated_by:
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: [janus-real-asset-intelligence, brand-pillars-message-house, janus-digital-rebrand]
 confidence: high
+people_review: pending
 ---
 
 # Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off

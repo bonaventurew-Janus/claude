@@ -5,7 +5,7 @@ title: HR Recruitment Collateral and Hiring Bar Review
 slug: 2026-09-02-hr-recruitment-collateral-hiring-bar-review
 created: 2026-09-02
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, theresa-wong, matthews, mikel]
+attendees: [bonaventure-wong, theresa-wong, matthew-s, michael-long]
 duration_min: 81
 fireflies_id: 01M1G0CNM0B0G057B52NWAJ67J
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-08T08:24:53Z"
+parsed_at: "2026-10-08T08:05:23Z"
 parser_version: 5
 summary: "Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all sharing one Dubai room device)"
 topics: [recruitment, hiring-collateral, marketing-hire, ai-literacy-assessment, candidate-funnel, commercial-leadership-hiring, interview-process, employer-branding]
@@ -21,12 +21,16 @@ decisions: [marketing-number-two-commercial-collateral-profile, continue-marketi
 action_items_count: 6
 confidence_overall: medium
 original_title: HR meeting
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 2ab927e54dc4c7ca
+digest_body_sha: ba6d98f2e44bd599
 ---
 
 # HR Recruitment Collateral and Hiring Bar Review
 
 **Date:** 2026-09-02
-**Attendees:** [[bonaventure-wong]], [[theresa-wong]], [[matthews]], [[mikel]]
+**Attendees:** [[bonaventure-wong]], [[theresa-wong]], [[matthew-s]], [[michael-long]]
 **Duration:** 81 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1G0CNM0B0G057B52NWAJ67J)
 
@@ -63,7 +67,7 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
   - Parent task hint: Recruitment collateral pack for AI-native hiring
   - Dedupe search terms: linkedin creatives, sign off, job posts, matthews, recruitment assets
   - Evidence: jdg-cr02 DXB Office: And then matthews created a load of new stuff for LinkedIn which we're waiting for Andrew to sign off
-- [ ] @matthews Add AI-tool usage questions to the Workable application form (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @matthew-s Add AI-tool usage questions to the Workable application form (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Inbound volume is very high and AI proficiency is untested until late stage. A tools-used question plus a context paragraph moves that filter to the top of the funnel.
   - Definition of done: Workable application form live on open roles with a tools-used question and a free-text context question.
   - Depends / related: Depends on Workable form configuration and hiring-manager intake; related to the AI usage-report check with Mikel and the late-stage live AI assessment.
@@ -71,7 +75,7 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
   - Parent task hint: Workable application form and pre-disqualification screening build
   - Dedupe search terms: workable, application form, AI tools question, pre-disqualification, screening questions
   - Evidence: Bonaventure Wong: maybe one of the questions should be have you used any of the AI tools in the market
-- [ ] @mikel Confirm whether personal Claude, ChatGPT and Gemini accounts can export a usage report (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] @michael-long Confirm whether personal Claude, ChatGPT and Gemini accounts can export a usage report (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Self-reported AI usage is easy to fake. A usage report or chat-history screenshot would give a harder screening signal alongside the application-form questions.
   - Definition of done: Written answer on whether personal-tier Claude, ChatGPT and Gemini accounts expose usage reporting, plus a recommendation on asking candidates for it.
   - Depends / related: Depends on Claude / ChatGPT / Gemini account capabilities; related to the Workable application-form AI questions and the late-stage live AI assessment.
@@ -79,7 +83,7 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
   - Parent task hint: AI-proficiency screening for candidates
   - Dedupe search terms: usage report, claude, chatgpt, gemini, AI proficiency screening
   - Evidence: Bonaventure Wong: If personal usage on Gemini Claude and what you call it, chatgpt have ability to show a report of usage.
-- [ ] @matthews Compile a Singapore commercial-lead shortlist for Bonaventure (owner confidence: medium)
+- [ ] @matthew-s Compile a Singapore commercial-lead shortlist for Bonaventure (owner confidence: medium)
   - Why: Bonaventure wants to see the market before committing on the Singapore country role. The deciding attribute is existing relationships with government agencies, sovereign funds, developers and FM majors, not product sales experience.
   - Definition of done: Written shortlist of Singapore commercial-lead candidates with relationship coverage noted, presented to Bonaventure.
   - Depends / related: Depends on the country CEO versus head of commercial decision and on sourcing engine output. Related to the existing Singapore head-of-commercial hiring decision.
@@ -98,16 +102,16 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 
 ## 🎯 This week
 
-- @matthews Run the on-site assessment panel for the two second-stage marketing candidates on 2026-09-03, taking the role to four candidates in process.
-- @matthews Deliver the remaining two candidate assessment write-ups today so they are ready for tomorrow's panel.
+- @matthew-s Run the on-site assessment panel for the two second-stage marketing candidates on 2026-09-03, taking the role to four candidates in process.
+- @matthew-s Deliver the remaining two candidate assessment write-ups today so they are ready for tomorrow's panel.
 - @HR recruitment team (Mikel and Matthews with Jehad Altoutou) Design reusable assessment checkpoints - automated or test-based - that can be cross-pollinated across all open roles instead of traditional candidate presentations.
-- @matthews Work through the roughly 20 newly connected Singapore commercial leads from consultancy backgrounds and open conversations with those who accepted.
+- @matthew-s Work through the roughly 20 newly connected Singapore commercial leads from consultancy backgrounds and open conversations with those who accepted.
 - @HR recruitment team Tell Bonaventure directly which repeatable collateral pieces are missing - one-pager, slide or deck - so they get produced instead of being re-pitched verbally each time. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 
 - Build a tiered recruitment collateral library: one-pagers per department showing how that department works AI-natively, with a senior/investor-tone version and a plainer entry-to-mid version, refreshed as AI processes mature. (owner: @andrew-soane; horizon: quarter)
-- Move every role's interview process away from candidate presentations toward do-the-work assessments, with reusable checkpoints applied across all positions. (owner: @mikel; horizon: quarter)
+- Move every role's interview process away from candidate presentations toward do-the-work assessments, with reusable checkpoints applied across all positions. (owner: @michael-long; horizon: quarter)
 - Stand up country commercial leadership in Singapore and the UK (with Malaysia pipelined), hiring for existing relationships into government agencies, sovereign funds, developers and facilities-management majors rather than cold-call sales capability. (owner: @bonaventure-wong; horizon: quarter)
 - Pair relationship-driven senior leaders who are not AI-fluent with junior but highly AI-proficient support, rather than requiring AI fluency in senior relationship hires. (owner: @bonaventure-wong)
 - Go-to-market intent: win one of the global facilities-management majors (JLL, CBRE, Knight Frank, Savills) so platform adoption cascades across their markets, on the thesis that early adopters gain a head start and the rest follow. (owner: @bonaventure-wong)
@@ -134,7 +138,7 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 
 - Recruitment has no approved candidate-facing collateral, so recruiters pitch the company verbally in every conversation and cannot leave anything credible with senior candidates. (blocks: [[andrew-soane]]; owner: @andrew-soane)
 - The marketing number-two decision is stalling while the hiring manager re-assesses the role specification, and the shortlisted candidates are active on the market and will not wait. (blocks: [[andrew-soane]]; owner: @andrew-soane)
-- Fireflies merged three of the four attendees into a single Dubai room-device speaker label, so statements, commitments and ownership on the Dubai side cannot be attributed from the transcript; the speaker vocabulary needs cleanup in Fireflies. (owner: @mikel)
+- Fireflies merged three of the four attendees into a single Dubai room-device speaker label, so statements, commitments and ownership on the Dubai side cannot be attributed from the transcript; the speaker vocabulary needs cleanup in Fireflies. (owner: @michael-long)
 
 ## Tool mentions
 
@@ -172,6 +176,13 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 - Decision: [[hire-head-of-commercial-singapore]] — the Singapore commercial leadership hire revisited here, including whether the role is CEO or head of commercial
 - Decision: [[marketing-hire-csuite-profile]] — prior marketing hire profile that this meeting re-specified toward commercial and investor collateral
 - Decision: [[candidate-live-walkthrough-call]] — prior decision on live candidate walkthroughs, extended here into a do-the-work AI assessment stage
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:36Z"
+parsed_at: "2026-10-08T08:05:06Z"
 parser_version: 5
 summary: "Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance platform (Accessify) followed by delivery priorities for the next 30 days"
 topics: [accessify-hr-platform, payroll-tax-sourcing, recruiting-automation, candidate-sourcing, poc-delivery, prime-radiant-commercialisation, agent-governance, reit-clients]
@@ -22,6 +22,11 @@ action_items_count: 4
 confidence_overall: high
 original_title: Meet – AI Native - CEO
 related: [2026-08-31-ai-native-ceo]
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 9e89950f6ae577aa
+reparse_requested: people-labels
+digest_body_sha: f623823669a2d094
 ---
 
 # AI Native CEO: Accessify Build and Singapore POC Priorities
@@ -163,6 +168,14 @@ Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance 
 ## Related meetings
 
 - related: [[2026-08-31-ai-native-ceo]] — Same 2026-08-31 AI Native CEO session captured under a second Fireflies ID (29 min vs 68 min); topics, decisions and figures overlap heavily with the already-parsed recording 01M0RHDY33869VFZ24WRD2GFY8.
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

@@ -6,7 +6,7 @@ created: 2026-09-02
 updated: 2026-09-02
 departments: [office-of-ceo]
 status: resolved
-owner: mikel
+owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: []
@@ -15,6 +15,7 @@ sensitivity: dept
 captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+people_review: pending
 ---
 # Domain knowledge stays the top hiring priority over AI literacy
 
@@ -32,7 +33,7 @@ Bonaventure openly considered reversing the priority so AI literacy outranked do
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[mikel]]
+2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[michael-long]]
 
 ## Implications
 

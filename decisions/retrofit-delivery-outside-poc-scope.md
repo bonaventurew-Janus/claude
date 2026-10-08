@@ -6,13 +6,14 @@ created: 2026-09-02
 updated: 2026-09-02
 departments: [office-of-ceo]
 status: resolved
-owner: rosa-wu
-decided_by: rosa-wu
+owner: jdg-cr01
+decided_by: jdg-cr01
 sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # Janus recommends retrofit but does not deliver it inside the POC
 
@@ -30,7 +31,7 @@ Retrofit is capital works outside Janus's platform competence and would inflate 
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-poc-journey-costing-and-questionnaire-review]] · decided by [[rosa-wu]]
+2026-09-02 · meeting [[2026-09-02-poc-journey-costing-and-questionnaire-review]] · decided by [[jdg-cr01]]
 
 ## Implications
 

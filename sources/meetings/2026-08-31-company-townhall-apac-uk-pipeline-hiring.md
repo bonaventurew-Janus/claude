@@ -5,7 +5,7 @@ title: "Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant"
 slug: 2026-08-31-company-townhall-apac-uk-pipeline-hiring
 created: 2026-08-31
 captured_by: bonaventure-wong
-attendees: [matthew-lai, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, emma-mccall, matthew-s, jon-a, sunshine-v, wissam-e, spike-z, dhyey-m, henry-m, mike-l, jdg-cr03-dxb-office]
+attendees: [matthew-lai, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, emma-mccall, matthew-s, jon-a, sunshine-v, wissam-e, spike-z, dhyey-m, henry-m, michael-long, jdg-cr03]
 duration_min: 72
 fireflies_id: 01M1B71A7NTEC3SXBSVNE6BTG5
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:39Z"
+parsed_at: "2026-10-08T08:05:06Z"
 parser_version: 5
 summary: Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK
 topics: [apac-expansion, uk-pipeline, poc-positioning, hiring, prime-radiant, certification, private-equity, market-sequencing]
@@ -22,12 +22,16 @@ action_items_count: 5
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 0bd150feb729fa17
+reparse_requested: people-labels
+digest_body_sha: 5617c8044e102805
 ---
 
 # Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant
 
 **Date:** 2026-08-31
-**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[matthew-s]], [[jon-a]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[michael-long]], [[jdg-cr03-dxb-office]]
+**Attendees:** [[matthew-lai]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[emma-mccall]], [[matthew-s]], [[jon-a]], [[sunshine-v]], [[wissam-e]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[michael-long]], [[jdg-cr03]]
 **Duration:** 72 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1B71A7NTEC3SXBSVNE6BTG5)
 
@@ -189,6 +193,17 @@ Matthew Lai opened the company townhall with a long commercial update from Singa
 - Person: [[astor-family]] — UK family office interested in investing in Janus and in a build-to-rent portfolio delivery
 - Concept candidate: Knowledge Bank Vault — proposed audited store of company knowledge with credits, debits and logged usage
 - Concept candidate: Poc As Client Journey — the reframing of the POC as the client's own technical due diligence and learning journey
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
+- jona@janusd.com: inferred from context; currently `jon-a`. Email jona@janusd.com is on no person page; jon-a is the parser's choice.
+- spikez@janusd.com: inferred from context; currently `spike-z`. Email spikez@janusd.com is on no person page; spike-z is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

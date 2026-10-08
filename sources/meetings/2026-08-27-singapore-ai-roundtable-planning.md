@@ -5,7 +5,7 @@ title: Singapore AI Roundtable Planning
 slug: 2026-08-27-singapore-ai-roundtable-planning
 created: 2026-08-27
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, joycew@janusd.com, jdg-cr02@janusd.com, andrews@janusd.com, bonaventure-wong, joyce-woo, andrew-soane, jdg-cr02]
+attendees: [bonaventure-wong, joyce-woo, jdg-cr02, andrew-soane]
 duration_min: 40
 fireflies_id: 01M0SFWGD8S7B6ZMD0FWHWWA5S
 audience: department
@@ -23,12 +23,13 @@ confidence_overall: medium
 original_title: Sep-17 roundtable - planning discussion
 related: [2026-08-28-round-table-list, 2026-08-20-keppel-janus-partnership-nda-poc]
 child_meetings: [2026-08-28-round-table-list]
+people_review: pending
 ---
 
 # Singapore AI Roundtable Planning
 
 **Date:** 2026-08-27
-**Attendees:** bonaventurew@janusd.com, [[joyce-woo]], [[jdg-cr02]], [[andrew-soane]], [[bonaventure-wong]], [[joyce-woo]], [[andrew-soane]], [[jdg-cr02]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[jdg-cr02]], [[andrew-soane]]
 **Duration:** 40 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S)
 
@@ -160,3 +161,8 @@ Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0SFWGD8S7B6ZMD0FWHWWA5S)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Bonaventure Wong: Fireflies gives this name to more than one voice.

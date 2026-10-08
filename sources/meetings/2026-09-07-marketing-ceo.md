@@ -7,7 +7,7 @@ created: 2026-09-07
 captured_by: bonaventure-wong
 fireflies_id: 01M1AJ19KG73XMTFQVABW5BRX9
 fireflies_url: https://app.fireflies.ai/view/01M1AJ19KG73XMTFQVABW5BRX9
-attendees: [Bonaventurew, Andrews, jdg-cr02@janusd.com]
+attendees: [Bonaventurew, Andrews, jdg-cr02]
 duration_min: 11
 audience: department
 departments: [office-of-ceo]
@@ -26,7 +26,7 @@ transcript_unavailable: true
 # Marketing -CEO
 
 **Date:** 2026-09-07
-**Attendees:** Bonaventurew, Andrews, jdg-cr02@janusd.com
+**Attendees:** Bonaventurew, Andrews, [[jdg-cr02]]
 **Duration:** 11 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M1AJ19KG73XMTFQVABW5BRX9)
 

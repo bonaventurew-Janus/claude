@@ -6,13 +6,14 @@ created: 2026-09-02
 updated: 2026-09-20
 departments: [office-of-ceo]
 status: resolved
-owner: rosa-wu
-decided_by: rosa-wu
+owner: jdg-cr01
+decided_by: jdg-cr01
 sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, poc-deployment-timeline-language]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 # Allocate AWS cost across an assumed five Singapore POCs
 
@@ -30,7 +31,7 @@ The AWS estate is shared and largely fixed: it already carries six training envi
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-poc-journey-costing-and-questionnaire-review]] · decided by [[rosa-wu]]
+2026-09-02 · meeting [[2026-09-02-poc-journey-costing-and-questionnaire-review]] · decided by [[jdg-cr01]]
 
 ## Implications
 

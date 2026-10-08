@@ -6,13 +6,14 @@ created: 2026-09-02
 updated: 2026-09-02
 departments: [office-of-ceo]
 status: resolved
-owner: mikel
+owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
 confidence: high
+people_review: pending
 ---
 # Add a live do-the-work AI assessment as a final interview stage
 
@@ -30,7 +31,7 @@ Claimed AI proficiency is not observable from a CV or a presentation, and the te
 
 ## When
 
-2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[mikel]]
+2026-09-02 · meeting [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] · decided by [[bonaventure-wong]] · owned by [[michael-long]]
 
 ## Implications
 

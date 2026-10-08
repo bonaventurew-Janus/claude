@@ -5,7 +5,7 @@ title: South Point POC Collateral and Positioning Review
 slug: 2026-09-01-south-point-poc-collateral-review
 created: 2026-09-01
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
+attendees: [jdg-cr02, bonaventure-wong, andrew-soane, jdg-cr02-dxb-office]
 duration_min: 89
 fireflies_id: 01M0SFWGDBJQAXT1TB4F0DA27W
 audience: department
@@ -21,12 +21,13 @@ decisions: [poc-collateral-generic-and-templated, poc-targeting-large-portfolio-
 action_items_count: 7
 confidence_overall: high
 original_title: Marketing -CEO
+people_review: pending
 ---
 
 # South Point POC Collateral and Positioning Review
 
 **Date:** 2026-09-01
-**Attendees:** jdg-cr02@janusd.com, [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
+**Attendees:** [[jdg-cr02]], [[bonaventure-wong]], [[andrew-soane]], [[jdg-cr02-dxb-office]]
 **Duration:** 89 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W)
 
@@ -183,3 +184,9 @@ Bonaventure Wong and Andrew Soane worked through the marketing control sheet ahe
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F0DA27W)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

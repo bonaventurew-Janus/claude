@@ -5,7 +5,7 @@ title: Singapore Investor Pitch and Referral Intro
 slug: 2026-08-27-singapore-investor-pitch-referral-intro
 created: 2026-08-27
 captured_by: bonaventure-wong
-attendees: [joycew@janusd.com, joyce-woo, bonaventure-wong, alex]
+attendees: [joyce-woo, bonaventure-wong, alex]
 duration_min: 45
 fireflies_id: 01M10G0R7FFXPX68AK3SMY1B1B
 audience: department
@@ -21,12 +21,13 @@ decisions: [lead-referrals-with-service-engagement-then-equity]
 action_items_count: 3
 confidence_overall: medium
 original_title: "Aug 27, 10:15 AM"
+people_review: pending
 ---
 
 # Singapore Investor Pitch and Referral Intro
 
 **Date:** 2026-08-27
-**Attendees:** [[joyce-woo]], [[joyce-woo]], [[bonaventure-wong]], [[alex]]
+**Attendees:** [[joyce-woo]], [[bonaventure-wong]], [[alex]]
 **Duration:** 45 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B)
 
@@ -157,3 +158,8 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Alex (Speaker 2): not confirmed by the transcript (inferred from context; 4 people are called Alex); candidates: `alex`, `alex-financial-advisor`, `alex-finexis`, `alex-laurent`.

@@ -21,6 +21,7 @@ decisions: [pag-declines-single-building-poc-pending-deployment-walkthrough]
 action_items_count: 3
 confidence_overall: medium
 original_title: New meeting link
+people_review: pending
 ---
 
 # PAG Real Assets AI Platform Intro
@@ -145,3 +146,11 @@ First substantive introduction call between Janus Digital (Bonaventure Wong, Joy
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M1ZX8B6D0S7RW5QTD0CJNYXX)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andy-nicholson` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'tokyo sgp' to more than one voice.

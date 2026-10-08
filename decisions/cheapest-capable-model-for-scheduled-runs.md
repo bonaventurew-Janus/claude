@@ -7,12 +7,13 @@ updated: 2026-09-28
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
-decided_by: michael-bruck
+decided_by:
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: [claude-agent-sdk, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
+people_review: pending
 ---
 # Run scheduled and simple AI jobs on the cheapest capable model
 
@@ -30,7 +31,7 @@ Bonaventure's weekly Claude allowance was being consumed by scheduled runs he ha
 
 ## When
 
-2026-09-21 · meeting [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] · decided by [[michael-bruck]] · owned by [[bonaventure-wong]]
+2026-09-21 · meeting [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] · decided by an unconfirmed speaker · owned by [[bonaventure-wong]]
 
 ## Implications
 

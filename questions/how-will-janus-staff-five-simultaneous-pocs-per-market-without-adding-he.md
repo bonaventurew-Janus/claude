@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-08T08:24:55.617830+00:00"
 captured_by: bonaventure-wong
-raised_by: jono-austin
+raised_by:
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: []
+people_review: pending
 ---
 
 # How will Janus staff five simultaneous POCs per market without adding headcount ahead of revenue?

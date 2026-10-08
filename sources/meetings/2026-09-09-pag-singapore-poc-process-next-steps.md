@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:46Z"
+parsed_at: "2026-10-08T08:05:50Z"
 parser_version: 5
 summary: "Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues sharing one room account) and Joyce Woo in Singapore"
 topics: [pag, poc process, discovery stage, singapore real assets, sales collateral, nda sequencing, client onboarding, deal qualification]
@@ -23,6 +23,10 @@ confidence_overall: medium
 original_title: SG-PAG next steps
 related: [2026-09-08-pag-real-assets-ai-platform-intro, 2026-09-09-pag-singapore-poc-next-steps]
 parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: e3c9d9916ff05689
+digest_body_sha: 161b7b4484e4c026
 ---
 
 # PAG Singapore POC Process Next Steps

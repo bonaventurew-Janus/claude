@@ -5,7 +5,7 @@ title: "CEO Platform Review: BIM Productisation Strategy"
 slug: 2026-09-08-ceo-platform-bim-productisation-strategy
 created: 2026-09-08
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, bonaventurew@janusd.com, michaelb@janusd.com, lysanderl@janusd.com, andrews@janusd.com, jona@janusd.com, bonaventure-wong, euclid-wong, michael-bruck, lysander-liu, andrew-soane, jono-austin, steve-gamedev]
+attendees: [bonaventure-wong, euclid-wong, michael-bruck, lysander-liu, andrew-soane, jono-austin, unidentified-steve]
 duration_min: 77
 fireflies_id: 01M2032S4ZK8VZXEHW0G45XFP9
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-11T09:06:26Z"
+parsed_at: "2026-10-08T08:05:38Z"
 parser_version: 5
 summary: "Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream ahead of the October POC wave"
 topics: [bim-productisation, live-bim, digital-twin, self-serve-pipeline, engineer-certification, data-dictionary, revenue-streams, poc-pipeline]
@@ -23,12 +23,18 @@ confidence_overall: medium
 original_title: Platform CEO - Conference Room 8G
 related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-steve]
+people_binding_sha: e16ad93b03d918cc
+reparse_requested: people-labels
+digest_body_sha: 4aea4dc8784965dd
 ---
 
 # CEO Platform Review: BIM Productisation Strategy
 
 **Date:** 2026-09-08
-**Attendees:** [[euclid-wong]], bonaventurew@janusd.com, michaelb@janusd.com, [[lysander-liu]], [[andrew-soane]], jona@janusd.com, [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-liu]], [[andrew-soane]], [[jono-austin]], [[steve-gamedev]]
+**Attendees:** [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-liu]], [[andrew-soane]], [[jono-austin]], Unidentified speaker (unconfirmed: Steve)
 **Duration:** 77 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2032S4ZK8VZXEHW0G45XFP9)
 
@@ -138,6 +144,16 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 ## Related meetings
 
 - parent: [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — opened as 'just echoing yesterday's meeting' and referred back to the meeting where certification was first raised
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
+- Jono Austin: inferred from context; currently `jono-austin`. Email jona@janusd.com is on no person page; jono-austin is the parser's choice.
+- Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred from context; 7 people are called Steve.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

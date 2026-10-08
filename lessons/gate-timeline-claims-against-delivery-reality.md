@@ -8,10 +8,11 @@ captured_by: bonaventure-wong
 audience: department
 departments: [office-of-ceo]
 status: observed
-stated_by: rosa-wu
+stated_by: jdg-cr01
 sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
 related: [south-point-poc, singapore-poc-programme, poc-collateral-generic-and-templated, outsource-bim-modelling-for-pocs, deployment-mechanics-before-outcome-vision]
 confidence: high
+people_review: pending
 ---
 
 # Gate External Timeline Claims Against Delivery Reality

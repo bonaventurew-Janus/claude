@@ -5,7 +5,7 @@ title: Company Townhall - Singapore Pipeline and Global Hiring
 slug: 2026-08-31-townhall-singapore-pipeline-global-hiring
 created: 2026-08-31
 captured_by: bonaventure-wong
-attendees: [euclidw@janusd.com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, joycew@janusd.com, sunshinev@janusd.com@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez@janusd.com, jdg-cr03@janusd.com, mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd.com, mikel@janusd.com, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, rosa-wu, joyce-woo, andrey-timokhov, lysander-liu, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, john-austin, emma-m, wissam-e, matthew-lai, matthew-s, jdg-cr03-dxb-office, sunshine-v, spike-z, dhyey-m, henry-m, mike-l]
+attendees: [euclid-wong, theresa-wong, bonaventure-wong, rosa-wu, joyce-woo, sunshinev@janusd.com@janusd.com, andrey-timokhov, lysander-liu, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, henry-m, matthew-s, michael-long, michael-bruck, john-austin, emma-m, wissam-e, jdg-cr03-dxb-office, sunshine-v, spike-z, mike-l]
 duration_min: 83
 fireflies_id: 01M0RHDY3N0NSRP13RWR5TSA2Y
 audience: department
@@ -23,12 +23,13 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-08-31-ai-native-ceo]
 people_review: pending
+participant_emails: [michaelb@janusd.com, spikez@janusd.com, emmam@janusd.com, jona@janusd.com]
 ---
 
 # Company Townhall - Singapore Pipeline and Global Hiring
 
 **Date:** 2026-08-31
-**Attendees:** [[euclid-wong]], theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, [[rosa-wu]], [[joyce-woo]], sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, [[lysander-liu]], [[spike-z]], [[jdg-cr03]], mariamm@janusd.com, anng@janusd.com, jehada@janusd.com, [[andrew-soane]], dhyeym@janusd.com, [[matthew-lai]], emmam@janusd.com, [[henry-m]], [[matthew-s]], jona@janusd.com, [[michael-long]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[andrey-timokhov]], [[lysander-liu]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[john-austin]], [[emma-m]], [[wissam-e]], [[matthew-lai]], [[matthew-s]], jdg-cr03-dxb-office, [[sunshine-v]], [[spike-z]], [[dhyey-m]], [[henry-m]], [[michael-long]]
+**Attendees:** [[euclid-wong]], [[theresa-wong]], [[bonaventure-wong]], [[rosa-wu]], [[joyce-woo]], [[sunshine-v]], [[wissam-e]], [[andrey-timokhov]], [[lysander-liu]], [[spike-z]], [[jdg-cr03]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[andrew-soane]], [[dhyey-m]], [[matthew-lai]], [[henry-m]], [[matthew-s]], [[michael-long]], [[michael-bruck]], [[john-austin]], [[emma-m]], jdg-cr03-dxb-office
 **Duration:** 83 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M0RHDY3N0NSRP13RWR5TSA2Y)
 
@@ -220,3 +221,8 @@ Company-wide townhall run from Singapore by the CEO, with the Dubai office joini
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M0RHDY3N0NSRP13RWR5TSA2Y)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- jdg-cr03@janusd.com: the page's parse named `jdg-cr03-dxb-office`; it is `jdg-cr03`.

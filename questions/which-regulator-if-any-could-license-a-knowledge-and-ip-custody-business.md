@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T13:22:36.047652+00:00"
 captured_by: bonaventure-wong
-raised_by: michael-bruck
+raised_by:
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: []
+people_review: pending
 ---
 
 # Which regulator, if any, could license a knowledge and IP custody business, and is self-regulation to bank-equivalent standards the only viable route?

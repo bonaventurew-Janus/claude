@@ -5,7 +5,7 @@ title: Certification Programme CEO Sync
 slug: 2026-08-27-certification-programme-ceo-sync
 created: 2026-08-27
 captured_by: bonaventure-wong
-attendees: [emmam@janusd.com, bonaventurew@janusd.com, jdg-cr01@janusd.com, emma-mccall, bonaventure-wong, jdg-cr01]
+attendees: [emma-mccall, bonaventure-wong, jdg-cr01]
 duration_min: 33
 fireflies_id: 01M10CA4AVA5TEWW2FK6NYM7E8
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-11T09:06:22Z"
+parsed_at: "2026-10-08T08:05:05Z"
 parser_version: 5
 summary: Bonaventure and Emma ran their CEO-to-training sync on the certification programme
 topics: [certification programme, learning modules, lms platform, keppel, prime radiant, knowledge map, resource prioritisation, endora joint venture]
@@ -23,12 +23,17 @@ confidence_overall: high
 original_title: Certification update
 related: [2026-08-26-sme-knowledge-map-introduction, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 child_meetings: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: c22fcf5f700416a6
+reparse_requested: people-labels
+digest_body_sha: 8bbe5c2f45e03ad0
 ---
 
 # Certification Programme CEO Sync
 
 **Date:** 2026-08-27
-**Attendees:** emmam@janusd.com, bonaventurew@janusd.com, [[jdg-cr01]], [[emma-mccall]], [[bonaventure-wong]], [[jdg-cr01]]
+**Attendees:** [[emma-mccall]], [[bonaventure-wong]], [[jdg-cr01]]
 **Duration:** 33 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M10CA4AVA5TEWW2FK6NYM7E8)
 
@@ -169,6 +174,14 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 
 - related: [[2026-08-26-sme-knowledge-map-introduction]] — Emma reports on the first session held the previous day with Euclid, Rosa, Lysander, Spike, Michael and Jehad; slug derived from date and topic because no vault page exists for it yet
 - follow-up: [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — continuation of the Emma-to-CEO learning-tracks sync series; Emma refers back to the internal knowledge map she had shared with Bonaventure previously
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Emma McCall: inferred from context; currently `emma-mccall`. Email emmam@janusd.com is on no person page; emma-mccall is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

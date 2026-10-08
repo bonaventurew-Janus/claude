@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: Bonaventure / Andrew - competitor comparison
 related: [2026-09-11-marketing-competitive-analysis-criteria-format]
+people_review: pending
 ---
 
 # Marketing Competitive Analysis Criteria and Format
@@ -177,3 +178,9 @@ Bonaventure and Andrew walked line by line through the competitor comparison And
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M27KB8AXE9B8V6EWGBSY1PYG)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `jdg-cr02` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'bonaventure wong' to more than one voice.

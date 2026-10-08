@@ -5,15 +5,15 @@ title: PAG Singapore POC Next Steps
 slug: 2026-09-09-pag-singapore-poc-next-steps
 created: 2026-09-09
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, rosa-wong, andrew-soane, euclid-wong, jdg-cr02]
+attendees: [bonaventure-wong, joyce-woo, rosa-wu, andrew-soane, euclid-wong, jdg-cr02]
 duration_min: 63
 fireflies_id: 01M22820D7HX8DEQ4HQMZM27YA
 audience: department
-departments: [engineering, marketing, office-of-ceo]
-dept_scope: [engineering, marketing, office-of-ceo]
+departments: [office-of-ceo, marketing, engineering]
+dept_scope: [office-of-ceo, marketing, engineering]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-09T08:13:52Z"
+parsed_at: "2026-10-08T08:05:48Z"
 parser_version: 5
 summary: "Internal debrief of the previous day's PAG intro call, held before Bonaventure travelled that night"
 topics: [pag, poc process, singapore real assets, sales collateral, nda sequencing, client onboarding, domain strategy, deal qualification]
@@ -23,18 +23,22 @@ confidence_overall: medium
 original_title: SG-PAG next steps
 related: [2026-09-08-pag-real-assets-ai-platform-intro]
 parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 4f393e31d3451898
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
+digest_body_sha: 8c2eb590a8b55a82
 ---
 
 # PAG Singapore POC Next Steps
 
 **Date:** 2026-09-09
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[rosa-wong]], [[andrew-soane]], [[euclid-wong]], [[jdg-cr02]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[rosa-wu]], [[andrew-soane]], [[euclid-wong]], [[jdg-cr02]]
 **Duration:** 63 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M22820D7HX8DEQ4HQMZM27YA)
 
@@ -137,6 +141,13 @@ Internal debrief of the previous day's PAG intro call, held before Bonaventure t
 ## Related meetings
 
 - parent: [[2026-09-08-pag-real-assets-ai-platform-intro]] — this meeting is the internal debrief of that call; it opens with 'Any thoughts from yesterday?' and Joyce reports the ten extra minutes she spent with PAG after it ended
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

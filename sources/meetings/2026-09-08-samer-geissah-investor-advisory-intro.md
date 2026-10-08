@@ -5,7 +5,7 @@ title: Samer Geissah Investor and Advisory Intro
 slug: 2026-09-08-samer-geissah-investor-advisory-intro
 created: 2026-09-08
 captured_by: bonaventure-wong
-attendees: [jdg-cr02@janusd.com, bonaventure-wong, samer-geissah]
+attendees: [jdg-cr02, bonaventure-wong, samer-geissah]
 duration_min: 57
 fireflies_id: 01M20EAW03TYKQAMSHS1YYPDTF
 audience: ceo-only
@@ -21,12 +21,13 @@ decisions: [pause-uae-launch-focus-singapore, cap-local-market-equity-dilution-a
 action_items_count: 3
 confidence_overall: high
 original_title: Sameer Geissah VC
+people_review: pending
 ---
 
 # Samer Geissah Investor and Advisory Intro
 
 **Date:** 2026-09-08
-**Attendees:** jdg-cr02@janusd.com, [[bonaventure-wong]], [[samer-geissah]]
+**Attendees:** [[jdg-cr02]], [[bonaventure-wong]], [[samer-geissah]]
 **Duration:** 57 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M20EAW03TYKQAMSHS1YYPDTF)
 
@@ -154,3 +155,9 @@ Bonaventure Wong reconnected with Samer Geissah - a contact of 21 years, now Chi
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M20EAW03TYKQAMSHS1YYPDTF)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr02` as a speaker, but the page does not.

@@ -8,22 +8,25 @@ captured_by: bonaventure-wong
 attendees: [steve-gray, bonaventure-wong]
 duration_min: 24
 fireflies_id: 01M2J2VJY1NHQPFEVY7ZSVAN5N
-alt_ids: [01M28XK5Y2238XX7WFFQHWPSTC]  # parallel Fireflies capture of the same call (22.1m, bonaventurew joined)
-meeting_link: "https://meet.google.com/qrc-ftjh-pmd"
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:48Z"
+parsed_at: "2026-10-08T08:06:03Z"
 parser_version: 5
-summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI systems are strong at analytics but were never built to hold and re-traverse data at that volume."
+summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI "
 topics: [bim-data-architecture, database-vs-knowledge-graph, postgresql, prime-radiant, scale, static-bim, poc-programme, data-sovereignty]
 decisions: [test-prime-radiant-before-building-a-bim-database, build-static-bim-before-modelling-time-and-operations]
 action_items_count: 2
 confidence_overall: medium
 original_title: BIM
 related: [2026-09-08-ceo-platform-bim-productisation-strategy]
+people_review: pending
+speaker_resolution: labelled
+merged_speaker_ids: [Steve Gray, Steve Gray]
+people_binding_sha: 106368c7254a521a
+digest_body_sha: ad62c2529d176cc4
 ---
 
 # BIM Data Architecture: Database vs Prime Radiant
@@ -46,7 +49,7 @@ Steve Gray reported back after working through the BIM source-file package he wa
 
 ## Action items
 
-- [ ] @steve-gray Consult Michael Bruck and John Austin on Prime Radiant's capacity at BIM scale (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] (speaker unconfirmed) Consult Michael Bruck and John Austin on Prime Radiant's capacity at BIM scale (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Steve Gray's review of the BIM source files concluded the datasets contain millions of interrelated records and that AI systems are not built to represent data at that volume efficiently. He allowed that he may be missing something about Prime Radiant, so Michael Bruck (AI tooling) and John Austin (infrastructure) need to settle whether a separate data layer is required before anything is designed.
   - Definition of done: Steve has met both Michael Bruck and John Austin and can state whether Prime Radiant alone can carry BIM-scale relationships, with a recommendation on whether a relational accelerator is required.
   - Depends / related: Depends on Michael Bruck, John Austin, the Prime Radiant platform, and the BIM source-file package supplied via Rosa. Sub-item of the BIM model engine effort.
@@ -55,7 +58,7 @@ Steve Gray reported back after working through the BIM source-file package he wa
   - Related existing tasks: BIM model engine build, Prime Radiant platform work
   - Dedupe search terms: prime radiant, bim data layer, michael bruck, john austin, relationship scale
   - Evidence: I will talk to both of them and see, understand from them how they think that a pure AI implementation
-- [ ] @steve-gray Test Prime Radiant as the linkage layer against one POC BIM dataset (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] (speaker unconfirmed) Test Prime Radiant as the linkage layer against one POC BIM dataset (raised by @bonaventure-wong; owner confidence: medium)
   - Why: If Prime Radiant's linking can carry BIM relationships, Janus solves the BIM data problem and gains a new value proposition for Prime Radiant as the next evolution of the database. A single real trial locates the bottleneck instead of settling it by argument.
   - Definition of done: One POC dataset has been run through Prime Radiant and there is a written answer on whether the relationships are represented usably and where performance breaks down.
   - Depends / related: Depends on Prime Radiant, the POC source-file package supplied via Rosa, and Michael Bruck. Sub-item of the BIM model engine effort.
@@ -68,11 +71,11 @@ Steve Gray reported back after working through the BIM source-file package he wa
 ## 🎯 This week
 
 - @team Establish what conversion or preparation the current BIM source files need before Revit and Claude can generate the static BIM end to end, and define how QA is handled with as little human in the loop as possible. (raised by @bonaventure-wong)
-- @steve-gray Steve Gray is visiting in person next week, which is the natural point to close out the database-versus-Prime-Radiant question with Michael Bruck and John Austin.
+- @Steve Gray Steve Gray is visiting in person next week, which is the natural point to close out the database-versus-Prime-Radiant question with Michael Bruck and John Austin. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
-- Design the BIM data layer for the scale of a mall, large office tower or mixed-use asset - millions of interlinked records - rather than for the volume of a single small building, because an approach validated at hundreds of thousands of connections will not survive tens of millions. (owner: @steve-gray; horizon: quarter)
+- Design the BIM data layer for the scale of a mall, large office tower or mixed-use asset - millions of interlinked records - rather than for the volume of a single small building, because an approach validated at hundreds of thousands of connections will not survive tens of millions. (horizon: quarter; speaker unconfirmed)
 - Run a deliberately capped POC programme of ten sites, five in Singapore and five in the UK, because each retrofit costs money, and use that window to work out the commercial scale-out model. (owner: @bonaventure-wong; horizon: quarter)
 - Sequence Prime Radiant from a laptop-local instance to a connected multi-department system with an access hierarchy and hosting, deciding along the way whether it is one brain or multiple intertwined brains, at which point institutional security controls become necessary. (owner: @bonaventure-wong; horizon: year)
 - Replace third-party operational SaaS such as CRM and accounting with Prime Radiant plus purpose-built agents, on the thesis that Janus's own domain knowledge can reconstruct those systems and that other companies will have the same problem. (owner: @bonaventure-wong)
@@ -80,17 +83,17 @@ Steve Gray reported back after working through the BIM source-file package he wa
 
 ## Findings
 
-- The BIM source-file package contains an enormous quantity of files and millions of records pointing at each other. AI systems are strong at analytics and at finding downstream effects, but were never built to represent large quantities of data efficiently, so making the AI re-search the corpus on every question would make even simple queries take hours. (stated by @steve-gray)
-- Steve Gray's proposed stack is PostgreSQL rather than the reflexive Oracle answer, extended with PostGIS for 3D and spatial relationships and TimescaleDB for state that changes over time. Because Postgres supports SQL, a later forced move to Oracle would not be a disaster. (stated by @steve-gray)
+- The BIM source-file package contains an enormous quantity of files and millions of records pointing at each other. AI systems are strong at analytics and at finding downstream effects, but were never built to represent large quantities of data efficiently, so making the AI re-search the corpus on every question would make even simple queries take hours. (speaker unconfirmed)
+- Steve Gray's proposed stack is PostgreSQL rather than the reflexive Oracle answer, extended with PostGIS for 3D and spatial relationships and TimescaleDB for state that changes over time. Because Postgres supports SQL, a later forced move to Oracle would not be a disaster. (speaker unconfirmed)
 - Device control is architecturally outside the BIM. The AI writes back to devices over a separate read/write channel; the BIM is a reflection of what is happening that the AI reads from, not the path through which commands travel. (stated by @bonaventure-wong; confidence: medium)
-- Steve Gray brings direct experience of systems at extreme scale from Tencent, where games carried 100 million players a day, and his warning is that a design understood in the context of 500,000 connections stops working when the real number turns out to be 50 million. (stated by @steve-gray)
+- Steve Gray brings direct experience of systems at extreme scale from Tencent, where games carried 100 million players a day, and his warning is that a design understood in the context of 500,000 connections stops working when the real number turns out to be 50 million. (speaker unconfirmed)
 - The POC programme is now framed as ten sites, five in Singapore and five in the UK, deliberately capped because each one requires a retrofit that costs money, which also buys time to work out commercial scale-out. (stated by @bonaventure-wong; confidence: medium)
 - Prime Radiant has already changed how Janus approaches certification and education work: it ingests volumes of manual content that nobody could realistically read and converts it into programme syllabi and modules. (stated by @bonaventure-wong)
 - The differentiator identified for the BIM data layer is not recording that two things are connected, but recording why they are connected - relationships that carry their rationale, so that decisions about connectivity persist as knowledge instead of having to be re-derived. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
-- Should the BIM data layer be a purpose-built relational store (PostgreSQL with PostGIS and TimescaleDB), or can Prime Radiant's linked knowledge graph carry the relationships on its own? (raised by @steve-gray)
+- Should the BIM data layer be a purpose-built relational store (PostgreSQL with PostGIS and TimescaleDB), or can Prime Radiant's linked knowledge graph carry the relationships on its own? (speaker unconfirmed)
 - Where will the BIM data layer live once it outgrows a laptop - locally, hosted, or federated - and what data-sovereignty and access-hierarchy constraints apply? (raised by @bonaventure-wong)
 - Can Fireflies speaker diarization be trusted for calls where participants join from accounts registered under similar or identical names, and what check should run before a transcript is used as evidence? (raised by @bonaventure-wong)
 
@@ -132,6 +135,16 @@ Steve Gray reported back after working through the BIM source-file package he wa
 ## Related meetings
 
 - related: [[2026-09-08-ceo-platform-bim-productisation-strategy]] — Steve reports back on the BIM source-file package he was handed to test his engine against, which is the document package agreed in that platform review
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Steve Gray: Fireflies gives this name to more than one voice; currently `steve-gray`. Email steveg@janusd.com is on no person page; steve-gray is the parser's choice; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Steve Gray: Fireflies gives this name to more than one voice; currently `steve-gray`. Email wwgsteve@gmail.com is on no person page; steve-gray is the parser's choice; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Unattributed until confirmed: 2 in action items, 2 in decisions, 3 in findings, 1 in long horizon, 1 in open questions, 2 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

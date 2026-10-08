@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-17T10:44:17Z"
+parsed_at: "2026-10-08T08:06:17Z"
 parser_version: 5
 summary: "Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware at large retail and high-consumption sites"
 topics: [energy-savings-validation, big-box-retail, ipmvp-measurement, partner-software-layer, uk-pilot, hvac-refrigeration, channel-partnership, nda]
@@ -21,6 +21,11 @@ decisions: [benchmark-against-incumbent-energy-software-first, nda-before-partne
 action_items_count: 5
 confidence_overall: high
 original_title: "Meeting: Janus Follow up"
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: d2cefb0caf4bf3eb
+reparse_requested: people-labels
+digest_body_sha: a5ba921ff45cc619
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark
@@ -152,6 +157,16 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 - Vendor: [[reuben-brothers]] — prior owner of the Shoreditch hotel property William Aitken offered to open
 - Concept: [[ipmvp]] — Option C whole-facility measurement is the methodology behind Hummingbird's savings validation
 - Project: [[janus-uk-market-entry]] — the proposed first pilot is UK/London-based, inside Janus's UK entry effort
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- joe@hummingbirdcapital.co.uk: inferred from context; currently `joe-ibbotson`. Email joe@hummingbirdcapital.co.uk is on no person page; joe-ibbotson is the parser's choice.
+- William Aitken: inferred from context; currently `william-aitken`. Email waitken@acrscapital.com is on no person page; william-aitken is the parser's choice.
+- Minette: inferred from context; currently `minette`. Email minette@acrscapital.com is on no person page; minette is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

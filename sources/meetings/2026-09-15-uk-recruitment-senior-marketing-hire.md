@@ -5,7 +5,7 @@ title: UK Recruitment and Senior Marketing Hire
 slug: 2026-09-15-uk-recruitment-senior-marketing-hire
 created: 2026-09-15
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, mike-l, matt-s]
+attendees: [bonaventure-wong, michael-long, matthew-s]
 duration_min: 31
 fireflies_id: 01M2JD52W75BMF5ST99BBXD2NP
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-16T10:03:49Z"
+parsed_at: "2026-10-08T08:06:15Z"
 parser_version: 5
 summary: Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks
 topics: [recruitment, senior marketing hire, remote vs hybrid, uk team location, compensation grading, go-to-market strategy, revenue stream decoupling, dubai tech hub]
@@ -21,12 +21,16 @@ decisions: [hire-senior-marketing-leader-not-analyst, marketing-search-remote-fi
 action_items_count: 4
 confidence_overall: medium
 original_title: Recruitment UK
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: b5630e808ae43fb5
+digest_body_sha: ed931cf3910de786
 ---
 
 # UK Recruitment and Senior Marketing Hire
 
 **Date:** 2026-09-15
-**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matt-s]]
+**Attendees:** [[bonaventure-wong]], [[michael-long]], [[matthew-s]]
 **Duration:** 31 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2JD52W75BMF5ST99BBXD2NP)
 

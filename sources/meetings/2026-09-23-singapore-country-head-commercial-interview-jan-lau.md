@@ -5,7 +5,7 @@ title: Singapore Country Head of Commercial Interview - Jan Lau
 slug: 2026-09-23-singapore-country-head-commercial-interview-jan-lau
 created: 2026-09-23
 captured_by: bonaventure-wong
-attendees: [matthews@janusd.com, bonaventurew@janusd.com, janlau90@gmail.com, jdg-cr01@janusd.com, bonaventure-wong, jan-lau, matthew-s, jdg-cr01-janusd]
+attendees: [bonaventure-wong, jan-lau, matthew-s, jdg-cr01]
 duration_min: 83
 fireflies_id: 01M2Q4P3SV9NNK4BQ7PMG8Z57B
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-24T13:17:33Z"
+parsed_at: "2026-10-08T08:06:20Z"
 parser_version: 5
 summary: "Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group and previously at Procore, for the Country Head of Commercial role at Janus Digital Singapore, after Matthew S sourced her on LinkedIn"
 topics: [hiring, country-head-of-commercial, singapore-market, data-sovereignty, outcome-based-pricing, bim-productisation, keppel-poc, competitor-intelligence]
@@ -21,18 +21,22 @@ decisions: [advance-jan-lau-to-singapore-in-person-interview]
 action_items_count: 3
 confidence_overall: high
 original_title: Interview - Country Head of Commercial - Janus Digital - Singapore
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: f78e8eaef1d3bb5a
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.92
 meeting_qa_blocked_on: person_merge
+digest_body_sha: d8c4de2fd55b0285
 ---
 
 # Singapore Country Head of Commercial Interview - Jan Lau
 
 **Date:** 2026-09-23
-**Attendees:** matthews@janusd.com, bonaventurew@janusd.com, janlau90@gmail.com, jdg-cr01@janusd.com, [[bonaventure-wong]], [[jan-lau]], [[matthew-s]], [[jdg-cr01-janusd]]
+**Attendees:** [[bonaventure-wong]], [[jan-lau]], [[matthew-s]], [[jdg-cr01]]
 **Duration:** 83 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2Q4P3SV9NNK4BQ7PMG8Z57B)
 
@@ -143,6 +147,14 @@ Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group a
 - Project: [[bim-productisation]] — BIM built in a week at about USD 2,000 discussed as a commercial wedge
 - Decision: [[hire-head-of-commercial-singapore]] — this interview executes the existing decision to hire a Singapore commercial lead
 - Decision: [[commercial-hire-target-consultancy-proptech-profile]] — candidate profile is commercial real estate technology, matching the stated target profile
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- janlau90@gmail.com: inferred from context; currently `jan-lau`. Email janlau90@gmail.com is on no person page; jan-lau is the parser's choice.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

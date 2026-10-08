@@ -5,7 +5,7 @@ title: "CEO Finance Review: Runway, POCs and Fundraising"
 slug: 2026-09-22-ceo-finance-runway-poc-fundraising-review
 created: 2026-09-22
 captured_by: bonaventure-wong
-attendees: [anng@janusd.com, bonaventurew@janusd.com, ann-greed, bonaventure-wong]
+attendees: [ann-greed, bonaventure-wong]
 duration_min: 73
 fireflies_id: 01M349TGNW18HNZMW4T1AY056G
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T08:21:34Z"
+parsed_at: "2026-10-08T08:06:19Z"
 parser_version: 5
 summary: "Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September finance checklist"
 topics: [remote hiring pivot, singapore poc programme, fundraising runway, entity restructuring, certification and training, lease litigation, tax and compliance, personnel changes]
@@ -21,18 +21,22 @@ decisions: [remote-first-hiring-pivot, junior-marketing-hire-not-approved, depri
 action_items_count: 10
 confidence_overall: medium
 original_title: Finance
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 57a7eb7e2239a020
 meeting_qa_score: 0.65
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "missing_transcript, other, person_merge"
 meeting_qa_blocked_count: 4
 meeting_qa_at: 2026-10-05T09:08:47Z
+digest_body_sha: d53240d274b17090
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising
 
 **Date:** 2026-09-22
-**Attendees:** anng@janusd.com, bonaventurew@janusd.com, [[ann-greed]], [[bonaventure-wong]]
+**Attendees:** [[ann-greed]], [[bonaventure-wong]]
 **Duration:** 73 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1AY056G)
 
