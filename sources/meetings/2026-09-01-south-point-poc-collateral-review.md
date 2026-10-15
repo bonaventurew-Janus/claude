@@ -189,4 +189,3 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M0SFWGDBJQAXT1TB4F
 Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
 - `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
-- Fireflies lists `jdg-cr02` as a speaker, but the page does not.
