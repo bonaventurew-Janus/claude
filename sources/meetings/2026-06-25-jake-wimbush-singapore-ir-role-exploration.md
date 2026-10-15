@@ -184,5 +184,4 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KVZ06TZK2XS6S44014
 Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
 - `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
-- Fireflies lists `jdg-cr02` as a speaker, but the page does not.
 - Fireflies gives 'jdg cr02 dxb office' to more than one voice.

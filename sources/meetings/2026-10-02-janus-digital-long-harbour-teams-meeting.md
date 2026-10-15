@@ -5,7 +5,7 @@ title: Long Harbour AI Platform Pitch
 slug: 2026-10-02-janus-digital-long-harbour-teams-meeting
 created: 2026-10-02
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, rosa-wu, meeting-room-1-piccadilly, unidentified-rgc, unidentified-waitken, unidentified-euclid]
+attendees: [bonaventure-wong, rosa-wu, unidentified-rgc, unidentified-waitken, unidentified-euclid]
 duration_min: 16
 fireflies_id: 01M3C7FDNGRE7SZEARFHQDKCER
 audience: department
@@ -31,13 +31,15 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
-digest_body_sha: 2f73c10c66e46f40
+non_person_attendees: [meeting-room-1-piccadilly]
+reparse_requested: people-labels
+digest_body_sha: 975791be72272241
 ---
 
 # Long Harbour AI Platform Pitch
 
 **Date:** 2026-10-02
-**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[meeting-room-1-piccadilly]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Euclid)
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Euclid)
 **Duration:** 16 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER)
 

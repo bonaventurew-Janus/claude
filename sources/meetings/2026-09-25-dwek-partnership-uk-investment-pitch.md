@@ -5,7 +5,7 @@ title: Dwek Partnership and UK Investment Pitch
 slug: 2026-09-25-dwek-partnership-uk-investment-pitch
 created: 2026-09-25
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, samy-dwek]
+attendees: [bonaventure-wong, unidentified-samy-dwek-biz]
 duration_min: 50
 fireflies_id: 01M39C5SJJXYSHZHSR21748PFG
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-25T13:22:38Z"
+parsed_at: "2026-10-09T06:19:36Z"
 parser_version: 5
 summary: "Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client portfolios in universities, student accommodation and build-to-rent, where one client alone holds around 160 buildings and Greystar is named as a client"
 topics: [physics-based-ai, uk-market-entry, ecosystem-partnership, outcome-based-pricing, fundraising, building-retrofit, asset-management, competitive-intelligence]
@@ -21,18 +21,24 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: Janus Samy Dwek/Bonaventure
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-samy-dwek-biz]
+people_binding_sha: b5ff3524ca91a5f5
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
+reparse_requested: people-labels
+digest_body_sha: 70304009418e3fdf
 ---
 
 # Dwek Partnership and UK Investment Pitch
 
 **Date:** 2026-09-25
-**Attendees:** [[bonaventure-wong]], [[samy-dwek]]
+**Attendees:** [[bonaventure-wong]], Unidentified speaker (unconfirmed: samy@dwek.biz)
 **Duration:** 50 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG)
 
@@ -71,7 +77,7 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 - The model is deliberately decoupled per market - Singapore has its own model, the UK its own model under its own entity - because local nuance does not transfer; the example given was learning UK weather and how long a church takes to warm up and cool down. Bonaventure described the core model as having topped out, with no further improvement available. (stated by @bonaventure-wong; confidence: medium)
 - Delivery leverage comes from certifying the client's own engineers rather than hiring: Janus trains and certifies them for the last mile, claims a ratio of about ten people to 20-30 buildings, and says a building can be brought on without pre-training the data set in about two weeks at best. (stated by @bonaventure-wong)
 - Company history as told to the counterparty: the model began about 15 years ago in China with Bonaventure as a seed investor; roughly a year ago the founder asked him to be global CEO, he swapped his shares to acquire the model, and it is now decoupled financially, legally and technologically, running on AWS rather than Alibaba, with the last seven months spent translating documents and repositioning for the global market. (stated by @bonaventure-wong)
-- Counterparty profile: Dwek's firm works across retrofit and new build for client portfolios, with one client holding around 160 buildings and others 30-40, operating in the university, student accommodation and build-to-rent spaces, with Greystar named as a client and existing framework agreements giving them an incumbent position. (stated by @samy-dwek; confidence: medium)
+- Counterparty profile: Dwek's firm works across retrofit and new build for client portfolios, with one client holding around 160 buildings and others 30-40, operating in the university, student accommodation and build-to-rent spaces, with Greystar named as a client and existing framework agreements giving them an incumbent position. (speaker unconfirmed; confidence: medium)
 - Competitive intelligence: Prefect Controls was named as a player pushing into the university space, selling its own hardware plus a system to remotely manage, monitor and control infrastructure through AI. Bonaventure's qualifying question for any such competitor is whether the AI is based on physics and whether it tokenises thermodynamics and airflow. (stated by @bonaventure-wong)
 - Predictive maintenance is a named value line: Janus has observed equipment losing over 30% of its lifetime, and also manages the contingency budget for buildings with problems, because the model listens to everything in the building. (stated by @bonaventure-wong; confidence: medium)
 - Pinnacle, managing over 70,000 facilities that are predominantly single-family housing, is in discussion and wants to cluster and operate them centrally for just-in-time service - described as exactly the go-to client profile. (stated by @bonaventure-wong; confidence: medium)
@@ -80,8 +86,8 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 ## Open questions
 
 - What form should the Janus-Dwek ecosystem partnership take: referral, connecting Dwek's retrofit and IoT installations to the Janus model, or Dwek operating assets on Janus technology? (raised by @bonaventure-wong)
-- Is Dwek's group a potential investor in the GBP 5 million UK round, or purely a commercial partner? (raised by @samy-dwek)
-- How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against? (raised by @samy-dwek)
+- Is Dwek's group a potential investor in the GBP 5 million UK round, or purely a commercial partner? (speaker unconfirmed)
+- How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against? (speaker unconfirmed)
 - How should Janus serve the SME and independent-owner segment when it does not have the headcount to cover it? (raised by @bonaventure-wong)
 
 ## Blockers
@@ -131,6 +137,15 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 - Vendor: [[universal-studios-beijing]] — named as a live large-scale reference deployment
 - Vendor: [[dwek]] — counterparty firm: retrofit and new-build delivery across UK client portfolios in university, student accommodation and build-to-rent
 - Vendor: [[morgan-stanley]] — cited by Bonaventure as his own background when explaining how he came to acquire the model
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- samy@dwek.biz: not identified. Curator/QA override: Diarization is corrupted for long stretches and a probable third participant on the Dwek side (Samy's business partner, name garbled by ASR) is never resolved to an attendee. Some quotes and findings .
+- Unattributed until confirmed: 1 in findings, 2 in open questions
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

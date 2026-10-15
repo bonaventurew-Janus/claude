@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T13:22:39.038001+00:00"
 captured_by: bonaventure-wong
-raised_by: samy-dwek
+raised_by:
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
 related: []
+people_review: pending
 ---
 
 # How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against?

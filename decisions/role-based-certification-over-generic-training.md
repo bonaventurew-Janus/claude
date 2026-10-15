@@ -6,7 +6,7 @@ created: 2026-09-21
 updated: 2026-09-21
 departments: [office-of-ceo]
 status: resolved
-owner:
+owner: bonaventure-wong
 decided_by:
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
 related: []

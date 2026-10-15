@@ -21,6 +21,7 @@ decisions: [limit-new-singapore-pocs-to-one, uk-becomes-primary-market-over-sing
 action_items_count: 6
 confidence_overall: high
 original_title: Singapore
+people_review: pending
 ---
 
 # Singapore Funding and POC Strategy
@@ -184,3 +185,8 @@ Bonaventure Wong and Joyce Woo reviewed the Singapore pipeline against a hard fu
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M2SHEZ5GH98GJBE8P98P1731)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Fireflies gives 'joyce woo' to more than one voice.

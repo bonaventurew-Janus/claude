@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-25T13:22:39.037622+00:00"
 captured_by: bonaventure-wong
-raised_by: samy-dwek
+raised_by:
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
 related: []
+people_review: pending
 ---
 
 # Is Dwek's group a potential investor in the GBP 5 million UK round, or purely a commercial partner?

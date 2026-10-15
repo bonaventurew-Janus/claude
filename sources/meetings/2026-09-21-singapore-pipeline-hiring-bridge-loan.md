@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:22:36Z"
+parsed_at: "2026-10-09T06:19:28Z"
 parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring, near-term funding and an SME channel"
 topics: [singapore-pipeline, uk-cross-sell, poc-funding, bridge-loan, hiring-policy, fund-manager-gtm, sme-channel, university-certification]
@@ -23,6 +23,11 @@ confidence_overall: medium
 original_title: Singapore update
 related: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-investor-round-platform-roadmap]
 child_meetings: [2026-09-18-singapore-funding-poc-strategy]
+people_review: pending
+speaker_resolution: labelled
+merged_speaker_ids: [Joyce Woo]
+people_binding_sha: 4d87868e0885ecd0
+digest_body_sha: ce6b62a45a027d2d
 ---
 
 # Singapore Pipeline, Hiring and Bridge Funding
@@ -83,7 +88,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Related existing tasks: UK market pipeline
   - Dedupe search terms: Blackstone, working session, AI strategy, Canary Wharf
   - Evidence: Bonaventure Wong: Get a working session with us so that you can present to them what that is and everything like that.
-- [ ] @joyce-woo Arrange a Winston meeting during the Singapore visit
+- [ ] (speaker unconfirmed) Arrange a Winston meeting during the Singapore visit (raised by an unconfirmed speaker)
   - Why: Bonaventure wants practitioner input from the professor/architect contact to shape a model-platform development roadmap and an NUS certification play.
   - Definition of done: Winston has confirmed or declined a slot inside the 29 Sep - 2 Oct window and any confirmed slot is calendared.
   - Depends / related: Depends on Winston's availability and Bonaventure's confirmed Singapore travel dates.
@@ -91,7 +96,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Parent task hint: Singapore visit schedule (29 Sep - 2 Oct)
   - Dedupe search terms: Winston, Singapore visit, NUS, university partnership
   - Evidence: Joyce Woo: I wanted to reach out to Winston to see whether, you know, he's available to meet up with us when you're in town
-- [ ] @joyce-woo Get Jordan to confirm the meeting agenda and building walkthrough
+- [ ] (speaker unconfirmed) Get Jordan to confirm the meeting agenda and building walkthrough (raised by an unconfirmed speaker)
   - Why: Without stated anticipated outcomes and named candidate buildings, the meeting risks being another no-pushback conversation with no commitment.
   - Definition of done: A confirmed agenda from Jordan covering his team's anticipated outcomes and a named set of candidate buildings.
   - Depends / related: Depends on Jordan and his team, and on the confirmed Singapore visit dates.
@@ -99,7 +104,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Parent task hint: Singapore visit schedule (29 Sep - 2 Oct)
   - Dedupe search terms: Jordan, agenda, anticipated outcomes, building walkthrough
   - Evidence: Joyce Woo: so I've already reached out actually to Jordan for the agenda.
-- [ ] @joyce-woo Push Brian's legal team to sign during the Singapore visit (due: 2026-10-02)
+- [ ] (speaker unconfirmed) Push Brian's legal team to sign during the Singapore visit (due: 2026-10-02; raised by an unconfirmed speaker)
   - Why: Bonaventure's 29 Sep - 2 Oct presence is the natural forcing deadline; missing it pushes signature out indefinitely given the counterparty's slow legal turnaround.
   - Definition of done: Agreement signed during the Singapore visit, or a firm date committed by Brian's legal team.
   - Depends / related: Depends on Brian, his internal legal team, and the confirmed visit dates.
@@ -107,7 +112,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Parent task hint: Singapore counterparty contracting
   - Dedupe search terms: Brian, legal review, signature, Singapore agreement
   - Evidence: Joyce Woo: Brian says that he's chasing his legal because again I said look, bond is here next week.
-- [ ] @joyce-woo Draft the Singapore SME outreach proposal for review
+- [ ] (speaker unconfirmed) Draft the Singapore SME outreach proposal for review (raised by an unconfirmed speaker)
   - Why: SMEs get subsidised sustainability support covering energy, water and electricity optimisation, which maps onto Janus and suits a product-first portal rather than bespoke service work.
   - Definition of done: Written SME outreach proposal sent to Bonaventure with feedback or approval received.
   - Depends / related: Depends on the Association of Small and Medium Enterprises, the unresolved last-mile delivery question, and portal-as-product positioning.
@@ -115,7 +120,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Parent task hint: Singapore SME channel
   - Dedupe search terms: SME proposal, ASME, sustainability journey, energy savings
   - Evidence: Joyce Woo: So I will put something together for you to have a look at.
-- [ ] @joyce-woo Meet ASME in person to get Janus onto its SME vendor list
+- [ ] (speaker unconfirmed) Meet ASME in person to get Janus onto its SME vendor list (raised by an unconfirmed speaker)
   - Why: The association maintains a vendor list used by SMEs seeking energy and utilities optimisation support - a low-cost distribution channel into a segment Janus cannot reach one by one.
   - Definition of done: Meeting held and the concrete criteria and process for vendor-list inclusion are documented.
   - Depends / related: Depends on the association contact and on the SME outreach proposal draft.
@@ -124,7 +129,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Related existing tasks: Singapore SME channel
   - Dedupe search terms: ASME, vendor list, SME channel, Singapore sustainability
   - Evidence: Joyce Woo: I'm going to meet up with someone from the association of Small and Medium Enterprises just to understand a bit what they're doing.
-- [ ] @joyce-woo Propose an NDA to OUE ahead of building selection (raised by @bonaventure-wong; owner confidence: low)
+- [ ] (speaker unconfirmed) Propose an NDA to OUE ahead of building selection (raised by @bonaventure-wong; owner confidence: low)
   - Why: NDA turnaround time is unknown; starting it while OUE is still choosing buildings prevents it becoming the gate on the POC.
   - Definition of done: NDA sent to OUE and either executed or with a named reviewer and expected turnaround.
   - Depends / related: Depends on OUE's building selection, the Janus NDA template, and confirmation of the owner - ownership was inferred, not stated.
@@ -133,7 +138,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
   - Related existing tasks: Singapore counterparty contracting
   - Dedupe search terms: OUE, NDA, building selection, Singapore POC
   - Evidence: Bonaventure Wong: I think it's a good time to suggest NDA get that out of the way.
-- [ ] @joyce-woo Host a client lunch or dinner with Brian during the visit (due: 2026-10-02; raised by @bonaventure-wong)
+- [ ] (speaker unconfirmed) Host a client lunch or dinner with Brian during the visit (due: 2026-10-02; raised by @bonaventure-wong)
   - Why: Brian's organisation is a major client Bonaventure has never met in person; he wants recurring client events and updates rather than purely transactional contact.
   - Definition of done: Lunch or dinner booked and held with Brian and colleagues inside the 29 Sep - 2 Oct window.
   - Depends / related: Depends on Brian's availability, the confirmed visit dates, and venue booking.
@@ -163,7 +168,7 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 
 - Janus's client conversations produce no objections but also no budget commitment; Bonaventure's read is that counterparties, siloed in 50 years of thinking, still do not understand what physics-based AI changes for them - even Keppel still treats a building as a dumb asset with sensors. (stated by @bonaventure-wong)
 - Competitors positioning as physics-first are still running LLMs underneath - they think like physics but do not tokenize thermodynamics, which Bonaventure holds as the defensible differentiator for the Janus model. (stated by @bonaventure-wong)
-- Singapore's sustainability enforcement will not be quietly dropped the way Joyce and Bonaventure expect UK enforcement to be, because the ministers put in charge carry it as a personal KPI. (stated by @joyce-woo)
+- Singapore's sustainability enforcement will not be quietly dropped the way Joyce and Bonaventure expect UK enforcement to be, because the ministers put in charge carry it as a personal KPI. (speaker unconfirmed)
 - The UK POC pipeline gives Janus access to close to 200,000 properties, and Pinnacle alone has just taken on another 20,000 - which is also why the Pinnacle meeting slipped. (stated by @bonaventure-wong; confidence: medium)
 - On the Singapore side the counterparties plus OUE are offering at least 50-plus buildings and nearly 100 in total, giving Janus an accelerated entry without needing new logos. (stated by @bonaventure-wong; confidence: low)
 - Blackstone was reported as holding 300 billion in the UK across roughly 20,000 properties, including most of Canary Wharf; the contact was introduced by Lord Cecil, came from JLL on the investment side, and is the person who looks after Keppel in the UK. (stated by @bonaventure-wong; confidence: medium)
@@ -183,8 +188,8 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 - Janus has no last-mile delivery capacity: someone has to take the initial reports through to physical implementation, and Bonaventure stated explicitly that this is not Janus. (blocks: [[singapore-sme-channel]]; owner: @bonaventure-wong)
 - The POCs are not funded, which is what forces the bridge-loan ask to existing family investors this week. (owner: @bonaventure-wong)
 - Singapore does not have enough available people to staff the market, which is what triggered opening hiring to PRs and non-Singaporeans. (owner: @bonaventure-wong)
-- Signature on Brian's agreement is gated on his internal legal team, who he is still chasing. (owner: @joyce-woo)
-- Star Hill is effectively written off because Jonathan does not respond on email or WhatsApp despite repeated outreach every time Bonaventure visits. (blocks: [[starhill]]; owner: @joyce-woo)
+- Signature on Brian's agreement is gated on his internal legal team, who he is still chasing. (speaker unconfirmed)
+- Star Hill is effectively written off because Jonathan does not respond on email or WhatsApp despite repeated outreach every time Bonaventure visits. (blocks: [[starhill]]; speaker unconfirmed)
 - The CBRE GWS meeting has slipped to 7 October because the AI and initiatives lead is on leave, delaying what Bonaventure considers the potential killer-app channel. (blocks: [[cbre]]; owner: @bonaventure-wong)
 
 ## Tool mentions
@@ -222,6 +227,15 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 
 - follow-up: [[2026-09-18-singapore-funding-poc-strategy]] — not named explicitly in the transcript, but this is the next instalment of the same recurring Singapore review and continues the POC-funding thread directly
 - related: [[2026-09-14-singapore-investor-round-platform-roadmap]] — not named explicitly in the transcript; continues the investor-structure and model-platform roadmap threads from that session
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Joyce Woo: Fireflies gives this name to more than one voice; currently `joyce-woo`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- Unattributed until confirmed: 12 in action items, 2 in blockers, 1 in findings
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

@@ -5,7 +5,7 @@ title: Guan Ong Singapore Investment Catch-Up
 slug: 2026-09-26-guan-ong-singapore-investment-catch-up
 created: 2026-09-26
 captured_by: bonaventure-wong
-attendees: [bonaventurew@janusd.com, joycew@janusd.com, tgong@h2mo.com, bonaventure-wong, joyce-woo, guan]
+attendees: [bonaventure-wong, joyce-woo, guan]
 duration_min: 43
 fireflies_id: 01M3DZD69HK7VVWB6V9Y1K4H9M
 audience: ceo-only
@@ -27,12 +27,14 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
+participant_emails: [tgong@h2mo.com]
+people_review: pending
 ---
 
 # Guan Ong Singapore Investment Catch-Up
 
 **Date:** 2026-09-26
-**Attendees:** bonaventurew@janusd.com, joycew@janusd.com, tgong@h2mo.com, [[bonaventure-wong]], [[joyce-woo]], [[guan]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[guan]]
 **Duration:** 43 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M3DZD69HK7VVWB6V9Y1K4H9M)
 
@@ -188,3 +190,8 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M3DZD69HK7VVWB6V9Y
 - Review required:
   - person_merge: people/guan.md, people/guang.md, people/gong.md - Strong evidence all three are the same external prospective Singapore investor. guan.md (5 sources, stub, confidence low): 'External prospective investor... Sits on a REIT board and has a business based in Beijing... Early meeting notes render the name as "Guang (\'Guan\')"... later sources consistently use \'Guan\'.' guang.md (19 sources, richer stub, confidence low): 'referred to once by the fuller name "Guang Ong"... son of a former President of Singapore, head of the Singapore-China Trade Committee... SGD 10M still to deploy... stalled on the percentage rather than the ticket size,' with the same ~US$5M/10% Singapore SAFE round, the same joyce-woo/bonaventure-wong ownership, and an overlapping source (2026-05-06-singapore) also cited by guan.md. gong.md (1 source, thin stub): its sole source (2026-05-11-simar-bonaventure) says 'Gong sits on the board of two Singapore REITs and offered to open doors' — the identical fact pattern (Singapore REIT board seat, door-opening offer) under a third name, plausibly derived from the tgong@h2mo.com email handle used as this meeting's attendee address. Today's freshest meeting (2026-09-26) resolves the live speaker as 'Guan Ong' with email tgong@h2mo.com, matching guan.md's slug and guang.md's fuller name. Recommended canonical slug: keep the existing, most-linked slug 'guan' (used throughout the vault's wikilinks and by this meeting's own parser), retitle the page 'Guan Ong', add 'Guang', 'Guang Ong', 'Gong', and 'tgong@h2mo.com' as aliases, and merge guang.md's materially richer biographical and negotiation-history content into guan.md before archiving guang.md and gong.md as redirects. Do not auto-merge — the family background and financial-history details in guang.md need a human check against guan.md's current (thinner) content before consolidation.
   - topic_merge: decisions/cap-local-market-equity-dilution-at-ten-percent.md, decisions/uniform-ten-percent-country-level-equity-raise.md, decisions/family-office-franchise-market-entry-model.md, decisions/singapore-round-held-at-ten-percent-with-structural-concessions.md - Four separate decision pages (2026-02-19, 2026-03-05, 2026-09-08, and today 2026-09-26) all state essentially the same standing policy: cap local-market equity dilution at 10%, benchmarked to Singapore's USD/US$5M raise. This predates today's meeting and is not something this QA pass can fix alone; recommend a dedicated consolidation pass merging these into one canonical decision page with a single evolving 'Evidence over time' section, since the pattern of restating this policy in every investor conversation is likely to keep spawning near-duplicates otherwise.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `guan` is on the page, but Fireflies does not list them as a speaker.

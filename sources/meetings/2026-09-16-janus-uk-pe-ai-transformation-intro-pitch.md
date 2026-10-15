@@ -5,7 +5,7 @@ title: Janus UK Intro Pitch to PE AI Transformation Lead
 slug: 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch
 created: 2026-09-16
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong]
+attendees: [bonaventure-wong, speaker-2, unidentified-max]
 duration_min: 55
 fireflies_id: 01M2MYTAQ656RAKGJG1TPKK18T
 audience: ceo-only
@@ -13,20 +13,25 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:24:44Z"
+parsed_at: "2026-10-09T06:19:22Z"
 parser_version: 5
-summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI solutions both in-house and across the firm's portfolio companies."
+summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI s"
 topics: [uk-market-entry, fundraising, outcome-based-pricing, digital-twin, energy-savings-benchmarks, portfolio-company-introductions, client-references, investor-targeting]
 decisions: [janus-uk-pe-engagement-starts-with-portfolio-screening]
 action_items_count: 3
 confidence_overall: medium
 original_title: "Sep 16, 12:14 PM"
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [speaker-2, unidentified-max]
+people_binding_sha: 6d664c581c6c732e
+digest_body_sha: 9d4a3a81653d4486
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead
 
 **Date:** 2026-09-16
-**Attendees:** [[bonaventure-wong]], Speaker 2 (unnamed UK adviser to Janus), Max (counterparty AI and tech transformation lead)
+**Attendees:** [[bonaventure-wong]], Speaker 2 (unconfirmed), Unidentified speaker (unconfirmed: Max)
 **Duration:** 55 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2MYTAQ656RAKGJG1TPKK18T)
 
@@ -130,6 +135,15 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 - Concept candidate: Outcome Based Revenue Share — the 70/30 upside split against an agreed benchmark, explained in detail as the core commercial model
 - Concept: [[bim-digital-twin]] — the BIM-to-operations digital twin at 95% realism was the central technical explanation of how Janus works
 - Concept candidate: Per Market Model Domestication — legally, financially and technologically decoupled per-market entities and models for data sovereignty, explained as the international structure
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Speaker 2: not identified. No name in the speaker label.
+- Max: not identified. First name only (Max); no page, and a first name is not enough to create one.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

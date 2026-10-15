@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Steve G, steveg]
-sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
+sources: [2026-09-09-platform-direction, 2026-09-14-ceo-roundtable, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -55,3 +55,5 @@ Appears only in office-of-ceo meetings as an internal technical hire on the BIM/
 - [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
 - [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
+- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+  - Evidence: ng]], [[theresa-wong]], [[rosa-wu]], [[andrew-soane]], Unidentified speaker (unconfirmed: Steveg), Unidentified speaker (unconfirmed: Jona) **Duration:** 123 min **Fireflies:** [or

@@ -5,17 +5,17 @@ title: CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot
 slug: 2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot
 created: 2026-09-21
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, michael-bruck, steve-gray, rosa-w, andrew-soane, emma-m, jona]
+attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified-michael, unidentified-steve, rosa-wu, andrew-soane, emma-m, unidentified-jona]
 duration_min: 67
 fireflies_id: 01M2EKRAG6F7RTR0G0AQPWMYN8
 audience: department
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-21T08:22:36Z"
+parsed_at: "2026-10-09T06:19:30Z"
 parser_version: 5
-summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both the signature and a meal with Keppel during Bonaventure's Singapore visit next week."
+summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]
 decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-kpi-gated-pocs, round-hill-pilot-on-london-asset-not-manchester, architect-application-as-b2b-professional-product]
 action_items_count: 6
@@ -23,12 +23,18 @@ confidence_overall: medium
 original_title: CEO RoundTable
 related: [2026-09-14-ceo-roundtable]
 child_meetings: [2026-09-14-ceo-roundtable]
+people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
+people_binding_sha: cd19e49484c8a33f
+reparse_requested: people-labels
+digest_body_sha: 179a2488667d4093
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot
 
 **Date:** 2026-09-21
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[steve-gray]], [[rosa-w]], [[andrew-soane]], [[emma-m]], [[jona]]
+**Attendees:** [[bonaventure-wong]], [[joyce-woo]], [[euclid-wong]], [[theresa-wong]], Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Steve), [[rosa-wu]], [[andrew-soane]], [[emma-m]], Unidentified speaker (unconfirmed: Jona)
 **Duration:** 67 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M2EKRAG6F7RTR0G0AQPWMYN8)
 
@@ -144,7 +150,7 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 - How does Janus evidence energy and cost savings on a building that is not fully occupied? (raised by @bonaventure-wong)
 - What headcount and budget are required to build the certification programme and BIM capability within the three-to-six month window? (raised by @bonaventure-wong)
 - Can Fireflies speaker labels be corrected so that contributions from the Dubai office are attributed to individual speakers rather than collapsed into the jdg-cr03 room account?
-- Which 'Matthew' is the external recruiter handling the engineering shortlist, and is the 'Michael' who declined the Round Hill investment confirmed as distinct from Michael Bruck? (raised by @joyce-woo)
+- Which 'Matthew' is the external recruiter handling the engineering shortlist, and is the 'Michael' who declined the Round Hill investment confirmed as distinct from Michael? (raised by @joyce-woo)
 
 ## Blockers
 
@@ -202,6 +208,17 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 ## Related meetings
 
 - follow-up: [[2026-09-14-ceo-roundtable]] — prior instance of the recurring CEO RoundTable series; the sequence is known from the vault rather than stated in this transcript
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
+- Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred surname 'gray' is never said in the transcript.
+- Emmam: inferred from context; currently `emma-m`. Inferred name verified in transcript.
+- Jona: could be more than one person; candidates: `jon-a`, `jon-austin`. Inferred from context; 2 people are called Jona.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

@@ -27,6 +27,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_score: 0.92
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
+people_review: pending
 ---
 
 # CEO Roundtable: Platform Unbundling and Singapore Pipeline
@@ -228,3 +229,18 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M30MKGWDRCD0SD7XAK
   - ambiguous_source: sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md - Transcript spot-check corroborates the parser's medium confidence_overall: the room account 'jdg-cr03 DXB Office' absorbs ~95% of utterances, and the 'Joyce Woo' Fireflies label demonstrably absorbed at least one other speaker (the certification-trial answer at [69:10] follows the CEO's direct 'Emma, where are we with regards to the certification' at [68:56] with no visible speaker change). Recommend keeping the medium rating as-is; a future high-confidence identity/voice-matching pass could likely upgrade the Joyce-Woo/Brian-NDA action item to high confidence (verified genuinely Joyce) while leaving the two Emma McCall-attributed action items at medium until independently confirmed.
   - person_merge: people/spike.md, people/spike-z.md, people/spike-zhao.md - This meeting's action item credits 'Spike' with completing the DE certification practice scenarios. The vault already carries an unresolved three-way identity cluster for Spike (spike.md, spike-z.md/spikez@janusd.com, spike-zhao.md), explicitly flagged inside people/spike-zhao.md as needing a dedicated identity-resolution pass. This meeting adds no new evidence disambiguating them; recommend routing any enrichment here to the existing spike.md (already the target used) and leaving the merge decision to that pending pass rather than creating a fourth variant.
   - person_merge: people/steve-g.md, people/steve-gray.md, people/steve-grey.md - Attendee steveg@janusd.com is recorded here but 'never surfaces distinctly' in the transcript per the digest's own missing_or_uncertain list. people/steve-g.md already documents the likely overlap with steve-gray.md and steve-grey.md (same Chief Platform Officer hire, three spelling variants). No new disambiguating evidence from this meeting; flag for the same pending identity-resolution pass rather than acting here.
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `bonaventure-wong` is on the page, but Fireflies does not list them as a speaker.
+- `emma-mccall` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jono` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `steve-g` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies lists `jdg-cr03-dxb-office` as a speaker, but the page does not.
+- Fireflies gives 'jdg cr03 dxb office' to more than one voice.
