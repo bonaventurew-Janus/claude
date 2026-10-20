@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-Ann pressed on cost because the USD 2M tranche has to cover an unknown number of POCs; the only figure offered was roughly half a million each, immediately qualified as a guess. Without a per-POC cost the company cannot decide how many POCs to accept, which ones to prioritise, or when to stop, and finance cannot forecast the burn against a six-month runway.
+Ann pressed on cost because the USD 2M tranche has to cover an unknown number of POCs; the only figure offered was roughly half a million each, immediately qualified as a guess. Without a per-POC cost the company cannot decide how many POCs to accept, which ones to prioritise, or when to stop, and 2026-06-09-finance cannot forecast the burn against a six-month runway.
 
 ## Why This Matters
 
-Without a per-POC cost the company cannot decide how many POCs to accept, which ones to prioritise, or when to stop, and finance cannot forecast the burn against a six-month runway.
+Without a per-POC cost the company cannot decide how many POCs to accept, which ones to prioritise, or when to stop, and 2026-06-09-finance cannot forecast the burn against a six-month runway.
 
 ## Evidence
 

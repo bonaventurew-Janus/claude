@@ -17,11 +17,11 @@ answered_at: 2026-09-30T04:26:46Z
 
 ## Context
 
-The opening exchange establishes that one participant is asking another for an approval, but the transcript cuts out before the subject of the approval is stated. The Fireflies title 'You approval is required for payment' suggests a payment, yet no payment, invoice, amount or vendor appears anywhere in the captured audio. An approval request left unrecorded may still be outstanding. Without knowing the subject, the requester or the approver, neither the IT Ops nor the Office of CEO brain can tell whether an authorisation is pending, already granted, or was abandoned, and the stale calendar title risks the record being mis-filed as a finance matter when nothing in the discussion supports that.
+The opening exchange establishes that one participant is asking another for an approval, but the transcript cuts out before the subject of the approval is stated. The Fireflies title 'You approval is required for payment' suggests a payment, yet no payment, invoice, amount or vendor appears anywhere in the captured audio. An approval request left unrecorded may still be outstanding. Without knowing the subject, the requester or the approver, neither the IT Ops nor the Office of CEO brain can tell whether an authorisation is pending, already granted, or was abandoned, and the stale calendar title risks the record being mis-filed as a 2026-06-09-finance matter when nothing in the discussion supports that.
 
 ## Why This Matters
 
-An approval request left unrecorded may still be outstanding. Without knowing the subject, the requester or the approver, neither the IT Ops nor the Office of CEO brain can tell whether an authorisation is pending, already granted, or was abandoned, and the stale calendar title risks the record being mis-filed as a finance matter when nothing in the discussion supports that.
+An approval request left unrecorded may still be outstanding. Without knowing the subject, the requester or the approver, neither the IT Ops nor the Office of CEO brain can tell whether an authorisation is pending, already granted, or was abandoned, and the stale calendar title risks the record being mis-filed as a 2026-06-09-finance matter when nothing in the discussion supports that.
 
 ## Evidence
 

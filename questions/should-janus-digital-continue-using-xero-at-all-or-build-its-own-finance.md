@@ -1,6 +1,6 @@
 ---
 type: question
-title: "Should Janus Digital continue using Xero at all, or build its own finance and re"
+title: "Should Janus Digital continue using Xero at all, or build its own 2026-06-09-finance and re"
 slug: should-janus-digital-continue-using-xero-at-all-or-build-its-own-finance
 created: 2026-07-28
 status: open
@@ -13,7 +13,7 @@ related: []
 people_review: pending
 ---
 
-# Should Janus Digital continue using Xero at all, or build its own finance and reporting layer?
+# Should Janus Digital continue using Xero at all, or build its own 2026-06-09-finance and reporting layer?
 
 ## Context
 

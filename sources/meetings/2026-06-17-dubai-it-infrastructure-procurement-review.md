@@ -63,8 +63,8 @@ A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai of
   - Evidence: jdg-cr01 DXB Office [03:24]: we saw how the Fireflies meetings of those who are admins and Fireflies are visible for everyone.
 - [ ] @IT-Ops Dubai (jdg-cr01 room account; most likely Andrey Timokhov) Submit Airwallex reimbursement for M365 licences charged to Bonaventure's personal card (raised by @bonaventure-wong; owner confidence: low)
   - Why: Bonaventure paid for Microsoft 365 licences personally before the corporate tenant was funded; those licences are now cancelled and the outlay must be reimbursed.
-  - Definition of done: Airwallex claim submitted on Bonaventure's behalf and approved by finance.
-  - Depends / related: Depends on Airwallex delegate access, the original receipts and finance approval from Ann Greed. Part of the M365 tenant licensing migration.
+  - Definition of done: Airwallex claim submitted on Bonaventure's behalf and approved by 2026-06-09-finance.
+  - Depends / related: Depends on Airwallex delegate access, the original receipts and 2026-06-09-finance approval from Ann Greed. Part of the M365 tenant licensing migration.
   - Owner reasoning: First-person commitment, but made from the shared Dubai room account so the individual cannot be identified with certainty. Bonaventure addresses 'Andre' directly later in the call, and Andrey Timokhov holds the Airwallex assistant role described here, so he is the most likely owner. Confirm before assigning.
   - Parent task hint: Microsoft 365 tenant licensing migration
   - Dedupe search terms: airwallex, reimbursement, microsoft 365, licence, credit card

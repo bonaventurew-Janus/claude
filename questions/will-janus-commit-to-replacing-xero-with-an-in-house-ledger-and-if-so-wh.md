@@ -17,11 +17,11 @@ people_review: pending
 
 ## Context
 
-The AI Office lead argued Xero is 'just a ledger' and that all reporting on top of it can be generated, having already replaced the HR platform with an in-house system. He explicitly framed it as a project requiring resources that has not yet been committed, and it underpins the longer-term vision of a conversational budget dashboard fed by an immutable ledger. It is the single largest discretionary item in the AI Office roadmap, it competes directly with the CEO's direction to shift the team towards the Prime Radiant knowledge layer, and it determines whether the approved additional headcount is spent on scale engineering or on finance systems.
+The AI Office lead argued Xero is 'just a ledger' and that all reporting on top of it can be generated, having already replaced the HR platform with an in-house system. He explicitly framed it as a project requiring resources that has not yet been committed, and it underpins the longer-term vision of a conversational budget dashboard fed by an immutable ledger. It is the single largest discretionary item in the AI Office roadmap, it competes directly with the CEO's direction to shift the team towards the Prime Radiant knowledge layer, and it determines whether the approved additional headcount is spent on scale engineering or on 2026-06-09-finance systems.
 
 ## Why This Matters
 
-It is the single largest discretionary item in the AI Office roadmap, it competes directly with the CEO's direction to shift the team towards the Prime Radiant knowledge layer, and it determines whether the approved additional headcount is spent on scale engineering or on finance systems.
+It is the single largest discretionary item in the AI Office roadmap, it competes directly with the CEO's direction to shift the team towards the Prime Radiant knowledge layer, and it determines whether the approved additional headcount is spent on scale engineering or on 2026-06-09-finance systems.
 
 ## Evidence
 

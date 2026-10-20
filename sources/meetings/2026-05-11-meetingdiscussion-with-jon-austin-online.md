@@ -17,7 +17,7 @@ task_tracker: none
 parsed_at: "2026-06-04T13:46:10Z"
 parser_version: 5
 summary: "Intro/recruiting conversation between Bonaventure Wong (Janus global CEO, from a CTO background) and Jono Austin, an external CTO candidate, connected via Rishipal Singh at Mission Plus"
-topics: [recruiting, cto-role, proptech, agentic-ai, go-to-market, singapore-market, outcome-based-pricing, ai-native-ops]
+topics: [recruiting, cto-role, proptech, agentic-ai, go-to-market, 2026-05-05-singapore-market, outcome-based-pricing, ai-native-ops]
 decisions: []
 action_items_count: 2
 confidence_overall: high
@@ -92,7 +92,7 @@ Intro/recruiting conversation between Bonaventure Wong (Janus global CEO, from a
 - proptech
 - agentic-ai
 - go-to-market
-- singapore-market
+- 2026-05-05-singapore-market
 - outcome-based-pricing
 - ai-native-ops
 

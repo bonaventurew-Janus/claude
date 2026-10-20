@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-Bonaventure is running an AI-assisted first-pass screen across finance and AI-Native Office candidates using prompt templates and a weighted scorecard that ranks applicants. The template works well enough that he no longer reads CVs in detail, but the weighting scheme behind the ranking is still being tuned by hand. The scorecard is becoming the front end of the company's hiring funnel and the model for the AI-Native Office evaluation workflow. If the weights are wrong, strong candidates are silently filtered out before any human reads them, and the error is invisible because only the top of the ranking is ever reviewed.
+Bonaventure is running an AI-assisted first-pass screen across 2026-06-09-finance and AI-Native Office candidates using prompt templates and a weighted scorecard that ranks applicants. The template works well enough that he no longer reads CVs in detail, but the weighting scheme behind the ranking is still being tuned by hand. The scorecard is becoming the front end of the company's hiring funnel and the model for the AI-Native Office evaluation workflow. If the weights are wrong, strong candidates are silently filtered out before any human reads them, and the error is invisible because only the top of the ranking is ever reviewed.
 
 ## Why This Matters
 

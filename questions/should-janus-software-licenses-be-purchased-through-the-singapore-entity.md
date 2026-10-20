@@ -28,7 +28,7 @@ It is an entity and tax decision disguised as an IT purchase. Setting it once de
 
 ## Expected Answer
 
-A finance/tax position confirming the purchasing entity for software licenses, with the GST treatment and the booking method stated, ideally supported by the benchmark price comparison.
+A 2026-06-09-finance/tax position confirming the purchasing entity for software licenses, with the GST treatment and the booking method stated, ideally supported by the benchmark price comparison.
 
 ## Answer
 

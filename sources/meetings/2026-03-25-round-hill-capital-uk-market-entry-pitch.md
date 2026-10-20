@@ -21,7 +21,7 @@ decisions: [pause-middle-east-focus-uk-singapore]
 action_items_count: 2
 confidence_overall: high
 original_title: Rhc
-related: [2026-03-25-rhc-janus]
+related: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 1
@@ -138,7 +138,7 @@ Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous buildin
 
 ## Related meetings
 
-- related: [[2026-03-25-rhc-janus]] — Second Fireflies capture (id 01KMD9Q0H4NP5CEFZTGCRYEBA4, 31 min) of this same Round Hill Capital call with the same four voices. That recording begins mid-demo at 'give you a platform that you can actually manage your property in a more effective way'; this 38-minute capture is the fuller one and additionally contains the opening exchange, the Middle East pause, the per-market franchise and strategic-investor model, and the scale statistics. Not a sequence - the two overlap from the Keppel demo onward.
+- related: [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — Second Fireflies capture (id 01KMD9Q0H4NP5CEFZTGCRYEBA4, 31 min) of this same Round Hill Capital call with the same four voices. That recording begins mid-demo at 'give you a platform that you can actually manage your property in a more effective way'; this 38-minute capture is the fuller one and additionally contains the opening exchange, the Middle East pause, the per-market franchise and strategic-investor model, and the scale statistics. Not a sequence - the two overlap from the Keppel demo onward.
 
 ---
 

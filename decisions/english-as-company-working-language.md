@@ -4,7 +4,7 @@ title: English is the company working language in every market
 slug: english-as-company-working-language
 created: 2026-06-01
 updated: 2026-06-01
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: theresa-wong
 decided_by: theresa-wong

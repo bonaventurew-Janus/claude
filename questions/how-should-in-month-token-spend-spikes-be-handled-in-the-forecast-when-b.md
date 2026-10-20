@@ -29,7 +29,7 @@ A budget set to the average will be breached every time a real build happens, wh
 
 ## Expected Answer
 
-A finance policy: either a contingency/spike allowance inside the token line, a project-based supplementary budget for build bursts, or a defined variance threshold that triggers explanation rather than re-forecast.
+A 2026-06-09-finance policy: either a contingency/spike allowance inside the token line, a project-based supplementary budget for build bursts, or a defined variance threshold that triggers explanation rather than re-forecast.
 
 ## Answer
 

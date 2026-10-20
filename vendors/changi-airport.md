@@ -21,7 +21,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Use cases
 
-Changi Airport is not an active Janus engagement; it surfaces twice in the sources as a prospective site, in two framings that are not reconciled with each other. First, in the 2026-09-22 CEO finance/runway review, OUE was weighing the Crowne Plaza at Changi Airport against the Mandarin on Orchard Road as the site for its Janus POC. Second, in the 2026-10-01 Singapore market-entry advisory meeting, the advisor separately named Changi's terminals T1 to T5 as "a major unified-system opportunity" for Janus, as a standalone lead rather than an OUE-specific one.
+Changi Airport is not an active Janus engagement; it surfaces twice in the sources as a prospective site, in two framings that are not reconciled with each other. First, in the 2026-09-22 CEO 2026-06-09-finance/runway review, OUE was weighing the Crowne Plaza at Changi Airport against the Mandarin on Orchard Road as the site for its Janus POC. Second, in the 2026-10-01 Singapore market-entry advisory meeting, the advisor separately named Changi's terminals T1 to T5 as "a major unified-system opportunity" for Janus, as a standalone lead rather than an OUE-specific one.
 
 ## Status
 

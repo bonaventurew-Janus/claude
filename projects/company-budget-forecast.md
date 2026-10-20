@@ -24,7 +24,7 @@ Build a single company-wide budget and forecast workbook — an executive-summar
 
 ## Key decisions
 
-- [[budget-tab-per-department]] — Structure the budget as one tab per department reporting to the CEO (HQ & corporate, marketing, finance, legal & compliance, training & certification, AI office as a separate sandbox entity, technology, PJ office, HR) plus per-country tabs.
+- [[budget-tab-per-department]] — Structure the budget as one tab per department reporting to the CEO (HQ & corporate, marketing, 2026-06-09-finance, legal & compliance, training & certification, AI office as a separate sandbox entity, technology, PJ office, HR) plus per-country tabs.
 - [[salaries-paid-local-currency]] — Pay staff with local bank accounts in local currency to cut conversion/transfer costs.
 - [[uk-raise-fund-buckets]] — Account the UK GBP 5M raise as two buckets: GBP 1.5M for development/R&D and GBP 3.5M as working capital.
 - [[defer-investment-banking-associate]] — Defer hiring an investment banking associate until July, after the first two raises close.

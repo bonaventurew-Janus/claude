@@ -4,7 +4,7 @@ title: "Task status changes are stated in meetings, not edited by hand"
 slug: task-status-changes-spoken-in-meetings
 created: 2026-07-27
 updated: 2026-07-27
-departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: michael-bruck
 sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]

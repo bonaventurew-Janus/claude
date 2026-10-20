@@ -24,7 +24,7 @@ original_title: Recruitment update - Bonaventure/Mike/Matt
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e9c455749f8909e5
-digest_body_sha: 44069fa03c2d0b62
+digest_body_sha: a1a8d8ac0c3dd14c
 ---
 
 # Recruitment Review: Commercial, CEO and Marketing Hires
@@ -157,7 +157,7 @@ Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hir
 - Janus intends to move away from BMS technology positioning from next year because it depresses the company's valuation. (owner: @bonaventure-wong; horizon: year)
 - The BIM commercial offering is expected to come online next year, opening architect firms, construction firms and design-stage projects as a sales channel that commercial people must keep engaged. (owner: @bonaventure-wong; horizon: year)
 - Commercialise the HR and certification platform externally, beginning with persona-matched CV screening for Keppel's internal delivery buddies. (owner: @bonaventure-wong; horizon: quarter)
-- Replicate the embedded AI-builder role into every function - marketing, HR, finance and product - and ideally cluster those people so they learn cross-functionally. (owner: @michael-long; horizon: quarter)
+- Replicate the embedded AI-builder role into every function - marketing, HR, 2026-06-09-finance and product - and ideally cluster those people so they learn cross-functionally. (owner: @michael-long; horizon: quarter)
 - Prioritise Singapore and the UK as lighthouse markets and place a country CEO with a consultancy client-management background in each priority market, replicating the model as new countries come online. (owner: @bonaventure-wong; horizon: quarter)
 - Hire one real-estate fund manager globally rather than one per market, to build the development-side dashboard capability, possibly based in Dubai; explicitly parked for now. (owner: @bonaventure-wong)
 - Reduce reliance on Henry and Spike as domain-knowledge holders by running a buddy system that transfers their domain knowledge into the wider team. (owner: @emma-mccall; horizon: weeks)

@@ -33,7 +33,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_score: 0.84
-digest_body_sha: 852f461c760cd22e
+digest_body_sha: 778299b3d6d93741
 ---
 
 # AI Native - CEO
@@ -173,7 +173,7 @@ Bonaventure and the AI Office pair reviewed the state of Prime Radiant and the c
 - Person: [[mariam-mahmood]] — built the HR requisition process, confirmed the leave-request service works, sent the form to Bonaventure
 - Person: [[andrey-timokhov]] — IT-Ops engineer who must bring up the production server and who requested independent testing
 - Person: [[euclid-wong]] — IT-Ops counterpart in the leave-request handover thread
-- Person: [[ann-greed]] — finance counterpart on the invoice approve/reject process and its unresolved edge cases
+- Person: [[ann-greed]] — 2026-06-09-finance counterpart on the invoice approve/reject process and its unresolved edge cases
 - Person: [[andrew-soane]] — already using the Janus deck skill; owns the CRM vendor comparison deck he will present to Bonaventure
 - Person: [[emma-mccall]] — training group arriving 29 June, the week Bonaventure is preparing for
 - Person: [[lysander-liu]] — data-preparation sessions for Prime Radiant ingestion; the transcript renders the pair as 'Lysander Rosa'

@@ -30,7 +30,7 @@ captured_by: claude
 
 - `pag` ↔ `pacific-alliance-group`
 - `uk-market-entry` ↔ `janus-uk-market-entry` ↔ `uk-market`
-- `janus-digital-singapore` ↔ `singapore-market-entry` ↔ `singapore-launch` ↔ `singapore-market` ↔ `singapore-market-launch`
+- `janus-digital-singapore` ↔ `singapore-market-entry` ↔ `singapore-launch` ↔ `2026-05-05-singapore-market` ↔ `singapore-market-launch`
 - `wanda-pilot` ↔ `wanda-poc` ↔ `wanda-project`
 - `johnson-control` ↔ `johnson-controls`
 

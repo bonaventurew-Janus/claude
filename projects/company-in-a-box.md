@@ -34,7 +34,7 @@ No decision page has been created yet from the sourced meetings — placeholder.
 ## Open questions
 
 - Who permanently owns the legal and ISO workstreams after the legal hire fell through.
-- How the finance elements, tracked by [[ann-greed]], roll up into overall template status.
+- How the 2026-06-09-finance elements, tracked by [[ann-greed]], roll up into overall template status.
 
 ## Related projects
 

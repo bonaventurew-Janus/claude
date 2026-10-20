@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-Bonaventure raised the objection himself: once a client has taken the 29% saving, the annual gain plateaus. His holding answers are that the saving reverts to zero without Janus and that adding data sets and properties creates new headroom, but he explicitly deferred the pricing consequence and pointed to Andrew and finance to work out what makes commercial sense against the ARR target. It determines renewal pricing, how outcome-based contracts are structured beyond the first optimisation cycle, and how the value story is written — and it is the single objection most likely to be raised by sophisticated asset owners and PE-backed funds.
+Bonaventure raised the objection himself: once a client has taken the 29% saving, the annual gain plateaus. His holding answers are that the saving reverts to zero without Janus and that adding data sets and properties creates new headroom, but he explicitly deferred the pricing consequence and pointed to Andrew and 2026-06-09-finance to work out what makes commercial sense against the ARR target. It determines renewal pricing, how outcome-based contracts are structured beyond the first optimisation cycle, and how the value story is written — and it is the single objection most likely to be raised by sophisticated asset owners and PE-backed funds.
 
 ## Why This Matters
 
@@ -28,7 +28,7 @@ It determines renewal pricing, how outcome-based contracts are structured beyond
 
 ## Expected Answer
 
-A pricing and renewal model agreed between marketing and finance, tied to the ARR target, with an agreed objection-handling narrative for the plateau question.
+A pricing and renewal model agreed between marketing and 2026-06-09-finance, tied to the ARR target, with an agreed objection-handling narrative for the plateau question.
 
 ## Answer
 

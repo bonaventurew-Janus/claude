@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-Different departments now run their own accounts and instances. The only working cross-instance mechanism today is to ask one instance to produce a markdown file, send it over Slack, and have the recipient ingest it through their inbox. This was explicitly described as a hack, and the proposal to output into a shared folder was left unresolved. Without automatic synchronisation, marketing, finance and the CEO office each reinvent the same knowledge, the coordination burden stays on humans, and the cross-department coordination layer the company wants to sell to clients cannot be built internally first.
+Different departments now run their own accounts and instances. The only working cross-instance mechanism today is to ask one instance to produce a markdown file, send it over Slack, and have the recipient ingest it through their inbox. This was explicitly described as a hack, and the proposal to output into a shared folder was left unresolved. Without automatic synchronisation, marketing, 2026-06-09-finance and the CEO office each reinvent the same knowledge, the coordination burden stays on humans, and the cross-department coordination layer the company wants to sell to clients cannot be built internally first.
 
 ## Why This Matters
 
-Without automatic synchronisation, marketing, finance and the CEO office each reinvent the same knowledge, the coordination burden stays on humans, and the cross-department coordination layer the company wants to sell to clients cannot be built internally first.
+Without automatic synchronisation, marketing, 2026-06-09-finance and the CEO office each reinvent the same knowledge, the coordination burden stays on humans, and the cross-department coordination layer the company wants to sell to clients cannot be built internally first.
 
 ## Evidence
 

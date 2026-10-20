@@ -23,7 +23,7 @@ The AI Office adds one additional person (taking it from two to three including 
 
 ## Why
 
-The CEO probed whether the model was one AI Office person per department served (marketing, finance, executive, training). The AI Office lead argued the workload is not proportional to the number of departments because AI coding is efficient and the forward roadmap is mostly the Prime Radiant knowledge layer plus one large item. Both settled on a single additional hire for the current horizon, with real build-up deferred to next year. Claude seats move from two to three when that person starts.
+The CEO probed whether the model was one AI Office person per department served (marketing, 2026-06-09-finance, executive, training). The AI Office lead argued the workload is not proportional to the number of departments because AI coding is efficient and the forward roadmap is mostly the Prime Radiant knowledge layer plus one large item. Both settled on a single additional hire for the current horizon, with real build-up deferred to next year. Claude seats move from two to three when that person starts.
 
 ## Evidence
 

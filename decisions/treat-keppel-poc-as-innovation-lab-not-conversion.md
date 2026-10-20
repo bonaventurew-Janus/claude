@@ -4,7 +4,7 @@ title: "Treat the Keppel POC as an innovation lab, not a conversion deal"
 slug: treat-keppel-poc-as-innovation-lab-not-conversion
 created: 2026-06-11
 updated: 2026-06-11
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

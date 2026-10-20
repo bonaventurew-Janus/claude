@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c4c015ff4c48a39a
 reparse_requested: people-labels
-digest_body_sha: c725089198cc216d
+digest_body_sha: 68d72ce6ac49581a
 ---
 
 # AI Native CEO: Alexandria Shared Knowledge Vault
@@ -39,7 +39,7 @@ digest_body_sha: c725089198cc216d
 
 ## Summary
 
-The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source code ever being exposed. On the back of that, the team decided the tech-stack knowledge will live in a separate centralised cloud vault -- proposed name 'Alexandria' -- that departments subscribe to in addition to their local vault, with role-based access control, a cloud portal that provisions per-department services, GitHub as the canonical master record, and a publish/subscribe channel between vaults to replace today's manual cross-department sharing; the exact access mechanism is still unresolved. Emma McCall contributed Bloom's Taxonomy as the learning framework so the certification system reaches apply/create levels rather than memorisation, but her syllabus is still blocked on more subject-matter-expert time, and Rosa Wu, Lysander Liu and Spike must validate the expert system for accuracy before it is relied on. Jehad reported a containerised Slack interface (Nano Claude, built on the Claude Agent SDK and modelled on OpenClaw) working read-only, and that the system is unusually token-efficient because it does CPU tree search rather than RAG vector search, which should let Janus hold a fixed cost per seat. On finance, Bonaventure confirmed Janus stays on Xero purely because Airwallex syncs into it cleanly, even though Xero's MCP is read-only while Airwallex supports one-shot agent card provisioning; all expenses are currently booked to the US entity instead of Singapore/Japan/UK, Ann Greed cannot do intercompany journal entries, and she is to hire an outside Xero specialist rather than be tutored. Commercially, John is onboard read-only on AWS for the Singapore 60-day POC (UK next, then a full multi-cloud rollout architecture) and should query the knowledge base instead of reading documents manually; an Emaar MEP executive surfaced as a possible hire, but UAE market entry is deferred because capital is committed to Singapore and the UK.
+The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source code ever being exposed. On the back of that, the team decided the tech-stack knowledge will live in a separate centralised cloud vault -- proposed name 'Alexandria' -- that departments subscribe to in addition to their local vault, with role-based access control, a cloud portal that provisions per-department services, GitHub as the canonical master record, and a publish/subscribe channel between vaults to replace today's manual cross-department sharing; the exact access mechanism is still unresolved. Emma McCall contributed Bloom's Taxonomy as the learning framework so the certification system reaches apply/create levels rather than memorisation, but her syllabus is still blocked on more subject-matter-expert time, and Rosa Wu, Lysander Liu and Spike must validate the expert system for accuracy before it is relied on. Jehad reported a containerised Slack interface (Nano Claude, built on the Claude Agent SDK and modelled on OpenClaw) working read-only, and that the system is unusually token-efficient because it does CPU tree search rather than RAG vector search, which should let Janus hold a fixed cost per seat. On 2026-06-09-finance, Bonaventure confirmed Janus stays on Xero purely because Airwallex syncs into it cleanly, even though Xero's MCP is read-only while Airwallex supports one-shot agent card provisioning; all expenses are currently booked to the US entity instead of Singapore/Japan/UK, Ann Greed cannot do intercompany journal entries, and she is to hire an outside Xero specialist rather than be tutored. Commercially, John is onboard read-only on AWS for the Singapore 60-day POC (UK next, then a full multi-cloud rollout architecture) and should query the knowledge base instead of reading documents manually; an Emaar MEP executive surfaced as a possible hire, but UAE market entry is deferred because capital is committed to Singapore and the UK.
 
 ## Decisions
 
@@ -47,7 +47,7 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 - [[blooms-taxonomy-as-learning-framework]] — Adopt Bloom's Taxonomy as the learning framework for the knowledge system
 - [[stay-on-xero-for-airwallex-compatibility]] — Stay on Xero because Airwallex syncs into it cleanly
 - [[single-funding-account-not-per-country-floats]] — Fund one account, not a float in each of 30 countries
-- [[hire-external-xero-specialist-for-entity-setup]] — Buy in Xero expertise rather than tutor finance internally
+- [[hire-external-xero-specialist-for-entity-setup]] — Buy in Xero expertise rather than tutor 2026-06-09-finance internally
 - [[github-canonical-with-cloud-and-local-vaults]] — GitHub becomes the canonical vault record, with cloud plus on-device sync
 - [[defer-uae-market-entry-keep-emaar-at-poc]] — Defer UAE market entry; keep Emaar at discussion and POC level
 
@@ -99,12 +99,12 @@ The AI office reported that the tech-stack knowledge system has been proven out:
   - Dedupe search terms: Emaar, MEP executive, Dubai Hills, Dubai hire, Alpen replacement
   - Evidence: Jehad Altoutou: Why don't you meet with him when you're back in town?
 - [ ] @ann-greed Engage a paid Xero specialist to build the multi-entity chart of accounts (raised by @bonaventure-wong)
-  - Why: All expenses currently land in the US entity despite Singapore, Japan and UK entities existing, and intercompany reclassification is not being done. The CEO has no time to tutor finance, so the setup is being bought in.
+  - Why: All expenses currently land in the US entity despite Singapore, Japan and UK entities existing, and intercompany reclassification is not being done. The CEO has no time to tutor 2026-06-09-finance, so the setup is being bought in.
   - Definition of done: A Xero specialist is engaged and the multi-entity chart of accounts and intercompany journal process is configured and documented for Ann to operate unaided.
-  - Depends / related: Depends on CEO budget approval, the Xero platform, the Airwallex sync into Xero, and the Singapore/Japan/UK entity structure. Related to the Airwallex finance integration.
+  - Depends / related: Depends on CEO budget approval, the Xero platform, the Airwallex sync into Xero, and the Singapore/Japan/UK entity structure. Related to the Airwallex 2026-06-09-finance integration.
   - Owner reasoning: Explicit delegation by the CEO to Ann, reported in the meeting as an instruction he has already given her directly ('I told her'); she owns the Xero ledger.
   - Parent task hint: Xero multi-entity accounting setup
-  - Related existing tasks: Xero multi-entity accounting setup, Airwallex finance integration
+  - Related existing tasks: Xero multi-entity accounting setup, Airwallex 2026-06-09-finance integration
   - Dedupe search terms: Xero specialist, multi-entity chart of accounts, intercompany journal, Ann Greed, entity expense allocation
   - Evidence: Bonaventure Wong: just go and get Zero someone who is an expert, pay him, get it set up and you can run it
 
@@ -121,7 +121,7 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 ## 🏔️ Long horizon
 
 - Build 'Alexandria' -- a centralised library of company knowledge that departments subscribe to alongside their local vaults, starting with the tech stack. (owner: @jehad-altoutou; horizon: quarter)
-- Replace manual cross-department sharing with a publish/subscribe messaging layer between vaults, so a meeting touching finance or HR automatically offers the relevant slice to that department's vault. (owner: @jehad-altoutou; horizon: quarter)
+- Replace manual cross-department sharing with a publish/subscribe messaging layer between vaults, so a meeting touching 2026-06-09-finance or HR automatically offers the relevant slice to that department's vault. (owner: @jehad-altoutou; horizon: quarter)
 - Stand up a single cloud portal where everyone gets an account and services are provisioned per role, so HR logging in lands on the HR platform and each user sees only their permitted vaults. (owner: @jehad-altoutou; horizon: quarter)
 - Run Singapore as a roughly 60-day cloud project with a live POC, then move to the UK, then produce a complete architecture for the multi-cloud rollout including backup, security and data sovereignty. (owner: @bonaventure-wong; horizon: quarter)
 - Solve data egress for the Wonder project, expected to land in four to five months in a market with strong data-sovereignty rules, possibly by landing data in Hong Kong first and moving it onward. (horizon: quarter)
@@ -151,7 +151,7 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 
 - What mechanism will grant departments access to the shared centralised knowledge vault alongside their own local vault? (raised by @jehad-altoutou)
 - How will data be extracted from the Wonder project's market given its strong data-sovereignty rules, and where should it land first? (raised by @bonaventure-wong)
-- Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on finance automation? (raised by @jehad-altoutou)
+- Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on 2026-06-09-finance automation? (raised by @jehad-altoutou)
 - Can Janus build middleware that assigns the correct entity to Airwallex bills and invoices before they post into Xero? (raised by @bonaventure-wong)
 - Does the proposed engineering headcount overlap with the platform and infrastructure work the AI office is already doing? (raised by @bonaventure-wong)
 - How will the incoming project be billed and its data segregated, given Janus holds the financial layer and the sister company holds the operational layer? (raised by @bonaventure-wong)
@@ -178,7 +178,7 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 - [[github]] — canonical master record for all vaults once they run in the cloud
 - [[gemini]] — where Bonaventure does most of his generation work, and a possible future agent host
 - [[xero]] — accounting system of record, with a read-only integration surface
-- [[airwallex]] — agent-grade finance operations including one-shot card provisioning
+- [[airwallex]] — agent-grade 2026-06-09-finance operations including one-shot card provisioning
 - [[microsoft-excel]] — recommended as a Claude plugin target instead of uploading whole spreadsheets
 - [[powerpoint]] — cited as the inefficient workflow burning usage limits on deck regeneration
 - [[linkedin]] — sourcing channel built out against Vacuum Labs engineers ahead of job postings
@@ -205,7 +205,7 @@ The AI office reported that the tech-stack knowledge system has been proven out:
 - Project: [[uk-market-entry]] — named as the market after Singapore and where capital goes next
 - Project: [[wonder-shopping-malls]] — expected win in four to five months, driving the data-sovereignty question
 - Project: [[janus-digital-hiring-plan]] — job postings, engineering headcount doubts, and the Emaar candidate
-- Vendor: [[airwallex]] — agent-grade finance operations and the reason Janus stays on Xero
+- Vendor: [[airwallex]] — agent-grade 2026-06-09-finance operations and the reason Janus stays on Xero
 - Vendor: [[xero]] — accounting system of record with a read-only integration surface
 - Vendor: [[aws]] — Singapore cloud infrastructure John is assessing, architecture diagram ingested
 - Vendor: [[vacuum-labs]] — target pool for a fintech engineering hire

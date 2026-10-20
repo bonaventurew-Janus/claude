@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-Raised while reviewing the cash position: Bonaventure noted a vendor can demand card-on-account payment whereas the partnership model Janus is choosing with Keppel means invoicing, and the finance lead asked whether clients could pay by Apple Pay. The collection mechanism drives working capital directly, which matters at a roughly 300k monthly run rate with funding not yet closed. It is also in tension with the deliberate choice to be a partner rather than a vendor, so it cannot be resolved by finance alone.
+Raised while reviewing the cash position: Bonaventure noted a vendor can demand card-on-account payment whereas the partnership model Janus is choosing with Keppel means invoicing, and the 2026-06-09-finance lead asked whether clients could pay by Apple Pay. The collection mechanism drives working capital directly, which matters at a roughly 300k monthly run rate with funding not yet closed. It is also in tension with the deliberate choice to be a partner rather than a vendor, so it cannot be resolved by 2026-06-09-finance alone.
 
 ## Why This Matters
 
-The collection mechanism drives working capital directly, which matters at a roughly 300k monthly run rate with funding not yet closed. It is also in tension with the deliberate choice to be a partner rather than a vendor, so it cannot be resolved by finance alone.
+The collection mechanism drives working capital directly, which matters at a roughly 300k monthly run rate with funding not yet closed. It is also in tension with the deliberate choice to be a partner rather than a vendor, so it cannot be resolved by 2026-06-09-finance alone.
 
 ## Evidence
 

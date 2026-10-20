@@ -29,7 +29,7 @@ meeting_qa_status: pass
 meeting_qa_score: 0.93
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-digest_body_sha: d1a44ffd2275724d
+digest_body_sha: 778ec842d333d6e7
 ---
 
 # Finance: Payroll Timing, Budget Control, Cayman and Treasury
@@ -43,7 +43,7 @@ digest_body_sha: d1a44ffd2275724d
 
 ## Summary
 
-Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll timing, budget governance, entity structure and treasury. They set the rule that payment runs must leave at least two days before the due date because Airwallex settles through third-party banks on unpredictable timing, so the June salary run goes out Thursday 11 June ahead of the Monday bank holiday. On budgets, Ann reviews the submitted department budgets for input accuracy the same day and Bonaventure then holds a 1:1 walkthrough with each department head, with Ann in the call; his point is that the budget is about spend phasing, not totals, because departments are planning on independent tracks that do not correlate with the Singapore-first sequencing (he cited telling Andrew not to hire two people and to source the Singapore role from the Singapore and London talent pools). Bonaventure confirmed he is meeting a bank to onboard the DWTC company as the group's main global treasury account, with per-market bank accounts used only for investment deposits and funds swept into Singapore, while each market keeps a separate budget and ledger against its 5 million injection despite centralised payment. He also confirmed he has decided to incorporate the Cayman holding company now as the IPO and exit vehicle and to let the ADGM holding lapse, driven by investor questions about the ADGM linkage, with Harney's judged expensive at roughly 4,000 and Trafalgar competitive, and Ann asked to benchmark other Cayman corporate-services providers. Left unresolved: which invoices require CEO versus finance approval and on what weekly cadence, which Cayman provider to appoint, and how Singapore statutory statements will be delivered; the plan is to have the Airwallex AI features and an agent flag spend against the budget ledger rather than hire a reconciliation headcount.
+Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll timing, budget governance, entity structure and treasury. They set the rule that payment runs must leave at least two days before the due date because Airwallex settles through third-party banks on unpredictable timing, so the June salary run goes out Thursday 11 June ahead of the Monday bank holiday. On budgets, Ann reviews the submitted department budgets for input accuracy the same day and Bonaventure then holds a 1:1 walkthrough with each department head, with Ann in the call; his point is that the budget is about spend phasing, not totals, because departments are planning on independent tracks that do not correlate with the Singapore-first sequencing (he cited telling Andrew not to hire two people and to source the Singapore role from the Singapore and London talent pools). Bonaventure confirmed he is meeting a bank to onboard the DWTC company as the group's main global treasury account, with per-market bank accounts used only for investment deposits and funds swept into Singapore, while each market keeps a separate budget and ledger against its 5 million injection despite centralised payment. He also confirmed he has decided to incorporate the Cayman holding company now as the IPO and exit vehicle and to let the ADGM holding lapse, driven by investor questions about the ADGM linkage, with Harney's judged expensive at roughly 4,000 and Trafalgar competitive, and Ann asked to benchmark other Cayman corporate-services providers. Left unresolved: which invoices require CEO versus 2026-06-09-finance approval and on what weekly cadence, which Cayman provider to appoint, and how Singapore statutory statements will be delivered; the plan is to have the Airwallex AI features and an agent flag spend against the budget ledger rather than hire a reconciliation headcount.
 
 ## Decisions
 
@@ -109,7 +109,7 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
   - Definition of done: Ann signs in to OCBC with her own SingPass and pulls statements without going through Bonaventure.
   - Depends / related: Depends on Ann's SingPass and the OCBC user-addition process; HR also needs to be added for CPF. Related decision: statement-only-reconciliation-for-low-volume-accounts.
   - Owner reasoning: Ann asked whether she should get access; Bonaventure committed in first person to provide the credentials and add her, and he is currently the only account holder, so only he can grant it.
-  - Parent task hint: Singapore finance system access
+  - Parent task hint: Singapore 2026-06-09-finance system access
   - Related existing tasks: ann-greed-finance-role-access
   - Dedupe search terms: ocbc access, singpass, cpf payment, bank user access
   - Evidence: Ann Greed: Should I get access to ocbc?
@@ -123,9 +123,9 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
   - Dedupe search terms: entity budget, per market budget, 5 million injection, budget workbook
   - Evidence: Bonaventure Wong: Even though we make payment centrally but they're book.
 - [ ] @ann-greed Set a fixed weekly cadence for invoice and expense payment runs (raised by @bonaventure-wong; owner confidence: medium)
-  - Why: Invoices, card reimbursements and expenses arrive ad hoc, interrupting finance and leaving no protected block to run payments.
+  - Why: Invoices, card reimbursements and expenses arrive ad hoc, interrupting 2026-06-09-finance and leaving no protected block to run payments.
   - Definition of done: A named processing day and submission cut-off agreed with Bonaventure and communicated to all departments.
-  - Depends / related: Depends on Bonaventure's sign-off and department adoption. Related open question: which invoices need CEO versus finance approval.
+  - Depends / related: Depends on Bonaventure's sign-off and department adoption. Related open question: which invoices need CEO versus 2026-06-09-finance approval.
   - Owner reasoning: Bonaventure delegated the choice explicitly to Ann as the person doing the processing, but the resulting company-wide submission cut-off is a policy he has to back, so ownership of the enforcement side is only partly settled.
   - Parent task hint: Finance payment and approval process
   - Dedupe search terms: payment cadence, expense submission cut-off, invoice processing day, reimbursement policy
@@ -133,7 +133,7 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 - [ ] @bonaventure-wong Draft a banking continuity plan for moving funds between booking centres (owner confidence: medium)
   - Why: Consolidating funds into one Singapore treasury account concentrates counterparty risk, and the exposure grows sharply as transaction volumes scale.
   - Definition of done: Written continuity plan naming backup booking centres, trigger conditions and the steps to move funds out.
-  - Depends / related: Depends on the DWTC treasury account being opened; Ann supplies the finance detail. Related decisions: singapore-treasury-vehicle, singapore-treasury-consolidation.
+  - Depends / related: Depends on the DWTC treasury account being opened; Ann supplies the 2026-06-09-finance detail. Related decisions: singapore-treasury-vehicle, singapore-treasury-consolidation.
   - Owner reasoning: First-person commitment by Bonaventure that this is the next thing he will do with Ann, though the transcript is garbled at that point and the delivery timeframe is unstated.
   - Parent task hint: Group treasury structure
   - Related existing tasks: Group treasury structure
@@ -142,8 +142,8 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 
 ## 🎯 This week
 
-- @ann-greed Work through the Singapore finance setup items herself over the coming week, including the entity structure and bank access questions raised in this session.
-- @ann-greed Start on the Singapore finance workstream from today alongside the budget review.
+- @ann-greed Work through the Singapore 2026-06-09-finance setup items herself over the coming week, including the entity structure and bank access questions raised in this session.
+- @ann-greed Start on the Singapore 2026-06-09-finance workstream from today alongside the budget review.
 
 ## 🏔️ Long horizon
 
@@ -165,9 +165,9 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 
 ## Open questions
 
-- Which invoices require CEO approval rather than finance approval, and on what cadence should they be processed? (raised by @ann-greed)
+- Which invoices require CEO approval rather than 2026-06-09-finance approval, and on what cadence should they be processed? (raised by @ann-greed)
 - Which corporate-services provider should administer the Cayman holding company? (raised by @bonaventure-wong)
-- How should Singapore statutory bank and corporate statements be delivered to finance? (raised by @bonaventure-wong)
+- How should Singapore statutory bank and corporate statements be delivered to 2026-06-09-finance? (raised by @bonaventure-wong)
 - Does a successful Singapore delivery actually transfer to the UK market, or only to other Asian markets? (raised by @bonaventure-wong)
 
 ## Blockers
@@ -215,7 +215,7 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 
 ## Related meetings
 
-- related: [[2026-06-09-finance]] — a separate 58-minute Fireflies recording of the same 9 June finance session covering the same payroll, budget, Cayman and treasury content plus the Xero reconciliation line items; this 23-minute recording is the overlapping segment
+- related: [[2026-06-09-finance]] — a separate 58-minute Fireflies recording of the same 9 June 2026-06-09-finance session covering the same payroll, budget, Cayman and treasury content plus the Xero reconciliation line items; this 23-minute recording is the overlapping segment
 
 ---
 

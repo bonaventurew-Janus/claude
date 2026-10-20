@@ -19,7 +19,7 @@ stub_fill_body_sha: 80ff8c0f35b7d8ca
 
 ## Goal
 
-Build an in-house HR, recruiting and finance/payroll platform — covering country-specific tax data, per-country payroll runs, a Workable-style recruitment pipeline with rubric-based candidate scoring, and AI-driven candidate search — to reduce Janus Digital's dependence on Workable and paid LinkedIn Recruiter as it scales hiring across new countries.
+Build an in-house HR, recruiting and 2026-06-09-finance/payroll platform — covering country-specific tax data, per-country payroll runs, a Workable-style recruitment pipeline with rubric-based candidate scoring, and AI-driven candidate search — to reduce Janus Digital's dependence on Workable and paid LinkedIn Recruiter as it scales hiring across new countries.
 
 ## Key decisions
 
@@ -30,7 +30,7 @@ Build an in-house HR, recruiting and finance/payroll platform — covering count
 
 - Active, in build.
 - As of 2026-08-03, the in-house rubric-based screening engine was still under construction, so marketing-role candidates were screened in the interim via Andrew Soane's rubric loaded into Workable; roughly 55 Workable-sourced applicants could not be exported to the in-house engine because Workable blocks mass download.
-- As of 2026-08-31, the finance/payroll module could dynamically pull income-tax brackets for the UAE, Singapore and the UK and pay out externally through Airwallex, but some payslips still rendered as zero and the payroll-period UI was unfinished. The recruitment pipeline (modelled on Workable) scored candidates against a rubric from job description plus resume, but a case where a roughly 79%-fit candidate performed poorly at interview showed paper scores can mispredict fit; post-interview scoring did not yet exist and Fireflies was not wired into the platform. In a head-to-head test, Exa outsourced candidate search beat the recruiter's existing sourcing at a fraction of LinkedIn Recruiter's cost.
+- As of 2026-08-31, the 2026-06-09-finance/payroll module could dynamically pull income-tax brackets for the UAE, Singapore and the UK and pay out externally through Airwallex, but some payslips still rendered as zero and the payroll-period UI was unfinished. The recruitment pipeline (modelled on Workable) scored candidates against a rubric from job description plus resume, but a case where a roughly 79%-fit candidate performed poorly at interview showed paper scores can mispredict fit; post-interview scoring did not yet exist and Fireflies was not wired into the platform. In a head-to-head test, Exa outsourced candidate search beat the recruiter's existing sourcing at a fraction of LinkedIn Recruiter's cost.
 - As of 2026-08-31, HR also reported country-annexed policies feeding into Accessify, plus an internship programme starting in Singapore, the UK and the UAE.
 - The next 30 days from 2026-08-31 were explicitly redirected away from Accessify/HR work and toward Steve's BIM data ahead of Singapore POC delivery from 1 October, meaning further Accessify build was deprioritised in the near term.
 

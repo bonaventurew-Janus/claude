@@ -4,7 +4,7 @@ title: "Book the Wonder project in the UAE entity and keep UAE allocations in th
 slug: book-wonder-project-revenue-in-uae-entity
 created: 2026-07-10
 updated: 2026-09-24
-departments: [finance, office-of-ceo]
+departments: [2026-06-09-finance, office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong

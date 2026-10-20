@@ -28,7 +28,7 @@ It is the first live test of the buy-the-layer-rather-than-build-the-agents post
 
 ## Expected Answer
 
-A registry evaluation entry with vendor-confirmed platform coverage and a hands-on output-quality assessment against real Janus finance data.
+A registry evaluation entry with vendor-confirmed platform coverage and a hands-on output-quality assessment against real Janus 2026-06-09-finance data.
 
 ## Answer
 

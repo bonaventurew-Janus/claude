@@ -23,7 +23,7 @@ Andrew Soane's planned junior marketing hire is not authorised; marketing headco
 
 ## Why
 
-Ann raised the hire because she did not know whether it had a go-ahead, and Bonaventure answered that it did not. He separated 'need' from 'nice to have' and said this is not the time, then directed marketing recruitment to the remote pool so that quality can be tested before headcount is added. This matters because payroll approvals flow through finance and an unapproved hire would have been processed.
+Ann raised the hire because she did not know whether it had a go-ahead, and Bonaventure answered that it did not. He separated 'need' from 'nice to have' and said this is not the time, then directed marketing recruitment to the remote pool so that quality can be tested before headcount is added. This matters because payroll approvals flow through 2026-06-09-finance and an unapproved hire would have been processed.
 
 ## Evidence
 

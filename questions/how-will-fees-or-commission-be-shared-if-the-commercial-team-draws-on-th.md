@@ -28,7 +28,7 @@ It determines whether the commercial team can use existing technical capacity at
 
 ## Expected Answer
 
-A stated internal fee-sharing or commission policy for cross-department technical support, owned by finance with the commercial and training leads.
+A stated internal fee-sharing or commission policy for cross-department technical support, owned by 2026-06-09-finance with the commercial and training leads.
 
 ## Answer
 

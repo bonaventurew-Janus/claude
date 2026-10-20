@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
-related: [office-of-ceo, singapore-market-entry-readiness-review]
+related: [office-of-ceo, 2026-05-21-singapore-market-entry-readiness-review]
 confidence: high
 ---
 

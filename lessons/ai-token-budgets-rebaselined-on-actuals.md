@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
-related: [anthropic, openai, prime-radiant, ai-office-budget-token-cost-forecast]
+related: [anthropic, openai, prime-radiant, 2026-07-30-ai-office-budget-token-cost-forecast]
 confidence: high
 people_review: pending
 ---

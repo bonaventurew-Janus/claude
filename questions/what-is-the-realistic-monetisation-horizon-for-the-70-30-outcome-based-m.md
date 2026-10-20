@@ -28,7 +28,7 @@ The answer drives the commercial target, the compensation and incentive design f
 
 ## Expected Answer
 
-A modelled revenue timeline from the Keppel South Central POC through to outcome-based billing, agreed between Bonaventure, Joyce Woo and finance.
+A modelled revenue timeline from the Keppel South Central POC through to outcome-based billing, agreed between Bonaventure, Joyce Woo and 2026-06-09-finance.
 
 ## Answer
 

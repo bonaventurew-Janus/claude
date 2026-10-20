@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-09-16T10:03:41Z"
 parser_version: 5
 summary: "Bonaventure Wong and Andrew Soane worked through the marketing collateral needed for the South Point proof of concept in Singapore, ahead of Bonaventure's Thursday session with the building's owners (the Foo family, whose building CBRE manages day to day)"
-topics: [south-point-poc, marketing-collateral, poc-journey, positioning-language, commercial-model, singapore-market, case-studies, operator-strategy]
+topics: [south-point-poc, marketing-collateral, poc-journey, positioning-language, commercial-model, 2026-05-05-singapore-market, case-studies, operator-strategy]
 decisions: [poc-collateral-stays-market-agnostic, poc-carries-no-recovery-fee, poc-journey-document-stays-technical, poc-pipeline-restricted-to-high-aum-targets, autonomously-over-agentic-ai, collateral-targets-gp-and-operator-not-lp]
 action_items_count: 8
 confidence_overall: high
@@ -169,7 +169,7 @@ Bonaventure Wong and Andrew Soane worked through the marketing collateral needed
 - poc-journey
 - positioning-language
 - commercial-model
-- singapore-market
+- 2026-05-05-singapore-market
 - case-studies
 - operator-strategy
 

@@ -48,7 +48,7 @@ As of 2026-08-12, unresolved and pre-litigation.
 
 ## Related projects
 
-- [[singapore-market-entry]] and [[malaysia-market-entry]] — discussed in the same 2026-08-11 finance sync as part of the same cash-sequencing picture (the company is not cash-flow positive and is funding market entry piecemeal); no direct dependency between the lease exit and these projects is stated beyond shared cash planning.
+- [[singapore-market-entry]] and [[malaysia-market-entry]] — discussed in the same 2026-08-11 2026-06-09-finance sync as part of the same cash-sequencing picture (the company is not cash-flow positive and is funding market entry piecemeal); no direct dependency between the lease exit and these projects is stated beyond shared cash planning.
 
 ## Sources
 

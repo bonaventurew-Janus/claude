@@ -4,7 +4,7 @@ title: Hire only citizens of the market in every country
 slug: hire-local-citizens-in-every-market
 created: 2026-06-01
 updated: 2026-06-01
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: theresa-wong
 decided_by: theresa-wong

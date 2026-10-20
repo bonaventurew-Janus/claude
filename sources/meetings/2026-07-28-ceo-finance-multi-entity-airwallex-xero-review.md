@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T01:23:46Z"
 parser_version: 5
-summary: "Bonaventure Wong and the finance lead spent roughly 100 substantive minutes working live inside Airwallex and Xero trying to make Janus Digital's multi-entity accounting (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain) reconcile automatically, plus a wrap-around of group structure, c"
+summary: "Bonaventure Wong and the 2026-06-09-finance lead spent roughly 100 substantive minutes working live inside Airwallex and Xero trying to make Janus Digital's multi-entity accounting (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain) reconcile automatically, plus a wrap-around of group structure, c"
 topics: [airwallex-multi-entity, xero-accounting, intercompany-invoicing, transfer-pricing, group-structure, cash-runway, keppel-partnership, esop]
 decisions: [global-pays-all-with-monthly-intercompany-invoicing, trial-separate-airwallex-organisation-for-singapore, no-audited-accounts-this-year-or-next, keppel-powered-by-janus-engine-model]
 action_items_count: 11
@@ -31,7 +31,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
 meeting_qa_blocked_count: 4
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: 2d8392269ba10288
+digest_body_sha: 1ef199385af6ccbc
 ---
 
 # CEO Finance Multi-Entity Airwallex and Xero Review
@@ -45,7 +45,7 @@ digest_body_sha: 2d8392269ba10288
 
 ## Summary
 
-Bonaventure Wong and the finance lead spent roughly 100 substantive minutes working live inside Airwallex and Xero trying to make Janus Digital's multi-entity accounting (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain) reconcile automatically, plus a wrap-around of group structure, cash runway and the Keppel partnership. They established the structural constraint: Airwallex's legal-entity field maps every entity to one Xero organisation, Xero requires one organisation per legal entity, Xero bank rules cannot cross organisations, and Airwallex will not onboard the UAE entity at all because it does not serve that market. The call was to keep all funding, cards and payroll inside the single Global Airwallex account, treat every employee worldwide as a Global employee, and settle local entities with monthly intercompany invoices on actuals (adding a transfer-pricing margin later) instead of the manual CSV journal re-bookings the finance lead has been doing every few weeks; they then agreed to trial a genuinely separate Airwallex organisation for Singapore, and later the UK, with UAE parked, on the basis that it is reversible in under a day. Group structure, ESOP and runway also moved: the Cayman holding company is incorporated and waiting on certified documents expected end of August, the BVI-versus-UAE choice for the entity below it is unresolved pending advice from Peter Swire, Bonaventure holds 13.3% for ESOP allocation on four-year vesting, and with around 1.1 million in the account against roughly 300k monthly running cost he stated funding must close by August. On the commercial side, Keppel's POC concluded at the end of June with an extension letter expected, the Singapore building stays as a permanent Janus lab, and Bonaventure set the go-to-market posture as selling through Keppel Urban Solutions under a 'Keppel powered by Janus' model taking roughly 30% of efficiency gains rather than selling building-by-building under the Janus brand. Unresolved: whether Airwallex will ever onboard a second Janus organisation or the UAE, what transfer-pricing margin to apply, whether to keep Xero at all, and whether clients should pay by card-on-account or invoice.
+Bonaventure Wong and the 2026-06-09-finance lead spent roughly 100 substantive minutes working live inside Airwallex and Xero trying to make Janus Digital's multi-entity accounting (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain) reconcile automatically, plus a wrap-around of group structure, cash runway and the Keppel partnership. They established the structural constraint: Airwallex's legal-entity field maps every entity to one Xero organisation, Xero requires one organisation per legal entity, Xero bank rules cannot cross organisations, and Airwallex will not onboard the UAE entity at all because it does not serve that market. The call was to keep all funding, cards and payroll inside the single Global Airwallex account, treat every employee worldwide as a Global employee, and settle local entities with monthly intercompany invoices on actuals (adding a transfer-pricing margin later) instead of the manual CSV journal re-bookings the 2026-06-09-finance lead has been doing every few weeks; they then agreed to trial a genuinely separate Airwallex organisation for Singapore, and later the UK, with UAE parked, on the basis that it is reversible in under a day. Group structure, ESOP and runway also moved: the Cayman holding company is incorporated and waiting on certified documents expected end of August, the BVI-versus-UAE choice for the entity below it is unresolved pending advice from Peter Swire, Bonaventure holds 13.3% for ESOP allocation on four-year vesting, and with around 1.1 million in the account against roughly 300k monthly running cost he stated funding must close by August. On the commercial side, Keppel's POC concluded at the end of June with an extension letter expected, the Singapore building stays as a permanent Janus lab, and Bonaventure set the go-to-market posture as selling through Keppel Urban Solutions under a 'Keppel powered by Janus' model taking roughly 30% of efficiency gains rather than selling building-by-building under the Janus brand. Unresolved: whether Airwallex will ever onboard a second Janus organisation or the UAE, what transfer-pricing margin to apply, whether to keep Xero at all, and whether clients should pay by card-on-account or invoice.
 
 ## Decisions
 
@@ -60,7 +60,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
   - Why: Fee is due 29 July 2026 and was flagged in the cash review alongside roughly 200k of salaries landing by the 15th.
   - Definition of done: Payment executed in Airwallex Global and reconciled.
   - Depends / related: Airwallex Global balance; recruiter invoice; July payment run.
-  - Owner reasoning: First-person commitment: the finance lead raised the due date and Bonaventure immediately said he would send it out. He holds the Airwallex payment authority.
+  - Owner reasoning: First-person commitment: the 2026-06-09-finance lead raised the due date and Bonaventure immediately said he would send it out. He holds the Airwallex payment authority.
   - Parent task hint: Monthly payment run (Janus Global)
   - Dedupe search terms: recruiter fee, airwallex payment, july payment run
   - Evidence: Speaker 1 [72:45]: Yeah, I'll send that out.
@@ -68,7 +68,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
   - Why: Airwallex maps all legal entities to one Xero organisation; a separate Airwallex account is the only route to an automatic Singapore-to-Singapore-Xero feed.
   - Definition of done: Singapore Airwallex organisation live, connected to Singapore Xero, one test expense syncing without manual journals.
   - Depends / related: Bonaventure Wong (Airwallex admin rights); Singapore Xero organisation; Airwallex account manager.
-  - Owner reasoning: First-person commitment by the finance lead, who also holds the Airwallex account-manager relationship. Owner is medium rather than high only because Fireflies did not label speakers; the role is unambiguous but the name is inferred from the roster.
+  - Owner reasoning: First-person commitment by the 2026-06-09-finance lead, who also holds the Airwallex account-manager relationship. Owner is medium rather than high only because Fireflies did not label speakers; the role is unambiguous but the name is inferred from the roster.
   - Parent task hint: Airwallex / Xero multi-entity accounting setup
   - Dedupe search terms: airwallex organisation, janus digital singapore, xero mapping, entity onboarding
   - Evidence: Speaker 2 [06:22]: Once this is set up, I can redo Singapore.
@@ -76,7 +76,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
   - Why: Replaces manual CSV journal re-bookings and gives investors monthly entity-level actuals; itemised invoicing is the tax-proper route.
   - Definition of done: July intercompany invoices issued Global to Singapore/UK/UAE, itemised, booked both sides.
   - Depends / related: Xero intercompany receivables; transfer-pricing margin still undecided; Airwallex entity filtering.
-  - Owner reasoning: Direct delegation plus acceptance: Bonaventure set the once-a-month cadence and the finance lead confirmed she would start invoicing. Medium only because the speaker name is inferred from the roster.
+  - Owner reasoning: Direct delegation plus acceptance: Bonaventure set the once-a-month cadence and the 2026-06-09-finance lead confirmed she would start invoicing. Medium only because the speaker name is inferred from the roster.
   - Parent task hint: Intercompany settlement and transfer pricing
   - Dedupe search terms: intercompany invoice, janus global, monthly invoicing, transfer pricing
   - Evidence: Speaker 2 [71:14]: So just start invoicing, basically.
@@ -84,7 +84,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
   - Why: Two parallel methods (CSV journals plus invoices) leave the Singapore trial balance unreadable and error prone.
   - Definition of done: No residual CSV journals in Singapore; costs arrive only via intercompany invoice; trial balance reconciles.
   - Depends / related: Monthly intercompany invoice run; Xero Singapore and Global organisations.
-  - Owner reasoning: First-person commitment by the finance lead immediately after Bonaventure ruled that costs should be booked as invoices, not journals. Medium because the speaker name is inferred.
+  - Owner reasoning: First-person commitment by the 2026-06-09-finance lead immediately after Bonaventure ruled that costs should be booked as invoices, not journals. Medium because the speaker name is inferred.
   - Parent task hint: Intercompany settlement and transfer pricing
   - Dedupe search terms: csv journal, intercompany reversal, singapore trial balance, xero cleanup
   - Evidence: Speaker 2 [65:24]: So then I can undo what I did.
@@ -92,7 +92,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
   - Why: Determines whether entity-level accounting can ever be automated or whether Global-plus-invoice is the permanent model.
   - Definition of done: Written Airwallex answer on (a) second organisation onboarding and (b) UAE coverage, recorded against the entity setup.
   - Depends / related: Airwallex account manager; Singapore organisation trial.
-  - Owner reasoning: First-person commitment, and the finance lead is the one who already raised the Xero organisation question with Airwallex. Medium because the speaker name is inferred.
+  - Owner reasoning: First-person commitment, and the 2026-06-09-finance lead is the one who already raised the Xero organisation question with Airwallex. Medium because the speaker name is inferred.
   - Parent task hint: Airwallex / Xero multi-entity accounting setup
   - Dedupe search terms: airwallex onboarding, uae coverage, second organisation, account manager
   - Evidence: Speaker 2 [29:49]: I don't know, I'll ask her.
@@ -147,9 +147,9 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 
 ## 🎯 This week
 
-- @Bonaventure Wong and the finance lead Run the budget review sessions with the department teams this week, before Bonaventure is away next week, using the draft budget the finance lead already holds. (speaker unconfirmed)
+- @Bonaventure Wong and the 2026-06-09-finance lead Run the budget review sessions with the department teams this week, before Bonaventure is away next week, using the draft budget the 2026-06-09-finance lead already holds. (speaker unconfirmed)
 - @bonaventure-wong Bonaventure is out of the office next week, so anything needing his approval or Airwallex admin rights should land this week.
-- @Speaker 2 (finance lead, matched to Ann) After Singapore proves out, extend the same separate-organisation pattern to the UK entity while leaving UAE inside Global. (raised by @bonaventure-wong) (speaker unconfirmed)
+- @Speaker 2 (2026-06-09-finance lead, matched to Ann) After Singapore proves out, extend the same separate-organisation pattern to the UK entity while leaving UAE inside Global. (raised by @bonaventure-wong) (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -165,7 +165,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 ## Findings
 
 - Airwallex will not onboard Janus Digital's UAE entity because it does not serve the UAE market, even though Janus Global is itself a UAE-registered company. Onboarding forces company registration in a served market, so UAE can never have its own Airwallex account under the current provider. (stated by @bonaventure-wong)
-- Airwallex's legal-entity field maps every entity to a single Xero organisation. Xero requires a separate organisation per legal entity, and Airwallex support confirmed to the finance lead that a separate Airwallex account is the only way to get a separate Xero organisation. (speaker unconfirmed)
+- Airwallex's legal-entity field maps every entity to a single Xero organisation. Xero requires a separate organisation per legal entity, and Airwallex support confirmed to the 2026-06-09-finance lead that a separate Airwallex account is the only way to get a separate Xero organisation. (speaker unconfirmed)
 - Xero bank rules cannot operate between organisations, so any cross-entity allocation has to be journalled or invoiced manually. (speaker unconfirmed)
 - The current workaround, manually importing CSV journals every few weeks to re-book Singapore and UK expenses into intercompany accounts, is error-prone and has already left the Singapore trial balance showing bank lines that should not be there. (speaker unconfirmed)
 - Cash position reviewed live: roughly 1.1 million in the account, roughly 188k spent so far in the period, around 200k of salaries landing by the 15th, and a running cost Bonaventure put at around 300k; he stated funding must be closed by August. (stated by @bonaventure-wong; confidence: medium)
@@ -174,7 +174,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 - Every Keppel asset is held in its own legal entity with different owners and LPs including government bodies, so selling to Keppel building-by-building multiplies contracting, admin and due diligence for each asset. (stated by @bonaventure-wong; confidence: medium)
 - Keppel Urban Solutions is a new entity inside Keppel, around five people, set up to drive Keppel's AI strategy for urbanisation, pairing hardware and equipment efficiency replacement with software AI. (stated by @bonaventure-wong; confidence: medium)
 - Placing users such as Joyce Woo and Matthew under the Singapore entity in Airwallex delivers no benefit while payments and the Xero sync both run through Global; their reimbursements surface under Global regardless of which entity they sit in. (stated by @bonaventure-wong; confidence: medium)
-- An Airwallex user profile had bypass approval enabled and a reimbursement was submitted against the Singapore entity by a user who should not have had access to it; approvals were intended to route through a defined approver list with the finance lead verifying rather than approving. (stated by @bonaventure-wong; confidence: medium)
+- An Airwallex user profile had bypass approval enabled and a reimbursement was submitted against the Singapore entity by a user who should not have had access to it; approvals were intended to route through a defined approver list with the 2026-06-09-finance lead verifying rather than approving. (stated by @bonaventure-wong; confidence: medium)
 - Peter Swire is Janus Digital's legal counsel, based in Malaysia on a hybrid arrangement, and legal or privacy material should route to the Janus legal address with compliance sign-off required. His NDA has come back and Mubadala sign-off is being sought for him to work with Janus. (stated by @bonaventure-wong; confidence: medium)
 - Bonaventure holds 13.3% of equity for ESOP allocation, vesting over four years, and framed a one-year survival threshold as the qualifying bar. He intends to allocate more as the company reaches ten countries. (stated by @bonaventure-wong; confidence: medium)
 
@@ -183,7 +183,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 - Should the entity sitting under the Cayman holding company be incorporated in BVI or the UAE? (raised by @bonaventure-wong)
 - Will Airwallex allow Janus Digital to onboard a second organisation for the same group, and is there any route, now or planned, to onboard the UAE entity? (raised by @bonaventure-wong)
 - What margin should Janus Global charge local entities on the intercompany invoices for transfer-pricing purposes? (speaker unconfirmed)
-- Should Janus Digital continue using Xero at all, or build its own finance and reporting layer? (speaker unconfirmed)
+- Should Janus Digital continue using Xero at all, or build its own 2026-06-09-finance and reporting layer? (speaker unconfirmed)
 - Should clients pay Janus Digital by card on account, as a vendor would demand, or by invoice, as a partner relationship implies? (raised by @bonaventure-wong)
 
 ## Blockers
@@ -191,7 +191,7 @@ Bonaventure Wong and the finance lead spent roughly 100 substantive minutes work
 - Peter Swire cannot start working with Janus Digital until Mubadala signs off on the arrangement; his NDA is back and the engagement is structured as hybrid in the meantime. (blocks: [[peter-swire]]; owner: @bonaventure-wong)
 - The Cayman holding company cannot be connected up and used until certified incorporation documents clear the regulator, which Bonaventure expects by end of August. (blocks: [[cayman-holding-company-setup]]; owner: @bonaventure-wong)
 - Automated per-entity accounting is blocked by Airwallex forcing company registration in a served market before onboarding an entity, which the UAE is not. (blocks: [[airwallex-xero-multi-entity-accounting]]; speaker unconfirmed)
-- Runway pressure is constraining the finance architecture: with roughly 1.1m in the account against roughly 300k monthly running cost, per-entity account funding was ruled out and the funding round must close by August. (owner: @bonaventure-wong)
+- Runway pressure is constraining the 2026-06-09-finance architecture: with roughly 1.1m in the account against roughly 300k monthly running cost, per-entity account funding was ruled out and the funding round must close by August. (owner: @bonaventure-wong)
 
 ## Tool mentions
 
@@ -268,7 +268,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KYM3H2WS87YBMK2531
   - link_only: decisions/partner-with-ex-morgan-stanley-apac-pe-team (0.65)
   - close_question: questions/should-the-group-s-holding-company-sit-in-cayman-or-bvi (0.75)
 - Review required:
-  - person_merge: people/ann-greed.md - Fireflies did not resolve speaker names; Speaker 2 (the finance lead throughout this call) is matched to Ann Greed at medium confidence based on role alone. The existing ann-greed.md page independently corroborates the match (Financial Controller, owns Xero/Airwallex bank-feed and intercompany work, allocates Singapore AWS cost) so the match is very likely correct, but every action item assigned to her in this meeting should stay at medium/flagged confidence, not be asserted as fact, until Fireflies speaker labels are cleaned up or she confirms directly.
+  - person_merge: people/ann-greed.md - Fireflies did not resolve speaker names; Speaker 2 (the 2026-06-09-finance lead throughout this call) is matched to Ann Greed at medium confidence based on role alone. The existing ann-greed.md page independently corroborates the match (Financial Controller, owns Xero/Airwallex bank-feed and intercompany work, allocates Singapore AWS cost) so the match is very likely correct, but every action item assigned to her in this meeting should stay at medium/flagged confidence, not be asserted as fact, until Fireflies speaker labels are cleaned up or she confirms directly.
   - ambiguous_source: sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md (142:17-143:19) - Speakers 3 and 4 are entirely unidentified and carry the legal/compliance exchange ('I've got some legal stuff... privacy stuff', 'We need compliance to sign off'). The digest correctly avoided attributing this to a named person, but if Fireflies speaker labels are ever re-resolved this exchange should be re-attributed rather than left generic.
   - topic_merge: decisions/keppel-urban-solutions-single-contract-rollout.md and decisions/keppel-powered-by-janus-engine-model.md - Two 'resolved' decision pages, six weeks apart, describe the same Keppel Urban Solutions engine-not-brand / ~30-70 split commercial model. Needs a human call on which is canonical and whether the other should be redirected or archived.
   - topic_merge: questions/should-the-entity-sitting-under-the-cayman-holding-company-be-incorporat.md, questions/in-which-jurisdiction-should-the-company-holding-the-employee-share-opti.md, decisions/esop-held-in-separate-pre-allocated-vehicle.md - Three pages across three meetings (2026-07-10 decision, 2026-07-10 question, 2026-07-28 this meeting) carry what looks like the same unresolved BVI-vs-UAE jurisdiction question for the entity sitting under Cayman. Needs confirmation it is one entity before merging the open questions.

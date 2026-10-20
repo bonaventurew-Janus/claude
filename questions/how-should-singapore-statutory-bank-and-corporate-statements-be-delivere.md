@@ -12,15 +12,15 @@ sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 ---
 
-# How should Singapore statutory bank and corporate statements be delivered to finance?
+# How should Singapore statutory bank and corporate statements be delivered to 2026-06-09-finance?
 
 ## Context
 
-Singapore requires a corporate secretary that receives statutory correspondence, and Singapore is described as more stringent than other jurisdictions. Options raised were having the secretary mail items to the Singapore office once it exists, or relying on Ann's direct portal access once she is added to the account. Both were left open. The delivery route determines whether the audit evidence chain for the Singapore entity is complete and timely, and whether month-end reconciliation depends on a third party's mail cycle rather than on finance's own access.
+Singapore requires a corporate secretary that receives statutory correspondence, and Singapore is described as more stringent than other jurisdictions. Options raised were having the secretary mail items to the Singapore office once it exists, or relying on Ann's direct portal access once she is added to the account. Both were left open. The delivery route determines whether the audit evidence chain for the Singapore entity is complete and timely, and whether month-end reconciliation depends on a third party's mail cycle rather than on 2026-06-09-finance's own access.
 
 ## Why This Matters
 
-The delivery route determines whether the audit evidence chain for the Singapore entity is complete and timely, and whether month-end reconciliation depends on a third party's mail cycle rather than on finance's own access.
+The delivery route determines whether the audit evidence chain for the Singapore entity is complete and timely, and whether month-end reconciliation depends on a third party's mail cycle rather than on 2026-06-09-finance's own access.
 
 ## Evidence
 

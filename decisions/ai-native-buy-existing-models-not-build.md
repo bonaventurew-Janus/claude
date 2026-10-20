@@ -22,7 +22,7 @@ Janus will not build its own LLM or AI model for internal operations; it will us
 
 ## Why
 
-Bonaventure answered the candidate's direct question about an in-house model with an unequivocal no. The reasoning is cost avoidance plus optionality: model quality shifts constantly and differs by domain (research, legal, finance), so binding the company to one model is a liability. Building the bridge rather than the model lets Janus swap ChatGPT for Claude or anything else without retraining users, because the interface they see stays Slack. The accepted trade-off is dependence on third-party vendor roadmaps, which Bonaventure intends to manage by engaging vendors directly about their roadmaps.
+Bonaventure answered the candidate's direct question about an in-house model with an unequivocal no. The reasoning is cost avoidance plus optionality: model quality shifts constantly and differs by domain (research, legal, 2026-06-09-finance), so binding the company to one model is a liability. Building the bridge rather than the model lets Janus swap ChatGPT for Claude or anything else without retraining users, because the interface they see stays Slack. The accepted trade-off is dependence on third-party vendor roadmaps, which Bonaventure intends to manage by engaging vendors directly about their roadmaps.
 
 ## Evidence
 

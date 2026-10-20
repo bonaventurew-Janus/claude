@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-10-08T08:06:20Z"
 parser_version: 5
 summary: "Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group and previously at Procore, for the Country Head of Commercial role at Janus Digital Singapore, after Matthew S sourced her on LinkedIn"
-topics: [hiring, country-head-of-commercial, singapore-market, data-sovereignty, outcome-based-pricing, bim-productisation, keppel-poc, competitor-intelligence]
+topics: [hiring, country-head-of-commercial, 2026-05-05-singapore-market, data-sovereignty, outcome-based-pricing, bim-productisation, keppel-poc, competitor-intelligence]
 decisions: [advance-jan-lau-to-singapore-in-person-interview]
 action_items_count: 3
 confidence_overall: high
@@ -31,7 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.92
 meeting_qa_blocked_on: person_merge
 reparse_requested: people-labels
-digest_body_sha: d8c4de2fd55b0285
+digest_body_sha: 3c91858e860cde8d
 ---
 
 # Singapore Country Head of Commercial Interview - Jan Lau
@@ -124,7 +124,7 @@ Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group a
 
 - hiring
 - country-head-of-commercial
-- singapore-market
+- 2026-05-05-singapore-market
 - data-sovereignty
 - outcome-based-pricing
 - bim-productisation

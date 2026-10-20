@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-Bonaventure's central ask in this meeting was that a finance item mentioned in a CEO conversation should reach finance as a task, and a marketing spend discussed in a marketing meeting should reach finance's knowledge base, across offices in different time zones. He was explicit that he is on the fence about private-setting content reaching people who should not have it. This is the design centre of the whole coordination layer. Get the routing wrong and the system either fails to deliver value or breaches confidentiality between departments, and either failure kills adoption. It determines the data model, the permission model and whether the CEO dashboard is buildable at all.
+Bonaventure's central ask in this meeting was that a 2026-06-09-finance item mentioned in a CEO conversation should reach 2026-06-09-finance as a task, and a marketing spend discussed in a marketing meeting should reach 2026-06-09-finance's knowledge base, across offices in different time zones. He was explicit that he is on the fence about private-setting content reaching people who should not have it. This is the design centre of the whole coordination layer. Get the routing wrong and the system either fails to deliver value or breaches confidentiality between departments, and either failure kills adoption. It determines the data model, the permission model and whether the CEO dashboard is buildable at all.
 
 ## Why This Matters
 

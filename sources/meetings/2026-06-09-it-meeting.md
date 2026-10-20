@@ -32,7 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 reparse_requested: people-labels
-digest_body_sha: 6f3b82c021c47e63
+digest_body_sha: 289d14ba94899761
 ---
 
 # Dubai IT M365 Licensing and Budget Review
@@ -137,7 +137,7 @@ Monthly IT operations review between Bonaventure Wong and the Dubai IT team cove
 
 ## Blockers
 
-- The Microsoft 365 invoice is stuck unpaid in the finance system with no confirmed approver, while the 30 licences expire on Monday 2026-06-15. Approval was assigned to Ann Greed in Finance during this meeting. (owner: @ann-greed)
+- The Microsoft 365 invoice is stuck unpaid in the 2026-06-09-finance system with no confirmed approver, while the 30 licences expire on Monday 2026-06-15. Approval was assigned to Ann Greed in Finance during this meeting. (owner: @ann-greed)
 - Testing the Apple device management profile is waiting on a spare MacBook; the machine that was sitting in the office may already have been taken by Michael Bruck.
 
 ## Tool mentions

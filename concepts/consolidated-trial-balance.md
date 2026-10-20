@@ -21,12 +21,12 @@ Janus's multi-entity accounting architecture in which every market (Global, Sing
 
 ## Why This Matters
 
-As Janus adds country entities, clean per-entity books are what let finance produce an accurate P&L and cash position per market and at group level; getting this wrong (as happened when Singapore expenses ran through Global) blocks fundraising due diligence, entity-level budgeting, and correct intercompany settlement, so it is a standing operational constraint on every new-market rollout.
+As Janus adds country entities, clean per-entity books are what let 2026-06-09-finance produce an accurate P&L and cash position per market and at group level; getting this wrong (as happened when Singapore expenses ran through Global) blocks fundraising due diligence, entity-level budgeting, and correct intercompany settlement, so it is a standing operational constraint on every new-market rollout.
 
 ## Janus Examples
 
-- In the 2026-05-19 finance meeting, Ann Greed and Bonaventure Wong decided each market should be its own entity with a single consolidated trial balance at the top, and agreed intercompany expenses (e.g. Singapore travel paid from Global) must be booked as payable/receivable to the correct entity.
-- The 2026-07-10 finance/entity-structure review and 2026-07-28 multi-entity Airwallex/Xero review both continue reconciling this same structure -- confirming Xero requires a separate organisation per legal entity, and that manual CSV re-booking of cross-entity expenses (versus proper intercompany invoicing) was leaving the Singapore trial balance unreliable.
+- In the 2026-05-19 2026-06-09-finance meeting, Ann Greed and Bonaventure Wong decided each market should be its own entity with a single consolidated trial balance at the top, and agreed intercompany expenses (e.g. Singapore travel paid from Global) must be booked as payable/receivable to the correct entity.
+- The 2026-07-10 2026-06-09-finance/entity-structure review and 2026-07-28 multi-entity Airwallex/Xero review both continue reconciling this same structure -- confirming Xero requires a separate organisation per legal entity, and that manual CSV re-booking of cross-entity expenses (versus proper intercompany invoicing) was leaving the Singapore trial balance unreliable.
 
 ## Evidence
 

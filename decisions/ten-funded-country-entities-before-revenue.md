@@ -4,7 +4,7 @@ title: "Measure this year on ten funded country entities, not revenue"
 slug: ten-funded-country-entities-before-revenue
 created: 2026-06-01
 updated: 2026-06-01
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

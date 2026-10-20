@@ -152,7 +152,7 @@ Bonaventure Wong and the Dubai office (Rosa Wu and Euclid Wong, both recorded un
 - Position verified data provenance as the strategic differentiator against Johnson Controls by turning Keppel's operating data into financial data for its REIT, with sustainability and carbon-credit reporting discussed with MAS. (owner: @bonaventure-wong; horizon: quarter)
 - Establish presence in ten countries, because without local presence Janus has no substance to offer clients rolling out across portfolios. (owner: @bonaventure-wong; horizon: year)
 - Ship the AI benchmark model's first version in July or August, deliberately narrow and imperfect, then expand it over three to four months of professor review and wider participation. (horizon: quarter)
-- Build the combined IT/OT operating system on a four-layer ontology covering the running, leasing, finance and customer service systems, with a demo expected in July. (horizon: quarter)
+- Build the combined IT/OT operating system on a four-layer ontology covering the running, leasing, 2026-06-09-finance and customer service systems, with a demo expected in July. (horizon: quarter)
 
 ## Findings
 

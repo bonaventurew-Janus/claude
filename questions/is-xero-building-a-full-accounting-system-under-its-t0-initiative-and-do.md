@@ -12,7 +12,7 @@ sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
 related: []
 ---
 
-# Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on finance automation?
+# Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on 2026-06-09-finance automation?
 
 ## Context
 

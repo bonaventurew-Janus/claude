@@ -30,7 +30,7 @@ meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 2
-digest_body_sha: f25bed280ead609b
+digest_body_sha: 864add56b7fc4de0
 ---
 
 # AI-Native Stack Intro with Jono Austin
@@ -136,7 +136,7 @@ Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, ext
 - [[cloudflare]] — recommended by Jono as the deployment target that agents handle reliably
 - [[gemini]] — individual-level AI access for all staff; also reads the same vault via an AGENTS.md copy
 - [[antigravity]] — connected to the markdown vault to demonstrate model-agnosticism
-- [[xero]] — named as finance's system of record / ledger the knowledge layer must integrate with
+- [[xero]] — named as 2026-06-09-finance's system of record / ledger the knowledge layer must integrate with
 - [[microsoft-teams]] — how the Australian bank gates Claude access for non-technical staff
 - [[vacuum-labs]] — Michael's former network, now a sourcing pool for the full-stack engineer hire
 - [[odoo]] — the open-source business suite Jono uses himself

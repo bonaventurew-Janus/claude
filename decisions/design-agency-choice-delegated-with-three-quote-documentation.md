@@ -19,7 +19,7 @@ confidence: high
 
 ## Decision
 
-Andrew Soane owns the design-agency selection and may proceed with his two shortlisted agencies, provided he files three itemised like-for-like quotes with finance so the spend is documented for ISO governance and future audit.
+Andrew Soane owns the design-agency selection and may proceed with his two shortlisted agencies, provided he files three itemised like-for-like quotes with 2026-06-09-finance so the spend is documented for ISO governance and future audit.
 
 ## Why
 

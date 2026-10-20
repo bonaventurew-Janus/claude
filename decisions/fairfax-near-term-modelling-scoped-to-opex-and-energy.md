@@ -4,7 +4,7 @@ title: "Scope near-term Fairfax modelling to OPEX and energy, not revenue growth
 slug: fairfax-near-term-modelling-scoped-to-opex-and-energy
 created: 2026-06-10
 updated: 2026-06-10
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane

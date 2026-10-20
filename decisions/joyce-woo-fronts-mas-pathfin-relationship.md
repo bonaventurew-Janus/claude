@@ -4,7 +4,7 @@ title: Joyce Woo fronts the MAS Eugene Goh relationship and Janus pauses its Pat
 slug: joyce-woo-fronts-mas-pathfin-relationship
 created: 2026-06-03
 updated: 2026-06-03
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo

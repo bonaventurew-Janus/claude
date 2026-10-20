@@ -4,7 +4,7 @@ title: Generate decks as HTML and convert to PDF before sending externally
 slug: html-first-decks-converted-to-pdf-for-external-sharing
 created: 2026-06-17
 updated: 2026-06-17
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

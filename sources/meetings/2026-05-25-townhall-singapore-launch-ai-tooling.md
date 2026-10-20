@@ -9,8 +9,8 @@ attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, 
 duration_min: 79
 fireflies_id: 01KSEVE2J8Z4SXMJH648ECSM0B
 audience: org
-departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-02T03:07:10Z"

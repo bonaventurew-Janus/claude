@@ -21,7 +21,7 @@ Janus's specific fixed-plus-variable pricing component that recovers the direct 
 
 ## Why This Matters
 
-It is one of the three named components of Janus's overall commercial model (platform fee + cost recovery + outcome-based split) and directly affects unit economics and ARR projections (fifty buildings on this model was estimated at close to $9M ARR); how it is labelled per market also determines whether clients benchmark Janus against cheap SaaS tools or against the value the model generates, so finance, marketing and country CEOs all need a shared, specific definition rather than treating it as a generic industry term.
+It is one of the three named components of Janus's overall commercial model (platform fee + cost recovery + outcome-based split) and directly affects unit economics and ARR projections (fifty buildings on this model was estimated at close to $9M ARR); how it is labelled per market also determines whether clients benchmark Janus against cheap SaaS tools or against the value the model generates, so 2026-06-09-finance, marketing and country CEOs all need a shared, specific definition rather than treating it as a generic industry term.
 
 ## Janus Examples
 

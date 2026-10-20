@@ -159,7 +159,7 @@ Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjo
 ## Blockers
 
 - Insufficient headcount is blocking the pace of country rollout; the team must be fully staffed and ready by May 4 before Janus can scale operationally into new markets. (blocks: [[janus-global-expansion]]; owner: @bonaventure-wong)
-- Chinese New Year has delayed the legal incorporation of the Singapore entity, which in turn blocks onboarding Guang as the Singapore investor. (blocks: [[singapore-market]]; owner: @bonaventure-wong)
+- Chinese New Year has delayed the legal incorporation of the Singapore entity, which in turn blocks onboarding Guang as the Singapore investor. (blocks: [[2026-05-05-singapore-market]]; owner: @bonaventure-wong)
 - Recruiting speed is the constraint behind the headcount gap — each candidate arrives with their own demands and onboarding is slow — and Bonaventure asked Bjorn whether he has recruiter connections that could help. (blocks: [[janus-global-expansion]]; owner: @bonaventure-wong)
 
 ## Tool mentions
@@ -184,7 +184,7 @@ Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjo
 
 - Project: [[janus-global-expansion]] — primary subject of the call: country-by-country rollout, 10% per-market raises, 30-60 local entities and boards, May 4 readiness
 - Project: [[sweden-market]] — Sweden put on the table as a pipeline country with Bjorn Niclas offered the market lead, gated on his full-time commitment
-- Project: [[singapore-market]] — first closed market: 5M at 10% from Guang, entity incorporation pending, Keppel rollout and Joyce Woo joining in May, designated first scaling hub
+- Project: [[2026-05-05-singapore-market]] — first closed market: 5M at 10% from Guang, entity incorporation pending, Keppel rollout and Joyce Woo joining in May, designated first scaling hub
 - Project: [[uk-market-entry]] — next country targeted for May 4; William incoming as CEO, Rubin brothers and Livingston meetings on the March tour
 - Vendor: [[keppel]] — Singapore sovereign-fund real-estate arm; proof of concept complete and expanded, full rollout wanted, commercial model not yet discussed, meeting deferred to May
 - Vendor: [[abu-dhabi-investment-authority]] — owns the China-facing asset manager behind the 500-shopping-mall rollout; Hamid is CFO there, which Bonaventure flagged as public interest

@@ -4,7 +4,7 @@ title: "Hold the ESOP in a separate company with a pre-allocated pool"
 slug: esop-held-in-separate-pre-allocated-vehicle
 created: 2026-07-10
 updated: 2026-07-10
-departments: [finance, office-of-ceo]
+departments: [2026-06-09-finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

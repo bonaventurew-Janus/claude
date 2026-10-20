@@ -24,7 +24,7 @@ Janus Digital will trial a genuinely separate Airwallex organisation for Singapo
 
 ## Why
 
-Airwallex confirmed to the finance lead that a separate Xero organisation requires a separate Airwallex account, and the only way to get Singapore expenses to feed Singapore's Xero automatically is to split the organisation. The trial is low risk because re-onboarding Singapore takes under a day, so the downside of being wrong is bounded. UAE is excluded because Airwallex does not serve that market, and the monthly intercompany invoicing model stands regardless of the trial outcome.
+Airwallex confirmed to the 2026-06-09-finance lead that a separate Xero organisation requires a separate Airwallex account, and the only way to get Singapore expenses to feed Singapore's Xero automatically is to split the organisation. The trial is low risk because re-onboarding Singapore takes under a day, so the downside of being wrong is bounded. UAE is excluded because Airwallex does not serve that market, and the monthly intercompany invoicing model stands regardless of the trial outcome.
 
 ## Evidence
 

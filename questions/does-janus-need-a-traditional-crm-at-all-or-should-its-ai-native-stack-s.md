@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-Andrew has written a requirements document, Michael Bruck has added technical requirements, and six candidate vendors are agreed with a plan to shortlist three via Claude research and run an RFQ over the following weeks. Bonaventure countered that HubSpot and Pipedrive are functionally awkward, that Janus's data is richer than a CRM data model, and that most CRMs cannot ingest from or extract to Slack and Fireflies because they are not AI-native. The question was explicitly parked for a week. It decides whether Janus buys a system of record or builds one on its own agent stack, which sets the integration surface for the AI team, the shape of the ISO repository-of-truth project, marketing's ability to attribute spend, and whether sales forecasting comes from a vendor tool or from finance.
+Andrew has written a requirements document, Michael Bruck has added technical requirements, and six candidate vendors are agreed with a plan to shortlist three via Claude research and run an RFQ over the following weeks. Bonaventure countered that HubSpot and Pipedrive are functionally awkward, that Janus's data is richer than a CRM data model, and that most CRMs cannot ingest from or extract to Slack and Fireflies because they are not AI-native. The question was explicitly parked for a week. It decides whether Janus buys a system of record or builds one on its own agent stack, which sets the integration surface for the AI team, the shape of the ISO repository-of-truth project, marketing's ability to attribute spend, and whether sales forecasting comes from a vendor tool or from 2026-06-09-finance.
 
 ## Why This Matters
 
-It decides whether Janus buys a system of record or builds one on its own agent stack, which sets the integration surface for the AI team, the shape of the ISO repository-of-truth project, marketing's ability to attribute spend, and whether sales forecasting comes from a vendor tool or from finance.
+It decides whether Janus buys a system of record or builds one on its own agent stack, which sets the integration surface for the AI team, the shape of the ISO repository-of-truth project, marketing's ability to attribute spend, and whether sales forecasting comes from a vendor tool or from 2026-06-09-finance.
 
 ## Evidence
 

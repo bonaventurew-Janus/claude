@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-06-18T08:27:15Z"
 parser_version: 5
 summary: "Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/2026-06-09-finance capability prioritizing UK talent pool and Singapore placement; establish analyst"
-topics: [regional-expansion, marketing-positioning, hiring-strategy, analyst-relations, investor-relations, singapore-market, dubai-opportunity, consultancy-model, messaging-framework, video-content]
+topics: [regional-expansion, marketing-positioning, hiring-strategy, analyst-relations, investor-relations, 2026-05-05-singapore-market, dubai-opportunity, consultancy-model, messaging-framework, video-content]
 decisions: [2026-06-10-marketing-roles-expansion, 2026-06-10-messaging-framework-delivery, 2026-06-10-singapore-trip-aug10, 2026-06-10-video-content-series, 2026-06-10-analyst-relations-strategy, 2026-06-10-target-operator-mapping, 2026-06-10-consultancy-entity-structure, 2026-06-10-dubai-innovation-city-exploration]
 action_items_count: 14
 confidence_overall: high
@@ -119,7 +119,7 @@ Strategic discussion between CEO and marketing team on global expansion prioriti
 - hiring-strategy
 - analyst-relations
 - investor-relations
-- singapore-market
+- 2026-05-05-singapore-market
 - dubai-opportunity
 - consultancy-model
 - messaging-framework

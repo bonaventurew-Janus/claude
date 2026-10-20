@@ -17,7 +17,7 @@ captured_by: claude
 
 ## Definition
 
-AI Native Operations is Janus's practice of running its own internal company functions (marketing, pipeline tracking, finance ops) on internal AI agents and lightweight tools (Slack, Fireflies) instead of buying and configuring traditional enterprise SaaS, using itself as a live testbed before eventually selling the same approach as a product.
+AI Native Operations is Janus's practice of running its own internal company functions (marketing, pipeline tracking, 2026-06-09-finance ops) on internal AI agents and lightweight tools (Slack, Fireflies) instead of buying and configuring traditional enterprise SaaS, using itself as a live testbed before eventually selling the same approach as a product.
 
 ## Why This Matters
 

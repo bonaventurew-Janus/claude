@@ -19,7 +19,7 @@ stub_fill_body_sha: 4c76a0b9f209c8d2
 
 ## Use cases
 
-KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily to the Singapore/UK entities (see [[singapore-entity-setup]]). Across finance and legal-structuring meetings between 2026-05-12 and 2026-09-01, KPMG's role includes:
+KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily to the Singapore/UK entities (see [[singapore-entity-setup]]). Across 2026-06-09-finance and legal-structuring meetings between 2026-05-12 and 2026-09-01, KPMG's role includes:
 
 - Advising on IP tax and transfer pricing for the Singapore/UK structure (per 2026-05-12-singapore-ceo).
 - Recommending Cayman Islands as the IPO holding base ([[cayman-holding-company-setup]]), alongside [[nelsons-legal]] (Cayman legal formation) and [[trafalgar]] (corporate services) (per 2026-06-03-nelsons-legal).

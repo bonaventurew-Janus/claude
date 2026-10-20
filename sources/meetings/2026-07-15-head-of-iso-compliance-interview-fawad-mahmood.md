@@ -21,7 +21,7 @@ decisions: [iso-mandate-scoped-to-internal-process-and-agents-not-certification]
 action_items_count: 1
 confidence_overall: medium
 original_title: 1st interview - For the role of Head of ISO & Compliance - Fawad Mahmood
-related: [2026-03-27-meeting-to-discuss-assessment-report-simon]
+related: [2026-03-27-iso-standards-role-candidate-assessment]
 ---
 
 # Head of ISO & Compliance Interview - Fawad Mahmood
@@ -125,7 +125,7 @@ First-round interview for the Head of ISO & Compliance role, run by the Janus si
 
 ## Related meetings
 
-- related: `2026-03-27-meeting-to-discuss-assessment-report-simon` — inferred, not stated in the transcript: that meeting was the equivalent first-round assessment discussion for the same ISO/management-system function, with the same HR attendees
+- related: `2026-03-27-iso-standards-role-candidate-assessment` — inferred, not stated in the transcript: that meeting was the equivalent first-round assessment discussion for the same ISO/management-system function, with the same HR attendees
 
 ---
 

@@ -26,7 +26,7 @@ child_meetings: [2026-05-25-finance-meeting]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9ffa5f5a44d2f209
-digest_body_sha: e9b4b23abd404f1c
+digest_body_sha: df22d3d562ab0b4b
 ---
 
 # IT Ops Review: Slack Governance and Office Rollout
@@ -237,7 +237,7 @@ Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Meh
 
 ## Related meetings
 
-- follow-up: [[2026-05-25-finance-meeting]] — Bonaventure closed this session by sending the group straight into a finance meeting, where the subscription cost allocation discussed here continues
+- follow-up: [[2026-05-25-finance-meeting]] — Bonaventure closed this session by sending the group straight into a 2026-06-09-finance meeting, where the subscription cost allocation discussed here continues
 
 ---
 

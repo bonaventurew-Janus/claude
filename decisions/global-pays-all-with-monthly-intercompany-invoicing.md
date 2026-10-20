@@ -24,7 +24,7 @@ All Airwallex funding, cards, reimbursements and payroll stay in the single Janu
 
 ## Why
 
-Per-entity Airwallex accounts would each have to be separately funded and predicted, which Bonaventure rejected for a company still managing one cash pool, and Airwallex cannot onboard the UAE entity at all so a fully per-entity model was never reachable. Invoicing was preferred over the intercompany journal bookings the finance lead had been doing because an itemised invoice is the tax-proper instrument and it prepares the group for the transfer-pricing model (cost plus margin) that will be needed as more markets come online. Monthly rather than daily was chosen because the company is still a startup, but the cadence exists at all because Bonaventure wants entity-level numbers for investors at least monthly.
+Per-entity Airwallex accounts would each have to be separately funded and predicted, which Bonaventure rejected for a company still managing one cash pool, and Airwallex cannot onboard the UAE entity at all so a fully per-entity model was never reachable. Invoicing was preferred over the intercompany journal bookings the 2026-06-09-finance lead had been doing because an itemised invoice is the tax-proper instrument and it prepares the group for the transfer-pricing model (cost plus margin) that will be needed as more markets come online. Monthly rather than daily was chosen because the company is still a startup, but the cadence exists at all because Bonaventure wants entity-level numbers for investors at least monthly.
 
 ## Evidence
 

@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-10-07T01:23:41Z"
 parser_version: 5
 summary: "Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July townhall, covering Jon's onboarding and the Keppel engagement"
-topics: [keppel-partnership, singapore-market, poc-delivery, data-sovereignty, cto-onboarding, technology-backlog, uk-expansion, commercial-structure]
+topics: [keppel-partnership, 2026-05-05-singapore-market, poc-delivery, data-sovereignty, cto-onboarding, technology-backlog, uk-expansion, commercial-structure]
 decisions: [client-owned-platform-powered-by-janus, decline-keppel-acquisition-approach, keppel-master-agreement-plus-per-building-sow, keppel-south-central-as-global-poc-lab]
 action_items_count: 7
 confidence_overall: high
@@ -26,7 +26,7 @@ parent_meeting: 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
-digest_body_sha: eee3b9e272e4861d
+digest_body_sha: f413696a512e0f29
 ---
 
 # CTO Check-in — Keppel POC and Market Priorities
@@ -155,7 +155,7 @@ Bonaventure Wong and Jon Austin held a 1:1 check-in the day after the 13 July to
 ## Topics
 
 - keppel-partnership
-- singapore-market
+- 2026-05-05-singapore-market
 - poc-delivery
 - data-sovereignty
 - cto-onboarding

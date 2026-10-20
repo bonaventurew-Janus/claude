@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, speaker-1, speaker-2]
 duration_min: 38
 fireflies_id: 01KYS82WN0YJPCYQ4GVZ8GM53A
 audience: department
-departments: [office-of-ceo, ai-office, finance]
-dept_scope: [office-of-ceo, ai-office, finance]
+departments: [office-of-ceo, ai-office, 2026-06-09-finance]
+dept_scope: [office-of-ceo, ai-office, 2026-06-09-finance]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T01:23:47Z"
@@ -31,7 +31,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_blocked_count: 2
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: 42ffc03861ac0395
+digest_body_sha: 4a3527860c37ec1d
 ---
 
 # AI Office Budget and Token Cost Forecast
@@ -102,7 +102,7 @@ A three-way working session between the CEO, the AI Office lead and Finance to r
   - Why: Subscription and infrastructure cost is now allocated by headcount, so per-seat lines must move automatically when headcount changes or the forecast drifts.
   - Definition of done: Budget model has a headcount driver, per-seat lines reference it including seat minimums, and fixed lines are grouped separately.
   - Depends / related: Depends on the headcount-based allocation rule set in this meeting and on Michael identifying which licences are per-seat.
-  - Owner reasoning: The CEO framed it as a model-mechanics change on the finance sheet and referred to Finance in the third person as the one adding headcount; the AI Office lead only identified which lines are headcount-driven ('we need those formulas to'). Ownership is inferred from who owns the model rather than an explicit assignment.
+  - Owner reasoning: The CEO framed it as a model-mechanics change on the 2026-06-09-finance sheet and referred to Finance in the third person as the one adding headcount; the AI Office lead only identified which lines are headcount-driven ('we need those formulas to'). Ownership is inferred from who owns the model rather than an explicit assignment.
   - Parent task hint: AI Office 12-month budget and forecast rebuild
   - Dedupe search terms: headcount driver budget model, per seat licence formula, fixed versus variable cost lines, seat minimum
   - Evidence: Speaker 1 [04:09]: But some of them, like the licences that we need for Google for Slack are linked to headcount.
@@ -120,7 +120,7 @@ A three-way working session between the CEO, the AI Office lead and Finance to r
   - Depends / related: Depends on Michael's availability, uses Andrew Soane's skills as the worked example, and connects to Emma McCall's internal AI-literacy training remit.
   - Owner reasoning: Finance asked for it directly and the AI Office lead accepted with 'I'll get around to you', which is a commitment but without a date or defined scope.
   - Parent task hint: Company-wide AI literacy and self-service tooling
-  - Dedupe search terms: finance AI dashboard training, crash course skills, self-service tooling, Ann onboarding
+  - Dedupe search terms: 2026-06-09-finance AI dashboard training, crash course skills, self-service tooling, Ann onboarding
   - Evidence: Speaker 1 [16:51]: I'll get around to you.
 
 ## 🎯 This week
@@ -245,4 +245,4 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KYS82WN0YJPCYQ4GVZ
   - question: The vault already carries 10+ open, near-identical questions about Fireflies generic speaker labels across many meetings, with no resolution pattern applied yet. Adding an 11th per-meeting variant is noise; this meeting's specific attribution doubt is captured in review_required and the people-page defer_review actions instead, which is enough for a curator or the employee to act on.
 - Review required:
   - ambiguous_source: sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md (Speaker 1 = Michael Bruck, Speaker 2 = Ann Greed, Speaker 3 = Bonaventure Wong, all MEDIUM confidence) - Independently re-tested the mapping against the full transcript. The Fireflies attendee list holds only bonaventurew@janusd.com and no speaker ever self-identifies. The parser's own flagged contradiction - Speaker 1 referring to 'bond venture' (Bonaventure) in the third person at 11:27 while saying 'It will provide to you the background knowledge... without having to go to bond venture to cheque' - does not actually break the mapping on closer reading: in context Speaker 1 is explaining Prime Radiant's benefit to Speaker 2 (who has just shown she doesn't know what the system is, 'Oh, like the wiki thing'), and referring to a third colleague present by name during a group conversation is normal, not self-reference. Independently found multiple, mutually reinforcing threads that support the existing mapping instead: Speaker 1 runs the daily standup with 'J'/Jehad and owns the Hostinger host and the original $1,000 token placeholder (AI Office lead); Speaker 2 is unfamiliar with Prime Radiant, reads budget line items off her own sheet, and admits 'I haven't been doing that' about reconciliation (Finance); Speaker 3 sets funding/headcount policy ('I need to know what we've got to prepare for funding'), tells Speaker 1 'Production is technology, nothing to do with you', and is the Fireflies account holder (CEO). Net conclusion: the mapping holds and is better-supported than the flagged contradiction suggested, but it is still purely content-inferred with zero explicit self-identification, and 8 action items plus several findings/quotes are attributed on this basis. Recommend the employee (a) confirm ownership of the 8 action items against the mapping in the meeting note before treating them as final for Monday assignment, and (b) rename the Speaker 1/2/3 labels to real names in Fireflies for this recording, and set up per-participant audio or enrolled voice profiles going forward so future AI Office/Finance/CEO meetings diarise correctly without this manual re-derivation.
-  - other: questions/ (Fireflies speaker-label / diarisation cluster - 10+ open pages, e.g. who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc.md, how-should-fireflies-speaker-labels-be-corrected-for-meetings-where-seve.md, how-should-fireflies-speaker-labels-be-corrected-so-that-meeting-attribu.md, can-fireflies-speaker-labels-be-corrected-so-that-contributions-from-the.md, should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr.md, who-are-speaker-1-and-speaker-2-in-this-recording-and-can-the-speaker-la.md, who-are-the-four-speakers-on-this-recording-and-can-the-speaker-labels-b.md, who-are-the-speakers-on-this-recording-and-can-they-be-relabelled-in-fir.md, who-will-rename-the-shared-conference-room-speaker-labels-in-fireflies-s.md) - This meeting adds a 10th-plus data point to a systemic, unresolved Fireflies attribution defect spanning at least a year of meetings (earliest dated source 2025-11-17) with none marked answered. A curator or evolution pass should consolidate this into a single canonical policy/decision (e.g. mandatory per-participant audio or enrolled voice profiles for leadership/finance meetings) rather than continuing to accumulate one open question per affected meeting.
+  - other: questions/ (Fireflies speaker-label / diarisation cluster - 10+ open pages, e.g. who-actually-said-what-in-this-meeting-and-can-the-fireflies-speaker-voc.md, how-should-fireflies-speaker-labels-be-corrected-for-meetings-where-seve.md, how-should-fireflies-speaker-labels-be-corrected-so-that-meeting-attribu.md, can-fireflies-speaker-labels-be-corrected-so-that-contributions-from-the.md, should-the-fireflies-speaker-label-jdg-cr02-dxb-office-be-mapped-to-andr.md, who-are-speaker-1-and-speaker-2-in-this-recording-and-can-the-speaker-la.md, who-are-the-four-speakers-on-this-recording-and-can-the-speaker-labels-b.md, who-are-the-speakers-on-this-recording-and-can-they-be-relabelled-in-fir.md, who-will-rename-the-shared-conference-room-speaker-labels-in-fireflies-s.md) - This meeting adds a 10th-plus data point to a systemic, unresolved Fireflies attribution defect spanning at least a year of meetings (earliest dated source 2025-11-17) with none marked answered. A curator or evolution pass should consolidate this into a single canonical policy/decision (e.g. mandatory per-participant audio or enrolled voice profiles for leadership/2026-06-09-finance meetings) rather than continuing to accumulate one open question per affected meeting.

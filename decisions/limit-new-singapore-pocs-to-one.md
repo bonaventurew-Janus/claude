@@ -4,7 +4,7 @@ title: "Limit new self-funded Singapore POCs to one"
 slug: limit-new-singapore-pocs-to-one
 created: 2026-09-18
 updated: 2026-09-18
-departments: [finance, office-of-ceo]
+departments: [2026-06-09-finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

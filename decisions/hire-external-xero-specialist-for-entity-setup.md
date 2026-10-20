@@ -1,6 +1,6 @@
 ---
 type: decision
-title: "Buy in Xero expertise rather than tutor finance internally"
+title: "Buy in Xero expertise rather than tutor 2026-06-09-finance internally"
 slug: hire-external-xero-specialist-for-entity-setup
 created: 2026-07-06
 updated: 2026-07-06
@@ -16,7 +16,7 @@ captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
 ---
-# Buy in Xero expertise rather than tutor finance internally
+# Buy in Xero expertise rather than tutor 2026-06-09-finance internally
 
 ## Decision
 
@@ -24,7 +24,7 @@ Ann Greed is to pay an external Xero specialist to set up the multi-entity chart
 
 ## Why
 
-Bonaventure has no time to run an accounting tutorial and the current structure is wrong -- everything is expensed into the US entity. Outsourcing the setup converts an open-ended coaching burden into a one-off paid engagement, after which finance only has to operate the structure rather than design it. The risk retained is that operating it still requires intercompany journal entries, which is a skill gap rather than a setup gap.
+Bonaventure has no time to run an accounting tutorial and the current structure is wrong -- everything is expensed into the US entity. Outsourcing the setup converts an open-ended coaching burden into a one-off paid engagement, after which 2026-06-09-finance only has to operate the structure rather than design it. The risk retained is that operating it still requires intercompany journal entries, which is a skill gap rather than a setup gap.
 
 ## Evidence
 

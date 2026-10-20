@@ -19,11 +19,11 @@ resolved_by: evolution-pass
 
 ## Context
 
-Entity assignment is hard to change once a transaction is in Xero, so the fix has to happen on the feed from Airwallex. Bonaventure asked Ann to look at it with the AI office but then parked it, saying to keep it in mind rather than act now. It is the difference between automated multi-entity accounting and permanent manual reconciliation by one finance person, and it shapes whether a fintech engineering hire is needed.
+Entity assignment is hard to change once a transaction is in Xero, so the fix has to happen on the feed from Airwallex. Bonaventure asked Ann to look at it with the AI office but then parked it, saying to keep it in mind rather than act now. It is the difference between automated multi-entity accounting and permanent manual reconciliation by one 2026-06-09-finance person, and it shapes whether a fintech engineering hire is needed.
 
 ## Why This Matters
 
-It is the difference between automated multi-entity accounting and permanent manual reconciliation by one finance person, and it shapes whether a fintech engineering hire is needed.
+It is the difference between automated multi-entity accounting and permanent manual reconciliation by one 2026-06-09-finance person, and it shapes whether a fintech engineering hire is needed.
 
 ## Evidence
 

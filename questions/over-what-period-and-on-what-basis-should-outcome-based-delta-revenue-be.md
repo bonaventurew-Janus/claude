@@ -28,7 +28,7 @@ Revenue recognition timing drives the credibility of the ARR figures used with p
 
 ## Expected Answer
 
-A finance policy position, ideally reviewed externally, setting out the recognition trigger and period for Delta-based revenue, plus evidence of signed client appetite beyond the Singapore reference.
+A 2026-06-09-finance policy position, ideally reviewed externally, setting out the recognition trigger and period for Delta-based revenue, plus evidence of signed client appetite beyond the Singapore reference.
 
 ## Answer
 

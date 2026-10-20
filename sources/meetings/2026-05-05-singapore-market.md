@@ -17,7 +17,7 @@ task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
 parser_version: 5
 summary: "Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Singapore market, agreeing to make Singapore the company's first flagship market ahead of the UK given the unstable situation in the UAE"
-topics: [singapore-market, market-entry, keppel, positioning, fundraising, real-estate-data, hiring, reits]
+topics: [2026-05-05-singapore-market, market-entry, keppel, positioning, fundraising, real-estate-data, hiring, reits]
 decisions: [2026-05-05-singapore-first-flag-market, 2026-05-05-singapore-office-bd-not-rnd, 2026-05-05-singapore-company-dubai-rnd-positioning, 2026-05-05-slow-down-uk-roundhill]
 action_items_count: 6
 confidence_overall: high
@@ -92,8 +92,8 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 
 ## Blockers
 
-- Janus lacks an on-the-ground Singapore team and time-zone coverage, which is constraining UK/Round Hill support and local credibility. (blocks: [[singapore-market]]; owner: @bonaventure-wong)
-- Investor and client credibility is limited because Joyce is perceived as a 'lone ranger' without a visible Singapore team. (blocks: [[singapore-market]]; owner: @bonaventure-wong)
+- Janus lacks an on-the-ground Singapore team and time-zone coverage, which is constraining UK/Round Hill support and local credibility. (blocks: [[2026-05-05-singapore-market]]; owner: @bonaventure-wong)
+- Investor and client credibility is limited because Joyce is perceived as a 'lone ranger' without a visible Singapore team. (blocks: [[2026-05-05-singapore-market]]; owner: @bonaventure-wong)
 
 ## Tool mentions
 
@@ -105,7 +105,7 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 
 ## Topics
 
-- singapore-market
+- 2026-05-05-singapore-market
 - market-entry
 - keppel
 - positioning
@@ -116,7 +116,7 @@ Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lea
 
 ## Related
 
-- Project: [[singapore-market]] — primary subject of the meeting
+- Project: [[2026-05-05-singapore-market]] — primary subject of the meeting
 - Person: [[andrew-soane]] — Bonaventure's partner on positioning/marketing communication this week
 - Person: [[joyce-woo]] — Singapore business development lead and co-attendee driving local investor/network outreach
 - Person: [[guan]] — prospective investor Joyce is meeting tonight; corresponded with Bonaventure on ROI

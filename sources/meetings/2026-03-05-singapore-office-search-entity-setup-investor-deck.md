@@ -21,8 +21,8 @@ decisions: [singapore-as-temporary-remote-bridge, singapore-office-sized-for-ten
 action_items_count: 8
 confidence_overall: medium
 original_title: Singapore meeting
-related: [2026-03-01-emergency-meeting, 2026-01-30-citadel-cdd-janus-digital-singapore]
-parent_meeting: 2026-03-01-emergency-meeting
+related: [2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-01-30-citadel-cdd-janus-digital-singapore]
+parent_meeting: 2026-03-01-regional-crisis-business-continuity-singapore-base
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: f79a81940d36fdb0
@@ -32,7 +32,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: 91f284120b3ad6a6
+digest_body_sha: f1e44d292a784e7d
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck
@@ -213,7 +213,7 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 
 ## Related meetings
 
-- parent: [[2026-03-01-emergency-meeting]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
+- parent: [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
 - related: [[2026-01-30-citadel-cdd-janus-digital-singapore]] — the Citadel engagement opened in that CDD session is the source of the CorpPass, quotation and audit-firm items chased here; Gwendolyn is Gwendolin Lee from that meeting
 
 ---

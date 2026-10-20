@@ -28,7 +28,7 @@ Latency is a priced dimension in the pricing matrix, so it directly sets revenue
 
 ## Expected Answer
 
-An architecture position stating target latency tiers and the delivery client, backed by what fund and REIT clients actually consume, feeding the finance pricing matrix.
+An architecture position stating target latency tiers and the delivery client, backed by what fund and REIT clients actually consume, feeding the 2026-06-09-finance pricing matrix.
 
 ## Answer
 

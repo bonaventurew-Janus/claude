@@ -4,7 +4,7 @@ title: "Use one Xero organisation per legal entity under a single parent account
 slug: one-xero-organisation-per-legal-entity
 created: 2026-07-10
 updated: 2026-07-10
-departments: [finance, office-of-ceo]
+departments: [2026-06-09-finance, office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong

@@ -23,7 +23,7 @@ The Monday.com subscription of roughly 600 per period is kept rather than cancel
 
 ## Why
 
-Ann flagged it as a candidate for cost cutting because she could not see who was using it. Bonaventure confirmed the tool is in active use, closing the cancellation option. Worth recording because it is the only SaaS line item explicitly reviewed in a meeting otherwise focused on cutting spend, and finance had been about to cut it.
+Ann flagged it as a candidate for cost cutting because she could not see who was using it. Bonaventure confirmed the tool is in active use, closing the cancellation option. Worth recording because it is the only SaaS line item explicitly reviewed in a meeting otherwise focused on cutting spend, and 2026-06-09-finance had been about to cut it.
 
 ## Evidence
 

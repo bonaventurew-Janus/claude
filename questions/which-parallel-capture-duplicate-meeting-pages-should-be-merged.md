@@ -33,14 +33,14 @@ loser's `fireflies_id` to the keeper's `alt_ids:`, archive the loser).
 | Date | Page A (min / size) | Page B (min / size) | Note |
 |---|---|---|---|
 | 2026-08-14 | `recruitment-commercial-ceo-marketing-hires-xe7qy5d0` (53 / 23.1k) | `recruitment-commercial-ceo-marketing-hires` (57 / 20.8k) | `-xe7qy5d0` hash suffix = slug-collision twin |
-| 2026-06-16 | `p-to-j-transition-ceo-weekly-meeting` (43 / 14.6k) | `p-to-j-transition-ceo-weekly` (44 / 9.0k) | near-identical duration |
-| 2026-09-09 | `pag-singapore-poc-next-steps` (63 / 17.4k) | `pag-singapore-poc-process-next-steps` (38 / 12.0k) | |
+| 2026-06-16 | `2026-08-03-p-to-j-transition-ceo-weekly-meeting` (43 / 14.6k) | `2026-09-01-p-to-j-transition-ceo-weekly` (44 / 9.0k) | near-identical duration |
+| 2026-09-09 | `2026-09-09-pag-singapore-poc-next-steps` (63 / 17.4k) | `pag-singapore-poc-process-next-steps` (38 / 12.0k) | |
 | 2026-06-04 | `catch-up-am` (0 / 7.4k) | `catch-up` (77 / 9.6k) | A has duration 0 — suspect capture |
 | 2026-06-12 | `druul-proposals-reit-bd` (33 / 7.8k) | `druul-proposals` (13 / 4.8k) | |
 | 2026-03-25 | `rhc-janus` (31 / 7.4k) | `rhc` (38 / 6.6k) | |
-| 2026-08-24 | `townhall-keppel-buy-in-uk-pipeline-hiring` (65 / 24.6k) | `townhall-keppel-uk-pipeline-recruitment` (54 / 20.0k) | same townhall, two captures |
+| 2026-08-24 | `2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring` (65 / 24.6k) | `townhall-keppel-uk-pipeline-recruitment` (54 / 20.0k) | same townhall, two captures |
 | 2026-08-17 | `townhall-uk-investor-tour-singapore-keppel` (97 / 17.6k) | `townhall-uk-investor-trip-hiring-update` (133 / 26.2k) | same townhall |
-| 2026-08-31 | `company-townhall-apac-uk-pipeline-hiring` (72 / 19.8k) | `townhall-singapore-pipeline-global-hiring` (83 / 26.1k) | same townhall |
+| 2026-08-31 | `company-townhall-apac-uk-pipeline-hiring` (72 / 19.8k) | `2026-08-31-townhall-singapore-pipeline-global-hiring` (83 / 26.1k) | same townhall |
 
 ## Root cause / permanent fix
 

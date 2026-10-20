@@ -125,7 +125,7 @@ A 35-minute Dubai office-admin procurement sync hosted by Bonaventure Wong out o
 
 - Sunshine V could not participate properly - her laptop camera was physically shuttered, her audio failed on both laptop and phone for most of the call, and her connection was too slow to screen-share - so none of the ID card holder, frosting or plant-maintenance quotations could be reviewed live and the whole agenda was pushed to Slack and email. (blocks: [[office-of-ceo]]; owner: @sunshine-v)
 - An earlier send of the quotation folder to the admin/CEO Slack channel was reported as never received, so the team could not confirm which documents are actually circulating and fell back to email. (blocks: [[office-of-ceo]])
-- Fireflies produced no speaker diarisation for this recording, so decision owners and task assignees cannot be confirmed from the source and all ownership in this digest is inferred from who was addressed by name; speaker labels need cleanup in Fireflies or the room-capture setup needs changing before this meeting is used for accountability. (blocks: [[office-admin-support-procurement-sync]]; owner: @bonaventure-wong)
+- Fireflies produced no speaker diarisation for this recording, so decision owners and task assignees cannot be confirmed from the source and all ownership in this digest is inferred from who was addressed by name; speaker labels need cleanup in Fireflies or the room-capture setup needs changing before this meeting is used for accountability. (blocks: [[2026-03-02-office-admin-support-procurement-sync]]; owner: @bonaventure-wong)
 
 ## Tool mentions
 

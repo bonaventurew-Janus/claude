@@ -4,7 +4,7 @@ title: "Run the Singapore roundtable as a capped invitation-only lunch, not a pr
 slug: singapore-roundtable-capped-lunch-format
 created: 2026-06-24
 updated: 2026-06-24
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong

@@ -27,7 +27,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Andrew Soane]
 people_binding_sha: 485fb6c979e75503
-digest_body_sha: d558716a2cff2b87
+digest_body_sha: ba1aa09a83db5bba
 ---
 
 # Singapore MAS Pathfin.AI Programme
@@ -53,7 +53,7 @@ The call worked through MAS's Pathfin.AI programme form, which asks Janus to nam
 
 - [ ] @joyce-woo Meet Eugene Goh at MAS for guidance on the Pathfin.AI application (due: 2026-06-05)
   - Why: MAS's Pathfin.AI form requires a named client already in production and Janus has not signed one in Singapore yet, so the form cannot be completed as written. Eugene Goh sent the form and heads MAS's AI initiative, so his guidance decides whether the application survives and what MAS wants from Janus.
-  - Definition of done: Joyce has met Eugene Goh and reported back to Bonaventure Wong and Andrew Soane on: how to proceed without a live client; whether REITs or carbon credits / sustainable finance is his priority; what real-time verified data means to him; and the format and cost of a November festival showcase.
+  - Definition of done: Joyce has met Eugene Goh and reported back to Bonaventure Wong and Andrew Soane on: how to proceed without a live client; whether REITs or carbon credits / sustainable 2026-06-09-finance is his priority; what real-time verified data means to him; and the format and cost of a November festival showcase.
   - Depends / related: Depends on Eugene Goh's availability on 4-5 June, the MAS form already received, and Janus holding its reply until the readout. Related to the Singapore market launch and the Singapore REIT client pipeline.
   - Owner reasoning: First-person commitment, made twice and unprompted in its second form - 'Yeah, I will reach out to him' and 'so let me reach out to him this week'. It was also explicitly delegated to her on relationship grounds, and she had already told Eugene she would follow up, so ownership is unambiguous.
   - Parent task hint: MAS Pathfin.AI programme application

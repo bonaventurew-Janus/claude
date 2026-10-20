@@ -31,7 +31,7 @@ meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
-digest_body_sha: 258bc74e2d850676
+digest_body_sha: e8992c7364a563ec
 ---
 
 # Janus Physical AI and Game Studio Collaboration Catch-Up
@@ -81,7 +81,7 @@ Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-mi
 - Deploy the Janus physical AI model across ten countries by the end of 2026, sequencing Singapore then the UK, with each market run as a franchise adapted to local culture and regulation. (owner: @bonaventure-wong; horizon: year)
 - Complete the legal, financial and technological decoupling from the Chinese sister company and fork independent in-country models, roughly twelve months out. (owner: @bonaventure-wong; horizon: year)
 - Build the middle orchestration layer as a sellable service - agent-as-a-service - so enterprises can compose interchangeable LLM tools instead of conforming their operations to legacy SaaS platforms. (owner: @bonaventure-wong; horizon: quarter)
-- Run Janus internally as a federation of models, with each function head owning their own engine (marketing, finance, IT) at a 50-60% margin, then sell those proven engines externally as services. (owner: @bonaventure-wong; horizon: quarter)
+- Run Janus internally as a federation of models, with each function head owning their own engine (marketing, 2026-06-09-finance, IT) at a 50-60% margin, then sell those proven engines externally as services. (owner: @bonaventure-wong; horizon: quarter)
 - Build the 'Uber for engineers' model: certify and upskill the engineers already inside client properties, gamify progression with badges and levels, and route autonomous work-order liquidity to them on portable, outcome-based economics rather than displacing them. (owner: @bonaventure-wong; horizon: year)
 - Push the batch-to-streaming capital thesis, using Singapore as the lighthouse market to move payment cycles from 30 days to daily and cut workers' cost of funds. (owner: @bonaventure-wong; horizon: year)
 - Land the senior AI leadership bench: Ahmed Tawazi joining as Chief AI Officer in Q3/Q4 2026, with Lee Deng invited from Vatic onto the Janus AI group board to widen the talent pool. (owner: @bonaventure-wong; horizon: quarter)

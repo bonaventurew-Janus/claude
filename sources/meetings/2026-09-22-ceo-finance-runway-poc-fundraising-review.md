@@ -15,7 +15,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-08T08:06:19Z"
 parser_version: 5
-summary: "Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September finance checklist"
+summary: "Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September 2026-06-09-finance checklist"
 topics: [remote hiring pivot, singapore poc programme, fundraising runway, entity restructuring, certification and training, lease litigation, tax and compliance, personnel changes]
 decisions: [remote-first-hiring-pivot, junior-marketing-hire-not-approved, deprioritise-keppel-focus-oue-phe-cook, three-building-poc-discovery-scope, poc-before-training-sequencing, entity-scoped-financial-disclosure, family-bridge-into-uk-and-singapore-entities, contest-disputed-office-lease-term, move-joyce-woo-out-of-fundraising-role, reject-sustainability-consultancy-sideline, retain-monday-com-subscription, steve-bim-one-month-review]
 action_items_count: 10
@@ -30,7 +30,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "missing_transcript, other, person_merge"
 meeting_qa_blocked_count: 4
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: d53240d274b17090
+digest_body_sha: 21839fbd03fcd1a5
 ---
 
 # CEO Finance Review: Runway, POCs and Fundraising
@@ -44,7 +44,7 @@ digest_body_sha: d53240d274b17090
 
 ## Summary
 
-Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September finance checklist. Bonaventure closed the option of local-only hiring and moved recruitment remote after Michael Bruck's remote shortlist (Philippines and Slovakia, ex-Standard Chartered digital bank builders) came back an order of magnitude stronger than the Dubai pool; Andrew Soane's junior marketing hire was explicitly not approved. On the commercial side he deprioritised Keppel and pointed the team at OUE (a Lippo-linked REIT that has shortlisted Mandarin Orchard and Crowne Plaza Changi), PHE and the Cook family, widened POC discovery from one building to three, and confirmed training follows a won POC rather than preceding it. Money is the binding constraint: only USD 3.5M was raised against a USD 5M target including family money, a further USD 2M is earmarked for POCs estimated at roughly USD 500K each against about USD 1M of retrofitting across four Singapore POCs, and runway is about six months. Structural items remain open: the AWM holding company is still disconnected so the operating company is an "orphan" and the shareholder loan cannot convert to subscription until reconnection lands end of October, Hamad has decided to exit, and a disputed 12-month office lease goes before a judge on 5 October. Joyce Woo is being moved out of the fundraising role with a contractual settlement to be paid in instalments, Steve's BIM workstream gets one more month, and Ann closed out GST/VAT setup, the 303 global filing, UAE-versus-global expense mis-allocations, A2GM access and about USD 17.5K of invoices due at month end.
+Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September 2026-06-09-finance checklist. Bonaventure closed the option of local-only hiring and moved recruitment remote after Michael Bruck's remote shortlist (Philippines and Slovakia, ex-Standard Chartered digital bank builders) came back an order of magnitude stronger than the Dubai pool; Andrew Soane's junior marketing hire was explicitly not approved. On the commercial side he deprioritised Keppel and pointed the team at OUE (a Lippo-linked REIT that has shortlisted Mandarin Orchard and Crowne Plaza Changi), PHE and the Cook family, widened POC discovery from one building to three, and confirmed training follows a won POC rather than preceding it. Money is the binding constraint: only USD 3.5M was raised against a USD 5M target including family money, a further USD 2M is earmarked for POCs estimated at roughly USD 500K each against about USD 1M of retrofitting across four Singapore POCs, and runway is about six months. Structural items remain open: the AWM holding company is still disconnected so the operating company is an "orphan" and the shareholder loan cannot convert to subscription until reconnection lands end of October, Hamad has decided to exit, and a disputed 12-month office lease goes before a judge on 5 October. Joyce Woo is being moved out of the fundraising role with a contractual settlement to be paid in instalments, Steve's BIM workstream gets one more month, and Ann closed out GST/VAT setup, the 303 global filing, UAE-versus-global expense mis-allocations, A2GM access and about USD 17.5K of invoices due at month end.
 
 ## Decisions
 
@@ -67,8 +67,8 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Why: Taxes were called out as a big problem ahead of a possible Thailand tech hub; indirect-tax registrations must be correct before the structure changes.
   - Definition of done: GST registration submitted and UAE VAT filing configured, confirmations recorded per entity.
   - Depends / related: Depends on Bonaventure Wong (approval given in this meeting) and on the pending AWM holding-company reconnection.
-  - Owner reasoning: Ann proposed the work herself in her finance checklist and Bonaventure approved it; she owns the books, payroll and filings for the group.
-  - Parent task hint: September month-end finance and compliance close
+  - Owner reasoning: Ann proposed the work herself in her 2026-06-09-finance checklist and Bonaventure approved it; she owns the books, payroll and filings for the group.
+  - Parent task hint: September month-end 2026-06-09-finance and compliance close
   - Dedupe search terms: GST, VAT, tax registration, ann-greed
   - Evidence: Speaker 2 (Bonaventure Wong) [66:12]: "Yeah, yeah, that's a good idea."
 - [ ] @ann-greed File the 303 global return and carry forward the balance (raised by @bonaventure-wong)
@@ -76,7 +76,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Definition of done: Return filed, acknowledgement stored, carry-forward posted to the books.
   - Depends / related: Depends on Bonaventure Wong's approval, given verbally in this meeting.
   - Owner reasoning: Ann asked for sign-off to file and Bonaventure answered "Just do it, yeah"; she is the filer of record.
-  - Parent task hint: September month-end finance and compliance close
+  - Parent task hint: September month-end 2026-06-09-finance and compliance close
   - Dedupe search terms: 303, global return, carry forward, filing
   - Evidence: Speaker 2 (Bonaventure Wong) [66:31]: "Just do it, yeah."
 - [ ] @ann-greed Reclassify UAE-tagged expenses to UK or global allocation
@@ -84,7 +84,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Definition of done: Disputed reimbursements re-tagged to the correct entity and the UAE versus global split reconciled with the CEO.
   - Depends / related: Depends on Bonaventure Wong confirming entity per expense; possible dropdown defaulting issue in the wallet tool.
   - Owner reasoning: Ann identified the mis-allocation, offered to check it herself, and owns the cost allocation model; Bonaventure disputed the tagging and believes he selected UK.
-  - Parent task hint: September month-end finance and compliance close
+  - Parent task hint: September month-end 2026-06-09-finance and compliance close
   - Dedupe search terms: expense allocation, UAE, wallet reimbursement, entity tagging
   - Evidence: Speaker 2 (Bonaventure Wong) [66:06]: "They might be going to drop down."
 - [ ] @bonaventure-wong Restore A2GM access for Ann Greed's tax work (raised by @ann-greed)
@@ -92,7 +92,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Definition of done: Ann confirms working A2GM login and retrieves the records needed for filing.
   - Depends / related: Depends on whoever currently holds the A2GM credentials; blocks Ann Greed's tax work.
   - Owner reasoning: Ann raised the access gap and Bonaventure made a first-person commitment to obtain it, noting he has lost access himself.
-  - Parent task hint: September month-end finance and compliance close
+  - Parent task hint: September month-end 2026-06-09-finance and compliance close
   - Dedupe search terms: A2GM, portal access, tax records, credentials
   - Evidence: Speaker 1 (Ann Greed) [66:12]: "And then tax, I need access to A2GM."
 - [ ] @bonaventure-wong Approve month-end payment of the outstanding invoices (~USD 17.5K) (due: 2026-09-30; raised by @ann-greed; owner confidence: medium)
@@ -100,7 +100,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Definition of done: Pay or defer instruction given to Ann and reflected in the September payment run.
   - Depends / related: Depends on group cash position and timing of the incoming USD 2M POC funding.
   - Owner reasoning: Ann put the question to Bonaventure as the payment approver; the transcript cuts off before he answers, so ownership of the decision is his but the outcome is unrecorded.
-  - Parent task hint: September month-end finance and compliance close
+  - Parent task hint: September month-end 2026-06-09-finance and compliance close
   - Dedupe search terms: invoices, month-end payables, 17.5k, payment run
   - Evidence: Speaker 2 (Bonaventure Wong) [62:29]: "I just don't have cash. You know that. And I'll just pay the installment."
 - [ ] @bonaventure-wong Brief the local lawyer on lease dispute options before the hearing (due: 2026-10-05)
@@ -136,7 +136,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
   - Dedupe search terms: Joyce Woo, role change, instalment settlement, investor relations
   - Evidence: Speaker 2 (Bonaventure Wong) [61:01]: "And I need to talk to Joyce."
 - [ ] @bonaventure-wong Sign the Malaysian company documents after the end-of-month repositioning (due: 2026-09-30; raised by @ann-greed)
-  - Why: The hold is deliberate and tied to the repositioning, not administrative delay; finance is tracking it as an open item.
+  - Why: The hold is deliberate and tied to the repositioning, not administrative delay; 2026-06-09-finance is tracking it as an open item.
   - Definition of done: Documents signed and returned, Ann notified to close the item.
   - Depends / related: Depends on the Joyce Woo repositioning conversation and the wider entity restructuring sequence.
   - Owner reasoning: Ann chased the signature in her checklist and Bonaventure confirmed he is deliberately holding it until end of month; he is the signatory.
@@ -236,7 +236,7 @@ Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring,
 - Vendor: [[blackstone]] — first meeting with the head of UK real estate, described as potentially transformative
 - Vendor: [[lippo]] — family group behind OUE, access route via Michael Riyadi
 - Vendor: [[genting]] — named among the founder's live relationships
-- Vendor: [[monday-com]] — subscription retained after finance review
+- Vendor: [[monday-com]] — subscription retained after 2026-06-09-finance review
 - Person: [[joyce-woo]] — being moved out of the fundraising role with a contractual settlement
 - Person: [[michael-bruck]] — sourced the two strong remote candidates and is making another remote hire
 - Person: [[jehad-altoutou]] — named as part of the hardest-working core delivery team
@@ -266,7 +266,7 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1
 ## Meeting QA Enrichment
 - Status: revise
 - Quality score: 0.65
-- Rationale: Spot-checked against the full 2,923-line raw transcript across the hiring, Keppel/OUE, AWM/Hamad, fundraising, lease and finance-checklist segments; every sampled evidence quote and figure (Philippines/Slovakia hires, $3.5M vs $5M raise, Hamad's audit offer and exit, 66:31 mid-sentence cutoff) checked out accurately. The diarisation swap at ~08:00 was independently confirmed from content (pre-swap: Speaker1=Bonaventure/Speaker2=Ann; post-swap: Speaker1=Ann/Speaker2=Bonaventure) and the parser's content-based reattribution is internally consistent, so attribution is trustworthy despite generic Fireflies labels. The main problem is volume: the applier already created 12 standalone decision pages from a single finance review. Two are routine status confirmations that duplicate an existing vendor/person page rather than durable company decisions and should be archived in favour of enrichment; one is a real but narrow operational veto that should stay but be linked rather than treated as strategic; the Joyce Woo decision is a direct sequel to an existing August decision and needs cross-linking, not a fresh unrelated page. Several rich project stub pages (capital-raising, singapore-poc-programme, group-entity-restructuring) already exist and should absorb this meeting's runway/POC/fundraising content instead of leaving it siloed only in decision pages and blockers. Two blocker wikilinks ([[bim-workstream]], [[group-cash-position]]) point at project pages that don't exist. audience: ceo-only is a correct and proportionate label for this content (fundraising terms, shareholder exit, live litigation, named compensation) and the note correctly stays in the visible/tracked tree (sources/meetings, decisions/, projects/, etc.) rather than private/, consistent with the owner directive that ceo-only is an audience filter, not a storage location.
+- Rationale: Spot-checked against the full 2,923-line raw transcript across the hiring, Keppel/OUE, AWM/Hamad, fundraising, lease and finance-checklist segments; every sampled evidence quote and figure (Philippines/Slovakia hires, $3.5M vs $5M raise, Hamad's audit offer and exit, 66:31 mid-sentence cutoff) checked out accurately. The diarisation swap at ~08:00 was independently confirmed from content (pre-swap: Speaker1=Bonaventure/Speaker2=Ann; post-swap: Speaker1=Ann/Speaker2=Bonaventure) and the parser's content-based reattribution is internally consistent, so attribution is trustworthy despite generic Fireflies labels. The main problem is volume: the applier already created 12 standalone decision pages from a single 2026-06-09-finance review. Two are routine status confirmations that duplicate an existing vendor/person page rather than durable company decisions and should be archived in favour of enrichment; one is a real but narrow operational veto that should stay but be linked rather than treated as strategic; the Joyce Woo decision is a direct sequel to an existing August decision and needs cross-linking, not a fresh unrelated page. Several rich project stub pages (capital-raising, singapore-poc-programme, group-entity-restructuring) already exist and should absorb this meeting's runway/POC/fundraising content instead of leaving it siloed only in decision pages and blockers. Two blocker wikilinks ([[bim-workstream]], [[group-cash-position]]) point at project pages that don't exist. audience: ceo-only is a correct and proportionate label for this content (fundraising terms, shareholder exit, live litigation, named compensation) and the note correctly stays in the visible/tracked tree (sources/meetings, decisions/, projects/, etc.) rather than private/, consistent with the owner directive that ceo-only is an audience filter, not a storage location.
 - Transcript coverage: full
 - Applied:
   - linked vendors/monday-com.md to sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md
@@ -289,5 +289,5 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01M349TGNW18HNZMW4T1
 - Review required:
   - person_merge: people/steve.md vs steve-gray.md / steve-grey.md / steve-kramer.md / steve-monaghan.md / steve-monahan.md - This meeting's BIM lead 'Steve' has no surname in the transcript. The vault holds a bare 'steve' stub plus five distinct surnamed Steve stubs. Needs a human or a higher-confidence source to determine which (if any) is the same person before merging.
   - person_merge: people/william.md vs william-aikens.md / william-aitken.md / william-higgins.md - 'William', the consultant who introduced Lord Cecil and Blackstone, has no surname in this transcript and matches three existing surnamed stubs plus the bare one. Cannot be auto-merged.
-  - missing_transcript: sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md - The Fireflies-captured transcript itself stops mid-sentence at 66:31 ('And then Harney's invoices, I don't know what they were.') against a recorded duration of 72.54 minutes. Roughly the last ~6 minutes of Ann's finance checklist (including the unresolved USD 17.5K invoice payment call) is missing from the source capture, not from this parse. The meeting note should keep stating this explicitly rather than implying full coverage.
+  - missing_transcript: sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md - The Fireflies-captured transcript itself stops mid-sentence at 66:31 ('And then Harney's invoices, I don't know what they were.') against a recorded duration of 72.54 minutes. Roughly the last ~6 minutes of Ann's 2026-06-09-finance checklist (including the unresolved USD 17.5K invoice payment call) is missing from the source capture, not from this parse. The meeting note should keep stating this explicitly rather than implying full coverage.
   - other: questions/who-takes-over-fundraising-and-investor-relations-once-joyce-woo-is-move.md - This open question and the move-joyce-woo-out-of-fundraising-role decision both note that all live pipeline relationships (PHG, OUE, CapitaLand, Cool, Genting) run through Bonaventure personally with no successor named. Worth a human check on whether this should also become a blocker on the capital-raising project rather than only a standalone question.

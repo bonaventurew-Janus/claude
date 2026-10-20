@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-The group agreed to add an embedded AI-fluent builder under Andrew Soane in marketing as additional headcount, with the intention of replicating the pattern in every function. Bonaventure's condition is that strategy and content stay with Andrew and only production moves. If Andrew pushes strategy and content down to the new hire, the role becomes a duplicate of his own and the headcount creates redundancy rather than throughput; the answer also defines the template before the pattern is copied into HR, finance and product.
+The group agreed to add an embedded AI-fluent builder under Andrew Soane in marketing as additional headcount, with the intention of replicating the pattern in every function. Bonaventure's condition is that strategy and content stay with Andrew and only production moves. If Andrew pushes strategy and content down to the new hire, the role becomes a duplicate of his own and the headcount creates redundancy rather than throughput; the answer also defines the template before the pattern is copied into HR, 2026-06-09-finance and product.
 
 ## Why This Matters
 
-If Andrew pushes strategy and content down to the new hire, the role becomes a duplicate of his own and the headcount creates redundancy rather than throughput; the answer also defines the template before the pattern is copied into HR, finance and product.
+If Andrew pushes strategy and content down to the new hire, the role becomes a duplicate of his own and the headcount creates redundancy rather than throughput; the answer also defines the template before the pattern is copied into HR, 2026-06-09-finance and product.
 
 ## Evidence
 

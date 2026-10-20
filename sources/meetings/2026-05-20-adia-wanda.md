@@ -28,7 +28,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rosa]
 people_binding_sha: d8489261db30b018
 reparse_requested: people-labels
-digest_body_sha: abbea316edcb5afa
+digest_body_sha: a6be716786804643
 ---
 
 # ADIA / Wanda Investment Committee Pack Review
@@ -163,7 +163,7 @@ Bonaventure Wong and Andrew Soane walked through the two halves of the combined 
 
 - The $900M in the deck is capital-valuation uplift derived from the capitalisation rate, not portfolio savings; the actual operating savings are 213M yuan, about $46M. (stated by @andrew-soane)
 - At 90 days into the Wanda deployment the pilot has produced roughly 10% savings on HVAC and chillers, a high equipment risk detection rate, and a large reduction in reporting time. (stated by @andrew-soane)
-- Persagy's deployment started in MEP and PLC but is scoped to run across Wanda's whole value chain, including leasing, finance, budget, rent and risk control, via AI agents talking to existing and legacy systems. (stated by @andrew-soane)
+- Persagy's deployment started in MEP and PLC but is scoped to run across Wanda's whole value chain, including leasing, 2026-06-09-finance, budget, rent and risk control, via AI agents talking to existing and legacy systems. (stated by @andrew-soane)
 - A building ontology is reusable across buildings, so each deployment adds to a larger shared ontology rather than starting from scratch. (stated by @bonaventure-wong; confidence: medium)
 - Investment committees and LPs care about ESG because of reporting and compliance obligations — including sovereign-fund and Paris Accord commitments — rather than because they manage sustainability directly. (stated by @bonaventure-wong)
 - Quarterly or slower reporting cadence left Middle East operators reacting to stale information during the energy crisis, when the decisions available were hedging and forward electricity purchasing. (stated by @bonaventure-wong; confidence: medium)

@@ -17,7 +17,7 @@ related: [singapore-bank-account, 2026-05-21-singapore-market-entry-readiness-re
 
 ## Definition
 
-A reusable checklist/template Janus builds once and duplicates for every new market entity -- covering finance (banking, cost-recovery fee model, budgets), legal (NDAs, data-transfer agreements, board resolutions), IT, HR, operations, commercial, and marketing -- so that standing up a new country entity only requires market-specific tailoring rather than rebuilding each function from scratch.
+A reusable checklist/template Janus builds once and duplicates for every new market entity -- covering 2026-06-09-finance (banking, cost-recovery fee model, budgets), legal (NDAs, data-transfer agreements, board resolutions), IT, HR, operations, commercial, and marketing -- so that standing up a new country entity only requires market-specific tailoring rather than rebuilding each function from scratch.
 
 ## Why This Matters
 
@@ -26,7 +26,7 @@ Janus is deliberately expanding market-by-market (Singapore, UK, and beyond), an
 ## Janus Examples
 
 - In the 2026-05-22 Bonaventure/Andrew meeting, they agreed to 'build out a reusable company set up in a box checklist (people, messaging, website, materials) to standardize entry into each new market', with Andrew working through it and Joyce Woo as the receiving owner.
-- The 2026-06-04 'Singapore Setup in a Box' meeting walked Joyce Woo (incoming Singapore CEO) line-by-line through the tracker across finance, legal, IT, HR, operations, commercial and marketing, explicitly aiming to 'build a reusable setup in a box template ... duplicated across every new market'.
+- The 2026-06-04 'Singapore Setup in a Box' meeting walked Joyce Woo (incoming Singapore CEO) line-by-line through the tracker across 2026-06-09-finance, legal, IT, HR, operations, commercial and marketing, explicitly aiming to 'build a reusable setup in a box template ... duplicated across every new market'.
 - By 2026-07-10, the checklist is referenced as an established, Monday-tracked project ('Company In A Box', 'Singapore Entity Setup') with Joyce Woo building a Singapore-specific project plan against it.
 
 ## Evidence

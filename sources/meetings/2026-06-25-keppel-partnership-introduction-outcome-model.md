@@ -91,7 +91,7 @@ First full introduction meeting between Janus Digital's leadership (Bonaventure 
 
 ## Findings
 
-- Janus Digital is fully decoupled from Persagy on ownership, finance and territory: it holds every market outside China, Hong Kong and Macau, has no legal connection to the sister company, and has only Middle Eastern investors - a deliberate geopolitical hedge for key accounts. (stated by @bonaventure-wong)
+- Janus Digital is fully decoupled from Persagy on ownership, 2026-06-09-finance and territory: it holds every market outside China, Hong Kong and Macau, has no legal connection to the sister company, and has only Middle Eastern investors - a deliberate geopolitical hedge for key accounts. (stated by @bonaventure-wong)
 - Continuity is the reassurance that lands with Keppel: the delivery team on the KSC POC is the same team they worked with under Persagy, now employed by Janus Digital, and the weekly project meetings continue unchanged. (stated by @bonaventure-wong)
 - The existing Keppel South Central POC was bought on the old Persagy model - Keppel paid a fee up front and took delivery of the system - so nothing in the current engagement tests outcome-based pricing. (stated by @wong-liang)
 - Keppel South Central has all IoT and systems installed but is not yet running the data, because Keppel must obtain its green certification - a few months out - before any changes are made to the building's systems. (stated by @wong-liang)

@@ -19,7 +19,7 @@ stub_fill_body_sha: 39d6293584f1ce45
 
 ## Goal
 
-Stand up the Janus Digital Singapore legal entity — legal, finance, HR, IT, operations, commercial and marketing workstreams — as a reusable 'setup in a box' template (spending matrix, approval workflows, policies) that can be duplicated for every future market entry.
+Stand up the Janus Digital Singapore legal entity — legal, 2026-06-09-finance, HR, IT, operations, commercial and marketing workstreams — as a reusable 'setup in a box' template (spending matrix, approval workflows, policies) that can be duplicated for every future market entry.
 
 ## Key decisions
 

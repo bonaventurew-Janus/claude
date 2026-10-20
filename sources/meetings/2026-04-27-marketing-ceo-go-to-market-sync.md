@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-09-28T08:19:29Z"
 parser_version: 5
 summary: "Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across three threads: go-to-market sequencing, the design-agency RFP, and whether Janus needs a CRM"
-topics: [go-to-market, singapore-market, roundhill-fairfax, design-agency-rfp, crm-decision, ai-native, iso-governance, market-readiness]
+topics: [go-to-market, 2026-05-05-singapore-market, roundhill-fairfax, design-agency-rfp, crm-decision, ai-native, iso-governance, market-readiness]
 decisions: [singapore-as-primary-market, gate-uk-expansion-on-michael-bruck-confirmation, design-agency-choice-delegated-with-three-quote-documentation, hold-crm-vendor-process-pending-ceo-marketing-session]
 action_items_count: 6
 confidence_overall: high
@@ -41,7 +41,7 @@ people_review: pending
 
 ## Summary
 
-Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across three threads: go-to-market sequencing, the design-agency RFP, and whether Janus needs a CRM. On go-to-market they closed on Singapore as the primary market now that the Keppel POC is finished, with ADIA second and UK/Roundhill deliberately slowed: Bonaventure will not take a UK client until Michael Bruck personally confirms intent, because Janus has no UK team, its Singapore staff cannot easily get UK visas, and the regulatory and compliance setup is incomplete. On the agency RFP, Andrew explained he briefed five agencies, evaluated structured proposals, declined three and shortlisted two (15,000 GBP and 21,000 GBP, both 50% upfront); Bonaventure delegated the creative choice entirely to Andrew but required three itemised like-for-like quotes be filed with Ann Greed for ISO governance and audit before finance pays. The sharpest exchange was on CRM: Andrew wants a single source of truth across accounts, decision-makers and engagement history and has six candidate vendors ready for a Claude-assisted shortlist, while Bonaventure argued Janus's own AI-native stack (Slack as hub, Fireflies as capture, internal agents that auto-update whatever system of record is chosen) should be the source of truth and that HubSpot and Pipedrive are functionally awkward. They agreed to hold the CRM vendor process for a week and settle direction in a two-person sit-down in Dubai next Monday, explicitly excluding Michael to avoid a three-hour scope expansion. Left unresolved: whether Janus needs a traditional CRM at all, whether Singapore needs an in-country marketing hire or just communications, whether brand identity can be produced in-house with AI, and whether Roundhill and the Roger Reuben side could coexist as clients.
+Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across three threads: go-to-market sequencing, the design-agency RFP, and whether Janus needs a CRM. On go-to-market they closed on Singapore as the primary market now that the Keppel POC is finished, with ADIA second and UK/Roundhill deliberately slowed: Bonaventure will not take a UK client until Michael Bruck personally confirms intent, because Janus has no UK team, its Singapore staff cannot easily get UK visas, and the regulatory and compliance setup is incomplete. On the agency RFP, Andrew explained he briefed five agencies, evaluated structured proposals, declined three and shortlisted two (15,000 GBP and 21,000 GBP, both 50% upfront); Bonaventure delegated the creative choice entirely to Andrew but required three itemised like-for-like quotes be filed with Ann Greed for ISO governance and audit before 2026-06-09-finance pays. The sharpest exchange was on CRM: Andrew wants a single source of truth across accounts, decision-makers and engagement history and has six candidate vendors ready for a Claude-assisted shortlist, while Bonaventure argued Janus's own AI-native stack (Slack as hub, Fireflies as capture, internal agents that auto-update whatever system of record is chosen) should be the source of truth and that HubSpot and Pipedrive are functionally awkward. They agreed to hold the CRM vendor process for a week and settle direction in a two-person sit-down in Dubai next Monday, explicitly excluding Michael to avoid a three-hour scope expansion. Left unresolved: whether Janus needs a traditional CRM at all, whether Singapore needs an in-country marketing hire or just communications, whether brand identity can be produced in-house with AI, and whether Roundhill and the Roger Reuben side could coexist as clients.
 
 ## Decisions
 
@@ -55,7 +55,7 @@ Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across
 - [ ] @andrew-soane Compile three itemised like-for-like agency quotes and send to Ann Greed (raised by @bonaventure-wong)
   - Why: Finance cannot sign off or pay the brand-identity agency without a documented like-for-like quote comparison. Bonaventure was clear the requirement is ISO governance and audit evidence, not a re-tender - the agency choice itself stays with Andrew.
   - Definition of done: Ann Greed has a single document showing three agencies with itemised like-for-like line items and prices, and confirms it is enough to raise payment.
-  - Depends / related: Depends on Ann Greed for finance sign-off and on the priced proposals Andrew already holds from the five briefed agencies. Related to the brand identity design agency RFP.
+  - Depends / related: Depends on Ann Greed for 2026-06-09-finance sign-off and on the priced proposals Andrew already holds from the five briefed agencies. Related to the brand identity design agency RFP.
   - Owner reasoning: Direct delegation from Bonaventure, accepted by Andrew in first person ('I'll do that. I'll do that.'). Andrew holds the priced proposals from all five agencies he briefed, so he is the only person who can assemble the comparison.
   - Parent task hint: Brand identity design agency RFP
   - Related existing tasks: Design agency RFP / brand identity project
@@ -73,7 +73,7 @@ Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across
 - [ ] @andrew-soane Share one-pager comparing the two finalist agencies with a recommendation (due: 2026-04-29)
   - Why: Bonaventure said he does not have the detail behind the 15,000 versus 21,000 GBP proposals and wants to see what is actually being bought before the spend goes through.
   - Definition of done: Bonaventure has a one-page side-by-side of the two finalists on fit, cost, timelines and IP, ending in Andrew's named recommendation.
-  - Depends / related: Depends on the Tuesday and Wednesday agency calls completing first. Related to the brand identity design agency RFP and to the three-quote finance documentation task.
+  - Depends / related: Depends on the Tuesday and Wednesday agency calls completing first. Related to the brand identity design agency RFP and to the three-quote 2026-06-09-finance documentation task.
   - Owner reasoning: First-person offer by Andrew, tied by him to close of play Wednesday when the agency calls finish; Bonaventure accepted it.
   - Parent task hint: Brand identity design agency RFP
   - Related existing tasks: Design agency RFP / brand identity project
@@ -163,7 +163,7 @@ Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across
 ## Topics
 
 - go-to-market
-- singapore-market
+- 2026-05-05-singapore-market
 - roundhill-fairfax
 - design-agency-rfp
 - crm-decision
@@ -186,7 +186,7 @@ Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across
 - Vendor: [[ocado]] — cited by Andrew as the model for productising in-house infrastructure expertise as consulting revenue
 - Person: [[michael-bruck]] — investor whose personal confirmation gates Fairfax; excluded from the CRM session and kept outside Janus infrastructure
 - Person: [[joyce-woo]] — joins 4 May; unlocks the Keppel Investment relationship and leads Malaysia, Australia and Indonesia expansion
-- Person: [[ann-greed]] — finance owner who must receive the RFQ documentation before paying the agency
+- Person: [[ann-greed]] — 2026-06-09-finance owner who must receive the RFQ documentation before paying the agency
 - Person: [[simon-tarskih]] — ISO lead for the AI-native automation project; meeting Bonaventure the next day
 - Person: [[rosa-wu]] — built a Claude-designed Roundhill dashboard cited as evidence for in-house AI design capability
 - Person: [[william]] — co-engages Michael Bruck with Bonaventure and holds the Philippines real estate network

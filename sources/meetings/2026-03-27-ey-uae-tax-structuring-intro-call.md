@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 28a4026ffe9654a1
 reparse_requested: people-labels
-digest_body_sha: 647a79cae6b227ca
+digest_body_sha: 9af6bcbd556c48ac
 ---
 
 # EY UAE Tax Structuring Intro Call
@@ -39,7 +39,7 @@ digest_body_sha: 647a79cae6b227ca
 
 ## Summary
 
-Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone status, Prashant Bedekar on transfer pricing) to scope corporate tax and entity structuring for Janus Digital before the company templates its structure across roughly ten country entities this year. He laid out the current shape: an ADGM holding company, a DWTC operating entity with about 30 staff, market subsidiaries doing delivery, support and account onboarding only, R&D and IP built by engineers in the UAE, capital raised market by market rather than globally to limit dilution, about 10,000 properties under management running on AWS, and a two-part revenue model of a recurring recovery fee of roughly USD 15,000 per building plus an outcome-based delta of 30% of client savings; global revenue is currently zero because client proof-of-concepts are deliberately delayed until hiring catches up. His core asks were how to book revenue so the free-zone 0% position is preserved when the substance sits in a different entity from the holding company, whether payments collected through a UAE payment gateway count as UAE revenue and how contracts should then attribute the local serving entity, what licensing structure should carry centrally held IP (the holding company owns 100% globally except Hong Kong, China and Macau) down to market subsidiaries with separate investor bases, and what happens to the UAE entity if the company executes its contingency plan and leaves the country. EY's advice was that the 0% rate is not automatic: it requires free-zone registration, qualifying income, arm's-length intercompany pricing, audited financial statements and demonstrable substance, and Gianmaria stressed that qualifying free zone person status must be met from the first year of incorporation and the first tax return, which makes a practical health check plus a possible carve-out of R&D and IP from the holding company the sensible first step. Mohamed warned that moving an IP registration to the UAE without the engineers behind it will very likely push revenue back to the country where the IP was originally developed, and that an auditor plus an assurance-side IFRS revenue-recognition opinion (gross versus net on the outcome share) must precede any tax position, work that belongs to EY's FAS team. Prashant added that Janus can still choose its first taxable period, that incorporation-period costs create a year-one loss whose carry-forward and recharge treatment each carry a tax trigger, and that the hub-and-spoke model needs a straw-man operating model with tax input. Nothing was commissioned: no scope, fee or engagement was agreed, and the revenue-booking, IP licensing, contingency-exit and first-taxable-period questions were all left open. The agreed next step is a follow-up next week with Janus finance lead Ann Greed and an EY FAS representative, with Mohamed reverting the same day or Monday morning to schedule it.
+Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone status, Prashant Bedekar on transfer pricing) to scope corporate tax and entity structuring for Janus Digital before the company templates its structure across roughly ten country entities this year. He laid out the current shape: an ADGM holding company, a DWTC operating entity with about 30 staff, market subsidiaries doing delivery, support and account onboarding only, R&D and IP built by engineers in the UAE, capital raised market by market rather than globally to limit dilution, about 10,000 properties under management running on AWS, and a two-part revenue model of a recurring recovery fee of roughly USD 15,000 per building plus an outcome-based delta of 30% of client savings; global revenue is currently zero because client proof-of-concepts are deliberately delayed until hiring catches up. His core asks were how to book revenue so the free-zone 0% position is preserved when the substance sits in a different entity from the holding company, whether payments collected through a UAE payment gateway count as UAE revenue and how contracts should then attribute the local serving entity, what licensing structure should carry centrally held IP (the holding company owns 100% globally except Hong Kong, China and Macau) down to market subsidiaries with separate investor bases, and what happens to the UAE entity if the company executes its contingency plan and leaves the country. EY's advice was that the 0% rate is not automatic: it requires free-zone registration, qualifying income, arm's-length intercompany pricing, audited financial statements and demonstrable substance, and Gianmaria stressed that qualifying free zone person status must be met from the first year of incorporation and the first tax return, which makes a practical health check plus a possible carve-out of R&D and IP from the holding company the sensible first step. Mohamed warned that moving an IP registration to the UAE without the engineers behind it will very likely push revenue back to the country where the IP was originally developed, and that an auditor plus an assurance-side IFRS revenue-recognition opinion (gross versus net on the outcome share) must precede any tax position, work that belongs to EY's FAS team. Prashant added that Janus can still choose its first taxable period, that incorporation-period costs create a year-one loss whose carry-forward and recharge treatment each carry a tax trigger, and that the hub-and-spoke model needs a straw-man operating model with tax input. Nothing was commissioned: no scope, fee or engagement was agreed, and the revenue-booking, IP licensing, contingency-exit and first-taxable-period questions were all left open. The agreed next step is a follow-up next week with Janus 2026-06-09-finance lead Ann Greed and an EY FAS representative, with Mohamed reverting the same day or Monday morning to schedule it.
 
 ## Decisions
 
@@ -49,15 +49,15 @@ Bonaventure Wong ran a short introductory call with three EY UAE advisers (Moham
 ## Action items
 
 - [ ] @bonaventure-wong Introduce Ann Greed to EY as Janus tax structuring lead
-  - Why: Bonaventure ran the EY call as a scoping overview and said his finance lead would handle the detail. EY cannot progress the free-zone health check or revenue recognition without a Janus finance counterpart.
+  - Why: Bonaventure ran the EY call as a scoping overview and said his 2026-06-09-finance lead would handle the detail. EY cannot progress the free-zone health check or revenue recognition without a Janus 2026-06-09-finance counterpart.
   - Definition of done: Introduction email sent to Mohamed Araji, Gianmaria Favaloro and Prashant Bedekar at EY with Ann Greed copied and named as lead on the tax structuring workstream.
   - Depends / related: Depends on Ann Greed picking up the workstream. Related to the EY follow-up session in the week of 30 March 2026.
   - Owner reasoning: First-person commitment by Bonaventure in the closing exchange of the call; he was also the only Janus participant, so no one else could make the introduction.
   - Parent task hint: Janus Digital UAE tax and entity structuring workstream
   - Dedupe search terms: Ann Greed, EY, tax structuring, introduction email
   - Evidence: bonaventure: I'll circulate an intro with Anne. She's taking the lead on this.
-- [ ] @Mohamed Araji (EY) Schedule EY follow-up session with Janus finance for week of 30 March (due: 2026-03-30; raised by @mohamed-araji)
-  - Why: The 27 March intro call covered background only. All substantive tax, transfer pricing and revenue recognition questions were deferred to a follow-up with Janus finance and EY FAS present.
+- [ ] @Mohamed Araji (EY) Schedule EY follow-up session with Janus 2026-06-09-finance for week of 30 March (due: 2026-03-30; raised by @mohamed-araji)
+  - Why: The 27 March intro call covered background only. All substantive tax, transfer pricing and revenue recognition questions were deferred to a follow-up with Janus 2026-06-09-finance and EY FAS present.
   - Definition of done: EY proposes a date and attendee list for the follow-up session in the week of 30 March 2026 and Janus confirms it.
   - Depends / related: Owner is external (Mohamed Araji, EY). Depends on the Ann Greed introduction and EY FAS availability.
   - Owner reasoning: Explicit first-person commitment by Mohamed on behalf of EY at the close of the call, including the timing. assignee_slug is null because EY advisers are external and not on the Janus roster; the Janus-side dependency is Bonaventure's availability.
@@ -69,13 +69,13 @@ Bonaventure Wong ran a short introductory call with three EY UAE advisers (Moham
   - Definition of done: A named EY FAS representative appears on the follow-up meeting invitation.
   - Depends / related: Owners are external EY staff (Prashant Bedekar, Gianmaria Favaloro). Sub-item of the EY follow-up scheduling task.
   - Owner reasoning: Direct delegation by Mohamed to Prashant and Gianmaria by name (Fireflies renders Gianmaria as Janma and FAS as FAST). Owners are external EY staff with no roster slug, so assignee_slug is null; on the Janus side this is tracked as a dependency of the follow-up meeting.
-  - Parent task hint: Schedule EY follow-up session with Janus finance for week of 30 March
+  - Parent task hint: Schedule EY follow-up session with Janus 2026-06-09-finance for week of 30 March
   - Dedupe search terms: EY FAS, IFRS revenue recognition, financial accounting advisory, follow-up attendee
   - Evidence: Mohamed W Araji: let's get somebody from the FAST team to to join that meeting because it will be very, very fruitful.
 
 ## 🎯 This week
 
-- @bonaventure-wong Bring the Janus finance team into the EY conversation next week, either by EY visiting Janus or Janus visiting EY, so the detail can be worked rather than the overview. (raised by @mohamed-araji)
+- @bonaventure-wong Bring the Janus 2026-06-09-finance team into the EY conversation next week, either by EY visiting Janus or Janus visiting EY, so the detail can be worked rather than the overview. (raised by @mohamed-araji)
 - @EY (Mohamed Araji) Read the Janus Digital company overview link Bonaventure sent shortly before the call so EY arrives at the follow-up with informed questions about the business model. (raised by @mohamed-araji)
 
 ## 🏔️ Long horizon
@@ -142,7 +142,7 @@ Bonaventure Wong ran a short introductory call with three EY UAE advisers (Moham
 - Vendor: [[aws]] — cloud platform per market for the SaaS product
 - Vendor: [[adia]] — client engagement whose portfolio sits in a territory without Janus rights, pausing UAE revenue centralisation
 - Vendor: [[keppel]] — named as the key account in Singapore, the group's largest market presence
-- Person: [[ann-greed]] — Janus finance lead to be introduced to EY as owner of the tax structuring workstream
+- Person: [[ann-greed]] — Janus 2026-06-09-finance lead to be introduced to EY as owner of the tax structuring workstream
 - Project: [[group-entity-restructuring]] — the holding/subsidiary and IP carve-out questions discussed belong to this workstream
 - Project: [[capital-raising]] — per-market capital raising with separate investors was raised as a constraint on transfer pricing
 

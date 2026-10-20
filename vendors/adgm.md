@@ -25,7 +25,7 @@ In the 2026-06-03 call with [[nelsons-legal]] (Joss Morris), ADGM came up as the
 
 ## Status
 
-As of 2026-07-12, still at evaluation stage — no ADGM entity has been confirmed as formed in either source. Open questions from both advisory calls remain unresolved: which UAE operating company or asset the ADGM holding entities must connect to, where group IP should be held, and which onshore lead counsel will coordinate the restructuring, shareholders-agreement and listing workstreams (raised by @joss-morris). [[ann-greed]], Janus's finance lead (ex-PwC Cayman), is named as owner of the tax-structuring workstream on the Janus side.
+As of 2026-07-12, still at evaluation stage — no ADGM entity has been confirmed as formed in either source. Open questions from both advisory calls remain unresolved: which UAE operating company or asset the ADGM holding entities must connect to, where group IP should be held, and which onshore lead counsel will coordinate the restructuring, shareholders-agreement and listing workstreams (raised by @joss-morris). [[ann-greed]], Janus's 2026-06-09-finance lead (ex-PwC Cayman), is named as owner of the tax-structuring workstream on the Janus side.
 
 ## Notes
 
