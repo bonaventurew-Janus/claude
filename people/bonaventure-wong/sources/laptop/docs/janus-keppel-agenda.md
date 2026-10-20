@@ -17,7 +17,7 @@ extracted_at: '2026-06-18T08:10:46Z'
 language: en
 sensitivity_reason: "Earlier version of the Janus–Keppel first-introduction agenda; same structure and sensitivity profile as the June 25 variant — standard client meeting work product."
 ---
-> **Related:** [[keppel]], [[keppel-poc]], [[wong-liang]], [[singapore-market]]
+> **Related:** [[keppel]], [[keppel-poc]], [[wong-liang]], [[2026-05-05-singapore-market]]
 
 # JANUS-KEPPEL AGENDA
 

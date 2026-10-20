@@ -23,7 +23,7 @@ Person stub. Surname not given in available sources.
 
 ## Role
 
-Infrastructure and cybersecurity lead, joining Janus remotely from 1 October 2026 (as of the 2026-09-22 CEO finance review, this was a forward-looking onboarding plan rather than a confirmed start).
+Infrastructure and cybersecurity lead, joining Janus remotely from 1 October 2026 (as of the 2026-09-22 CEO 2026-06-09-finance review, this was a forward-looking onboarding plan rather than a confirmed start).
 
 ## Org / affiliation
 

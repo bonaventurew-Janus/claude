@@ -25,7 +25,7 @@ Partner at 71 Capital and former General Counsel of DBS Bank. Not a Janus Digita
 
 Org/affiliation: 71 Capital (partner); previously General Counsel at DBS Bank.
 
-What she does: brings a legal/finance background plus a Singapore and Asia-Pac investor and corporate network — for example, offering to reach out to a capital-markets banker contact about Singapore real-estate groups.
+What she does: brings a legal/2026-06-09-finance background plus a Singapore and Asia-Pac investor and corporate network — for example, offering to reach out to a capital-markets banker contact about Singapore real-estate groups.
 
 How Janus interacts with her: she is a recurring participant in Janus Digital's Singapore market-entry and leadership discussions — the 2025-11-17 Janus Digital group meeting, the 2025-12-02 global Singapore strategy session, the 2025-12-08 transition sync, and the 2025-12-11 Singapore offsite (entity/investor strategy and AI tooling policy). Action items touching her include: chasing Basim's signature on the 16-desk Singapore office lease; requesting the current Singapore business plan be resent to her; recommending Janus start Singapore entity incorporation before the country lead joins; researching Hong Leong and Far East group holdings across Singapore and Malaysia (relevant to the one-partner-per-market decision); and being the recipient of Rosa Wu's visa/relocation documents to help start the UAE visa process.
 

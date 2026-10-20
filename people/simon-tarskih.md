@@ -19,7 +19,7 @@ stub_fill_body_sha: e773637c79fe8090
 
 ## Role
 
-Head of ISO / management-systems lead, reporting directly to CEO Bonaventure Wong; sat on the legal & compliance side of the org (as of 2026-05-12 finance headcount review). Brought in as an external ISO/management-system consultant and candidate, assessed on 2026-03-27, then formally offered the role and relocated to Dubai following that assessment.
+Head of ISO / management-systems lead, reporting directly to CEO Bonaventure Wong; sat on the legal & compliance side of the org (as of 2026-05-12 2026-06-09-finance headcount review). Brought in as an external ISO/management-system consultant and candidate, assessed on 2026-03-27, then formally offered the role and relocated to Dubai following that assessment.
 
 ## Context
 

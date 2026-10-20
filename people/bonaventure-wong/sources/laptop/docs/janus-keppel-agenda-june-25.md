@@ -17,7 +17,7 @@ extracted_at: '2026-06-18T08:10:46Z'
 language: en
 sensitivity_reason: "Client meeting agenda for first Janus–Keppel introduction; marked private and confidential but contains only standard pitch/meeting structure with no personal PII or undisclosed commercial terms."
 ---
-> **Related:** [[keppel]], [[keppel-poc]], [[wong-liang]], [[singapore-market]]
+> **Related:** [[keppel]], [[keppel-poc]], [[wong-liang]], [[2026-05-05-singapore-market]]
 
 # JANUS-KEPPEL AGENDA JUne 25
 

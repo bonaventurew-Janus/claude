@@ -30,7 +30,7 @@ Ignite Selection (external recruitment agency), engaged by Janus as a third-part
 
 ## What they do
 
-As of 2026-04-21, Emmanuel sources and coordinates candidates for Janus's executive and finance hiring. He originated the introduction that brought Chief Commercial Officer candidate Brian Mort into process — Brian told the panel directly that "when Emmanuel called me and talked to me about it" is what drew him to consider the role even though he wasn't job-hunting. Separately, Emmanuel coordinated the search that produced Associate Investment Banker candidate Wayne Ang. He attended both first-round interviews (2026-04-08 for Brian Mort, 2026-04-21 for Wayne Ang) as the recruiter-of-record; neither reviewed transcript excerpt shows him speaking.
+As of 2026-04-21, Emmanuel sources and coordinates candidates for Janus's executive and 2026-06-09-finance hiring. He originated the introduction that brought Chief Commercial Officer candidate Brian Mort into process — Brian told the panel directly that "when Emmanuel called me and talked to me about it" is what drew him to consider the role even though he wasn't job-hunting. Separately, Emmanuel coordinated the search that produced Associate Investment Banker candidate Wayne Ang. He attended both first-round interviews (2026-04-08 for Brian Mort, 2026-04-21 for Wayne Ang) as the recruiter-of-record; neither reviewed transcript excerpt shows him speaking.
 
 ## Janus context
 
