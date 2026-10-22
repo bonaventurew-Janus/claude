@@ -48,7 +48,7 @@ The investor white paper is Janus's primary fundraising and positioning document
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
-- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

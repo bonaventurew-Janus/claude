@@ -40,4 +40,4 @@ The candidate could have used AI to produce the 17-page written answers; the liv
 
 ## Sources
 
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

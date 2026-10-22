@@ -38,4 +38,4 @@ Bonaventure clarified that budget sync decisions belong with Finance. IT needs t
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[sources/meetings/2026-06-09-it-meeting|2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

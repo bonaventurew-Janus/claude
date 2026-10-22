@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:56.197795+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
-related: []
+related: [prime-radiant]
 ---
 
 # How should Prime Radiant interlink with the brand and deck-building skills so house style and company knowledge stay in sync?

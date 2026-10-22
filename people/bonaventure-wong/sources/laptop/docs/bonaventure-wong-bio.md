@@ -283,7 +283,7 @@ essential for global scaling.
 
 
 
-Before entering 2026-06-09-finance, Bonaventure demonstrated his entrepreneurial
+Before entering finance, Bonaventure demonstrated his entrepreneurial
 
 instincts by co-founding two pioneering telecom startups:
 
@@ -307,7 +307,7 @@ instincts by co-founding two pioneering telecom startups:
 
 
 
-This combination of deep tech entrepreneurship and institutional 2026-06-09-finance
+This combination of deep tech entrepreneurship and institutional finance
 
 discipline now drives Janus's mission to revolutionise building
 

@@ -39,4 +39,4 @@ Bonaventure judged that the value Janus creates sits in the buildings and the op
 
 ## Sources
 
-- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[sources/meetings/2026-09-28-singapore-market-entry-capital-update|2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`

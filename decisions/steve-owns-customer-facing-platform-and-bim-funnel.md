@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ Customer onboarding for BIM runs through the platform interface, so splitting BI
 
 ## Sources
 
-- [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

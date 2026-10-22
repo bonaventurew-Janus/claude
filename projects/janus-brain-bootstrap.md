@@ -43,4 +43,4 @@ As of 2026-08-11, the rollout to the training team is blocked: [[jehad-altoutou]
 
 ## Sources
 
-- [[2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
+- [[sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync|2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`

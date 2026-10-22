@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:33.794691+00:00"
 captured_by: bonaventure-wong
 raised_by: m-meyer
 sources: [2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
-related: []
+related: [keppel-south-central]
 ---
 
 # What is the minimum metering, BMS and connectivity baseline a retrofit building must already have before Janus's digital twin can run without on-site rewiring or client capex?

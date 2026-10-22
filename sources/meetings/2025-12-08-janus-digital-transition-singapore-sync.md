@@ -22,6 +22,7 @@ action_items_count: 8
 confidence_overall: medium
 original_title: Janus Digital Group Meeting
 people_review: pending
+related: [p-to-j-transition]
 ---
 
 # Janus Digital Transition and Singapore Trip Sync

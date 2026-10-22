@@ -21,7 +21,7 @@ decisions: [design-platform-to-regulated-financial-institution-bar, enter-keppel
 action_items_count: 4
 confidence_overall: high
 original_title: CTO update
-related: [2026-07-28-cto-update, 2026-08-18-cto-update]
+related: [2026-07-28-cto-update, 2026-08-18-cto-update, data-sovereignty]
 parent_meeting: 2026-07-28-cto-update
 child_meetings: [2026-08-18-cto-update]
 ---

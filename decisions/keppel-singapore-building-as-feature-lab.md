@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ The current Keppel POC exercises only around 1-2% of platform capability, so a s
 
 ## Sources
 
-- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`
+- [[sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model|2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

@@ -10,7 +10,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [morgan-stanley]
 audience: department
 captured_by: bonaventure-wong
 confidence: 0.92
@@ -40,4 +40,4 @@ PAG is actively pushing the deal through; Morgan Stanley access is a bonus via E
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|2026-06-16-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md`

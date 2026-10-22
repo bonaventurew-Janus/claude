@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: [claude, notebooklm]
+related: [claude, notebooklm, claude-projects]
 confidence: high
 ---
 

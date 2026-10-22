@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [certification-programme, prime-radiant, engineer-certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Prime Radiant was not in the budget, so attaching it to revenue-bearing certific
 
 ## Sources
 
-- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
+- [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`

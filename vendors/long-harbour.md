@@ -32,9 +32,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
-- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
-- [[2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`
+- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
+- [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting|2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`
 
 ---
 

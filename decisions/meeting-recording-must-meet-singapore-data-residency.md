@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [fireflies]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The meeting intelligence layer is becoming a service Janus sells to clients who 
 
 ## Sources
 
-- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

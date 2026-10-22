@@ -21,7 +21,7 @@ decisions: [pause-middle-east-focus-uk-singapore]
 action_items_count: 2
 confidence_overall: high
 original_title: Rhc
-related: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
+related: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, round-hill-capital, uk-market-entry]
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 1

@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: Janus Intro
 people_review: pending
+related: [capital-raising, blackstone]
 ---
 
 # Janus Pitch to M Meyer for Real-Estate Introductions

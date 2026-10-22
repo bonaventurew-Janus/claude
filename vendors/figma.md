@@ -19,7 +19,7 @@ Figma was ultimately rejected for that role because it has no textual representa
 
 ## Sources
 
-- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
-- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
-- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
+- [[sources/meetings/2026-04-27-ceo-ai-native-iso-strategy|2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
+- [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[sources/meetings/2026-04-29-joyce-call|2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

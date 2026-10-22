@@ -27,6 +27,7 @@ meeting_qa_score: 0.82
 meeting_qa_blocked_on: missing_transcript
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
+related: [keppel-key-account, fireflies]
 ---
 
 # Asia REIT Pipeline and Keppel Key Account Review

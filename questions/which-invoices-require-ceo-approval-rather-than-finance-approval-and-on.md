@@ -1,6 +1,6 @@
 ---
 type: question
-title: "Which invoices require CEO approval rather than 2026-06-09-finance approval, and on what ca"
+title: "Which invoices require CEO approval rather than finance approval, and on what ca"
 slug: which-invoices-require-ceo-approval-rather-than-finance-approval-and-on
 created: 2026-06-09
 status: open
@@ -12,7 +12,7 @@ sources: [2026-06-09-finance]
 related: []
 ---
 
-# Which invoices require CEO approval rather than 2026-06-09-finance approval, and on what cadence should approvals and payment runs be batched?
+# Which invoices require CEO approval rather than finance approval, and on what cadence should approvals and payment runs be batched?
 
 ## Context
 

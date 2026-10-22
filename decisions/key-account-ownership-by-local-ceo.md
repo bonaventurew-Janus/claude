@@ -38,5 +38,5 @@ The business is B2B relationship management, not product sales, so the entity cl
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
-- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.370530+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [google-drive, prime-radiant]
 ---
 
 # What mechanism will grant departments access to the shared centralised knowledge vault alongside their own local vault?

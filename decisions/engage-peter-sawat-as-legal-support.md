@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md]
-related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, mubadala]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ The China mandate begins with an NDA and moves into a commercial and legal struc
 
 ## Sources
 
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`

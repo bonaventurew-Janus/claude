@@ -38,4 +38,4 @@ Bonaventure tied the role explicitly to the Singapore strategy: becoming a compl
 
 ## Sources
 
-- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+- [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`

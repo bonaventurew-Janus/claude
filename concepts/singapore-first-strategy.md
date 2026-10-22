@@ -40,5 +40,5 @@ It is a standing prioritization rule invoked repeatedly across delivery, marketi
 
 ## Sources
 
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
-- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

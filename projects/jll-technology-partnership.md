@@ -47,6 +47,6 @@ Position Janus as JLL's AI/data technology partner — cleaning JLL's uncleaned 
 
 ## Sources
 
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority|2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch|2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

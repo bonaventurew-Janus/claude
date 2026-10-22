@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:53.735334+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-south-point-poc-collateral-review]
-related: []
+related: [prime-radiant]
 ---
 
 # Is the Janus AI model a separate product from the platform, or are they one offering?

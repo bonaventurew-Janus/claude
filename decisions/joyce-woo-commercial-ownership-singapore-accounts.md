@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Having a domestic owner in the same time zone who can meet counterparties face t
 
 ## Sources
 
-- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`

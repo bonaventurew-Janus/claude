@@ -41,5 +41,5 @@ Stand up certification and ecosystem-partnering as its own P&L line: train and c
 
 ## Sources
 
-- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
-- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
+- [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`

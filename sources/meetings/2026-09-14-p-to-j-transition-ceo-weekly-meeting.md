@@ -21,7 +21,7 @@ decisions: [keppel-nda-scope-singapore-entity-only, bim-as-sole-engineering-prio
 action_items_count: 6
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-09-07-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-09-07-p-to-j-transition-ceo-weekly-meeting, p-to-j-transition, keppel]
 child_meetings: [2026-09-07-p-to-j-transition-ceo-weekly-meeting]
 people_review: pending
 ---

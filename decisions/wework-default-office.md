@@ -38,4 +38,4 @@ Leadership cannot be present in ten countries simultaneously and does not need t
 
 ## Sources
 
-- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+- [[sources/meetings/2026-06-10-two-pillar-organisational-strategy|2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

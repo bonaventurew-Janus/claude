@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:00.922086+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [artefact, xero, airwallex]
 ---
 
 # What is Artefact's actual quality of output, and which billing and payment platforms does it ingest from, specifically does it support Airwallex?
@@ -28,7 +28,7 @@ It is the first live test of the buy-the-layer-rather-than-build-the-agents post
 
 ## Expected Answer
 
-A registry evaluation entry with vendor-confirmed platform coverage and a hands-on output-quality assessment against real Janus 2026-06-09-finance data.
+A registry evaluation entry with vendor-confirmed platform coverage and a hands-on output-quality assessment against real Janus finance data.
 
 ## Answer
 

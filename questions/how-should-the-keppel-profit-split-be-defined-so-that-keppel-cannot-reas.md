@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:09.363154+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-27-ceo-day-prime-radiant-keppel-hr-website]
-related: []
+related: [keppel]
 ---
 
 # How should the Keppel profit split be defined so that Keppel cannot reasonably claim the platform value as its own contribution?

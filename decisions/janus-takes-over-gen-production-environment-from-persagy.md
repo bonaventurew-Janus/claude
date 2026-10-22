@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [persagy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Persagy engineers currently have hands on a production environment that Janus is
 
 ## Sources
 
-- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

@@ -35,7 +35,7 @@ Vendor stub sourced from a single mention.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
+- [[sources/meetings/2026-03-27-iso-standards-role-candidate-assessment|2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
 
 ---
 

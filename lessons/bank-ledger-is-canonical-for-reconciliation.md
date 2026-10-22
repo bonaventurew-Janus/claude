@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-09-finance]
-related: [stay-on-xero, ann-owns-xero-connection, disable-airwallex-bill-import, xero-entity-setup]
+related: [stay-on-xero, ann-owns-xero-connection, disable-airwallex-bill-import, xero-entity-setup, xero, airwallex]
 confidence: high
 ---
 
@@ -22,7 +22,7 @@ Several of the reconciliation queries were artefacts of a broken Xero/Airwallex 
 
 ## Why it matters
 
-The pair spent a large share of a 58-minute CEO/2026-06-09-finance call chasing entries that did not exist in the bank, and a failed sync can equally hide real transactions from the books, which is an audit risk rather than just wasted time.
+The pair spent a large share of a 58-minute CEO/finance call chasing entries that did not exist in the bank, and a failed sync can equally hide real transactions from the books, which is an audit risk rather than just wasted time.
 
 ## The pattern
 

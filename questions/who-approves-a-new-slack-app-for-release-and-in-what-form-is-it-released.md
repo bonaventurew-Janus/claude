@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:49.544929+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-25-it-meeting]
-related: []
+related: [slack]
 ---
 
 # Who approves a new Slack app for release, and in what form is it released - a channel post, a workspace-wide app, or an app scoped to specific channels?

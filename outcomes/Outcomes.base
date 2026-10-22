@@ -6,8 +6,8 @@ properties:
     displayName: Report
   period:
     displayName: Period
-  person:
-    displayName: Person
+  department:
+    displayName: Department
   outcomes_report:
     displayName: Kind
   achievements_count:
@@ -27,7 +27,7 @@ views:
       - file.name
       - outcomes_report
       - period
-      - person
+      - department
       - achievements_count
       - decisions_count
       - meetings_count

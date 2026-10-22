@@ -21,7 +21,7 @@ This project is currently blocked: Rosa cannot accurately reproduce the material
 
 ## Sources
 
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting|2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`

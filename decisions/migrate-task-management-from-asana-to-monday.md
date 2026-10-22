@@ -4,12 +4,12 @@ title: Complete the Asana to Monday.com migration and connect it to the meeting-
 slug: migrate-task-management-from-asana-to-monday
 created: 2026-06-24
 updated: 2026-06-24
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-06-24-company-townhall-singapore-market-hiring, 2026-06-08-townhall]
-related: []
+related: [asana]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,5 +38,5 @@ Monday.com is already the live system and the Asana transfer was confirmed to be
 
 ## Sources
 
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
-- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[sources/meetings/2026-06-08-townhall|2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

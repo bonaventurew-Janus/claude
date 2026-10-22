@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:50.113596+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
-related: []
+related: [capital-raising]
 ---
 
 # How should a pre-revenue Janus be valued, and what ARR milestones and IPO roadmap should sit behind the per-market raises and the planned dual listing?

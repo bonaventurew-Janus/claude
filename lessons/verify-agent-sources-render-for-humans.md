@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: jehad-altoutou
 sources: [2026-08-31-ai-native-ceo]
-related: [prime-radiant, airwallex]
+related: [prime-radiant, airwallex, accessify]
 confidence: high
 ---
 

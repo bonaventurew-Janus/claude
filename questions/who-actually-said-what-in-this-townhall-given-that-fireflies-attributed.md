@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:28.569319+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: []
+related: [fireflies]
 ---
 
 # Who actually said what in this townhall, given that Fireflies attributed almost the entire meeting to the Dubai conference-room account?

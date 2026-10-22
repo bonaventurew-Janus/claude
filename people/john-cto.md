@@ -37,7 +37,7 @@ As of 2026-07-20 through 2026-08-03, John appears repeatedly in the weekly Persa
 - Rosa needs to agree the test-environment build with him (no test environment currently exists; changes go straight to production).
 - Rosa is to send him the phase-two hardening and cloud-optimisation list for Singapore for his confirmation.
 - He proposed the short-lived AWS CloudWatch monitoring trial (~US$300 spend before it was cancelled in favour of a self-built, Slack-wired monitoring stack), and Bonaventure Wong asked that any no-upfront AWS savings-plan option be validated with him before committing.
-In the 2026-07-10 2026-06-09-finance/entity-structure review, he is separately confirmed as "newly started CTO based in Australia," with the note that his identity is inferred from first name only — the strongest identity caveat in the evidence.
+In the 2026-07-10 finance/entity-structure review, he is separately confirmed as "newly started CTO based in Australia," with the note that his identity is inferred from first name only — the strongest identity caveat in the evidence.
 
 ## Related
 

@@ -21,6 +21,7 @@ decisions: [persagy-sell-ai-digital-employees-not-software, dubai-global-operati
 action_items_count: 2
 confidence_overall: medium
 original_title: Persagy .m4a
+related: [persagy, digital-twin]
 ---
 
 # Persagy Partnership and Janus Global Structure

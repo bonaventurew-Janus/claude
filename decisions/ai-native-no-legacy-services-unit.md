@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: [janus-positions-as-data-company-not-consultancy]
+related: [janus-positions-as-data-company-not-consultancy, ai-native]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Carrying the legacy unit would have compressed margins from roughly 70% to 20-30
 
 ## Sources
 
-- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

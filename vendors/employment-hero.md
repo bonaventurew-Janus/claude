@@ -18,4 +18,4 @@ It was named alongside other candidates — [[lano]] and [[bamboohr]] — for Th
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

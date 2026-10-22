@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:12.182513+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: []
+related: [fireflies]
 ---
 
 # Which Janus speakers do the utterances recorded under the shared room account belong to, and can the Fireflies speaker labels for the Dubai room be corrected?

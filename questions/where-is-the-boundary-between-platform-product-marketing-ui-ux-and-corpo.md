@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:20:20.654461+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [ai-native, meos]
 ---
 
 # Where is the boundary between platform/product marketing (UI/UX) and corporate/brand marketing, and who owns each?

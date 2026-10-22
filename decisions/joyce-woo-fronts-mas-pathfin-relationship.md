@@ -4,12 +4,12 @@ title: Joyce Woo fronts the MAS Eugene Goh relationship and Janus pauses its Pat
 slug: joyce-woo-fronts-mas-pathfin-relationship
 created: 2026-06-03
 updated: 2026-06-03
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: []
+related: [pathfin]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ MAS sent the application form through Eugene Goh, with whom Joyce has the pre-ex
 
 ## Sources
 
-- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`

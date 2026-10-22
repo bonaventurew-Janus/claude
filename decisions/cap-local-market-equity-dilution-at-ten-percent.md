@@ -40,5 +40,5 @@ Bonaventure Wong is deliberately managing dilution so the founder is not left wi
 
 ## Sources
 
-- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
-- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
+- [[sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro|2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos|2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

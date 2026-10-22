@@ -35,4 +35,4 @@ Several of Janus's biggest strategic bets (the Wanda/ADIA relationship, the Morg
 
 ## Sources
 
-- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

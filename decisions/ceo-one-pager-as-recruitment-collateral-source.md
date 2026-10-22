@@ -39,4 +39,4 @@ Approved marketing collateral does not exist and the assets on the shared drive 
 
 ## Sources
 
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

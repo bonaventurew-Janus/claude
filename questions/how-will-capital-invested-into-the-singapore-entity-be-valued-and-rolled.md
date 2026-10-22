@@ -28,7 +28,7 @@ This is the term that determines whether any Singapore investor will commit, and
 
 ## Expected Answer
 
-A written conversion mechanism or formula in the term sheet - either a fixed exchange ratio, or a defined formula keyed to revenue twelve months prior to IPO with an explicit early-market risk premium - validated by legal and 2026-06-09-finance and consistent across markets.
+A written conversion mechanism or formula in the term sheet - either a fixed exchange ratio, or a defined formula keyed to revenue twelve months prior to IPO with an explicit early-market risk premium - validated by legal and finance and consistent across markets.
 
 ## Answer
 

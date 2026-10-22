@@ -51,7 +51,7 @@ As of 2026-08-11, active and treated as the top delivery priority. Through mid-2
 
 ## Sources
 
-- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
-- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
-- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
-- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[sources/meetings/2026-06-08-townhall|2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

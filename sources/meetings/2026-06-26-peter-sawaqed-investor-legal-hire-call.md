@@ -57,7 +57,7 @@ An external call between the Janus side (joined from the shared jdg-cr02 DXB Off
 - Deliver into ten markets this year - Singapore as the lighthouse, London next to open Europe, plus Malaysia, Thailand, Japan, Spain, France, Germany, Norway and Switzerland - then roughly twenty more countries next year and around thirty after that. (horizon: year)
 - Fund the market rollout by repeating the roughly $5 million local raise in each new market, using family offices and prominent local investors as door-openers where the group has no depth of relationship. (horizon: year)
 - Build an orchestration layer that routes work to the right LLM per task, on the thesis that no single model is good at everything and that bespoke build now beats off-the-shelf SaaS. (horizon: quarter)
-- Productise the internally built AI agents - marketing, 2026-06-09-finance, IT administration - and sell them as agents-as-a-service, using the group's own demonstrated profit margin as the proof point.
+- Productise the internally built AI agents - marketing, finance, IT administration - and sell them as agents-as-a-service, using the group's own demonstrated profit margin as the proof point.
 - Move from asset-light to engineer-light: certify field engineers on the Janus platform the way Microsoft certifies IT admins, accumulate the work orders of hospitals and hotels in a market, and run an outcome-based, just-in-time engineer dispatch network that empowers rather than displaces engineers. (horizon: year)
 - Push the wider thesis of moving from a batch economy to a streaming economy, using Singapore as the first market where utility, mortgage and insurance payments could shift from monthly to daily settlement.
 - Launch a consultancy business next year, seeded by the investor-matching the group is already doing informally, such as connecting the Singapore investor's water-treatment membrane business with prospective investors. (horizon: year)
@@ -112,7 +112,7 @@ An external call between the Janus side (joined from the shared jdg-cr02 DXB Off
 - Vendor: [[temasek]] — named with CapitaLand as holders of large data centre and wind farm inventories to target
 - Vendor: [[capitaland]] — named as a target asset owner with data centre and wind farm inventory
 - Vendor: [[reuben-brothers]] — investors being finalised for the London market raise
-- Vendor: [[vatic-labs]] — agentic 2026-06-09-finance company where the speaker holds a board seat and a small investment
+- Vendor: [[vatic-labs]] — agentic finance company where the speaker holds a board seat and a small investment
 - Person: [[li-deng]] — former Microsoft and Citadel AI officer, chief AI officer at Vatic Labs and advisor on the group's model
 - Person: [[howard-morgan]] — Renaissance Technologies co-founder, fellow Vatic Labs board member
 - Person: [[steve-gray]] — incoming head of platform, built Tencent's gaming data and correlation capability

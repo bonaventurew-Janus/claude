@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format]
-related: []
+related: [gartner, agentic-ai]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,5 +40,5 @@ Bonaventure argued the graph is the cleanest form because the axes are defined a
 
 ## Sources
 
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
-- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
+- [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`

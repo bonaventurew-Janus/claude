@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: wong-liang
 sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [keppel-south-central, keppel-south-central-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The existing KSC POC was bought on the old Persagy model, where Keppel paid a fe
 
 ## Sources
 
-- [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
+- [[sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model|2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`

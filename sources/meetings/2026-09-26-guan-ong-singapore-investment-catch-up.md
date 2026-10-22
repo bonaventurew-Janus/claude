@@ -65,7 +65,7 @@ Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's 
 - [ ] @bonaventure-wong Prepare equity and structure response pack for Guan Ong
   - Why: Guan Ong will not commit without clarity on how Singapore-entity equity is valued and rolled up into the holding company at listing, plus use of funds and the Janus-China IP relationship.
   - Definition of done: A written equity and structure response has gone to Guan covering the roll-up mechanism or formula, use of funds, rollout detail, the IP position, and at least two concrete instrument options.
-  - Depends / related: Gated on Guan's written question list arriving. Needs legal/2026-06-09-finance input on the Singapore-to-holdco conversion. Related to the wider Singapore round and the around-10-percent cap position.
+  - Depends / related: Gated on Guan's written question list arriving. Needs legal/finance input on the Singapore-to-holdco conversion. Related to the wider Singapore round and the around-10-percent cap position.
   - Owner reasoning: First-person commitment by Bonaventure, who also asked Guan for his indicative range specifically so he could prepare the equity response. Joyce is on the thread but Bonaventure owns the terms.
   - Parent task hint: Singapore funding round - investor pipeline
   - Related existing tasks: Singapore funding round, Singapore investment memo, Guan Ong term sheet

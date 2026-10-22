@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:12.437290+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [fireflies]
 ---
 
 # Do we keep Fireflies given the sign-in failures and file loss, or move to an alternative such as Whisper?

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: [adia, keppel]
+related: [adia, keppel, outcome-based-pricing, outcome-based-revenue-model]
 confidence: high
 ---
 

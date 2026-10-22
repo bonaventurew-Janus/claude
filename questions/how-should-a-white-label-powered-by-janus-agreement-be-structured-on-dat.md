@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:11.839298+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2025-11-17-janus-digital-group-meeting]
-related: []
+related: [radisson, accor]
 ---
 
 # How should a white-label powered-by-Janus agreement be structured on data ownership, pricing and legal responsibility?

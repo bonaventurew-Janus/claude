@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [cbre, knight-frank]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Incumbent management contracts run 15 to 20 years, so head-on competition is not
 
 ## Sources
 
-- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

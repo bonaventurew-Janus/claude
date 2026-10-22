@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review, sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md]
-related: [2026-06-17-dubai-it-infrastructure-procurement-review]
+related: [2026-06-17-dubai-it-infrastructure-procurement-review, slack]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ IT ran the project's GitHub repository past Claude and concluded it is a home-cr
 
 ## Sources
 
-- [[2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
+- [[sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review|2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`

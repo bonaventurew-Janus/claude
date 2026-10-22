@@ -39,4 +39,4 @@ Each POC consumes cash before revenue, so Bonaventure ruled out running full-bui
 
 ## Sources
 
-- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
+- [[sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership|2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`

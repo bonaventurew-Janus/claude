@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [digital-twin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure said the per-PLC delivery model drives cost up non-linearly - each a
 
 ## Sources
 
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

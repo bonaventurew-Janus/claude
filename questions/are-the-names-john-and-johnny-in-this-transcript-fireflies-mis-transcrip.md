@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:18.612685+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-15-cto-update-audio-failure]
-related: []
+related: [fireflies]
 ---
 
 # Are the names 'John' and 'Johnny' in this transcript Fireflies mis-transcriptions of Jona, the only other participant on the call?

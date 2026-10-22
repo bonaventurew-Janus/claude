@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc|2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

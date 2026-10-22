@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: joyce-woo
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+related: [starhill, keppel]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Joyce judged the demo already persuasive for REIT buyers and argued the figures 
 
 ## Sources
 
-- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

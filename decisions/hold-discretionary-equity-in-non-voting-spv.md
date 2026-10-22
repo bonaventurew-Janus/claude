@@ -38,4 +38,4 @@ The SPV gives holders a redemption or exit path at a defined point without handi
 
 ## Sources
 
-- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+- [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

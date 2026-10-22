@@ -48,7 +48,7 @@ As of 2026-06-11, the engagement is stalled at the account level: Tom France (Ro
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
-- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
-- [[2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
-- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
+- [[sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync|2026-04-27-marketing-ceo-go-to-market-sync]] — `sources/meetings/2026-04-27-marketing-ceo-go-to-market-sync.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc|2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

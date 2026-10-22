@@ -39,4 +39,4 @@ Joyce showed that the Singapore Business Federation, ASME and IMDA all gate part
 
 ## Sources
 
-- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[sources/meetings/2026-09-28-singapore-market-entry-capital-update|2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`

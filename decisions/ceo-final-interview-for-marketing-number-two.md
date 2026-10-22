@@ -41,4 +41,4 @@ He had originally delegated this hire entirely and reversed that after seeing th
 
 ## Sources
 
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`

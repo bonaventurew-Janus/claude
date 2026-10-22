@@ -40,6 +40,6 @@ It is the load-bearing commercial thesis behind Janus's brand messaging, investo
 
 ## Sources
 
-- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

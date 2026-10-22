@@ -39,4 +39,4 @@ With only one live market, the CEO judged a global commercial structure prematur
 
 ## Sources
 
-- [[2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`
+- [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`

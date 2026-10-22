@@ -19,7 +19,7 @@ stub_fill_body_sha: 4c76a0b9f209c8d2
 
 ## Use cases
 
-KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily to the Singapore/UK entities (see [[singapore-entity-setup]]). Across 2026-06-09-finance and legal-structuring meetings between 2026-05-12 and 2026-09-01, KPMG's role includes:
+KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily to the Singapore/UK entities (see [[singapore-entity-setup]]). Across finance and legal-structuring meetings between 2026-05-12 and 2026-09-01, KPMG's role includes:
 
 - Advising on IP tax and transfer pricing for the Singapore/UK structure (per 2026-05-12-singapore-ceo).
 - Recommending Cayman Islands as the IPO holding base ([[cayman-holding-company-setup]]), alongside [[nelsons-legal]] (Cayman legal formation) and [[trafalgar]] (corporate services) (per 2026-06-03-nelsons-legal).
@@ -42,13 +42,13 @@ KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily t
 
 ## Sources
 
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-- [[2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
-- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
-- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup|2026-09-01-finance-cashflow-fundraising-entity-setup]] — `sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup.md`
+- [[sources/meetings/2026-06-04-singapore-setup-in-a-box|2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[sources/meetings/2026-05-12-singapore-ceo|2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
+- [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[sources/meetings/2026-06-03-nelsons-legal|2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting|2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

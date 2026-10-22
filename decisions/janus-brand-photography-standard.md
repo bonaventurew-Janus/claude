@@ -39,4 +39,4 @@ Andrew rejected the staged, stock-looking people shots and specifically called o
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

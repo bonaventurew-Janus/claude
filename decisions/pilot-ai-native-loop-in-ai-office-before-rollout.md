@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Bonaventure asked whether the loop could be applied to any meeting immediately. 
 
 ## Sources
 
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

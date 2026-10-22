@@ -29,4 +29,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 ## Sources
 
-- [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
+- [[sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair|2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`

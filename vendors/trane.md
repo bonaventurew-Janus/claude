@@ -30,5 +30,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
-- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
+- [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

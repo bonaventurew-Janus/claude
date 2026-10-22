@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:16:59.711780+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-25-jake-wimbush-singapore-ir-role-exploration, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md]
-related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration, reuben-brothers]
 ---
 
 # Which market and which seat does Jake Wimbush fit — a client-facing investor-relations or commercial role in Singapore now, or the UK family-office desk in a few months?

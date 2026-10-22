@@ -40,5 +40,5 @@ The UAE gives Janus Digital a near-zero effective tax rate provided substance is
 
 ## Sources
 
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

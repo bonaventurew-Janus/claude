@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [fairfax, predictive-maintenance]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Tom France pointed out that Fairfax is a brand-new building whose M&E is still i
 
 ## Sources
 
-- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
+- [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

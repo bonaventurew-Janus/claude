@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:22:39.037622+00:00"
 captured_by: bonaventure-wong
 raised_by:
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
-related: []
+related: [dwek]
 people_review: pending
 ---
 

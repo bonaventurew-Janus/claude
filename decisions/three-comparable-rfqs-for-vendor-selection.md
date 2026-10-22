@@ -39,4 +39,4 @@ Janus is working toward ISO certification, which requires documented competitive
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

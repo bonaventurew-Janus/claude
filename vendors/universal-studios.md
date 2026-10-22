@@ -30,10 +30,10 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
-- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
-- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
-- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
+- [[people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo|03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+- [[sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro|2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

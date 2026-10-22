@@ -38,4 +38,4 @@ Wanda's commercial expectation is still anchored on a 2 million RMB per plaza on
 
 ## Sources
 
-- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

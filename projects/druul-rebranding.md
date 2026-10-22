@@ -41,10 +41,10 @@ As of 2026-09-15, active. On 2026-06-12 Bonaventure Wong and Andrew Soane conver
 
 ## Sources
 
-- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
-- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
-- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
-- [[druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
-- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
+- [[sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement|2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[sources/meetings/2026-06-12-druul-proposals-reit-bd|2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[people/bonaventure-wong/sources/laptop/notes/druul-creative-topics|druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf|druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-2|druul-2]] — `people/bonaventure-wong/sources/laptop/docs/druul-2.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-10-druul-creative-presentation|2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

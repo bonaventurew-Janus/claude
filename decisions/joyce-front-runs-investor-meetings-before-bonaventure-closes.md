@@ -40,4 +40,4 @@ Bonaventure is in the UK until 14 August and his Singapore availability starts o
 
 ## Sources
 
-- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

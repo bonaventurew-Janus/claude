@@ -38,4 +38,4 @@ Bonaventure said the current model is sufficient and that model improvement work
 
 ## Sources
 
-- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`

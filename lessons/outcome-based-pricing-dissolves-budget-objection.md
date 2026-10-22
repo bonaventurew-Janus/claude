@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: [uk-market-entry, singapore-poc-programme]
+related: [uk-market-entry, singapore-poc-programme, outcome-based-pricing, outcome-based-model]
 confidence: high
 ---
 

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
-related: [own-the-knowledge-vocabulary, positioning-vocabulary-from-buyer-comprehension, brand-pillars-message-house]
+related: [own-the-knowledge-vocabulary, positioning-vocabulary-from-buyer-comprehension, brand-pillars-message-house, brainbox]
 confidence: high
 ---
 

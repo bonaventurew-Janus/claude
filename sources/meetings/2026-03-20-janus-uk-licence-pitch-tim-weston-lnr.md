@@ -26,6 +26,7 @@ meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
+related: [reuben-brothers]
 ---
 
 # bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled

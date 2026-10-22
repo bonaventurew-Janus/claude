@@ -21,7 +21,7 @@ decisions: [singapore-roundtable-rescheduled-to-october, roundtable-moderated-ru
 action_items_count: 5
 confidence_overall: medium
 original_title: Sep-17 roundtable - planning discussion
-related: [2026-08-28-round-table-list, 2026-08-20-keppel-janus-partnership-nda-poc]
+related: [2026-08-28-round-table-list, 2026-08-20-keppel-janus-partnership-nda-poc, client-roundtable]
 child_meetings: [2026-08-28-round-table-list]
 people_review: pending
 ---

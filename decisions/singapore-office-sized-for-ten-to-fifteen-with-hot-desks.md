@@ -39,4 +39,4 @@ Bonaventure set the headcount assumption explicitly so Joyce could filter the We
 
 ## Sources
 
-- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

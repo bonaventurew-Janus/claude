@@ -4,12 +4,12 @@ title: Keppel South Central becomes the global POC lab
 slug: keppel-south-central-as-global-poc-lab
 created: 2026-06-29
 updated: 2026-06-29
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-29-townhall-keppel-win-global-rollout]
-related: []
+related: [keppel-south-central]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ Keppel itself proposed using the ongoing POC to develop new features rather than
 
 ## Sources
 
-- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
-- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
+- [[sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities|2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
+- [[sources/meetings/2026-06-29-townhall-keppel-win-global-rollout|2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

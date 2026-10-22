@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:23.683602+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-townhall-data-as-capital-ai-native-definition]
-related: []
+related: [keppel]
 ---
 
 # Where does the commercial line fall between Janus Digital and its sister company on the Keppel engagement?

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:12.182513+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: []
+related: [round-hill]
 ---
 
 # Which OpEx categories beyond utilities can Janus credibly commit savings against, and what reduction rate applies to each?

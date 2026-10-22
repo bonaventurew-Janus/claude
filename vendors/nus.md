@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
-- [[2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`

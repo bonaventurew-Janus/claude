@@ -38,4 +38,4 @@ The original title produced three applicants, none of whom held the passport sta
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update|2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

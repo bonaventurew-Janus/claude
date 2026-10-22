@@ -40,6 +40,6 @@ Bonaventure wants to focus on the Singapore market specifically and iterate from
 
 ## Sources
 
-- [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
-- [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
+- [[sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau|2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

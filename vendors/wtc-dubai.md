@@ -33,7 +33,7 @@ stub_fill_body_sha: 16ef2d3d2609c246
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`
+- [[sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation|2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`
 
 ---
 

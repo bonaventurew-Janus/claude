@@ -4,7 +4,7 @@ title: Remove named institutions and the first-mover claim from the IC deck
 slug: drop-named-institutions-and-first-mover-claim-from-ic-deck
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -39,4 +39,4 @@ Naming institutions on an 'actively building' slide both overstates where they a
 
 ## Sources
 
-- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

@@ -282,7 +282,7 @@ breakdowns, routing logic Escalation rules and stop points when
 
 confidence is low or risk is high, such as approving a big ticket vendor
 
-invoice, getting 2026-06-09-finance approval for an anchor tenant’s upcoming
+invoice, getting finance approval for an anchor tenant’s upcoming
 
 renewal concession, or increasing a tenant improvement allowance. Action
 

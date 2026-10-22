@@ -38,4 +38,4 @@ Aitken has already opened Legal & General, the UK's largest asset owner, plus ot
 
 ## Sources
 
-- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+- [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`

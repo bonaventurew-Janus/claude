@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:41.844825+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-03-05-uk-market-entry-executive-search-briefing]
-related: []
+related: [troy, talent-niche]
 ---
 
 # Which recruiting model should Janus use for its high-volume, remote-eligible roles - Troy's low-cost embedded extension-of-team model or Talent Niche's external executive search?

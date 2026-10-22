@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.529360+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [digital-twin, predictive-maintenance, round-hill, fairfax]
 ---
 
 # How does the Janus platform identify specific, quantifiable cost savings at Fairfax before any deployment, and what system access is required to demonstrate them?

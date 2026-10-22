@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-round-hill-manchester-asset-brief, sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md]
-related: [2026-04-08-round-hill-manchester-asset-brief]
+related: [2026-04-08-round-hill-manchester-asset-brief, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Round Hill asked to see what Janus could do with the asset itself rather than to
 
 ## Sources
 
-- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`
+- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

@@ -44,7 +44,7 @@ digest_body_sha: 40f2929c360b4554
 
 ## Summary
 
-Two participants (unidentified in the transcript, labelled Speaker 1 and Speaker 2) worked through the operating architecture for country-by-country expansion and converged on a two-pillar local model: Commercial and Certification are the only functions that sit in a local market, while marketing, HR and administration sit centrally at group level. Commercial is to be sector-specialised rather than generalist (hospitality, 2026-06-09-finance, retail and malls each needing an operator with existing relationships), coordinated by a head of commercial who owns the market P&L and by a chief commercial officer globally; certification was framed as primarily a headcount and logistics problem, complicated by clients who refuse to be trained alongside territorial rivals. The country CEO role was scoped as ambassador-plus-owner, owning the market, the P&L and team cohesion rather than functional line management, with no local marketing hire, an office manager instead, WeWork as the default local facility, and no executive assistants at CEO or commercial level. Target segmentation was split into two layers: in-country operating-data clients (airports, malls, hotels, warehouses, a deliberately sector-diversified showcase set) versus cross-border financial-data clients (REITs, asset managers, real estate funds) held as a separate list. On capital structure, a consolidated group listing was stated as the preferred, premium route but per-market listings were explicitly kept open as an option with the parent retaining a shareholding, on the argument that listing windows are not fully controllable. Unresolved: how to prioritise competing incoming deals against finite delivery resources, what support systems and CRM the local teams actually need, and the precise remit of the office-manager role. Speaker identities were never stated, so no decision, action or finding in this digest is attributed to a named person.
+Two participants (unidentified in the transcript, labelled Speaker 1 and Speaker 2) worked through the operating architecture for country-by-country expansion and converged on a two-pillar local model: Commercial and Certification are the only functions that sit in a local market, while marketing, HR and administration sit centrally at group level. Commercial is to be sector-specialised rather than generalist (hospitality, finance, retail and malls each needing an operator with existing relationships), coordinated by a head of commercial who owns the market P&L and by a chief commercial officer globally; certification was framed as primarily a headcount and logistics problem, complicated by clients who refuse to be trained alongside territorial rivals. The country CEO role was scoped as ambassador-plus-owner, owning the market, the P&L and team cohesion rather than functional line management, with no local marketing hire, an office manager instead, WeWork as the default local facility, and no executive assistants at CEO or commercial level. Target segmentation was split into two layers: in-country operating-data clients (airports, malls, hotels, warehouses, a deliberately sector-diversified showcase set) versus cross-border financial-data clients (REITs, asset managers, real estate funds) held as a separate list. On capital structure, a consolidated group listing was stated as the preferred, premium route but per-market listings were explicitly kept open as an option with the parent retaining a shareholding, on the argument that listing windows are not fully controllable. Unresolved: how to prioritise competing incoming deals against finite delivery resources, what support systems and CRM the local teams actually need, and the precise remit of the office-manager role. Speaker identities were never stated, so no decision, action or finding in this digest is attributed to a named person.
 
 ## Decisions
 
@@ -139,13 +139,10 @@ Two participants (unidentified in the transcript, labelled Speaker 1 and Speaker
 - Concept candidate: Uber For Engineering — named as the downstream byproduct the certification and commercial pillars are being prepared for
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Speaker 1: not identified. No name in the speaker label.
-- Speaker 2: not identified. No name in the speaker label.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Speaker 1: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
+- Speaker 2: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
 
 ---
 

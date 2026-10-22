@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:49.541364+00:00"
 captured_by: bonaventure-wong
 raised_by: andrey-timokhov
 sources: [2026-05-25-it-meeting]
-related: []
+related: [fireflies, prime-radiant]
 ---
 
 # Does Fireflies grant recording access to people invited to a meeting via a group, or only to individually listed participants?

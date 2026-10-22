@@ -38,4 +38,4 @@ Singapore is where the live Keppel opportunity, the entity in scope under the ND
 
 ## Sources
 
-- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`

@@ -42,7 +42,7 @@ captured_by: bonaventure-wong
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
-- [[2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[sources/meetings/2026-06-11-branding-concept-discussion|2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`

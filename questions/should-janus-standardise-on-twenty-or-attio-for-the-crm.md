@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon, sources/meetings/2026-06-11-meeting-discussion-with-jon.md]
-related: [2026-06-11-meeting-discussion-with-jon]
+related: [2026-06-11-meeting-discussion-with-jon, twenty, attio, salesforce]
 ---
 
 # Should Janus standardise on Twenty or Attio for the CRM?

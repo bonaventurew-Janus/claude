@@ -17,4 +17,4 @@ Stripe is a payments platform referenced in Janus discussions as an architectura
 
 ## Sources
 
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time|2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`

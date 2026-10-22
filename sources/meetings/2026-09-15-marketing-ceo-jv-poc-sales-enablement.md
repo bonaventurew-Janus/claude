@@ -21,7 +21,7 @@ decisions: [technical-poc-first-commercial-in-parallel, bank-grade-vault-standar
 action_items_count: 10
 confidence_overall: high
 original_title: Marketing -CEO
-related: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-03-oue-janus-platform-pitch-poc-terms]
+related: [2026-09-11-marketing-competitive-analysis-criteria-format, 2026-09-03-oue-janus-platform-pitch-poc-terms, keppel]
 child_meetings: [2026-09-11-marketing-competitive-analysis-criteria-format]
 ---
 

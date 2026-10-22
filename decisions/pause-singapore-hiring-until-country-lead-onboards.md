@@ -40,4 +40,4 @@ Bonaventure did not want to commit salary money to hires made before the country
 
 ## Sources
 
-- [[2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
+- [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`

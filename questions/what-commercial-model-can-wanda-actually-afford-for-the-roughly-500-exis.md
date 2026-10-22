@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:19:33.019280+00:00"
 captured_by: bonaventure-wong
 raised_by: stanley-wang
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: []
+related: [wanda, persagy]
 ---
 
 # What commercial model can Wanda actually afford for the roughly 500 existing plazas, given the group rejects a 2 million RMB per plaza one-off?

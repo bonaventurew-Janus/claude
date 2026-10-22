@@ -21,7 +21,7 @@ decisions: [route-keppel-contract-transfer-through-joyce-and-brian, self-built-m
 action_items_count: 8
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-21-cto-update-aws-security-and-cost-review]
+related: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-07-21-cto-update-aws-security-and-cost-review, p-to-j-transition, persagy]
 parent_meeting: 2026-07-21-cto-update-aws-security-and-cost-review
 meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator

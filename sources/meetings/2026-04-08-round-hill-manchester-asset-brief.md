@@ -33,6 +33,7 @@ meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 digest_body_sha: e208ded339f1d283
+related: [round-hill, manchester-asset, round-hill-capital]
 ---
 
 # Round Hill Manchester Asset Brief

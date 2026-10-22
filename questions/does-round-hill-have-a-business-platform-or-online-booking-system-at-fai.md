@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:55.723206+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [round-hill, fairfax]
 ---
 
 # Does Round Hill have a business platform or online booking system at Fairfax that Janus would actually be permitted to integrate with, and on what terms?

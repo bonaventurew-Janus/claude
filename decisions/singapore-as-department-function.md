@@ -38,4 +38,4 @@ Bonaventure and Michael agreed the repository should be centralized and departme
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

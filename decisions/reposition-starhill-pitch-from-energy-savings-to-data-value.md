@@ -4,12 +4,12 @@ title: "Reposition the Starhill pitch from energy savings to portfolio data valu
 slug: reposition-starhill-pitch-from-energy-savings-to-data-value
 created: 2026-06-30
 updated: 2026-06-30
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: joyce-woo
 decided_by: rosa-wu
 sources: [2026-06-30-starhill-global-reit-platform-pitch]
-related: []
+related: [starhill]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Starhill's Singapore chiller sits under a 15-year build-own-operate contract tha
 
 ## Sources
 
-- [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+- [[sources/meetings/2026-06-30-starhill-global-reit-platform-pitch|2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`

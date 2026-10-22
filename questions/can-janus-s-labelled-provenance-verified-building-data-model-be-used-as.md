@@ -9,7 +9,7 @@ captured_at: "2026-09-30T04:15:36.889119+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-04-catch-up-am]
-related: []
+related: [wheel-of-time-game]
 ---
 
 # Can Janus's labelled, provenance-verified building data model be used as the physical substrate for a game world to make it more realistic?

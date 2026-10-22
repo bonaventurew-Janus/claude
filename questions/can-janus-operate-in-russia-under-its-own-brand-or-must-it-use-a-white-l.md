@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:22:36.053132+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
-related: []
+related: [long-harbour]
 ---
 
 # Can Janus operate in Russia under its own brand, or must it use a white-label or a separately incorporated and listed vehicle?

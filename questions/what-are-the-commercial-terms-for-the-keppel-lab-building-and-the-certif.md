@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:58.599707+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: []
+related: [keppel, keppel-relationship]
 ---
 
 # What are the commercial terms for the Keppel lab building and the certification that runs alongside it?

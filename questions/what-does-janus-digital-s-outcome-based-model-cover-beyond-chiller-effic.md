@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:15:18.052168+00:00"
 captured_by: bonaventure-wong
 raised_by: wong-liang
 sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [outcome-based-model, keppel, predictive-maintenance]
 ---
 
 # What does Janus Digital's outcome-based model cover beyond chiller efficiency, and how is the outcome baselined and verified?

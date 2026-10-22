@@ -34,6 +34,7 @@ meeting_qa_blocked_count: 4
 non_person_attendees: [meeting-room-1-piccadilly]
 reparse_requested: people-labels
 digest_body_sha: 975791be72272241
+related: [long-harbour, acrs-capital]
 ---
 
 # Long Harbour AI Platform Pitch

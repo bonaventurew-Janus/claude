@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo]
 duration_min: 64
 fireflies_id: 01M2SHEZ5GH98GJBE8P98P1731
 audience: ceo-only
-departments: [2026-06-09-finance, office-of-ceo]
-dept_scope: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
+dept_scope: [finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:52Z"
@@ -22,6 +22,7 @@ action_items_count: 6
 confidence_overall: high
 original_title: Singapore
 people_review: pending
+related: [keppel, oue-reit, cdl-international]
 ---
 
 # Singapore Funding and POC Strategy

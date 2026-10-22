@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:28.565620+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: []
+related: [outcome-based-pricing]
 ---
 
 # Who will deliver retrofitting as a service for Janus, and on what commercial terms?

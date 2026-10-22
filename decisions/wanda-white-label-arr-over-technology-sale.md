@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: []
+related: [wanda]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Wanda's loose proposal was to purchase the technology to run themselves, which w
 
 ## Sources
 
-- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

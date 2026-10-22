@@ -41,4 +41,4 @@ As of 2026-08-31, early/organizational stage. In the HR and recruitment update a
 
 ## Sources
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

@@ -30,9 +30,9 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring|2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+- [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

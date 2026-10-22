@@ -39,4 +39,4 @@ IT asked whether to build his account now or wait for September. Bonaventure cho
 
 ## Sources
 
-- [[2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`
+- [[sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security|2026-08-10-it-ops-onboarding-payments-device-security]] — `sources/meetings/2026-08-10-it-ops-onboarding-payments-device-security.md`

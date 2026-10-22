@@ -9,7 +9,7 @@ captured_at: "2026-09-30T04:13:43.297659+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-06-11-ai-native-stack-intro-jono-austin]
-related: []
+related: [hermes, claude, nano-claw, slack, anthropic]
 ---
 
 # Should the agent layer be built on Hermes plugged into the Claude Agent SDK rather than running users through Claude Cowork?

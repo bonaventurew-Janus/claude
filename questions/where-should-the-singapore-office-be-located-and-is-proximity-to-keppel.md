@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:12.878227+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2025-11-28-singapore-market-entry-investor-plan]
-related: []
+related: [keppel, executive-centre]
 ---
 
 # Where should the Singapore office be located, and is proximity to Keppel South a deciding factor?

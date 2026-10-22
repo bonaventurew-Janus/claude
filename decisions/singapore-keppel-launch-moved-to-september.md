@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-21-steve-gray-hiring-keppel-strategy-catchup]
-related: []
+related: [keppel]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Bonaventure said traction exists but August is lost to holidays and people retur
 
 ## Sources
 
-- [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
+- [[sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup|2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`

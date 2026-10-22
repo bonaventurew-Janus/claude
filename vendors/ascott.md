@@ -44,7 +44,7 @@ No source yet confirms Ascott has actually engaged — it is a named target insi
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
 
 ---
 

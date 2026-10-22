@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:49.147799+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-08-31-ai-native-ceo]
-related: []
+related: [rippling, accessify, airwallex]
 ---
 
 # Should Janus keep Rippling or replace it with Accessify integrated directly into Airwallex?

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:26.280727+00:00"
 captured_by: bonaventure-wong
 raised_by: brian-mort
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [siemens]
 ---
 
 # Which specialist partners could give Janus C-suite influence to accelerate go-to-market, given that revenue-sharing with them has been ruled out?

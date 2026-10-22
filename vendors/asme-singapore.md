@@ -32,7 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[sources/meetings/2026-09-28-singapore-market-entry-capital-update|2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
 
 ---
 

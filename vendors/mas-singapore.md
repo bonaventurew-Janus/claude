@@ -35,7 +35,7 @@ MAS (the Monetary Authority of Singapore) is Janus's regulatory and market-devel
 
 ## Sources
 
-- [[strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
-- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-- [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami|strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami]] — `people/bonaventure-wong/sources/laptop/notes/strategic-analysis-of-singapore-s-total-final-energy-consumption-sectoral-dynami.md`
+- [[people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5|druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
+- [[sources/meetings/2026-05-22-stanley|2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
+- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

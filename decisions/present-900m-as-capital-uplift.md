@@ -40,4 +40,4 @@ The figure is not operating savings (those are ~213M yuan / $46M); the $900M is 
 
 ## Sources
 
-- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[sources/meetings/2026-05-20-adia-wanda|2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

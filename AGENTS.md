@@ -91,7 +91,7 @@ When a system above drifts ahead of how the vault references it, this map needs 
 
 ```
 AGENTS.md          → this file
-index.md           → content catalog, organised by category, one line per page (optional)
+index.md           → generated front page of the index, rebuilt at every sync (the full index is in index/)
 log.md             → append-only chronological activity log (optional)
 README.md          → repo-level orientation (curator audience)
 CHANGELOG.md       → template-version + dept-level structural changes
@@ -221,7 +221,7 @@ slug: kebab-case-slug-matching-filename
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 audience: department | personal | org | ceo-only   # default: department
-departments: [office-of-ceo, ai-office, it-ops, office-of-ceo, hr, 2026-06-09-finance, marketing, engineering, training, iso, pm]
+departments: [office-of-ceo, ai-office, it-ops, office-of-ceo, hr, finance, marketing, engineering, training, iso, pm]
 countries: [sg, gb, us]   # ISO 3166-1 alpha-2 codes; expandable as Janus expands
 status: active | resolved | dormant | archived | superseded
 owner: bonaventure-wong   # for project / decision / question; entity slug, not bare first name
@@ -251,7 +251,7 @@ related: [linear, q3-rebrand]   # other vault page slugs — PLAIN slugs, never 
 
 ### Department vocabulary (locked)
 
-`ai-office`, `it-ops`, `office-of-ceo`, `hr`, `2026-06-09-finance`, `marketing`, `engineering`, `training`, `iso`, `pm`.
+`ai-office`, `it-ops`, `office-of-ceo`, `hr`, `finance`, `marketing`, `engineering`, `training`, `iso`, `pm`.
 
 Do not invent new departments without proposing an addition first (file as a `questions/` page; the programme owner — Michael Bruck — approves changes).
 
@@ -280,7 +280,7 @@ The four dimensions are **orthogonal** — a single page contributes to multiple
 
 ## 5. Workflows
 
-There are four operations: **Ingest**, **Query**, **Lint**, and **Index update**.
+There are four operations: **Ingest**, **Query**, **Lint**, and **Index**. The index is rebuilt automatically at every sync (§5.4); nobody edits it.
 
 ### Git-awareness across every workflow
 
@@ -307,7 +307,7 @@ The Obsidian Git plugin executes pull/commit/push automatically while the vault 
 6. **Escalate high-stakes actions** to a `questions/` page rather than acting unilaterally (see below).
 7. **Move the original** from `inbox/` to `inbox/.processed/<YYYY-MM>/` for audit. Never delete.
 8. **Append one entry to `log.md`** detailing what happened.
-9. **Update `index.md`** for any created/renamed/deleted pages.
+9. **No index edit.** The next sync puts a new, renamed or deleted page into the index (§5.4); link the page to its subjects in `related:` so it is filed under them.
 10. **Increment the ingest counter** (counted off `log.md`; lint trigger fires at 10).
 
 #### Low-stakes vs. high-stakes (the trust line)
@@ -399,8 +399,8 @@ The escalation page is named `questions/ingest-YYYY-MM-DD-HHMM-<slug>.md` with t
 
 Trigger: someone asks a question against the vault.
 
-1. Read `index.md` first (when present). It is your entry point.
-2. Identify candidate pages by category and slug. Read those pages.
+1. **Search first:** `python3 ~/.claude/skills/janus-brain/scripts/vault-search.py "your words"` ranks every page with a snippet (`--type decision|question|meeting|…`, `--since YYYY-MM-DD`). Search again with other wordings and names. For a full answer that shows what changed over time, use `/janus-brain ask "your question"`.
+2. Read the pages the results point to, and the pages they link through `related:` and `sources:`. For a broad question ("what do we know about …"), browse the subject or business area from `index.md`.
 3. If the question spans the vault, pull all relevant entities/concepts/briefs. Use grep on frontmatter (`grep -l "departments:.*office-of-ceo"`, `grep -l "countries:.*sg"`, etc.) for tag-based slicing.
 4. Synthesize the answer. Cite vault page slugs where claims come from.
 5. **Offer to file the answer back as a brief or update.** If accepted, write it directly (low-stakes) or escalate (high-stakes) per §5.1.
@@ -430,9 +430,21 @@ Lint pass checks:
 
 Output a lint report to a single page named `pulse/YYYY-MM-DD-lint.md` (lint reports live in pulse — they're dated observations about the vault) with sections per check above and proposed remediation for each finding.
 
-### 5.4 Index update
+### 5.4 Index (generated)
 
-`index.md` (when used) is the content catalog. Update it on every create/rename/merge/delete during ingest — never lazily, always immediately.
+<!-- janus-brain:index-section -->
+The index is rebuilt by janus-brain from the pages at every sync, on the department's writer machine. New, renamed, merged and deleted pages appear in it (or leave it) by themselves. Nobody edits it by hand.
+
+- **`index.md`**, the front page: how to ask and search, the business areas with their counts, every page type, the pages not yet linked to any subject, and what changed in the last 14 days. The only hand-edited part is the curator's block between `<!-- curator -->` and `<!-- /curator -->`.
+- **`index/areas/`**: one page per business area (products, clients, operations, people, vendors and tools, …) listing its subjects.
+- **`index/topics/`**: one page per active subject (project, vendor, client, concept, process, department, country) with everything linked to it, newest first, and its decisions as a dated timeline that marks the newest one.
+- **`index/types/`**: every page of each type (decisions, questions, meetings, lessons, …), newest first, split by month when large.
+- **`index/unfiled/`**: pages linked to no subject yet, with suggested subjects; linking them files them.
+
+**How a new page gets into the index.** Write the page with its frontmatter (`type`, `title`, `summary`, dates, `status`) and link it to its subjects in `related:` (for example `related: [assessify, hostinger]`). At the next sync it is listed under each of those subjects, in its area and in its type list, and shows under "Changed in the last 14 days". Which area a project or concept belongs to is set in `config/index-areas.md`: move its line to move it. Stubs, superseded pages and private or confidential pages are left out.
+
+**Finding things.** Search first (`python3 ~/.claude/skills/janus-brain/scripts/vault-search.py`, or `/janus-brain ask`), then browse from `index.md`. Record what you changed in your own `log/<you>.md`, never in `index.md`.
+<!-- /janus-brain:index-section -->
 
 ---
 

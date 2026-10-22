@@ -26,6 +26,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [speaker-2, unidentified-max]
 people_binding_sha: 6d664c581c6c732e
 digest_body_sha: 9d4a3a81653d4486
+related: [reuben-brothers, fireflies]
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead

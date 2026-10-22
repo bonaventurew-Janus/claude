@@ -36,4 +36,4 @@ The recurring group meeting is renamed the global meeting, and 'global' replaces
 
 ## Sources
 
-- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`

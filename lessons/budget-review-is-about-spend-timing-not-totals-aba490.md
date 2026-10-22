@@ -26,7 +26,7 @@ Approving budgets on totals alone lets departments commit capital ahead of the c
 
 ## The pattern
 
-When a company runs a staged, market-by-market strategy, each department's budget must be phased against that sequence; a number that is correct in aggregate can still be wrong because it lands a quarter too early. Review budgets head by head with 2026-06-09-finance present, ask what triggers each line, and treat large actual-versus-budget deviation as a signal that the department is operating on its own plan.
+When a company runs a staged, market-by-market strategy, each department's budget must be phased against that sequence; a number that is correct in aggregate can still be wrong because it lands a quarter too early. Review budgets head by head with finance present, ask what triggers each line, and treat large actual-versus-budget deviation as a signal that the department is operating on its own plan.
 
 ## Going forward
 

@@ -27,6 +27,7 @@ merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 06b0a7c95d9f531d
 reparse_requested: people-labels
 digest_body_sha: 46721079ec04dbbf
+related: [keppel, mubadala]
 ---
 
 # CEO All-Hands: Keppel Renewal and Mubadala Entry

@@ -39,4 +39,4 @@ Bonaventure weighed burning cash to get ready against taking the POC without the
 
 ## Sources
 
-- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
+- [[sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership|2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`

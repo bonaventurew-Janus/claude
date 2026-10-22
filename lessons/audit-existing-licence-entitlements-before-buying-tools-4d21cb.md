@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: andrey-timokhov
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: [microsoft-365, it-ops, group-ai-tooling-policy]
+related: [microsoft-365, it-ops, group-ai-tooling-policy, microsoft]
 confidence: high
 ---
 

@@ -39,4 +39,4 @@ Bonaventure judged that issuing equity now would dilute both the cap table and t
 
 ## Sources
 
-- [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
+- [[sources/meetings/2026-09-28-singapore-market-entry-capital-update|2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`

@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:08.649422+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-10-druul-creative-presentation]
-related: []
+related: [druul]
 ---
 
 # How should the Janus brand be built for AI agents, which consume information rather than visual design, when brand craft today is optimised for human viewers?

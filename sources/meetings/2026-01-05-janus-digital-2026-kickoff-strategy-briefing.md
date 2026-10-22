@@ -23,6 +23,7 @@ confidence_overall: medium
 original_title: Janus Digital Group Meeting
 participant_emails: [michaelb@janusd.com]
 people_review: pending
+related: [ai-native-operations]
 ---
 
 # Janus Digital 2026 Kickoff Strategy Briefing

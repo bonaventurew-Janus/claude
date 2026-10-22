@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:51.735823+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel, persagy, temasek, capitaland]
 ---
 
 # Will Wong Liang Kit, or someone at his level inside Keppel, attend the workshop - and if not, how does Janus reach Keppel decision-makers directly?

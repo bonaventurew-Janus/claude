@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:31.441566+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [claude, gemini]
 ---
 
 # If Google ships an enterprise version of Spark, does it become the company-wide agentic harness in place of paid Claude seats, and who gets access under what settings?

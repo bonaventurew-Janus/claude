@@ -38,4 +38,4 @@ Emma McCall knows the learning-design space and steered the team to a recognised
 
 ## Sources
 
-- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
+- [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`

@@ -39,4 +39,4 @@ Asked point blank by Zaid whether the UAE entity was raising, Bonaventure answer
 
 ## Sources
 
-- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`

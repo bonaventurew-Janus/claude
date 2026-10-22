@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:11.837520+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2025-11-17-janus-digital-group-meeting]
-related: []
+related: [gemini]
 ---
 
 # How will Janus capture the knowledge held by the Mandarin-only R&D team at the Chinese company when only two people there speak English?

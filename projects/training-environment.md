@@ -39,6 +39,6 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting|2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

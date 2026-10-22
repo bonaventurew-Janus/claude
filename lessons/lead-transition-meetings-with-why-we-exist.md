@@ -6,7 +6,7 @@ created: 2026-06-22
 updated: 2026-06-22
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]

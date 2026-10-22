@@ -9,7 +9,7 @@ captured_at: "2026-09-22T08:15:48.617118+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-16-country-head-commercial-sg-first-interview]
-related: []
+related: [green-mark]
 ---
 
 # Will the Green Mark regulator accept continuous monthly verification in place of the current five-year sustainability audit cycle?

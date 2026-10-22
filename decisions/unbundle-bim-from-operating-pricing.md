@@ -40,4 +40,4 @@ Today the client effectively receives BIM for free, which both Bonaventure and J
 
 ## Sources
 
-- [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
+- [[sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap|2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`

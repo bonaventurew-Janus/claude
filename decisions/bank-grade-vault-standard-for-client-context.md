@@ -38,4 +38,4 @@ Bonaventure's framing is that knowledge should sit with its custodian the way mo
 
 ## Sources
 
-- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement|2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`

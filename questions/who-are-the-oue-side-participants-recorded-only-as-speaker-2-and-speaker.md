@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:15.496918+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-30-oue-property-group-ai-platform-pitch]
-related: []
+related: [fireflies]
 ---
 
 # Who are the OUE-side participants recorded only as Speaker 2 and Speaker 3, and who is the 'Adrian' named as handling hotels?

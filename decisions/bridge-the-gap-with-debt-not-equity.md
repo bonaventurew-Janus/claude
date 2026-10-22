@@ -4,7 +4,7 @@ title: "Bridge the funding gap with debt rather than wait on equity"
 slug: bridge-the-gap-with-debt-not-equity
 created: 2026-09-18
 updated: 2026-09-27
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -40,4 +40,4 @@ Equity conversations have run since August with no term sheet while the company 
 
 ## Sources
 
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`

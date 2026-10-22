@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:43.595306+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, passive-logic, johnson-controls, honeywell]
 ---
 
 # Which competitors in each tier are hardware-agnostic and which are locked to their own hardware, and how does that map onto the competitive matrix?

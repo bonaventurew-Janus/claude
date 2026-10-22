@@ -38,4 +38,4 @@ Janus's delivery story depends on a dynamic client dashboard and on BIM producti
 
 ## Sources
 
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring|2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`

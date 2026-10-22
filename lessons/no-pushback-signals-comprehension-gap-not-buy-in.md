@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
-related: [keppel, blackstone, cbre, physics-first-model-differentiation]
+related: [keppel, blackstone, cbre, physics-first-model-differentiation, physics-based-ai]
 confidence: high
 ---
 

@@ -39,4 +39,4 @@ Bonaventure refused to scope a programme up front and repeatedly reduced the ask
 
 ## Sources
 
-- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
+- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`

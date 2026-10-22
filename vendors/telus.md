@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`
+- [[sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro|2026-09-08-samer-geissah-investor-advisory-intro]] — `sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro.md`

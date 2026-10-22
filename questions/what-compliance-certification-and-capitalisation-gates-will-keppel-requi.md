@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:41.230091+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel, keppel-key-account]
 ---
 
 # What compliance, certification and capitalisation gates will Keppel require before a newly decoupled Janus entity can be engaged?

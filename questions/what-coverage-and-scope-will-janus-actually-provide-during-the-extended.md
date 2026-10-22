@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:36.319285+00:00"
 captured_by: bonaventure-wong
 raised_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [keppel]
 people_review: pending
 ---
 

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:50.118249+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
-related: []
+related: [keppel, lippo]
 ---
 
 # Who are the right local partner families for each priority market - Thailand, Malaysia, Taiwan and Indonesia?

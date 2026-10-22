@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:35.741262+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+related: [keppel]
 ---
 
 # How should certification be structured when the requirements of a single delivery role are met by several specialists across different client teams rather than by one person?

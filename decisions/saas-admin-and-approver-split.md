@@ -39,4 +39,4 @@ Finance queried why a marketing user has visibility of the payment card and budg
 
 ## Sources
 
-- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
+- [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

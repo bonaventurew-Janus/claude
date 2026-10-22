@@ -39,4 +39,4 @@ Bonaventure argued that 'agent' has become a commodity term, like naming a produ
 
 ## Sources
 
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`

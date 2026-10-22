@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:40.401786+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+related: [adia, patrimium]
 ---
 
 # When should the UAE market entity, currently 100% Janus-owned, be opened to an outside investor — now, or after the ADIA-portfolio account demonstrates traction?

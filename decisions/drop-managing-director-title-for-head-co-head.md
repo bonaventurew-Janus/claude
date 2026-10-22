@@ -38,4 +38,4 @@ Bonaventure judged Managing Director to be a banking title that misreads the com
 
 ## Sources
 
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires|2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`

@@ -41,8 +41,8 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 
 ---
 

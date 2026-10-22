@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:44:51.134698+00:00"
 captured_by: bonaventure-wong
 raised_by: theresa-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [deel]
 ---
 
 # What does Deel's HRIS-only package actually cover, and can it export payroll-ready calculation data that HR can run payslips from manually?

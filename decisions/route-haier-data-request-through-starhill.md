@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: euclid-wong
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+related: [haier, starhill, starhill-global]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Consent to share operating data sits with Starhill as Haier's counterparty, not 
 
 ## Sources
 
-- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

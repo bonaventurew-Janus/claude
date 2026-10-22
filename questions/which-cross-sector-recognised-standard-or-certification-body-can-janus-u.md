@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:00:11.544179+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [outcome-based-revenue-model, outcome-based-model, data-rating]
 ---
 
 # Which cross-sector recognised standard or certification body can Janus use to certify that its operational data has been verified and audited?

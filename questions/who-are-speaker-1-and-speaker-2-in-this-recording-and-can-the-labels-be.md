@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:09.209311+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [shangri-la]
 ---
 
 # Who are Speaker 1 and Speaker 2 in this recording, and can the labels be corrected at source?

@@ -26,6 +26,7 @@ speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 reparse_requested: people-labels
 digest_body_sha: 6339ba3c8dab944f
+related: [data-sovereignty]
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty

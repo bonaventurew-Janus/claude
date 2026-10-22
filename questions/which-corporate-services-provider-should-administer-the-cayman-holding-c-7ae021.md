@@ -9,7 +9,7 @@ captured_at: "2026-09-30T04:13:43.041633+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
-related: []
+related: [trafalgar]
 ---
 
 # Which corporate-services provider should administer the Cayman holding company?

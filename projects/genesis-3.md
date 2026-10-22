@@ -40,4 +40,4 @@ As of 2026-07-27, the Dubai delivery team has taken over responsibility for the 
 
 ## Sources
 
-- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

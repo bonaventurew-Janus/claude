@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.905756+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [keppel, johnson-controls]
 ---
 
 # What criteria and competitor set is Keppel actually measuring Janus against in the POC?

@@ -38,4 +38,4 @@ Client-side domain decisions cross IT, property management and legal, and can st
 
 ## Sources
 
-- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-next-steps|2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

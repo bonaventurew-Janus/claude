@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-02-18-hiring-for-ai-native-office]
-related: [michael-bruck]
+related: [michael-bruck, ai-native-office]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ More advanced or specialized work can be borrowed from the existing engineering 
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[sources/meetings/2026-02-18-hiring-for-ai-native-office|2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`

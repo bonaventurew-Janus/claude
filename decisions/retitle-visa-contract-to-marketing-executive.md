@@ -39,4 +39,4 @@ Immigration lawyers confirmed with the DWTC authorities that the original senior
 
 ## Sources
 
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

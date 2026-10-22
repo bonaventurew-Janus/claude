@@ -4,7 +4,7 @@ title: "Give Guang one more week before discounting him"
 slug: one-week-deadline-on-guang-investment
 created: 2026-09-18
 updated: 2026-09-18
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -40,4 +40,4 @@ Guang has repeatedly said he cannot construct a structure, has refused to name h
 
 ## Sources
 
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`

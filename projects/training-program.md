@@ -39,4 +39,4 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`

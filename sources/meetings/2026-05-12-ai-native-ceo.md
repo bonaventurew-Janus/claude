@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-12-ai-native-ceo.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [ai-native, prime-radiant]
 ---
 
 # AI Native - CEO

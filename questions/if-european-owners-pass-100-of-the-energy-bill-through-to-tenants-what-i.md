@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:48.340785+00:00"
 captured_by: bonaventure-wong
 raised_by: david-brueckmann
 sources: [2026-08-10-permira-acrs-janus-platform-intro-call]
-related: []
+related: [westbridge]
 ---
 
 # If European owners pass 100% of the energy bill through to tenants, what is the commercial hook that makes them buy Janus given they do not capture the savings?

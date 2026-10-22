@@ -5,7 +5,7 @@ title: "Finance Sync: Dubai Lease Exit and Payroll Release"
 slug: 2026-08-11-finance-dubai-lease-exit-payroll-release
 created: 2026-08-11
 captured_by: bonaventure-wong
-attendees: [Bonaventure Wong, Ann Greed, bonaventure-wong, ann-greed]
+attendees: [bonaventure-wong, ann-greed]
 duration_min: 34
 fireflies_id: 01KZR0SRJJG4RPAF8TM51DVMCZ
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-14T13:48:00Z"
+parsed_at: "2026-10-22T13:04:14Z"
 parser_version: 5
 summary: "Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the deposit and the first two months' rent, has never moved into the space, and is now being pressed for the full amount"
 topics: [dubai-office-lease, lease-exit-negotiation, payroll, airwallex-kyc, vat-portal-access, headcount-planning, market-expansion, operating-model]
@@ -21,6 +21,10 @@ decisions: [dubai-office-lease-exit-posture, executive-chairman-per-market-opera
 action_items_count: 6
 confidence_overall: high
 original_title: "Finance: Dubai office lease exit, payroll release and headcount planning"
+people_review: clear
+speaker_resolution: labelled
+people_binding_sha: 813c823f35c8ba02
+digest_body_sha: 9ac016883b6c1ee4
 ---
 
 # Finance Sync: Dubai Lease Exit and Payroll Release
@@ -61,7 +65,7 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
   - Dedupe search terms: airwallex, kyc, passport, reminder
   - Evidence: Bonaventure Wong: Remember that time it time it in two hours time.
 - [ ] @bonaventure-wong Submit passport document to complete Airwallex KYC (due: 2026-08-11; raised by @ann-greed)
-  - Why: Airwallex will not clear KYC without the passport document; this is Ann's top outstanding 2026-06-09-finance item.
+  - Why: Airwallex will not clear KYC without the passport document; this is Ann's top outstanding finance item.
   - Definition of done: Airwallex confirms the KYC document requirement is satisfied.
   - Depends / related: Depends on Ann Greed's reminder message. Airwallex reassigned the case to a new contact after the previous handler stalled.
   - Owner reasoning: First-person commitment - Bonaventure acknowledged he had forgotten the passport and said he would get it done once reminded.
@@ -80,7 +84,7 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
   - Evidence: Ann Greed: They've closed my ticket, gave me the wrong information.
 - [ ] @ann-greed Get C-suite headcount prioritised in the headcount model (raised by @bonaventure-wong; owner confidence: medium)
   - Why: September C-suite hires drive near-term payroll cost; the wider headcount update has not landed and should not block the executive numbers.
-  - Definition of done: C-suite headcount figures received and incorporated into the 2026-06-09-finance model.
+  - Definition of done: C-suite headcount figures received and incorporated into the finance model.
   - Depends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suite onboarding.
   - Owner reasoning: Direct delegation - Ann had said she asked Michael for the headcount and had not received it; Bonaventure told her to redirect him to the C-suite first. The person is transcribed as 'Michael Long', which does not match the roster and is likely a garbled rendering of Michael Bruck.
   - Parent task hint: Headcount and cost planning
@@ -151,7 +155,7 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
 - Person: [[michael-bruck]] — named as owner of the outstanding headcount update; transcribed as 'Michael Long', match unverified
 - Person: [[jehad-altoutou]] — Ann has started working with him on tech work as he has spare capacity
 - Person: [[euclid-wong]] — mentioned as currently away from the office and expected back on the 19th
-- Vendor: [[airwallex]] — open KYC case, Ann's main outstanding 2026-06-09-finance item
+- Vendor: [[airwallex]] — open KYC case, Ann's main outstanding finance item
 - Vendor: [[wework]] — named as the company's global serviced-office provider and the better-serviced alternative
 - Project: [[dubai-office-lease-exit]] — primary subject of the meeting
 - Project: [[singapore-market-entry]] — funds expected to close during Bonaventure's visit the following week

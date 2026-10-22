@@ -38,4 +38,4 @@ Michael explained that AWS ownership cannot simply be handed over as a login; th
 
 ## Sources
 
-- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`

@@ -39,4 +39,4 @@ The POC contract ends 30 June and Janus has been reacting rather than driving. L
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

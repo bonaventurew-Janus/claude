@@ -43,4 +43,4 @@ Bonaventure wanted to prove the remote arrangement works before it is replicated
 
 ## Sources
 
-- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-17-janus-digital-group-meeting|2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`

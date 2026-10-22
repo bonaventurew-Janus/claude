@@ -20,7 +20,7 @@ topics: [prime-radiant-architecture, cloud-migration, reit-commercialisation, dy
 decisions: [prime-radiant-vps-before-hyperscaler, stay-on-claude-cowork-no-gemini-harness, leave-request-handover-is-production-handover, no-design-polish-on-internal-decks]
 action_items_count: 4
 confidence_overall: medium
-related: [2026-06-17-town-hall]
+related: [2026-06-17-town-hall, ai-native, prime-radiant]
 child_meetings: [2026-06-17-town-hall]
 people_review: pending
 speaker_resolution: unresolved
@@ -173,7 +173,7 @@ Bonaventure and the AI Office pair reviewed the state of Prime Radiant and the c
 - Person: [[mariam-mahmood]] — built the HR requisition process, confirmed the leave-request service works, sent the form to Bonaventure
 - Person: [[andrey-timokhov]] — IT-Ops engineer who must bring up the production server and who requested independent testing
 - Person: [[euclid-wong]] — IT-Ops counterpart in the leave-request handover thread
-- Person: [[ann-greed]] — 2026-06-09-finance counterpart on the invoice approve/reject process and its unresolved edge cases
+- Person: [[ann-greed]] — finance counterpart on the invoice approve/reject process and its unresolved edge cases
 - Person: [[andrew-soane]] — already using the Janus deck skill; owns the CRM vendor comparison deck he will present to Bonaventure
 - Person: [[emma-mccall]] — training group arriving 29 June, the week Bonaventure is preparing for
 - Person: [[lysander-liu]] — data-preparation sessions for Prime Radiant ingestion; the transcript renders the pair as 'Lysander Rosa'
@@ -187,13 +187,9 @@ Bonaventure and the AI Office pair reviewed the state of Prime Radiant and the c
 - dedicated-follow-up: [[2026-06-17-town-hall]] — the AI Office proposed using the next day's town hall to ask every team to document their processes
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Jehad Altoutou: Fireflies gives this name to more than one voice; currently `jehad-altoutou`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Fireflies gives 'jehad altoutou' to more than one voice.
 
 ---
 

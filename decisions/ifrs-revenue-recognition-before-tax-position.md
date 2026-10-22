@@ -39,4 +39,4 @@ Mohamed was explicit that tax follows revenue recognition, and the gross-versus-
 
 ## Sources
 
-- [[2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
+- [[sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call|2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`

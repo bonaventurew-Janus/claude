@@ -19,7 +19,7 @@ A key limitation surfaced in the meeting: Claude projects cannot be transferred 
 
 ## Sources
 
-- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
-- [[readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
-- [[readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[people/bonaventure-wong/sources/laptop/notes/readme|readme]] — `people/bonaventure-wong/sources/laptop/notes/readme.md`
+- [[people/bonaventure-wong/sources/laptop/notes/readme-1|readme-1]] — `people/bonaventure-wong/sources/laptop/notes/readme-1.md`

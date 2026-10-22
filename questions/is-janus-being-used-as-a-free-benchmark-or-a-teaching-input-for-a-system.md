@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:32.577588+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
-related: []
+related: [keppel]
 ---
 
 # Is Janus being used as a free benchmark or a teaching input for a system Keppel or a competitor is building in-house?

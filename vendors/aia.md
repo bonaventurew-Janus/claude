@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
-- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia|sg-health-accident-insurance-final-recommendation-aia]] — `people/bonaventure-wong/sources/laptop/docs/sg-health-accident-insurance-final-recommendation-aia.md`
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

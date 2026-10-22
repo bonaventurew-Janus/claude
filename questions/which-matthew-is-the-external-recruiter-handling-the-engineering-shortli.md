@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:19.682666+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [round-hill, prime-radiant]
 ---
 
 # Which 'Matthew' is the external recruiter handling the engineering shortlist, and is the 'Michael' who declined the Round Hill investment confirmed as distinct from Michael Bruck?

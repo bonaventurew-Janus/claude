@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
-- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
+- [[sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline|2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update|2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel|2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`

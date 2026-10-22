@@ -52,7 +52,7 @@ As of 2026-09-25, in an external investor/partner pitch, Janus's decoupling from
 
 ## Sources
 
-- [[2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
-- [[2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
-- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
-- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly|2026-07-20-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

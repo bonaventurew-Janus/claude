@@ -35,4 +35,4 @@ This model shapes hiring (the CMO, CCO and CSO job descriptions explicitly requi
 
 ## Sources
 
-- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
+- [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

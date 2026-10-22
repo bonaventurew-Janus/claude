@@ -39,4 +39,4 @@ Retrofit returns are single-digit, which does not attract the crypto capital tha
 
 ## Sources
 
-- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`

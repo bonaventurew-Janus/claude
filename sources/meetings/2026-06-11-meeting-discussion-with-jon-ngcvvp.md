@@ -21,7 +21,7 @@ decisions: [markdown-llm-wiki-over-rag-for-institutional-memory, guard-non-techn
 action_items_count: 6
 confidence_overall: high
 original_title: Meeting/Discussion with Jon
-related: [2026-06-11-meeting-discussion-with-jon]
+related: [2026-06-11-meeting-discussion-with-jon, ai-native]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269

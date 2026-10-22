@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:43.805780+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
-related: []
+related: [singapore-market]
 ---
 
 # Will Singapore hires travel to Dubai for training, or will Janus have to send trainers to Singapore?

@@ -38,5 +38,5 @@ Bonaventure confirmed with the Keppel Urban Solutions CEO that the earlier on-pr
 
 ## Sources
 
-- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
-- [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
+- [[sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement|2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`

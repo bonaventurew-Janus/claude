@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: []
+related: [shangri-la, persegi]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Bonaventure Wong did not want Janus Digital taking the account on before it was 
 
 ## Sources
 
-- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

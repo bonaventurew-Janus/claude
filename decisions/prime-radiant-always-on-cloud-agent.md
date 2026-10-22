@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ The current model requires a human to type a prompt before anything happens; alw
 
 ## Sources
 
-- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`

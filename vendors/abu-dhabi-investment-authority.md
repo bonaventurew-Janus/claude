@@ -30,7 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
-- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
-- [[hamad-al-badi-aldhaheri-bio-260310-104356]] — `people/bonaventure-wong/sources/laptop/pdfs/hamad-al-badi-aldhaheri-bio-260310-104356.md`
+- [[sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a|2026-05-01-interview-for-the-role-of-associate-investment-manager-a]] — `sources/meetings/2026-05-01-interview-for-the-role-of-associate-investment-manager-a.md`
+- [[people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo|03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+- [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/hamad-al-badi-aldhaheri-bio-260310-104356|hamad-al-badi-aldhaheri-bio-260310-104356]] — `people/bonaventure-wong/sources/laptop/pdfs/hamad-al-badi-aldhaheri-bio-260310-104356.md`

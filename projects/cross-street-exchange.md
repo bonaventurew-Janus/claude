@@ -42,5 +42,5 @@ No independent Janus initiative goal exists in the source material. Cross Street
 
 ## Sources
 
-- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
-- [[2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
+- [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`

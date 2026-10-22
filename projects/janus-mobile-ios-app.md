@@ -39,4 +39,4 @@ No other project pages are evidenced as dependencies yet; the UAE-only hosting r
 
 ## Sources
 
-- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`

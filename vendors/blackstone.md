@@ -30,18 +30,18 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
-- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
-- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
-- [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
-- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
-- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
-- [[2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
-- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
-- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority|2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch|2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
+- [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
+- [[sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau|2026-09-23-singapore-country-head-commercial-interview-jan-lau]] — `sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau.md`
+- [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

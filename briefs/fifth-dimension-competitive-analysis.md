@@ -57,7 +57,7 @@ Scored against the criteria agreed on 2026-09-11 ([[six-differentiation-criteria
 | Physics-based model | ● | ○ (language models over documents) |
 | BIM across design, construction and operation | ● | ○ |
 | Data correlation across all connected equipment | ● | ○ (no operational data) |
-| True vendor agnosticism | ● | ◐ (integrates with 2026-06-09-finance and PMS systems, not the plant) |
+| True vendor agnosticism | ● | ◐ (integrates with finance and PMS systems, not the plant) |
 | Outcome-based commercial model | ● | ○ (per seat) |
 | Autonomous execution | ● | ◐ (agentic analyst workflows; does not act on the asset) |
 

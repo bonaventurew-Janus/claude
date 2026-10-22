@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
 sources: [2026-05-19-it-meeting]
-related: [2026-05-19-it-meeting, euclid-wong, microsoft-office-request-approval-process]
+related: [2026-05-19-it-meeting, euclid-wong, microsoft-office-request-approval-process, microsoft-365]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ A single tenant simplifies administration and the licensing channel (now paid by
 
 ## Sources
 
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[sources/meetings/2026-05-19-it-meeting|2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`

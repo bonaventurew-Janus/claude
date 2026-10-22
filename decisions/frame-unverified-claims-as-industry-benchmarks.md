@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep, 2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [predictive-maintenance]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,5 +39,5 @@ Round Hill supplied no operating data for the Manchester property, so every perc
 
 ## Sources
 
-- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`
-- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`
+- [[sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep|2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

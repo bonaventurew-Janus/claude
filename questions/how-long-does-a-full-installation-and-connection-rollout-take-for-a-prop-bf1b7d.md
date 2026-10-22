@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:21.042930+00:00"
 captured_by: bonaventure-wong
 raised_by: bjorn-niclas
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [rixos]
 ---
 
 # How long does a full installation and connection rollout take for a property at Rixos scale, with roughly 4,000 connections — days, weeks or months?

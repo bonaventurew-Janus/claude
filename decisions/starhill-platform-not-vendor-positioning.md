@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
-related: []
+related: [starhill]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Selling vendor services puts Janus in a procurement bucket and competes head-on 
 
 ## Sources
 
-- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`

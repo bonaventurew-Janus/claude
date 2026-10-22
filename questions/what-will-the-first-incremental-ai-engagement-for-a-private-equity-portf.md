@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:51.580974+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-22-uk-expansion-endura-ai-partnership]
-related: []
+related: [endura]
 ---
 
 # What will the first incremental AI engagement for a private equity portfolio asset cost, and how should it be phased and priced?

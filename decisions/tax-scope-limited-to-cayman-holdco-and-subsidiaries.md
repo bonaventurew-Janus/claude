@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-08-04-finance-entity-structure-funding-review]
-related: []
+related: [dwtc, 71-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -22,7 +22,7 @@ Ann's tax and participation-exemption analysis is scoped to the Cayman IPO holdi
 
 ## Why
 
-Ann repeatedly flagged that the shareholder layer above the holdco was outside her remit and said she felt uncomfortable examining it. Bonaventure drew the line at the IPO entity: the upstream structure is family and investor ownership, while the tax and compliance exposure Finance must manage sits at the holdco and below. This bounds the 2026-06-09-finance workstream and avoids Ann duplicating work that belongs with legal and the family office.
+Ann repeatedly flagged that the shareholder layer above the holdco was outside her remit and said she felt uncomfortable examining it. Bonaventure drew the line at the IPO entity: the upstream structure is family and investor ownership, while the tax and compliance exposure Finance must manage sits at the holdco and below. This bounds the finance workstream and avoids Ann duplicating work that belongs with legal and the family office.
 
 ## Evidence
 
@@ -38,4 +38,4 @@ Ann repeatedly flagged that the shareholder layer above the holdco was outside h
 
 ## Sources
 
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

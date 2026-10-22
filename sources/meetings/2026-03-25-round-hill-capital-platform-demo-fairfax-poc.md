@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 original_title: RHC / Janus
-related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-round-hill-capital-manchester-pitch-prep]
+related: [2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-round-hill-capital-manchester-pitch-prep, round-hill-capital, fairfax, acrs-capital]
 child_meetings: [2026-04-08-round-hill-manchester-asset-brief, 2026-04-20-round-hill-capital-manchester-pitch-prep]
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1

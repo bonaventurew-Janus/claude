@@ -39,17 +39,17 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
-- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
-- [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
-- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
-- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
-- [[2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
-- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
-- [[2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
-- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
-- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0|2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires|2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+- [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring|2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
+- [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
+- [[sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration|2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
+- [[sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership|2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
+- [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
+- [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

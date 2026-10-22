@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:20.072533+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
-related: []
+related: [fireflies]
 ---
 
 # How should Fireflies speaker labels be corrected for meetings where several participants share one room and one device?

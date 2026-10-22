@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:58.598717+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: []
+related: [prime-radiant, certification-programme]
 ---
 
 # How is the data being fed into Prime Radiant validated as correct before it is used as the source for certification content?

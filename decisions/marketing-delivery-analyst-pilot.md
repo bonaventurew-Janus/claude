@@ -38,4 +38,4 @@ Marketing is currently a function of one with no delivery capability, so it is t
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update|2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

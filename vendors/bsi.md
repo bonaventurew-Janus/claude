@@ -37,8 +37,8 @@ As of 2026-07-15 (interview date), there is no engagement between Janus and BSI;
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
-- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
+- [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2|2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
 
 ---
 

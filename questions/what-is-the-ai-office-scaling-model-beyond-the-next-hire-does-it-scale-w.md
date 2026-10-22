@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-The CEO enumerated the departments now being served - marketing, 2026-06-09-finance, executive, training - plus an incoming CTO team, and asked whether headcount scales per department. The AI Office lead argued the workload is not proportional because AI coding is highly efficient. The conversation settled on one additional hire for now without resolving the model for next year. The 12-month forecast feeds the funding plan, so the scaling model directly determines how much capital has to be raised; it also determines whether the AI Office remains a small knowledge-layer team or becomes an internal services function.
+The CEO enumerated the departments now being served - marketing, finance, executive, training - plus an incoming CTO team, and asked whether headcount scales per department. The AI Office lead argued the workload is not proportional because AI coding is highly efficient. The conversation settled on one additional hire for now without resolving the model for next year. The 12-month forecast feeds the funding plan, so the scaling model directly determines how much capital has to be raised; it also determines whether the AI Office remains a small knowledge-layer team or becomes an internal services function.
 
 ## Why This Matters
 

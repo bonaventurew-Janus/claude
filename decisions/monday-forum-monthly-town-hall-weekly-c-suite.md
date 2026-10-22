@@ -38,4 +38,4 @@ The CEO wanted the standing Monday slot to carry strategy and cross-checking rat
 
 ## Sources
 
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`

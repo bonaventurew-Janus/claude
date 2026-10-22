@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-11-branding-concept-discussion, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: [druul-creative]
+related: [druul-creative, janus-real-asset-intelligence]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ Concept One better communicates Janus's core value proposition: simplifying comp
 
 ## Sources
 
-- [[2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-11-branding-concept-discussion|2026-06-11-branding-concept-discussion]] — `sources/meetings/2026-06-11-branding-concept-discussion.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

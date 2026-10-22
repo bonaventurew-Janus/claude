@@ -32,6 +32,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: other
 reparse_requested: people-labels
 digest_body_sha: 83c5a598b438431e
+related: [fireflies]
 ---
 
 # IT Ops Approval Request and Candidate Assessment

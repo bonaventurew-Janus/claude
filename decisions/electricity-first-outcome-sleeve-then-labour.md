@@ -39,4 +39,4 @@ The recovery fee buys access to the model and is segmented by asset type - highe
 
 ## Sources
 
-- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

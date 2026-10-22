@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:40.401786+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+related: [reuben-brothers]
 ---
 
 # Should the UK entity take all three courting property families (Reuben brothers, Richard Livingstone, Duke of Westminster) together, or must Janus choose one exclusive partner as the franchise model specifies?

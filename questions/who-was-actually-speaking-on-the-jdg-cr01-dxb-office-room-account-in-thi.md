@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:11.405922+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-stanley]
-related: []
+related: [fireflies, data-rating]
 ---
 
 # Who was actually speaking on the jdg-cr01 DXB Office room account in this meeting?

@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:56.280165+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
-related: []
+related: [keppel]
 ---
 
 # When does the savings benchmark begin, and how is the baseline measured, for an outcome-based 70/30 share with Keppel?

@@ -48,6 +48,6 @@ Private equity has a third value lever alongside financial engineering and opera
 
 ## Sources
 
-- [[2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
-- [[2026-09-03-kuo-international-second-meeting]] — `sources/meetings/2026-09-03-kuo-international-second-meeting.md`
-- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+- [[sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline|2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline]] — `sources/meetings/2026-08-17-singapore-update-london-roadshow-uk-poc-pipeline.md`
+- [[sources/meetings/2026-09-03-kuo-international-second-meeting|2026-09-03-kuo-international-second-meeting]] — `sources/meetings/2026-09-03-kuo-international-second-meeting.md`
+- [[sources/meetings/2026-05-06-singapore|2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`

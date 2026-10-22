@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: []
+related: [wanda, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ The proposal has already been pushed bottom-to-top inside Wanda and every depart
 
 ## Sources
 
-- [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
+- [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`

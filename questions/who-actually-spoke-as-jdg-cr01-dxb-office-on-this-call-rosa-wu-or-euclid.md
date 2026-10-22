@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:30.943453+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: []
+related: [fireflies, round-hill]
 ---
 
 # Who actually spoke as 'jdg-cr01 DXB Office' on this call - Rosa Wu or Euclid Wong - and can the speaker labels be corrected in Fireflies?

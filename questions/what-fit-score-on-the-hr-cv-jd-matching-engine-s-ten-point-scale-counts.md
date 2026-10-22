@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:51.412027+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
-related: []
+related: [keppel]
 ---
 
 # What fit score on the HR CV/JD matching engine's ten-point scale counts as acceptable for a candidate or an internally redeployed employee?

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:28.165048+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel]
 ---
 
 # What should Janus ask Keppel for in return for extending the POC: a fee, a commitment, or an exchange of scope?

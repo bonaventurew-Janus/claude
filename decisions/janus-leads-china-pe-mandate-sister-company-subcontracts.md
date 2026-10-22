@@ -38,4 +38,4 @@ The new PE owner is re-screening every pre-handover vendor, so presenting as a f
 
 ## Sources
 
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`

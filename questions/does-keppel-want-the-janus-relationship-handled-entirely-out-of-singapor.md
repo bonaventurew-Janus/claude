@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:06.373515+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-22-keppel-transition-deck-review]
-related: []
+related: [keppel]
 ---
 
 # Does Keppel want the Janus relationship handled entirely out of Singapore, or with named local contacts in each market where it holds assets?

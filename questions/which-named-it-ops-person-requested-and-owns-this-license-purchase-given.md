@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:38.073800+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: []
+related: [fireflies]
 ---
 
 # Which named IT-Ops person requested and owns this license purchase, given Fireflies recorded the entire requesting side as the Dubai conference-room account?

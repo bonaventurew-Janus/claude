@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+related: [lippo]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Multiple independent contacts on the wealth-management side warned that the fami
 
 ## Sources
 
-- [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
+- [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`

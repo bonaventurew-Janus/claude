@@ -24,7 +24,7 @@ These figures produce real payslips across three countries and would ship inside
 
 ## Evidence
 
-> **Jehad Altoutou** [04:10]: And at some point it's like somebody between HR and 2026-06-09-finance has to come up and say this is the blessed version.
+> **Jehad Altoutou** [04:10]: And at some point it's like somebody between HR and finance has to come up and say this is the blessed version.
 
 ## Expected Answer
 

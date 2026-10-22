@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:28:00.840344+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [persagy]
 ---
 
 # How does Janus decouple the knowledge layer from China contractually, legally and commercially, now that Persagy want Janus to be the brain and themselves only the hands?

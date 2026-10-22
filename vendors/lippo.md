@@ -32,7 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
+- [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 
 ---
 

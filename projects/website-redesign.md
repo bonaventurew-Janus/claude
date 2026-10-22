@@ -39,5 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
-- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[people/bonaventure-wong/sources/laptop/notes/druul-creative-topics|druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`

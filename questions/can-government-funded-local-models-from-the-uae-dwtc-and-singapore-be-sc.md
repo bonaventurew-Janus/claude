@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:05.591877+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
-related: []
+related: [dwtc]
 ---
 
 # Can government-funded local models from the UAE (DWTC) and Singapore be scaled across every Janus market through the platform, and on what grant terms?

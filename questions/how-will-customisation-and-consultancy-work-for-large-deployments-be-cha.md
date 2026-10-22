@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:46.005861+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2025-11-25-janus-digital-group-meeting]
-related: []
+related: [keppel]
 ---
 
 # How will customisation and consultancy work for large deployments be charged, for example the 5,000-property Abu Dhabi rollout?

@@ -38,5 +38,5 @@ Enterprise property clients will raise deployment objections - VPN access, their
 
 ## Sources
 
-- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing|2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:31:33.035696+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]
-related: []
+related: [temasek-trust]
 ---
 
 # What legal and commercial structure should govern sharing Janus's already-trained model with third-party startups inside institutional innovation funds?

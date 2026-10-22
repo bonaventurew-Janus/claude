@@ -38,5 +38,5 @@ Bonaventure cut off the discount discussion to set a hard cash constraint: disco
 
 ## Sources
 
-- [[2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
-- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

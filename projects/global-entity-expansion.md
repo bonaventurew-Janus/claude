@@ -41,7 +41,7 @@ As of 2026-04-09, the disclosed pace (shared with an external Slack Community Ma
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
+- [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
 
 ---
 

@@ -40,4 +40,4 @@ A project manager may be internal to a partner, a client employee or a third par
 
 ## Sources
 
-- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`
+- [[sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model|2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

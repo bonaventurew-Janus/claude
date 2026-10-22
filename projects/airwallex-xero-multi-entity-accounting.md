@@ -19,7 +19,7 @@ stub_fill_body_sha: fd3055045ab0c983
 
 ## Goal
 
-Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital Singapore and Janus Great Britain — reconcile automatically across Airwallex and Xero, replacing the manual CSV journal re-bookings 2026-06-09-finance has been doing every few weeks, so entity-level financials are accurate enough for investor reporting and repeatable as new country markets come online.
+Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital Singapore and Janus Great Britain — reconcile automatically across Airwallex and Xero, replacing the manual CSV journal re-bookings finance has been doing every few weeks, so entity-level financials are accurate enough for investor reporting and repeatable as new country markets come online.
 
 ## Key decisions
 
@@ -38,7 +38,7 @@ Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital
 
 - Will Airwallex ever allow Janus Digital to onboard a second organisation for the same group, or onboard the UAE entity at all?
 - What transfer-pricing margin should Janus Global charge local entities on the intercompany invoices?
-- Should Janus Digital keep using Xero at all, or build its own 2026-06-09-finance and reporting layer?
+- Should Janus Digital keep using Xero at all, or build its own finance and reporting layer?
 - Should clients pay Janus Digital by card on account (vendor-style) or by invoice (partner-style)?
 
 ## Related projects
@@ -48,8 +48,8 @@ Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
 
 ---
 

@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
-- [[2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
-- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
-- [[2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
-- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`
+- [[sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade|2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — `sources/meetings/2026-07-20-it-ops-security-device-fleet-monday-upgrade.md`
+- [[sources/meetings/2026-07-13-it-meeting|2026-07-13-it-meeting]] — `sources/meetings/2026-07-13-it-meeting.md`
+- [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
+- [[sources/meetings/2026-05-19-it-meeting|2026-05-19-it-meeting]] — `sources/meetings/2026-05-19-it-meeting.md`
+- [[sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review|2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

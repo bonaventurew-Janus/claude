@@ -40,4 +40,4 @@ Without pre-agreed metrics the end of a POC becomes an argument about whether it
 
 ## Sources
 
-- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

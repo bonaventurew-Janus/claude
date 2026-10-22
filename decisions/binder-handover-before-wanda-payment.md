@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: [wanda, wanda-pilot]
+related: [wanda, wanda-pilot, wanda-project]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The Dubai side considered routing the paperwork through Stanley but chose to del
 
 ## Sources
 
-- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

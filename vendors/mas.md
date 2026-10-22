@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
-- [[singapore-reit-margin-factors-research-2]] — `people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research-2.md`
-- [[2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
-- [[2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
+- [[sources/meetings/2026-07-29-country-head-commercial-sg-second-interview|2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
+- [[sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro|2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
+- [[people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research-2|singapore-reit-margin-factors-research-2]] — `people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research-2.md`
+- [[sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time|2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`

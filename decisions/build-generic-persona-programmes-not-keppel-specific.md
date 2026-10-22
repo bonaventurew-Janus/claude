@@ -6,15 +6,16 @@ created: 2026-08-13
 updated: 2026-09-27
 departments: [office-of-ceo]
 status: resolved
-owner: emma-m
-decided_by: emma-m
+owner: bonaventure-wong
+decided_by:
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
-related: [emma-m, keppel]
+related: [emma-m, keppel, uk-market]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
 confidence: medium
 recovered_by: fire-2026-09-20 (applier value-gate suppressed this page while emitting the wikilink)
+people_review: pending
 ---
 # Build persona-led learning programmes generically rather than Keppel-specific
 
@@ -32,7 +33,7 @@ Keppel is the immediate focus and the programmes must suit it entirely, but the 
 
 ## When
 
-2026-08-13 · meeting [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] · decided by [[emma-m]] · owned by [[emma-m]]
+2026-08-13 · meeting [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] · decided by an unconfirmed speaker · owned by an unconfirmed speaker
 
 ## Implications
 
@@ -40,4 +41,4 @@ Keppel is the immediate focus and the programmes must suit it entirely, but the 
 
 ## Sources
 
-- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout|2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

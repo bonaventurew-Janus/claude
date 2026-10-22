@@ -42,7 +42,7 @@ Banyan Group is a listed Asian hospitality group, founded around its first resor
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-07-22-sustainable-business-summit-banyan-chairman-panel]] — `sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel.md`
+- [[sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel|2026-07-22-sustainable-business-summit-banyan-chairman-panel]] — `sources/meetings/2026-07-22-sustainable-business-summit-banyan-chairman-panel.md`
 
 ---
 

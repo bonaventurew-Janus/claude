@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:09.205551+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [agent-as-a-service]
 ---
 
 # What will customers actually pay for the bespoke real-time dashboard?

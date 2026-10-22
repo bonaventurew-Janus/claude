@@ -38,4 +38,4 @@ Janus has one market, so there is nothing regional to offer yet and discussing p
 
 ## Sources
 
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

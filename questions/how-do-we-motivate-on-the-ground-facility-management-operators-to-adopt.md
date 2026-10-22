@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:50.121734+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]
-related: []
+related: [outcome-based-model]
 ---
 
 # How do we motivate on-the-ground facility-management operators to adopt and act on the platform, given that a top-down mandate will not work?

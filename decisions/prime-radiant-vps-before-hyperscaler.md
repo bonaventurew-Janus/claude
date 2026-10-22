@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [prime-radiant, hostinger, obsidian, google-cloud]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The vault already crosses roughly 150MB for one team and the WeWork network make
 
 ## Sources
 
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[sources/meetings/2026-06-16-ai-native-ceo|2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

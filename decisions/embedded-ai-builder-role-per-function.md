@@ -19,7 +19,7 @@ people_review: pending
 
 ## Decision
 
-Each function gets a dedicated junior AI-fluent builder - a marketing-specific analyst or business-support profile rather than an intern or an assistant - who converts direction into finished output, piloted in marketing before replicating to HR, 2026-06-09-finance and product.
+Each function gets a dedicated junior AI-fluent builder - a marketing-specific analyst or business-support profile rather than an intern or an assistant - who converts direction into finished output, piloted in marketing before replicating to HR, finance and product.
 
 ## Why
 
@@ -39,4 +39,4 @@ The constraint across teams is not strategy but production throughput: function 
 
 ## Sources
 
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0|2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`

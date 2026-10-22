@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:26.944286+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-ceo-ai-native-iso-strategy]
-related: []
+related: [proptech]
 ---
 
 # Is the property and asset-management data Janus collects meant to generate Janus's own billable hours, or to be handed to clients so they generate theirs — and how should the SaaS economics be structured around that?

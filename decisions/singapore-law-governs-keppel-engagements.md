@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [keppel, dwtc, janus-digital-singapore]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ The sovereign-by-design model gives every market its own entity, model, infrastr
 
 ## Sources
 
-- [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
+- [[sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model|2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`

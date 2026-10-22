@@ -33,6 +33,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_blocked_count: 1
 digest_body_sha: 84af067327dda47e
+related: [certification-programme]
 ---
 
 # Emma Certification Strategy Briefing

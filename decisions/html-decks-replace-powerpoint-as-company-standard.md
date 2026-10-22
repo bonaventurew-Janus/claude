@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-training-certification-design-market-update]
-related: []
+related: [claude, gemini]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Generating slide artefacts the previous way was slow and expensive, while langua
 
 ## Sources
 
-- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
-related: []
+related: [keppel, keppel-relationship]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Keppel has full autonomy in the Vietnamese market, which makes it the fastest se
 
 ## Sources
 
-- [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring|2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`

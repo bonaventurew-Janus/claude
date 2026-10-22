@@ -20,7 +20,7 @@ people_review: pending
 
 ## Decision
 
-Tools that are trialled and dropped, or that migrate to another department, stay in the budget as itemised lines with zero forecast rather than being deleted, and 2026-06-09-finance archives them only after a six-month non-use period.
+Tools that are trialled and dropped, or that migrate to another department, stay in the budget as itemised lines with zero forecast rather than being deleted, and finance archives them only after a six-month non-use period.
 
 ## Why
 
@@ -28,7 +28,7 @@ The AI Office lead wanted a slush fund for tool experiments; the CEO rejected th
 
 ## Evidence
 
-> Speaker 3 [24:13]: Unless it's, you know, we decided from 2026-06-09-finance, it's a six months period.
+> Speaker 3 [24:13]: Unless it's, you know, we decided from finance, it's a six months period.
 
 ## When
 
@@ -40,4 +40,4 @@ The AI Office lead wanted a slush fund for tool experiments; the CEO rejected th
 
 ## Sources
 
-- [[2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
+- [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`

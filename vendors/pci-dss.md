@@ -19,4 +19,4 @@ In the [[2026-05-26-90-day-plan-presentation-jon-austin]] meeting, CTO candidate
 
 ## Sources
 
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin|2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`

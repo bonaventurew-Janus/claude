@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:31.829858+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [pm-workflow-agent]
 ---
 
 # Can Janus's separate ISO scopes for training, platform processes and business systems be combined into a single certification, or must each be certified against its own standard?

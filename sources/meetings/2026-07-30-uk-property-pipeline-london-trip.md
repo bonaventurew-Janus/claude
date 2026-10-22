@@ -21,7 +21,7 @@ decisions: [uk-outreach-targets-real-estate-investment-groups, architects-as-bim
 action_items_count: 6
 confidence_overall: high
 original_title: UK market
-related: [2026-04-01-uk-second-market-plan-singapore-funding-close]
+related: [2026-04-01-uk-second-market-plan-singapore-funding-close, acrs-capital]
 child_meetings: [2026-04-01-uk-second-market-plan-singapore-funding-close]
 people_review: pending
 ---

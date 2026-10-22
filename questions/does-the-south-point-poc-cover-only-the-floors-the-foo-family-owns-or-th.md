@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:26.026540+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-09-02-poc-journey-costing-and-questionnaire-review]
-related: []
+related: [south-point-poc, south-point]
 ---
 
 # Does the South Point POC cover only the floors the Foo family owns, or the whole building under the management corporation?

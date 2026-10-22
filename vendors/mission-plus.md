@@ -30,11 +30,11 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
-- [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-- [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
-- [[janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
-- [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
+- [[sources/meetings/2026-06-29-townhall-keppel-win-global-rollout|2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
+- [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-project-handover|janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover|janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online|2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
+- [[people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff|janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
+- [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`

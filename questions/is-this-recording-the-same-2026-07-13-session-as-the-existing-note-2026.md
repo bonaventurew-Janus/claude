@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:56.281692+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
-related: []
+related: [fireflies, keppel]
 ---
 
 # Is this recording the same 2026-07-13 session as the existing note 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, captured by a second Fireflies bot, and which recording should be canonical?

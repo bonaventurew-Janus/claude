@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:14.285221+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: []
+related: [keppel, keppel-relationship]
 ---
 
 # Which legal entity engages Keppel in each market, and how can that be structured so Keppel does not have to sign and renegotiate a separate contract with every entity, fund and REIT?

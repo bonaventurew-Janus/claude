@@ -4,12 +4,12 @@ title: Take eight WeWork desks in Singapore rather than two
 slug: singapore-wework-eight-desks
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2026-05-25-it-meeting]
-related: []
+related: [wework]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Euclid planned for two physical desks as an interim footprint. Bonaventure overr
 
 ## Sources
 
-- [[2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`
+- [[sources/meetings/2026-05-25-it-meeting|2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`

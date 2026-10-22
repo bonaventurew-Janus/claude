@@ -4,12 +4,12 @@ title: Anchor the ESG section on verified and audited data
 slug: anchor-esg-claim-on-verified-audited-data
 created: 2026-05-20
 updated: 2026-05-20
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-20-adia-wanda]
-related: []
+related: [verified-data]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure's argument is that an LP or investment committee with a carbon or su
 
 ## Sources
 
-- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[sources/meetings/2026-05-20-adia-wanda|2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

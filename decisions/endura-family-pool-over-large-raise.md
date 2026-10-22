@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-26-guan-ong-singapore-investment-catch-up]
-related: []
+related: [endura, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure did not want to dilute at this point, arguing the model is already f
 
 ## Sources
 
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`

@@ -44,8 +44,8 @@ No decisions have been finalized yet in the sourced meetings. The 2026-02-17 CEO
 
 ## Sources
 
-- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
-- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-06-08-townhall|2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

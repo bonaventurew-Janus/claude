@@ -45,7 +45,7 @@ Because Hong Leong has holdings across multiple markets, Janus's own "one partne
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
 
 ---
 

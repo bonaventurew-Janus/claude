@@ -33,7 +33,7 @@ No independent evidence exists under this exact spelling beyond a single one-lin
 
 ## Janus context
 
-As of 2026-09-22, this name appears once, in the CEO 2026-06-09-finance/runway/fundraising review, as the Lippo family principal providing the access route into OUE. Every detail present (Riady/Lippo family, OUE access broker) matches the extensively documented [[michael-riady]] profile (nine sources, filled 2026-09-25), which tracks the same relationship — OUE REIT introduction, Bonaventure Wong-owned, live as of 2026-09-21 with a 30 September follow-up meeting. No detail in this source is inconsistent with that identity.
+As of 2026-09-22, this name appears once, in the CEO finance/runway/fundraising review, as the Lippo family principal providing the access route into OUE. Every detail present (Riady/Lippo family, OUE access broker) matches the extensively documented [[michael-riady]] profile (nine sources, filled 2026-09-25), which tracks the same relationship — OUE REIT introduction, Bonaventure Wong-owned, live as of 2026-09-21 with a 30 September follow-up meeting. No detail in this source is inconsistent with that identity.
 
 ## Related
 

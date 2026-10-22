@@ -39,4 +39,4 @@ The team judged that the client will not commit to Phase 1 on the day, and that 
 
 ## Sources
 
-- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
+- [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`

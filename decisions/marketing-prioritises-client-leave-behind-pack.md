@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-08-24-crm-rollout-marketing-priority-reset]
-related: []
+related: [digital-twin]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure is in front of prospects with nothing to leave behind and is current
 
 ## Sources
 
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset|2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`

@@ -33,6 +33,7 @@ meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
 digest_body_sha: 70304009418e3fdf
+related: [dwek, greystar]
 ---
 
 # Dwek Partnership and UK Investment Pitch

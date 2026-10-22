@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:32.036287+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
-related: []
+related: [vatic]
 ---
 
 # Should Janus formalise a JV with Vatic, and on what terms given Vatic's impaired cap table and lack of scalability?

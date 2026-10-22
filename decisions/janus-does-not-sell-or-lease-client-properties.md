@@ -39,4 +39,4 @@ The fund runs two Manchester towers at 15 percent occupancy and asked Janus to f
 
 ## Sources
 
-- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`

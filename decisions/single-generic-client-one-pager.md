@@ -38,4 +38,4 @@ Andrew proposed two complete batches, one for asset owners and one for asset ope
 
 ## Sources
 
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+- [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

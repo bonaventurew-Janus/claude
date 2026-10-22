@@ -4,12 +4,12 @@ title: Fix naming conventions before submitting the ISO application
 slug: fix-naming-conventions-before-iso-application
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [iso-certification]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Rosa pushed to start the application on the basis that Simon had reviewed the wo
 
 ## Sources
 
-- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:22.842764+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-27-certification-programme-ceo-sync]
-related: []
+related: [prime-radiant]
 ---
 
 # How should Prime Radiant knowledge be shared across domains and departments while filtering and protecting sensitive material?

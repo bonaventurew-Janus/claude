@@ -46,4 +46,4 @@ Transition the acquired Chinese platform business — its people, IP, processes 
 
 ## Sources
 
-- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-17-janus-digital-group-meeting|2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`

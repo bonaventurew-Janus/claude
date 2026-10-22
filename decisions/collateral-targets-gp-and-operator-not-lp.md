@@ -38,4 +38,4 @@ Reaffirmed from an earlier call and explicitly endorsed in this meeting as the r
 
 ## Sources
 
-- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
+- [[sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral|2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`

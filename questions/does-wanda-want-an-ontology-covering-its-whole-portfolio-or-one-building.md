@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:47.431494+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-20-adia-wanda]
-related: []
+related: [wanda, wanda-pilot]
 ---
 
 # Does Wanda want an ontology covering its whole portfolio, or one building at a time?

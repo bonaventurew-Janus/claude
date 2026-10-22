@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:13.052715+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [bitdeer]
 ---
 
 # Which Bitdeer entity would contract a proof of concept: the Singapore group parent, the separate Norwegian site entity, or another subsidiary?

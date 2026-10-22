@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-strategic-planning-marketing-recruitment]
-related: [lead-with-financial-data-layer, introduce-malaysia-team-member]
+related: [lead-with-financial-data-layer, introduce-malaysia-team-member, dubai-innovation-city]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Research and explore IC 2.0 partnership positioning as core innovation partner; 
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[sources/meetings/2026-06-10-strategic-planning-marketing-recruitment|2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

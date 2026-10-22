@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-trip-hiring-update]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Keppel is hundreds of operating companies; negotiating separately with every mar
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update|2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`

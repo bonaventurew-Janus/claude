@@ -4,12 +4,12 @@ title: "AI-native programme starts with certification, marketing second"
 slug: sequence-ai-native-rollout-certification-then-marketing
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [ai-native]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ The Dubai room named certification as the single most important AI-native workst
 
 ## Sources
 
-- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

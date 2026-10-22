@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:15:18.051176+00:00"
 captured_by: bonaventure-wong
 raised_by: wong-liang
 sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [keppel, persagy]
 ---
 
 # Will Keppel contract for its China assets directly with Persagy, or route every market including China through Janus Digital Singapore?

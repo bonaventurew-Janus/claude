@@ -38,4 +38,4 @@ He approved 'at this time' to unblock the immediate need, but flagged that the t
 
 ## Sources
 
-- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

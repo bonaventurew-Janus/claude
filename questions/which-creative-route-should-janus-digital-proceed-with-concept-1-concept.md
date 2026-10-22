@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:08.648421+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-06-10-druul-creative-presentation, sources/meetings/2026-06-10-druul-creative-presentation.md]
-related: []
+related: [druul]
 answered_at: 2026-10-05T09:08:47Z
 ---
 

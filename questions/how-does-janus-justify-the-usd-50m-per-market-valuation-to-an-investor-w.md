@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:40.401786+00:00"
 captured_by: bonaventure-wong
 raised_by: zaid-al-qaimi
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+related: [adia]
 ---
 
 # How does Janus justify the ~USD 50M per-market valuation to an investor whose exposure is limited to a single country's profits and who is buying into an entity with no in-country revenue?

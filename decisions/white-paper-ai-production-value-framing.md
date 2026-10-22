@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-08-10-ceo-marketing-white-paper-and-hiring]
-related: []
+related: [investor-white-paper]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ The supporting research did not produce the positive evidence they expected that
 
 ## Sources
 
-- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+- [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`

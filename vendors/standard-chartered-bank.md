@@ -29,5 +29,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 ## Sources
 
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-05-24-global-commercial-structure-country-hiring]] — `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`
+- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-05-24-global-commercial-structure-country-hiring|2026-05-24-global-commercial-structure-country-hiring]] — `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`

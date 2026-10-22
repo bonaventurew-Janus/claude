@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:53.241987+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-09-14-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel]
 ---
 
 # What specific problems and requirements does Keppel want the joint platform to solve?

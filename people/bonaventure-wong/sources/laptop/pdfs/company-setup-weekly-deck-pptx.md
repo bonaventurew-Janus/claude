@@ -17,7 +17,7 @@ extracted_at: '2026-06-08T02:04:41Z'
 media_count: 5
 media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\company-setup-weekly-deck-pptx'
 language: en
-sensitivity_reason: "Internal operational template deck for Singapore company setup; covers legal, 2026-06-09-finance, HR, IT workstreams and timelines — shareable with department."
+sensitivity_reason: "Internal operational template deck for Singapore company setup; covers legal, finance, HR, IT workstreams and timelines — shareable with department."
 ---
 > **Related:** [[janus]], [[singapore-entity-setup]], [[singapore-market-entry]], [[dbs]], [[company-in-a-box]]
 

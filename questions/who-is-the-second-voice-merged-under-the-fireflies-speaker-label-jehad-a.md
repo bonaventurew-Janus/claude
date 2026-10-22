@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:40.470911+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [fireflies, claude-cowork]
 ---
 
 # Who is the second voice merged under the Fireflies speaker label 'Jehad Altoutou' in this recording, and should the label be split?

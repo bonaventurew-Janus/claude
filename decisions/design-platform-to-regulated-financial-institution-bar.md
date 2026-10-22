@@ -9,7 +9,7 @@ status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-08-04-cto-update-data-sovereignty-engineering-insourcing]
-related: []
+related: [data-sovereignty]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Jon argued that once model insights are generated, Janus is effectively handling
 
 ## Sources
 
-- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing|2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`

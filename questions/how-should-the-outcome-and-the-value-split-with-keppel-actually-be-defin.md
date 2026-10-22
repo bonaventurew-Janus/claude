@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:50.867621+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-20-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel, capitaland]
 ---
 
 # How should the outcome and the value split with Keppel actually be defined?

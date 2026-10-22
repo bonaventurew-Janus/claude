@@ -4,7 +4,7 @@ title: Head of Commercial must come from a financial-data background
 slug: head-of-commercial-financial-data-profile
 created: 2026-06-29
 updated: 2026-06-29
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -38,4 +38,4 @@ The buying conversation is with REITs, fund managers and private equity, who res
 
 ## Sources
 
-- [[2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`
+- [[sources/meetings/2026-06-29-townhall-keppel-win-global-rollout|2026-06-29-townhall-keppel-win-global-rollout]] — `sources/meetings/2026-06-29-townhall-keppel-win-global-rollout.md`

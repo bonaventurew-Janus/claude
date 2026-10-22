@@ -33,6 +33,7 @@ meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 reparse_requested: people-labels
 digest_body_sha: 289d14ba94899761
+related: [microsoft-365]
 ---
 
 # Dubai IT M365 Licensing and Budget Review
@@ -137,7 +138,7 @@ Monthly IT operations review between Bonaventure Wong and the Dubai IT team cove
 
 ## Blockers
 
-- The Microsoft 365 invoice is stuck unpaid in the 2026-06-09-finance system with no confirmed approver, while the 30 licences expire on Monday 2026-06-15. Approval was assigned to Ann Greed in Finance during this meeting. (owner: @ann-greed)
+- The Microsoft 365 invoice is stuck unpaid in the finance system with no confirmed approver, while the 30 licences expire on Monday 2026-06-15. Approval was assigned to Ann Greed in Finance during this meeting. (owner: @ann-greed)
 - Testing the Apple device management profile is waiting on a spare MacBook; the machine that was sitting in the office may already have been taken by Michael Bruck.
 
 ## Tool mentions
@@ -176,14 +177,10 @@ Monthly IT operations review between Bonaventure Wong and the Dubai IT team cove
 - Vendor: [[slack]] — named as an SSO-covered service and the approval channel
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Jdg Cr01 Dxb Office: could be more than one person; candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office`. 'jdg cr01 dxb office' is close to 3 people: jdg-cr01, jdg-cr02, jdg-cr03-dxb-office.
-- Andrey: could be more than one person; candidates: `andrey-timokhov`. Inferred surname 'timokhov' is never said in the transcript.
-- Euclid Wong: inferred from context; currently `euclid-wong`. Inferred name verified in transcript.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- jdg-cr01 DXB Office: not confirmed by the transcript ('jdg cr01 dxb office' is close to 3 people: jdg-cr01, jdg-cr02, jdg-cr03-dxb-office); candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office`.
+- Andrey Timokhov: not confirmed by the transcript (inferred surname 'timokhov' is never said in the transcript); candidates: `andrey-timokhov`.
 
 ---
 

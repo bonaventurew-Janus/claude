@@ -21,7 +21,7 @@ decisions: [reposition-fairfax-deck-on-deliverable-today-value, drop-digital-twi
 action_items_count: 9
 confidence_overall: medium
 original_title: Round Hill Capital next steps
-related: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-20-round-hill-capital-manchester-pitch-prep]
+related: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-20-round-hill-capital-manchester-pitch-prep, round-hill, fairfax, round-hill-capital]
 child_meetings: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review]
 people_review: pending
 speaker_resolution: labelled

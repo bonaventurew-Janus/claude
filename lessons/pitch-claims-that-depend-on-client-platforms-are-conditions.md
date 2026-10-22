@@ -6,11 +6,11 @@ created: 2026-06-02
 updated: 2026-06-02
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by:
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: [fairfax-proposal, round-hill-capital-pitch, round-hill-capital, reconcile-proof-points-against-live-asset-data, gate-timeline-claims-against-delivery-reality, frame-unverified-claims-as-industry-benchmarks, asset-value-over-savings-narrative]
+related: [fairfax-proposal, round-hill-capital-pitch, round-hill-capital, reconcile-proof-points-against-live-asset-data, gate-timeline-claims-against-delivery-reality, frame-unverified-claims-as-industry-benchmarks, asset-value-over-savings-narrative, fairfax]
 confidence: high
 ---
 

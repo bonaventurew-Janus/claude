@@ -38,4 +38,4 @@ With a deliberately small team, Andrew argued for generalists who can run brand,
 
 ## Sources
 
-- [[2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`
+- [[sources/meetings/2026-06-08-marketing-ceo|2026-06-08-marketing-ceo]] — `sources/meetings/2026-06-08-marketing-ceo.md`

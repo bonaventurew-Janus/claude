@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 3
 confidence_overall: medium
 original_title: OUE Meeting
-related: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc]
+related: [2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-08-20-keppel-janus-partnership-nda-poc, oue-reit, fireflies]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 ---

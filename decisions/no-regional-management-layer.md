@@ -40,4 +40,4 @@ A regional layer would be another layer of management without a corresponding ne
 
 ## Sources
 
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

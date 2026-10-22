@@ -23,7 +23,7 @@ Tax, transfer pricing, banking setup, payroll and the local wallet are all booke
 
 ## Why
 
-The CEO's test was substance over authority: tax is driven by transfer pricing, which is a 2026-06-09-finance mechanic, so it belongs with the CFO function regardless of which authority signs. Splitting it into Legal would have fragmented accountability for the entity's money flows across two owners. With the CEO acting as CFO, this also keeps the whole money stack under one review while a permanent 2026-06-09-finance owner is bedded in.
+The CEO's test was substance over authority: tax is driven by transfer pricing, which is a finance mechanic, so it belongs with the CFO function regardless of which authority signs. Splitting it into Legal would have fragmented accountability for the entity's money flows across two owners. With the CEO acting as CFO, this also keeps the whole money stack under one review while a permanent finance owner is bedded in.
 
 ## Evidence
 
@@ -39,4 +39,4 @@ The CEO's test was substance over authority: tax is driven by transfer pricing, 
 
 ## Sources
 
-- [[2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`
+- [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`

@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:41.744856+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel]
 ---
 
 # What specific compliance, legal and capitalisation gates must Janus clear for Keppel to contract with it as a new separate entity?

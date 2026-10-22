@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:12.580462+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-infrastructure-market-forks-edge-data-sovereignty]
-related: []
+related: [keppel]
 ---
 
 # Who pays the edge-to-cloud connectivity fee - the client, the partner, or the operator - and how much data actually has to traverse from edge to AWS?

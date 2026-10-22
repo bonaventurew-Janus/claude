@@ -38,4 +38,4 @@ Prospects were stalling on how much a POC would cost them, so removing the price
 
 ## Sources
 
-- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`

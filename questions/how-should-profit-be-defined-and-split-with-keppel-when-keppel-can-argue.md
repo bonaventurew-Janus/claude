@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:33.737417+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel, keppel-relationship]
 ---
 
 # How should profit be defined and split with Keppel when Keppel can argue the platform and the client relationship are theirs?

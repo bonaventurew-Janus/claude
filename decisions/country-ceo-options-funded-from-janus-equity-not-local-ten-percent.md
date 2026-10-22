@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: [cap-local-market-equity-dilution-at-ten-percent, per-market-local-entity-fundraising, global-equity-on-cayman-local-equity-on-local-entity]
+related: [cap-local-market-equity-dilution-at-ten-percent, per-market-local-entity-fundraising, global-equity-on-cayman-local-equity-on-local-entity, 71-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bjorn asked the question directly — whether CEO options came from the local in
 
 ## Sources
 
-- [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`

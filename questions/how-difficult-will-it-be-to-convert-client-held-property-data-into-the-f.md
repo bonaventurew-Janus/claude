@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:52.202066+00:00"
 captured_by: bonaventure-wong
 raised_by: steve-g
 sources: [2026-09-14-ceo-roundtable]
-related: []
+related: [certification-programme]
 ---
 
 # How difficult will it be to convert client-held property data into the form Janus needs, and can NDA-signed clients be required to hand that data over up front?

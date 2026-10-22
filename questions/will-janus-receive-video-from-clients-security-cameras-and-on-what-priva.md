@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:19:20.625097+00:00"
 captured_by: bonaventure-wong
 raised_by: steve-gray
 sources: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+related: [tencent, data-sovereignty]
 ---
 
 # Will Janus receive video from clients' security cameras, and on what privacy and consent basis can that footage be used for occupancy and behaviour analysis?

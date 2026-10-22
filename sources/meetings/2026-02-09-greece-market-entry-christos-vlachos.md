@@ -21,7 +21,7 @@ decisions: [lippo-group-client-not-partner, ip-in-common-law-jurisdiction, indep
 action_items_count: 3
 confidence_overall: medium
 original_title: Christos - Bonaventure
-related: [2026-02-09-greece-market-entry-christos-vlachos, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
+related: [2026-02-09-greece-market-entry-christos-vlachos, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, greece-market-entry]
 child_meetings: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
 meeting_qa_score: 0.83
 meeting_qa_at: 2026-10-05T09:08:47Z

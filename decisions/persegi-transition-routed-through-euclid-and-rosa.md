@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2025-11-17-janus-digital-group-meeting]
-related: []
+related: [persegi-transition]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure wants a single controlled interface between Janus and the Chinese co
 
 ## Sources
 
-- [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
+- [[sources/meetings/2025-11-17-janus-digital-group-meeting|2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`

@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:13.058751+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [bitdeer]
 ---
 
 # Does the operating-data and ESG platform produce enough measurable technical and valuation benefit at Bitdeer's AI conversion sites to justify a commercial engagement?

@@ -19,6 +19,6 @@ It surfaced as one of two shortlisted office options (alongside [[wework]]) duri
 
 ## Sources
 
-- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
-- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+- [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`

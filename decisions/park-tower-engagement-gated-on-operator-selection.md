@@ -38,4 +38,4 @@ Marcus was explicit that the operator controls the hotel's systems and captures 
 
 ## Sources
 
-- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+- [[sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion|2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`

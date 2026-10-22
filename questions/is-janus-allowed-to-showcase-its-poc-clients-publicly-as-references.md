@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:34.829478+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: []
+related: [keppel]
 ---
 
 # Is Janus allowed to showcase its POC clients publicly as references?

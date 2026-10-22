@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:06.372509+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]
-related: []
+related: [keppel, urban-solutions, keppel-relationship, keppel-urban-solutions]
 ---
 
 # Who is Bonaventure Wong's counterpart on the Keppel side, given he will not pair with Wong Liang Kit?

@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:33.738804+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [training-program]
 ---
 
 # Will the sister company's modeling team eventually be replaced, and by whom and where, once AI is doing the model production?

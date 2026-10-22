@@ -17,7 +17,7 @@ people_review: pending
 
 ## Context
 
-The agreed model is that Global pays all costs and invoices each local entity monthly, initially on actuals with a margin to be added once determined. The 2026-06-09-finance lead described tax as the main thing driving the structure, and the plan is for entities to invoice at cost plus a margin with profits transferred. The margin is the transfer-pricing position across UAE, Singapore and the UK; getting it wrong creates tax exposure in multiple jurisdictions, and it also determines what entity-level profitability investors will see in the monthly numbers. It needs to be set before a year of invoices is issued at cost, otherwise they all have to be reissued.
+The agreed model is that Global pays all costs and invoices each local entity monthly, initially on actuals with a margin to be added once determined. The finance lead described tax as the main thing driving the structure, and the plan is for entities to invoice at cost plus a margin with profits transferred. The margin is the transfer-pricing position across UAE, Singapore and the UK; getting it wrong creates tax exposure in multiple jurisdictions, and it also determines what entity-level profitability investors will see in the monthly numbers. It needs to be set before a year of invoices is issued at cost, otherwise they all have to be reissued.
 
 ## Why This Matters
 

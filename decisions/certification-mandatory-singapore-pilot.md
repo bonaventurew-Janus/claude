@@ -40,4 +40,4 @@ Emma McCall's content is assembled and ready, so the remaining work is programme
 
 ## Sources
 
-- [[2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`

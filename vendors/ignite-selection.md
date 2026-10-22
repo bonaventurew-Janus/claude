@@ -29,5 +29,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 ## Sources
 
-- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

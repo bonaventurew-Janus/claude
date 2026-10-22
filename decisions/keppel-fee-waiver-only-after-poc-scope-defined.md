@@ -9,7 +9,7 @@ status: resolved
 owner: jdg-cr02
 decided_by: jdg-cr02
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Keppel asked for a waiver of service costs for an extension of roughly ten month
 
 ## Sources
 
-- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

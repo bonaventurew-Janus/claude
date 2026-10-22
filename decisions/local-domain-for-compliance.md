@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2026-06-04-singapore-setup-in-a-box]
-related: []
+related: [airwallex]
 audience: department
 captured_by: bonaventure-wong
 confidence: low
@@ -38,4 +38,4 @@ A full local-domain rollout adds cost from a brand perspective, but compliance a
 
 ## Sources
 
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[sources/meetings/2026-06-04-singapore-setup-in-a-box|2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`

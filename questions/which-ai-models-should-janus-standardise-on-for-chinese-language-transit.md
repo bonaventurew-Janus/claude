@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:14.609788+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2025-12-08-janus-digital-transition-singapore-sync]
-related: []
+related: [deepseek, gemini, claude]
 ---
 
 # Which AI models should Janus standardise on for Chinese-language transition material?

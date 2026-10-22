@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-22-jng-yeau-gid, 2026-05-22-bonaventure-andrew]
-related: [brand-before-platform-rename, industry-agnostic-brand-campaign-layer, brand-pillars-message-house]
+related: [brand-before-platform-rename, industry-agnostic-brand-campaign-layer, brand-pillars-message-house, message-house]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,5 +38,5 @@ Bonaventure does not want Janus pigeonholed as prop tech (which depresses valuat
 
 ## Sources
 
-- [[2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
-- [[2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`
+- [[sources/meetings/2026-05-22-jng-yeau-gid|2026-05-22-jng-yeau-gid]] — `sources/meetings/2026-05-22-jng-yeau-gid.md`
+- [[sources/meetings/2026-05-22-bonaventure-andrew|2026-05-22-bonaventure-andrew]] — `sources/meetings/2026-05-22-bonaventure-andrew.md`

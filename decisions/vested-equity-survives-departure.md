@@ -38,4 +38,4 @@ Bonaventure explicitly rejected the prior-company playbook Michael described, wh
 
 ## Sources
 
-- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+- [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

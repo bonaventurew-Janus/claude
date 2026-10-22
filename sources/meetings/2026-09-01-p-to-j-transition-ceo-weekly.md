@@ -21,7 +21,7 @@ decisions: [hold-uk-poc-until-london-funding-closes, cap-singapore-poc-portfolio
 action_items_count: 4
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-09-03-oue-janus-platform-pitch-poc-terms]
+related: [2026-09-03-oue-janus-platform-pitch-poc-terms, p-to-j-transition]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 ---
 
@@ -57,13 +57,13 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
   - Dedupe search terms: POC pricing, Singapore pricing, BIM modelling cost, balance sheet value, Andrew Soane
   - Evidence: Bonaventure Wong: What is the cost of a poc but with Singapore pricing.
 - [ ] @jdg-cr02 DXB Office (Dubai room account - Rosa Wu or Euclid Wong) Extend POC scope to cover income and returns, not only cost (raised by @jdg-cr02; owner confidence: low)
-  - Why: Current POC scope only addresses cost. REIT and asset-owner counterparties evaluate on opex, income and returns together, so a cost-only scope will fail at the client's 2026-06-09-finance gate.
+  - Why: Current POC scope only addresses cost. REIT and asset-owner counterparties evaluate on opex, income and returns together, so a cost-only scope will fail at the client's finance gate.
   - Definition of done: Revised POC scope covering opex, income and returns as one model, reviewed with Steve Gray.
   - Depends / related: Depends on Steve Gray's onboarding and client-supplied opex/income data. Owner is the shared Dubai room account and must be confirmed as Rosa Wu or Euclid Wong before assignment.
   - Owner reasoning: First-person commitment ('I plan to work with Steve'), but the speaker is the shared Dubai room account, so the individual owner is either Rosa Wu or Euclid Wong and cannot be resolved from the transcript. Needs human confirmation before it is assigned in a tracker.
   - Parent task hint: POC scope and solution definition
   - Dedupe search terms: POC scope, income and returns, financial model, Steve Gray, opex
-  - Evidence: jdg-cr02 DXB Office: we need to pay attention to income and returns for the whole 2026-06-09-finance model.
+  - Evidence: jdg-cr02 DXB Office: we need to pay attention to income and returns for the whole finance model.
 - [ ] @jdg-cr02 DXB Office (Dubai room account - Rosa Wu or Euclid Wong) Get an English-language build of the DTX software from the vendor (raised by @jdg-cr02; owner confidence: low)
   - Why: DTX ships Chinese-only, but delivery is moving to Singapore and the UK where the team cannot use it. The MDC team also has a new version coming.
   - Definition of done: English DTX build available to the delivery team, or a dated vendor commitment.

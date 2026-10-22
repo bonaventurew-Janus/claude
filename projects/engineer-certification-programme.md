@@ -48,11 +48,11 @@ Build "Janus Certified" — a certification pathway for external integrators and
 
 ## Sources
 
-- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
-- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
-- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
-- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`
-- [[2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`
+- [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
+- [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`
+- [[sources/meetings/2026-06-10-janus-obsidian-ai-architecture|2026-06-10-janus-obsidian-ai-architecture]] — `sources/meetings/2026-06-10-janus-obsidian-ai-architecture.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:52.166978+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
-related: []
+related: [outcome-based-pricing, outcome-based-model]
 ---
 
 # How should outcome-based pricing be reconciled with a sister company that does not work on an outcome basis?

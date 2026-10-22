@@ -39,4 +39,4 @@ Per-person 1:1 boards fragment work that belongs to the same function and force 
 
 ## Sources
 
-- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`

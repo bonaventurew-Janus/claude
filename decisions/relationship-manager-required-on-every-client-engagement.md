@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-24-crm-rollout-marketing-priority-reset]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure objected that Rosa, who is not commercial, was fronting client dialo
 
 ## Sources
 
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset|2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`

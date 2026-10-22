@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:00.921125+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [ai-native]
 ---
 
 # Should non-engineering departments be encouraged or required to adopt the daily standup, given that the capture step is what makes the whole loop work?

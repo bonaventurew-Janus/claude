@@ -39,4 +39,4 @@ Bonaventure's position is that the company took documented steps to vacate and s
 
 ## Sources
 
-- [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
+- [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

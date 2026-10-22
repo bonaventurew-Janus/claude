@@ -27,6 +27,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.75
 meeting_qa_blocked_on: "person_merge, privacy"
 meeting_qa_status: awaiting-curator
+related: [uk-market-entry, uk-market, 71-capital]
 ---
 
 # UK Market Entry and Executive Search Briefing

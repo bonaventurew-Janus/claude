@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:08.666935+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
-related: []
+related: [fireflies]
 ---
 
 # Should the Fireflies speaker label for the Dubai room account, jdg-cr01 DXB Office, be mapped to a named speaker so attribution in recorded meetings is reliable?

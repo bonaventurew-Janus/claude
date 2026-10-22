@@ -45,5 +45,5 @@ Convert Janus's real departmental processes into structured, ISO-shaped forms/fl
 
 ## Sources
 
-- [[2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting|2026-05-19-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`

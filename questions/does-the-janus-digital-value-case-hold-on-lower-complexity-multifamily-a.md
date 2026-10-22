@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:45:13.010704+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-02-janus-digital-long-harbour-teams-meeting]
-related: []
+related: [long-harbour]
 ---
 
 # Does the Janus Digital value case hold on lower-complexity multifamily and residential assets, or is the platform only compelling on complex commercial buildings?

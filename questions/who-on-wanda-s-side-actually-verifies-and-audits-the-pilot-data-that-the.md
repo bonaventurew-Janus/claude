@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:47.436711+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-20-adia-wanda]
-related: []
+related: [wanda, verified-data]
 ---
 
 # Who on Wanda's side actually verifies and audits the pilot data that the ESG claim depends on?

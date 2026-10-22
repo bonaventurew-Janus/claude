@@ -49,5 +49,5 @@ As of 2026-07-10, planning. In his first working session as newly onboarded infr
 
 ## Sources
 
-- [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
-- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

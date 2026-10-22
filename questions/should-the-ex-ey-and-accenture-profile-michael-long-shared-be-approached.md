@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:26.908756+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]
-related: []
+related: [uk-market]
 ---
 
 # Should the ex-EY and Accenture profile Michael Long shared be approached as the UK country CEO or as Head of Commercial?

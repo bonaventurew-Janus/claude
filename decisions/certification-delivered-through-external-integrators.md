@@ -38,4 +38,4 @@ France and Germany alone target 1-2 million autonomous properties, which Janus c
 
 ## Sources
 
-- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

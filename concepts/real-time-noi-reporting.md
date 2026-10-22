@@ -39,4 +39,4 @@ It is the strategic pitch used to open sovereign and institutional capital relat
 
 ## Sources
 
-- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

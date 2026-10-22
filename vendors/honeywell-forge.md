@@ -27,5 +27,5 @@ This sharpens rather than reverses the April 2026 positioning above. The public 
 
 ## Sources
 
-- [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
-- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms|2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
+- [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

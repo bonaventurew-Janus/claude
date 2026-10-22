@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:44.513145+00:00"
 captured_by: bonaventure-wong
 raised_by: jon-austin
 sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
-related: []
+related: [data-provenance]
 ---
 
 # What is the target edge deployment architecture for the platform?

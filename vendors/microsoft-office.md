@@ -20,5 +20,5 @@ The 2026-04-09 procurement discussion centred on buying Office/Windows licences 
 
 ## Sources
 
-- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

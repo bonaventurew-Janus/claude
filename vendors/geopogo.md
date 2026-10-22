@@ -26,4 +26,4 @@ Closest shipping external instance of the natural-language-to-BIM workflow adjac
 
 ## Sources
 
-- [[2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
+- [[sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup|2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`

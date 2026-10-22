@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:42.558644+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-06-17-druul-creative-work]
-related: []
+related: [adia, keppel]
 ---
 
 # Should the financial-institutions credentials deck become the basis for the PAG deck?

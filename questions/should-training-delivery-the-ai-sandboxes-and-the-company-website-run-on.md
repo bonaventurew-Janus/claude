@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:12.429509+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [company-website]
 ---
 
 # Should training delivery, the AI sandboxes and the company website run on owned servers or in the cloud, and which department owns each?

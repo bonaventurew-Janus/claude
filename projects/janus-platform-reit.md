@@ -46,7 +46,7 @@ Give Janus's platform a financial-reporting layer that speaks the language REIT 
 
 ## Sources
 
-- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
-- [[finance-package-to-ceo]] — `people/bonaventure-wong/sources/laptop/pdfs/finance-package-to-ceo.md`
-- [[2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
-- [[2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`
+- [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/finance-package-to-ceo|finance-package-to-ceo]] — `people/bonaventure-wong/sources/laptop/pdfs/finance-package-to-ceo.md`
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|2026-09-07-ceo-roundtable-poc-and-knowledge-bank]] — `sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank.md`
+- [[sources/meetings/2026-06-15-catchup-grey-b|2026-06-15-catchup-grey-b]] — `sources/meetings/2026-06-15-catchup-grey-b.md`

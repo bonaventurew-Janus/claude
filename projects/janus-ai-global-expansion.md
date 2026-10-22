@@ -40,4 +40,4 @@ As of 2026-06-04, this is described in a casual catch-up between [[bonaventure-w
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

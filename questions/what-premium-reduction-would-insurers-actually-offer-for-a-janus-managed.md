@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:12.182513+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: []
+related: [round-hill]
 ---
 
 # What premium reduction would insurers actually offer for a Janus-managed building, and what evidence do they require to grant it?

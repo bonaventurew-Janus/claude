@@ -38,4 +38,4 @@ The team expects to run on the order of a hundred agents, so names have to be na
 
 ## Sources
 
-- [[2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
+- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`

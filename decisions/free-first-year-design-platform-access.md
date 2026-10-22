@@ -38,4 +38,4 @@ The physics-model proposition is not yet understood in the market, and Bonaventu
 
 ## Sources
 
-- [[2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`
+- [[sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap|2026-09-14-singapore-investor-round-platform-roadmap]] — `sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap.md`

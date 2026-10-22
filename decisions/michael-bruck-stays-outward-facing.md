@@ -38,4 +38,4 @@ Bonaventure considered giving Michael more internal platform scope but concluded
 
 ## Sources
 
-- [[2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`
+- [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|2026-07-10-steve-gray-role-platform-strategy-equity]] — `sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity.md`

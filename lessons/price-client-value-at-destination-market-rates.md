@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-01-p-to-j-transition-ceo-weekly]
-related: [janus-digital-singapore, reit-commercialization, china-rd-team]
+related: [janus-digital-singapore, reit-commercialization, china-rd-team, singapore-market]
 confidence: high
 ---
 

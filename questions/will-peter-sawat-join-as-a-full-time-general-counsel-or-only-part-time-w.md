@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:43.411254+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: []
+related: [mubadala, keppel]
 ---
 
 # Will Peter Sawat join as a full-time General Counsel or only part-time with equity?

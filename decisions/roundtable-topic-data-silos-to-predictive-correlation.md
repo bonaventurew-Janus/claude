@@ -38,4 +38,4 @@ Bonaventure floated the simpler "what is your AI strategy" question; Andrew judg
 
 ## Sources
 
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+- [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

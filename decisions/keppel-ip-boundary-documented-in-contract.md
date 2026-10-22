@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Keppel's slow NDA turnaround was read as them working out how much they could ta
 
 ## Sources
 
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

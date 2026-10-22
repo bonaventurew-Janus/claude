@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: AI Native - CEO
 people_review: pending
+related: [prime-radiant]
 ---
 
 # CEO Knowledge Platform Commercialization Strategy
@@ -87,7 +88,7 @@ Bonaventure Wong, Jehad Altoutou and Michael Bruck used the CEO catch-up to work
 
 - Build and commercialize a 'bank vault for knowledge' - bank-grade custody of a client's knowledge and IP, with a ledger, provenance, audit trail and full logging of who used what. (owner: @bonaventure-wong; horizon: year)
 - Pursue a regulated, licensed position for knowledge custody - governance, compliance, MAS engagement and data sovereignty - so Janus can be the first licensed player in the category. (owner: @bonaventure-wong; horizon: year)
-- Reposition Janus away from prop tech and toward being an AI data company that takes clients all the way to autonomously run operations, compliance, governance, 2026-06-09-finance and board reporting. (owner: @bonaventure-wong; horizon: year)
+- Reposition Janus away from prop tech and toward being an AI data company that takes clients all the way to autonomously run operations, compliance, governance, finance and board reporting. (owner: @bonaventure-wong; horizon: year)
 - Architect global infrastructure on AWS with per-region spin-up carrying local law, accounting and compliance features, including GovCloud for government-only deployments. (owner: @jehad-altoutou; horizon: quarter)
 - Move the Obsidian vault and the Claude processing layer into the cloud so analysis and learning continue when the user's laptop is closed, with local and cloud copies syncing. (owner: @jehad-altoutou; horizon: weeks)
 - Make the BIM the hub for an asset's whole ecosystem - engineering and HVAC data, council, fire and health sign-off, contracts and commerce - rather than a visualization artifact.

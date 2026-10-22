@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
-related: []
+related: [wonder]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Bonaventure built a live dashboard mock-up for the Wonder pitch and showed asset
 
 ## Sources
 
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- [[sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry|2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`

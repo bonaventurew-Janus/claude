@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:34.827492+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: []
+related: [singapore-business-federation, asme, imda]
 ---
 
 # Do all Singapore universities require Janus to be a local entity to partner with it, or does that requirement apply only to the government-linked associations?

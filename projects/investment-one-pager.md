@@ -45,6 +45,6 @@ A per-country **Regional Investment One-Pager** for Janus Digital's fundraising:
 
 ## Sources
 
-- [[2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
-- [[skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`
-- [[2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`
+- [[sources/meetings/2026-02-18-hiring-for-ai-native-office|2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
+- [[people/bonaventure-wong/sources/laptop/notes/skill|skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`
+- [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

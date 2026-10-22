@@ -23,6 +23,7 @@ confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-06-11-branding-concept-discussion.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 people_review: pending
+related: [janus-real-asset-intelligence]
 ---
 
 # Branding concept discussion (Janus Real Asset Intelligence)

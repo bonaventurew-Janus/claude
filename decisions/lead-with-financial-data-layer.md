@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: [andrew-builds-8-slide-investor-deck, messaging-framework-delivery, analyst-relations-strategy]
+related: [andrew-builds-8-slide-investor-deck, messaging-framework-delivery, analyst-relations-strategy, lippo, star-hill, bitdeer]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ No competitor — including Honeywell — is addressing the financial data audie
 
 ## Sources
 
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

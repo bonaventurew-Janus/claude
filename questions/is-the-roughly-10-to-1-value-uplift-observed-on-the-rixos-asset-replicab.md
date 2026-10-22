@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:32.916222+00:00"
 captured_by: bonaventure-wong
 raised_by: bjorn-niclas
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [rixos]
 ---
 
 # Is the roughly 10-to-1 value uplift observed on the Rixos asset replicable across other assets and other countries?

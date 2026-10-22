@@ -17,4 +17,4 @@ related: []
 SharePoint is Microsoft's web-based collaboration and document-management platform. In the Janus context it came up as a candidate technology rather than an adopted vendor.
 ## Sources
 
-- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`

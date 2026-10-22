@@ -38,4 +38,4 @@ Fund managers grow by construction, so a landed deployment expands with their bo
 
 ## Sources
 
-- [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`

@@ -4,12 +4,12 @@ title: "Bonaventure opens on why Janus exists, then hands the Keppel relationshi
 slug: bonaventure-opens-keppel-meeting-then-hands-to-joyce
 created: 2026-06-22
 updated: 2026-09-24
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review]
-related: [joyce-woo, keppel, keppel-first-meeting-framed-as-transition-not-pitch]
+related: [joyce-woo, keppel, keppel-first-meeting-framed-as-transition-not-pitch, keppel-relationship]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Bonaventure deliberately stepped back from being the client's peer, both because
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`

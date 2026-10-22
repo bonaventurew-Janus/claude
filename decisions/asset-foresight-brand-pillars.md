@@ -39,4 +39,4 @@ The company brand rests on three pillars - Asset Foresight, striving to make the
 
 ## Sources
 
-- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

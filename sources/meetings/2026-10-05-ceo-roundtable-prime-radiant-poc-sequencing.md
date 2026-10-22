@@ -21,7 +21,7 @@ decisions: [prime-radiant-internal-first, poc-delivery-takes-priority-over-prime
 action_items_count: 6
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+related: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, prime-radiant]
 child_meetings: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
 people_review: pending
 speaker_resolution: unresolved

@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.529360+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [round-hill, yardi]
 ---
 
 # What data do Round Hill's Yardi and Utopia deployments actually hold at field level, and which of those fields does Janus need for the Fairfax model?

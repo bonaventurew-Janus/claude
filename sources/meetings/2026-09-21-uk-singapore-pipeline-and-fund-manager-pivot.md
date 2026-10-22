@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified
 duration_min: 67
 fireflies_id: 01M2EKRAG6F7RTR0G0AQPWMYN8
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, 2026-06-09-finance, iso, pm, engineering, training]
-dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, 2026-06-09-finance, iso, pm, engineering, training]
+departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-09T06:19:30Z"
@@ -21,7 +21,7 @@ decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-
 action_items_count: 6
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-14-ceo-roundtable]
+related: [2026-09-14-ceo-roundtable, keppel]
 child_meetings: [2026-09-14-ceo-roundtable]
 people_review: pending
 speaker_resolution: unresolved

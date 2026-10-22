@@ -22,6 +22,7 @@ action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 people_review: pending
+related: [keppel-poc, persagy, keppel]
 ---
 
 # P-to-J CEO Weekly: Keppel POC Closure and NDA Gating

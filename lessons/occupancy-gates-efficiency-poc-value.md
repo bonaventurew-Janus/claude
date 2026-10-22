@@ -6,11 +6,11 @@ created: 2026-06-11
 updated: 2026-06-11
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: [round-hill-capital, michael-bickford, roundhill-fairfax, manchester-asset, first-poc-is-always-on-our-balance-sheet, free-pocs-are-a-capital-programme, qualify-existing-epc-contracts-before-savings-share-pricing]
+related: [round-hill-capital, michael-bickford, roundhill-fairfax, manchester-asset, first-poc-is-always-on-our-balance-sheet, free-pocs-are-a-capital-programme, qualify-existing-epc-contracts-before-savings-share-pricing, fairfax, round-hill]
 confidence: high
 ---
 

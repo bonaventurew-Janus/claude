@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:26.277726+00:00"
 captured_by: bonaventure-wong
 raised_by: brian-mort
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [red-sand, digital-twin]
 ---
 
 # How repeatable versus bespoke is the Janus proposition across different site types such as a hospital, a theme park or a nuclear site?

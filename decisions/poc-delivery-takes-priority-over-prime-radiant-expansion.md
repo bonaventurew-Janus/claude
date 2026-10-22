@@ -9,7 +9,7 @@ status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [prime-radiant, endora]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The POCs are what convert into contracts and revenue, and the clients are large 
 
 ## Sources
 
-- [[2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
+- [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: mariam-mahmood
 sources: [2026-05-19-hr-weekly]
-related: [deel, payspace, three-comparable-rfqs-for-vendor-selection, reopen-hris-payroll-vendor-selection]
+related: [deel, payspace, three-comparable-rfqs-for-vendor-selection, reopen-hris-payroll-vendor-selection, airwallex, slack]
 confidence: high
 ---
 

@@ -26,6 +26,7 @@ speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
 reparse_requested: people-labels
 digest_body_sha: a5ba921ff45cc619
+related: [hummingbird-capital, acrs-capital]
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark

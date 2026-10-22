@@ -43,7 +43,7 @@ As of 2026-07-13, the goal captured in the sole source is to produce a verified,
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting|2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
 
 ---
 

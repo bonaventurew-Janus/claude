@@ -19,5 +19,5 @@ As of the May 2026 M365 licensing review, Windows Pro is licensed but not yet de
 
 ## Sources
 
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
-- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

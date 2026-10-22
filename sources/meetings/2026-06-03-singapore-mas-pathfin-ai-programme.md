@@ -21,7 +21,7 @@ decisions: [joyce-woo-fronts-mas-pathfin-relationship, singapore-pathfin-festiva
 action_items_count: 4
 confidence_overall: medium
 original_title: Singapore MAS/Pathfin.AI programme
-related: [2026-06-04-singapore-setup-in-a-box]
+related: [2026-06-04-singapore-setup-in-a-box, pathfin, keppel]
 child_meetings: [2026-06-04-singapore-setup-in-a-box]
 people_review: pending
 speaker_resolution: labelled
@@ -53,7 +53,7 @@ The call worked through MAS's Pathfin.AI programme form, which asks Janus to nam
 
 - [ ] @joyce-woo Meet Eugene Goh at MAS for guidance on the Pathfin.AI application (due: 2026-06-05)
   - Why: MAS's Pathfin.AI form requires a named client already in production and Janus has not signed one in Singapore yet, so the form cannot be completed as written. Eugene Goh sent the form and heads MAS's AI initiative, so his guidance decides whether the application survives and what MAS wants from Janus.
-  - Definition of done: Joyce has met Eugene Goh and reported back to Bonaventure Wong and Andrew Soane on: how to proceed without a live client; whether REITs or carbon credits / sustainable 2026-06-09-finance is his priority; what real-time verified data means to him; and the format and cost of a November festival showcase.
+  - Definition of done: Joyce has met Eugene Goh and reported back to Bonaventure Wong and Andrew Soane on: how to proceed without a live client; whether REITs or carbon credits / sustainable finance is his priority; what real-time verified data means to him; and the format and cost of a November festival showcase.
   - Depends / related: Depends on Eugene Goh's availability on 4-5 June, the MAS form already received, and Janus holding its reply until the readout. Related to the Singapore market launch and the Singapore REIT client pipeline.
   - Owner reasoning: First-person commitment, made twice and unprompted in its second form - 'Yeah, I will reach out to him' and 'so let me reach out to him this week'. It was also explicitly delegated to her on relationship grounds, and she had already told Eugene she would follow up, so ownership is unambiguous.
   - Parent task hint: MAS Pathfin.AI programme application
@@ -162,12 +162,9 @@ The call worked through MAS's Pathfin.AI programme form, which asks Janus to nam
 - dedicated-follow-up: [[2026-06-04-singapore-setup-in-a-box]] — the company-in-a-box session for nailing down Singapore timing was named as happening the next day - 'Which we're doing tomorrow'
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Andrew Soane: Fireflies gives this name to more than one voice; currently `andrew-soane`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Andrew Soane: Fireflies gives this name to more than one voice.
 
 ---
 

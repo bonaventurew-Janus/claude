@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_score: 0.88
 digest_body_sha: fe8334273c8f9b0f
+related: [druul-creative]
 ---
 
 # Druul Creative Brand Work Review

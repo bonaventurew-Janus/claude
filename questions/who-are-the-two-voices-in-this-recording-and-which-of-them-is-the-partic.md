@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:10.108213+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-two-pillar-organisational-strategy]
-related: []
+related: [fireflies]
 ---
 
 # Who are the two voices in this recording, and which of them is the participant on record?

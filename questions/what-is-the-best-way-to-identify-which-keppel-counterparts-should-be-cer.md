@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:31.441566+00:00"
 captured_by: bonaventure-wong
 raised_by: matthew-lai
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [keppel]
 ---
 
 # What is the best way to identify which Keppel counterparts should be certified and trained, so that adoption failures are not blamed on the platform?

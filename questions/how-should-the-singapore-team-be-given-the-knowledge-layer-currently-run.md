@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:48.047751+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-crm-rollout-marketing-priority-reset]
-related: []
+related: [obsidian]
 ---
 
 # How should the Singapore team be given the knowledge layer currently running on Obsidian - self-hosted, or moved to a cloud deployment?

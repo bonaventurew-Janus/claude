@@ -39,4 +39,4 @@ Bonaventure argued 30% works commercially because the lion's share of the benefi
 
 ## Sources
 
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

@@ -33,6 +33,7 @@ meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 reparse_requested: people-labels
 digest_body_sha: 901f7d3eff5d719e
+related: [wanda-pilot, adia, persagy]
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning
@@ -222,4 +223,4 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669
   - defer_review: people/bonaventure-wong (0.6)
 - Review required:
   - ambiguous_source: sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md (speaker attribution, jdg-cr02 DXB Office) - Stanley Wang says 'Bye, Michael' at ~38:29 while the whole DXB-side transcript is attributed to bonaventure-wong. The attribution is well supported by other evidence (host email, first-person CEO-level content) and is already hedged in the note, but the stray name is unexplained and Janus has a known internal Michael (Michael Bruck, AI Office, Dubai-based) who is not on this meeting's attendee list. Recommend a human confirm no second person was in the DXB room before treating the attribution as fully settled.
-  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - The applied decision page links 'ahmed-tawazi' but this meeting's own person reference and sources trail point to the separate 'ahmed' stub. Confirm whether Ahmed (AI research recruiting, transitioning in six months) and Ahmed Tawazi (later, unrelated 2026-06-09-finance/IPO-context meetings) are the same person; if not, the decision's related field needs correcting to 'ahmed'.
+  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - The applied decision page links 'ahmed-tawazi' but this meeting's own person reference and sources trail point to the separate 'ahmed' stub. Confirm whether Ahmed (AI research recruiting, transitioning in six months) and Ahmed Tawazi (later, unrelated finance/IPO-context meetings) are the same person; if not, the decision's related field needs correcting to 'ahmed'.

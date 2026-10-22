@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:15.279478+00:00"
 captured_by: bonaventure-wong
 raised_by:
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
-related: []
+related: [openai]
 people_review: pending
 ---
 
@@ -29,7 +29,7 @@ A budget set to the average will be breached every time a real build happens, wh
 
 ## Expected Answer
 
-A 2026-06-09-finance policy: either a contingency/spike allowance inside the token line, a project-based supplementary budget for build bursts, or a defined variance threshold that triggers explanation rather than re-forecast.
+A finance policy: either a contingency/spike allowance inside the token line, a project-based supplementary budget for build bursts, or a defined variance threshold that triggers explanation rather than re-forecast.
 
 ## Answer
 

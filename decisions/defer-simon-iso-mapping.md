@@ -9,7 +9,7 @@ status: resolved
 owner: simon-tarskih
 decided_by: bonaventure-wong
 sources: [2026-05-11-p-to-j-transition-ceo-weekly-meeting]
-related: [iso-process-mapping]
+related: [iso-process-mapping, ai-native, iso-workflow]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The macro flowchart and translated knowledge base are largely complete, so the n
 
 ## Sources
 
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting|2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

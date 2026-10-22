@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:32.576627+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
-related: []
+related: [johnson-controls, keppel, green-mark]
 ---
 
 # What does Johnson Controls offer that caused Keppel to extend the evaluation rather than decide in June?

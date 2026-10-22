@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:17.449001+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-01-01-persagy-partnership-janus-global-structure]
-related: []
+related: [fireflies, persagy]
 ---
 
 # Who are the speakers on this recording, and can they be relabelled in Fireflies so decisions and commitments can be attributed?

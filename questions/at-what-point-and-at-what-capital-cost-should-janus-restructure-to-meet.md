@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:34.828437+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: []
+related: [asme, imda, singapore-business-federation]
 updated: 2026-10-02
 resolved_at: 2026-10-02
 resolved_by: evolution-pass

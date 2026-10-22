@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [data-sovereignty, azure]
 ---
 
 # How does Janus meet data-sovereignty requirements in target markets that have no AWS presence?

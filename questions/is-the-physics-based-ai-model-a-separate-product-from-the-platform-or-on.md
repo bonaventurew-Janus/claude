@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:42.076186+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: []
+related: [physics-based-ai]
 ---
 
 # Is the physics-based AI model a separate product from the platform, or one combined offering?

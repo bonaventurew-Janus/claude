@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: [lead-with-financial-data-layer, messaging-framework-delivery]
+related: [lead-with-financial-data-layer, messaging-framework-delivery, star-hill, lippo]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure is having multiple investor-level conversations in Singapore this we
 
 ## Sources
 
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:14.608785+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2025-12-08-janus-digital-transition-singapore-sync]
-related: []
+related: [p-to-j-transition]
 ---
 
 # Which documents is Dr. Jiang actually being asked to sign, and when will the package reach him?

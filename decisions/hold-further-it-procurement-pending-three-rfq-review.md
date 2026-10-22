@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-dubai-office-microsoft-license-approval, sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md]
-related: [2026-04-09-dubai-office-microsoft-license-approval]
+related: [2026-04-09-dubai-office-microsoft-license-approval, microsoft]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ The justification offered for the chosen route was verbal rather than evidenced,
 
 ## Sources
 
-- [[2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|2026-04-09-dubai-office-microsoft-license-approval]] — `sources/meetings/2026-04-09-dubai-office-microsoft-license-approval.md`

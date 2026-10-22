@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-08-24-ceo-knowledge-platform-commercialization]
-related: []
+related: [linkedin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Inbound demo requests from LinkedIn are unqualified and consume commercial time;
 
 ## Sources
 
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

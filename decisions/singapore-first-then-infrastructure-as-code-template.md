@@ -40,4 +40,4 @@ Singapore was hand-crafted under time pressure, but Jon judged that acceptable b
 
 ## Sources
 
-- [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
+- [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`

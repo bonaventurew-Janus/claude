@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:15:18.052168+00:00"
 captured_by: bonaventure-wong
 raised_by: bryan-ong
 sources: [2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [data-sovereignty, keppel]
 ---
 
 # What data-sovereignty requirements must a Janus deployment meet for Keppel, given the Dubai parent, per-market models and Keppel's own stack?

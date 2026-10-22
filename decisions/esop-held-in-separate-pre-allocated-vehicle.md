@@ -4,7 +4,7 @@ title: "Hold the ESOP in a separate company with a pre-allocated pool"
 slug: esop-held-in-separate-pre-allocated-vehicle
 created: 2026-07-10
 updated: 2026-07-10
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -40,4 +40,4 @@ Issuing shares on each individual grant dilutes existing holders repeatedly; car
 
 ## Sources
 
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[sources/meetings/2026-07-10-finance-budget-entity-structure-review|2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [microsoft-office, google-workspace]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Google Workspace already covers most staff, so Office licences become an excepti
 
 ## Sources
 
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

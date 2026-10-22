@@ -19,4 +19,4 @@ It came up as part of a broader naming-system effort to replace the [[meos]] pro
 
 ## Sources
 
-- [[2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
+- [[sources/meetings/2026-05-12-marketing-ceo|2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`

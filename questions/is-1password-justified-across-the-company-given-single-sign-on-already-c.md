@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:12.436201+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-it-meeting]
-related: []
+related: [slack, fireflies]
 ---
 
 # Is 1Password justified across the company given single sign-on already covers most services, or should it be restricted to admin accounts or replaced with a cheaper manager?

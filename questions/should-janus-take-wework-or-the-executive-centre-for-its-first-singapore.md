@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:43.807922+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck, sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md]
-related: []
+related: [wework, the-executive-centre]
 answered_at: 2026-10-05T09:08:47Z
 ---
 

@@ -9,7 +9,7 @@ captured_at: "2026-09-28T13:20:44.604846+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-08-townhall]
-related: []
+related: [fireflies]
 ---
 
 # What is the fallback if Fireflies keeps failing - a second vendor or a Janus-built transcription service on an open-source model?

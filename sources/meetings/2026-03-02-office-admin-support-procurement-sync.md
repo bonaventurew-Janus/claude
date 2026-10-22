@@ -27,6 +27,7 @@ meeting_qa_score: 0.9
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
 people_review: pending
+related: [admin-support]
 ---
 
 # Office Admin Support Procurement Sync

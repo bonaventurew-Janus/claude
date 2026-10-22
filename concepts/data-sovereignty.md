@@ -35,4 +35,4 @@ It directly shapes technical architecture decisions (per-market data infrastruct
 
 ## Sources
 
-- [[2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`

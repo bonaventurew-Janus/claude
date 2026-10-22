@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-21-marketing-brand-positioning-messaging]
-related: []
+related: [roundhill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure's objection to the five-year view is that it invites return-on-inves
 
 ## Sources
 
-- [[2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`
+- [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|2026-04-21-marketing-brand-positioning-messaging]] — `sources/meetings/2026-04-21-marketing-brand-positioning-messaging.md`

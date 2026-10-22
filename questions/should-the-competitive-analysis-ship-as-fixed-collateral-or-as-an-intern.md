@@ -9,7 +9,7 @@ captured_at: "2026-09-11T13:37:06.773131+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
-related: []
+related: [prime-radiant]
 ---
 
 # Should the competitive analysis ship as fixed collateral, or as an internal tool that generates a one-page Janus-versus-single-competitor comparison on demand?

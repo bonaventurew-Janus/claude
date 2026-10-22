@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:26.944286+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-ceo-ai-native-iso-strategy]
-related: []
+related: [airwallex, slack]
 ---
 
 # How should ISO document a process step that is deliberately lifted out of the main flow, such as expense approval happening in Slack rather than inside Airwallex?

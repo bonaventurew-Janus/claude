@@ -383,7 +383,7 @@ Outside of the US-China bipolarity, the Singapore Exchange (SGX)
 
 successfully capitalized on its reputation as a geopolitical safe haven
 
-and a premier hub for green 2026-06-09-finance and the digital economy in Southeast
+and a premier hub for green finance and the digital economy in Southeast
 
 Asia.<sup>17</sup> SGX attracted companies seeking to avoid the
 
@@ -1657,7 +1657,7 @@ in the latter half of 2026.
 
     2026,
 
-    [<u>https://2026-06-09-finance.biggo.com/news/Umt5m5sBTVZqOzlni2Zr</u>](https://2026-06-09-finance.biggo.com/news/Umt5m5sBTVZqOzlni2Zr)
+    [<u>https://finance.biggo.com/news/Umt5m5sBTVZqOzlni2Zr</u>](https://finance.biggo.com/news/Umt5m5sBTVZqOzlni2Zr)
 
 
 
@@ -1969,7 +1969,7 @@ in the latter half of 2026.
 
     Perplexity, accessed June 2, 2026,
 
-    [<u>https://www.perplexity.ai/2026-06-09-finance/0100.HK</u>](https://www.perplexity.ai/2026-06-09-finance/0100.HK)
+    [<u>https://www.perplexity.ai/finance/0100.HK</u>](https://www.perplexity.ai/finance/0100.HK)
 
 
 
@@ -1999,7 +1999,7 @@ in the latter half of 2026.
 
     June 2, 2026,
 
-    [<u>https://www.google.com/2026-06-09-finance/quote/6651:HKG</u>](https://www.google.com/2026-06-09-finance/quote/6651:HKG)
+    [<u>https://www.google.com/finance/quote/6651:HKG</u>](https://www.google.com/finance/quote/6651:HKG)
 
 
 

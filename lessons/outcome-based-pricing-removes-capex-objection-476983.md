@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
-related: [park-tower-knightsbridge-poc, uk-market-entry, keppel-poc]
+related: [park-tower-knightsbridge-poc, uk-market-entry, keppel-poc, outcome-based-pricing]
 confidence: high
 ---
 

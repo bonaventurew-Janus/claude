@@ -19,7 +19,7 @@ stub_fill_body_sha: a9c2f5c5b23143f3
 
 ## Goal
 
-[[michael-bruck]]'s broad mandate from [[bonaventure-wong]] to change how Janus operates using AI: build institutional-memory and knowledge systems, evaluate and build/extend AI tooling (agent frameworks, CRM, website), and eventually commercialise the internal build-out outward as a product/service offering — selling AI agents as a service from 2026-06-09-finance into marketing, HR, certification, training and education.
+[[michael-bruck]]'s broad mandate from [[bonaventure-wong]] to change how Janus operates using AI: build institutional-memory and knowledge systems, evaluate and build/extend AI tooling (agent frameworks, CRM, website), and eventually commercialise the internal build-out outward as a product/service offering — selling AI agents as a service from finance into marketing, HR, certification, training and education.
 
 ## Key decisions
 
@@ -49,8 +49,8 @@ stub_fill_body_sha: a9c2f5c5b23143f3
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
-- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
 
 ---
 

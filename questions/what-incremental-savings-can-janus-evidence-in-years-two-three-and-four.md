@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:33.791392+00:00"
 captured_by: bonaventure-wong
 raised_by: m-meyer
 sources: [2026-04-03-janus-pitch-m-meyer-real-estate-introductions]
-related: []
+related: [rixos]
 ---
 
 # What incremental savings can Janus evidence in years two, three and four on an already-optimised asset, and what does that imply for the durability of the 30% savings share?

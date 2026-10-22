@@ -30,7 +30,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
-- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request|ai-ipo-comps-analysis-request]] — `people/bonaventure-wong/sources/laptop/docs/ai-ipo-comps-analysis-request.md`
+- [[sources/meetings/2026-06-05-stanley|2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

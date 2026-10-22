@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:20:20.656464+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [reuben-brothers, keppel]
 ---
 
 # What does a 'POC' concretely mean for Reuben Brothers, given that connecting to a live building takes time and the existing team cannot travel to the UK?

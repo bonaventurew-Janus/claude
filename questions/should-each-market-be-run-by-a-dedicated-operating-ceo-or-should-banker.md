@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:07.339289+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
-related: []
+related: [capital-raising]
 ---
 
 # Should each market be run by a dedicated operating CEO, or should banker-profile leaders such as Joyce Woo and William be redeployed to investor relations and global roles while operating leadership is hired separately?

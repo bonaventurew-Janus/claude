@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:47.082867+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-08-24-ceo-knowledge-platform-commercialization]
-related: []
+related: [microsoft]
 ---
 
 # What proprietary hook makes switching costs high, given the knowledge vault is built on open formats that clients could replicate?

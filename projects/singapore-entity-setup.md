@@ -19,7 +19,7 @@ stub_fill_body_sha: 39d6293584f1ce45
 
 ## Goal
 
-Stand up the Janus Digital Singapore legal entity — legal, 2026-06-09-finance, HR, IT, operations, commercial and marketing workstreams — as a reusable 'setup in a box' template (spending matrix, approval workflows, policies) that can be duplicated for every future market entry.
+Stand up the Janus Digital Singapore legal entity — legal, finance, HR, IT, operations, commercial and marketing workstreams — as a reusable 'setup in a box' template (spending matrix, approval workflows, policies) that can be duplicated for every future market entry.
 
 ## Key decisions
 
@@ -50,13 +50,13 @@ Stand up the Janus Digital Singapore legal entity — legal, 2026-06-09-finance,
 
 ## Sources
 
-- [[2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
-- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
-- [[company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
-- [[janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
-- [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
-- [[2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
-- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
-- [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
-- [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-06-04-singapore-setup-in-a-box|2026-06-04-singapore-setup-in-a-box]] — `sources/meetings/2026-06-04-singapore-setup-in-a-box.md`
+- [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx|company-setup-weekly-deck-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/company-setup-weekly-deck-pptx.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd|janus-digital-accountant-manager-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-accountant-manager-jd.md`
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
+- [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

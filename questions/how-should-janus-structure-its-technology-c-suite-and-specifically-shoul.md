@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:05.589876+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
-related: []
+related: [accor]
 ---
 
 # How should Janus structure its technology C-suite, and specifically should it create a senior head of infrastructure distinct from AI, software and a product/platform owner?

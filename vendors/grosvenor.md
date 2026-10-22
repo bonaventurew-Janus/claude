@@ -30,8 +30,8 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
-- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch|2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] — `sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
+- [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

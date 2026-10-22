@@ -39,4 +39,4 @@ The Adia/Wanda precedent with Dr. Zhang set the model: the local party takes a d
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly|2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`

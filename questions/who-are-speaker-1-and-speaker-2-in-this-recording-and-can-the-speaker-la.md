@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:17:21.173434+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
-related: []
+related: [fireflies]
 ---
 
 # Who are Speaker 1 and Speaker 2 in this recording, and can the speaker labels be renamed in Fireflies so the call is attributable?

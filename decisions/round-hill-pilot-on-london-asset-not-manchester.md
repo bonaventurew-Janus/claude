@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ The Manchester building is not fully occupied, so measured savings cannot be att
 
 ## Sources
 
-- [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`

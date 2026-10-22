@@ -47,7 +47,7 @@ Give Janus a documented, machine-readable set of its business processes as the s
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
+- [[sources/meetings/2026-04-27-ceo-ai-native-iso-strategy|2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
 
 ---
 

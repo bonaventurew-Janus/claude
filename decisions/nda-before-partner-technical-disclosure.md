@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark]
-related: []
+related: [hummingbird-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Hummingbird's savings methodology, customer list and its relationship with its e
 
 ## Sources
 
-- [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
+- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`

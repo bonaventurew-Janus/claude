@@ -25,6 +25,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
 digest_body_sha: cfd5edf571c42eb4
+related: [starhill]
 ---
 
 # Singapore Fundraising Advisors and Starhill Pitch

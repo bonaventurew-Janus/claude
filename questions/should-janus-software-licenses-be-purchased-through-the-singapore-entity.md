@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:38.070557+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: []
+related: [microsoft]
 ---
 
 # Should Janus software licenses be purchased through the Singapore entity, and what GST, audit and accounting consequences does that create when the users are not based in Singapore?
@@ -28,7 +28,7 @@ It is an entity and tax decision disguised as an IT purchase. Setting it once de
 
 ## Expected Answer
 
-A 2026-06-09-finance/tax position confirming the purchasing entity for software licenses, with the GST treatment and the booking method stated, ideally supported by the benchmark price comparison.
+A finance/tax position confirming the purchasing entity for software licenses, with the GST treatment and the booking method stated, ideally supported by the benchmark price comparison.
 
 ## Answer
 

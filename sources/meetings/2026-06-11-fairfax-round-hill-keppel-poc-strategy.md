@@ -21,7 +21,7 @@ decisions: [slow-down-round-hill-fairfax-until-occupancy-recovers, keppel-extens
 action_items_count: 5
 confidence_overall: medium
 original_title: Fairfax - Internal Follow-up discussion
-related: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
+related: [2026-06-10-bonaventure-andrew-lippo-group-discussion, fairfax, round-hill, keppel-poc, wework]
 parent_meeting: 2026-06-10-bonaventure-andrew-lippo-group-discussion
 people_review: pending
 ---

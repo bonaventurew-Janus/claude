@@ -38,4 +38,4 @@ Four accounts already give access to roughly 5,000-10,000 Singapore properties, 
 
 ## Sources
 
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

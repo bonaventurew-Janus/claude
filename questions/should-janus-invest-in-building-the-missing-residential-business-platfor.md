@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:55.723206+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [round-hill]
 ---
 
 # Should Janus invest in building the missing residential business platform layer itself, and only where a client funds the build?

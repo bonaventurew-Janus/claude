@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:22:39.052541+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
-related: []
+related: [dwek]
 ---
 
 # How should Janus serve the SME and independent-owner segment when it does not have the headcount to cover it?

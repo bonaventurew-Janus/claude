@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: stanley-wang
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: [wanda-group, stanley-wang, bonaventure-wong]
+related: [wanda-group, stanley-wang, bonaventure-wong, wanda]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Stanley advised waiting until Wanda finishes its internal reporting (engineering
 
 ## Sources
 
-- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`

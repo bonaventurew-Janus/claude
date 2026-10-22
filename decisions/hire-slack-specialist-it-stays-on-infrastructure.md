@@ -4,12 +4,12 @@ title: Hire a dedicated Slack specialist so IT Ops stays on infrastructure
 slug: hire-slack-specialist-it-stays-on-infrastructure
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-25-it-meeting]
-related: []
+related: [slack]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure judged the current Slack workspace underused - his word was 'boring'
 
 ## Sources
 
-- [[2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`
+- [[sources/meetings/2026-05-25-it-meeting|2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`

@@ -38,4 +38,4 @@ A Singaporean identity leverages local trust and funding, keeps messaging neutra
 
 ## Sources
 
-- [[2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`
+- [[sources/meetings/2026-05-05-singapore-market|2026-05-05-singapore-market]] — `sources/meetings/2026-05-05-singapore-market.md`

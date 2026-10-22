@@ -40,4 +40,4 @@ Bonaventure judged that he cannot manage a growing set of markets at arm's lengt
 
 ## Sources
 
-- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`

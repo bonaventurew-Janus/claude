@@ -17,4 +17,4 @@ Harvey is a legal AI tool. In the [[2026-04-08-incoming-clo-briefing-market-rese
 
 ## Sources
 
-- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

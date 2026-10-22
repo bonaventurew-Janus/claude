@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:48.965869+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
-related: []
+related: [round-hill, uk-market, manchester-asset]
 ---
 
 # How would a strategic partnership or investment between Janus and Round Hill Capital actually be structured?

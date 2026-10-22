@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
-related: []
+related: [lippo]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Bonaventure has been warned off doing business with Lippo, and Indonesia is not 
 
 ## Sources
 
-- [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
+- [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`

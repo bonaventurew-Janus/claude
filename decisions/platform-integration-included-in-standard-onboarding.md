@@ -4,12 +4,12 @@ title: Integrate with an existing client platform at no extra setup cost
 slug: platform-integration-included-in-standard-onboarding
 created: 2026-06-02
 updated: 2026-06-02
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by:
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Andrew asked directly whether integration comes as standard, and the room settle
 
 ## Sources
 
-- [[2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|2026-06-02-round-hill-capital-next-steps]] — `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`

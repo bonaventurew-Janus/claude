@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo, matthew-lai, emma-mccall, michael-bruck
 duration_min: 61
 fireflies_id: 01KVPA7CF041FDSAKMSZB50K3D
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T13:21:08Z"
@@ -21,7 +21,7 @@ decisions: [keppel-south-central-as-global-poc-lab, singapore-first-then-templat
 action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
-related: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-30-starhill-global-reit-platform-pitch]
+related: [2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-30-starhill-global-reit-platform-pitch, keppel, data-sovereignty]
 parent_meeting: 2026-06-25-keppel-partnership-introduction-outcome-model
 child_meetings: [2026-06-30-starhill-global-reit-platform-pitch]
 people_review: pending

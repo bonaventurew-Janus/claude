@@ -28,7 +28,7 @@ The outcome share is the core of Janus's commercial model. Without a defensible 
 
 ## Expected Answer
 
-A pricing policy or commercial framework defining measurable proxies per outcome class (energy, labour, productivity, retention, risk and insurance), agreed with 2026-06-09-finance and reflected in contract templates.
+A pricing policy or commercial framework defining measurable proxies per outcome class (energy, labour, productivity, retention, risk and insurance), agreed with finance and reflected in contract templates.
 
 ## Answer
 

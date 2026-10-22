@@ -38,4 +38,4 @@ Project stub. Replace this notice with real content as the project develops.
 - (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
 ## Sources
 
-- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[sources/meetings/2026-06-04-catch-up|2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`

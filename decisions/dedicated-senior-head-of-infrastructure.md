@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-07-advisor-market-contingency-tech-org-design]
-related: []
+related: [ai-native-infrastructure]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Production must stay stable across ten to thirty countries on clouds that differ
 
 ## Sources
 
-- [[2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`

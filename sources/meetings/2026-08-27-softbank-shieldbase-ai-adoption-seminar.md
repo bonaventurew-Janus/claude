@@ -21,6 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: medium
 original_title: "Aug 27, 03:34 PM"
+related: [softbank, shieldbase]
 ---
 
 # SoftBank Shieldbase AI Adoption Seminar

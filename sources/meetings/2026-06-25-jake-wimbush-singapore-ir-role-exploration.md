@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-09-26T13:16:59Z"
 parser_version: 5
 summary: "Bonaventure Wong (dialling in from the Dubai office room account, hence the 'jdg-cr02 DXB Office' speaker label) ran an exploratory career conversation with Jake Wimbush, a recent graduate and the son of a long-standing former colleague of his"
-topics: [recruitment, investor-relations, 2026-05-05-singapore-market, global-expansion, outcome-based-pricing, physics-based-ai-model, family-offices, reits]
+topics: [recruitment, investor-relations, singapore-market, global-expansion, outcome-based-pricing, physics-based-ai-model, family-offices, reits]
 decisions: []
 action_items_count: 2
 confidence_overall: high
@@ -107,7 +107,7 @@ Bonaventure Wong (dialling in from the Dubai office room account, hence the 'jdg
 
 - recruitment
 - investor-relations
-- 2026-05-05-singapore-market
+- singapore-market
 - global-expansion
 - outcome-based-pricing
 - physics-based-ai-model

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-29-joyce-call]
-related: [keppel-poc, singapore-market-entry]
+related: [keppel-poc, singapore-market-entry, singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Joyce raised a valid concern about delivery capacity given limited resources. Fo
 
 ## Sources
 
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[sources/meetings/2026-04-29-joyce-call|2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

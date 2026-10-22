@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:23.509446+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
-related: []
+related: [accessify]
 ---
 
 # Should Janus partner with a global payroll provider or build payroll in-house as it opens new countries?
@@ -28,7 +28,7 @@ The answer sets recurring cost, compliance exposure and how quickly a new countr
 
 ## Expected Answer
 
-A build-versus-buy decision with a cost and compliance comparison, owned by HR with 2026-06-09-finance sign-off.
+A build-versus-buy decision with a cost and compliance comparison, owned by HR with finance sign-off.
 
 ## Answer
 

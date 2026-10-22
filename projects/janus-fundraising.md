@@ -63,7 +63,7 @@ As of 2026-09-26, the named Singapore prospective investor — recorded across s
 
 ## Sources
 
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
-- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
-- [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

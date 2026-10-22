@@ -4,7 +4,7 @@ title: "Plan the IT budget globally, itemise per market only on office opening"
 slug: it-budget-planned-globally-first
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
@@ -39,4 +39,4 @@ Euclid asked whether the budget should cover each of roughly ten country locatio
 
 ## Sources
 
-- [[2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`
+- [[sources/meetings/2026-05-25-it-meeting|2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`

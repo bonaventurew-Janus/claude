@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:58.315424+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+related: [difc, wework, dwtc]
 ---
 
 # Where should Janus host development infrastructure - UAE colocation, DIFC, or a 12-month bridge site in Thailand or Malaysia?

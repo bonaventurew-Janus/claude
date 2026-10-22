@@ -22,6 +22,7 @@ action_items_count: 4
 confidence_overall: medium
 original_title: Steve Grey catchup
 people_review: pending
+related: [keppel]
 ---
 
 # Steve Gray Hiring and Keppel Strategy Catchup

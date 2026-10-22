@@ -17,5 +17,5 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
-- [[2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`
+- [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`

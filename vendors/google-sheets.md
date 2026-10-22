@@ -17,4 +17,4 @@ Google Sheets is Google's cloud-based spreadsheet tool. In the [[2026-04-27-ceo-
 
 ## Sources
 
-- [[2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
+- [[sources/meetings/2026-04-27-ceo-ai-native-iso-strategy|2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`

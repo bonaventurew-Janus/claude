@@ -4,12 +4,12 @@ title: Standardise conference-room video hardware on Logitech
 slug: standardise-conference-room-av-on-logitech
 created: 2026-06-24
 updated: 2026-06-24
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: []
+related: [logitech, microsoft]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ The Microsoft equivalent units cost roughly 30,000 to 35,000 against about 13,00
 
 ## Sources
 
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

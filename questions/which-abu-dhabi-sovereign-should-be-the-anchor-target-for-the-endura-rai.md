@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:51.580974+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-22-uk-expansion-endura-ai-partnership]
-related: []
+related: [endura, adia, mubadala, blackstone]
 ---
 
 # Which Abu Dhabi sovereign should be the anchor target for the Endura raise - ADIA or Mubadala?

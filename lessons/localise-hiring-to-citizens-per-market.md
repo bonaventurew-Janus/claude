@@ -6,11 +6,11 @@ created: 2026-06-01
 updated: 2026-06-01
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-01-townhall]
-related: [relocation-requirement-throttles-hiring-quality, singapore-market-access-gated-on-local-shareholding, local-entity-decoupling-opens-sensitive-buyers]
+related: [relocation-requirement-throttles-hiring-quality, singapore-market-access-gated-on-local-shareholding, local-entity-decoupling-opens-sensitive-buyers, data-sovereignty]
 confidence: high
 ---
 

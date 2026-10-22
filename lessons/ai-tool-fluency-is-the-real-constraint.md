@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires]
-related: [andrew-soane, rosa-wu, head-of-marketing-hire, delivery-analyst-program]
+related: [andrew-soane, rosa-wu, head-of-marketing-hire, delivery-analyst-program, ai-native]
 confidence: high
 ---
 

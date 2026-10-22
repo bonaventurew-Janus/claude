@@ -17,4 +17,4 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

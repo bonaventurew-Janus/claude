@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:22.276735+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
-related: []
+related: [prime-radiant]
 ---
 
 # How do we keep Bonaventure's and Andrew's Prime Radiant instances aligned so both work from the same knowledge base?

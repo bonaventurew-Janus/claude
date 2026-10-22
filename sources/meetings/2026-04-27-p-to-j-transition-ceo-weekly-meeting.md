@@ -28,6 +28,7 @@ meeting_qa_score: 0.85
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, person_merge"
 people_review: pending
+related: [p-to-j-transition]
 ---
 
 # P to J Transition CEO Weekly
@@ -137,7 +138,7 @@ Bonaventure and the Dubai PJ lead ran the weekly transition review across hiring
 - Build bite-sized training modules on top of the company processes, sized and structured with the incoming training lead who arrives at the end of May, rather than one heavy platform-wide course. (owner: @bonaventure-wong; horizon: weeks)
 - Build the product as a non-autonomous hierarchy overlay above the operating layer that advises asset managers on what to override, with autonomy retained only at the HVAC and asset level. (owner: @bonaventure-wong; horizon: quarter)
 - Reframe Janus marketing from unifying systems to unifying portfolios, with advice expressed in financial impact rather than fault detection. (owner: @andrew-soane; horizon: quarter)
-- Have 2026-06-09-finance model a pricing matrix that charges by number of data points, data volume and real-time latency, so ground-level data collection covers its cost and margin sits at the portfolio layer. (owner: @bonaventure-wong; horizon: quarter)
+- Have finance model a pricing matrix that charges by number of data points, data volume and real-time latency, so ground-level data collection covers its cost and margin sits at the portfolio layer. (owner: @bonaventure-wong; horizon: quarter)
 - Spin out the UK and Singapore operations once the English translation and the training programme are in place. (owner: @bonaventure-wong; horizon: quarter)
 - Move the customer base toward sophisticated investors, funds and REITs, with real-time data flow into public-listed companies as the differentiating and compliance-relevant capability. (owner: @bonaventure-wong; horizon: year)
 - Take the third agent in Dr. Jiang's stack, the regional shared-technician or 'Uber technician' capability, from development into the Janus roadmap alongside the two existing agents.

@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-10-20
+updated: 2026-10-22
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -21,6 +21,7 @@ This hub keeps unresolved real pages visible to the graph while autonomous maint
 - [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
 - [[Clippings/Home]] - `review/orphans/clippings-home.md`
 - [[briefs/janus-architect-subscription-structure]] - `review/orphans/briefs-janus-architect-subscription-structure.md`
+- `config/retired-pages` - `review/orphans/config-retired-pages.md`
 - [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
 - [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
 - [[people/bonaventure-wong/sources/laptop/docs/based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build.md`

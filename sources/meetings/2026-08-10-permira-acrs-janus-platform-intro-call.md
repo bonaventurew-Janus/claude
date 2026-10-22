@@ -21,6 +21,7 @@ decisions: []
 action_items_count: 3
 confidence_overall: medium
 original_title: "Conference Call David Brückmann (Permira) <> William Aitken, Bonaventure Wong"
+related: [permira, acrs-capital]
 ---
 
 # Permira / ACRS Janus Platform Intro Call

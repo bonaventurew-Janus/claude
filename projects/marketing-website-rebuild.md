@@ -42,5 +42,5 @@ As of 2026-08-11, active but blocked on delivery mechanics rather than content. 
 
 ## Sources
 
-- [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
-- [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
+- [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
+- [[sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority|2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`

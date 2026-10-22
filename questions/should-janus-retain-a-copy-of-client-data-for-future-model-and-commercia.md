@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:59.115772+00:00"
 captured_by: bonaventure-wong
 raised_by: fawad-mahmood
 sources: [2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
-related: []
+related: [data-sovereignty]
 ---
 
 # Should Janus retain a copy of client data for future model and commercial use, or is the 'client owns the raw data, Janus owns what the model learns' split sufficient?

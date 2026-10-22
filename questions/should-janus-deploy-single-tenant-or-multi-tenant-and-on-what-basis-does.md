@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:45.746349+00:00"
 captured_by: bonaventure-wong
 raised_by: jon-austin
 sources: [2026-08-04-cto-update-data-sovereignty-engineering-insourcing]
-related: []
+related: [keppel]
 ---
 
 # Should Janus deploy single-tenant or multi-tenant, and on what basis does that vary by market and by customer?

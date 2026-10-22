@@ -19,4 +19,4 @@ The team agreed to give Singapore Business Times until the next day to respond o
 
 ## Sources
 
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[sources/meetings/2026-05-18-marketing-ceo|2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

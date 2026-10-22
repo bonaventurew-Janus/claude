@@ -27,6 +27,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_score: 0.9
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, privacy"
+related: [singapore-market-entry]
 ---
 
 # Singapore Market Entry and Capital Update

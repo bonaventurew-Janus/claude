@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:00:10.718372+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-05-18-ai-native-ceo-weekly-platform-review]
-related: []
+related: [prime-radiant]
 ---
 
 # How should Prime Radiant capture and represent priority, so that it ranks information instead of treating everything equally?

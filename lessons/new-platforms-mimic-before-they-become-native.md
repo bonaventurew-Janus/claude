@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
 sources: [2026-07-20-townhall-data-as-capital-ai-native-definition]
-related: [ai-era-defensibility-shifts-from-patents-to-knowledge, prime-radiant]
+related: [ai-era-defensibility-shifts-from-patents-to-knowledge, prime-radiant, ai-native]
 confidence: high
 ---
 

@@ -39,4 +39,4 @@ Every prospect ultimately demands a proof of concept before committing to portfo
 
 ## Sources
 
-- [[2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:20:20.653458+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [reuben-brothers]
 ---
 
 # Which UK/Europe partner has the best market reputation for Janus to back - Reuben Brothers or Richard Livingston / Round Hill - or can both be brought in across different territories?

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by:
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync]
-related: [claude-agent-sdk, prime-radiant]
+related: [claude-agent-sdk, prime-radiant, claude]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure's weekly Claude allowance was being consumed by scheduled runs he ha
 
 ## Sources
 
-- [[2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
+- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`

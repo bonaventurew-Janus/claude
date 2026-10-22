@@ -21,7 +21,7 @@ decisions: [fairfax-next-step-is-systems-data-discovery-not-workshops, fairfax-n
 action_items_count: 4
 confidence_overall: high
 original_title: Fairfax project discussion
-related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
+related: [2026-04-20-round-hill-capital-manchester-pitch-prep, round-hill, fairfax, round-hill-capital]
 parent_meeting: 2026-04-20-round-hill-capital-manchester-pitch-prep
 people_review: pending
 ---

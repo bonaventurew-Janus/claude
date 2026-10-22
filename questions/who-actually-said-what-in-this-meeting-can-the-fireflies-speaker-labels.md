@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:56.192023+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
-related: []
+related: [fireflies]
 ---
 
 # Who actually said what in this meeting - can the Fireflies speaker labels be renamed so decisions and ownership can be attributed?

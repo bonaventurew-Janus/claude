@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-08-27-singapore-ai-roundtable-planning]
-related: []
+related: [client-roundtable]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Bonaventure has to be in London on 10 September, so the original date left him t
 
 ## Sources
 
-- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+- [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

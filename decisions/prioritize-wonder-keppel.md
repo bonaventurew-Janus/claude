@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
-related: [bonaventure-wong]
+related: [bonaventure-wong, wonder, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Wonder is the least resource-intensive to close (just a proposal meeting) and Ke
 
 ## Sources
 
-- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
+- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

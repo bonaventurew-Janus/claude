@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:08.667206+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-29-townhall-keppel-win-global-rollout]
-related: []
+related: [wanda]
 ---
 
 # Will Janus own training and certification delivery for the China rollout, or will the China counterpart handle it themselves?

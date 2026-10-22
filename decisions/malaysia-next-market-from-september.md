@@ -38,4 +38,4 @@ Bonaventure reported he has already tasked the Malaysia push for September onwar
 
 ## Sources
 
-- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing|2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`

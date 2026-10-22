@@ -9,7 +9,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-05-19-finance]
-related: [2026-05-19-finance, ann-greed]
+related: [2026-05-19-finance, ann-greed, consolidated-trial-balance]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Payments had been routed through Global and Singapore was mixed in, distorting p
 
 ## Sources
 
-- [[2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`
+- [[sources/meetings/2026-05-19-finance|2026-05-19-finance]] — `sources/meetings/2026-05-19-finance.md`

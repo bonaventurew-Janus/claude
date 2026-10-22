@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-02-09-greece-market-entry-christos-vlachos]
-related: [wonder-shopping-malls]
+related: [wonder-shopping-malls, wonder]
 confidence: high
 ---
 

@@ -39,7 +39,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
-- [[2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-20-adia-wanda|2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

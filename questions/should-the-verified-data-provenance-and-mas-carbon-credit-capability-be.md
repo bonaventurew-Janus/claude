@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:28.165048+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [verified-data, data-provenance, johnson-controls, keppel]
 ---
 
 # Should the verified data provenance and MAS carbon-credit capability be introduced to Keppel now as the differentiator, or withheld until Keppel's intent is understood?

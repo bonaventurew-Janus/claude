@@ -40,4 +40,4 @@ Bringing modelling and engineering in-house is the most expensive line item and 
 
 ## Sources
 
-- [[2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`
+- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]] — `sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch.md`

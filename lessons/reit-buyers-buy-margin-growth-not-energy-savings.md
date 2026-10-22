@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: [starhill-global, bitdeer, keppel, oue, singapore-reit-go-to-market]
+related: [starhill-global, bitdeer, keppel, oue, singapore-reit-go-to-market, starhill]
 confidence: high
 ---
 

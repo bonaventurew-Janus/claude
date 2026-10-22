@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:13.278203+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
-related: []
+related: [keppel, wonder]
 ---
 
 # Who engages Keppel on the ground for the post-PoC phase, and what has to be lined up before the portfolio conversation?

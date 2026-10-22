@@ -22,6 +22,7 @@ action_items_count: 5
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+related: [keppel, keppel-urban-solutions]
 ---
 
 # Townhall: Keppel, UK Pipeline and Recruitment

@@ -10,7 +10,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
-related: []
+related: [dwtc]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -40,6 +40,6 @@ Singapore provides regulatory advantage for treasury operations, enables multi-c
 
 ## Sources
 
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
-- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

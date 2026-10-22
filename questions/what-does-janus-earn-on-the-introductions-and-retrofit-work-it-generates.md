@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:28:00.843446+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [keppel]
 ---
 
 # What does Janus earn on the introductions and retrofit work it generates for Keppel?

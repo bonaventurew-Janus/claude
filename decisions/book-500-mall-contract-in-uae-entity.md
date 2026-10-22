@@ -39,4 +39,4 @@ The UAE entity is the only wholly owned operating company and sits in a World Tr
 
 ## Sources
 
-- [[2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`
+- [[sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call|2026-06-26-peter-sawaqed-investor-legal-hire-call]] — `sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call.md`

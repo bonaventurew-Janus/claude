@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:35.934071+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [claude, anthropic]
 ---
 
 # Why does Claude not support team or department project sharing, when will it change, and does the shared marketing account breach Anthropic's licensing?

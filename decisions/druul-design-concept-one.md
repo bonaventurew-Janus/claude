@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-12-druul-proposals-reit-bd]
-related: [druul-rebranding, lead-with-concept-one]
+related: [druul-rebranding, lead-with-concept-one, druul]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Concept 1 offers better scalability across media (documents, slides, white paper
 
 ## Sources
 
-- [[2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`
+- [[sources/meetings/2026-06-12-druul-proposals-reit-bd|2026-06-12-druul-proposals-reit-bd]] — `sources/meetings/2026-06-12-druul-proposals-reit-bd.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md]
-related: [two-master-brand-designs, 2026-06-17-druul-creative-work]
+related: [two-master-brand-designs, 2026-06-17-druul-creative-work, real-asset-intelligence]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Both reviewers were happy with the lockup; moving from 'Janus' to 'Janus Digital
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

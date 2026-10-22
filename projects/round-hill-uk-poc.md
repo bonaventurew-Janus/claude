@@ -45,7 +45,7 @@ As of 2026-06-05, the UK POC remains gated: Janus has no UK legal presence and c
 
 ## Sources
 
-- [[2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
-- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
+- [[sources/meetings/2026-05-11-townhall|2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|2026-03-25-round-hill-capital-uk-market-entry-pitch]] — `sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc|2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`

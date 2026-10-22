@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:51.751666+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [fireflies]
 ---
 
 # Who are the individual speakers behind the shared 'jdg-cr02 DXB Office' room account, and which of them made each of this meeting's calls?

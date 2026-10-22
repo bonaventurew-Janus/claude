@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:05.592906+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
-related: []
+related: [fireflies]
 ---
 
 # Who actually offered to help select and find AI hires from the two target Chinese universities -- Ahmed Tewfik, or Li Dung being quoted by Bonaventure?

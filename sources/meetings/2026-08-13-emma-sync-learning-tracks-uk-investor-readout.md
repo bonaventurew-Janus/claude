@@ -5,7 +5,7 @@ title: "Emma Sync: Learning Tracks and UK Investor Readout"
 slug: 2026-08-13-emma-sync-learning-tracks-uk-investor-readout
 created: 2026-08-13
 captured_by: bonaventure-wong
-attendees: [Jdg-Cr01, bonaventure-wong, emma-m]
+attendees: [bonaventure-wong, unidentified-emmam, jdg-cr01]
 duration_min: 56
 fireflies_id: 01KZV8HTNA8TDMMB23DE898Y5Z
 audience: ceo-only
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-08T08:24:50Z"
+parsed_at: "2026-10-22T13:04:22Z"
 parser_version: 5
 summary: "Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certification programme"
 topics: [uk-investor-trip, keppel-poc, learning-tracks, certification-programme, bim-onboarding, persona-led-hiring, pj-group-decoupling, ai-strategy-capital]
@@ -22,12 +22,18 @@ action_items_count: 5
 confidence_overall: high
 original_title: Emma
 people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-emmam]
+people_binding_sha: 5da7adbdfe46133f
+reparse_requested: people-labels
+digest_body_sha: 32e111b9ba300a4f
+related: [certification-programme]
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout
 
 **Date:** 2026-08-13
-**Attendees:** [[Jdg-Cr01]], [[bonaventure-wong]], [[emma-m]], jdg-cr01-dxb-office
+**Attendees:** [[bonaventure-wong]], Unidentified speaker (unconfirmed: Emmam), [[jdg-cr01]]
 **Duration:** 56 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z)
 
@@ -46,7 +52,7 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 
 ## Action items
 
-- [ ] @lysander-liu Back-port DE-role format changes into the PM and SDC learning tracks (due: 2026-08-18; raised by @emma-m)
+- [ ] @lysander-liu Back-port DE-role format changes into the PM and SDC learning tracks (due: 2026-08-18; raised by an unconfirmed speaker)
   - Why: The DE track set the content format; the PM and SDC tracks Lysander owns still use the old format, and all three must be consistent before upload to Prime Radiant and use as certification source material.
   - Definition of done: PM and SDC tracks reformatted to match the DE track, Emma's review fixes applied, and Emma has signed off.
   - Depends / related: Depends on Emma's learner-walkthrough review notes and the DE-track format baseline built with Spike. Part of the three-track learning programme feeding Prime Radiant.
@@ -55,7 +61,7 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
   - Related existing tasks: PM learning track content, Solution Delivery Consultant learning track content
   - Dedupe search terms: learning track, Lysander, solution delivery consultant, format changes, deployment engineer
   - Evidence: Emma: "Lysander has a deadline of next Tuesday to finish his part"
-- [ ] @Spike Write DE-role supporting manuals, tool explanations and template completion guides (due: 2026-08-24; raised by @emma-m; owner confidence: medium)
+- [ ] @Spike Write DE-role supporting manuals, tool explanations and template completion guides (due: 2026-08-24; raised by an unconfirmed speaker; owner confidence: medium)
   - Why: The Deployment Engineer role carries a large toolbox and templates more complex than PM or SDC; without written tool explanations and completion guides the track cannot be used to onboard or certify anyone.
   - Definition of done: Every DE tool explanation and template completion guide is written and the DE package is ready for Prime Radiant upload.
   - Depends / related: Depends on the completed DE learning track and the confirmed DE tool list. Sibling of Lysander's PM/SDC reformat work under the three-track programme. Note the stated deadline is internally inconsistent: 'a week on Friday' would be 21 August but Emma confirms 'the 24th of August'.
@@ -64,7 +70,7 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
   - Related existing tasks: Deployment Engineer learning track, DE tool and template documentation
   - Dedupe search terms: deployment engineer, Spike, supporting manuals, template guides, tool explanations
   - Evidence: Emma: "Spike is also writing the guides on how to complete these"
-- [ ] @emma-m Agree Prime Radiant prompt guidance for the learning tracks with Michael and Jehad
+- [ ] (speaker unconfirmed) Agree Prime Radiant prompt guidance for the learning tracks with Michael and Jehad (raised by an unconfirmed speaker)
   - Why: Uploaded learning content is inert without agreed prompting patterns; Michael and Jehad own the Prime Radiant side and must shape how the tracks are queried.
   - Definition of done: Track content uploaded to Prime Radiant and an agreed starter set of prompts and usage patterns documented with Michael and Jehad.
   - Depends / related: Blocked until Lysander's 18 August reformat and Spike's 24 August documentation land. Timing was indicated as the week after 24 August; no hard date was committed, so no due date is set.
@@ -73,7 +79,7 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
   - Related existing tasks: Prime Radiant content ingestion, Learning tracks and certification programme
   - Dedupe search terms: Prime Radiant, learning tracks, prompt guidance, Michael Bruck, Jehad Altoutou
   - Evidence: Emma: "start having those conversations with Michael and Jihad about what kind of prompts do we give"
-- [ ] @emma-m Mine Keppel POC recordings with Rosa Wu for content vs domain gaps (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] (speaker unconfirmed) Mine Keppel POC recordings with Rosa Wu for content vs domain gaps (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Bonaventure needs an evidence-based gap story for the Keppel meeting: the POC recordings since November are the only record of where Keppel's people actually struggled.
   - Definition of done: Written content-vs-domain gap analysis drawn from the Keppel POC recordings, delivered to Bonaventure before his Keppel meeting.
   - Depends / related: Depends on Rosa Wu and access to POC recordings from November onward. Feeds the Keppel persona and headcount conversation.
@@ -82,7 +88,7 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
   - Related existing tasks: Keppel POC, Persona-led learning programmes for Keppel
   - Dedupe search terms: Keppel, POC recordings, gap analysis, Rosa Wu, persona programmes
   - Evidence: Bonaventure Wong: "is it content gap or is it just their domain gap?"
-- [ ] @emma-m Evaluate the HR CV/JD matching engine as a Keppel internal-redeployment tool (raised by @bonaventure-wong; owner confidence: medium)
+- [ ] (speaker unconfirmed) Evaluate the HR CV/JD matching engine as a Keppel internal-redeployment tool (raised by @bonaventure-wong; owner confidence: medium)
   - Why: Keppel will repurpose existing staff rather than hire, so ranking their internal people against the new role personas is the natural extension of the certification programme and increases client lock-in.
   - Definition of done: Documented assessment of the HR engine's scoring quality plus a go/no-go on exposing it to Keppel against the PM/SDC/DE personas.
   - Depends / related: Depends on HR (Theresa Wong), the existing internal CV/JD engine, and the job descriptions built with Rosa Wu that Matt is also using for the Singapore hires. Blocked on agreeing an acceptable fit-score threshold.
@@ -95,9 +101,9 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 ## 🎯 This week
 
 - @bonaventure-wong Bonaventure meets Keppel to push the combined proposition of the AI platform plus the certification side and BIM, having flagged that he flies to Singapore on the night of 18 August to close things out there.
-- @emma-m Emma keeps refining the three delivery-role tracks with Lysander and Spike toward the 24 August completion point, working through them herself as a learner would to surface gaps.
-- @emma-m In parallel Emma storyboards the wider learning modules (team essentials, roles, collaboration, where the Janus Digital team fits) rather than waiting for Prime Radiant, factoring in learning frameworks, best practice and audience.
-- @emma-m Emma continues teaching the current manual BIM data-collection method as-is and will displace it with the streamlined approach for the Deployment Engineer once that tooling exists.
+- @Emma Emma keeps refining the three delivery-role tracks with Lysander and Spike toward the 24 August completion point, working through them herself as a learner would to surface gaps. (speaker unconfirmed)
+- @Emma In parallel Emma storyboards the wider learning modules (team essentials, roles, collaboration, where the Janus Digital team fits) rather than waiting for Prime Radiant, factoring in learning frameworks, best practice and audience. (speaker unconfirmed)
+- @Emma Emma continues teaching the current manual BIM data-collection method as-is and will displace it with the streamlined approach for the Deployment Engineer once that tooling exists. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -113,22 +119,22 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 - Limited partners in major real-estate funds are now gating further capital deployment on the general partner having a credible AI strategy - on one project two LPs said outright that without one they would give no more money. That pressure, not efficiency savings, is what opened four POC conversations on the UK trip. (stated by @bonaventure-wong)
 - UK and wider European building stock is far less efficient than Singapore's, largely because of legacy and heritage buildings and retrofit, so the achievable outcome-based savings - and therefore Janus's percentage share - are materially larger in the UK than in Singapore. (stated by @bonaventure-wong)
 - The UK government has defunded its sustainability initiatives, so ESG and decarbonisation framing carries little weight in that market right now; owners and occupiers respond to monthly cost in pocket instead. (stated by @bonaventure-wong; confidence: medium)
-- Senior 2026-06-09-finance contacts read Janus as inseparable from its sister company and therefore doubt it can deliver - a Morgan Stanley investment-banking head said as much on a call, joking that the two are disconnected and there was 'no way'. Bonaventure treats this as an education and positioning problem, not an isolated opinion. (stated by @bonaventure-wong)
+- Senior finance contacts read Janus as inseparable from its sister company and therefore doubt it can deliver - a Morgan Stanley investment-banking head said as much on a call, joking that the two are disconnected and there was 'no way'. Bonaventure treats this as an education and positioning problem, not an isolated opinion. (stated by @bonaventure-wong)
 - UK real-estate pricing has fallen back to 2016 levels, new capital is entering, and owners are rotating into build-to-rent while holding assets - a favourable backdrop for a platform that improves operating outcomes on held stock. (stated by @bonaventure-wong; confidence: medium)
-- Collecting the source data for a BIM model is the manual bottleneck in onboarding: it pulls from disparate records whose quality depends on the building's age, needs on-site visual verification, and sits awkwardly against selling a highly automated AI product. The steps are easy but the volume of collation is large. (stated by @emma-m)
-- Keppel does not intend to hire for the new delivery roles and will repurpose existing staff instead, so the programmes must certify and upskill incumbents who already carry Keppel domain knowledge rather than train new joiners. (stated by @emma-m)
+- Collecting the source data for a BIM model is the manual bottleneck in onboarding: it pulls from disparate records whose quality depends on the building's age, needs on-site visual verification, and sits awkwardly against selling a highly automated AI product. The steps are easy but the volume of collation is large. (speaker unconfirmed)
+- Keppel does not intend to hire for the new delivery roles and will repurpose existing staff instead, so the programmes must certify and upskill incumbents who already carry Keppel domain knowledge rather than train new joiners. (speaker unconfirmed)
 - The preparation phase has taken six to seven months, longer than Bonaventure anticipated, and the binding constraint is domain knowledge: people who have it are not willing to relocate to Dubai, which is why decoupling from the sister company quickly matters for optionality. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 
 - What fit score on the HR CV/JD matching engine's ten-point scale counts as acceptable for a candidate or an internally redeployed employee? (raised by @bonaventure-wong)
 - What capture mechanism and device platform will the streamlined BIM onboarding app use - guided photography, augmented reality or another approach - and will it support Android as well as iPhone? (raised by @bonaventure-wong)
-- Will Keppel mirror Janus's recommended delivery-team structure of Project Manager, Solution Delivery Consultant and Deployment Engineer with its own internal resources? (raised by @emma-m)
+- Will Keppel mirror Janus's recommended delivery-team structure of Project Manager, Solution Delivery Consultant and Deployment Engineer with its own internal resources? (speaker unconfirmed)
 - Should BIM data capture be taught as standalone documentation or built into the certification path toward becoming a full Project Manager? (raised by @bonaventure-wong)
 
 ## Blockers
 
-- Emma's progress on the learning tracks is rate-limited by how quickly Lysander and Spike produce and refine the underlying material - she can only move at their pace. (blocks: [[emma-m]]; owner: @lysander-liu)
+- Emma's progress on the learning tracks is rate-limited by how quickly Lysander and Spike produce and refine the underlying material - she can only move at their pace. (blocks: [[emmam]]; owner: @lysander-liu)
 - Hiring people with the required domain knowledge is a bottleneck because candidates will not relocate to Dubai, leaving Janus without options until it decouples from the sister company. (owner: @bonaventure-wong)
 - The BIM model engine work is in a chicken-and-egg state until Steve joins as Chief Platform Officer on 1 September, which also holds up the streamlined data-collection approach. (blocks: [[bim-model-engine]])
 
@@ -164,14 +170,18 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 - Person: [[matt]] — using the PM and DE job descriptions for the internal Singapore hires; not on the roster
 - Concept candidate: Persona Led Learning Programmes — the methodology Emma is building: role personas driving learning paths and certifications
 
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Emmam: could be more than one person; candidates: `emma-m`. Inferred from context; candidate: emma-m.
+- Unattributed until confirmed: 6 in action items, 2 in decisions, 2 in findings, 1 in open questions, 6 in this week
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
 ---
 
 ## Transcript
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KZV8HTNA8TDMMB23DE898Y5Z)
-
-## People review
-Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
-
-- Emmam: not confirmed by the transcript (inferred from context; candidate: emma-m); candidates: `emma-m`.

@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:28:00.841321+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [microsoft]
 ---
 
 # Are the group's software licences transferable to the sister entities in each market, and is Janus permitted to buy centrally and on-sell them as a service?

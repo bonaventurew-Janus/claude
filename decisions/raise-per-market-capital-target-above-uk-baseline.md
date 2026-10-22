@@ -38,4 +38,4 @@ Bonaventure's reasoning is that the UK is a comparatively neutral, cheap market 
 
 ## Sources
 
-- [[2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`
+- [[sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing|2026-08-04-cto-update-data-sovereignty-engineering-insourcing]] — `sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing.md`

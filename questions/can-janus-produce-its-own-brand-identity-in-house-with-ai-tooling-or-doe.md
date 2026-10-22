@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:30.595203+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo-go-to-market-sync]
-related: []
+related: [claude, roundhill]
 ---
 
 # Can Janus produce its own brand identity in-house with AI tooling, or does brand-level creative still require an external agency?

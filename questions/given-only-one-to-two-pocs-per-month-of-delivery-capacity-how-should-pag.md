@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:49.149893+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-ai-native-ceo]
-related: []
+related: [keppel]
 ---
 
 # Given only one to two POCs per month of delivery capacity, how should PAG, Keppel and OUE be sequenced?

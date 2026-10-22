@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md]
-related: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
+related: [2026-04-09-ceo-marketing-onboarding-jll-positioning, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure judged the material the PJ office has prepared to be too technical a
 
 ## Sources
 
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

@@ -33,7 +33,7 @@ stub_fill_body_sha: 735a1e9466882ce2
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
+- [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
 
 ---
 

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: michael-bruck
 sources: [2026-06-11-ai-native-stack-intro-jono-austin]
-related: [cloudflare, janus-website-rebuild, aws, ai-native-transformation]
+related: [cloudflare, janus-website-rebuild, aws, ai-native-transformation, claude]
 confidence: high
 ---
 

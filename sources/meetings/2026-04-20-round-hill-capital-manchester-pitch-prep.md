@@ -21,7 +21,7 @@ decisions: [scope-savings-example-to-utilities, frame-unverified-claims-as-indus
 action_items_count: 12
 confidence_overall: high
 original_title: Roundhill Proposal
-related: [2026-04-23-round-hill-capital-pitch, 2026-04-21-marketing-one-to-one]
+related: [2026-04-23-round-hill-capital-pitch, 2026-04-21-marketing-one-to-one, round-hill-capital]
 child_meetings: [2026-04-23-round-hill-capital-pitch]
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.87

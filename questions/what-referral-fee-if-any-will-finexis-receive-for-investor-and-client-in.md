@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:36.320289+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [finexis, jls-digital]
 ---
 
 # What referral fee, if any, will Finexis receive for investor and client introductions to Janus?

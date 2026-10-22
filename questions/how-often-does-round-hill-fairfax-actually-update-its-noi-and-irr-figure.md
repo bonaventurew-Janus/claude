@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.168844+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-round-hill-fairfax-revised-deck]
-related: []
+related: [round-hill, fairfax]
 ---
 
 # How often does Round Hill / Fairfax actually update its NOI and IRR figures?

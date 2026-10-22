@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.623845+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [prime-radiant]
 ---
 
 # How much of Prime Radiant's internal structure should clients see: an open wiki they can inspect, or a black box?

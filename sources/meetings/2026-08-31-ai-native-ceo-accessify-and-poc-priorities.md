@@ -15,13 +15,13 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-08T08:05:06Z"
 parser_version: 5
-summary: "Weekly CEO session with the AI Office: a walkthrough of the in-house HR/2026-06-09-finance platform (Accessify) followed by delivery priorities for the next 30 days"
+summary: "Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance platform (Accessify) followed by delivery priorities for the next 30 days"
 topics: [accessify-hr-platform, payroll-tax-sourcing, recruiting-automation, candidate-sourcing, poc-delivery, prime-radiant-commercialisation, agent-governance, reit-clients]
 decisions: [use-exa-for-candidate-search, multi-source-tax-data-with-third-party-validation, move-ceo-agent-execution-to-cloud, next-30-days-prioritise-poc-readiness-over-hr]
 action_items_count: 4
 confidence_overall: high
 original_title: Meet – AI Native - CEO
-related: [2026-08-31-ai-native-ceo]
+related: [2026-08-31-ai-native-ceo, ai-native, accessify]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 9e89950f6ae577aa
@@ -40,7 +40,7 @@ digest_body_sha: b28d02c1556c1db7
 
 ## Summary
 
-Weekly CEO session with the AI Office: a walkthrough of the in-house HR/2026-06-09-finance platform (Accessify) followed by delivery priorities for the next 30 days. Jehad demoed the finance-and-payroll module, which pulls country income-tax brackets dynamically for the UAE, Singapore and the UK from government or otherwise reliable sources, scores their reliability for HR to verify, and raises a notification when a source changes; payroll periods can be created per country and paid out externally through Airwallex, though some payslips still render as zero and the payroll UI is unfinished. The team accepted that public UK tax calculators disagree because of person-level allowances (age, marital status, blind person's allowance), so a single blessed source plus third-party validation by a local accounting firm is needed before the numbers drive payroll. On recruiting, the Workable-styled pipeline scores candidates from job description plus resume against a rubric, but the Melissa case (roughly 79 on paper, poor presentation) showed paper scores mispredict fit: interview-transcript scoring exists in the UI while the post-interview rubric does not, and Fireflies is not yet wired in. Exa beat the recruiter's existing sourcing head-to-head at a fraction of LinkedIn Recruiter's price, and the call was to use it rather than rebuild it. Bonaventure framed Prime Radiant as the commercial core with the tooling as a sellable subscription harness whose knowledge survives asset sales and operator changes. Operationally his own instance is 24 days stale with no remote access for IT, and his local Claude Cowork agent has been rewriting his author bio and drafting an unrelated email to Victor Chu, which is the argument for moving execution to the cloud. The next 30 days are redirected to Steve and the un-migrated BIM data ahead of Singapore POC delivery from 1 October, with POC throughput capped at one to two per month and PAG-versus-Keppel-versus-OUE sequencing left unresolved.
+Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance platform (Accessify) followed by delivery priorities for the next 30 days. Jehad demoed the finance-and-payroll module, which pulls country income-tax brackets dynamically for the UAE, Singapore and the UK from government or otherwise reliable sources, scores their reliability for HR to verify, and raises a notification when a source changes; payroll periods can be created per country and paid out externally through Airwallex, though some payslips still render as zero and the payroll UI is unfinished. The team accepted that public UK tax calculators disagree because of person-level allowances (age, marital status, blind person's allowance), so a single blessed source plus third-party validation by a local accounting firm is needed before the numbers drive payroll. On recruiting, the Workable-styled pipeline scores candidates from job description plus resume against a rubric, but the Melissa case (roughly 79 on paper, poor presentation) showed paper scores mispredict fit: interview-transcript scoring exists in the UI while the post-interview rubric does not, and Fireflies is not yet wired in. Exa beat the recruiter's existing sourcing head-to-head at a fraction of LinkedIn Recruiter's price, and the call was to use it rather than rebuild it. Bonaventure framed Prime Radiant as the commercial core with the tooling as a sellable subscription harness whose knowledge survives asset sales and operator changes. Operationally his own instance is 24 days stale with no remote access for IT, and his local Claude Cowork agent has been rewriting his author bio and drafting an unrelated email to Victor Chu, which is the argument for moving execution to the cloud. The next 30 days are redirected to Steve and the un-migrated BIM data ahead of Singapore POC delivery from 1 October, with POC throughput capped at one to two per month and PAG-versus-Keppel-versus-OUE sequencing left unresolved.
 
 ## Decisions
 
@@ -62,9 +62,9 @@ Weekly CEO session with the AI Office: a walkthrough of the in-house HR/2026-06-
 - [ ] @jehad-altoutou Fix zero-value payslips in the Accessify payroll module
   - Why: Some payslips currently generate as zero, so HR cannot sign off a payroll run and the external payout path cannot be exercised.
   - Definition of done: Generated payroll period shows correct non-zero payslips for all employees in that country, confirmed by HR.
-  - Depends / related: Part of the Accessify 2026-06-09-finance and payroll module; related to the per-country payroll period UI and to the Airwallex external payout step.
+  - Depends / related: Part of the Accessify finance and payroll module; related to the per-country payroll period UI and to the Airwallex external payout step.
   - Owner reasoning: First-person commitment from the person building the payroll module; he named the defect as his own outstanding work.
-  - Parent task hint: Accessify 2026-06-09-finance and payroll module
+  - Parent task hint: Accessify finance and payroll module
   - Dedupe search terms: zero payslips, payroll module, accessify, salary components
   - Evidence: **Jehad Altoutou** [07:51]: Because I haven't yet fixed a couple of things that's showing zero pay slips.
 - [ ] @jehad-altoutou Build the per-country monthly payroll period UI in Accessify
@@ -72,7 +72,7 @@ Weekly CEO session with the AI Office: a walkthrough of the in-house HR/2026-06-
   - Definition of done: Monthly payroll period can be created per country, salaries reviewed, HR-confirmed and run for external payout.
   - Depends / related: Depends on the zero-payslip fix and on blessed country tax tables; feeds the Airwallex external payout step.
   - Owner reasoning: First-person commitment from the module's builder, stated while demonstrating the unfinished payroll screen.
-  - Parent task hint: Accessify 2026-06-09-finance and payroll module
+  - Parent task hint: Accessify finance and payroll module
   - Dedupe search terms: payroll period, payroll UI, accessify, per-country payroll run
   - Evidence: **Jehad Altoutou** [07:27]: I still need to work on the UI of this.
 - [ ] @jehad-altoutou Add candidate sidebar with profile photos to the recruitment pipeline (owner confidence: medium)

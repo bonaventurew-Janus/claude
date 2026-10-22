@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:51.244712+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-09-11-marketing-competitive-analysis-criteria-format]
-related: []
+related: [honeywell, siemens]
 ---
 
 # What single format lets a salesperson recite the differentiation almost verbatim while still placing Janus Digital above, rather than alongside, the vendors being compared?

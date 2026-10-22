@@ -38,4 +38,4 @@ Paying in foreign currency where a local account exists incurs avoidable convers
 
 ## Sources
 
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

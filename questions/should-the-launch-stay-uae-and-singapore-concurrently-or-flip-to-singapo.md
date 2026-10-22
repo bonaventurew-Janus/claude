@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:43.599307+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, keppel]
 ---
 
 # Should the launch stay UAE and Singapore concurrently, or flip to Singapore first given the regional security situation?

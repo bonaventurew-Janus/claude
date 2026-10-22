@@ -38,4 +38,4 @@ The 2.01M baseline covers many line items (security, etc.) that cannot be cut 30
 
 ## Sources
 
-- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`
+- [[sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep|2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

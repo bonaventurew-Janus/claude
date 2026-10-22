@@ -38,4 +38,4 @@ The product is being positioned as a bank for knowledge, so the build standard h
 
 ## Sources
 
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

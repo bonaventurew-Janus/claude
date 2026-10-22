@@ -42,4 +42,4 @@ Not voiced in the moment beyond the March step-up; the sizing was presented as a
 
 ## Sources
 
-- [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
+- [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`

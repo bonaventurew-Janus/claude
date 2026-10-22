@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:44.512143+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-28-cto-update-tech-in-housing-keppel-rollout]
-related: []
+related: [pj-group, keppel]
 ---
 
 # When should the full transition away from the offshore development partner be phased through, and what headcount does that require?

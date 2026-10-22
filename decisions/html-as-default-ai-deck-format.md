@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-05-18-ai-native-ceo-weekly-platform-review]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ HTML is a lighter, code-like format the model can emit directly, whereas PowerPo
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo-weekly-platform-review]] — `sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review|2026-05-18-ai-native-ceo-weekly-platform-review]] — `sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review.md`

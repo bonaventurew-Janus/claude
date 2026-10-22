@@ -25,6 +25,7 @@ action_items_count: 8
 confidence_overall: 0.9
 renamed_from: 2026-06-23-singapore-2
 people_review: pending
+related: [keppel, shangri-la, morgan-stanley, star-hill, bitdeer]
 ---
 
 # Singapore go-to-market: town-council tender route and investor deck

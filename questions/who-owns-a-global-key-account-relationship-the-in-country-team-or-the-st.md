@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:05.669316+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]
-related: []
+related: [keppel]
 ---
 
 # Who owns a global key account relationship: the in-country team or the strategic global team in Dubai?

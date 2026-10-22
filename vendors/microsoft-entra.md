@@ -19,4 +19,4 @@ As of the May 2026 [[microsoft-365]] licensing review, Janus pays for Entra and 
 
 ## Sources
 
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

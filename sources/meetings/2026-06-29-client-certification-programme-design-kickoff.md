@@ -27,6 +27,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
+related: [certification-programme]
 ---
 
 # Client Certification Programme Design Kickoff

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,5 +39,5 @@ His team saw Keppel - the sovereign-linked real estate and infrastructure fund -
 
 ## Sources
 
-- [[2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
-- [[2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
+- [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

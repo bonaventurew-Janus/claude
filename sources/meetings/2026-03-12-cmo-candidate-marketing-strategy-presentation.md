@@ -28,6 +28,7 @@ meeting_qa_blocked_count: 1
 meeting_qa_blocked_on: other
 parsed_at: 2026-09-28T13:20:39Z
 people_review: pending
+related: [guildhall]
 ---
 
 # CMO Candidate Marketing Strategy Presentation

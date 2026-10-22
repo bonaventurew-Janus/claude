@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:11.405922+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-stanley]
-related: []
+related: [fireflies]
 ---
 
 # Does the Fireflies label 'Stanley Wang' cover two voices - Stanley himself and an interpreter - and is the person called 'Dr. Jiang' / 'Dr. Jang' the same person as Stanley Wang?

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:57.828937+00:00"
 captured_by: bonaventure-wong
 raised_by: andy-nicholson
 sources: [2026-09-08-pag-real-assets-ai-platform-intro]
-related: []
+related: [outcome-based-model]
 ---
 
 # How will the performance benchmark be set and governed so that neither party can manipulate the baseline under a 70/30 gain-share?

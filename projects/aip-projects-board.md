@@ -41,7 +41,7 @@ No open questions specific to this board were raised in the meeting; the broader
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
 
 ---
 

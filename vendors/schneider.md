@@ -19,5 +19,5 @@ In a March 2026 pitch to [[tim-weston]], Bonaventure Wong described Schneider as
 
 ## Sources
 
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market|passivelogic-technology-applications-and-market]] — `people/bonaventure-wong/sources/laptop/docs/passivelogic-technology-applications-and-market.md`

@@ -1,6 +1,6 @@
 ---
 type: decision
-title: Hold AI Office support for Xero/2026-06-09-finance setup by one week
+title: Hold AI Office support for Xero/finance setup by one week
 slug: hold-ai-office-help-on-xero-one-week
 created: 2026-04-06
 updated: 2026-04-06
@@ -14,11 +14,11 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-# Hold AI Office support for Xero/2026-06-09-finance setup by one week
+# Hold AI Office support for Xero/finance setup by one week
 
 ## Decision
 
-The AI Office will not help augment the 2026-06-09-finance person's Xero setup this week; they wait one week until the structure is fully set up before engaging.
+The AI Office will not help augment the finance person's Xero setup this week; they wait one week until the structure is fully set up before engaging.
 
 ## Why
 
@@ -38,4 +38,4 @@ Finance is still populating Xero and bringing Airwallex online for outbound paym
 
 ## Sources
 
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`

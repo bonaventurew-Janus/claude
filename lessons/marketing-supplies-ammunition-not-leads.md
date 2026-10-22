@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
-related: [andrew-soane]
+related: [andrew-soane, linkedin]
 confidence: high
 ---
 

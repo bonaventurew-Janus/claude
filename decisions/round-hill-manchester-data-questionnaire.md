@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-08-round-hill-manchester-asset-brief, sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md]
-related: [2026-04-08-round-hill-manchester-asset-brief]
+related: [2026-04-08-round-hill-manchester-asset-brief, manchester-asset, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The Dubai team has an assessment structure for apartment revenue and operating c
 
 ## Sources
 
-- [[2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`
+- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|2026-04-08-round-hill-manchester-asset-brief]] — `sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md`

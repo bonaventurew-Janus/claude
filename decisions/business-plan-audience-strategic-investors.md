@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2025-11-28-singapore-market-entry-investor-plan]
-related: [bonaventure-wong, michael-bruck, joyce-woo]
+related: [bonaventure-wong, michael-bruck, joyce-woo, janus-business-plan, 71-capital]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Joyce Woo could not tell from the document who it was aimed at, and the audience
 
 ## Sources
 
-- [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
+- [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`

@@ -38,4 +38,4 @@ Bonaventure pointed out that every building has to have a BIM as it comes to mar
 
 ## Sources
 
-- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+- [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`

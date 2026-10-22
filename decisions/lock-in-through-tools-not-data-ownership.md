@@ -38,4 +38,4 @@ The team explicitly contrasted this with competitors who lock customers in by ho
 
 ## Sources
 
-- [[2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
+- [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`

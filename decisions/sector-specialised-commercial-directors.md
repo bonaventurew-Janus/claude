@@ -19,11 +19,11 @@ confidence: medium
 
 ## Decision
 
-Commercial hiring will be organised by sector (hospitality, 2026-06-09-finance, retail and malls, and so on) with each director brought in for their existing standing in that sector, rather than one generalist commercial lead per market.
+Commercial hiring will be organised by sector (hospitality, finance, retail and malls, and so on) with each director brought in for their existing standing in that sector, rather than one generalist commercial lead per market.
 
 ## Why
 
-The argument made was that no single person credibly covers hospitality, 2026-06-09-finance and commercial retail at once; attempting it both exposes ignorance of how each sector works and risks killing deals when the wrong person steps into a relationship. Hiring sector leaders buys their existing relationship book. The cost is more headcount per market, mitigated by a single head of commercial orchestrating the P&L and cross-market relationship handoffs, with a chief commercial officer owning the global view.
+The argument made was that no single person credibly covers hospitality, finance and commercial retail at once; attempting it both exposes ignorance of how each sector works and risks killing deals when the wrong person steps into a relationship. Hiring sector leaders buys their existing relationship book. The cost is more headcount per market, mitigated by a single head of commercial orchestrating the P&L and cross-market relationship handoffs, with a chief commercial officer owning the global view.
 
 ## Evidence
 
@@ -39,4 +39,4 @@ The argument made was that no single person credibly covers hospitality, 2026-06
 
 ## Sources
 
-- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+- [[sources/meetings/2026-06-10-two-pillar-organisational-strategy|2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

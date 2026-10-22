@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+- [[sources/meetings/2026-06-30-starhill-global-reit-platform-pitch|2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`

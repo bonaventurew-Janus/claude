@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:47.082867+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-ceo-knowledge-platform-commercialization]
-related: []
+related: [keppel]
 ---
 
 # What commercial model should the knowledge platform take - SaaS, outcome-based, or a bespoke per-client platform?

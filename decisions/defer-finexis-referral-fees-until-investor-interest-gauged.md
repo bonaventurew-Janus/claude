@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [finexis]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Joyce raised fees openly, but both sides preferred to see whether the introducti
 
 ## Sources
 
-- [[2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|2026-07-31-singapore-funding-round-keppel-poc-transition]] — `sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:33.698870+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
-related: []
+related: [slack, data-sovereignty]
 ---
 
 # How should Slack be reconciled with Janus's data-sovereignty model, given that every market runs localised infrastructure but Slack would be a single global SaaS workspace?

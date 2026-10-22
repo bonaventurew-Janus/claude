@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:32.916222+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [accor, keppel]
 ---
 
 # What should the internal training and certification model be - e-learning or in person, how to train the trainer per market, what the certificate is, and how to gamify it?

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:56.451783+00:00"
 captured_by: bonaventure-wong
 raised_by: samer-geissah
 sources: [2026-09-08-samer-geissah-investor-advisory-intro]
-related: []
+related: [nokia]
 ---
 
 # What engagement model, if any, should Samer Geissah have with Janus - technical advisor, operating executive, investor, or introducer?

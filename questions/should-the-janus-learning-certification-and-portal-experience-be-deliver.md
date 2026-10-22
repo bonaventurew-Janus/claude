@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:22.842764+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-27-certification-programme-ceo-sync]
-related: []
+related: [digital-twin]
 ---
 
 # Should the Janus learning, certification and portal experience be delivered as a native application across desktop, mobile and tablet, or as a browser-based web application?

@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:16:40.740147+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+related: [lippo]
 ---
 
 # Which strategic partners should the company select in each market, given that the expansion itself is treated as certain?

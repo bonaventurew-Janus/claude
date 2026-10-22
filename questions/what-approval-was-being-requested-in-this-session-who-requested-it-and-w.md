@@ -17,11 +17,11 @@ answered_at: 2026-09-28T13:31:15Z
 
 ## Context
 
-The meeting opens with one participant asking what the session is about and another answering that it concerns an approval they are requesting. The object of the approval is never named in the two minutes of transcribed speech, and the remaining eighteen minutes produced no audio. The invite title suggests a payment approval, but the transcript contradicts that. This is an approval sought inside the Office of the CEO with no recorded subject, requester, approver or outcome. If an approval was actually granted here it is absent from the decision record; if it was refused or deferred, the same gap applies. Either way there is an unreconciled authorisation event that the vault currently cannot account for, and the misleading payment title increases the chance it is later misread as a 2026-06-09-finance sign-off.
+The meeting opens with one participant asking what the session is about and another answering that it concerns an approval they are requesting. The object of the approval is never named in the two minutes of transcribed speech, and the remaining eighteen minutes produced no audio. The invite title suggests a payment approval, but the transcript contradicts that. This is an approval sought inside the Office of the CEO with no recorded subject, requester, approver or outcome. If an approval was actually granted here it is absent from the decision record; if it was refused or deferred, the same gap applies. Either way there is an unreconciled authorisation event that the vault currently cannot account for, and the misleading payment title increases the chance it is later misread as a finance sign-off.
 
 ## Why This Matters
 
-This is an approval sought inside the Office of the CEO with no recorded subject, requester, approver or outcome. If an approval was actually granted here it is absent from the decision record; if it was refused or deferred, the same gap applies. Either way there is an unreconciled authorisation event that the vault currently cannot account for, and the misleading payment title increases the chance it is later misread as a 2026-06-09-finance sign-off.
+This is an approval sought inside the Office of the CEO with no recorded subject, requester, approver or outcome. If an approval was actually granted here it is absent from the decision record; if it was refused or deferred, the same gap applies. Either way there is an unreconciled authorisation event that the vault currently cannot account for, and the misleading payment title increases the chance it is later misread as a finance sign-off.
 
 ## Evidence
 

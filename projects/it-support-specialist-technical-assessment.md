@@ -41,7 +41,7 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-08-it-ops-approval-request-candidate-assessment]] — `sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md`
+- [[sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment|2026-04-08-it-ops-approval-request-candidate-assessment]] — `sources/meetings/2026-04-08-it-ops-approval-request-candidate-assessment.md`
 
 ---
 

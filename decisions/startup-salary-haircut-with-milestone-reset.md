@@ -40,4 +40,4 @@ Janus is a startup and the compensation model is meant to align pay with the mil
 
 ## Sources
 
-- [[2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`
+- [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|2026-01-05-janus-digital-2026-kickoff-strategy-briefing]] — `sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing.md`

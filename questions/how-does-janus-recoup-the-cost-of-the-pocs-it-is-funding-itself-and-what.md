@@ -28,7 +28,7 @@ It determines how many POCs Janus can carry concurrently, whether the five-POC U
 
 ## Expected Answer
 
-A costed model per POC with a recovery mechanism (success fee, gainshare floor, or conversion term) and a stated maximum number of concurrent self-funded POCs, signed off by the CEO and 2026-06-09-finance.
+A costed model per POC with a recovery mechanism (success fee, gainshare floor, or conversion term) and a stated maximum number of concurrent self-funded POCs, signed off by the CEO and finance.
 
 ## Answer
 

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:30.944410+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: []
+related: [round-hill, manchester-asset]
 ---
 
 # Will Round Hill engage Janus through the fund, or will Michael Bickford come in personally in his own capacity?

@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:30:13.143392+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-11-cto-update-assurance-narrative-keppel-priority]
-related: []
+related: [data-sovereignty]
 ---
 
 # How should Janus present itself as a local company in each market - local URL, onboarding portal, entity, tax treatment and price point - without losing the underlying Janus brand?

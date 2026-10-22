@@ -62,7 +62,7 @@ and "~US$15,000 recovery fee" readings were describing different stages, not dis
 
 **Slug remap — why nothing matched.** janus-brain generates descriptive slugs
 (`2026-09-01-finance-cashflow-fundraising-entity-setup`) where the 6 September backfill invented
-Fireflies-title slugs (`2026-09-01-finance`). Nothing matched by string in either the ledger or the
+Fireflies-title slugs (`finance`). Nothing matched by string in either the ledger or the
 `source` column, so all 35 pages looked unprocessed. Fifteen were reconciled by meaning — same
 meeting, same date, objectives already on the boards — and recorded as skipped with that reason
 rather than reprocessed. Without that step this run would have duplicated most of the backfill.
@@ -199,7 +199,7 @@ to put daily runs back on the stronger source.
 
 **Two answers that resolve standing flags.**
 
-*Joyce is moving to Investor Relations* — confirmed in the 1 Sep 2026-06-09-finance review, targeting Malaysia
+*Joyce is moving to Investor Relations* — confirmed in the 1 Sep finance review, targeting Malaysia
 and follow-on markets, with a Singapore CEO candidate identified. This has been an open question
 since 20 Aug. Singapore's *Country head appointed* moved to On track accordingly. **It also means
 the config's `head` for the Singapore board — still Joyce — will need changing once a Singapore CEO

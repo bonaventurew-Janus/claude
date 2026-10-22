@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: [reit-first-go-to-market-singapore, p-to-j-transition]
+related: [reit-first-go-to-market-singapore, p-to-j-transition, star-hill]
 confidence: high
 ---
 

@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 0
 confidence_overall: high
 original_title: Janus Digital Singapore - CDD
-related: [2026-02-02-janus-digital-singapore-cdd]
+related: [2026-02-02-janus-digital-singapore-cdd, citadel, janus-digital-singapore, citadel-corporate-services]
 child_meetings: [2026-02-02-janus-digital-singapore-cdd]
 people_review: pending
 speaker_resolution: unresolved

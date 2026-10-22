@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:30.947409+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-08-round-hill-manchester-asset-brief]
-related: []
+related: [round-hill]
 ---
 
 # Which UK certifications or registrations does a Manchester apartment building need or benefit from in order to attract higher-value tenants?

@@ -42,4 +42,4 @@ Design the ISO process-mapping workflow structure itself — the input/output/ac
 
 ## Sources
 
-- [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting|2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`

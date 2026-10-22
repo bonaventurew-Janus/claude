@@ -38,4 +38,4 @@ Bonaventure argued that separating the learning system would lose the richness o
 
 ## Sources
 
-- [[2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`
+- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|2026-08-27-certification-programme-ceo-sync]] — `sources/meetings/2026-08-27-certification-programme-ceo-sync.md`

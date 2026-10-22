@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: bonaventure-wong
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Emma raised language ability as a driver of delivery format, whether more visual
 
 ## Sources
 
-- [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`

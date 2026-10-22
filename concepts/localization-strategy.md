@@ -37,4 +37,4 @@ It is the operating model behind Janus's country-by-country expansion (Singapore
 
 ## Sources
 
-- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

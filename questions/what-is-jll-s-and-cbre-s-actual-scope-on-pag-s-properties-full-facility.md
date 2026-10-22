@@ -9,7 +9,7 @@ captured_at: "2026-09-09T08:13:54.259233+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-09-pag-singapore-poc-next-steps]
-related: []
+related: [cbre]
 ---
 
 # What is JLL's and CBRE's actual scope on PAG's properties - full facility management or only selected services?

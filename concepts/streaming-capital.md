@@ -35,4 +35,4 @@ It captures a recurring strategic pivot in how Janus's leadership describes the 
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

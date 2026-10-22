@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:12.429509+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-09-it-meeting]
-related: []
+related: [fireflies]
 ---
 
 # Who is the second person speaking under the shared 'jdg-cr01 DXB Office' Fireflies label in Dubai IT meetings?

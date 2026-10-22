@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:14.021286+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [bitdeer]
 ---
 
 # Should Janus build the on-device IoT agent and edge layer itself, or ride on chip manufacturers that are already pushing edge compute into their sensors and devices?

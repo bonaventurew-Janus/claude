@@ -41,19 +41,19 @@ Janus Digital itself is scored 3 across every theme in both passes, per the 11 S
 
 ## Sources
 
-- [[2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
-- [[janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
-- [[janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
-- [[capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
-- [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
-- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
-- [[2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
-- [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
-- [[strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo]] — `people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo.md`
-- [[janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
-- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
-- [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
-- [[2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|2026-09-11-bonaventure-andrew-competitor-comparison]] — `sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826|janus-uk-onepager-feb-1826]] — `people/bonaventure-wong/sources/laptop/docs/janus-uk-onepager-feb-1826.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd|janus-digital-chief-commercial-officer-jd]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
+- [[people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings|capitaland-singapore-ai-buildings]] — `people/bonaventure-wong/sources/laptop/docs/capitaland-singapore-ai-buildings.md`
+- [[people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo|03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
+- [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
+- [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin|2026-05-26-90-day-plan-presentation-jon-austin]] — `sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts|janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-competitor-charts.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo|strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo]] — `people/bonaventure-wong/sources/laptop/pdfs/strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description|janus-digital-uk-country-ceo-job-description]] — `people/bonaventure-wong/sources/laptop/docs/janus-digital-uk-country-ceo-job-description.md`
+- [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
+- [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

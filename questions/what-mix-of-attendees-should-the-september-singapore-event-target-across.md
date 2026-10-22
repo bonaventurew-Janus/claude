@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:36.321300+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-07-31-singapore-funding-round-keppel-poc-transition]
-related: []
+related: [september-singapore-event, artemis-grill]
 ---
 
 # What mix of attendees should the September Singapore event target across investors, prospective clients and government bodies?

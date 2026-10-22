@@ -9,7 +9,7 @@ status: resolved
 owner: emma-mccall
 decided_by: emma-mccall
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [keppel-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Keppel South is being used as a lab and the setup is already done, so inserting 
 
 ## Sources
 
-- [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`

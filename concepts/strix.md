@@ -17,5 +17,5 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
-- [[2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
+- [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2|2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`

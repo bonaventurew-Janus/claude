@@ -21,7 +21,7 @@ decisions: []
 action_items_count: 2
 confidence_overall: high
 original_title: Catchup Grey/B
-related: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]
+related: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, tencent]
 child_meetings: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]
 people_review: clear
 speaker_resolution: labelled
@@ -79,7 +79,7 @@ Bonaventure Wong used a routine catch-up with Steve Gray (external, ex-Tencent g
 - Move operations off the control room and onto tablets, with the AI itself acting as the control room, and layer a dynamic 'what if' simulation dashboard over the familiar client view so owners can test changes before implementing them. (owner: @bonaventure-wong; horizon: quarter)
 - Build federated, deliberately small domain models that can work together or separately, created with specialists from particular industries and skill sets, on the view that correlating unusual data across verticals is where the defensible value sits. (owner: @bonaventure-wong; horizon: quarter)
 - Position continuous AI-driven monitoring as the replacement for five-yearly green certification, giving regulators real-time assurance on building performance and data provenance. (owner: @bonaventure-wong; horizon: year)
-- Bring Steve Gray onto the platform side to own how aggregated data from Janus and third-party systems is stored, structured and presented to engineers, 2026-06-09-finance and regulators. (owner: @bonaventure-wong; horizon: weeks)
+- Bring Steve Gray onto the platform side to own how aggregated data from Janus and third-party systems is stored, structured and presented to engineers, finance and regulators. (owner: @bonaventure-wong; horizon: weeks)
 - Use the growing base of connected buildings to produce a forward-looking property valuation signal built on operating data and environmental correlates such as schools, noise and nearby venues, rather than on recent comparable sales alone. (owner: @bonaventure-wong)
 
 ## Findings

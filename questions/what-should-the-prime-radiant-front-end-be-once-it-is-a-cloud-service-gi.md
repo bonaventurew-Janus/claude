@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:40.462407+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [prime-radiant, claude-cowork, slack]
 ---
 
 # What should the Prime Radiant front end be once it is a cloud service, given that most staff should not depend on Claude Cowork?

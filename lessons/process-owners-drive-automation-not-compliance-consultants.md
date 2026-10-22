@@ -6,11 +6,11 @@ created: 2026-05-25
 updated: 2026-05-25
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: rosa-wu
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: [iso-automation, iso-process-mapping, jehad-altoutou, michael-bruck, defer-simon-iso-mapping]
+related: [iso-automation, iso-process-mapping, jehad-altoutou, michael-bruck, defer-simon-iso-mapping, iso-workflow, iso-certification]
 confidence: high
 ---
 

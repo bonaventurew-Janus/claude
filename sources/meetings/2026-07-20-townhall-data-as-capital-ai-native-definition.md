@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, michael-bruck, jon-a, joyce-woo, euclid-wong, ther
 duration_min: 74
 fireflies_id: 01KXZ1KT8QXJRF1BY3JW74D6J1
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:23Z"
@@ -21,7 +21,7 @@ decisions: [singapore-and-uk-as-lighthouse-markets, own-the-data-rent-the-model,
 action_items_count: 4
 confidence_overall: medium
 original_title: Townhall
-related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, ai-native]
 child_meetings: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 people_review: pending
 ---
@@ -79,7 +79,7 @@ Company-wide townhall led by Bonaventure Wong, reporting back from a two-week tr
   - Definition of done: Written answer from Airwallex on both feature requests.
   - Depends / related: Airwallex; Xero (alternative); expense policy
   - Owner reasoning: First-person commitment — he states he already made the comment to Airwallex and wants to see a follow-up; no one else was named.
-  - Parent task hint: Airwallex 2026-06-09-finance stack
+  - Parent task hint: Airwallex finance stack
   - Related existing tasks: Airwallex expenses rollout
   - Dedupe search terms: Airwallex, per diem, travel request, multi-destination
   - Evidence: And then also it only does one destination. What happens if we have to go to multiple destinations?
@@ -125,7 +125,7 @@ Company-wide townhall led by Bonaventure Wong, reporting back from a two-week tr
 ## Tool mentions
 
 - [[monday-com]] — being rolled out company-wide, fed from Prime Radiant ingestion, pending a paid upgrade for board privacy
-- [[airwallex]] — preferred 2026-06-09-finance stack; agents can drive everything the UI can, expenses bundled into fees
+- [[airwallex]] — preferred finance stack; agents can drive everything the UI can, expenses bundled into fees
 - [[xero]] — retained only for invoice sync; its agent interface is read-only and expenses need an extra licence
 - [[slack]] — floated as the surface for expense and reimbursement workflow to avoid running two apps
 - [[kimi]] — raised from the floor as a trending new model; answered with the model-commoditisation argument

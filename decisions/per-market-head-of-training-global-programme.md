@@ -39,4 +39,4 @@ William assumed a Dubai training hub with regional offices; Bonaventure correcte
 
 ## Sources
 
-- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

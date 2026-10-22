@@ -10,7 +10,7 @@ status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review]
-related: []
+related: [xero]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -40,5 +40,5 @@ Phased approach to entity management; focus on active operational entities.
 
 ## Sources
 
-- [[2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
-- [[2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
+- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`

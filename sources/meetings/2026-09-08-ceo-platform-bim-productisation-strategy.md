@@ -21,7 +21,7 @@ decisions: [bim-accuracy-before-operating-dashboards, position-bim-as-live-bim-t
 action_items_count: 2
 confidence_overall: medium
 original_title: Platform CEO - Conference Room 8G
-related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, bim-productisation]
 parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 people_review: pending
 speaker_resolution: unresolved

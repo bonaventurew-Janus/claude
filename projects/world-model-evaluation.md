@@ -39,5 +39,5 @@ Project stub. Replace this notice with real content as the project develops.
 
 ## Sources
 
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
-- [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`
+- [[sources/meetings/2026-06-05-stanley|2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025|hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`

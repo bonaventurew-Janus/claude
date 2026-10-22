@@ -39,4 +39,4 @@ Separating the two tracks keeps investor conversations from being diluted by cli
 
 ## Sources
 
-- [[2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`
+- [[sources/meetings/2026-08-10-singapore-investor-client-trip-planning|2026-08-10-singapore-investor-client-trip-planning]] — `sources/meetings/2026-08-10-singapore-investor-client-trip-planning.md`

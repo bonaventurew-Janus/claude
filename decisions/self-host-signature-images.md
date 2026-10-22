@@ -9,7 +9,7 @@ status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-04-27-it-ops-status-review]
-related: [andrey-timokhov, 2026-04-27-it-ops-status-review]
+related: [andrey-timokhov, 2026-04-27-it-ops-status-review, signature-hound]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Previously signature images were hot-linked from the Signature Hound site and re
 
 ## Sources
 
-- [[2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
+- [[sources/meetings/2026-04-27-it-ops-status-review|2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`

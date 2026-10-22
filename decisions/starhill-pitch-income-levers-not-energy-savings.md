@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+related: [starhill, starhill-global, predictive-maintenance]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Haier's 15-year contract has already captured the energy and water savings at Wi
 
 ## Sources
 
-- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

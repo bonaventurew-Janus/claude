@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-08-11-p-to-j-transition-ceo-weekly]
-related: []
+related: [obsidian]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Bonaventure had just explained that anything private, board-level or financial s
 
 ## Sources
 
-- [[2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|2026-08-11-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly.md`

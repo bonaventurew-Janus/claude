@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-05-12-ai-native-ceo]
-related: [michael-bruck, training-first-rollout]
+related: [michael-bruck, training-first-rollout, fireflies, obsidian]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ A CRM is a system of record that can be slotted in later as an additional signal
 
 ## Sources
 
-- [[2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[sources/meetings/2026-05-12-ai-native-ceo|2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`

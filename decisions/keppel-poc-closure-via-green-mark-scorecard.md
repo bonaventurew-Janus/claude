@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
-related: []
+related: [keppel-poc, green-mark, keppel-south-central-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,6 +38,6 @@ Keppel asked how it should evaluate the POC outcome, which is the point where a 
 
 ## Sources
 
-- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
+- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting|2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`

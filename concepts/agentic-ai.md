@@ -37,4 +37,4 @@ It's the differentiator Janus uses to position itself against incumbents like JL
 
 ## Sources
 
-- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
+- [[sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos|2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

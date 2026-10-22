@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+related: [starhill]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Starhill holds two buildings in Malaysia and three in Australia that are not cov
 
 ## Sources
 
-- [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
+- [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`

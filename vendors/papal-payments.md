@@ -35,7 +35,7 @@ Vendor stub — likely a Fireflies mis-transcription. See notes.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
 
 ---
 

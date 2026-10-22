@@ -40,4 +40,4 @@ The CEO was encouraged by Wayne's domain expertise, honesty about what he does/d
 
 ## Sources
 
-- [[2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`
+- [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|2026-04-21-associate-investment-banker-interview-wayne-ang]] — `sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md`

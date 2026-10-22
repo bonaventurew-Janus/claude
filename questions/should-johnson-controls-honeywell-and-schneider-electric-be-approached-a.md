@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:23.510116+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
-related: []
+related: [johnson-controls, honeywell, schneider-electric]
 ---
 
 # Should Johnson Controls, Honeywell and Schneider Electric be approached as channel partners rather than treated as competitors?

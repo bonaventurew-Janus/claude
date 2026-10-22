@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:58.316643+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+related: [fireflies]
 ---
 
 # Can Fireflies speaker labels be corrected so that Dubai IT commitments are attributable to named individuals rather than to the shared room account?

@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.372543+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [wonder, data-sovereignty]
 ---
 
 # How will data be extracted from the Wonder project's market given its strong data-sovereignty rules, and where should it land first?

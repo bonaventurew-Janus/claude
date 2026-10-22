@@ -81,7 +81,7 @@ Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-mi
 - Deploy the Janus physical AI model across ten countries by the end of 2026, sequencing Singapore then the UK, with each market run as a franchise adapted to local culture and regulation. (owner: @bonaventure-wong; horizon: year)
 - Complete the legal, financial and technological decoupling from the Chinese sister company and fork independent in-country models, roughly twelve months out. (owner: @bonaventure-wong; horizon: year)
 - Build the middle orchestration layer as a sellable service - agent-as-a-service - so enterprises can compose interchangeable LLM tools instead of conforming their operations to legacy SaaS platforms. (owner: @bonaventure-wong; horizon: quarter)
-- Run Janus internally as a federation of models, with each function head owning their own engine (marketing, 2026-06-09-finance, IT) at a 50-60% margin, then sell those proven engines externally as services. (owner: @bonaventure-wong; horizon: quarter)
+- Run Janus internally as a federation of models, with each function head owning their own engine (marketing, finance, IT) at a 50-60% margin, then sell those proven engines externally as services. (owner: @bonaventure-wong; horizon: quarter)
 - Build the 'Uber for engineers' model: certify and upskill the engineers already inside client properties, gamify progression with badges and levels, and route autonomous work-order liquidity to them on portable, outcome-based economics rather than displacing them. (owner: @bonaventure-wong; horizon: year)
 - Push the batch-to-streaming capital thesis, using Singapore as the lighthouse market to move payment cycles from 30 days to daily and cut workers' cost of funds. (owner: @bonaventure-wong; horizon: year)
 - Land the senior AI leadership bench: Ahmed Tawazi joining as Chief AI Officer in Q3/Q4 2026, with Lee Deng invited from Vatic onto the Janus AI group board to widen the talent pool. (owner: @bonaventure-wong; horizon: quarter)
@@ -153,12 +153,9 @@ Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-mi
 - Person: [[michael-bruck]] — referred to by first name only as 'Michael' who runs the AI office - binding inferred from the described role, not from a spoken surname
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. 7 people are called Steve: steve, steve-g, steve-gray, steve-grey, steve-kramer, steve-monaghan, steve-monahan.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Fireflies lists `steve` as a speaker, but the page does not.
 
 ---
 

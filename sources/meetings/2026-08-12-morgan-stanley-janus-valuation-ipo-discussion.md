@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: Meeting with George and Bonaventure
 people_review: pending
+related: [morgan-stanley, acrs-capital, capital-raising]
 ---
 
 # Morgan Stanley Janus Valuation and IPO Discussion

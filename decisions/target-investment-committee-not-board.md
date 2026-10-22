@@ -4,7 +4,7 @@ title: "Aim the Janus layer at the investment committee, not the board"
 slug: target-investment-committee-not-board
 created: 2026-05-20
 updated: 2026-05-20
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
@@ -39,4 +39,4 @@ Bonaventure argued that a board audience is the more operational one, whereas th
 
 ## Sources
 
-- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[sources/meetings/2026-05-20-adia-wanda|2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-01-regional-crisis-business-continuity-singapore-base]
-related: []
+related: [wonder, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Wonder needs the least resource to close (a meeting and a proposal between Bonav
 
 ## Sources
 
-- [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`
+- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|2026-03-01-regional-crisis-business-continuity-singapore-base]] — `sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md`

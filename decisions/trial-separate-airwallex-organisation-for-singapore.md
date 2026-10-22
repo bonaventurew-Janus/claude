@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+related: [airwallex, xero]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -24,7 +24,7 @@ Janus Digital will trial a genuinely separate Airwallex organisation for Singapo
 
 ## Why
 
-Airwallex confirmed to the 2026-06-09-finance lead that a separate Xero organisation requires a separate Airwallex account, and the only way to get Singapore expenses to feed Singapore's Xero automatically is to split the organisation. The trial is low risk because re-onboarding Singapore takes under a day, so the downside of being wrong is bounded. UAE is excluded because Airwallex does not serve that market, and the monthly intercompany invoicing model stands regardless of the trial outcome.
+Airwallex confirmed to the finance lead that a separate Xero organisation requires a separate Airwallex account, and the only way to get Singapore expenses to feed Singapore's Xero automatically is to split the organisation. The trial is low risk because re-onboarding Singapore takes under a day, so the downside of being wrong is bounded. UAE is excluded because Airwallex does not serve that market, and the monthly intercompany invoicing model stands regardless of the trial outcome.
 
 ## Evidence
 
@@ -40,4 +40,4 @@ Airwallex confirmed to the 2026-06-09-finance lead that a separate Xero organisa
 
 ## Sources
 
-- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
+- [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`

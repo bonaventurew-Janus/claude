@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:50.113596+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]
-related: []
+related: [keppel, temasek]
 ---
 
 # Should Janus take an anchor strategic shareholder such as Keppel now for credibility, or hold to the agnostic client-first stance and wait for revenue?

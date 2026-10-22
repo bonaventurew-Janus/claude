@@ -38,4 +38,4 @@ The conference-room door vibration makes Janus's meeting room hard to use, and a
 
 ## Sources
 
-- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`
+- [[sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation|2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`

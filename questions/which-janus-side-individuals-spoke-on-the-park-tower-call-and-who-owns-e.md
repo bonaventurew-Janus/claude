@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:29:00.195009+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-08-18-al-tajir-park-tower-platform-discussion]
-related: []
+related: [acrs-capital]
 ---
 
 # Which Janus-side individuals spoke on the Park Tower call, and who owns each commitment Janus made in it?

@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:27:53.400127+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]
-related: []
+related: [fireflies]
 ---
 
 # Who actually attended this meeting, and which statements belong to which person?

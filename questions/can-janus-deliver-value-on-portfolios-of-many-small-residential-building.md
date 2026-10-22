@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:47.385859+00:00"
 captured_by: bonaventure-wong
 raised_by: ollie-bowring
 sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
-related: []
+related: [fairfax, round-hill]
 ---
 
 # Can Janus deliver value on portfolios of many small residential buildings - a 10-unit block in Finland - that do not have the sensor data the platform normally relies on?

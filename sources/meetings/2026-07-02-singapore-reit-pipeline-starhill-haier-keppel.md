@@ -21,6 +21,7 @@ decisions: [starhill-pitch-income-levers-not-energy-savings, target-starhill-mal
 action_items_count: 7
 confidence_overall: high
 original_title: "Jul 02, 12:01 PM"
+related: [starhill, haier, keppel, starhill-global]
 ---
 
 # Singapore REIT Pipeline: Starhill, Haier and Keppel

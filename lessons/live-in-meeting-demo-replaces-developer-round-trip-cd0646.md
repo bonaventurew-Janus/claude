@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
-related: [wanda-poc, janus-real-asset-intelligence, ai-native-saas-product]
+related: [wanda-poc, janus-real-asset-intelligence, ai-native-saas-product, wanda, bloomberg]
 confidence: high
 ---
 

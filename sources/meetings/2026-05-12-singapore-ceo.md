@@ -22,6 +22,7 @@ action_items_count: 7
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-05-12-singapore-ceo.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [singapore-market-launch]
 ---
 
 # Singapore - CEO
@@ -113,7 +114,7 @@ Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonave
 - Person: [[andrew-soane]] — owns marketing pillars, white paper, op-ed, and luncheon campaign
 - Person: [[theresa-wong]] — HR lead Joyce should contact for SG company policy
 - Person: [[simon-tarskih]] — ISO lead expected to remove ISO tasks from SG board
-- Person: [[ann-greed]] — 2026-06-09-finance lead consolidating accounts and onboarding to Airwallex
+- Person: [[ann-greed]] — finance lead consolidating accounts and onboarding to Airwallex
 - Person: [[euclid-wong]] — handling SG office location shortlist and IT setup
 - Person: [[mariam-mahmood]] — HR being replaced; new joiner awaited
 - Person: [[guan]] — prospective lead investor with an investment club, friend of SG Chief Sustainability Officer

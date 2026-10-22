@@ -39,4 +39,4 @@ All-access membership already covers hot desks at roughly S$400 per person per m
 
 ## Sources
 
-- [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
+- [[sources/meetings/2026-06-08-townhall|2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`

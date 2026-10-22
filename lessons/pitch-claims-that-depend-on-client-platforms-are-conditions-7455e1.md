@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: [fairfax-proposal, round-hill-capital-pitch, round-hill-capital, reconcile-proof-points-against-live-asset-data, gate-timeline-claims-against-delivery-reality, frame-unverified-claims-as-industry-benchmarks, asset-value-over-savings-narrative]
+related: [fairfax-proposal, round-hill-capital-pitch, round-hill-capital, reconcile-proof-points-against-live-asset-data, gate-timeline-claims-against-delivery-reality, frame-unverified-claims-as-industry-benchmarks, asset-value-over-savings-narrative, fairfax]
 confidence: high
 ---
 

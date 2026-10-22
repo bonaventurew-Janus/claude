@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:56.706329+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: []
+related: [pathfin]
 ---
 
 # What bar does a MAS Pathfinder or Singapore Pathfin Festival activity have to clear for Janus Singapore to judge participation worthwhile?

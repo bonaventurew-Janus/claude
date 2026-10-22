@@ -22,6 +22,7 @@ action_items_count: 5
 confidence_overall: medium
 original_title: William UK
 people_review: pending
+related: [uk-expansion, endura, acrs-capital]
 ---
 
 # UK Expansion and Endura AI Partnership

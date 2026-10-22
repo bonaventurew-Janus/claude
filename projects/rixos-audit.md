@@ -41,4 +41,4 @@ As of 2026-08-17, the audit findings were being cited retrospectively (in a comp
 
 ## Sources
 
-- [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
+- [[sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel|2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`

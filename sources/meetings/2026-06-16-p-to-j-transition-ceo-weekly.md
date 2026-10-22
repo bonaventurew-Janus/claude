@@ -21,7 +21,7 @@ decisions: [multi-channel-investor-outreach-pag-primary, reit-first-go-to-market
 action_items_count: 6
 confidence_overall: high
 original_title: P to J Transition CEO weekly
-related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-22-keppel-key-account-meeting]
+related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-22-keppel-key-account-meeting, p-to-j-transition]
 child_meetings: [2026-06-22-keppel-key-account-meeting]
 people_review: pending
 speaker_resolution: unresolved

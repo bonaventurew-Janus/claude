@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:53.730138+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-06-01-townhall]
-related: []
+related: [wanda, adia]
 ---
 
 # Should Janus still plan for no revenue this year, given the Wanda and ADIA project is moving faster than expected?

@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:17:00.373988+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [keppel]
 ---
 
 # How should the delivery content be chunked into sequential certifications, and how many certification types should the programme have?

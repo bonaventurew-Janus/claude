@@ -28,6 +28,7 @@ meeting_qa_score: 0.92
 meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 people_review: pending
+related: [certification-programme]
 ---
 
 # CEO Roundtable: Platform Unbundling and Singapore Pipeline

@@ -9,7 +9,7 @@ captured_at: "2026-09-28T13:23:36.757010+00:00"
 captured_by: bonaventure-wong
 raised_by: jdg-cr02
 sources: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: []
+related: [data-sovereignty]
 ---
 
 # How does Janus meet data-sovereignty requirements in target markets where AWS has no presence?

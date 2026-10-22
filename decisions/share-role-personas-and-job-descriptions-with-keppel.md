@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by:
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -40,4 +40,4 @@ Keppel has never done this because the relationship was historically a vendor re
 
 ## Sources
 
-- [[2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`
+- [[sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model|2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`

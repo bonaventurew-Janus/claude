@@ -36,4 +36,4 @@ It is Janus's core market-entry sequencing logic: rather than selling market-by-
 
 ## Sources
 
-- [[2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
+- [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`

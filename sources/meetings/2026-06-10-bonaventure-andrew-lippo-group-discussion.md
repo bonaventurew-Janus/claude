@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_version: 1
 digest_body_sha: 76bfa8e8da287fea
+related: [lippo, lippo-group, starhill-global-capital, ytl-corporation, bitdeer]
 ---
 
 # Lippo and Singapore REIT Pipeline Review

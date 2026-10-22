@@ -17,4 +17,4 @@ _Auto-stub created because another page linked to this slug._
 
 ## Sources
 
-- [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
+- [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires|2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`

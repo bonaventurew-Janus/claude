@@ -973,7 +973,7 @@ of a fintech operator.
 
 - MBA or advanced degree from a leading institution, particularly with a
 
-  2026-06-09-finance or strategy concentration
+  finance or strategy concentration
 
 
 

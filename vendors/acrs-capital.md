@@ -30,12 +30,12 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
-- [[2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
-- [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-- [[2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
-- [[2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
-- [[2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
-- [[2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
-- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
-- [[2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`
+- [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|2026-09-16-hummingbird-big-box-energy-savings-benchmark]] — `sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark.md`
+- [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
+- [[sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion|2026-08-18-al-tajir-park-tower-platform-discussion]] — `sources/meetings/2026-08-18-al-tajir-park-tower-platform-discussion.md`
+- [[sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call|2026-08-10-permira-acrs-janus-platform-intro-call]] — `sources/meetings/2026-08-10-permira-acrs-janus-platform-intro-call.md`
+- [[sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc|2026-03-25-round-hill-capital-platform-demo-fairfax-poc]] — `sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc.md`
+- [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|2026-03-20-janus-uk-licence-pitch-tim-weston-lnr]] — `sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr.md`
+- [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting|2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-17-druul-creative-work]
-related: [it-in-loop-for-ai-office-tools, it-ops, hr]
+related: [it-in-loop-for-ai-office-tools, it-ops, hr, slack]
 confidence: high
 ---
 

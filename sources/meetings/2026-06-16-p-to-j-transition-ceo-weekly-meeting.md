@@ -21,7 +21,7 @@ decisions: [adia-deprioritised-multi-channel-investor-outreach, pag-primary-inve
 action_items_count: 13
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-06-16-p-to-j-transition-ceo-weekly]
+related: [2026-06-16-p-to-j-transition-ceo-weekly, p-to-j-transition, persegi]
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rosa]

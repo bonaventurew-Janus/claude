@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:52.164974+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-finance-cashflow-fundraising-entity-setup]
-related: []
+related: [dwtc, difc, kpmg]
 ---
 
 # Should the Dubai presence transition from DWTC to DIFC now that the Cayman holding structure is in place?

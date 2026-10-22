@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:23.348389+00:00"
 captured_by: bonaventure-wong
 raised_by: jonathan-kuah
 sources: [2026-06-30-starhill-global-reit-platform-pitch]
-related: []
+related: [starhill]
 ---
 
 # Will the incumbent build-own-operate chiller contractor permit a third-party platform such as Janus to read Wisma Atria's building data, and on what terms?

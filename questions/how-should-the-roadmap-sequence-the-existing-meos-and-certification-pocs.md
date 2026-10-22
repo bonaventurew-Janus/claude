@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.609985+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [meos, prime-radiant]
 ---
 
 # How should the roadmap sequence the existing MEOS and certification POCs, the agentic interface, the customer-facing front end, and Prime Radiant as a knowledge agent?

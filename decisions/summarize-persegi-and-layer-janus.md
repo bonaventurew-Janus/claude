@@ -9,7 +9,7 @@ status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-05-14-adia]
-related: [rosa-wu, adia, 2026-05-14-adia, adia-package-janus-summary-layer, do-not-alter-persegi-deck]
+related: [rosa-wu, adia, 2026-05-14-adia, adia-package-janus-summary-layer, do-not-alter-persegi-deck, persegi]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The recipient (Lee Howe) will not read or understand the granular operator-level
 
 ## Sources
 
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[sources/meetings/2026-05-14-adia|2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

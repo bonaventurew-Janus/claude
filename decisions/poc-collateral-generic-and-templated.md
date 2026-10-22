@@ -38,5 +38,5 @@ Janus is running parallel conversations across Singapore, the UK and Vietnam, an
 
 ## Sources
 
-- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
-- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
+- [[sources/meetings/2026-09-01-south-point-poc-collateral-review|2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`

@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.609985+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [prime-radiant, ai-native-office]
 ---
 
 # Who owns the Janus product platform end to end?

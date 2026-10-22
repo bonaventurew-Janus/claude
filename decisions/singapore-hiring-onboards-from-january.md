@@ -4,12 +4,12 @@ title: "Singapore hiring onboards from January regardless of funding"
 slug: singapore-hiring-onboards-from-january
 created: 2026-09-18
 updated: 2026-09-18
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-18-singapore-funding-poc-strategy]
-related: []
+related: [singapore-hiring]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Joyce established that candidates carry two to three month notice periods and th
 
 ## Sources
 
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`

@@ -4,12 +4,12 @@ title: Fix Persagy as the operating data layer and Janus as the financial layer 
 slug: persagy-operating-layer-janus-financial-layer
 created: 2026-05-20
 updated: 2026-05-20
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-20-adia-wanda]
-related: []
+related: [persagy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Andrew flagged that the Claude-generated deck had already muddled the Persagy re
 
 ## Sources
 
-- [[2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`
+- [[sources/meetings/2026-05-20-adia-wanda|2026-05-20-adia-wanda]] — `sources/meetings/2026-05-20-adia-wanda.md`

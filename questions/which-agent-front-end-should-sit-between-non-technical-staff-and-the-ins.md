@@ -9,7 +9,7 @@ captured_at: "2026-09-28T13:23:36.758737+00:00"
 captured_by: bonaventure-wong
 raised_by: jdg-cr02
 sources: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: []
+related: [claude-cowork, nanobot, slack, hermes]
 ---
 
 # Which agent front end should sit between non-technical staff and the institutional memory system?

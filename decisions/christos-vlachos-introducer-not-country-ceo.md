@@ -38,4 +38,4 @@ Christos drew the boundary himself and Bonaventure confirmed it, which matters b
 
 ## Sources
 
-- [[2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`
+- [[sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos|2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]] — `sources/meetings/2026-04-16-greece-market-entry-introducer-terms-christos-vlachos.md`

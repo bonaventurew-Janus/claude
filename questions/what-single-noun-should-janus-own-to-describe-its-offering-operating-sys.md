@@ -9,7 +9,7 @@ captured_at: "2026-09-14T13:45:52.199055+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-14-ceo-roundtable]
-related: []
+related: [keppel, meos]
 ---
 
 # What single noun should Janus own to describe its offering -- operating system, platform, system, or a newly coined word?

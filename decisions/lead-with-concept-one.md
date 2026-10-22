@@ -38,5 +38,5 @@ Concept one's lit-up-asset imagery and authentic photography better convey the d
 
 ## Sources
 
-- [[2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-12-druul-proposals|2026-06-12-druul-proposals]] — `sources/meetings/2026-06-12-druul-proposals.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

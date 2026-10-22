@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:09.079875+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-from-tacit-expertise-to-scalable-knowledge]
-related: []
+related: [keppel]
 ---
 
 # In the Keppel model, does the senior solution architect stay in an oversight and training role while the AI performs assessments directly, or is the expert's direct involvement replaced?

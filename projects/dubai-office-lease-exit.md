@@ -48,10 +48,10 @@ As of 2026-08-12, unresolved and pre-litigation.
 
 ## Related projects
 
-- [[singapore-market-entry]] and [[malaysia-market-entry]] — discussed in the same 2026-08-11 2026-06-09-finance sync as part of the same cash-sequencing picture (the company is not cash-flow positive and is funding market entry piecemeal); no direct dependency between the lease exit and these projects is stated beyond shared cash planning.
+- [[singapore-market-entry]] and [[malaysia-market-entry]] — discussed in the same 2026-08-11 finance sync as part of the same cash-sequencing picture (the company is not cash-flow positive and is funding market entry piecemeal); no direct dependency between the lease exit and these projects is stated beyond shared cash planning.
 
 ## Sources
 
-- [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
-- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
+- [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

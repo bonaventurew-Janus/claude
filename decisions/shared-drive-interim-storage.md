@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-08-iso-implentation]
-related: []
+related: [google-drive, obsidian]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ It is the easiest, simplest, and fastest way to test ideas at the department/cit
 
 ## Sources
 
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[sources/meetings/2026-05-08-iso-implentation|2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

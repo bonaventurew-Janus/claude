@@ -21,7 +21,7 @@ decisions: [michael-bruck-owns-company-ai-tooling, persegi-transition-routed-thr
 action_items_count: 11
 confidence_overall: medium
 original_title: Janus Digital Group Meeting
-related: [2025-11-10-janus-digital-group-meeting]
+related: [2025-11-10-janus-digital-group-meeting, persegi, persige]
 child_meetings: [2025-11-10-janus-digital-group-meeting]
 participant_emails: [michaelb@janusd.com]
 people_review: pending

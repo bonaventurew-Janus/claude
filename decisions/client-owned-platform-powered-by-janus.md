@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
-related: [keppel-powered-by-janus-engine-model, keppel-as-white-label-technology-partner, client-enablement-delivery-model]
+related: [keppel-powered-by-janus-engine-model, keppel-as-white-label-technology-partner, client-enablement-delivery-model, keppel, wonder]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,5 +38,5 @@ Both clients came into the relationship expecting to 'use Janus' as a vendor. Fr
 
 ## Sources
 
-- [[2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`
+- [[sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities|2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
+- [[sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry|2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]] — `sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md`

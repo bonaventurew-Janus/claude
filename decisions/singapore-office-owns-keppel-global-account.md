@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model]
-related: []
+related: [janus-digital-singapore, keppel-relationship, keppel-partnership, persagy, keppel]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,5 +40,5 @@ Keppel's decision makers, the KSC asset and the contracting entity are all in Si
 
 ## Sources
 
-- [[2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
-- [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
+- [[sources/meetings/2026-06-22-keppel-transition-deck-review|2026-06-22-keppel-transition-deck-review]] — `sources/meetings/2026-06-22-keppel-transition-deck-review.md`
+- [[sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model|2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`

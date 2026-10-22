@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:13.692944+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-21-associate-investment-banker-interview-wayne-ang]
-related: []
+related: [fireflies, morgan-stanley]
 ---
 
 # Who should the Fireflies speaker label 'jdg-cr02 DXB Office' resolve to, and can the Dubai conference-room account be mapped to real speakers so meeting attribution is reliable?

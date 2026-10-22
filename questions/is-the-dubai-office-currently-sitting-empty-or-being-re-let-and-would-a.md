@@ -16,7 +16,7 @@ related: []
 
 ## Context
 
-Janus offered to help find a replacement tenant as part of a cooperative exit, echoing the posture Bonaventure Wong set in the 11 August 2026-06-09-finance sync - let the landlord relet or sell the space so it can offset its short-term loss. Counsel did not answer the question in the captured portion of the recording. If the space is already relet or readily reletable, the landlord's actual loss is far smaller than the contractual claim, which is the strongest argument Janus has for a reduced settlement rather than paying the full term.
+Janus offered to help find a replacement tenant as part of a cooperative exit, echoing the posture Bonaventure Wong set in the 11 August finance sync - let the landlord relet or sell the space so it can offset its short-term loss. Counsel did not answer the question in the captured portion of the recording. If the space is already relet or readily reletable, the landlord's actual loss is far smaller than the contractual claim, which is the strongest argument Janus has for a reduced settlement rather than paying the full term.
 
 ## Why This Matters
 

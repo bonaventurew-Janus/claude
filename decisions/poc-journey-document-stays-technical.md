@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: []
+related: [poc-journey]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Each client has a different commercial shape - Keppel is a joint venture with a 
 
 ## Sources
 
-- [[2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`
+- [[sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral|2026-09-01-marketing-ceo-south-point-poc-collateral]] — `sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral.md`

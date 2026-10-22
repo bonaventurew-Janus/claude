@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:51.342748+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-21-cto-update-aws-security-and-cost-review]
-related: []
+related: [keppel]
 ---
 
 # If Keppel insists on running the platform in its own data centre or cloud, how does Janus engage commercially and technically?

@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:33.699924+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [prime-radiant]
 ---
 
 # What should the user interface for an always-on, persona-scoped Prime Radiant agent actually look like, across chat, dashboard, settings and widgets?

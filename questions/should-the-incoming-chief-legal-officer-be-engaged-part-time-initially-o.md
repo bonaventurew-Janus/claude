@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:08.668211+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-29-townhall-keppel-win-global-rollout]
-related: []
+related: [keppel, wanda]
 ---
 
 # Should the incoming chief legal officer be engaged part-time initially or hired full-time from the start?

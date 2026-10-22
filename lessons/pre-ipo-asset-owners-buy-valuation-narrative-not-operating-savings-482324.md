@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: stanley-wang
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: [wanda, adia, wanda-white-label-arr-over-technology-sale, adia-wanda-pitch]
+related: [wanda, adia, wanda-white-label-arr-over-technology-sale, adia-wanda-pitch, digital-twin]
 confidence: high
 ---
 

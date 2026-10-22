@@ -43,7 +43,7 @@ As of 2026-05-25, conceptual — raised once, in passing, at the townhall, with 
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
 
 ---
 

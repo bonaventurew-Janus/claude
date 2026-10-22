@@ -38,4 +38,4 @@ Andrew asked the CEO to agree Tier 1 target lists for Singapore, UK, Spain, Mala
 
 ## Sources
 
-- [[2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
+- [[sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset|2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`

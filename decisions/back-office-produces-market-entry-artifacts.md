@@ -39,4 +39,4 @@ The CEO wants country leads spending their time validating delivery rather than 
 
 ## Sources
 
-- [[2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`
+- [[sources/meetings/2026-05-21-singapore-market-entry-readiness-review|2026-05-21-singapore-market-entry-readiness-review]] — `sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md`

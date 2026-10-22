@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:47.083869+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-08-24-ceo-knowledge-platform-commercialization]
-related: []
+related: [obsidian]
 ---
 
 # Should the method that turns captured data into learning be kept confidential as the company's secret sauce?

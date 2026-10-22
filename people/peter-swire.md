@@ -33,7 +33,7 @@ Advising Janus on the jurisdiction choice (BVI versus UAE) for the entity sittin
 
 ## Janus context
 
-Peter Swire sits inside Janus's group-structure and 2026-06-09-finance workstream: Bonaventure Wong committed to taking his advice on BVI-versus-UAE for the entity below the Cayman holding company, a decision still open as of 2026-07-28 and blocking completion of the group's incorporation work. Janus wants a written jurisdiction recommendation from him, and needs Mubadala's sign-off cleared so the engagement can actually begin.
+Peter Swire sits inside Janus's group-structure and finance workstream: Bonaventure Wong committed to taking his advice on BVI-versus-UAE for the entity below the Cayman holding company, a decision still open as of 2026-07-28 and blocking completion of the group's incorporation work. Janus wants a written jurisdiction recommendation from him, and needs Mubadala's sign-off cleared so the engagement can actually begin.
 
 ## Related
 

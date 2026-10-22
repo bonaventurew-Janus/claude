@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:14.287344+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: [coo-boards-runs, no-free-pocs, keppel-poc-extension-counter-not-commit, keppel-master-agreement-plus-per-building-sow]
+related: [coo-boards-runs, no-free-pocs, keppel-poc-extension-counter-not-commit, keppel-master-agreement-plus-per-building-sow, keppel, green-mark]
 updated: 2026-09-27
 ---
 # After the POC closes, will Keppel pay to use the Janus platform across its buildings, or does Janus exit the relationship?

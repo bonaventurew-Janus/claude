@@ -38,5 +38,5 @@ With the UAE market paused and operations relocated to Singapore, the company ca
 
 ## Sources
 
-- [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
+- [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`

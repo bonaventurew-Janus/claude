@@ -37,5 +37,5 @@ It is Janus's mechanism for turning day-to-day work (meetings, decisions, docume
 
 ## Sources
 
-- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
-- [[2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`
+- [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge|2026-06-10-from-tacit-expertise-to-scalable-knowledge]] — `sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge.md`

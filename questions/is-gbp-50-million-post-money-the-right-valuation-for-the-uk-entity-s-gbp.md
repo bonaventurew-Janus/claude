@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:18.876176+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
-related: []
+related: [tencent, sequoia]
 ---
 
 # Is GBP 50 million post-money the right valuation for the UK entity's GBP 5 million raise, or is it too high for a pre-revenue market entity?

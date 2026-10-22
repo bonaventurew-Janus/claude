@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: bonaventure-wong
 sources: [2026-05-11-townhall]
-related: [michael-bruck, 2026-05-11-townhall]
+related: [michael-bruck, 2026-05-11-townhall, ai-native]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Bonaventure and Simon found a workable process; standardizing now structures the
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[sources/meetings/2026-05-11-townhall|2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

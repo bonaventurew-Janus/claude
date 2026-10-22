@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:49.749189+00:00"
 captured_by: bonaventure-wong
 raised_by: theresa-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [payspace, airwallex, slack, deel]
 ---
 
 # If payroll leads the platform selection, does PaySpace's own HRIS meet Janus's needs as a standalone system?

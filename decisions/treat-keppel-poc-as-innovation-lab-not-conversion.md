@@ -4,12 +4,12 @@ title: "Treat the Keppel POC as an innovation lab, not a conversion deal"
 slug: treat-keppel-poc-as-innovation-lab-not-conversion
 created: 2026-06-11
 updated: 2026-06-11
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [keppel-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Judged purely as a sales conversion the Keppel POC looks stalled, but as a live 
 
 ## Sources
 
-- [[2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
+- [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`

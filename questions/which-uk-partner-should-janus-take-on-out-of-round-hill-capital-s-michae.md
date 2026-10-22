@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:35.936072+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [round-hill-capital, uk-market]
 ---
 
 # Which UK partner should Janus take on out of Round Hill Capital's Michael Bickford, Richard Lindsay and Simon Rubin's group, and can more than one work together?

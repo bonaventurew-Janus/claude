@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:28.565620+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
-related: []
+related: [cbre, knight-frank, university-of-westminster, data-sovereignty]
 ---
 
 # Where will the UK entity and PLC be established, and by when — or will the PLC be moved to Singapore if the UK setup is not ready?

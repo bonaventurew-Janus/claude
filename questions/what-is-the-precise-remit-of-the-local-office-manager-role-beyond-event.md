@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:10.105068+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-two-pillar-organisational-strategy]
-related: []
+related: [wework]
 ---
 
 # What is the precise remit of the local office manager role beyond event support and office coordination?

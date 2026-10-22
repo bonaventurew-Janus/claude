@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:28.680065+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-it-ops-status-review]
-related: []
+related: [microsoft]
 ---
 
 # Should Janus continue buying Microsoft licences through lw.com and Ingram after the current order is resolved?

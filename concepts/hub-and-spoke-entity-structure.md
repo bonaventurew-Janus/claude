@@ -21,7 +21,7 @@ Janus's corporate/legal structuring model for international expansion: a central
 
 ## Why This Matters
 
-This is the deliberate legal-entity architecture Janus is using to expand market-by-market; getting it wrong risks tax exposure, unwanted inter-entity dependency, and complications for future fundraising or exit per market, so it needs to be understood consistently by 2026-06-09-finance, legal and each incoming country CEO.
+This is the deliberate legal-entity architecture Janus is using to expand market-by-market; getting it wrong risks tax exposure, unwanted inter-entity dependency, and complications for future fundraising or exit per market, so it needs to be understood consistently by finance, legal and each incoming country CEO.
 
 ## Janus Examples
 

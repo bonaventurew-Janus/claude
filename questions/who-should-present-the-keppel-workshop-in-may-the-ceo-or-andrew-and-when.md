@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:35.935069+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [keppel, iso-certification]
 ---
 
 # Who should present the Keppel workshop in May, the CEO or Andrew, and when is it scheduled?

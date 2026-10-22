@@ -34,4 +34,4 @@ It marks Janus's expansion beyond financial/data intelligence into direct physic
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

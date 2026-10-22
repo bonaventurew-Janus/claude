@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:20:20.654461+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-04-13-marketing-onboarding-go-to-market-strategy]
-related: []
+related: [reuben-brothers]
 ---
 
 # Can the UK be used as a sequential launch point for France, Germany, Italy and Spain, or does 'Europe' require launching in many countries at once?

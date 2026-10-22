@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: joyce-woo
 sources: [2026-09-18-singapore-funding-poc-strategy]
-related: [singapore-market-entry, matthew-dsouza, joyce-woo]
+related: [singapore-market-entry, matthew-dsouza, joyce-woo, singapore-hiring]
 confidence: high
 ---
 

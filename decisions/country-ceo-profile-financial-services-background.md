@@ -39,4 +39,4 @@ Janus marketing is now aimed at financial institutions rather than operators and
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

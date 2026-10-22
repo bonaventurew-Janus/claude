@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:16.203681+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-01-singapore-market-entry-advisory-meeting]
-related: []
+related: [fireflies]
 ---
 
 # Who are the four unlabelled voices in this meeting, and specifically which Janus Digital people attended alongside Joyce Woo?

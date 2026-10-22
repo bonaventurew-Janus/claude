@@ -38,4 +38,4 @@ What Janus ultimately sells to Keppel and similar clients is the team, not the p
 
 ## Sources
 
-- [[2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`

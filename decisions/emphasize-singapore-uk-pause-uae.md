@@ -38,6 +38,6 @@ Amid Middle East conflict, the market (not Janus) is not committed, so capital d
 
 ## Sources
 
-- [[2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
-- [[2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent|2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[sources/meetings/2026-06-04-catch-up|2026-06-04-catch-up]] — `sources/meetings/2026-06-04-catch-up.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

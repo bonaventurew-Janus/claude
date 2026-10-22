@@ -39,4 +39,4 @@ IT had produced a silo budget and could only compute cost per seat because growt
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[sources/meetings/2026-06-09-it-meeting|2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

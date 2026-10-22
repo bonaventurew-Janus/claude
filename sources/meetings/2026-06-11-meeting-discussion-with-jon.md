@@ -28,6 +28,7 @@ meeting_qa_blocked_on: "other, person_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 people_review: pending
+related: [ai-native]
 ---
 
 # AI-Native Strategy Discussion with Jono Austin
@@ -41,7 +42,7 @@ people_review: pending
 
 ## Summary
 
-Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS principal architect, to open an ongoing advisory relationship around Janus's AI-native build-out. Bonaventure framed the commercial thesis: Janus helps large institutions get their data in order from operating level up to financial/IC/board level, then sells AI agents as a service outward from 2026-06-09-finance into marketing, HR, certification, training and education, with a target of 10 countries by end of 2026 and 20 thereafter. Michael walked through the institutional-memory system he and one engineer have built: Fireflies transcripts and Linear project data ingested into a markdown-and-Obsidian LLM wiki on GitHub, with front matter, an index, a CLAUDE.md rulebook, linting for broken links and orphaned nodes, and progressive discovery via grep — explicitly chosen over RAG because it produces continual distillation rather than one-shot vector search. He was candid that it is a proof of concept, not production: it runs on each person's device, Git locks under concurrent use, a non-technical user has already broken it once, and support means going into people's laptops. The group converged on the fix direction — move it to cloud containers, put a guarded front end (Nanobot in Docker, Slack as the UI) between non-technical staff and Claude Cowork, and evaluate Hermes as a provider-agnostic agent abstraction, which Jono is already experimenting with. Jono's strongest contribution was market evidence: a top-four Australian bank is spending USD 250-280M a year on Claude, gating non-technical staff through Microsoft Teams while giving technical staff unfettered access; the same bank got temporary Mythos access and surfaced ~9,000 vulnerabilities. His conclusion, which Michael endorsed, is that the build-versus-buy needle has swung hard to build for internal tools since Opus 4.5 and again with Fable, and that Janus should not buy enterprise suites — which lines up with Janus's own CRM exercise, where Salesforce got a flat thumbs-down and open-source Twenty (code reviewed and rated good by Jehad) plus Attio are the shortlist, with the Attio demo still pending. Unresolved: the coordination layer between individual, department and company-level memory; how thin satellite offices in 10-20 countries stay connected to the knowledge base; multi-cloud/data-sovereignty architecture for markets without AWS; and Twenty versus Attio. Jono also offered concrete help on the regional website work, recommending Cloudflare Workers plus agent-generated static HTML over dinosaur CMS platforms.
+Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS principal architect, to open an ongoing advisory relationship around Janus's AI-native build-out. Bonaventure framed the commercial thesis: Janus helps large institutions get their data in order from operating level up to financial/IC/board level, then sells AI agents as a service outward from finance into marketing, HR, certification, training and education, with a target of 10 countries by end of 2026 and 20 thereafter. Michael walked through the institutional-memory system he and one engineer have built: Fireflies transcripts and Linear project data ingested into a markdown-and-Obsidian LLM wiki on GitHub, with front matter, an index, a CLAUDE.md rulebook, linting for broken links and orphaned nodes, and progressive discovery via grep — explicitly chosen over RAG because it produces continual distillation rather than one-shot vector search. He was candid that it is a proof of concept, not production: it runs on each person's device, Git locks under concurrent use, a non-technical user has already broken it once, and support means going into people's laptops. The group converged on the fix direction — move it to cloud containers, put a guarded front end (Nanobot in Docker, Slack as the UI) between non-technical staff and Claude Cowork, and evaluate Hermes as a provider-agnostic agent abstraction, which Jono is already experimenting with. Jono's strongest contribution was market evidence: a top-four Australian bank is spending USD 250-280M a year on Claude, gating non-technical staff through Microsoft Teams while giving technical staff unfettered access; the same bank got temporary Mythos access and surfaced ~9,000 vulnerabilities. His conclusion, which Michael endorsed, is that the build-versus-buy needle has swung hard to build for internal tools since Opus 4.5 and again with Fable, and that Janus should not buy enterprise suites — which lines up with Janus's own CRM exercise, where Salesforce got a flat thumbs-down and open-source Twenty (code reviewed and rated good by Jehad) plus Attio are the shortlist, with the Attio demo still pending. Unresolved: the coordination layer between individual, department and company-level memory; how thin satellite offices in 10-20 countries stay connected to the knowledge base; multi-cloud/data-sovereignty architecture for markets without AWS; and Twenty versus Attio. Jono also offered concrete help on the regional website work, recommending Cloudflare Workers plus agent-generated static HTML over dinosaur CMS platforms.
 
 ## Decisions
 
@@ -119,7 +120,7 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - Move the institutional memory system off individual devices into cloud containers so it stops being an on-laptop support burden, and commercialise it as a product once it is robust and industrialised. (owner: @michael-bruck; horizon: quarter)
 - Build the memory system as a three-tier hierarchy — individual, department, company-wide — with on-device inference at the individual level and department vaults rolling up to a CEO-level coordination layer that is not yet designed. (owner: @michael-bruck; horizon: quarter)
 - Architect for multi-cloud from the start because target markets may have data-sovereignty rules and no AWS presence — Azure or a local provider instead — which needs a human architect rather than an LLM to resolve the trade-offs. (owner: @michael-bruck; horizon: quarter)
-- Replace enterprise monoliths with extended open-source products across the internal stack — Twenty or Attio for CRM, Xero retained as the 2026-06-09-finance ledger, Slack kept for compliance reasons, and everything else built rather than bought. (owner: @michael-bruck; horizon: quarter)
+- Replace enterprise monoliths with extended open-source products across the internal stack — Twenty or Attio for CRM, Xero retained as the finance ledger, Slack kept for compliance reasons, and everything else built rather than bought. (owner: @michael-bruck; horizon: quarter)
 - Run a global website plus genuine local market presences with locally resolving IP addresses and market-specific content, updated by agents pushing static HTML rather than through a traditional CMS. (owner: @michael-bruck; horizon: quarter)
 - Push inference toward the edge — local capture and distillation on Macs with unified memory and new ARM-plus-Nvidia hardware, rolling up into an enterprise-wide view instead of sending everything to a frontier model.
 
@@ -176,7 +177,7 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - [[attio]] — second shortlisted CRM with a headless-to-GUI range; demo still pending
 - [[salesforce]] — evaluated and rejected for the marketing CRM; perceived as arrogant and unclear on what it sells
 - [[odoo]] — Jono's own CRM of choice, raised as a comparison when Twenty came up
-- [[xero]] — named as Janus 2026-06-09-finance's system of record ledger that the memory layer must integrate with
+- [[xero]] — named as Janus finance's system of record ledger that the memory layer must integrate with
 - [[cloudflare]] — recommended as the deployment target for Janus websites — workers on free tier, 100% success rate in Jono's recent projects
 - [[aws]] — Jono's former employer and the reference point for over-engineered, expensive architectures; also unavailable in some sovereignty markets
 - [[azure]] — named as the likely alternative in markets with data-sovereignty rules and no AWS presence
@@ -210,14 +211,14 @@ Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Duba
 - Vendor: [[nanobot]] — containerized agent being prototyped as the guarded Slack front end
 - Vendor: [[cloudflare]] — recommended hosting for the regional websites
 - Vendor: [[linear]] — project tracker feeding the continual-learning loop
-- Vendor: [[xero]] — 2026-06-09-finance system of record the memory layer must integrate with
+- Vendor: [[xero]] — finance system of record the memory layer must integrate with
 - Person: [[jehad-altoutou]] — referred to as 'J', the engineer working with Michael who found Twenty CRM and reviewed its code
 - Person: [[chris-ash]] — MOX contact who introduced Michael into the network that led to Janus
 - Person: [[andrew-soane]] — most likely the marketing lead referred to as 'our CMO', now producing presentations with the memory system in an hour; not named explicitly in the transcript
 - Concept candidate: Progressive Discovery — front-matter-plus-index retrieval method credited to Karpathy and implemented in the vault
 - Concept candidate: Continual Learning Loop — meeting transcripts and tracker updates distilled back into the wiki so it improves with use
 - Concept candidate: Verbal Versus Written Companies — framing from an Andreessen Horowitz partner that knowledge evaporates in verbal companies and persists in written ones
-- Concept candidate: Ai Agents As A Service — Bonaventure's go-to-market: 2026-06-09-finance first, then marketing, HR, certification, training and education
+- Concept candidate: Ai Agents As A Service — Bonaventure's go-to-market: finance first, then marketing, HR, certification, training and education
 - Vendor: [[vacuum-labs]] — Michael's former employer and his current sourcing pool for the DevOps/full-stack hire
 
 ---

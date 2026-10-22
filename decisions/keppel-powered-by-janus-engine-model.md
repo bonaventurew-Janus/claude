@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
-related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
+related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, keppel-urban-solutions, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,5 +39,5 @@ Every Keppel asset is its own legal entity with different owners and LPs includi
 
 ## Sources
 
-- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
-- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
+- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`

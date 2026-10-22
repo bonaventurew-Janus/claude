@@ -21,6 +21,7 @@ skipped_reason: Fireflies MCP tool invocation failed; raw transcript unavailable
 migrated_from: people/bonaventure-wong/meetings/2026-06-02-adia-wanda.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 transcript_unavailable: true
+related: [adia, wanda]
 ---
 
 # ADIA Wanda

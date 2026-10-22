@@ -38,4 +38,4 @@ The architect's work happens before and during the POC to get a client to commit
 
 ## Sources
 
-- [[2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`
+- [[sources/meetings/2026-07-30-platform-delivery-team-role-definitions|2026-07-30-platform-delivery-team-role-definitions]] — `sources/meetings/2026-07-30-platform-delivery-team-role-definitions.md`

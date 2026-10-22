@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:35.933072+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
-related: []
+related: [linkedin]
 ---
 
 # Should the Janus logo be changed before the website and LinkedIn presence are finalised?

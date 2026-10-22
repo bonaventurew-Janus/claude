@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:45:13.011708+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-02-janus-digital-long-harbour-teams-meeting]
-related: []
+related: [long-harbour, fireflies]
 ---
 
 # Who is the Long Harbour executive behind the 'Meeting Room 1 Piccadilly' voice, and is he the holder of rgc@longharbour.co.uk?

@@ -9,7 +9,7 @@ status: resolved
 owner: theresa-wong
 decided_by: bonaventure-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [deel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Deel was selected on the premise that it would merge with PaySpace and deliver w
 
 ## Sources
 
-- [[2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`

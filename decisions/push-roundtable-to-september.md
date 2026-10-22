@@ -38,4 +38,4 @@ The Middle East effectively stops decision-making from end of June through mid-S
 
 ## Sources
 
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[sources/meetings/2026-05-18-marketing-ceo|2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

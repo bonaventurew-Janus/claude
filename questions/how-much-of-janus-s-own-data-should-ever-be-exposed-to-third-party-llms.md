@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:11:23.682598+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-townhall-data-as-capital-ai-native-definition]
-related: []
+related: [keppel]
 ---
 
 # How much of Janus's own data should ever be exposed to third-party LLMs, and what governs that boundary?

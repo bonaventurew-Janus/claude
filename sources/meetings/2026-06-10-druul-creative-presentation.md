@@ -31,6 +31,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 1
 digest_body_sha: b8bf4c84f40f14d3
+related: [druul-creative, janus-digital-rebrand]
 ---
 
 # Druul Creative Brand Concept Presentation

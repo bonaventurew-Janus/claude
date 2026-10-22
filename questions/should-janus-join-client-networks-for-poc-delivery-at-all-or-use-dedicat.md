@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:28:00.842323+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
-related: []
+related: [keppel, digital-twin]
 ---
 
 # Should Janus join client networks for POC delivery at all, or use dedicated higher-specification POC laptops on mobile data that rotate between engagements?

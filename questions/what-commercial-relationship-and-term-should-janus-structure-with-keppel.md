@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:13.263940+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
-related: []
+related: [keppel, wonder, mubadala]
 ---
 
 # What commercial relationship and term should Janus structure with Keppel once the renewed PoC moves to execution on the ground?

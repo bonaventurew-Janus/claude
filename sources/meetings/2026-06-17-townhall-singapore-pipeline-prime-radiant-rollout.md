@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo, matthew-lai, jdg-cr03-dxb-office, micha
 duration_min: 82
 fireflies_id: 01KVA2HFWDZ4HBZSGA8RKZRW2F
 audience: org
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T13:21:05Z"
@@ -22,6 +22,7 @@ action_items_count: 8
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+related: [prime-radiant]
 ---
 
 # Townhall: Singapore Pipeline and Prime Radiant Rollout
@@ -228,7 +229,7 @@ Company-wide townhall chaired from Bangkok, opening with two people losses: Seem
 - Person: [[emma-mccall]] — joining on 29 June to lead the certification build the whole team will support
 - Person: [[mariam-mahmood]] — named as awaiting the HR system discussion with the IT department that afternoon
 - Person: [[lysander-liu]] — named as in the process of being spun up on Prime Radiant
-- Person: [[ann-greed]] — named as being on top of the 2026-06-09-finance elements of company-in-a-box
+- Person: [[ann-greed]] — named as being on top of the finance elements of company-in-a-box
 - Person: [[steve-gray]] — named as the likely chief platform officer, with a background building data-driven games platforms
 - Person: [[simon-tarskih]] — announced as having been let go, the company's first involuntary exit
 - Person: [[seema]] — senior candidate who declined the offer after two months and became COO at her own company

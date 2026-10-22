@@ -2,16 +2,17 @@
 type: person
 title: Christophe Lai Wai
 slug: christophe-lai-wai
-aliases: [Christophe Wai, Christophe]
+aliases: [Christophe Wai, Christophe, Christophe Lai Wai, christophe lai wai, christophe-lai-wai]
 created: 2026-09-11
-updated: 2026-09-20
+updated: 2026-10-21
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
 confidence: low
 auto_stub: true
-sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
+sources: [2026-07-16-recruitment-org-planning-and-strategy-lunch, 2026-06-09-call-with-christophe-wai-bonaventure-wong, sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md]
 stub_filled_at: 2026-09-20
+related: [2026-06-09-call-with-christophe-wai-bonaventure-wong]
 ---
 # Christophe Lai Wai
 

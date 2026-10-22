@@ -21,9 +21,9 @@ decisions: [it-budget-planned-globally-first, single-global-subscription-card-no
 action_items_count: 14
 confidence_overall: medium
 original_title: IT Meeting
-related: [2026-05-25-finance-meeting]
+related: [2026-05-25-finance-meeting, slack]
 child_meetings: [2026-05-25-finance-meeting]
-people_review: clear
+people_review: pending
 speaker_resolution: labelled
 people_binding_sha: 9ffa5f5a44d2f209
 digest_body_sha: df22d3d562ab0b4b
@@ -237,7 +237,7 @@ Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Meh
 
 ## Related meetings
 
-- follow-up: [[2026-05-25-finance-meeting]] — Bonaventure closed this session by sending the group straight into a 2026-06-09-finance meeting, where the subscription cost allocation discussed here continues
+- follow-up: [[2026-05-25-finance-meeting]] — Bonaventure closed this session by sending the group straight into a finance meeting, where the subscription cost allocation discussed here continues
 
 ---
 
@@ -245,3 +245,8 @@ Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Meh
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01KSF76YJ4X9TYX1XTCANRV7F2)
+
+## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
+
+- Dhyey Mehta: the page's parse named `dhyey-mehta`; it is `dhyey-m`.

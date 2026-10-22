@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: victor-chu
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: [bcg, wanda-commercial, pag]
+related: [bcg, wanda-commercial, pag, wanda]
 confidence: high
 ---
 

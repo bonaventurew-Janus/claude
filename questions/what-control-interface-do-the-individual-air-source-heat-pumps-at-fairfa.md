@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:55.723206+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [fairfax]
 ---
 
 # What control interface do the individual air source heat pumps at Fairfax expose - built-in, Wi-Fi, Bluetooth or direct wiring - and can they be centralised?

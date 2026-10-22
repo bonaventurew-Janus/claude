@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.530359+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [fairfax, round-hill]
 ---
 
 # Should the Fairfax POC kick off in Q4 2026 as Janus proposed, or wait until occupancy reaches 50-70% so the modelling is meaningful?

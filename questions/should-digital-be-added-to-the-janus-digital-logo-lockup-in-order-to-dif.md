@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:53.584164+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: []
+related: [druul, singapore-market]
 ---
 
 # Should 'Digital' be added to the Janus Digital logo lockup in order to differentiate from the many companies trading under the Janus name?

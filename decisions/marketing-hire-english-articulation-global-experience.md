@@ -40,4 +40,4 @@ The recruitment lead asked directly which regions to target once the role went r
 
 ## Sources
 
-- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

@@ -38,5 +38,5 @@ Customers in the UAE are not ready following the six-week geopolitical disruptio
 
 ## Sources
 
-- [[2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
-- [[2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
+- [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
+- [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`

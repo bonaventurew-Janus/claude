@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-09-30T04:13:41Z"
 parser_version: 5
 summary: A near-four-hour always-on capture containing three substantive work segments separated by long stretches of personal ambient audio
-topics: [engineer-certification, training-programme-design, wiki-knowledge-architecture, html-presentations, ai-vendor-posture, 2026-05-05-singapore-market, data-quality-rating, ai-engineer-hiring]
+topics: [engineer-certification, training-programme-design, wiki-knowledge-architecture, html-presentations, ai-vendor-posture, singapore-market, data-quality-rating, ai-engineer-hiring]
 decisions: [no-ai-tool-resale-without-founder-roadmap-diligence, html-decks-replace-powerpoint-as-company-standard, asset-foresight-brand-pillars]
 action_items_count: 2
 confidence_overall: medium
@@ -132,7 +132,7 @@ A near-four-hour always-on capture containing three substantive work segments se
 - wiki-knowledge-architecture
 - html-presentations
 - ai-vendor-posture
-- 2026-05-05-singapore-market
+- singapore-market
 - data-quality-rating
 - ai-engineer-hiring
 

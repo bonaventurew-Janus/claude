@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:13.106158+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+related: [airwallex, xero]
 ---
 
 # Will Airwallex allow Janus Digital to onboard a second organisation for the same group, and is there any route, now or planned, to onboard the UAE entity?

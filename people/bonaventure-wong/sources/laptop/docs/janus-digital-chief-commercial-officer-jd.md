@@ -1273,7 +1273,7 @@ Leadership**
 
 - MBA or advanced degree from a leading institution, particularly with
 
-  2026-06-09-finance or strategy concentration
+  finance or strategy concentration
 
 
 

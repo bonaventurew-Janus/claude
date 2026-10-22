@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.626540+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [fireflies]
 ---
 
 # Which individuals sit behind the shared Fireflies room-account speaker labels for the Dubai and Singapore offices?

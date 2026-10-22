@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:05.926219+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
-related: []
+related: [fireflies]
 ---
 
 # Can the Fireflies speaker labels for the Dubai conference-room device be split into named participants so in-room meetings are attributable?

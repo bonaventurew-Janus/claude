@@ -21,7 +21,7 @@ decisions: [processes-as-text-specs, rfq-minimum-three-comparable-quotes, depart
 action_items_count: 5
 confidence_overall: high
 original_title: AI Native - CEO
-related: [2026-04-27-crm-platform-selection]
+related: [2026-04-27-crm-platform-selection, ai-native, iso-implementation]
 meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3

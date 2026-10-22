@@ -7,9 +7,10 @@ status: open
 audience: department
 captured_at: "2026-09-08T08:24:51.431058+00:00"
 captured_by: bonaventure-wong
-raised_by: emma-m
+raised_by:
 sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
-related: []
+related: [keppel, uk-market]
+people_review: pending
 ---
 
 # Will Keppel mirror Janus's recommended delivery-team structure of Project Manager, Solution Delivery Consultant and Deployment Engineer with its own internal resources?

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: [round-hill-capital, andrew-soane]
+related: [round-hill-capital, andrew-soane, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Sending in advance risks the client forming assumptions without Janus's framing,
 
 ## Sources
 
-- [[2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`
+- [[sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep|2026-04-20-round-hill-capital-manchester-pitch-prep]] — `sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep.md`

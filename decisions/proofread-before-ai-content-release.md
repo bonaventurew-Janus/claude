@@ -39,4 +39,4 @@ Andrew demonstrated the need live, showing a split and garbled sentence in the A
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`

@@ -41,9 +41,9 @@ Project stub. Replace this notice with real content as the project develops.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
+- [[sources/meetings/2026-04-06-ai-native-ceo|2026-04-06-ai-native-ceo]] — `sources/meetings/2026-04-06-ai-native-ceo.md`
 
 ---
 
 _Stub created from meeting [[2026-04-06-ai-native-ceo]] on 2026-04-06._
-_Mention context:_ 2026-06-09-finance system rollout that gates AI Office engagement by one week
+_Mention context:_ finance system rollout that gates AI Office engagement by one week

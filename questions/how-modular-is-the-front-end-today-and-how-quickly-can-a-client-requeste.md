@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:18.768160+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: []
+related: [keppel, white-label-programme]
 ---
 
 # How modular is the front end today, and how quickly can a client-requested feature be added?

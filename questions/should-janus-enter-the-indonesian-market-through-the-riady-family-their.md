@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:52.768147+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md]
-related: [2026-08-25-asset-owner-bd-call-singapore-indonesia]
+related: [2026-08-25-asset-owner-bd-call-singapore-indonesia, data-sovereignty]
 ---
 
 # Should Janus enter the Indonesian market through the Riady family - their assets as first deployments and their network as local investors - and on what commercial basis?

@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:22.842764+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
 sources: [2026-08-27-certification-programme-ceo-sync]
-related: []
+related: [keppel]
 ---
 
 # How long does it take to produce a certification module, how much of the work is manual versus AI-automated, and how will testing and user testing be run?

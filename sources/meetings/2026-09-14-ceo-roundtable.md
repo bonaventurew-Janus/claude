@@ -21,7 +21,7 @@ decisions: [retire-meos-name-for-janus-digital-platform, decouple-offering-into-
 action_items_count: 8
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, keppel, round-hill, reuben-brothers]
 child_meetings: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 people_review: pending
 ---

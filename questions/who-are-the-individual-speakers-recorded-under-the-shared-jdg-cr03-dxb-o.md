@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:53.723709+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-01-townhall]
-related: []
+related: [fireflies]
 ---
 
 # Who are the individual speakers recorded under the shared jdg-cr03 DXB Office room account?

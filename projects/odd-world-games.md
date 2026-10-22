@@ -42,4 +42,4 @@ As of 2026-06-04, this remained an early, informal exploration only. Bonaventure
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

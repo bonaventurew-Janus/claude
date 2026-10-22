@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-03-marketing-recruitment-rubric-screening-sync]
-related: [workable-rubric-as-interim-candidate-screening]
+related: [workable-rubric-as-interim-candidate-screening, workable]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure already has an engine built but cannot share it because of the licen
 
 ## Sources
 
-- [[2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
+- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`

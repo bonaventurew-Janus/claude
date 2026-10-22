@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:45:13.009128+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-02-janus-digital-long-harbour-teams-meeting]
-related: []
+related: [long-harbour, outcome-based-model]
 ---
 
 # What specific commercial evidence — pricing structure, opex impact, payback period and risk allocation — does Long Harbour's asset management team require to approve a pilot?

@@ -21,7 +21,7 @@ decisions: [no-institutional-investors-for-singapore-round, incorporate-janus-di
 action_items_count: 9
 confidence_overall: high
 original_title: Janus Singapore Team Offsite
-related: [2025-12-10-keppel-poc-discussion]
+related: [2025-12-10-keppel-poc-discussion, group-ai-tooling-policy]
 parent_meeting: 2025-12-10-keppel-poc-discussion
 people_review: pending
 ---

@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:17.702673+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-16-hummingbird-big-box-energy-savings-benchmark]
-related: []
+related: [curtis-stout]
 ---
 
 # Would deploying into the US market require Janus people on the ground, or can Hummingbird's own engineers and installer network be trained and certified to deploy without Janus presence?

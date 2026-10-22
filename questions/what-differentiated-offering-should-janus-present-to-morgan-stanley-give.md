@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:33.738804+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [morgan-stanley]
 ---
 
 # What differentiated offering should Janus present to Morgan Stanley, given how different their requirements are from the current product?

@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:11.405922+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-stanley]
-related: []
+related: [data-rating, adia]
 ---
 
 # Can a Janus data rating be correlated with the rating frameworks that ADIA, Wonder, Temasek and GIC already use to make financial decisions?

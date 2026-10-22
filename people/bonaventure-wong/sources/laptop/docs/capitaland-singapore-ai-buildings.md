@@ -1403,7 +1403,7 @@ Closes Oversubscribed USD\$3.6 Million Series A Round to Scale
 
 AI-Powered Inspection Intelligence Across Asia - Yahoo Finance,
 
-https://sg.2026-06-09-finance.yahoo.com/news/h3-zoom-closes-oversubscribed-usd-082400897.html
+https://sg.finance.yahoo.com/news/h3-zoom-closes-oversubscribed-usd-082400897.html
 
 31. H3 Zoom secures US\$1.8 million in Series A funding led by JRE
 
@@ -1489,7 +1489,7 @@ Adoption Across Utilities and Renewable Energy Systems Fuels Strong
 
 Market Growth - Yahoo Finance,
 
-https://sg.2026-06-09-finance.yahoo.com/news/ai-energy-market-projected-reach-074600079.html
+https://sg.finance.yahoo.com/news/ai-energy-market-projected-reach-074600079.html
 
 49. CapitaLand Investment to develop its first data center in Japan -
 

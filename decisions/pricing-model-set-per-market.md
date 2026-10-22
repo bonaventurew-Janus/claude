@@ -40,4 +40,4 @@ Costs and everything else are very different market by market, so a price derive
 
 ## Sources
 
-- [[2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`
+- [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|2025-12-02-janus-digital-global-singapore-strategy]] — `sources/meetings/2025-12-02-janus-digital-global-singapore-strategy.md`

@@ -38,5 +38,5 @@ Bonaventure set a hard requirement that the next client-facing hire be Singapore
 
 ## Sources
 
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
-- [[2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|2026-09-08-cto-sync-keppel-poc-commercial-strategy]] — `sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy.md`

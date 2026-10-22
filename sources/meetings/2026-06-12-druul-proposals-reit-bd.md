@@ -22,6 +22,7 @@ action_items_count: 4
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-06-12-druul-proposals-reit-bd.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [druul, star-hill-global-reit, ytl-corporation]
 ---
 
 # Bonaventure / Andrew — Druul proposals + REIT business development

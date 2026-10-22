@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:42.082465+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: []
+related: [cbre, south-point]
 ---
 
 # Does the incumbent operator's contract require Janus to bring CBRE into the South Point POC, and on what terms?

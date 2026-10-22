@@ -22,6 +22,7 @@ action_items_count: 4
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-18-marketing-ceo.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [message-house, singapore-launch]
 ---
 
 # Marketing -CEO

@@ -1,6 +1,6 @@
 ---
 type: question
-title: "Should Janus Digital continue using Xero at all, or build its own 2026-06-09-finance and re"
+title: "Should Janus Digital continue using Xero at all, or build its own finance and re"
 slug: should-janus-digital-continue-using-xero-at-all-or-build-its-own-finance
 created: 2026-07-28
 status: open
@@ -9,11 +9,11 @@ captured_at: "2026-09-25T08:21:13.111220+00:00"
 captured_by: bonaventure-wong
 raised_by:
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+related: [xero, airwallex]
 people_review: pending
 ---
 
-# Should Janus Digital continue using Xero at all, or build its own 2026-06-09-finance and reporting layer?
+# Should Janus Digital continue using Xero at all, or build its own finance and reporting layer?
 
 ## Context
 

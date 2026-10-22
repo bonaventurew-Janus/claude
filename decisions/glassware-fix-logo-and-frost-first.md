@@ -38,5 +38,5 @@ The vendor had previously messed up the logo, so locking down a correct first sa
 
 ## Sources
 
-- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
-- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
+- [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
+- [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

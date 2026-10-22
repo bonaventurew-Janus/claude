@@ -21,7 +21,7 @@ decisions: [partner-with-ex-morgan-stanley-apac-pe-team]
 action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
-related: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
+related: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, morgan-stanley]
 meeting_qa_score: 0.7
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3

@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:22.276735+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
-related: []
+related: [morgan-stanley, endura]
 ---
 
 # What are the commercial economics of the Morgan Stanley private equity Endura partnership?

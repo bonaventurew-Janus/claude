@@ -17,7 +17,7 @@ extracted_at: '2026-06-18T08:10:46Z'
 language: en
 sensitivity_reason: "Internal briefing agenda (variant with Persagy-to-Janus transition section) for the June 25 Keppel meeting; standard dept work product with no personal PII or undisclosed pricing."
 ---
-> **Related:** [[keppel]], [[keppel-poc]], [[2026-05-05-singapore-market]]
+> **Related:** [[keppel]], [[keppel-poc]], [[singapore-market]]
 
 # Meeting Agenda_ Janus and Keppel
 

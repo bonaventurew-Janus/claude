@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:14.014283+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-06-10-bonaventure-andrew-lippo-group-discussion]
-related: []
+related: [adia, lippo, starhill]
 ---
 
 # What fee structure should Janus apply to the executive financial-intelligence layer at the investor, REIT and investment-committee level: a value-add, a recurring fee, or tiered pricing by data points?

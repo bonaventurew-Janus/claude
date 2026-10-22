@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:43.594272+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md]
-related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
+related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, ai-native, linkedin]
 ---
 
 # What role should social media play in Janus's communications and marketing mix?

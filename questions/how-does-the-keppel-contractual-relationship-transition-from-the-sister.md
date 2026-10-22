@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:15.991201+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [keppel]
 ---
 
 # How does the Keppel contractual relationship transition from the sister company to Janus, and how is Keppel walked through onboarding Janus as a new vendor?

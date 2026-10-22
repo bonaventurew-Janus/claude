@@ -546,7 +546,7 @@ sees those goals as one motion, not three.
 
 - Act as a trusted, commercial partner to leaders across product,
 
-  commercial, 2026-06-09-finance, and operations, embedding legal early in
+  commercial, finance, and operations, embedding legal early in
 
   decision-making.
 

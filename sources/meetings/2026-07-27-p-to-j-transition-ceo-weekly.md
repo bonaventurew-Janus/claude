@@ -25,6 +25,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
 digest_body_sha: 63e745d7eb5f7025
+related: [p-to-j-transition, persagy, keppel]
 ---
 
 # P to J Transition CEO Weekly

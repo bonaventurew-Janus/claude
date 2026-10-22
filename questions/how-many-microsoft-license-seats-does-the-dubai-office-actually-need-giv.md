@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:38.073800+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-dubai-office-microsoft-license-approval]
-related: []
+related: [microsoft]
 ---
 
 # How many Microsoft license seats does the Dubai office actually need, given fifteen were ordered against roughly ten expected people?

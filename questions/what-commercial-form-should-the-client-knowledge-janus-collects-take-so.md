@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:21.026537+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
-related: []
+related: [keppel]
 ---
 
 # What commercial form should the client knowledge Janus collects take, so that it can be capitalized as an asset rather than delivered as a service by-product?

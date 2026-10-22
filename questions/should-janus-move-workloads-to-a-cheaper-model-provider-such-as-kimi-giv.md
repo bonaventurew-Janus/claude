@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:15.281485+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-30-ai-office-budget-token-cost-forecast]
-related: []
+related: [anthropic, openai]
 ---
 
 # Should Janus move workloads to a cheaper model provider such as Kimi, given the CEO's view that model quality is now roughly at par and cost is the differentiator?

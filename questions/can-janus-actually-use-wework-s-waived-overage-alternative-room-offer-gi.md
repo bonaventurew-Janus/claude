@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:08.665927+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
-related: [wework-meeting-room-credit-waiver, janus-wework-service-compensation-not-rent-reduction]
+related: [wework-meeting-room-credit-waiver, janus-wework-service-compensation-not-rent-reduction, wework]
 updated: 2026-10-02
 ---
 # Can Janus actually use WeWork's waived-overage alternative-room offer given that its whiteboard and meeting system are installed in its own conference room, or does the compensation need to take another form?

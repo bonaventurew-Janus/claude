@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:20.064902+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
-related: []
+related: [keppel-relationship, persige, keppel]
 ---
 
 # How does the Keppel relationship transfer contractually from Persige to Janus?

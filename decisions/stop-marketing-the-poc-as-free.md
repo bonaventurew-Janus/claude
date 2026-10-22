@@ -40,5 +40,5 @@ Calling it free reads as a giveaway and undercuts the cost Janus actually absorb
 
 ## Sources
 
-- [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
-- [[2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
+- [[sources/meetings/2026-09-09-pag-singapore-poc-next-steps|2026-09-09-pag-singapore-poc-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-next-steps.md`

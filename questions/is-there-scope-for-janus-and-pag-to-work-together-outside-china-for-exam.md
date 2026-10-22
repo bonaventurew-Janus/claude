@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: []
+related: [persagy, wanda, keppel]
 ---
 
 # Is there scope for Janus and PAG to work together outside China, for example on PAG assets in Singapore or the wider region?

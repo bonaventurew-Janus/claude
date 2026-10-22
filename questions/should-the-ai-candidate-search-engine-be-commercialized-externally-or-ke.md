@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:21.026537+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
-related: []
+related: [assessify, keppel]
 ---
 
 # Should the AI candidate search engine be commercialized externally, or kept as an internal capability that trains the model on Janus's own hiring data?

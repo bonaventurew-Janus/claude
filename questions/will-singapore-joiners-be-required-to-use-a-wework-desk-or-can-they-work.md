@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:44:51.141371+00:00"
 captured_by: bonaventure-wong
 raised_by: theresa-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [wework]
 ---
 
 # Will Singapore joiners be required to use a WeWork desk, or can they work from home until the market has more people?

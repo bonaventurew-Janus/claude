@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:28.464737+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-27-iso-standards-role-candidate-assessment]
-related: []
+related: [keppel]
 ---
 
 # When Janus engages a client such as Keppel through a local market entity, should the ISO certificate be held by the UAE holding company or by the local entity that actually signs the contract?

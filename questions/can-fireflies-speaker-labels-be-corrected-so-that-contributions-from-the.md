@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:19.681671+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [fireflies]
 ---
 
 # Can Fireflies speaker labels be corrected so that contributions from the Dubai office are attributed to individual speakers rather than collapsed into the jdg-cr03 room account?

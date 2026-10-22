@@ -21,7 +21,7 @@ decisions: [janus-takes-over-gen6-production-environment, keppel-as-white-label-
 action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
+related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, p-to-j-transition, persagy]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
 people_review: pending
 ---

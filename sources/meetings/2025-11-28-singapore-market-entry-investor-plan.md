@@ -22,6 +22,7 @@ action_items_count: 8
 confidence_overall: medium
 original_title: Singapore Janus
 participant_emails: [myjwoo@gmail.com, michaelb@janusd.com]
+related: [singapore-market-entry, janus-business-plan]
 ---
 
 # Singapore Market Entry and Investor Plan

@@ -39,4 +39,4 @@ Bonaventure closed a running dispute over what a proper handover is: the receivi
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`

@@ -4,12 +4,12 @@ title: "Next Fairfax step is a systems data-discovery session, not more workshop
 slug: fairfax-next-step-is-systems-data-discovery-not-workshops
 created: 2026-06-10
 updated: 2026-06-10
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: tom-france
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [fairfax, round-hill]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Tom France explicitly refused to spend several hours of back-and-forth that migh
 
 ## Sources
 
-- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
+- [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

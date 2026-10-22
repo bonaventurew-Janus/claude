@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:28.163038+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [johnson-controls, keppel, green-mark]
 ---
 
 # What is Johnson Controls offering Keppel that caused the POC to be extended instead of decided?

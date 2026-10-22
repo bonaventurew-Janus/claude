@@ -33,6 +33,7 @@ meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 digest_body_sha: a5ff7aca9973c7d8
+related: [eastgate-capital]
 ---
 
 # Associate Investment Banker Interview - Wayne Ang
@@ -46,7 +47,7 @@ digest_body_sha: a5ff7aca9973c7d8
 
 ## Summary
 
-First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office (recorded under the generic room label 'jdg-cr02 DXB Office') with Singapore-based candidate Wayne Ang of Eastgate Capital; HR (Mariam Mahmood), Sunshine V and recruiter Emmanuel from Ignite Selection were on the call but did not speak. Roughly two thirds of the call was the CEO pitching Janus Digital: a pre-trained AI model for the physical world that tokenises building thermodynamics, sits agnostically on top of incumbent BMS stacks (Schneider, Honeywell, Johnson Controls) and therefore acts as an audit of them, and monetises through NOI uplift, real-time ESG/regulatory certification and an outcome-based commercial model; he demoed the live Keppel South Central dashboard and walked through the per-market entity structure ($50M technology valuation per market, $5M raised for 10% working capital, local CEO and local URL, ~60 markets, IPO target inside five years at a minimum 5 billion ARR). The role itself is to build and lead go-to-market and dashboard delivery to asset managers, REITs, funds and operators (Accor, JLL, Keppel) alongside the CEO, supplying the capital-markets domain expertise his all-engineer team lacks. Wayne presented his background (NUS Business 2026-06-09-finance, ARA under ex-Blackstone partners, ~2 years at CapitaLand standardising financial models, now Eastgate Capital doing Japan life-science/R&D assets), roughly three closed deals in two-plus years, a SGD 200M Singapore industrial deal on the verge of closing worth ~600K in billables, two years of direct capital-raising conversations with ADIA and QIA, and a Japan developer network he offered to open up. He was explicit about two gaps and one risk: he has never built a REIT model (the exact background the CEO opened the meeting asking for), he did not follow every part of the technical pitch, and he would have to withdraw if the regional war escalated to a life-and-death situation. The CEO closed by advancing him: he will tell HR, schedule a second, candidate-led call that should also include Singapore CEO Joyce Woo, then a written technical assignment, then potentially an offer. Unresolved: Wayne's direct question on how AI compresses cap rate (as opposed to lifting NOI) was only partially answered, and no one addressed whether the missing REIT-modelling experience is disqualifying against the stated brief.
+First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office (recorded under the generic room label 'jdg-cr02 DXB Office') with Singapore-based candidate Wayne Ang of Eastgate Capital; HR (Mariam Mahmood), Sunshine V and recruiter Emmanuel from Ignite Selection were on the call but did not speak. Roughly two thirds of the call was the CEO pitching Janus Digital: a pre-trained AI model for the physical world that tokenises building thermodynamics, sits agnostically on top of incumbent BMS stacks (Schneider, Honeywell, Johnson Controls) and therefore acts as an audit of them, and monetises through NOI uplift, real-time ESG/regulatory certification and an outcome-based commercial model; he demoed the live Keppel South Central dashboard and walked through the per-market entity structure ($50M technology valuation per market, $5M raised for 10% working capital, local CEO and local URL, ~60 markets, IPO target inside five years at a minimum 5 billion ARR). The role itself is to build and lead go-to-market and dashboard delivery to asset managers, REITs, funds and operators (Accor, JLL, Keppel) alongside the CEO, supplying the capital-markets domain expertise his all-engineer team lacks. Wayne presented his background (NUS Business finance, ARA under ex-Blackstone partners, ~2 years at CapitaLand standardising financial models, now Eastgate Capital doing Japan life-science/R&D assets), roughly three closed deals in two-plus years, a SGD 200M Singapore industrial deal on the verge of closing worth ~600K in billables, two years of direct capital-raising conversations with ADIA and QIA, and a Japan developer network he offered to open up. He was explicit about two gaps and one risk: he has never built a REIT model (the exact background the CEO opened the meeting asking for), he did not follow every part of the technical pitch, and he would have to withdraw if the regional war escalated to a life-and-death situation. The CEO closed by advancing him: he will tell HR, schedule a second, candidate-led call that should also include Singapore CEO Joyce Woo, then a written technical assignment, then potentially an offer. Unresolved: Wayne's direct question on how AI compresses cap rate (as opposed to lifting NOI) was only partially answered, and no one addressed whether the missing REIT-modelling experience is disqualifying against the stated brief.
 
 ## Decisions
 
@@ -175,12 +176,9 @@ First-round screening interview for the Associate Investment Banker role at Janu
 - Concept candidate: Asset Light Engineer Light — the marketplace thesis that AI-generated work orders let owners drop engineers from payroll as well as assets
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Emmanuel: could be more than one person; candidates: `emmanuel-ignite`, `emmanuel-ignite-selection`. Inferred surname 'ignite selection' is never said in the transcript.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- emmanuel-ignite-selection: not confirmed by the transcript (inferred surname 'ignite selection' is never said in the transcript); candidates: `emmanuel-ignite`, `emmanuel-ignite-selection`.
 
 ---
 

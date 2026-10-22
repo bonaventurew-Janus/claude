@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:18:00.389080+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]
-related: []
+related: [outcome-based-model]
 ---
 
 # How should Janus quantify and price an outcome that is not an obvious cost saving or top-line increase, such as uplifting individuals to do more productive, higher-value work?

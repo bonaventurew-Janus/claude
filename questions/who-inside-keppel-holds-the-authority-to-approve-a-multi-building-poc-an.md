@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.908756+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [keppel, keppel-south-central, temasek-trust]
 ---
 
 # Who inside Keppel holds the authority to approve a multi-building POC and a financial-data POC, given that the building manager cannot make that decision?

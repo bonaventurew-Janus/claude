@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
-related: [uk-expansion, janus, bonaventure-wong, william-aitken, 2026-03-25-round-hill-capital-uk-market-entry-pitch]
+related: [uk-expansion, janus, bonaventure-wong, william-aitken, 2026-03-25-round-hill-capital-uk-market-entry-pitch, uk-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ William asked whether the UK offering would be all of Janus or limited to buildi
 
 ## Sources
 
-- [[2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`
+- [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|2026-04-01-uk-second-market-plan-singapore-funding-close]] — `sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close.md`

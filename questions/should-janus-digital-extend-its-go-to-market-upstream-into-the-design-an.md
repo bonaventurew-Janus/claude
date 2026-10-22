@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:17:34.457751+00:00"
 captured_by: bonaventure-wong
 raised_by: jan-lau
 sources: [2026-09-23-singapore-country-head-commercial-interview-jan-lau]
-related: []
+related: [procore, bim-productisation]
 ---
 
 # Should Janus Digital extend its go-to-market upstream into the design and construction stage, where the 3D BIM models originate?

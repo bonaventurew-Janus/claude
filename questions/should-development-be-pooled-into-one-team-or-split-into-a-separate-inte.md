@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:13.032593+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-steve-gray-role-platform-strategy-equity]
-related: []
+related: [data-sovereignty]
 ---
 
 # Should development be pooled into one team, or split into a separate internal-usage team and a product team?

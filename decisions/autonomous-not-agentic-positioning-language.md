@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-01-south-point-poc-collateral-review]
-related: [poc-collateral-generic-and-templated, poc-targeting-large-portfolio-owners-only, autonomously-over-agentic-ai]
+related: [poc-collateral-generic-and-templated, poc-targeting-large-portfolio-owners-only, autonomously-over-agentic-ai, agentic-ai]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Andrew argued agentically is the word the market is using and may attract invest
 
 ## Sources
 
-- [[2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`
+- [[sources/meetings/2026-09-01-south-point-poc-collateral-review|2026-09-01-south-point-poc-collateral-review]] — `sources/meetings/2026-09-01-south-point-poc-collateral-review.md`

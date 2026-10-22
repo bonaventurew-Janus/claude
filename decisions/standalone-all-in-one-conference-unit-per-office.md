@@ -4,12 +4,12 @@ title: Standardise on one standalone all-in-one conference unit per country offi
 slug: standalone-all-in-one-conference-unit-per-office
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrey-timokhov
 decided_by: bonaventure-wong
 sources: [2026-05-25-it-meeting]
-related: []
+related: [logitech]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The all-in-one unit carries its own Google licence, so people can join a call fr
 
 ## Sources
 
-- [[2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`
+- [[sources/meetings/2026-05-25-it-meeting|2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`

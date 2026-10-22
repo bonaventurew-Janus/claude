@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-03-marketing-recruitment-rubric-screening-sync]
-related: []
+related: [workable]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Andrew's requirement was that all candidates be reviewed equally rather than by 
 
 ## Sources
 
-- [[2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
+- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`

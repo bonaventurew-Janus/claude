@@ -17,4 +17,4 @@ Pinecone is a vendor mentioned in passing during the [[2026-05-08-iso-implentati
 
 ## Sources
 
-- [[2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`
+- [[sources/meetings/2026-05-08-iso-implentation|2026-05-08-iso-implentation]] — `sources/meetings/2026-05-08-iso-implentation.md`

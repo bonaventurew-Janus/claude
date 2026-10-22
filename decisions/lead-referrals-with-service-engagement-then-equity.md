@@ -38,4 +38,4 @@ The adviser argued that the proposition is new to Singapore industrial owners an
 
 ## Sources
 
-- [[2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`
+- [[sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro|2026-08-27-singapore-investor-pitch-referral-intro]] — `sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro.md`

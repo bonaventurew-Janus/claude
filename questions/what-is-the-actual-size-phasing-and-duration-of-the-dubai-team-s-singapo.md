@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:12.008992+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
-related: []
+related: [keppel, wework]
 ---
 
 # What is the actual size, phasing and duration of the Dubai team's Singapore deployment, and is it contingent on Keppel signing up for the certification proof of concept?

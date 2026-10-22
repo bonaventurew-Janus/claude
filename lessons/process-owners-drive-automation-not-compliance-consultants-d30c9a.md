@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: rosa-wu
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: [iso-automation, iso-process-mapping, jehad-altoutou, michael-bruck, defer-simon-iso-mapping]
+related: [iso-automation, iso-process-mapping, jehad-altoutou, michael-bruck, defer-simon-iso-mapping, iso-workflow, iso-certification]
 confidence: high
 ---
 

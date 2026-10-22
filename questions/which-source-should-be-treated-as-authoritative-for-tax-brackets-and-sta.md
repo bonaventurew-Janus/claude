@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:49.146797+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-ai-native-ceo]
-related: []
+related: [accessify]
 ---
 
 # Which source should be treated as authoritative for tax brackets and statutory deductions in each operating country, and who signs it off as the blessed version?
@@ -28,7 +28,7 @@ The answer determines whether the payroll module can be sold at all, what liabil
 
 ## Expected Answer
 
-A written source policy per country plus a named HR/2026-06-09-finance owner who blesses each version, ideally counter-signed by a local accounting firm.
+A written source policy per country plus a named HR/finance owner who blesses each version, ideally counter-signed by a local accounting firm.
 
 ## Answer
 

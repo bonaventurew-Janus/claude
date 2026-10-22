@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: jdg-cr02
 sources: [2026-09-01-p-to-j-transition-ceo-weekly]
-related: []
+related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ The current training version is good enough to close, and further optimisation w
 
 ## Sources
 
-- [[2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|2026-09-01-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly.md`

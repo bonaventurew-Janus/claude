@@ -10,7 +10,7 @@ departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo,
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: [bonaventure-wong, ann-greed]
+related: [bonaventure-wong, ann-greed, dwtc]
 confidence: high
 ---
 

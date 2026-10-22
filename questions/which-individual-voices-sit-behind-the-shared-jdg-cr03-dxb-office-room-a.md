@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:11.183166+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
-related: []
+related: [fireflies, ai-native]
 ---
 
 # Which individual voices sit behind the shared jdg-cr03 DXB Office room account, and how will Fireflies speaker labelling be corrected for Dubai room meetings?

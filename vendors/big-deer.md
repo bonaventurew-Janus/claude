@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`
+- [[sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review|2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`

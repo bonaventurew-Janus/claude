@@ -38,4 +38,4 @@ Singapore was chosen because its AI/data infrastructure, payment rails and gener
 
 ## Sources
 
-- [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`
+- [[sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition|2026-07-20-townhall-data-as-capital-ai-native-definition]] — `sources/meetings/2026-07-20-townhall-data-as-capital-ai-native-definition.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-11T13:44:28.793910+00:00"
 captured_by: bonaventure-wong
 raised_by: ann-greed
 sources: [2026-06-09-finance]
-related: []
+related: [airwallex]
 ---
 
 # How will the payroll-deduction recovery of CEO-funded salary advances be evidenced to auditors, given the payroll ledger shows no deduction line?

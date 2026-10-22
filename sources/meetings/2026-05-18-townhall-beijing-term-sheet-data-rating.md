@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, jdg-cr03-dxb-office, euclid-wong, theresa-wong, mi
 duration_min: 51
 fireflies_id: 01KRWTNYT0X5PZEV3QRKR0JE9B
 audience: org
-departments: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-05T09:00:10Z"
@@ -21,7 +21,7 @@ decisions: [recruitment-frozen-outside-singapore, head-of-commercial-singapore-i
 action_items_count: 9
 confidence_overall: medium
 original_title: Townhall
-related: [2026-05-11-townhall, 2026-05-19-weekly-hr-meeting]
+related: [2026-05-11-townhall, 2026-05-19-weekly-hr-meeting, data-rating]
 child_meetings: [2026-05-11-townhall, 2026-05-19-weekly-hr-meeting]
 people_review: pending
 speaker_resolution: unresolved
@@ -92,30 +92,30 @@ Company-wide townhall run from the Dubai office with Bonaventure Wong dialling i
   - Related existing tasks: ISO certification, ISO compliance
   - Dedupe search terms: ISO standard, data verification, certification body, data rating
   - Evidence: Bonaventure Wong: what kind of standard we can use to utilize to back our datas being verified.
-- [ ] @Finance (speaking through the jdg-cr03 DXB Office room account; Ann Greed is the 2026-06-09-finance owner on the roster but attribution is unverified) Complete final Xero-Airwallex reconciliation (due: 2026-05-20; owner confidence: low)
-  - Why: Real-time 2026-06-09-finance governance and this week's departmental budgets both depend on Xero and Airwallex being fully reconciled.
+- [ ] @Finance (speaking through the jdg-cr03 DXB Office room account; Ann Greed is the finance owner on the roster but attribution is unverified) Complete final Xero-Airwallex reconciliation (due: 2026-05-20; owner confidence: low)
+  - Why: Real-time finance governance and this week's departmental budgets both depend on Xero and Airwallex being fully reconciled.
   - Definition of done: No outstanding reconciliation items between Xero and Airwallex as of Wednesday 20 May.
   - Depends / related: Airwallex transaction feed, Xero connection, department budget drafting.
   - Owner reasoning: First-person commitment ('I will be doing a final reconciliation this week') but spoken through the shared Dubai room microphone, so the individual cannot be verified from the transcript. Finance ownership sits with Ann Greed on the roster.
   - Parent task hint: Airwallex / Xero multi-entity accounting
-  - Related existing tasks: Airwallex Xero multi-entity accounting, Xero 2026-06-09-finance setup
+  - Related existing tasks: Airwallex Xero multi-entity accounting, Xero finance setup
   - Dedupe search terms: Xero, Airwallex, reconciliation
   - Evidence: jdg-cr03 DXB Office: They should be reconciled by the end of the day tomorrow or Wednesday
 - [ ] @Finance (spoken through the jdg-cr03 DXB Office room account) Draft budgets for all departments (due: 2026-05-22; owner confidence: low)
-  - Why: Departmental budgets are the baseline for the real-time, no-reporting 2026-06-09-finance model the CEO described.
+  - Why: Departmental budgets are the baseline for the real-time, no-reporting finance model the CEO described.
   - Definition of done: Draft budget per department by Friday 22 May.
   - Depends / related: Xero/Airwallex reconciliation, department heads for spend assumptions.
-  - Owner reasoning: Stated as a 2026-06-09-finance commitment through the shared room microphone; the individual speaker cannot be verified, though 2026-06-09-finance sits with Ann Greed on the roster.
+  - Owner reasoning: Stated as a finance commitment through the shared room microphone; the individual speaker cannot be verified, though finance sits with Ann Greed on the roster.
   - Parent task hint: FY budget planning
-  - Related existing tasks: Xero 2026-06-09-finance setup
+  - Related existing tasks: Xero finance setup
   - Dedupe search terms: department budget, budget draft, Xero
   - Evidence: jdg-cr03 DXB Office: budgets for all departments should be drafted by the end of this week.
 - [ ] @Finance (spoken through the jdg-cr03 DXB Office room account) Draft RFQ, payroll and Airwallex vendor-onboarding policy (due: 2026-05-22; owner confidence: low)
-  - Why: Completes the 2026-06-09-finance policy set alongside the travel and expense policies already under review, and is the control layer for governance baked into process.
+  - Why: Completes the finance policy set alongside the travel and expense policies already under review, and is the control layer for governance baked into process.
   - Definition of done: Draft RFQ / payroll / Airwallex vendor-user policy circulated for review.
   - Depends / related: Global expense and payment policy, Airwallex user administration, PaySpace payroll onboarding.
-  - Owner reasoning: First-person commitment through the shared room microphone; speaker identity unverified, 2026-06-09-finance ownership sits with Ann Greed on the roster.
-  - Parent task hint: Global 2026-06-09-finance policy set
+  - Owner reasoning: First-person commitment through the shared room microphone; speaker identity unverified, finance ownership sits with Ann Greed on the roster.
+  - Parent task hint: Global finance policy set
   - Related existing tasks: Global expense and payment policy, Global business travel policy
   - Dedupe search terms: RFQ policy, payroll policy, Airwallex vendor, expense policy
   - Evidence: jdg-cr03 DXB Office: this week I'll be drafting a policy for RFQ's payroll and adding user vendors to Air Wallets.
@@ -123,7 +123,7 @@ Company-wide townhall run from the Dubai office with Bonaventure Wong dialling i
   - Why: Entity structuring for Singapore and the UK is gated on appointing a tax and structure advisor; calls with all three firms are already done.
   - Definition of done: One firm appointed with an NDA in place.
   - Depends / related: NDAs due out this week, Singapore and UK entity setup.
-  - Owner reasoning: Reported as 2026-06-09-finance work in progress ('we'll be appointed somebody soon') through the shared room microphone; no individual named.
+  - Owner reasoning: Reported as finance work in progress ('we'll be appointed somebody soon') through the shared room microphone; no individual named.
   - Parent task hint: Group structure and tax advisory selection
   - Related existing tasks: Singapore entity setup, UK entity setup
   - Dedupe search terms: PwC, KPMG, EY, tax advisor, company structure
@@ -162,7 +162,7 @@ Company-wide townhall run from the Dubai office with Bonaventure Wong dialling i
 - Create and own a rating standard for operational data, playing the role that Moody's and S&P play for credit, so that verified Janus data carries a recognised grade across every sector. (owner: @bonaventure-wong; horizon: year)
 - Give every employee a personal agent reachable in Slack that can retrieve anything in the company, action HR requests such as leave, and explain why past decisions were made. (horizon: quarter)
 - Prove the operating model in Singapore first, then spin off into the UK market, with the global office progressively handing work to the Singapore CBO. (owner: @bonaventure-wong; horizon: quarter)
-- Remove accounting SaaS, cash management and similar 2026-06-09-finance platforms entirely by having AI run those functions; current tooling is a stepping stone to understand requirements as the group grows. (horizon: year)
+- Remove accounting SaaS, cash management and similar finance platforms entirely by having AI run those functions; current tooling is a stepping stone to understand requirements as the group grows. (horizon: year)
 - Extend the in-house recruiter model from the UAE and global office into Singapore and then the UK to build a company-owned talent pool. (owner: @bonaventure-wong; horizon: quarter)
 - Lead commercially with the financial-institution and REIT angle, where competition is least noisy, rather than over-selling the technology, which already demonstrates itself. (owner: @andrew-soane; horizon: quarter)
 
@@ -242,15 +242,25 @@ Company-wide townhall run from the Dubai office with Bonaventure Wong dialling i
 - dedicated-follow-up: [[2026-05-19-weekly-hr-meeting]] — HR deferred the hiring status to the weekly HR meeting with Bonaventure scheduled for the following day
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- jdg-cr03 DXB Office (jdg-cr03@janusd.com): Fireflies gives this name to more than one voice; currently `jdg-cr03-dxb-office`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
-- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
-- A speaker: not identified. Email myjwoo@gmail.com is on no person page.
-- A speaker: not identified. Email spikez@janusd.com is on no person page.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- `andrew-soane` is on the page, but Fireflies does not list them as a speaker.
+- `andrey-timokhov` is on the page, but Fireflies does not list them as a speaker.
+- `ann-greed` is on the page, but Fireflies does not list them as a speaker.
+- `dhyey-m` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- `jdg-cr01` is on the page, but Fireflies does not list them as a speaker.
+- `jehad-altoutou` is on the page, but Fireflies does not list them as a speaker.
+- `jonathan-z` is on the page, but Fireflies does not list them as a speaker.
+- `joyce-woo` is on the page, but Fireflies does not list them as a speaker.
+- `lysander-liu` is on the page, but Fireflies does not list them as a speaker.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rosa-wu` is on the page, but Fireflies does not list them as a speaker.
+- `simon-tarskih` is on the page, but Fireflies does not list them as a speaker.
+- `sunshine-v` is on the page, but Fireflies does not list them as a speaker.
+- `theresa-wong` is on the page, but Fireflies does not list them as a speaker.
+- `wissam-e` is on the page, but Fireflies does not list them as a speaker.
 
 ---
 

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-15-catchup-grey-b]
-related: [janus-platform-reit, jll]
+related: [janus-platform-reit, jll, data-provenance, digital-twin]
 confidence: high
 ---
 

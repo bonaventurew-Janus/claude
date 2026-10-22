@@ -19,7 +19,7 @@ media_dir: 'people\bonaventure-wong\sources\laptop\pdfs\_media\singapore-buildin
 language: en
 sensitivity_reason: "Academic report by NTU Institute of Catastrophe Risk Management using 2005 Singapore building inventory data for earthquake modelling; fully public research, no credentials or PII."
 ---
-> **Related:** [[2026-05-05-singapore-market]]
+> **Related:** [[singapore-market]]
 
 # singapore-building-inventory-statistics_v16
 

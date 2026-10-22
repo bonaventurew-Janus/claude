@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:48.521791+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
-related: []
+related: [prime-radiant]
 ---
 
 # Where will the BIM data layer live once it outgrows a laptop - locally, hosted, or federated - and what data-sovereignty and access-hierarchy constraints apply?

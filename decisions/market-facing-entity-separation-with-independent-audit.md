@@ -38,4 +38,4 @@ A senior banker in Morgan Stanley Investment Banking publicly read Janus as inse
 
 ## Sources
 
-- [[2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`
+- [[sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout|2026-08-13-emma-sync-learning-tracks-uk-investor-readout]] — `sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout.md`

@@ -19,4 +19,4 @@ Microsoft Outlook is the email client bundled with Janus's [[microsoft-365]] lic
 
 ## Sources
 
-- [[2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`

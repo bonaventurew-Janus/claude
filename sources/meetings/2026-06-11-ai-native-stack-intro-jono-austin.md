@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 2
 digest_body_sha: 864add56b7fc4de0
+related: [ai-native, slack]
 ---
 
 # AI-Native Stack Intro with Jono Austin
@@ -136,7 +137,7 @@ Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, ext
 - [[cloudflare]] — recommended by Jono as the deployment target that agents handle reliably
 - [[gemini]] — individual-level AI access for all staff; also reads the same vault via an AGENTS.md copy
 - [[antigravity]] — connected to the markdown vault to demonstrate model-agnosticism
-- [[xero]] — named as 2026-06-09-finance's system of record / ledger the knowledge layer must integrate with
+- [[xero]] — named as finance's system of record / ledger the knowledge layer must integrate with
 - [[microsoft-teams]] — how the Australian bank gates Claude access for non-technical staff
 - [[vacuum-labs]] — Michael's former network, now a sourcing pool for the full-stack engineer hire
 - [[odoo]] — the open-source business suite Jono uses himself
@@ -170,14 +171,12 @@ Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, ext
 - Decision: [[github-synced-knowledge-base]] — the sync design whose locking problem was reported as blocking rollout
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
-- Rishipal Singh: inferred from context; currently `rishipal-singh`. Email rishipal.singh@mission.plus is on no person page; rishipal-singh is the parser's choice.
-- Jono Austin: inferred from context; currently `jono-austin`. Email jono@austin.tc is on no person page; jono-austin is the parser's choice.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- `mariam-mahmood` is on the page, but Fireflies does not list them as a speaker.
+- `michael-bruck` is on the page, but Fireflies does not list them as a speaker.
+- `rishipal-singh` is on the page, but Fireflies does not list them as a speaker.
+- `sunshine-v` is on the page, but Fireflies does not list them as a speaker.
 
 ---
 

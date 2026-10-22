@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:18.877188+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
-related: []
+related: [fireflies]
 ---
 
 # Should the speaker labels on this Fireflies recording be corrected and the meeting reingested before the digest is relied on for attribution?

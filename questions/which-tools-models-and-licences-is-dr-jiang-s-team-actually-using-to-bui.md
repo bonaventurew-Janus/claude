@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:51.735823+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [persagy, ai-native]
 ---
 
 # Which tools, models and licences is Dr. Jiang's team actually using to build the AI-native platform, and can Janus match or better them from Dubai?

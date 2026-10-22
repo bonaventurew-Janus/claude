@@ -4,7 +4,7 @@ title: "Increase the per-market raise size instead of lowering the equity stake"
 slug: raise-more-per-market-rather-than-dilute-further
 created: 2026-07-10
 updated: 2026-07-10
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -40,4 +40,4 @@ A larger market with more buildings and revenue justifies more capital at the sa
 
 ## Sources
 
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[sources/meetings/2026-07-10-finance-budget-entity-structure-review|2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

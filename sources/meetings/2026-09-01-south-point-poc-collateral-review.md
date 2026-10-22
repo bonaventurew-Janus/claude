@@ -22,6 +22,7 @@ action_items_count: 7
 confidence_overall: high
 original_title: Marketing -CEO
 people_review: pending
+related: [south-point-poc, south-point, cbre]
 ---
 
 # South Point POC Collateral and Positioning Review

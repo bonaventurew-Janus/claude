@@ -40,4 +40,4 @@ Replace outsourced BIM production with an in-house model server that turns build
 
 ## Sources
 
-- [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
+- [[sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:35.215893+00:00"
 captured_by: bonaventure-wong
 raised_by: ivan-seah
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: []
+related: [keppel]
 ---
 
 # How much on-the-ground technical and domain support will Janus put behind the Singapore commercial lead, rather than supporting the market remotely?

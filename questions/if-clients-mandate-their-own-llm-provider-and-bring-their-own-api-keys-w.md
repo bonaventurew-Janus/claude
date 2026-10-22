@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.609985+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [prime-radiant]
 ---
 
 # If clients mandate their own LLM provider and bring their own API keys, what makes Janus the vendor of choice rather than a reseller of Anthropic, ChatGPT or Gemini?

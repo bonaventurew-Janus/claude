@@ -21,7 +21,7 @@ decisions: [no-on-prem-or-single-tenant-offering, phased-separation-from-offshor
 action_items_count: 9
 confidence_overall: high
 original_title: CTO update
-related: [2026-07-21-cto-update]
+related: [2026-07-21-cto-update, keppel, technology-in-housing]
 child_meetings: [2026-07-21-cto-update]
 ---
 

@@ -10,7 +10,7 @@ status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
-related: [technical-poc-first-commercial-in-parallel, bank-grade-vault-standard-for-client-context]
+related: [technical-poc-first-commercial-in-parallel, bank-grade-vault-standard-for-client-context, wonder, linkedin]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -40,4 +40,4 @@ The team has a complete story to tell from this deployment. Keeping it anonymous
 
 ## Sources
 
-- [[2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`
+- [[sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement|2026-09-15-marketing-ceo-jv-poc-sales-enablement]] — `sources/meetings/2026-09-15-marketing-ceo-jv-poc-sales-enablement.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:56.196794+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-16-asia-reit-pipeline-keppel-key-account-review]
-related: []
+related: [keppel, iso-certification, keppel-key-account]
 ---
 
 # Can Janus satisfy Keppel's vendor compliance as a newly decoupled entity, or must it go through a full re-evaluation - and what are the actual gates?

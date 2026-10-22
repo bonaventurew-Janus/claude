@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:32.575581+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]
-related: []
+related: [keppel-poc, keppel, green-mark]
 ---
 
 # On what terms should Janus agree to extend the Keppel POC - what compensation or concession does Janus ask for, and what KPIs and deliverables define completion?

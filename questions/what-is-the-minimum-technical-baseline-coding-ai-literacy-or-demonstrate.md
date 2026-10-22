@@ -9,14 +9,14 @@ captured_at: "2026-09-14T13:45:48.642132+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-11-ceo-ai-office-operating-model-sync]
-related: []
+related: [ai-native-office]
 ---
 
 # What is the minimum technical baseline - coding, AI literacy, or demonstrated hobby building - that an intern or domain hire must meet to qualify?
 
 ## Context
 
-Bonaventure wants an internship whose prerequisite is some technical ability, placing juniors into marketing, 2026-06-09-finance and investor relations as conduits to the AI Native office. He floated several possible filters - being able to open a terminal, write some Python, or evidence of building things as a hobby - without settling on one, and HR is preparing a proposal. The baseline defines who Janus can hire into the ground-up pipeline, how much mentoring load falls on the AI Office versus being absorbed by a higher entry bar, and whether the internship produces working conduits or people who must be taught from zero. It also has to reconcile with the four-to-seven-year criterion already given to the recruiter.
+Bonaventure wants an internship whose prerequisite is some technical ability, placing juniors into marketing, finance and investor relations as conduits to the AI Native office. He floated several possible filters - being able to open a terminal, write some Python, or evidence of building things as a hobby - without settling on one, and HR is preparing a proposal. The baseline defines who Janus can hire into the ground-up pipeline, how much mentoring load falls on the AI Office versus being absorbed by a higher entry bar, and whether the internship produces working conduits or people who must be taught from zero. It also has to reconcile with the four-to-seven-year criterion already given to the recruiter.
 
 ## Why This Matters
 

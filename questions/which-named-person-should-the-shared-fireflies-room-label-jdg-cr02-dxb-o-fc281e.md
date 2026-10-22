@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:10.630608+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-16-greece-market-entry-introducer-terms-christos-vlachos]
-related: []
+related: [fireflies]
 ---
 
 # Which named person should the shared Fireflies room label jdg-cr02 DXB Office be mapped to, and can per-speaker voice profiles be configured for that Dubai conference room?

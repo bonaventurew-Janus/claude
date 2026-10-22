@@ -39,4 +39,4 @@ Unlike Bonaventure's vault, where everything could simply be run through the ing
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`

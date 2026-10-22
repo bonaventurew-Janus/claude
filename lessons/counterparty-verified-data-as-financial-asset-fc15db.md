@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
-related: [mri-digital-twin, keppel, adia, singapore-market-entry]
+related: [mri-digital-twin, keppel, adia, singapore-market-entry, verified-data]
 confidence: high
 ---
 

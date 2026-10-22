@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:32.036287+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-01-uk-second-market-plan-singapore-funding-close]
-related: []
+related: [fireflies, prime-radiant]
 ---
 
 # Should Janus require named per-speaker Fireflies profiles on shared meeting-room accounts so that first-person commitments made from a room device remain attributable?

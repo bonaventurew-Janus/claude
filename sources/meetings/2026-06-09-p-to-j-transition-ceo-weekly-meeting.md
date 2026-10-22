@@ -29,6 +29,7 @@ meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 non_person_attendees: [jdg-cr02-dxb-room]
 people_review: pending
+related: [p-to-j-transition, fairfax, keppel-poc]
 ---
 
 > **Duplicate recording.** Fireflies captured this same 2026-06-09 session twice. The sibling note [[2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] (id `01KTNSJ37DA7TYYXH1AYF150DP`, 55 min) is the longer capture and carries 9 action items to this note's 5. Both are parser_version 5. Queued for curator merge — do not treat as two meetings.
@@ -113,7 +114,7 @@ Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard fo
 - Move full ownership of the Keppel relationship away from the China side to Janus Singapore over the next one to two years, using the end of the current POC as the natural break point to re-contract under the new entity. (owner: @bonaventure-wong; horizon: year)
 - Build the verified data provenance capability into a financial product: convert building operating data into audited financial data for Keppel's REIT so investors buying that stock can see portfolio transparency, with MAS engagement on carbon credit and anti-greenwashing. (owner: @bonaventure-wong; horizon: quarter)
 - Build out a broad Singapore POC pipeline in parallel with Keppel, covering Radisson, Hotel 101, Shangri-La, Mandarin, Four Seasons, Universal Studios, Sentosa, a shopping mall and a hospital, so no single customer controls the market entry. (owner: @bonaventure-wong; horizon: quarter)
-- Ship the IT/OT ontology platform that links digital systems (ERP, CRM, leasing, 2026-06-09-finance, customer service) to operational systems (SCADA, BMS, sensors) in one semantic model, with a demo due in July. (horizon: quarter)
+- Ship the IT/OT ontology platform that links digital systems (ERP, CRM, leasing, finance, customer service) to operational systems (SCADA, BMS, sensors) in one semantic model, with a demo due in July. (horizon: quarter)
 - Explore a collaboration with ARM around agent-controlled devices and a shared device standard, since ARM's initiative is to embed AI agents in every device and sell the service, which overlaps with the ontology and orchestration layer. (owner: @bonaventure-wong)
 - Relocate the Dubai team to Singapore in August for full operational presence, so the team can run POCs across the region directly instead of remotely. (owner: @bonaventure-wong; horizon: weeks)
 

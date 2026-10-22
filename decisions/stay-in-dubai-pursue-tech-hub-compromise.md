@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
-related: []
+related: [vacuum-labs]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ Existing staff have homes and families in Dubai, so a move now is disruptive, bu
 
 ## Sources
 
-- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

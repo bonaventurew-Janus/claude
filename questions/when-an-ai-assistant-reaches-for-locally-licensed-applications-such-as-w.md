@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:24:10.699172+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-18-hiring-for-ai-native-office]
-related: []
+related: [ai-native-office]
 ---
 
 # When an AI assistant reaches for locally licensed applications such as Word to process documents, what are the licensing and compliance implications for Janus?

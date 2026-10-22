@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: jehad-altoutou
 sources: [2026-05-18-ai-native-ceo-weekly-platform-review]
-related: [prime-radiant, obsidian, github]
+related: [prime-radiant, obsidian, github, google-drive]
 confidence: high
 ---
 

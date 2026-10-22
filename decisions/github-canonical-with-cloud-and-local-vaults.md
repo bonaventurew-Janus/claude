@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [github, claude]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Cross-vault publish/subscribe only works if every vault is reachable from a comm
 
 ## Sources
 
-- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
+- [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`

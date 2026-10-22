@@ -38,4 +38,4 @@ Bonaventure reasoned that things sent on Friday go into the inbox and get forgot
 
 ## Sources
 
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[sources/meetings/2026-05-14-adia|2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

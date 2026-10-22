@@ -21,7 +21,7 @@ decisions: [uk-second-standalone-market, uk-one-model-not-firewalled, no-uk-excl
 action_items_count: 5
 confidence_overall: high
 original_title: UK Market
-related: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-05-uk-market-entry-executive-search-briefing]
+related: [2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-03-05-uk-market-entry-executive-search-briefing, acrs-capital]
 child_meetings: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
 people_review: pending
 ---

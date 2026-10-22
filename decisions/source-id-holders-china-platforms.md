@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-02-office-admin-support-procurement-sync, 2026-03-02-office-admin-support-procurement-sync]
-related: [taobao, alibaba, bonaventure-wong]
+related: [taobao, alibaba, bonaventure-wong, temu]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,5 +38,5 @@ Local ID-card-holder quotations were considered too expensive (around 50 each, p
 
 ## Sources
 
-- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
-- [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
+- [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
+- [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`

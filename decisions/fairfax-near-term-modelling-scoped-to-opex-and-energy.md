@@ -4,12 +4,12 @@ title: "Scope near-term Fairfax modelling to OPEX and energy, not revenue growth
 slug: fairfax-near-term-modelling-scoped-to-opex-and-energy
 created: 2026-06-10
 updated: 2026-06-10
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: andrew-soane
 decided_by: andrew-soane
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [fairfax]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Tom France stated that Round Hill has a rental budget, has already set rents hig
 
 ## Sources
 
-- [[2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`
+- [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|2026-06-10-round-hill-fairfax-noi-proposal-review]] — `sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review.md`

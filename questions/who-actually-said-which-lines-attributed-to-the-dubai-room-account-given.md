@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:00.923448+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [fireflies]
 ---
 
 # Who actually said which lines attributed to the Dubai room account, given that it carries both Michael Bruck's and a second in-room speaker's audio?

@@ -37,4 +37,4 @@ It reconciles Janus's data-sovereignty and per-country regulatory requirements w
 
 ## Sources
 
-- [[2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`
+- [[sources/meetings/2026-06-04-catch-up-am|2026-06-04-catch-up-am]] — `sources/meetings/2026-06-04-catch-up-am.md`

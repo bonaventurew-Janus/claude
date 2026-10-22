@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-08-27-certification-programme-ceo-sync]
-related: [keppel-key-account, keppel-partnership, janus-digital-singapore, implementation-path-beats-platform-demo-in-real-assets-ai-sales]
+related: [keppel-key-account, keppel-partnership, janus-digital-singapore, implementation-path-beats-platform-demo-in-real-assets-ai-sales, keppel]
 confidence: high
 ---
 

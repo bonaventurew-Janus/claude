@@ -38,4 +38,4 @@ The counterparty's asset registers are uneven across the estate and their retail
 
 ## Sources
 
-- [[2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
+- [[sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch|2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`

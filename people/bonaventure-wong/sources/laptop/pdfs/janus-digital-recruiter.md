@@ -269,13 +269,13 @@ For candidates this means joining a company where AI is the operating fabric of 
 
 LEADERSHIP
 
-Leadership grounded in tier-one 2026-06-09-finance and deep tech
+Leadership grounded in tier-one finance and deep tech
 
 
 
 How the team is built
 
-Senior leaders and engineers drawn from institutional 2026-06-09-finance and infrastructure engineering, working close to the problem. The company hires for judgement and domain depth, then amplifies both with its own agentic tooling.
+Senior leaders and engineers drawn from institutional finance and infrastructure engineering, working close to the problem. The company hires for judgement and domain depth, then amplifies both with its own agentic tooling.
 
 
 
@@ -309,7 +309,7 @@ The built environment is where energy, cost and quality of life converge. The wo
 
 Senior, deep-domain colleagues
 
-Leadership and teams drawn from tier-one 2026-06-09-finance and infrastructure engineering, working close to the problem.
+Leadership and teams drawn from tier-one finance and infrastructure engineering, working close to the problem.
 
 
 

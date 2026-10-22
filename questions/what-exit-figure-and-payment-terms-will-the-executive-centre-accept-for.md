@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:27:53.090044+00:00"
 captured_by: bonaventure-wong
 raised_by: ann-greed
 sources: [2026-08-12-executive-centre-lease-exit-landlord-counsel]
-related: []
+related: [the-executive-centre]
 ---
 
 # What exit figure and payment terms will The Executive Centre accept for the unoccupied Dubai office, and how will the USD 122,000 deposit already paid be applied against them?

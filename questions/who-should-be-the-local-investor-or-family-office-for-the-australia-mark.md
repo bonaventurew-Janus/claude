@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:07.958299+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call]
-related: []
+related: [reuben-brothers]
 ---
 
 # Who should be the local investor or family office for the Australia market?

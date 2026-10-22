@@ -19,4 +19,4 @@ Its relevance to Janus is as a candidate artifact for the team's AI work rather 
 
 ## Sources
 
-- [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[sources/meetings/2026-04-29-joyce-call|2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`

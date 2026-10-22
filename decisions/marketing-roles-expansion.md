@@ -18,7 +18,7 @@ confidence: high
 
 ## Decision
 
-Approve hiring of two senior marketing roles with analyst/2026-06-09-finance/ops/tech expertise prioritizing UK talent pool, with Singapore as primary placement and India as secondary option.
+Approve hiring of two senior marketing roles with analyst/finance/ops/tech expertise prioritizing UK talent pool, with Singapore as primary placement and India as secondary option.
 
 ## Why
 
@@ -38,4 +38,4 @@ Pure marketing expertise insufficient; roles must articulate C-suite strategy, u
 
 ## Sources
 
-- [[2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`
+- [[sources/meetings/2026-06-10-strategic-planning-marketing-recruitment|2026-06-10-strategic-planning-marketing-recruitment]] — `sources/meetings/2026-06-10-strategic-planning-marketing-recruitment.md`

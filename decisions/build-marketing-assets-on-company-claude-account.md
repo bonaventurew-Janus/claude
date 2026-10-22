@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md]
-related: [bonaventure-wong, andrew-soane, claude, 2026-04-09-ceo-marketing-onboarding-jll-positioning]
+related: [bonaventure-wong, andrew-soane, claude, 2026-04-09-ceo-marketing-onboarding-jll-positioning, claude-projects]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Claude projects cannot be moved between a personal account and a company account
 
 ## Sources
 
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

@@ -38,4 +38,4 @@ Splitting into development versus working-capital buckets lets the team track ex
 
 ## Sources
 
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

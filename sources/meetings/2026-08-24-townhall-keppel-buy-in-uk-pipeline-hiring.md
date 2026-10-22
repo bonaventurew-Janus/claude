@@ -21,7 +21,7 @@ decisions: [position-janus-as-ai-and-data-company-not-proptech, keppel-market-se
 action_items_count: 8
 confidence_overall: medium
 original_title: Townhall
-related: [2026-08-20-keppel-janus-partnership-nda-poc]
+related: [2026-08-20-keppel-janus-partnership-nda-poc, keppel, fireflies]
 people_review: pending
 participant_emails: [michaelb@janusd.com, spikez@janusd.com, emmam@janusd.com, jona@janusd.com]
 ---

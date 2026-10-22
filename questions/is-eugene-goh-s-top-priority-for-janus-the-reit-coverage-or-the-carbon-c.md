@@ -9,14 +9,14 @@ captured_at: "2026-10-01T01:13:56.702840+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: []
+related: [pathfin]
 ---
 
 # Is Eugene Goh's top priority for Janus the REIT coverage, or the carbon-credit and sustainable-finance work?
 
 ## Context
 
-MAS sent Janus the Pathfin.AI form through Eugene Goh. Janus has a lot of REIT material it could lead with, but the conversation that got MAS's attention also touched sustainable 2026-06-09-finance and carbon credits. The meeting could not settle which of the two MAS actually wants. It decides which Janus capability is put in front of the regulator and therefore which client reference has to be landed first - a REIT manager, or a sustainability-side counterparty. Getting it wrong sends Janus chasing the wrong first client and building the wrong November showcase.
+MAS sent Janus the Pathfin.AI form through Eugene Goh. Janus has a lot of REIT material it could lead with, but the conversation that got MAS's attention also touched sustainable finance and carbon credits. The meeting could not settle which of the two MAS actually wants. It decides which Janus capability is put in front of the regulator and therefore which client reference has to be landed first - a REIT manager, or a sustainability-side counterparty. Getting it wrong sends Janus chasing the wrong first client and building the wrong November showcase.
 
 ## Why This Matters
 

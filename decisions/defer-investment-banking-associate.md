@@ -43,4 +43,4 @@ Bonaventure judged the role nice-to-have rather than must-have at this stage and
 
 ## Sources
 
-- [[2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
+- [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-28T13:20:43.919822+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-08-ai-native-ceo-m93gj0]
-related: []
+related: [fireflies]
 ---
 
 # Which of the two voices sharing the 'Jehad Altoutou' Fireflies label said what - Jehad Altoutou or Michael Bruck?

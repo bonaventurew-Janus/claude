@@ -21,7 +21,7 @@ decisions: [present-900m-as-capital-uplift, persagy-operating-layer-janus-financ
 action_items_count: 10
 confidence_overall: high
 original_title: "ADIA / Wanda: Persegi deck, capital uplift and ESG reporting"
-related: [2026-05-22-bonaventure-andrew]
+related: [2026-05-22-bonaventure-andrew, adia, wanda, persagy, digital-twin, claude]
 child_meetings: [2026-05-22-bonaventure-andrew]
 people_review: pending
 speaker_resolution: unresolved
@@ -163,7 +163,7 @@ Bonaventure Wong and Andrew Soane walked through the two halves of the combined 
 
 - The $900M in the deck is capital-valuation uplift derived from the capitalisation rate, not portfolio savings; the actual operating savings are 213M yuan, about $46M. (stated by @andrew-soane)
 - At 90 days into the Wanda deployment the pilot has produced roughly 10% savings on HVAC and chillers, a high equipment risk detection rate, and a large reduction in reporting time. (stated by @andrew-soane)
-- Persagy's deployment started in MEP and PLC but is scoped to run across Wanda's whole value chain, including leasing, 2026-06-09-finance, budget, rent and risk control, via AI agents talking to existing and legacy systems. (stated by @andrew-soane)
+- Persagy's deployment started in MEP and PLC but is scoped to run across Wanda's whole value chain, including leasing, finance, budget, rent and risk control, via AI agents talking to existing and legacy systems. (stated by @andrew-soane)
 - A building ontology is reusable across buildings, so each deployment adds to a larger shared ontology rather than starting from scratch. (stated by @bonaventure-wong; confidence: medium)
 - Investment committees and LPs care about ESG because of reporting and compliance obligations — including sovereign-fund and Paris Accord commitments — rather than because they manage sustainability directly. (stated by @bonaventure-wong)
 - Quarterly or slower reporting cadence left Middle East operators reacting to stale information during the energy crisis, when the decisions available were hedging and forward electricity purchasing. (stated by @bonaventure-wong; confidence: medium)
@@ -215,13 +215,9 @@ Bonaventure Wong and Andrew Soane walked through the two halves of the combined 
 - dedicated-follow-up: [[2026-05-22-bonaventure-andrew]] — Bonaventure deferred the staging, phasing and marketing resourcing discussion to his return on Friday, which is 2026-05-22
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Rosa: could be more than one person; candidates: `rosa`, `rosa-wu`. Inferred surname 'wu' is never said in the transcript.
-- Euclid Wong: inferred from context; currently `euclid-wong`. Inferred name verified in transcript.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Rosa Wu: not confirmed by the transcript (inferred surname 'wu' is never said in the transcript); candidates: `rosa`, `rosa-wu`.
 
 ---
 

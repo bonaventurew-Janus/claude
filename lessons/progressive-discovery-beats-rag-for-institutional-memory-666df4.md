@@ -10,7 +10,7 @@ departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: michael-bruck
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: [institutional-memory-wiki, prime-radiant, markdown-llm-wiki-over-rag-for-institutional-memory]
+related: [institutional-memory-wiki, prime-radiant, markdown-llm-wiki-over-rag-for-institutional-memory, claude]
 confidence: high
 ---
 

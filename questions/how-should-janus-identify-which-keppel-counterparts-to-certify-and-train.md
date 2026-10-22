@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:21.026537+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]
-related: []
+related: [keppel]
 ---
 
 # How should Janus identify which Keppel counterparts to certify and train, and how far should it go into supporting Keppel's own hiring and internal mobility?

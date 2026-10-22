@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:17:01.291157+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
-related: []
+related: [airwallex]
 ---
 
 # How would Airwallex's move into AI work with Janus's own stack, particularly for accounting?

@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:28:00.839321+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-09-11-pj-platform-design-call-abandoned.md]
-related: [2026-09-11-pj-platform-design-call-abandoned]
+related: [2026-09-11-pj-platform-design-call-abandoned, fireflies]
 ---
 
 # Should the Dubai meeting rooms keep their own Fireflies and Google accounts, or should every recording run under the account of the person who scheduled the meeting?

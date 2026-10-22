@@ -38,4 +38,4 @@ Avoids messaging that current employees need retraining for new AI tools. Instea
 
 ## Sources
 
-- [[2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`
+- [[sources/meetings/2026-06-03-emma-mccall|2026-06-03-emma-mccall]] — `sources/meetings/2026-06-03-emma-mccall.md`

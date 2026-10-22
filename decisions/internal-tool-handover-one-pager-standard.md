@@ -39,4 +39,4 @@ Bonaventure ruled that the leave bot is an application, not infrastructure, so t
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

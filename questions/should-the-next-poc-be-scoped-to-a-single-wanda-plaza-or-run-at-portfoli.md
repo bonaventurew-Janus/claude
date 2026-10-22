@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: []
+related: [wanda]
 ---
 
 # Should the next POC be scoped to a single Wanda Plaza or run at portfolio level?

@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:22:12.785489+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
-related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]
+related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, keppel]
 ---
 
 # What does Janus earn when it introduces retrofit and capital deals to Keppel, as distinct from the platform outcome split?

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:26.278728+00:00"
 captured_by: bonaventure-wong
 raised_by: brian-mort
 sources: [2026-04-08-cco-interview-brian-mort-first-round]
-related: []
+related: [digital-twin]
 ---
 
 # Over what period and on what basis should outcome-based Delta revenue be recognised on the balance sheet, and how confident are clients really about writing an outcome-linked cheque of that size?
@@ -28,7 +28,7 @@ Revenue recognition timing drives the credibility of the ARR figures used with p
 
 ## Expected Answer
 
-A 2026-06-09-finance policy position, ideally reviewed externally, setting out the recognition trigger and period for Delta-based revenue, plus evidence of signed client appetite beyond the Singapore reference.
+A finance policy position, ideally reviewed externally, setting out the recognition trigger and period for Delta-based revenue, plus evidence of signed client appetite beyond the Singapore reference.
 
 ## Answer
 

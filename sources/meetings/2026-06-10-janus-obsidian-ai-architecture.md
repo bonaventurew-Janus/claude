@@ -31,6 +31,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 3
 digest_body_sha: 16dc35842257a772
+related: [obsidian]
 ---
 
 # Janus Obsidian AI Architecture
@@ -44,7 +45,7 @@ digest_body_sha: 16dc35842257a772
 
 ## Summary
 
-An unidentified host (Speaker 1, who presents as the company's super admin but is never named in the transcript) walked a visitor (Speaker 2) through Janus's Obsidian-based knowledge architecture, presented as a breakthrough because the vault has moved from individual note-taking to a shared departmental knowledge base that staff in Brazil, Singapore and Japan would all draw on while receiving content shaped to their own learning path. Two durable choices were restated: the vault runs as enterprise/corporate rather than individual, and the go-to-market programme is deliberately called certification — connecting and monitoring people already doing the job — rather than training. The incoming CTO was named as owner of the permission and authentication layer, which matters because the host currently sees everything as super admin and because the visitor could not even open the global employee handbook link shared on Slack. Commercial framing centred on agent-as-a-service sold externally in roughly twelve months and on a credit-rating-style data rating (targeting AAA) as the answer to 'how are you different from any other AI vendor', with Keppel and Temasek usage cited as the credibility base and Singapore named as a plausible sponsor of the rating idea. Operationally, marketing already runs on six agents that watch government sites and draft reports for LinkedIn, 2026-06-09-finance runs a real-time budget with no board audits, and the HR screening engine was iterated after the visitor went through it as a guinea pig, with a human judgement step deliberately retained. Left open: what customers will pay for the bespoke dashboard, the legal position on recording people, how agent output accuracy is assured against ISO and policy parameters, and whether the Shangri-La head-of-engineering introduction lands. The blocking dependency named was the sister company's manuals — translated into English but not yet uploaded — which the engineering certification programme is waiting on.
+An unidentified host (Speaker 1, who presents as the company's super admin but is never named in the transcript) walked a visitor (Speaker 2) through Janus's Obsidian-based knowledge architecture, presented as a breakthrough because the vault has moved from individual note-taking to a shared departmental knowledge base that staff in Brazil, Singapore and Japan would all draw on while receiving content shaped to their own learning path. Two durable choices were restated: the vault runs as enterprise/corporate rather than individual, and the go-to-market programme is deliberately called certification — connecting and monitoring people already doing the job — rather than training. The incoming CTO was named as owner of the permission and authentication layer, which matters because the host currently sees everything as super admin and because the visitor could not even open the global employee handbook link shared on Slack. Commercial framing centred on agent-as-a-service sold externally in roughly twelve months and on a credit-rating-style data rating (targeting AAA) as the answer to 'how are you different from any other AI vendor', with Keppel and Temasek usage cited as the credibility base and Singapore named as a plausible sponsor of the rating idea. Operationally, marketing already runs on six agents that watch government sites and draft reports for LinkedIn, finance runs a real-time budget with no board audits, and the HR screening engine was iterated after the visitor went through it as a guinea pig, with a human judgement step deliberately retained. Left open: what customers will pay for the bespoke dashboard, the legal position on recording people, how agent output accuracy is assured against ISO and policy parameters, and whether the Shangri-La head-of-engineering introduction lands. The blocking dependency named was the sister company's manuals — translated into English but not yet uploaded — which the engineering certification programme is waiting on.
 
 ## Decisions
 
@@ -136,13 +137,10 @@ An unidentified host (Speaker 1, who presents as the company's super admin but i
 - Person: [[michael-bruck]] — referred to only by first name as the person in charge of the AI office whose team evaluates and sandboxes every tool; matched to the roster's AI Office curator, not to a spoken surname — verify before relying on this link
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Speaker 1: not identified. No name in the speaker label.
-- Speaker 2: not identified. No name in the speaker label.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Speaker 1: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
+- Speaker 2: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
 
 ---
 

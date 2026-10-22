@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: andrey-timokhov
 sources: [2026-05-25-it-meeting]
-related: [it-ops, ai-office, hr]
+related: [it-ops, ai-office, hr, slack]
 confidence: high
 ---
 

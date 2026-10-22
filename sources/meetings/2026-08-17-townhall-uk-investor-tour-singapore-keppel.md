@@ -22,6 +22,7 @@ action_items_count: 2
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+related: [keppel]
 ---
 
 # Company Townhall: UK Investor Tour and Singapore Keppel Push

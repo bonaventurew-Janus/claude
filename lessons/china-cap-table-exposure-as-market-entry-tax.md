@@ -22,7 +22,7 @@ The decoupling from the China cap table was driven by geopolitics rather than by
 
 ## Why it matters
 
-It reframes ownership structure as a go-to-market variable rather than a 2026-06-09-finance variable. For any Janus entity, fund, or partner structure, the question 'who is on the cap table and which camp does that put us in' has to be answered before market selection, not after, because the cost shows up as worse terms on every deal rather than as an outright block.
+It reframes ownership structure as a go-to-market variable rather than a finance variable. For any Janus entity, fund, or partner structure, the question 'who is on the cap table and which camp does that put us in' has to be answered before market selection, not after, because the cost shows up as worse terms on every deal rather than as an outright block.
 
 ## The pattern
 

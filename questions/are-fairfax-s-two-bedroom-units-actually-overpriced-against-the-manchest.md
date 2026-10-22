@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.530359+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-06-10-round-hill-fairfax-noi-proposal-review]
-related: []
+related: [fairfax, allsop, round-hill]
 updated: 2026-10-02
 resolved_at: 2026-10-02
 resolved_by: evolution-pass

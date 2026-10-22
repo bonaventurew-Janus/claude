@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:27.009324+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-06-08-ai-native-ceo]
-related: []
+related: [lucena]
 ---
 
 # How should Lucena's large file directory be ingested selectively so the knowledge base captures the pertinent information without replicating every file?

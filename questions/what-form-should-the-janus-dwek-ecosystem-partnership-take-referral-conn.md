@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:22:39.036162+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-25-dwek-partnership-uk-investment-pitch]
-related: []
+related: [dwek]
 ---
 
 # What form should the Janus-Dwek ecosystem partnership take: referral, connecting Dwek's retrofit and IoT installations to the Janus model, or Dwek operating assets on Janus technology?

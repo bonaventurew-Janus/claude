@@ -40,4 +40,4 @@ REITs are motivated by margin erosion from government taxes and asset growth, no
 
 ## Sources
 
-- [[2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly|2026-06-16-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md`

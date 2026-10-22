@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:13.736941+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: []
+related: [hong-leong]
 updated: 2026-10-02
 resolved_at: 2026-10-02
 resolved_by: evolution-pass

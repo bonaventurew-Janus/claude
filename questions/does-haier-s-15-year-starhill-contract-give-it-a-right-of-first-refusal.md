@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:10.843751+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]
-related: []
+related: [haier, starhill]
 ---
 
 # Does Haier's 15-year Starhill contract give it a right of first refusal over Starhill's Malaysia and Australia assets?

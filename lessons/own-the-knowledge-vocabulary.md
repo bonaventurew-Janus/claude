@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
-related: [janus-real-asset-intelligence, brand-pillars-message-house, janus-digital-rebrand]
+related: [janus-real-asset-intelligence, brand-pillars-message-house, janus-digital-rebrand, palantir]
 confidence: high
 people_review: pending
 ---

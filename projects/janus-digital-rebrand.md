@@ -44,12 +44,12 @@ As of 2026-06-19, active. On 2026-06-17 Bonaventure Wong and Andrew Soane review
 
 ## Sources
 
-- [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
-- [[janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
-- [[skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
-- [[skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`
-- [[template]] — `people/bonaventure-wong/sources/laptop/html/template.md`
-- [[template-2]] — `people/bonaventure-wong/sources/laptop/html/template-2.md`
-- [[2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
-- [[2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
-- [[2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`
+- [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26|janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
+- [[people/bonaventure-wong/sources/laptop/notes/skill-3|skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
+- [[people/bonaventure-wong/sources/laptop/notes/skill-2|skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`
+- [[people/bonaventure-wong/sources/laptop/html/template|template]] — `people/bonaventure-wong/sources/laptop/html/template.md`
+- [[people/bonaventure-wong/sources/laptop/html/template-2|template-2]] — `people/bonaventure-wong/sources/laptop/html/template-2.md`
+- [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
+- [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`
+- [[sources/meetings/2026-06-10-druul-creative-presentation|2026-06-10-druul-creative-presentation]] — `sources/meetings/2026-06-10-druul-creative-presentation.md`

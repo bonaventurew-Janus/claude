@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:30.594203+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-27-marketing-ceo-go-to-market-sync]
-related: []
+related: [roundhill]
 ---
 
 # Would Roundhill/Michael Bruck and the Roger Reuben side work together if both became clients?

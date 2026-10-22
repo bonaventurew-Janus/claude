@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-15-marketing-ceo-jv-poc-sales-enablement]
-related: [oue, singapore-market-entry, brand-pillars-message-house]
+related: [oue, singapore-market-entry, brand-pillars-message-house, green-mark]
 confidence: high
 ---
 

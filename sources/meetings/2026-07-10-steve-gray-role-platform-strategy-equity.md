@@ -21,6 +21,7 @@ decisions: [outcome-based-revenue-split-with-asset-owners, free-platform-access-
 action_items_count: 2
 confidence_overall: high
 original_title: VC meeting with Steve Gray
+related: [tencent]
 ---
 
 # Steve Gray Role, Platform Strategy and Equity

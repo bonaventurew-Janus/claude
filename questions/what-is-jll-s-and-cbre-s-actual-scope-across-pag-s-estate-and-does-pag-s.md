@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:46.191863+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-09-pag-singapore-poc-process-next-steps]
-related: []
+related: [cbre]
 ---
 
 # What is JLL's and CBRE's actual scope across PAG's estate, and does PAG's stated 5,000-person facility-management headcount sit in-house or with those outsourced providers?

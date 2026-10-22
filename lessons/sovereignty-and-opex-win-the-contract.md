@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
-related: [entity-scoped-financial-disclosure, deprioritise-keppel-focus-oue-phe-cook, singapore-poc-programme]
+related: [entity-scoped-financial-disclosure, deprioritise-keppel-focus-oue-phe-cook, singapore-poc-programme, keppel]
 confidence: high
 ---
 

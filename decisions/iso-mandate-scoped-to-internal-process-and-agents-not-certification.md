@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
-related: []
+related: [iso-programme, iso-9001]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ The interviewer closed this option explicitly when the candidate asked whether t
 
 ## Sources
 
-- [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
+- [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`

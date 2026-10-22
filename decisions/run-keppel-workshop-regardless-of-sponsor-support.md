@@ -4,12 +4,12 @@ title: "Run the Keppel workshop with or without Wong Liang Kit's sponsorship"
 slug: run-keppel-workshop-regardless-of-sponsor-support
 created: 2026-05-25
 updated: 2026-05-25
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
 sources: [2026-05-25-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Rosa warned that without Wong Liang Kit's backing the workshop drops to a ground
 
 ## Sources
 
-- [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

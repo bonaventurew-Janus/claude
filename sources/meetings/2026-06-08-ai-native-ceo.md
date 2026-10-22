@@ -28,6 +28,7 @@ meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 people_review: pending
+related: [ai-native, keppel, prime-radiant]
 ---
 
 # CEO AI-Native Onboarding and Keppel Provenance

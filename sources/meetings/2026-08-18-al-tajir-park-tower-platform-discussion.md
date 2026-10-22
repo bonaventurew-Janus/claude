@@ -22,6 +22,7 @@ action_items_count: 5
 confidence_overall: medium
 original_title: "Janus Digital & Al Tajir Group: Park Tower discussion"
 people_review: pending
+related: [al-tajir-group]
 ---
 
 # Al Tajir Park Tower Platform Discussion

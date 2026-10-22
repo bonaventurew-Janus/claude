@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-05-25-townhall-singapore-launch-ai-tooling]
-related: [asana-not-ai-tool-excluded-from-registry, tool-evaluation-gate-before-adoption]
+related: [asana-not-ai-tool-excluded-from-registry, tool-evaluation-gate-before-adoption, asana]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ The Asana board was already populated for Singapore, so re-platforming mid-deplo
 
 ## Sources
 
-- [[2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`

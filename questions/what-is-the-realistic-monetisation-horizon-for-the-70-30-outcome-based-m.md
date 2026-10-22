@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:35.229694+00:00"
 captured_by: bonaventure-wong
 raised_by: ivan-seah
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: []
+related: [outcome-based-model, keppel]
 ---
 
 # What is the realistic monetisation horizon for the 70/30 outcome-based model in Singapore - the one to two years Ivan expects, or the six months or less Bonaventure argues?
@@ -28,7 +28,7 @@ The answer drives the commercial target, the compensation and incentive design f
 
 ## Expected Answer
 
-A modelled revenue timeline from the Keppel South Central POC through to outcome-based billing, agreed between Bonaventure, Joyce Woo and 2026-06-09-finance.
+A modelled revenue timeline from the Keppel South Central POC through to outcome-based billing, agreed between Bonaventure, Joyce Woo and finance.
 
 ## Answer
 

@@ -38,4 +38,4 @@ Singapore is the furthest-along opportunity and a clean place to line up securit
 
 ## Sources
 
-- [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
+- [[sources/meetings/2026-05-11-townhall|2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

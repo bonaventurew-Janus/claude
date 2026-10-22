@@ -42,7 +42,7 @@ As of 2026-02-17, planning / early active. Rosa Wu flagged, after discussion wit
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 
 ---
 

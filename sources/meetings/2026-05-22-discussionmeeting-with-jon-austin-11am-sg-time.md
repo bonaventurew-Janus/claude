@@ -16,7 +16,7 @@ task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
 parser_version: 5
 summary: "Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono Austin, a Singapore-based CTO with an AWS and financial-services background"
-topics: [cto-hiring, 2026-05-05-singapore-market, edge-infrastructure, data-ownership, federation-of-models, regulatory-compliance, go-to-market, platform-architecture]
+topics: [cto-hiring, singapore-market, edge-infrastructure, data-ownership, federation-of-models, regulatory-compliance, go-to-market, platform-architecture]
 decisions: []
 action_items_count: 1
 confidence_overall: high
@@ -83,7 +83,7 @@ Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono A
 ## Topics
 
 - cto-hiring
-- 2026-05-05-singapore-market
+- singapore-market
 - edge-infrastructure
 - data-ownership
 - federation-of-models

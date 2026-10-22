@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:49.420163+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
-related: []
+related: [vacuum-labs]
 ---
 
 # Should the offshore engineering and delivery team be hosted in a dedicated tech hub, and where should it be?

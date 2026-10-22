@@ -38,4 +38,4 @@ Counting cross-border introductions as Singapore P&L would create structural pro
 
 ## Sources
 
-- [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
+- [[sources/meetings/2026-05-06-singapore|2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`

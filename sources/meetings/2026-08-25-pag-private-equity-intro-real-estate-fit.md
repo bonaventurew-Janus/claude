@@ -21,7 +21,7 @@ decisions: [start-pag-engagement-with-singapore-portfolio]
 action_items_count: 3
 confidence_overall: medium
 original_title: "Aug 25, 12:13 PM"
-related: [2026-09-08-pag-real-assets-ai-platform-intro]
+related: [2026-09-08-pag-real-assets-ai-platform-intro, wanda]
 child_meetings: [2026-09-08-pag-real-assets-ai-platform-intro]
 people_review: pending
 ---

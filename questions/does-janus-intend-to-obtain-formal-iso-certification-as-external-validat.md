@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:59.687686+00:00"
 captured_by: bonaventure-wong
 raised_by: fawad-mahmood
 sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
-related: []
+related: [iso-certification]
 ---
 
 # Does Janus intend to obtain formal ISO certification as external validation, or only internal conformance without a certificate?

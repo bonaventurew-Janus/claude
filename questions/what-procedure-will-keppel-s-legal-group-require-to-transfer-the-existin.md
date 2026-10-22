@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:37.752067+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-08-03-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel, persagy]
 ---
 
 # What procedure will Keppel's legal group require to transfer the existing agreement from Persagy to Janus, and will Janus accept it?

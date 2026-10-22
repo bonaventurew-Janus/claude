@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:14.285221+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: []
+related: [keppel-partnership, keppel]
 ---
 
 # Who is responsible for business development in the Keppel partnership, and will the relationship be exclusive?

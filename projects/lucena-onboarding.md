@@ -41,7 +41,7 @@ Onboard Lucena (a Janus client) onto Janus's AI-native working systems across th
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 
 ---
 

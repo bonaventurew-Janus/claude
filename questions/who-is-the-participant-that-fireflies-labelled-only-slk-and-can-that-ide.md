@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:14.609788+00:00"
 captured_by: bonaventure-wong
 raised_by: euclid-wong
 sources: [2025-12-08-janus-digital-transition-singapore-sync]
-related: []
+related: [fireflies]
 ---
 
 # Who is the participant that Fireflies labelled only 'SLK', and can that identity be confirmed before tasks are assigned from this meeting?

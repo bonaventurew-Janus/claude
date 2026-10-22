@@ -21,7 +21,7 @@ decisions: [keppel-ip-boundary-documented-in-contract, keppel-poc-documented-aga
 action_items_count: 5
 confidence_overall: medium
 original_title: CTO update
-related: [2026-09-01-cto-update, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
+related: [2026-09-01-cto-update, 2026-09-07-ceo-roundtable-poc-and-knowledge-bank, keppel-poc, keppel]
 parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 child_meetings: [2026-09-01-cto-update]
 people_review: pending

@@ -4,12 +4,12 @@ title: "Book the Wonder project in the UAE entity and keep UAE allocations in th
 slug: book-wonder-project-revenue-in-uae-entity
 created: 2026-07-10
 updated: 2026-09-24
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: [book-500-mall-contract-in-uae-entity, ann-greed]
+related: [book-500-mall-contract-in-uae-entity, ann-greed, wonder]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -40,4 +40,4 @@ The UAE company is intended to be wholly owned by the holding company and to car
 
 ## Sources
 
-- [[2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`
+- [[sources/meetings/2026-07-10-finance-budget-entity-structure-review|2026-07-10-finance-budget-entity-structure-review]] — `sources/meetings/2026-07-10-finance-budget-entity-structure-review.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:19.320604+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan]
-related: []
+related: [cbre]
 ---
 
 # Which counterparties and individuals do the garbled transcript labels actually refer to, and can the Fireflies vocabulary be corrected so the graph does not create wrong entities?

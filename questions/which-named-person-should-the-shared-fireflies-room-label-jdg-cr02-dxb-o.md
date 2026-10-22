@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:19:20.629004+00:00"
 captured_by: bonaventure-wong
 raised_by: steve-gray
 sources: [2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]
-related: []
+related: [fireflies]
 ---
 
 # Which named person should the shared Fireflies room label 'jdg-cr02 DXB Office' resolve to for each recording, and should Janus require named per-speaker Fireflies profiles for meetings held from Dubai conference rooms?

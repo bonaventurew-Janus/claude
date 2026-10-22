@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-09-01-marketing-ceo-south-point-poc-collateral]
-related: [autonomously-over-agentic-ai, south-point-poc]
+related: [autonomously-over-agentic-ai, south-point-poc, agentic-ai]
 confidence: high
 ---
 

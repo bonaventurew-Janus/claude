@@ -39,5 +39,5 @@ It underpins the credibility of Janus's BIM/digital-twin certification work (e.g
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
-- [[2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
+- [[sources/meetings/2026-06-05-stanley|2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

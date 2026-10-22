@@ -32,6 +32,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 2
 digest_body_sha: 84a288f24b8cb1a5
+related: [singapore-market-entry]
 ---
 
 # Singapore Market Entry Readiness Review
@@ -62,13 +63,13 @@ The Global CEO walked the Singapore country lead line-by-line through the market
 ## Action items
 
 - [ ] @Speaker 1 (Singapore country lead, unidentified) Invite Ann Greed to the market-entry tracker and hand her the Finance workstream (raised by @bonaventure-wong; owner confidence: low)
-  - Why: Ann Greed owns Finance for the Singapore market entry but is not yet on the tracker, so the 2026-06-09-finance lines cannot be assigned or chased. The CEO wants the checklist to serve as her brief.
+  - Why: Ann Greed owns Finance for the Singapore market entry but is not yet on the tracker, so the finance lines cannot be assigned or chased. The CEO wants the checklist to serve as her brief.
   - Definition of done: Ann Greed has accepted the tracker invite and the Finance items, including expense management and budget projections, are assigned to her.
   - Depends / related: Depends on Ann Greed accepting the invite. Sits under the Singapore market-entry readiness checklist alongside the department-owner re-mapping.
   - Owner reasoning: Direct delegation from the CEO to the Singapore-side speaker, who is the one operating the tracker and reported that adding Ann produced an invite prompt. The task is unambiguously the local lead's, but Fireflies labelled the voices Speaker 1/2/3 so the owner cannot be bound to a roster slug.
   - Parent task hint: Singapore market-entry readiness checklist
   - Related existing tasks: Singapore market-entry readiness checklist, Expense management policy
-  - Dedupe search terms: ann greed, 2026-06-09-finance workstream, expense management, market-entry tracker, budget projections
+  - Dedupe search terms: ann greed, finance workstream, expense management, market-entry tracker, budget projections
   - Evidence: Speaker 2: But do invite her and let her use this as a guide and then that way.
 - [ ] @Speaker 1 (Singapore country lead, unidentified) Re-map market-entry checklist items to the agreed department owners (raised by @bonaventure-wong; owner confidence: low)
   - Why: The checklist had items filed under the wrong function and employment contracts duplicated across Legal and HR, which would create overlapping ownership the moment department heads are invited in.
@@ -236,13 +237,10 @@ The Global CEO walked the Singapore country lead line-by-line through the market
 - Concept candidate: Market Entry Readiness Checklist — the artifact the entire meeting works through — the per-department list of what must be delivered into a local entity
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Speaker 1: not identified. No name in the speaker label.
-- Speaker 3: not identified. No name in the speaker label.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- Speaker 1: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
+- Speaker 3: not confirmed by the transcript (no name in the speaker label); candidates: no matching page.
 
 ---
 

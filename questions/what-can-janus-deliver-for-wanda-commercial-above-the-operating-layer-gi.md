@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
 raised_by: victor-chu
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: []
+related: [wanda-commercial]
 ---
 
 # What can Janus deliver for Wanda Commercial above the operating layer, given that the operator sees no real benefit in real-time NOI?

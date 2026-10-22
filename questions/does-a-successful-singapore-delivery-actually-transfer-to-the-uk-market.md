@@ -9,7 +9,7 @@ captured_at: "2026-09-30T04:13:43.043639+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
-related: []
+related: [uk-market]
 ---
 
 # Does a successful Singapore delivery actually transfer to the UK market, or only to other Asian markets?

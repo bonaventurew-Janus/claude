@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-01-townhall]
-related: [relocation-requirement-throttles-hiring-quality, singapore-market-access-gated-on-local-shareholding, local-entity-decoupling-opens-sensitive-buyers]
+related: [relocation-requirement-throttles-hiring-quality, singapore-market-access-gated-on-local-shareholding, local-entity-decoupling-opens-sensitive-buyers, data-sovereignty]
 confidence: high
 ---
 

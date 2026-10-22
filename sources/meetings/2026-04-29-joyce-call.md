@@ -24,6 +24,7 @@ confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-04-29-joyce-call.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 people_review: pending
+related: [singapore-market, iso-9001]
 ---
 
 # Joyce call

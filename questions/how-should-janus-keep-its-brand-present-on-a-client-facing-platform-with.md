@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:24.993424+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-21-marketing-brand-positioning-messaging]
-related: []
+related: [keppel]
 ---
 
 # How should Janus keep its brand present on a client-facing platform without sitting in front of the client's own brand?

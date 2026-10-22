@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.905756+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy]
-related: []
+related: [fairfax, keppel]
 ---
 
 # What occupancy threshold must a building reach - 50% or 80% - before the Janus platform can demonstrably optimise and protect its operating expenditure?

@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:46:09.208302+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-janus-obsidian-ai-architecture]
-related: []
+related: [data-rating]
 ---
 
 # How is the accuracy of agent-generated output verified against the governance, policy and ISO parameters it is supposed to respect?

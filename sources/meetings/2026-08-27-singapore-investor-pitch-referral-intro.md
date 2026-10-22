@@ -103,7 +103,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - Green Mark recertification currently happens only every five years; Bonaventure argues Janus could deliver monthly certification and that the standard should move there. (stated by @bonaventure-wong; confidence: medium)
 - The current raise is a single $5m round earmarked for operating spend - building the Singapore team and executing POCs - with two participation buckets, one carrying roughly a 20% return and an exit inside one year, and larger tickets able to stay in longer. (stated by @bonaventure-wong; confidence: medium)
 - The JLL Global CEO has agreed in principle to a proof of concept but wants it in London rather than Singapore, and Bonaventure is still trying to move it. (stated by @bonaventure-wong; confidence: medium)
-- Janus runs global 2026-06-09-finance - cash flow, payroll, cash management, treasury - with a single person by integrating the third-party portals, offered as evidence of the AI-native operating model. (stated by @bonaventure-wong; confidence: medium)
+- Janus runs global finance - cash flow, payroll, cash management, treasury - with a single person by integrating the third-party portals, offered as evidence of the AI-native operating model. (stated by @bonaventure-wong; confidence: medium)
 
 ## Open questions
 

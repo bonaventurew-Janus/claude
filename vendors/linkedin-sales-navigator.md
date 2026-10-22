@@ -19,4 +19,4 @@ The tool was discussed as part of the demand-generation tooling for the [[singap
 
 ## Sources
 
-- [[2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
+- [[sources/meetings/2026-05-18-marketing-ceo|2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`

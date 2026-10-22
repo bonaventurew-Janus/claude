@@ -6,11 +6,11 @@ created: 2026-06-29
 updated: 2026-06-29
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-06-29-townhall-keppel-win-global-rollout]
-related: [keppel, keppel-key-account]
+related: [keppel, keppel-key-account, data-sovereignty, anthropic]
 confidence: high
 ---
 

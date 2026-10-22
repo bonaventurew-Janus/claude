@@ -23,6 +23,7 @@ confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-05-19-iso-discussion.md
 canonicalized_at: "2026-07-15T11:16:10Z"
 non_person_attendees: [fireflies-notetaker]
+related: [ai-management-system]
 ---
 
 # ISO Discussion
@@ -57,7 +58,7 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 
 ## 🏔️ Long horizon
 
-- Build process documentation department-by-department with departmental, owner-specific skills rather than one general set, since each department (engineering/AI-native, 2026-06-09-finance/precise, marketing/in-between) thinks differently. (owner: @bonaventure-wong; horizon: weeks)
+- Build process documentation department-by-department with departmental, owner-specific skills rather than one general set, since each department (engineering/AI-native, finance/precise, marketing/in-between) thinks differently. (owner: @bonaventure-wong; horizon: weeks)
 - Get every department through stage one (source) and then progress everyone gate by gate until the full AI management system is built, with weekly pushdown pressure to deliver. (owner: @bonaventure-wong; horizon: quarter)
 - Lock down the process/management system before the trainer (PJ Rosen) comes on and before hiring more people, building Enterprise Institutional Products with fail-safe basics like naming conventions for when AI is unavailable. (owner: @bonaventure-wong; horizon: quarter)
 
@@ -83,7 +84,7 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 ## Tool mentions
 
 - [[slack]] — proposed as the standard rich source whose metadata (user identity, time, date, AI summary) feeds process input
-- [[airwallex]] — cited as a 2026-06-09-finance source to extract richer information from, beyond single-line expense data
+- [[airwallex]] — cited as a finance source to extract richer information from, beyond single-line expense data
 
 ## Topics
 
@@ -99,13 +100,13 @@ Bonaventure and Simon reviewed progress on the ISO AI management system, where S
 ## Related
 
 - Vendor: [[slack]] — proposed standardized source for process inputs
-- Vendor: [[airwallex]] — named as a 2026-06-09-finance data source to enrich
+- Vendor: [[airwallex]] — named as a finance data source to enrich
 - Person: [[pj-rosen]] — Rosa, the trainer chosen as the pilot for the source-first approach
 - Person: [[michael-bruck]] — technical lead who met with Simon and found the material hard to understand
 - Person: [[jehad-altoutou]] — AI-native builder discussed for creating cross-department flow charts and skills
 - Department: [[engineering]] — cited as the most AI-native/different department
-- Department: [[2026-06-09-finance]] — cited as the more precise department
-- Department: [[marketing]] — cited as in between engineering and 2026-06-09-finance
+- Department: [[finance]] — cited as the more precise department
+- Department: [[marketing]] — cited as in between engineering and finance
 
 ---
 

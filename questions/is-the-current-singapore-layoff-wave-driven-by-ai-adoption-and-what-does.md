@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:02.593782+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-07-advisor-market-contingency-tech-org-design]
-related: []
+related: [ai-native]
 ---
 
 # Is the current Singapore layoff wave driven by AI adoption, and what does that imply for hiring and for the company's own positioning there?

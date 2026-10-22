@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:16:40.740147+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-09-greece-market-entry-christos-vlachos]
-related: []
+related: [lippo]
 ---
 
 # Which counterparties in Greece and the surrounding European markets are credible partners, and which should be avoided?

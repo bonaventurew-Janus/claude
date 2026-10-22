@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:31.440138+00:00"
 captured_by: bonaventure-wong
 raised_by: matthew-lai
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [keppel]
 ---
 
 # How should janusd structure and monetize the bespoke client knowledge it accumulates - the vault or banking model with provenance and auditing - so it becomes a capitalized asset rather than a delivery by-product?

@@ -9,7 +9,7 @@ status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
 sources: [2026-05-18-ai-native-ceo]
-related: [github-synced-knowledge-base, prioritize-departments-over-individuals]
+related: [github-synced-knowledge-base, prioritize-departments-over-individuals, notion, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Whatever is captured from meetings flows straight into the Prime Radiant, which 
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`

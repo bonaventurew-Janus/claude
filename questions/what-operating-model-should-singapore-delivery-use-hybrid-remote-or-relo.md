@@ -9,7 +9,7 @@ captured_at: "2026-09-11T09:06:23.510116+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
-related: []
+related: [singapore-market, keppel]
 ---
 
 # What operating model should Singapore delivery use - hybrid, remote, or relocated staff?

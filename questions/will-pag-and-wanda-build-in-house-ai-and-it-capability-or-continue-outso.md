@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:11.707151+00:00"
 captured_by: bonaventure-wong
 raised_by: victor-chu
 sources: [2026-07-07-pag-wanda-commercial-ai-partnership-briefing]
-related: []
+related: [wanda, bytedance, tencent]
 ---
 
 # Will PAG and Wanda build in-house AI and IT capability or continue outsourcing delivery to partners under a project-office model?

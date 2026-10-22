@@ -9,14 +9,14 @@ captured_at: "2026-10-05T09:00:11.544179+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [fireflies]
 ---
 
 # Which individuals are behind the jdg-cr03 DXB Office room account in Fireflies, so that departmental updates, decisions and commitments can be attributed to named owners?
 
 ## Context
 
-The entire Dubai room, including the AI office, 2026-06-09-finance, IT, HR and operations updates, was captured under a single shared conference-room label, and some of those voices also bled into the Bonaventure Wong label. Three decisions and six action items in this meeting have no verifiable named owner because of it, which blocks task assignment and makes the company record unreliable for accountability in exactly the week recruitment, budget and policy ownership changed.
+The entire Dubai room, including the AI office, finance, IT, HR and operations updates, was captured under a single shared conference-room label, and some of those voices also bled into the Bonaventure Wong label. Three decisions and six action items in this meeting have no verifiable named owner because of it, which blocks task assignment and makes the company record unreliable for accountability in exactly the week recruitment, budget and policy ownership changed.
 
 ## Why This Matters
 

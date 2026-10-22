@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:16.989808+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-03-marketing-recruitment-rubric-screening-sync]
-related: []
+related: [workable]
 ---
 
 # How can the roughly 55 candidates who applied through Workable be scored by the in-house rubric engine given Workable blocks mass download?

@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:40.041108+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
-related: []
+related: [prime-radiant, fireflies, internship-program]
 ---
 
 # Which named individuals own the HR, recruitment and Prime Radiant commitments that this transcript records against the shared Dubai room account?

@@ -26,6 +26,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jona]
 people_binding_sha: 6bfa4618d57b5fd7
 digest_body_sha: 8bdb9530f2dfe51e
+related: [whatsapp]
 ---
 
 # CTO Update (Call Failed on Audio)

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:49.148805+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-ai-native-ceo]
-related: []
+related: [accessify, fireflies]
 ---
 
 # How should interview recordings captured on arbitrary devices and personal accounts be ingested into Accessify's candidate scoring?

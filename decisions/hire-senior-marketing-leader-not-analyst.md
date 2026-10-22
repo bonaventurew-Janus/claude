@@ -40,4 +40,4 @@ The recruitment lead recommended an analyst hire to avoid spending on a senior p
 
 ## Sources
 
-- [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
+- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`

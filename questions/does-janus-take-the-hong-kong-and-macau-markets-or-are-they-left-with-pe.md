@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:20.064902+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-01-05-janus-digital-2026-kickoff-strategy-briefing]
-related: [entity-separation-clarity]
+related: [entity-separation-clarity, persige, shangri-la]
 updated: 2026-09-20
 ---
 # Does Janus take the Hong Kong and Macau markets, or are they left with Persige?

@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:19.680665+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [round-hill]
 ---
 
 # How does Janus evidence energy and cost savings on a building that is not fully occupied?

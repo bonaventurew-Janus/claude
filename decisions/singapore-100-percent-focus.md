@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-04-townhall]
-related: [singapore-market-launch, uk-market]
+related: [singapore-market-launch, uk-market, singapore-launch]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Singapore is the testing ground to learn from the current structure, and the tea
 
 ## Sources
 
-- [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
+- [[sources/meetings/2026-05-04-townhall|2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`

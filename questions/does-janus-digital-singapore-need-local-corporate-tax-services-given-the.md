@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:20:43.805780+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck]
-related: []
+related: [janus-digital-singapore, citadel]
 ---
 
 # Does Janus Digital Singapore need local corporate tax services, given there is no CFO in post and the Financial Controller hire is still in final assessment?

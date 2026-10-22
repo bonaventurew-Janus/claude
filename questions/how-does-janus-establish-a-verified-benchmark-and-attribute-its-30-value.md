@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:52.766636+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-25-michael-riady-oue-reit-indonesia-intro]
-related: []
+related: [outcome-based-model]
 ---
 
 # How does Janus establish a verified benchmark and attribute its 30% value share when the asset's operator is a third party rather than the owner it contracts with?

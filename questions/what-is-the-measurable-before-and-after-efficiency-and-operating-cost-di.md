@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:57.824949+00:00"
 captured_by: bonaventure-wong
 raised_by: andy-nicholson
 sources: [2026-09-08-pag-real-assets-ai-platform-intro]
-related: []
+related: [keppel-south-central]
 ---
 
 # What is the measurable before-and-after efficiency and operating-cost difference on a fully occupied existing office building in the region?

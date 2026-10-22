@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:12.166625+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-20-round-hill-capital-manchester-pitch-prep]
-related: []
+related: [fairfax, round-hill]
 ---
 
 # What is the correct cap rate for a Manchester city-centre build-to-rent asset, and can the 4.5% used in the valuation model be justified against JLL or CBRE market data?

@@ -29,4 +29,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 (Pricing, contact owner, integration touchpoints, gotchas.)
 ## Sources
 
-- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

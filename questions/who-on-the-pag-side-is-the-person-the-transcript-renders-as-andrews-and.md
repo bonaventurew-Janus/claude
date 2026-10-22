@@ -9,7 +9,7 @@ captured_at: "2026-09-09T08:13:54.260308+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-09-pag-singapore-poc-next-steps]
-related: []
+related: [fireflies]
 ---
 
 # Who on the PAG side is the person the transcript renders as 'andrews', and how should Fireflies speaker and name substitution be corrected so this meeting's attributions are trustworthy?

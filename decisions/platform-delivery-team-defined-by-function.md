@@ -39,4 +39,4 @@ The map previously risked splitting the same delivery functions into customer-st
 
 ## Sources
 
-- [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
+- [[sources/meetings/2026-07-22-delivery-team-ecosystem-role-map|2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`

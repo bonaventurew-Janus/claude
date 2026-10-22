@@ -21,7 +21,7 @@ decisions: [keppel-first-meeting-framed-as-transition-not-pitch, key-account-own
 action_items_count: 3
 confidence_overall: medium
 original_title: Keppel Deck - Discussion
-related: [2026-06-25-keppel-partnership-introduction-outcome-model]
+related: [2026-06-25-keppel-partnership-introduction-outcome-model, keppel]
 child_meetings: [2026-06-25-keppel-partnership-introduction-outcome-model]
 people_review: pending
 ---

@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:07.338263+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
-related: []
+related: [vatic]
 ---
 
 # Will Chinese engineers be willing to relocate to or remain in Dubai given family and social pressure at home, and how long will that pressure last?

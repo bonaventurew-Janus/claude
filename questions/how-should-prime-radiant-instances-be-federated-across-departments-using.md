@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:40.462407+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-ai-native-ceo]
-related: []
+related: [prime-radiant]
 ---
 
 # How should Prime Radiant instances be federated across departments: using Monday as a shared storage substrate, or linking entries by meeting participation so the same data lives in each participant's vault?

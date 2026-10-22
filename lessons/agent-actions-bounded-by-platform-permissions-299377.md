@@ -10,7 +10,7 @@ departments: [ai-office, office-of-ceo]
 status: observed
 stated_by: jehad-altoutou
 sources: [2026-06-08-ai-native-ceo]
-related: [prime-radiant, claude-cowork]
+related: [prime-radiant, claude-cowork, claude]
 confidence: high
 ---
 

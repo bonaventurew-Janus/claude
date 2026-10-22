@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:01:49.626540+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
-related: []
+related: [keppel, prime-radiant]
 ---
 
 # Where is the boundary between Keppel's knowledge and Janus's Prime Radiant IP in the Keppel NDA?

@@ -16,6 +16,7 @@ task_tracker: none
 parser_version: 3
 parsed_at: 2026-07-14
 people_review: pending
+related: [ai-native]
 ---
 
 # AI Native - CEO

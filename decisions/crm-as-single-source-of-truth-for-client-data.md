@@ -4,12 +4,12 @@ title: Make the CRM the single source of truth for all client data
 slug: crm-as-single-source-of-truth-for-client-data
 created: 2026-06-24
 updated: 2026-10-02
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: [crm, no-new-crm-licences-until-capture-proves-value, slack-as-single-front-end-for-ai-tooling]
+related: [crm, no-new-crm-licences-until-capture-proves-value, slack-as-single-front-end-for-ai-tooling, slack, claude]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Client data is currently spread across individuals and markets just as the Singa
 
 ## Sources
 
-- [[2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`
+- [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|2026-06-24-company-townhall-singapore-market-hiring]] — `sources/meetings/2026-06-24-company-townhall-singapore-market-hiring.md`

@@ -22,6 +22,7 @@ action_items_count: 5
 confidence_overall: high
 migrated_from: people/bonaventure-wong/meetings/2026-05-22-jng-yeau-gid.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [message-house]
 ---
 
 # jng-yeau-gid

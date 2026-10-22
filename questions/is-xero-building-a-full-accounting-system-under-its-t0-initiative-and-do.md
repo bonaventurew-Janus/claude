@@ -9,10 +9,10 @@ captured_at: "2026-09-17T10:44:11.372543+00:00"
 captured_by: bonaventure-wong
 raised_by: jehad-altoutou
 sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault]
-related: []
+related: [xero]
 ---
 
-# Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on 2026-06-09-finance automation?
+# Is Xero building a full accounting system under its 'T0' initiative, and does that change Janus's build-versus-buy position on finance automation?
 
 ## Context
 

@@ -9,7 +9,7 @@ captured_at: "2026-09-11T13:44:28.795738+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-finance]
-related: []
+related: [trafalgar]
 ---
 
 # Which corporate services provider should administer the Cayman holding company: Harney's, Trafalgar via Nelsons, or a cheaper alternative such as Ogier?

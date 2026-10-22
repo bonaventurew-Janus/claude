@@ -9,7 +9,7 @@ captured_at: "2026-10-05T09:00:11.544179+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [data-rating]
 ---
 
 # How are Janus data sets validated against each other, and how is drift between them detected and handled?

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:53.060942+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-p-to-j-transition-ceo-weekly]
-related: []
+related: [cbre]
 ---
 
 # Is CBRE the actual operating party for the FU-family building, or only providing support services alongside the owner?

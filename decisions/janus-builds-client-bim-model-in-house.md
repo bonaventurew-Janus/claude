@@ -39,4 +39,4 @@ Bonaventure framed the delivery relationship as the client handing Janus whateve
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

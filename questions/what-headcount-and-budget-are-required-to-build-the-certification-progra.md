@@ -9,7 +9,7 @@ captured_at: "2026-09-21T08:20:19.680665+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
-related: []
+related: [certification-programme, digital-twin]
 ---
 
 # What headcount and budget are required to build the certification programme and BIM capability within the three-to-six month window?

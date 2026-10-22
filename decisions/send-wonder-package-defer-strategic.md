@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-14-adia]
-related: [adia, 2026-05-14-adia, do-not-alter-persegi-deck, send-package-monday-not-friday]
+related: [adia, 2026-05-14-adia, do-not-alter-persegi-deck, send-package-monday-not-friday, wonder]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Bonaventure insisted the full Wonder project package (Persegi summary plus Janus
 
 ## Sources
 
-- [[2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`
+- [[sources/meetings/2026-05-14-adia|2026-05-14-adia]] — `sources/meetings/2026-05-14-adia.md`

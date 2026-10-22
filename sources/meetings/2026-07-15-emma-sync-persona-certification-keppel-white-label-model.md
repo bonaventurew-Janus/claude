@@ -26,6 +26,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 435bf75022686446
 digest_body_sha: d3ca8da0e6416d62
+related: [keppel, keppel-partnership]
 ---
 
 # Emma Sync: Persona-Led Certification and Keppel White-Label Model

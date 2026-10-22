@@ -17,7 +17,7 @@ extracted_at: '2026-06-18T08:10:46Z'
 language: en
 sensitivity_reason: "Internal briefing agenda for the June 25 Janus–Keppel meeting; covers company introduction, Singapore POC progress, and commercial model — standard dept work product with no personal PII."
 ---
-> **Related:** [[keppel]], [[keppel-poc]], [[keppel-bim-certification]], [[2026-05-05-singapore-market]]
+> **Related:** [[keppel]], [[keppel-poc]], [[keppel-bim-certification]], [[singapore-market]]
 
 # Meeting Agenda_ Janus and Keppel (1)
 

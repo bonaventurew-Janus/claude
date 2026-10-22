@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
-related: []
+related: [wework]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ WeWork had pre-empted the conversation by stating no landlord concession exists 
 
 ## Sources
 
-- [[2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`
+- [[sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation|2026-04-10-wework-dubai-service-level-hvac-escalation]] — `sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation.md`

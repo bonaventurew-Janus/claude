@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:36.461675+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
-related: []
+related: [prime-radiant]
 ---
 
 # Who should own the platform product and its marketing, given that the CEO says it is not a CEO's job?

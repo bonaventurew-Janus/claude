@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:59.686710+00:00"
 captured_by: bonaventure-wong
 raised_by: fawad-mahmood
 sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
-related: []
+related: [iso-programme]
 ---
 
 # How will Janus maintain consistent quality and standard conformance as it scales into many countries with different local requirements, clients and objectives?

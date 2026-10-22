@@ -23,6 +23,7 @@ action_items_count: 0
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-08-iso-implentation.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [iso-implementation, obsidian, claude-code, mermaid]
 ---
 
 # ISO Implentation

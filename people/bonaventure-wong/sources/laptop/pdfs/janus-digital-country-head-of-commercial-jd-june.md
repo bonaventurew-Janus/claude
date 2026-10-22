@@ -283,7 +283,7 @@ Preferred Qualifications
 
 � Experience with outcome-based, gain-sharing, or performance-based commercial models � Experience designing or operating Delta Profit, incremental-margin, or carried-interest
 
-incentive structures � MBA or advanced degree from a leading institution, particularly with a 2026-06-09-finance or strategy
+incentive structures � MBA or advanced degree from a leading institution, particularly with a finance or strategy
 
 concentration � Experience with Sovereign Wealth Fund, family office, or government-linked entity
 

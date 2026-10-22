@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:13.736941+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2025-12-02-janus-digital-global-singapore-strategy]
-related: []
+related: [wanda, dnata, adia]
 ---
 
 # How should Janus staff and structure a consultancy business line alongside the SaaS product?

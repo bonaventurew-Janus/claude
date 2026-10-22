@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:33.699924+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [keppel-poc]
 ---
 
 # What should Janus charge a client for standing up and staffing the three certification personas as part of a POC?

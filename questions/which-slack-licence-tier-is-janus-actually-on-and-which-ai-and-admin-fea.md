@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:33.697726+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
-related: []
+related: [slack]
 ---
 
 # Which Slack licence tier is Janus actually on, and which AI and admin features does it entitle the company to?

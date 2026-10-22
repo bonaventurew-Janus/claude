@@ -40,4 +40,4 @@ Andrew had already redrafted the concept purely around AI without the sustainabi
 
 ## Sources
 
-- [[2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`
+- [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|2026-08-27-singapore-ai-roundtable-planning]] — `sources/meetings/2026-08-27-singapore-ai-roundtable-planning.md`

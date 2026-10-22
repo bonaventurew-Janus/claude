@@ -9,8 +9,8 @@ attendees: [joyce-woo, rosa-wu, euclid-wong, jonathan-kuah, yun-starhill]
 duration_min: 48
 fireflies_id: 01KWB24GXYATAKXSNE7TVZWW80
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:11:23Z"
@@ -22,6 +22,7 @@ action_items_count: 4
 confidence_overall: high
 original_title: Starhill Global & JanusD
 people_review: pending
+related: [starhill-global-reit]
 ---
 
 # Starhill Global REIT Platform Pitch

@@ -9,7 +9,7 @@ status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-04-09-ceo-marketing-onboarding-jll-positioning, sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md]
-related: [2026-04-09-ceo-marketing-onboarding-jll-positioning]
+related: [2026-04-09-ceo-marketing-onboarding-jll-positioning, linkedin]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -39,4 +39,4 @@ Bonaventure likes the mark's originality and the typeface and judges the switchi
 
 ## Sources
 
-- [[2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|2026-04-09-ceo-marketing-onboarding-jll-positioning]] — `sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning.md`

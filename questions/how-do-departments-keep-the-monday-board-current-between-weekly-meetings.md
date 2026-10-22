@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:34.719373+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]
-related: []
+related: [claude]
 ---
 
 # How do departments keep the Monday board current between weekly meetings when most of them do not yet have Claude access?

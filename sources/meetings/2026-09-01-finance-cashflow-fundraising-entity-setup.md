@@ -15,12 +15,13 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-08T13:19:51Z"
 parser_version: 5
-summary: "Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Singapore, covering payments infrastructure, the live funding round, entity structure and headcount geography"
+summary: "Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the live funding round, entity structure and headcount geography"
 topics: [cash flow, fundraising, airwallex onboarding, entity structure, singapore expansion, poc pipeline, hiring geography, approval handover]
 decisions: [hold-non-payroll-spend-until-founder-returns, new-technical-headcount-outside-dubai, joyce-woo-moves-to-investor-relations, singapore-ceo-kpi-ten-buildings-year-one, relocate-delivery-team-to-singapore, cayman-holding-structure-malaysia-thailand-on-hold, small-investor-exit-terms-eighteen-months-twenty-percent, pause-website-rebuild-prioritise-sales-material, require-hr-paperwork-before-approver-transfer]
 action_items_count: 11
 confidence_overall: high
 original_title: Finance
+related: [funding-round]
 ---
 
 # Finance: Cash Flow, Fundraising and Entity Setup
@@ -34,7 +35,7 @@ original_title: Finance
 
 ## Summary
 
-Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Singapore, covering payments infrastructure, the live funding round, entity structure and headcount geography. On operations, the failed Airwallex applications for the Singapore and UK entities must be retried by Bonaventure because Ann is not authorised, and until that lands every transaction is still booked to the 'global' organisation in Xero so Ann cannot bring actuals up to date per entity. On fundraising, one investor declined as 'too early', but roughly USD 1.5m is committed against about USD 800k in the bank, giving three to four months of runway, with a target of topping up to roughly USD 4.4-4.8m before the end of October; small tickets start at USD 500k and carry an 18-month exit call at a 20% premium. Bonaventure decided to concentrate on Singapore, move the delivery team over by end of September with Joyce Woo sourcing serviced co-living near the office, and set a Singapore CEO KPI of ten buildings under contract in year one, while moving Joyce to investor relations rather than the CEO seat. On structure, the Cayman entity is complete and DWTC will be linked underneath it, Malaysia and Thailand incorporations are on hold, and new technical headcount will no longer be hired into Dubai because candidate quality is poor and each regional security incident resets the pipeline. Cash is being held tight - salaries first, rent second, everything else paused until Bonaventure returns at the end of the week - and unresolved items include who becomes Singapore CEO, whether Dubai moves from DWTC to DIFC, the territorial client split between the Dubai and Singapore entities, and how to reconcile outcome-based pricing with the PAG sister company.
+Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the live funding round, entity structure and headcount geography. On operations, the failed Airwallex applications for the Singapore and UK entities must be retried by Bonaventure because Ann is not authorised, and until that lands every transaction is still booked to the 'global' organisation in Xero so Ann cannot bring actuals up to date per entity. On fundraising, one investor declined as 'too early', but roughly USD 1.5m is committed against about USD 800k in the bank, giving three to four months of runway, with a target of topping up to roughly USD 4.4-4.8m before the end of October; small tickets start at USD 500k and carry an 18-month exit call at a 20% premium. Bonaventure decided to concentrate on Singapore, move the delivery team over by end of September with Joyce Woo sourcing serviced co-living near the office, and set a Singapore CEO KPI of ten buildings under contract in year one, while moving Joyce to investor relations rather than the CEO seat. On structure, the Cayman entity is complete and DWTC will be linked underneath it, Malaysia and Thailand incorporations are on hold, and new technical headcount will no longer be hired into Dubai because candidate quality is poor and each regional security incident resets the pipeline. Cash is being held tight - salaries first, rent second, everything else paused until Bonaventure returns at the end of the week - and unresolved items include who becomes Singapore CEO, whether Dubai moves from DWTC to DIFC, the territorial client split between the Dubai and Singapore entities, and how to reconcile outcome-based pricing with the PAG sister company.
 
 ## Decisions
 
@@ -60,7 +61,7 @@ Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Sin
   - Dedupe search terms: airwallex, singapore entity, uk entity, account application, retry
   - Evidence: Ann Greed: So, Air Wallix, we really need to get this up and running for Singapore and the uk.
 - [ ] @bonaventure-wong Fix Airwallex-to-Xero organisation mapping so entries book to the right entity (due: 2026-09-02; raised by @ann-greed)
-  - Why: All transactions are currently booked to the global organisation, which forces 2026-06-09-finance to redo the actuals once entity-level feeds exist.
+  - Why: All transactions are currently booked to the global organisation, which forces finance to redo the actuals once entity-level feeds exist.
   - Definition of done: Organisation mapping corrected so Airwallex feeds the right Xero entity; Ann confirms new entries no longer post to global.
   - Depends / related: Depends on the Singapore and UK Airwallex accounts going live. Blocks the actuals refresh.
   - Owner reasoning: First-person commitment - Bonaventure said he would do it after the investor dinner and finish it the following morning, and asked Ann to Slack him a reminder.
@@ -90,7 +91,7 @@ Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Sin
   - Why: Runway decisions and investor diligence need current, entity-correct actuals; doing them before the entity feeds exist means redoing the work.
   - Definition of done: Actuals current with each transaction booked to its proper entity.
   - Depends / related: Blocked by the Singapore and UK Airwallex accounts and the Xero organisation mapping fix.
-  - Owner reasoning: First-person commitment by the 2026-06-09-finance owner, who also named the dependency currently holding it.
+  - Owner reasoning: First-person commitment by the finance owner, who also named the dependency currently holding it.
   - Parent task hint: Monthly management reporting
   - Related existing tasks: Management accounts actuals
   - Dedupe search terms: actuals, management accounts, xero, entity booking, singapore uk
@@ -98,8 +99,8 @@ Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Sin
 - [ ] @ann-greed Approve Michael Bruck's reimbursement claim (due: 2026-09-02; raised by @bonaventure-wong)
   - Why: The claim was flagged because it was self-submitted; the CEO confirmed he authorised the spend while he was away.
   - Definition of done: Reimbursement approved and released for payment.
-  - Depends / related: Depends on the CEO authorisation given verbally in the 2026-09-01 2026-06-09-finance meeting.
-  - Owner reasoning: Ann holds 2026-06-09-finance approval and committed in first person; Bonaventure explicitly authorised the claim in the same exchange.
+  - Depends / related: Depends on the CEO authorisation given verbally in the 2026-09-01 finance meeting.
+  - Owner reasoning: Ann holds finance approval and committed in first person; Bonaventure explicitly authorised the claim in the same exchange.
   - Parent task hint: Expense approvals
   - Related existing tasks: Expense reimbursements
   - Dedupe search terms: reimbursement, michael bruck, expense approval
@@ -180,8 +181,8 @@ Bonaventure Wong and Ann Greed ran the weekly 2026-06-09-finance review from Sin
 - KPMG advised routing through Cayman because the qualifying tax submission was not filed in DWTC, which is why a new Dubai entity was being considered. (stated by @bonaventure-wong; confidence: medium)
 - Company formation requirements differ by market - Singapore requires a local shareholder while Thailand's requirement is for two shareholders with no local requirement. (stated by @ann-greed; confidence: medium)
 - Euclid Wong is still approving Airwallex payments for entities that have transferred to Michael because no handover documentation was ever produced. (stated by @ann-greed)
-- Non-hiring-manager interview panels wasted hours on weak candidates, with the 2026-06-09-finance lead sitting in hour-long interviews because the hiring managers were on leave or in another location. (stated by @ann-greed; confidence: medium)
-- The Airwallex applications for Singapore and the UK failed on the first attempt and only Bonaventure is authorised to retry them, so 2026-06-09-finance cannot progress entity-level bookkeeping alone. (stated by @ann-greed)
+- Non-hiring-manager interview panels wasted hours on weak candidates, with the finance lead sitting in hour-long interviews because the hiring managers were on leave or in another location. (stated by @ann-greed; confidence: medium)
+- The Airwallex applications for Singapore and the UK failed on the first attempt and only Bonaventure is authorised to retry them, so finance cannot progress entity-level bookkeeping alone. (stated by @ann-greed)
 - John Austin continues on the Mission Plus arrangement with no employment contract until he joins full time on 1 October, timed deliberately around cash stability. (stated by @bonaventure-wong)
 
 ## Open questions

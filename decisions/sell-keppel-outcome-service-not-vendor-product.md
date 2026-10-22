@@ -9,7 +9,7 @@ status: resolved
 owner: matthew-lai
 decided_by: matthew-lai
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [keppel, keppel-urban-solutions]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -38,4 +38,4 @@ Keppel had already rejected the sister company's commercial proposition because 
 
 ## Sources
 
-- [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
+- [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

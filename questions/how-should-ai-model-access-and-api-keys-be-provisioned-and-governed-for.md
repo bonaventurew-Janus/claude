@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:00.920083+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [claude-code, minimax, gemini, asana, ai-registry]
 ---
 
 # How should AI model access and API keys be provisioned and governed for staff outside the AI Office who adopt tools on their own initiative?

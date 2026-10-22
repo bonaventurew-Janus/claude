@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
-related: [retain-uae-entity-and-revisit-in-a-year, no-on-premise-deployment-red-line]
+related: [retain-uae-entity-and-revisit-in-a-year, no-on-premise-deployment-red-line, soc-2]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong
@@ -42,4 +42,4 @@ A scattergun remote-contractor model is defensible to customers only if audited,
 
 ## Sources
 
-- [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
+- [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`

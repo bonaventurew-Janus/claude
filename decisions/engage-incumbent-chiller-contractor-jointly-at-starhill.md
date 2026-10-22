@@ -9,7 +9,7 @@ status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-06-30-starhill-global-reit-platform-pitch]
-related: []
+related: [starhill]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Janus is not a party to Starhill's contract and cannot unilaterally claim data a
 
 ## Sources
 
-- [[2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`
+- [[sources/meetings/2026-06-30-starhill-global-reit-platform-pitch|2026-06-30-starhill-global-reit-platform-pitch]] — `sources/meetings/2026-06-30-starhill-global-reit-platform-pitch.md`

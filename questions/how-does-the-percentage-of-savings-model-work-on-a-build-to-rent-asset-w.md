@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:47.383323+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
-related: []
+related: [fairfax, fairfax-proposal, round-hill]
 ---
 
 # How does the percentage-of-savings model work on a build-to-rent asset where the tenants, not the landlord, pay the utilities?

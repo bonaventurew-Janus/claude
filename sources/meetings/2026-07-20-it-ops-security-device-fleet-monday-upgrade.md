@@ -9,8 +9,8 @@ attendees: [andrey-timokhov, bonaventure-wong, euclid-wong, dhyey-m]
 duration_min: 59
 fireflies_id: 01KXZG518MEVN85V6PRZ37CGW8
 audience: department
-departments: [2026-06-09-finance, it-ops, office-of-ceo]
-dept_scope: [2026-06-09-finance, it-ops, office-of-ceo]
+departments: [finance, it-ops, office-of-ceo]
+dept_scope: [finance, it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T08:13:08Z"
@@ -36,7 +36,7 @@ child_meetings: [2026-07-13-it-meeting]
 
 ## Summary
 
-Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong and Dhyey Mehta. Two security changes shipped: Microsoft Defender Antivirus is now on every Windows machine and, after discovering the existing M365 licence already covers Microsoft Defender for Endpoint, Andrey enabled the endpoint tier last Wednesday for behavioural detection, a single console and alerting, deliberately avoiding a paid third-party EDR that would cost money, time and skills the team does not yet have. The Admin By Request pilot removes the rotating local-admin password workflow by routing elevation requests to IT with an automatic check against 20-plus antivirus engines and a file-reputation database; the agreed extension is self-approval for two delivery leads only (the transcript renders their names as 'Lissandra and Froza'), so client-site installs in other time zones are not blocked, with every action logged. Bonaventure pushed hard on the device and connectivity model for PoC delivery, questioning whether Janus should join client networks at all or use dedicated higher-spec PoC laptops on mobile data, and asked for a customer-side onboarding checklist with the Keppel rollout as the test case. Procurement is tight: one spare laptop remains, an eight-laptop invoice is held by the vendor pending Bonaventure's approval, and he rejected the proposed one-spare-per-six-or-seven-machines ratio as a weak metric, redirecting the conversation to fully loaded per-person cost and cash flow, and to whether licences bought centrally can legally be transferred or on-sold to the sister entities in each market. He approved the Monday.com upgrade to Pro because the tier is priced per account rather than per seat and the privacy controls are needed for 2026-06-09-finance and HR, and confirmed every employee gets a seat so departmental knowledge bases can drive tasks. Open operational items: three of four requested Airwallex platform cards are still pending with Ann, the Logitech/Google Meet room licence cannot be bought because regional distribution forces purchase through resellers who have not yet responded, and a MacBook must be bought direct from Apple to validate Admin By Request and Intune on macOS.
+Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong and Dhyey Mehta. Two security changes shipped: Microsoft Defender Antivirus is now on every Windows machine and, after discovering the existing M365 licence already covers Microsoft Defender for Endpoint, Andrey enabled the endpoint tier last Wednesday for behavioural detection, a single console and alerting, deliberately avoiding a paid third-party EDR that would cost money, time and skills the team does not yet have. The Admin By Request pilot removes the rotating local-admin password workflow by routing elevation requests to IT with an automatic check against 20-plus antivirus engines and a file-reputation database; the agreed extension is self-approval for two delivery leads only (the transcript renders their names as 'Lissandra and Froza'), so client-site installs in other time zones are not blocked, with every action logged. Bonaventure pushed hard on the device and connectivity model for PoC delivery, questioning whether Janus should join client networks at all or use dedicated higher-spec PoC laptops on mobile data, and asked for a customer-side onboarding checklist with the Keppel rollout as the test case. Procurement is tight: one spare laptop remains, an eight-laptop invoice is held by the vendor pending Bonaventure's approval, and he rejected the proposed one-spare-per-six-or-seven-machines ratio as a weak metric, redirecting the conversation to fully loaded per-person cost and cash flow, and to whether licences bought centrally can legally be transferred or on-sold to the sister entities in each market. He approved the Monday.com upgrade to Pro because the tier is priced per account rather than per seat and the privacy controls are needed for finance and HR, and confirmed every employee gets a seat so departmental knowledge bases can drive tasks. Open operational items: three of four requested Airwallex platform cards are still pending with Ann, the Logitech/Google Meet room licence cannot be bought because regional distribution forces purchase through resellers who have not yet responded, and a MacBook must be bought direct from Apple to validate Admin By Request and Intune on macOS.
 
 ## Decisions
 
@@ -50,7 +50,7 @@ Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong a
 - [ ] @bonaventure-wong Approve the eight-laptop vendor invoice in Slack (due: 2026-07-20; raised by @andrey-timokhov)
   - Why: Only one spare laptop remains and the vendor is holding eight machines pending payment, so hiring and replacement capacity is constrained until this is approved.
   - Definition of done: Invoice approved, payment released and shipment confirmed by the vendor.
-  - Depends / related: Depends on Andrey Timokhov's Slack request and 2026-06-09-finance processing by Ann Greed. Related to the spare-ratio and fully loaded per-person cost discussion.
+  - Depends / related: Depends on Andrey Timokhov's Slack request and finance processing by Ann Greed. Related to the spare-ratio and fully loaded per-person cost discussion.
   - Owner reasoning: Bonaventure is the approver in the payment chain and read the item off his own task list as due today; Andrey raised it and is waiting on him.
   - Parent task hint: IT hardware fleet and spares
   - Related existing tasks: Approve invoice for eight new laptops
@@ -62,7 +62,7 @@ Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong a
   - Depends / related: Depends on Slack admin rights. Related to Monday.com rollout and departmental knowledge base work.
   - Owner reasoning: Direct delegation: Bonaventure instructed that the conversation move to a private channel and Andrey offered to convert it, then said he would create it later.
   - Parent task hint: Slack channel structure and knowledge capture
-  - Dedupe search terms: private channel, IT 2026-06-09-finance channel, slack direct message, approval capture
+  - Dedupe search terms: private channel, IT finance channel, slack direct message, approval capture
   - Evidence: Bonaventure Wong: Okay, you can't capture everything if you're doing direct message.
 - [ ] @andrey-timokhov Get Admin By Request pricing beyond the free 25-endpoint tier (due: 2026-07-21)
   - Why: The privileged-access pilot runs on a free 25-endpoint tier with unpublished paid pricing, so the cost at full headcount is unknown.
@@ -99,7 +99,7 @@ Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong a
   - Dedupe search terms: airwallex cards, card limits, platform subscriptions, ann greed
   - Evidence: Andrey Timokhov: I actually requested for four cards for every other service as well. Those three are still pending.
 - [ ] @andrey-timokhov Submit the Monday.com Pro upgrade request with a per-user price screenshot (raised by @bonaventure-wong)
-  - Why: The Pro upgrade was approved verbally but 2026-06-09-finance needs evidence of the per-user price difference before processing, and Michael Bruck is waiting on it.
+  - Why: The Pro upgrade was approved verbally but finance needs evidence of the per-user price difference before processing, and Michael Bruck is waiting on it.
   - Definition of done: Request submitted with pricing screenshot and the account live on Pro for all employees.
   - Depends / related: Depends on Ann Greed processing the request. Related to the departmental knowledge base and task rollout.
   - Owner reasoning: Direct delegation from Bonaventure to Andrey, who raised the upgrade on Michael Bruck's behalf.
@@ -146,7 +146,7 @@ Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong a
 
 - The existing M365 licence already covered Microsoft Defender for Endpoint, a behavioural-detection tier above the basic Defender antivirus, including a single console for all machines, alerting and weekly automatic reviews. It was switched on at no additional cost. (stated by @andrey-timokhov)
 - Admin By Request replaces the rotating local-admin password workflow: users run an application as administrator, the request is routed to IT via Slack, the app and email, and the file is automatically checked against more than twenty antivirus engines and a file-reputation database before the approver sees it. Every elevation is logged. The tool is free up to 25 endpoints and the paid pricing is unpublished. (stated by @andrey-timokhov)
-- Monday.com's Pro tier is applied per account rather than per user, so the board-privacy controls needed for 2026-06-09-finance and HR cannot be bought for only the users who need them; the whole company has to move from 14 to 24 per seat. (stated by @andrey-timokhov)
+- Monday.com's Pro tier is applied per account rather than per user, so the board-privacy controls needed for finance and HR cannot be bought for only the users who need them; the whole company has to move from 14 to 24 per seat. (stated by @andrey-timokhov)
 - Fireflies does not perform voice-print identification, so speakers must be labelled by hand after every recording and any single meeting's output stays low confidence. Confidence rises only when the same topic appears across several independent meetings, and that corroboration is what should promote an item into an actual task. (stated by @bonaventure-wong)
 - Google and Logitech room licences cannot be purchased directly in the region because of a legacy distribution contract, so everything must go through resellers who add margin, and so far no reseller has actually completed a sale. (stated by @dhyey-m)
 - Microsoft licence spot-checks are a live compliance exposure. Bonaventure has been through an external Microsoft audit at a previous company where every single laptop licence had to map to the correct named person, with financial penalties for any gap. (stated by @bonaventure-wong; confidence: medium)
@@ -204,7 +204,7 @@ Andrey Timokhov ran the weekly IT review for Bonaventure Wong with Euclid Wong a
 
 - Person: [[michael-bruck]] — pressing for the Monday.com upgrade and owns the configuration of the MacBook destined for his new AI developer
 - Person: [[jehad-altoutou]] — invited to Monday.com and named as one of the two people who chose the website platform stack
-- Person: [[ann-greed]] — 2026-06-09-finance approver for the Airwallex card requests and the Monday.com upgrade
+- Person: [[ann-greed]] — finance approver for the Airwallex card requests and the Monday.com upgrade
 - Person: [[theresa-wong]] — cited as complaining about the proliferation of Slack channels
 - Vendor: [[microsoft-365]] — licence entitlement drove the endpoint security decision and the cross-entity transfer question
 - Vendor: [[monday-com]] — Pro upgrade approved and a seat committed for every employee

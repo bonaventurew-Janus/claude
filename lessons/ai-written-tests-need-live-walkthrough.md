@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
-related: [hr, singapore-engineering-hire]
+related: [hr, singapore-engineering-hire, claude]
 confidence: high
 ---
 

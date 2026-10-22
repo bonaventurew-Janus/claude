@@ -32,6 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
 digest_body_sha: bf9d20eb7838801b
+related: [keppel-south-central]
 ---
 
 # OUE Property Group AI Platform Pitch

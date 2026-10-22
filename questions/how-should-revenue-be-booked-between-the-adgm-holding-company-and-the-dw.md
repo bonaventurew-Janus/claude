@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:30.431237+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-27-ey-uae-tax-structuring-intro-call]
-related: []
+related: [adgm, dwtc]
 ---
 
 # How should revenue be booked between the ADGM holding company and the DWTC operating entity where the substance sits, so that the free-zone 0% position is maximised?

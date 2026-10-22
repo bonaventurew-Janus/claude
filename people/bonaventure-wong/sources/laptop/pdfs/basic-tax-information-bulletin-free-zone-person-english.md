@@ -188,7 +188,7 @@ Income from Excluded Activities conducted by a Qualifying Free Zone Person is no
 
 - insurance activities, other than reinsurance activities, and captive insurance related activities forming part of headquarter services to Related Parties
 
-- 2026-06-09-finance and leasing activities, other than transactions in relation to:
+- finance and leasing activities, other than transactions in relation to:
 
  ownership, management and operation of Ships
 

@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:19:34.082354+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [persegi]
 ---
 
 # Which of Rosa Wu and Euclid Wong owns the product, platform and code track, and which owns the training, documentation and project-delivery track?

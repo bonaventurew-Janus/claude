@@ -30,4 +30,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[sources/meetings/2026-06-09-it-meeting|2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

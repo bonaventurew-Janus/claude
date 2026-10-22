@@ -21,7 +21,7 @@ decisions: [drop-asset-light-framing-for-round-hill-fairfax-pitch, position-janu
 action_items_count: 6
 confidence_overall: medium
 original_title: Round Hill Capital / Fairfax - revised deck
-related: [2026-04-20-round-hill-capital-manchester-pitch-prep]
+related: [2026-04-20-round-hill-capital-manchester-pitch-prep, round-hill, fairfax, round-hill-capital, fairfax-proposal]
 child_meetings: [2026-04-20-round-hill-capital-manchester-pitch-prep]
 people_review: pending
 ---

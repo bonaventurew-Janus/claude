@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:04.167844+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-05-round-hill-fairfax-revised-deck]
-related: []
+related: [fairfax]
 ---
 
 # What connectivity do the existing in-unit thermostats at the Fairfax asset already have — Bluetooth, Wi-Fi, or none?

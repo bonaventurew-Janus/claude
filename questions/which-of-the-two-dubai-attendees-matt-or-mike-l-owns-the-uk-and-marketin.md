@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:49.423334+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-15-uk-recruitment-senior-marketing-hire]
-related: []
+related: [fireflies]
 ---
 
 # Which of the two Dubai attendees, Matt or Mike L, owns the UK and marketing head-hunting actions agreed in this meeting?

@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:48.965869+00:00"
 captured_by: bonaventure-wong
 raised_by: ollie-bowring
 sources: [2026-03-25-round-hill-capital-uk-market-entry-pitch]
-related: []
+related: [round-hill, fairfax]
 ---
 
 # Can the Janus value case work on Round Hill's small residential assets, or only on flagship buildings like Fairfax?

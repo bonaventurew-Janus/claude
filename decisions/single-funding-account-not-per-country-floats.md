@@ -22,7 +22,7 @@ Janus will hold funds in one central account and allocate by accounting entry, r
 
 ## Why
 
-Ann Greed proposed funding every country entity; Bonaventure rejected it because tracking thirty small floats would be unmanageable for a single 2026-06-09-finance person. The chosen approach keeps cash in one place and pushes the entity split into the ledger, which is cheaper to operate but creates a hard dependency on intercompany journal entries actually being made -- the very capability that is currently missing.
+Ann Greed proposed funding every country entity; Bonaventure rejected it because tracking thirty small floats would be unmanageable for a single finance person. The chosen approach keeps cash in one place and pushes the entity split into the ledger, which is cheaper to operate but creates a hard dependency on intercompany journal entries actually being made -- the very capability that is currently missing.
 
 ## Evidence
 
@@ -38,4 +38,4 @@ Ann Greed proposed funding every country entity; Bonaventure rejected it because
 
 ## Sources
 
-- [[2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
+- [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`

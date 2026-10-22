@@ -22,6 +22,7 @@ action_items_count: 8
 confidence_overall: high
 original_title: AI Native - CEO
 people_review: pending
+related: [ai-native, accessify, keppel, certification-programme]
 ---
 
 # AI Native CEO Strategy Session
@@ -72,8 +73,8 @@ Weekly CEO strategy session covering the in-house Accessify HR/recruiting/payrol
   - Definition of done: Per-country authoritative source list (UAE, Singapore, UK) agreed with Michael Bruck and wired into the fetchers.
   - Depends / related: Depends on Michael Bruck, government tax bureau pages and planned local accounting firm validation.
   - Owner reasoning: First-person commitment - Jehad said he needs to confirm the actual resources to link into with Mike before the tax module can be finalised.
-  - Parent task hint: Accessify 2026-06-09-finance and payroll module
-  - Related existing tasks: Accessify 2026-06-09-finance and payroll module, tax bracket configuration
+  - Parent task hint: Accessify finance and payroll module
+  - Related existing tasks: Accessify finance and payroll module, tax bracket configuration
   - Dedupe search terms: tax brackets, Accessify, authoritative source, MOHRE, payroll compliance
   - Evidence: Jehad Altoutou: So we need to rely on one source that he recommends.
 - [ ] @jehad-altoutou Fix zero-value pay slips in the Accessify payroll run
@@ -81,8 +82,8 @@ Weekly CEO strategy session covering the in-house Accessify HR/recruiting/payrol
   - Definition of done: Payroll period per country produces correct non-zero pay slips ready for HR sign-off.
   - Depends / related: Depends on the tax bracket data, Michael Bruck's verification and the Airwallex payout path.
   - Owner reasoning: First-person commitment - Jehad is building the payroll module and named the defect as his own outstanding work.
-  - Parent task hint: Accessify 2026-06-09-finance and payroll module
-  - Related existing tasks: Accessify 2026-06-09-finance and payroll module
+  - Parent task hint: Accessify finance and payroll module
+  - Related existing tasks: Accessify finance and payroll module
   - Dedupe search terms: pay slips, payroll run, Accessify, zero value, Airwallex
   - Evidence: Jehad Altoutou: Because I haven't yet fixed a couple of things that's showing zero pay slips.
 - [ ] @jehad-altoutou Add candidate profile sidebar to the Accessify recruitment pipeline

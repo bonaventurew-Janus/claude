@@ -39,4 +39,4 @@ The AWS estate is shared and largely fixed: it already carries six training envi
 
 ## Sources
 
-- [[2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`
+- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|2026-09-02-poc-journey-costing-and-questionnaire-review]] — `sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review.md`

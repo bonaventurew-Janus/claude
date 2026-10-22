@@ -22,6 +22,7 @@ action_items_count: 6
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-14-m365-licenses-invoice-approval-request.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [microsoft-365, intune, microsoft-office]
 ---
 
 # M365 licenses invoice approval request
@@ -72,7 +73,7 @@ IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup
 
 - Should Janus continue using the third-party vendor (LWcom) for M365 licences or buy directly from Microsoft? (raised by @bonaventure-wong)
 - Why are there recurring Fireflies charges, including a ~$11-15 charge and a ~$200 deduction? (raised by @bonaventure-wong)
-- Should 2026-06-09-finance or IT own breaking down and allocating licence costs across the Singapore, UK, and global entities? (raised by @bonaventure-wong)
+- Should finance or IT own breaking down and allocating licence costs across the Singapore, UK, and global entities? (raised by @bonaventure-wong)
 
 ## Blockers
 
@@ -103,7 +104,7 @@ IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup
 - Vendor: [[microsoft]] — M365/Windows Pro licensing is the meeting subject; Bonaventure suggests buying direct
 - Vendor: [[lwcom]] — third-party reseller under evaluation for monthly licences
 - Vendor: [[fireflies]] — flagged for unexplained recurring charges to investigate
-- Person: [[ann-greed]] — 2026-06-09-finance lead to provide budget template and process the approval
+- Person: [[ann-greed]] — finance lead to provide budget template and process the approval
 - Person: [[bonaventure-wong]] — acting CFO; approver for the licence request
 
 ---

@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:31.441566+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
-related: []
+related: [keppel]
 ---
 
 # Who actually delivered the recruitment update and the AI Office update in this townhall, given that the transcript collapses every in-room speaker into the shared jdg-cr03 DXB Office room account?

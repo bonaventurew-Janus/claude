@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:35.968688+00:00"
 captured_by: bonaventure-wong
 raised_by: william-aitken
 sources: [2026-07-30-uk-property-pipeline-london-trip]
-related: []
+related: [round-hill]
 ---
 
 # Who is Kirk at Round Hill and what is his seniority and remit relative to the Round Hill contacts Janus has been dealing with?

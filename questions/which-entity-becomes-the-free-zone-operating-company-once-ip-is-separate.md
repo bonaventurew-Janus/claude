@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:28:59.690502+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-04-finance-entity-structure-funding-review]
-related: []
+related: [dwtc]
 ---
 
 # Which entity becomes the free-zone operating company once IP is separated, and what activity does it need to carry?

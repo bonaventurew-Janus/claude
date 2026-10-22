@@ -4,7 +4,7 @@ title: "Limit new self-funded Singapore POCs to one"
 slug: limit-new-singapore-pocs-to-one
 created: 2026-09-18
 updated: 2026-09-18
-departments: [2026-06-09-finance, office-of-ceo]
+departments: [finance, office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
@@ -40,4 +40,4 @@ Each building POC is expected to cost Janus around a quarter of a million dollar
 
 ## Sources
 
-- [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
+- [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`

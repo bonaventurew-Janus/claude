@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:00.922086+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2026-04-06-ai-native-ceo]
-related: []
+related: [github, slack]
 ---
 
 # For non-technical users, should the AI Office hand-hold people through GitHub and skills, or hide that complexity entirely behind a simpler interface, and is the AI Office therefore a consultancy or a platform team?

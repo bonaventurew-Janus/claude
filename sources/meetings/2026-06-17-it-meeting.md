@@ -71,8 +71,8 @@ An 88-minute CEO / IT-Ops working session between Bonaventure Wong and the Dubai
   - Evidence: jdg-cr01-janusd-com DXB Office: So you need to go to your Firefly settings and change.
 - [ ] @IT-Ops Dubai (jdg-cr01-janusd-com room account; most likely Andrey) Submit Airwallex reimbursement for M365 licences charged to Bonaventure's personal card (raised by @bonaventure-wong; owner confidence: low)
   - Why: Bonaventure personally funded Microsoft 365 licences before the corporate tenant was in place; those seats are now cancelled and the outlay is still outstanding.
-  - Definition of done: Airwallex claim submitted on Bonaventure's behalf with receipts attached and approved by 2026-06-09-finance.
-  - Depends / related: Depends on Airwallex assistant access, the original receipts and 2026-06-09-finance approval from Ann Greed. Part of the Microsoft 365 tenant licensing migration.
+  - Definition of done: Airwallex claim submitted on Bonaventure's behalf with receipts attached and approved by finance.
+  - Depends / related: Depends on Airwallex assistant access, the original receipts and finance approval from Ann Greed. Part of the Microsoft 365 tenant licensing migration.
   - Owner reasoning: First-person commitment, but spoken from the shared Dubai room account so the individual cannot be identified with certainty. The speaker holds assistant rights on Bonaventure's Airwallex profile and Bonaventure addresses 'Andre' directly later in the call, so Andrey is the most likely owner - confirm before assigning.
   - Parent task hint: Microsoft 365 tenant licensing migration
   - Dedupe search terms: airwallex, reimbursement, microsoft 365, licence, personal credit card
@@ -97,7 +97,7 @@ An 88-minute CEO / IT-Ops working session between Bonaventure Wong and the Dubai
   - Why: Bonaventure has never received the IT budget workbook and the version IT worked from had no breakdown, so per-head cost, department opex and subscription opex cannot be separated.
   - Definition of done: Ann Greed asked in writing for the three-sheet structure and the revised workbook delivered to Bonaventure.
   - Depends / related: Depends on Ann Greed and on the IT headcount plan that will sit under the incoming CTO.
-  - Owner reasoning: First-person commitment made twice by Bonaventure, who is also covering the CFO seat and therefore owns the 2026-06-09-finance conversation with Ann.
+  - Owner reasoning: First-person commitment made twice by Bonaventure, who is also covering the CFO seat and therefore owns the finance conversation with Ann.
   - Parent task hint: IT budget and opex model
   - Dedupe search terms: it budget, ann greed, opex, headcount cost, subscription cost, excel workbook
   - Evidence: Bonaventure Wong: I haven't seen the Excel sheet actually.
@@ -258,14 +258,11 @@ An 88-minute CEO / IT-Ops working session between Bonaventure Wong and the Dubai
 - related: [[2026-06-17-dubai-it-infrastructure-procurement-review]] — DUPLICATE RECORDING: same 2026-06-17 CEO/IT-Ops session, same participants and same agenda, captured under a different fireflies_id (01KVAD42KHEA27GGP5NH1XKS5K, 70 min) and already parsed at parser_version 5. The two notes should be merged by a curator.
 
 ## People review
+Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
-
-- Andrey: could be more than one person; candidates: `andrey-timokhov`. Inferred surname 'timokhov' is never said in the transcript.
-- Euclid Wong: inferred from context; currently `euclid-wong`. Inferred name verified in transcript.
-- dhyeym: inferred from context; currently `dhyeym-internal`. Inferred name verified in transcript.
-
-To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+- `dhyeym-internal` is on the page, but Fireflies does not list them as a speaker.
+- `euclid-wong` is on the page, but Fireflies does not list them as a speaker.
+- Fireflies gives 'jdg cr01 dxb office' to more than one voice.
 
 ---
 

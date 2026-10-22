@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:06.883529+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: []
+related: [microsoft, logitech]
 ---
 
 # Which exportable whiteboard or capture device should Janus standardise on, and is it available in each of our markets?

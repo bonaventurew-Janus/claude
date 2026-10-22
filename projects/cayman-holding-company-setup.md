@@ -43,7 +43,7 @@ Consolidate Janus Digital's group corporate structure under a single Cayman hold
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
+- [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
 
 ---
 

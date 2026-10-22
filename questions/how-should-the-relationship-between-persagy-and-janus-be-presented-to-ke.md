@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:19:33.020278+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-06-wanda-pilot-acceptance-adia-positioning]
-related: []
+related: [persagy, keppel]
 ---
 
 # How should the relationship between Persagy and Janus be presented to Keppel and other Singapore clients during the transition?

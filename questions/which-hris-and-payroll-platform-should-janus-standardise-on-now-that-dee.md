@@ -9,7 +9,7 @@ captured_at: "2026-10-05T01:44:51.134698+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [deel, payspace, airwallex, slack, bamboohr, sage, lano, employment-hero]
 ---
 
 # Which HRIS and payroll platform should Janus standardise on now that Deel and PaySpace cannot integrate?

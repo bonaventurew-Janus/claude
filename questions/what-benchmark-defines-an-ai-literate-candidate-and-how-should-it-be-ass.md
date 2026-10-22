@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:54.402358+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
-related: []
+related: [ai-native]
 ---
 
 # What benchmark defines an "AI literate" candidate, and how should it be assessed objectively rather than subjectively?

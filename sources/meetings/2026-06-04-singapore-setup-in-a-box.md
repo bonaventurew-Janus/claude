@@ -15,13 +15,14 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:31:32Z"
 parser_version: 5
-summary: "Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the Singapore entity, line by line across 2026-06-09-finance, legal, IT, HR, operations, commercial and marketing"
+summary: "Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the Singapore entity, line by line across finance, legal, IT, HR, operations, commercial and marketing"
 topics: [singapore-entity-setup, payment-gateway, cost-recovery-fee, data-privacy, wework, airwallex-spending-matrix, crm-selection, marketing-workstreams]
 decisions: [2026-06-04-drop-singapore-ip-filing, 2026-06-04-wework-singapore-office, 2026-06-04-retail-laptops-over-enterprise, 2026-06-04-singapore-ceo-physical-card, 2026-06-04-local-domain-for-compliance]
 action_items_count: 8
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-06-04-singapore-setup-in-a-box.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [janus-digital-singapore]
 ---
 
 # Singapore Setup in a Box
@@ -35,7 +36,7 @@ canonicalized_at: "2026-07-15T11:16:10Z"
 
 ## Summary
 
-Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the Singapore entity, line by line across 2026-06-09-finance, legal, IT, HR, operations, commercial and marketing. On 2026-06-09-finance they debated how clients will pay a monthly cost-recovery fee (a 'floor' plus usage 'delta') covering AWS/model access; Joyce stressed that Singapore companies pay via bank transfer/direct debit rather than credit cards, and the payment gateway/processor is still undecided. Legal items: NDA templates, an intra-group data transfer and processing agreement, and naming Joyce as the Singapore data privacy officer; IP work was dropped and tax questions are with KPMG but not urgent since no client lands before 1 July. They agreed Joyce needs a board resolution (prepared by Citadel via Gwendolyn) to gain signing authority for the WeWork contract, and that an Airwallex spending matrix with a physical card for the SG CEO plus a second local approver is needed. Many tracker items were reclassified as group-level or 'pre-done' global assets that just need Singapore-specific tailoring; Andrew (marketing) committed to redefining marketing deliverables and work streams. They agreed to meet again next week in person to set due dates and priorities.
+Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the Singapore entity, line by line across finance, legal, IT, HR, operations, commercial and marketing. On finance they debated how clients will pay a monthly cost-recovery fee (a 'floor' plus usage 'delta') covering AWS/model access; Joyce stressed that Singapore companies pay via bank transfer/direct debit rather than credit cards, and the payment gateway/processor is still undecided. Legal items: NDA templates, an intra-group data transfer and processing agreement, and naming Joyce as the Singapore data privacy officer; IP work was dropped and tax questions are with KPMG but not urgent since no client lands before 1 July. They agreed Joyce needs a board resolution (prepared by Citadel via Gwendolyn) to gain signing authority for the WeWork contract, and that an Airwallex spending matrix with a physical card for the SG CEO plus a second local approver is needed. Many tracker items were reclassified as group-level or 'pre-done' global assets that just need Singapore-specific tailoring; Andrew (marketing) committed to redefining marketing deliverables and work streams. They agreed to meet again next week in person to set due dates and priorities.
 
 ## Decisions
 

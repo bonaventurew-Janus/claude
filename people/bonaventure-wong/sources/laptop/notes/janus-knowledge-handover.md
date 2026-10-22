@@ -133,7 +133,7 @@ Use these consistently across **all** materials. They supersede any older metric
 
 ## 9. Current State
 
-- **Singapore activation:** Joyce Woo live as Singapore CEO; Keppel rollout at 34 buildings live (pathway to 50); MAS relationship active (Eugene Goh); positioning Janus data as auditable, verifiable infrastructure for the 2026-06-09-finance sector underway.
+- **Singapore activation:** Joyce Woo live as Singapore CEO; Keppel rollout at 34 buildings live (pathway to 50); MAS relationship active (Eugene Goh); positioning Janus data as auditable, verifiable infrastructure for the finance sector underway.
 - **Brand architecture:** CMO briefs (v2/v3) delivered to Andrew establishing two-layer architecture: **AI Model apex → Verified Data layer → sub-pillars** (Asset Intelligence, Empowering Workforce, The Physical World). Sustainability absorbed into Asset Intelligence. *Open questions:* external label for the Verified Data layer; platform naming (**ARIA vs. NEOS**) to be resolved with CMO.
 - **Janus Data Rating:** Framework established (tiered **AAA-to-Unrated**); additive above operational positioning, not a replacement. Two-layer architecture (operational below, institutional capital above). CMO discussion brief produced covering eight topics including governance frameworks, methodology, and lessons from CRA history.
 - **Commercial messaging:** "Delta Profit" / "Value Share" framing owned; **"Fee" language banned** from all client-facing copy. Andrew working on alignment.

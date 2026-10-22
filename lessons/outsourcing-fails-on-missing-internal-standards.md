@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: lysander-liu
 sources: [2026-07-22-delivery-team-ecosystem-role-map, sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md]
-related: [bottleneck-is-model-creation-not-analytics, retrofit-delivery-is-the-scaling-constraint, persona-matched-training-beats-exhaustive-documentation, 2026-07-22-delivery-team-ecosystem-role-map]
+related: [bottleneck-is-model-creation-not-analytics, retrofit-delivery-is-the-scaling-constraint, persona-matched-training-beats-exhaustive-documentation, 2026-07-22-delivery-team-ecosystem-role-map, revit]
 confidence: high
 ---
 

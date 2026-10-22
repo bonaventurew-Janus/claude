@@ -18,7 +18,7 @@ confidence: high
 
 ## Decision
 
-Commercial directors will be hired and organised by sector (e.g. hospitality, 2026-06-09-finance, shopping malls) rather than as generalists covering all sectors in a market.
+Commercial directors will be hired and organised by sector (e.g. hospitality, finance, shopping malls) rather than as generalists covering all sectors in a market.
 
 ## Why
 
@@ -38,4 +38,4 @@ Sector expertise preserves credibility and deal flow — a generalist stepping i
 
 ## Sources
 
-- [[2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
+- [[sources/meetings/2026-06-10-two-pillar-organisational-strategy|2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`

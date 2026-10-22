@@ -6,11 +6,11 @@ created: 2026-06-11
 updated: 2026-06-11
 captured_by: bonaventure-wong
 audience: department
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: observed
 stated_by: jono-austin
 sources: [2026-06-11-meeting-discussion-with-jon-ngcvvp]
-related: [guard-non-technical-access-behind-containerized-agent, group-ai-tooling-policy, ai-native-transformation, microsoft-teams]
+related: [guard-non-technical-access-behind-containerized-agent, group-ai-tooling-policy, ai-native-transformation, microsoft-teams, claude]
 confidence: high
 ---
 

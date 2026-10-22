@@ -9,7 +9,7 @@ status: resolved
 owner: michael-long
 decided_by: bonaventure-wong
 sources: [2026-08-06-hr-recruitment-alignment-ir-comp-equity]
-related: []
+related: [71-capital]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ This keeps the Janus cap table unburdened so holdco equity can later be allocate
 
 ## Sources
 
-- [[2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
+- [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`

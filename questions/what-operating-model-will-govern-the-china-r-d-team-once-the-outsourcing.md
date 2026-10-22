@@ -9,7 +9,7 @@ captured_at: "2026-09-24T13:19:34.084334+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-02-17-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [persegi]
 ---
 
 # What operating model will govern the China R&D team once the outsourcing contract and liaison structure are in place?

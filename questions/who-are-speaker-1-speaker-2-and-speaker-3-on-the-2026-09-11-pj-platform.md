@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:18:02.236410+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-11-pj-platform-design-call-abandoned]
-related: []
+related: [fireflies]
 ---
 
 # Who are Speaker 1, Speaker 2 and Speaker 3 on the 2026-09-11 PJ-Platform recording, and should the Dubai room stop recording from its shared account so this stops recurring?

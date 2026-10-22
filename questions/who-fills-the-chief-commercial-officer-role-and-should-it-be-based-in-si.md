@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:15.327062+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
-related: []
+related: [singapore-launch, keppel]
 ---
 
 # Who fills the chief commercial officer role, and should it be based in Singapore?

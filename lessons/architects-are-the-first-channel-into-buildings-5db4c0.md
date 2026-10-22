@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-07-30-uk-property-pipeline-london-trip]
-related: [bim-productisation, bim-model-engine, uk-market-entry, uk-expansion]
+related: [bim-productisation, bim-model-engine, uk-market-entry, uk-expansion, bim-digital-twin]
 confidence: high
 ---
 

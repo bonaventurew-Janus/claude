@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: [janus-digital, office-of-ceo]
+related: [janus-digital, office-of-ceo, ai-native]
 confidence: high
 ---
 

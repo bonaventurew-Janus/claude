@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:50.583673+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-01-cto-update-singapore-poc-bim-strategy]
-related: []
+related: [keppel]
 ---
 
 # Should the field product be delivered as a native application or remain web based?

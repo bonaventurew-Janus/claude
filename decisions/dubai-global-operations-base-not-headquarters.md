@@ -21,7 +21,7 @@ recovered_by: "fire-2026-09-22 — applier value-gate suppressed this page while
 
 ## Decision
 
-Janus drops the word headquarters and describes Dubai as its global operations base. R&D, 2026-06-09-finance and product development are centralised there and pilot tests run in Dubai, from which the teams in Singapore and other markets are supported. Each market is presented as a local company with a local entity, a local CEO, local engineers and a local domain, with Janus positioned as a shareholder that centralises operations for efficiency rather than as a foreign parent.
+Janus drops the word headquarters and describes Dubai as its global operations base. R&D, finance and product development are centralised there and pilot tests run in Dubai, from which the teams in Singapore and other markets are supported. Each market is presented as a local company with a local entity, a local CEO, local engineers and a local domain, with Janus positioned as a shareholder that centralises operations for efficiency rather than as a foreign parent.
 
 ## Why
 
@@ -41,4 +41,4 @@ The word headquarters was judged politically loaded and to invite the foreign-co
 
 ## Sources
 
-- [[2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
+- [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|2026-01-01-persagy-partnership-janus-global-structure]] — `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`

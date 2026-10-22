@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:11.839298+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
 sources: [2025-11-17-janus-digital-group-meeting]
-related: []
+related: [fireflies]
 ---
 
 # How should Fireflies speaker labels be corrected so that meeting attribution is reliable for this group?

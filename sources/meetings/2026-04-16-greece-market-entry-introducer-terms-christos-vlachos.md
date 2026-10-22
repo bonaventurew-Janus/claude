@@ -21,7 +21,7 @@ decisions: [greece-first-market, janus-pays-introducer-fee-not-the-investor, chr
 action_items_count: 5
 confidence_overall: high
 original_title: Christos - Janus
-related: [2026-02-09-greece-market-entry-christos-vlachos]
+related: [2026-02-09-greece-market-entry-christos-vlachos, greece-market-entry]
 child_meetings: [2026-02-09-greece-market-entry-christos-vlachos]
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.9

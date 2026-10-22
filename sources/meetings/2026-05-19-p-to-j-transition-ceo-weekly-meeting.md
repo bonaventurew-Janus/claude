@@ -22,6 +22,7 @@ action_items_count: 9
 confidence_overall: medium
 migrated_from: people/bonaventure-wong/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
+related: [p-to-j-transition]
 ---
 
 # P to J Transition CEO weekly meeting

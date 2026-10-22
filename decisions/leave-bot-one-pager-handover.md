@@ -38,4 +38,4 @@ Andre already reviewed and installed it, and it is software not infrastructure, 
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:57.823932+00:00"
 captured_by: bonaventure-wong
 raised_by: andy-nicholson
 sources: [2026-09-08-pag-real-assets-ai-platform-intro]
-related: []
+related: [data-provenance]
 ---
 
 # What exactly happens on site, step by step, to take an existing building from no instrumentation to fully connected, and can that genuinely be done in a week?

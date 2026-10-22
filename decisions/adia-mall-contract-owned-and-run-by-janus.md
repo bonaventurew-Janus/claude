@@ -4,12 +4,12 @@ title: "The ADIA mall contract is owned and run by Janus, with the sister compan
 slug: adia-mall-contract-owned-and-run-by-janus
 created: 2026-06-03
 updated: 2026-10-02
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: [book-500-mall-contract-in-uae-entity, adia-partnership]
+related: [book-500-mall-contract-in-uae-entity, adia-partnership, adia]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Reported in this meeting as already agreed internally rather than decided live, 
 
 ## Sources
 
-- [[2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`

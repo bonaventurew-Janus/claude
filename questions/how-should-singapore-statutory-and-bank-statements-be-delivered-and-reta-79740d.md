@@ -9,18 +9,18 @@ captured_at: "2026-09-16T10:03:20.651010+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-finance]
-related: []
+related: [xero]
 ---
 
-# How should Singapore statutory and bank statements be delivered and retained - via the corporate secretary, the local office, or direct portal access for 2026-06-09-finance?
+# How should Singapore statutory and bank statements be delivered and retained - via the corporate secretary, the local office, or direct portal access for finance?
 
 ## Context
 
-Having decided not to build a bank feed, 2026-06-09-finance depends on statements. Singapore's requirements are stricter and statements go to the corporate secretary, though the group will have its own office there and Ann may also get direct access. Statements are the sole reconciliation and audit input for the accounts that are not fed into Xero, so the delivery route determines whether 2026-06-09-finance can close a period without chasing a third party.
+Having decided not to build a bank feed, finance depends on statements. Singapore's requirements are stricter and statements go to the corporate secretary, though the group will have its own office there and Ann may also get direct access. Statements are the sole reconciliation and audit input for the accounts that are not fed into Xero, so the delivery route determines whether finance can close a period without chasing a third party.
 
 ## Why This Matters
 
-Statements are the sole reconciliation and audit input for the accounts that are not fed into Xero, so the delivery route determines whether 2026-06-09-finance can close a period without chasing a third party.
+Statements are the sole reconciliation and audit input for the accounts that are not fed into Xero, so the delivery route determines whether finance can close a period without chasing a third party.
 
 ## Evidence
 
@@ -28,7 +28,7 @@ Statements are the sole reconciliation and audit input for the accounts that are
 
 ## Expected Answer
 
-An agreed handling route - named recipient, forwarding arrangement and access rights - documented as part of the Singapore 2026-06-09-finance operating setup.
+An agreed handling route - named recipient, forwarding arrangement and access rights - documented as part of the Singapore finance operating setup.
 
 ## Answer
 

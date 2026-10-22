@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:17:00.758748+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
-related: []
+related: [whatsapp]
 ---
 
 # What terms would actually close the Guang investment, and is the 10 percent stake negotiable by the founders?

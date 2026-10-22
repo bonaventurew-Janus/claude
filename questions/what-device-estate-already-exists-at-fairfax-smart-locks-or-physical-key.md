@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:55.734965+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [fairfax]
 ---
 
 # What device estate already exists at Fairfax - smart locks or physical keys, cameras, sensors and metering - that Janus could integrate with without supplying hardware?

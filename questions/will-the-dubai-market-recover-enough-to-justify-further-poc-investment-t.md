@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:36.461675+00:00"
 captured_by: bonaventure-wong
 raised_by: ann-greed
 sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
-related: []
+related: [rixos]
 ---
 
 # Will the Dubai market recover enough to justify further POC investment there?

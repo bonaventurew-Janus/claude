@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:28.165048+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-09-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [keppel, green-mark, johnson-controls]
 ---
 
 # Is Keppel's Green Mark optimisation requirement the real reason for the delay, or is Janus being used to educate a competitor or an in-house build?

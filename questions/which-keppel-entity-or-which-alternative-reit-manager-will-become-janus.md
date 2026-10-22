@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:56.706329+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
-related: []
+related: [keppel, capitaland, hong-leong]
 ---
 
 # Which Keppel entity - or which alternative REIT manager - will become Janus's first nameable Singapore client in production?

@@ -21,7 +21,7 @@ decisions: [replace-weekly-ceo-updates-with-continuous-visibility, withhold-obsi
 action_items_count: 7
 confidence_overall: high
 original_title: P to J Transition CEO weekly meeting
-related: [2026-08-11-ceo-ai-office-operating-model-sync]
+related: [2026-08-11-ceo-ai-office-operating-model-sync, p-to-j-transition]
 people_review: pending
 ---
 

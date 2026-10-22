@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:55.734965+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-02-round-hill-capital-next-steps]
-related: []
+related: [fireflies]
 ---
 
 # Who were the additional Janus participants speaking in the room, whose contributions Fireflies recorded under the single 'Andrew Soane' speaker label?

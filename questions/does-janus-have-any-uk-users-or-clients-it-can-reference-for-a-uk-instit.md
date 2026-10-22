@@ -9,7 +9,7 @@ captured_at: "2026-09-25T13:21:47.384828+00:00"
 captured_by: bonaventure-wong
 raised_by: tom-france
 sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc]
-related: []
+related: [fairfax]
 ---
 
 # Does Janus have any UK users or clients it can reference for a UK institutional prospect?

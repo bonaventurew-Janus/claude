@@ -28,7 +28,7 @@ The label sets buyer expectations about value and is the difference between bein
 
 ## Expected Answer
 
-A pricing and naming framework for the access/recovery fee with per-market adjustment rules, agreed with 2026-06-09-finance and reflected in collateral.
+A pricing and naming framework for the access/recovery fee with per-market adjustment rules, agreed with finance and reflected in collateral.
 
 ## Answer
 

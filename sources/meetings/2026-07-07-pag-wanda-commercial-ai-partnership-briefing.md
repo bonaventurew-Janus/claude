@@ -21,6 +21,7 @@ decisions: [wanda-single-mall-poc-before-portfolio-rollout]
 action_items_count: 3
 confidence_overall: medium
 original_title: "Jul 07, 04:03 PM"
+related: [wanda-commercial, persagy]
 ---
 
 # PAG Wanda Commercial AI Partnership Briefing

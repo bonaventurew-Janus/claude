@@ -21,6 +21,7 @@ decisions: [white-label-programme-as-primary-go-to-market, wanda-engagement-sequ
 action_items_count: 5
 confidence_overall: medium
 original_title: pj office.m4a
+related: [wanda]
 ---
 
 # Wanda SaaS Deal and White-Label Partnership Strategy

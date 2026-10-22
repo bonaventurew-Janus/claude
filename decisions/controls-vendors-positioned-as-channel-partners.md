@@ -9,7 +9,7 @@ status: resolved
 owner: matthew-lai
 decided_by: matthew-lai
 sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
-related: []
+related: [johnson-controls, honeywell]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ Matthew explicitly rejected competitor framing. Those vendors run multiple busin
 
 ## Sources
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`

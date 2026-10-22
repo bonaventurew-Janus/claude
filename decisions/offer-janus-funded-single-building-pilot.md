@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-02-janus-digital-long-harbour-teams-meeting]
-related: []
+related: [long-harbour]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Long Harbour had just ruled out any capex spend across most of its portfolio, so
 
 ## Sources
 
-- [[2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`
+- [[sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting|2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`

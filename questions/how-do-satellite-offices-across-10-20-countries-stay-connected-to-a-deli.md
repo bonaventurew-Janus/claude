@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-11-meeting-discussion-with-jon]
-related: []
+related: [data-sovereignty]
 ---
 
 # How do satellite offices across 10-20 countries stay connected to a deliberately thin central knowledge base?

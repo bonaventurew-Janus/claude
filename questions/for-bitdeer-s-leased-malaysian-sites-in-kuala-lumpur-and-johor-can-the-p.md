@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:13.058751+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-10-bitdeer-ai-data-centre-conversion]
-related: []
+related: [bitdeer]
 ---
 
 # For Bitdeer's leased Malaysian sites in Kuala Lumpur and Johor, can the platform engage through Bitdeer as operator, or must it go through the third-party data-centre owner?

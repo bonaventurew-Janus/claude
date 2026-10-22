@@ -9,7 +9,7 @@ captured_at: "2026-10-01T01:13:53.723709+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-06-01-townhall]
-related: []
+related: [adia, wanda, persegi]
 ---
 
 # How can Janus accelerate ADIA's decision-making on the Wanda opportunity when the Wanda CEO, not the board, makes the commercial decision?

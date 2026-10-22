@@ -9,8 +9,8 @@ attendees: [michael-bruck, jehad-altoutou, andrew-soane, bonaventure-wong, joyce
 duration_min: 75
 fireflies_id: 01KXYD9AYXMZ05JF3FB3EFGR0D
 audience: department
-departments: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, 2026-06-09-finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:34Z"
@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: medium
 original_title: Townhall
 people_review: pending
+related: [ai-native]
 ---
 
 # Townhall: Knowledge Base, BIM Engine, Market Expansion
@@ -92,7 +93,7 @@ Company-wide townhall led by the CEO, covering the shift to an AI-native operati
 - Take the company through ISO 9001 and 27001 with an auditor who can convert the process manuals into a digital twin managed by AI agents, and engage the ISO committee on real-time auditing rather than legacy paperwork. (horizon: quarter)
 - Build a client self-serve portal covering the full journey — sign-up, upload, onboarding and offboarding — so onboarding processes and CRM stay connected end to end. (horizon: quarter)
 - Use Prime Radiant to generate the learning and certification content once the underlying structure exists, replacing the legacy training approach. (owner: @emma-mccall; horizon: quarter)
-- Move toward a federation of models covering functions such as 2026-06-09-finance, with Janus positioned as the operating system for real assets rather than a general-purpose AI vendor. (horizon: year)
+- Move toward a federation of models covering functions such as finance, with Janus positioned as the operating system for real assets rather than a general-purpose AI vendor. (horizon: year)
 
 ## Findings
 

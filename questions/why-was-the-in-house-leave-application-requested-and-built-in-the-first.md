@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:58.316188+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
-related: []
+related: [slack]
 ---
 
 # Why was the in-house leave application requested and built in the first place, and who asked for it?

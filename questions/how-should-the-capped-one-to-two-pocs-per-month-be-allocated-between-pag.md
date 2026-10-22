@@ -9,7 +9,7 @@ captured_at: "2026-09-16T10:03:36.902073+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-31-ai-native-ceo-accessify-and-poc-priorities]
-related: []
+related: [keppel]
 ---
 
 # How should the capped one-to-two POCs per month be allocated between PAG, Keppel and the new OUE approach?

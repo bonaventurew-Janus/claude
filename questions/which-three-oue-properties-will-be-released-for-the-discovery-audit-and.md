@@ -9,7 +9,7 @@ captured_at: "2026-10-02T03:07:15.495098+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-30-oue-property-group-ai-platform-pitch]
-related: []
+related: [oue-properties]
 ---
 
 # Which three OUE properties will be released for the discovery audit, and what BMS, utility and contract data access comes with them?

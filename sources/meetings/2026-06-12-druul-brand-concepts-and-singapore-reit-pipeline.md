@@ -21,7 +21,7 @@ decisions: [lead-with-concept-one, photography-colour-palette, real-asset-intell
 action_items_count: 10
 confidence_overall: high
 original_title: Bonaventure / Andrew - discuss Druul proposals
-related: [2026-06-10-druul-creative-presentation, 2026-06-11-branding-concept-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-proposals]
+related: [2026-06-10-druul-creative-presentation, 2026-06-11-branding-concept-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-proposals, druul]
 parent_meeting: 2026-06-10-druul-creative-presentation
 meeting_qa_blocked_count: 1
 meeting_qa_at: 2026-10-05T09:08:47Z

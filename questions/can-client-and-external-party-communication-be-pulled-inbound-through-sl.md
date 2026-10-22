@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:33.699853+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]
-related: []
+related: [slack, ai-native]
 ---
 
 # Can client and external-party communication be pulled inbound through Slack into the Janus tech stack, rather than staff going out to external tools and back?

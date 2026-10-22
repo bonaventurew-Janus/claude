@@ -9,7 +9,7 @@ status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-05-18-ai-native-ceo-weekly-platform-review]
-related: []
+related: [prime-radiant, github, google-drive, obsidian]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
@@ -39,4 +39,4 @@ Obsidian stores the knowledge base as markdown files and links in folders on dis
 
 ## Sources
 
-- [[2026-05-18-ai-native-ceo-weekly-platform-review]] — `sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review.md`
+- [[sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review|2026-05-18-ai-native-ceo-weekly-platform-review]] — `sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review.md`

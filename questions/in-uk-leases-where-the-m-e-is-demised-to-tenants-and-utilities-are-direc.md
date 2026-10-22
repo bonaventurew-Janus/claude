@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:27:53.400127+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]
-related: []
+related: [pinnacle]
 ---
 
 # In UK leases where the M&E is demised to tenants and utilities are directly metered, how much of an owner's portfolio is actually addressable, and what contractual mechanism gives Janus control?

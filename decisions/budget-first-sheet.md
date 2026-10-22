@@ -38,4 +38,4 @@ Current budget is built as a silo without headcount visibility. Per-seat model a
 
 ## Sources
 
-- [[2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`
+- [[sources/meetings/2026-06-09-it-meeting|2026-06-09-it-meeting]] — `sources/meetings/2026-06-09-it-meeting.md`

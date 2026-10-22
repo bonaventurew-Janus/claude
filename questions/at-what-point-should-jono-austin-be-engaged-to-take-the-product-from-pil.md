@@ -9,7 +9,7 @@ captured_at: "2026-09-08T13:19:54.982105+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-08-cto-sync-keppel-poc-commercial-strategy]
-related: []
+related: [keppel-poc, keppel]
 ---
 
 # At what point should Jono Austin be engaged to take the product from pilot into production?

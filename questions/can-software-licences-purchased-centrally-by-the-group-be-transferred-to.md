@@ -9,7 +9,7 @@ captured_at: "2026-09-20T08:13:08.994019+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade]
-related: []
+related: [microsoft]
 ---
 
 # Can software licences purchased centrally by the group be transferred to, or resold as a service to, the sister entities in each market, and what licence-term and tax constraints apply?

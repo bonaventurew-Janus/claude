@@ -42,4 +42,4 @@ Remove Janus's dependence on third-party BIM modelling — named as the single b
 
 ## Sources
 
-- [[2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

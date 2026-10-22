@@ -32,6 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_score: 0.68
 digest_body_sha: 22ce3d831cc247e4
+related: [ai-native]
 ---
 
 # AI Native CEO Weekly Platform Review

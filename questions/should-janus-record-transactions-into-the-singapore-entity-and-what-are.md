@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:03.826503+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-07-finance-airwallex-xero-bank-feed-setup]
-related: []
+related: [airwallex, xero]
 ---
 
 # Should Janus record transactions into the Singapore entity, and what are the tax consequences of doing so?

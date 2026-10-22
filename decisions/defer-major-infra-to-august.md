@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-17-it-meeting]
-related: [cancel-personal-m365-licences, it-in-loop-for-ai-office-tools]
+related: [cancel-personal-m365-licences, it-in-loop-for-ai-office-tools, difc]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -38,4 +38,4 @@ He needs the CTO on board to architect and rebuild the platform/UI by year-end, 
 
 ## Sources
 
-- [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
+- [[sources/meetings/2026-06-17-it-meeting|2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: rosa-wu
 sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting]
-related: [marketing, pm, round-hill-capital-pitch]
+related: [marketing, pm, round-hill-capital-pitch, claude, claude-code]
 confidence: high
 ---
 

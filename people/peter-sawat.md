@@ -25,7 +25,7 @@ As of 2026-08-11, Peter Sawat is being onboarded as Janus's legal counsel. The e
 
 ## Org / affiliation
 
-External contact, not yet a Janus employee. Formerly global head of legal at Mubadala globally for 15-20 years, most recently based in Malaysia; also has a background in private equity and previously worked at the law firm Dentons. His exit from Mubadala was still pending as of the 2026-07-10 2026-06-09-finance review, and restrictions arising from Mubadala prevent him from joining Janus as a full contractor or on a day-rate basis, which is why the consultancy structure was chosen.
+External contact, not yet a Janus employee. Formerly global head of legal at Mubadala globally for 15-20 years, most recently based in Malaysia; also has a background in private equity and previously worked at the law firm Dentons. His exit from Mubadala was still pending as of the 2026-07-10 finance review, and restrictions arising from Mubadala prevent him from joining Janus as a full contractor or on a day-rate basis, which is why the consultancy structure was chosen.
 
 ## What they do
 

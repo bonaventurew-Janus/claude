@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:06.884693+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-06-24-company-townhall-singapore-market-hiring]
-related: []
+related: [fireflies]
 ---
 
 # Can voice profiles be configured in Fireflies for the shared Dubai conference-room accounts so that speakers in room-based meetings are individually attributed?

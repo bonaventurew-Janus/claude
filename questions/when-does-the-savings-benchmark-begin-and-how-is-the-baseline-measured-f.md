@@ -9,7 +9,7 @@ captured_at: "2026-09-17T10:44:14.281517+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
-related: []
+related: [keppel, starhill]
 ---
 
 # When does the savings benchmark begin, and how is the baseline measured, for a chiller-as-a-service style 70/30 share with Keppel?

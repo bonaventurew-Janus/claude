@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:15.991201+00:00"
 captured_by: bonaventure-wong
 raised_by: joyce-woo
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [janus-digital-singapore]
 ---
 
 # What financial year end should Janus Digital Singapore adopt, and should incorporation be timed to align with it?

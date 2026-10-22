@@ -25,7 +25,7 @@ In the 2026-06-03 call with [[nelsons-legal]] (Joss Morris), ADGM came up as the
 
 ## Status
 
-As of 2026-07-12, still at evaluation stage — no ADGM entity has been confirmed as formed in either source. Open questions from both advisory calls remain unresolved: which UAE operating company or asset the ADGM holding entities must connect to, where group IP should be held, and which onshore lead counsel will coordinate the restructuring, shareholders-agreement and listing workstreams (raised by @joss-morris). [[ann-greed]], Janus's 2026-06-09-finance lead (ex-PwC Cayman), is named as owner of the tax-structuring workstream on the Janus side.
+As of 2026-07-12, still at evaluation stage — no ADGM entity has been confirmed as formed in either source. Open questions from both advisory calls remain unresolved: which UAE operating company or asset the ADGM holding entities must connect to, where group IP should be held, and which onshore lead counsel will coordinate the restructuring, shareholders-agreement and listing workstreams (raised by @joss-morris). [[ann-greed]], Janus's finance lead (ex-PwC Cayman), is named as owner of the tax-structuring workstream on the Janus side.
 
 ## Notes
 
@@ -35,8 +35,8 @@ Other vendors/advisors discussed alongside ADGM across the two calls: [[ey]] (ta
 
 ## Sources
 
-- [[2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
-- [[2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
-- [[2026-adgm-financial-reporting-information-sheet]] — `people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet.md`
-- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
-- [[2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`
+- [[sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call|2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
+- [[sources/meetings/2026-06-03-nelsons-legal|2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet|2026-adgm-financial-reporting-information-sheet]] — `people/bonaventure-wong/sources/laptop/pdfs/2026-adgm-financial-reporting-information-sheet.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-06-03-training-certification-design-market-update|2026-06-03-training-certification-design-market-update]] — `sources/meetings/2026-06-03-training-certification-design-market-update.md`

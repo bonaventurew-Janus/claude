@@ -9,7 +9,7 @@ captured_at: "2026-09-15T08:27:52.923640+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-08-10-singapore-investor-client-trip-planning]
-related: []
+related: [temasek-trust]
 ---
 
 # Should Janus pursue a working relationship with the Singapore innovation and startup hub that the Temasek Trust contact heads, and how would the Janus model plug into it?

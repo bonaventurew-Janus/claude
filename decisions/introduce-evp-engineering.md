@@ -38,4 +38,4 @@ The Bitdeer commercial rep acknowledged that neither he nor the other attendees 
 
 ## Sources
 
-- [[2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`
+- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|2026-06-10-bitdeer-ai-data-centre-conversion]] — `sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion.md`

@@ -9,7 +9,7 @@ captured_at: "2026-09-20T13:21:05.682244+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]
-related: []
+related: [keppel]
 ---
 
 # Can Janus position as the integration layer across a whole smart-city ecosystem rather than as a single-building solution?

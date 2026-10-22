@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:22.181779+00:00"
 captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
-related: []
+related: [wework]
 ---
 
 # Should Janus move its group base to Singapore on an interim basis, and what would trigger that move?

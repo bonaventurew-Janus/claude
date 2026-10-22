@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:17:00.376881+00:00"
 captured_by: bonaventure-wong
 raised_by: rosa-wu
 sources: [2026-06-29-client-certification-programme-design-kickoff]
-related: []
+related: [keppel]
 ---
 
 # How will engineer competence actually be assessed and certified in practice?

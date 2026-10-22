@@ -839,7 +839,7 @@ utility costs anchored through volume reduction, SGREIT contributed to
 
 the resilience of its Net Property Income, which, combined with lower
 
-tax expenses and net 2026-06-09-finance costs, allowed Distributable Income to
+tax expenses and net finance costs, allowed Distributable Income to
 
 increase by 3.7% year-over-year to S87.8 million.
 

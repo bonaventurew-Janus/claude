@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:46.005861+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2025-11-25-janus-digital-group-meeting]
-related: []
+related: [data-sovereignty]
 ---
 
 # Is data sovereignty a durable regulatory direction that Janus should architect and market around, or a regional outlier that will fade?

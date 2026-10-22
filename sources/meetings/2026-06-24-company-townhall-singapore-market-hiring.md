@@ -9,8 +9,8 @@ attendees: [joyce-woo, euclid-wong, theresa-wong, michael-bruck, bonaventure-won
 duration_min: 77
 fireflies_id: 01KVW37X2GX6DRWHT8BHW25R7B
 audience: org
-departments: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, 2026-06-09-finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-20T13:21:06Z"
@@ -21,7 +21,7 @@ decisions: [double-down-on-model-layer-not-last-mile, mandate-fireflies-recordin
 action_items_count: 6
 confidence_overall: medium
 original_title: Townhall
-related: [2026-06-25-keppel-transition-meeting, 2026-08-27-singapore-market-entry-roundtable]
+related: [2026-06-25-keppel-transition-meeting, 2026-08-27-singapore-market-entry-roundtable, singapore-market]
 child_meetings: [2026-06-25-keppel-transition-meeting, 2026-08-27-singapore-market-entry-roundtable]
 people_review: pending
 ---
@@ -176,7 +176,7 @@ Company-wide townhall run from the Dubai office room account, with Joyce Woo dia
 - [[aws]] — current platform cloud, to be owned by the incoming fractional CTO
 - [[azure]] — expected alternative cloud for markets where AWS is not viable
 - [[airwallex]] — to be phased out, blocked by licensing and payment constraints
-- [[xero]] — 2026-06-09-finance work still outstanding alongside the Airwallex exit
+- [[xero]] — finance work still outstanding alongside the Airwallex exit
 - [[deel]] — no longer expected to be purchased now that an in-house HR system exists
 - [[wework]] — Singapore workspace judged unworkable on credits, hot desking and equipment
 - [[drool]] — brand agency moving from vision and identity into asset production for the new website

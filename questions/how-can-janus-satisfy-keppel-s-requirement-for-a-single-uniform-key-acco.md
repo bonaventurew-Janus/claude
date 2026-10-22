@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:41.742681+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel, persegi]
 ---
 
 # How can Janus satisfy Keppel's requirement for a single uniform key account across China, Singapore and other markets while remaining legally, financially and technologically decoupled from Persegi/Perspective?

@@ -9,7 +9,7 @@ captured_at: "2026-09-28T08:19:33.699924+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
-related: []
+related: [data-sovereignty]
 ---
 
 # How can Janus verify that LLM providers are not training on client knowledge, beyond relying on their contractual commitment not to?

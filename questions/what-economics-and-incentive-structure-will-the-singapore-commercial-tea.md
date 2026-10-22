@@ -9,7 +9,7 @@ captured_at: "2026-09-16T14:21:35.230712+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-07-29-country-head-commercial-sg-second-interview]
-related: []
+related: [singapore-market, outcome-based-model]
 ---
 
 # What economics and incentive structure will the Singapore commercial team be offered, given that employment shares sit at the market entity level?

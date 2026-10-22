@@ -43,4 +43,4 @@ Stand up a company-wide, ISO-compliant process-documentation standard and hire a
 
 ## Sources
 
-- [[2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[sources/meetings/2026-06-16-ai-native-ceo|2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`

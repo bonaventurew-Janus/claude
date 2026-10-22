@@ -9,7 +9,7 @@ captured_at: "2026-09-26T13:21:07.340327+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-08-incoming-clo-briefing-market-reset-legal-remit]
-related: []
+related: [b2b2b]
 ---
 
 # Where should the company hold its IP, and should it file patents given the risk of exposing the underlying approach without a capitalisation event to justify it?

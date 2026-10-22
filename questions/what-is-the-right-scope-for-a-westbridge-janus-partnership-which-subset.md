@@ -9,7 +9,7 @@ captured_at: "2026-09-08T08:24:48.340785+00:00"
 captured_by: bonaventure-wong
 raised_by: david-brueckmann
 sources: [2026-08-10-permira-acrs-janus-platform-intro-call]
-related: []
+related: [westbridge]
 ---
 
 # What is the right scope for a Westbridge-Janus partnership: which subset of Westbridge's existing customers should be offered AI enablement, and does a pilot come first?

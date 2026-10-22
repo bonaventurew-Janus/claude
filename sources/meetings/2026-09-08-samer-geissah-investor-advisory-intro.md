@@ -22,6 +22,7 @@ action_items_count: 3
 confidence_overall: high
 original_title: Sameer Geissah VC
 people_review: pending
+related: [nokia, telus]
 ---
 
 # Samer Geissah Investor and Advisory Intro

@@ -9,7 +9,7 @@ captured_at: "2026-09-27T13:17:08.666935+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-04-10-wework-dubai-service-level-hvac-escalation]
-related: []
+related: [wework]
 ---
 
 # What compensation or accommodation will WeWork provide for the diminished self-service offering - under-stocked pantry and shortened coffee-service hours - as distinct from the meeting-room issue?

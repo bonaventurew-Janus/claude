@@ -27,6 +27,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
+related: [slack]
 ---
 
 # Slack Community Manager Interview - Mohammad Shahbaz Alam
@@ -52,8 +53,8 @@ First-round interview run by Bonaventure Wong (CEO) with Mohammad Shahbaz Alam, 
 
 - [ ] @bonaventure-wong Confirm Janus Slack licence tier and which AI features it includes (owner confidence: medium)
   - Why: Janus plans to run its AI-native operating model through Slack, but the CEO could not confirm during a candidate interview which Slack tier the company is on. Slack has retired the Enterprise tier in favour of Enterprise Plus, which bundles the AI features, so both current entitlements and renewal cost exposure are unknown.
-  - Definition of done: Current Slack plan name, seat count, renewal date and the AI/admin feature list under that tier are documented and shared with the incoming Slack owner and 2026-06-09-finance.
-  - Depends / related: Needs Slack workspace admin access, the Slack account or reseller contact, and 2026-06-09-finance input on renewal date and current spend. Raised by candidate Mohammad Shahbaz Alam during the 2026-04-09 interview.
+  - Definition of done: Current Slack plan name, seat count, renewal date and the AI/admin feature list under that tier are documented and shared with the incoming Slack owner and finance.
+  - Depends / related: Needs Slack workspace admin access, the Slack account or reseller contact, and finance input on renewal date and current spend. Raised by candidate Mohammad Shahbaz Alam during the 2026-04-09 interview.
   - Owner reasoning: Bonaventure took the question on himself in first person and started checking the admin console live during the call, but did not verbally commit to closing it out; the candidate who raised it is external and cannot own it.
   - Parent task hint: Slack as AI-native hub - platform readiness
   - Dedupe search terms: slack licence tier, enterprise plus, slack renewal, slack ai features

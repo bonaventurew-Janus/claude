@@ -9,7 +9,7 @@ captured_at: "2026-09-28T13:20:43.923840+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-08-ai-native-ceo-m93gj0]
-related: []
+related: [keppel]
 ---
 
 # Does Keppel require the certification, training materials and delivery method to be in place before it moves to a turnkey contract?
