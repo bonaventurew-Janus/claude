@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-10-22
+updated: 2026-10-23
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept

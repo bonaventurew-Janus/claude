@@ -255,3 +255,4 @@ This page is awaiting stronger evidence or a human answer before it can be linke
 Review ticket: `review/orphans/config-retired-pages.md`
 
 Answer is required:
+- people/alex.md

@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-08T08:24:52Z"
+parsed_at: "2026-10-23T08:05:48Z"
 parser_version: 5
 summary: "Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J handover and delivery capacity"
 topics: [singapore-poc-pipeline, p-to-j-transition, poc-commercial-model, prime-radiant-training, delivery-capacity, bim-outsourcing, uk-funding-sequencing, reit-clients]
@@ -23,6 +23,10 @@ confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
 related: [2026-09-03-oue-janus-platform-pitch-poc-terms, p-to-j-transition]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
+people_review: pending
+speaker_resolution: inferred
+people_binding_sha: 51d70e9f3adf6ad2
+digest_body_sha: 98be9785864de415
 ---
 
 # P to J Transition CEO Weekly
@@ -164,6 +168,13 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
 ## Related meetings
 
 - dedicated-follow-up: [[2026-09-03-oue-janus-platform-pitch-poc-terms]] — Bonaventure said the Southpoint and OUE meeting with the full operations team was happening on Thursday, which is this 3 September OUE session
+
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 
 ---
 

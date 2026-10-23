@@ -5,7 +5,7 @@ title: Singapore Investor Pitch and Referral Intro
 slug: 2026-08-27-singapore-investor-pitch-referral-intro
 created: 2026-08-27
 captured_by: bonaventure-wong
-attendees: [joyce-woo, bonaventure-wong, alex]
+attendees: [joyce-woo, bonaventure-wong, unidentified-alex]
 duration_min: 45
 fireflies_id: 01M10G0R7FFXPX68AK3SMY1B1B
 audience: department
@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-11T09:06:22Z"
+parsed_at: "2026-10-23T08:05:38Z"
 parser_version: 5
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
 topics: [investor-pitch, capital-raising, keppel-poc, green-mark-benchmark, singapore-market-entry, referral-pipeline, malaysia-expansion, verified-building-data]
@@ -22,12 +22,16 @@ action_items_count: 3
 confidence_overall: medium
 original_title: "Aug 27, 10:15 AM"
 people_review: pending
+speaker_resolution: unresolved
+unresolved_speakers: [unidentified-alex]
+people_binding_sha: 228e8f88b132898f
+digest_body_sha: dc3b4a17f6e85ff2
 ---
 
 # Singapore Investor Pitch and Referral Intro
 
 **Date:** 2026-08-27
-**Attendees:** [[joyce-woo]], [[bonaventure-wong]], [[alex]]
+**Attendees:** [[joyce-woo]], [[bonaventure-wong]], Unidentified speaker (unconfirmed: Alex)
 **Duration:** 45 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B)
 
@@ -152,14 +156,18 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - Decision: [[keppel-full-decoupling-frank-disclosure]] — decoupling from the civil-law sister company and re-establishing a Singapore signing entity was explained
 - Concept: [[keppel-partnership]] — the partner-led market-entry model was the central strategic argument
 
+## People review
+
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+
+- Speaker 1 (Bonaventure Wong): inferred from context; currently `bonaventure-wong`. Inferred name verified in transcript.
+- Alex: could be more than one person; candidates: `alex`, `alex-financial-advisor`, `alex-finexis`, `alex-laurent`. Inferred from context; 4 people are called Alex.
+
+To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
 ---
 
 ## Transcript
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B)
-
-## People review
-Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
-
-- Alex (Speaker 2): not confirmed by the transcript (inferred from context; 4 people are called Alex); candidates: `alex`, `alex-financial-advisor`, `alex-finexis`, `alex-laurent`.
