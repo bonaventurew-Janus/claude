@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-10-29T07:17:43Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-10-31T09:06:46Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+2 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -15,7 +15,7 @@ Pages (2; the first 2 shown):
 
 ### Lessons below the quality bar [lint: lesson_quality]
 
-1 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+1 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -23,7 +23,7 @@ Pages (1; the first 1 shown):
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-256 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+256 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (115; the first 60 shown):
 
@@ -90,7 +90,7 @@ Pages (115; the first 60 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-103 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+103 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (81; the first 60 shown):
 
@@ -157,19 +157,19 @@ Pages (81; the first 60 shown):
 
 ### Weekly report written without its AI part: Claude signed out
 
-12 time(s), 0 fixed by the machine; 2026-10-28T08:13 to 2026-10-29T07:16 UTC.
+6 time(s), 0 fixed by the machine; 2026-10-31T08:59 to 2026-10-31T09:06 UTC.
 
 What the machine logged:
 
-- <person>: 2026-W23 report has no AI part
-- <person>: 2026-W24 report has no AI part
-- <person>: 2026-W25 report has no AI part
-- <person>: 2026-W26 report has no AI part
-- <person>: 2026-W27 report has no AI part
+- <person>: 2026-W41 report has no AI part
+- <person>: 2025-W47 report has no AI part
+- <person>: 2025-W48 report has no AI part
+- <person>: 2025-W49 report has no AI part
+- <person>: 2025-W50 report has no AI part
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-6 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+6 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (5; the first 6 shown):
 
@@ -182,7 +182,7 @@ Pages (5; the first 6 shown):
 
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+3 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -190,42 +190,33 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
+### Waiting to take in colleagues' changes
+
+2 time(s), 0 fixed by the machine; 2026-10-31T01:57 to 2026-10-31T08:51 UTC.
+
+What the machine logged:
+
+- <person> — Fast-forward refused: error: Unable to create '<path-class:other>': File exists. Another git process seems to be running in this repository, or the lock file may be stale. Local uncommitted edits overlap incoming changes; they are left untouched.
+
 ### A problem in the `people-binding-audit` step
 
-2 time(s), 0 fixed by the machine; 2026-10-28T08:06 to 2026-10-29T07:08 UTC.
+2 time(s), 0 fixed by the machine; 2026-10-31T02:03 to 2026-10-31T08:56 UTC.
 
 What the machine logged:
 
 - 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
-### A problem in the `maintenance-pass` step
+### A leftover git lock was removed
 
-2 time(s), 0 fixed by the machine; 2026-10-28T08:13 to 2026-10-29T07:14 UTC.
-
-What the machine logged:
-
-- deterministic maintenance pass completed with 1 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
-
-### A maintenance step failed
-
-2 time(s), 0 fixed by the machine; 2026-10-28T08:13 to 2026-10-29T07:14 UTC.
+1 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 What the machine logged:
 
-- deterministic maintenance pass had failing step(s) — See <path-class:external>
-- failing steps in the last maintenance pass: link-people-evidence (exit 124)
-
-### A problem in the `watchdog` step
-
-1 time(s), 0 fixed by the machine; 2026-10-29T07:02 UTC.
-
-What the machine logged:
-
-- watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
+- removed an orphaned git <file>.lock — A crashed git op left <path-class:other>
 
 ### Obsidian Sync and git both manage this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+1 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -233,7 +224,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+5 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -245,7 +236,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-4 time(s), 0 fixed by the machine; 2026-10-29T07:17 UTC.
+4 time(s), 0 fixed by the machine; 2026-10-31T09:06 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -258,7 +249,7 @@ Pages (4; the first 4 shown):
 
 ### Required connections (Fireflies, Monday, …) were unusable
 
-3 time(s), 3 fixed by the machine; 2026-10-28T08:00 to 2026-10-29T07:02 UTC.
+2 time(s), 2 fixed by the machine; 2026-10-31T01:57 to 2026-10-31T08:51 UTC.
 
 What the machine logged:
 
