@@ -669,7 +669,7 @@ LinkedIn profile
 
 Bonaventure Wong is Co-Founder and Global CEO of Janus Digital. He brings a twentyyear career in global capital markets to the built environment, with senior roles at J.P.
 
-Morgan and Morgan Stanley across structured 2026-06-09-finance, principal investing, and emergingmarkets coverage. His work spanned cross-border financings, alternative credit structures,
+Morgan and Morgan Stanley across structured finance, principal investing, and emergingmarkets coverage. His work spanned cross-border financings, alternative credit structures,
 
 and direct investment in operating businesses across Asia, the Middle East, and Europe.
 

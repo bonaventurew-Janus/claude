@@ -1,0 +1,163 @@
+# Janus Prime Radiant — Department vault .gitignore
+#
+# This vault is shared across the whole department on GitHub. Anything
+# checked in is visible to every teammate. Anything matched below is kept
+# strictly local.
+
+# Per-person private content. The sensitivity classifier routes any source
+# scored `self` or `confidential` (or `dept` below 0.7 confidence) here.
+people/*/private/
+
+# Extraction quarantine. Phase 4.5 extracts raw content (incl. _media/ image
+# dirs) here BEFORE sensitivity classification; the Phase 6 applier promotes
+# only classified .md out to sources/ (dept) or private/ (confidential).
+# Leftover quarantine _media/ bypasses the router and has leaked confidential
+# chart images into the dept repo — keep the whole quarantine strictly local.
+people/*/.incoming/
+
+# Items the parser still wants a human to review before they're shareable.
+people/*/.review-queue.md
+
+# Inbox sweep archive — raw originals of already-processed clips. The canonical,
+# sensitivity-routed copies live in sources/articles/ (dept) or private/ (confidential).
+# These raw archives bypass the sensitivity router and have leaked confidential
+# third-party content (client PII) into the dept repo — keep them strictly local.
+inbox/.swept/
+
+# Per-run reports may enumerate confidential source filenames — keep local.
+people/*/.last-run-report.md
+people/*/.last-run-diagnostic-report.md
+
+# Confidential-suffix overrides (belt + braces — anything explicitly named
+# *.confidential.md never gets pushed regardless of folder).
+*.confidential.md
+
+# Local-only skill state (per-clone caches; never relevant to teammates).
+.state/*
+.processed/
+
+# Obsidian per-vault config that's machine-specific (workspace layout,
+# recent-files list, etc.). The shared parts of .obsidian/ can be opted in
+# explicitly via `!.obsidian/<file>` lines below.
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
+
+# v0.3.6 migration: allow last-status.json health snapshot for fleet visibility
+
+# Defensive: vault-root private/ must never be tracked (anomalous relocation target)
+/private/
+
+# Orphan-review operational tickets (curate-orphans.py). These are regenerable
+# work items, not dept knowledge, and their titles/bodies name confidential
+# deals/counterparties + link private laptop sources — keep strictly local.
+/review/
+
+# --- SAFETY HOLD (Claude, 2026-07-27): loose confidential files dropped at the
+# vault ROOT bypass quarantine + sensitivity routing and would be auto-pushed to
+# the dept-visible repo by `git add -A` / the Obsidian Git 5-min plugin. Held
+# pending owner decision (share vs. route to private/). Not deleted. ---
+/janus-singapore-investor-deck-v22.html
+/janus-singapore-investor-deck-v22.pdf
+/todo-2026-07-27.pdf
+
+# --- SAFETY HOLD (Claude, 2026-07-30): an automated process is copying
+# confidential investor decks + IC dashboard material from private/incoming/
+# into the tracked presentations/ folder (19 files, 12:13-12:19 local). Held
+# from commit/push pending owner decision. Files NOT deleted or moved. ---
+/presentations/janus-*investor-deck*
+/presentations/janus-reit-ic-dashboard-screenshot.png
+
+# --- migrate-dept-gitignore (2026-07-27T05:49:25Z): added 12 missing canonical line(s) ---
+# .claude/ stays local (settings.local.json, caches, per-machine config), but the
+# coo-boards skill is a shared department asset and must travel with the vault so it
+# installs on pull. Git cannot re-include a path under an excluded parent, so the
+# directory is excluded by contents (.claude/*) with a narrow negation carved out.
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/coo-boards/
+!.state/last-status-*.json
+!.state/escalations/
+!.state/escalations/*.json
+!.state/command-results.jsonl
+.originals/
+.swept/
+credentials.yaml
+.config/janus-brain/credentials.yaml
+detected-desktop-mcps.json
+
+# coo-boards skill run state. The ledger is machine-local and regenerable from the
+# boards' `source` column; committing it would conflict on every scheduled run.
+.claude/skills/coo-boards/state/processed.json
+.claude/skills/coo-boards/state/config.local.json
+
+# ── janus-brain canonical contract (added by admin-broadcast-gitignore-fix) ──
+# Fleet-visibility signals — these must reach GitHub or the dashboard
+# goes blind for this machine.
+!.state/watchdog-heartbeat.json
+
+# --- migrate-dept-gitignore (2026-09-06T01:29:30Z): added 1 missing canonical line(s) ---
+.obsidian/plugins/obsidian-git/data.json
+
+# --- SAFETY HOLD (Claude, 2026-09-08): DIRECTORY-ANCHORED, replaces the
+# name-glob holds above that kept being escaped by new filenames (the
+# 2026-07-27 root hold listed files by name, so every fresh drop leaked; the
+# 2026-07-30 hold said "investor-deck" so "investor-one-pager" walked past it).
+# Loose binaries at the vault ROOT bypass quarantine + sensitivity routing and
+# are auto-pushed by the Obsidian Git 5-min `add -A` (isomorphic-git, so native
+# pre-commit hooks never fire). Root is not a canonical content folder: nothing
+# belongs here but markdown + repo config. Held, NOT deleted — all files remain
+# on disk, and their derived .md knowledge stays dept-visible in sources/misc/.
+/*.pdf
+/*.docx
+/*.doc
+/*.pptx
+/*.ppt
+/*.xlsx
+/*.xls
+/*.html
+/*.htm
+/*.m4a
+/*.mp3
+/*.mp4
+/*.wav
+/*.png
+/*.jpg
+/*.jpeg
+/*.zip
+
+# Investor collateral in presentations/ — widened from the 2026-07-30
+# "janus-*investor-deck*" glob to the whole artifact family (deck, one-pager,
+# summary, term sheet) so a rename cannot escape the hold again.
+/presentations/*investor*
+/presentations/*term-sheet*
+/presentations/*one-pager*
+
+# Canonical destination for confidential artifacts routed out of the visible
+# tree. Directory-scoped by design: no filename can escape it.
+/_confidential/
+
+# Root-level _media/ (Claude, 2026-09-08). The quarantine rule above only covers
+# people/*/.incoming/, so extraction media dumped at the VAULT ROOT bypassed it
+# entirely. Three empty orphan stubs reached origin this way; their filenames
+# alone disclose a named employee's signed employment contract and signed Keppel
+# legal agreements. Directory-anchored so no filename can escape.
+/_media/
+
+# --- migrate-dept-gitignore (2026-09-14T13:50:08Z): added 4 missing canonical line(s) ---
+.claude/
+!.state/command-status-*.json
+.state/command-results.jsonl
+
+# --- migrate-dept-gitignore: added 3 missing canonical line(s) ---
+!.state/diagnostics-*-????????-????-????-????-????????????.json
+!.state/selfcheck-*-????????-????-????-????-????????????.json
+!.state/watchdog-heartbeat-*.json

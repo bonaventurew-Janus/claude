@@ -191,7 +191,7 @@ On completing the module, students will be able to:
 
 |  | Recess week |  |
 
-| **7** | The 2026-06-09-finance of operational value. Net operating income, cap-rate translation, green and sustainability-linked 2026-06-09-finance; who captures the value. | Value an operating saving at asset level |
+| **7** | The finance of operational value. Net operating income, cap-rate translation, green and sustainability-linked finance; who captures the value. | Value an operating saving at asset level |
 
 | **8** | Contracting and risk allocation. Outcome-based contract structures, baseline disputes, data ownership, cybersecurity on critical infrastructure; the adjudication perspective. | Contract clinic with industry guest |
 

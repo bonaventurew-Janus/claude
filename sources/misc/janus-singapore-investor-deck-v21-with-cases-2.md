@@ -1127,7 +1127,7 @@ Bonaventure Wong
 
 CO-FOUNDER AND GLOBAL CEO
 
-A twenty-year capital-markets career with senior roles at J.P. Morgan and Morgan Stanley across structured 2026-06-09-finance, principal investing and emerging markets. Now applies an operator-led approach to commercial real estate, where returns come from running assets better.
+A twenty-year capital-markets career with senior roles at J.P. Morgan and Morgan Stanley across structured finance, principal investing and emerging markets. Now applies an operator-led approach to commercial real estate, where returns come from running assets better.
 
 +971 55 889 9168 � bonaventurew@janusd.com
 

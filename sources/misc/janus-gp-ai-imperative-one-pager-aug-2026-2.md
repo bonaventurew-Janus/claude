@@ -89,7 +89,7 @@ Optimise. Execute against hard KPIs, in the order the evidence supports rather t
 
 Prove. Maintain the record continuously, so the evidence exists before anyone asks. Buyers now want 12 to 24 months of clean, audited trailing performance, not run-rate adjustments.
 
-Invert the order and the evidence disappears, because an improvement can only be proven against a baseline verified before it. 60% of GPs say robust data and KPIs are the hardest problem in the portfolio 2026-06-09-finance function; the sponsors who solve it in phase one never meet it in phase three.
+Invert the order and the evidence disappears, because an improvement can only be proven against a baseline verified before it. 60% of GPs say robust data and KPIs are the hardest problem in the portfolio finance function; the sponsors who solve it in phase one never meet it in phase three.
 
 THE ARITHMETIC OF FAILURE
 

@@ -50,7 +50,7 @@ PAG is a leading private equity firm focused on Asia-Pacific with three core bus
 
 **About CITIC Capital**
 
-Founded in 2002, CITIC Capital Holdings Limited is an alternative investment management and advisory company. The firm manages over USD16 billion of capital across 100 funds and investment products through its multiple asset class platform covering private equity, real estate, structured investment & 2026-06-09-finance, and asset management. CITIC Capital has over 290 portfolio companies that span 11 sectors and employ over 500,000 people around the world. For more information, please visit www.citiccapital.com.
+Founded in 2002, CITIC Capital Holdings Limited is an alternative investment management and advisory company. The firm manages over USD16 billion of capital across 100 funds and investment products through its multiple asset class platform covering private equity, real estate, structured investment & finance, and asset management. CITIC Capital has over 290 portfolio companies that span 11 sectors and employ over 500,000 people around the world. For more information, please visit www.citiccapital.com.
 
 **About ADIA  
 **  

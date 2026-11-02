@@ -1,0 +1,7 @@
+{
+  "provider": "anthropic",
+  "apiKey": "",
+  "model": "",
+  "maxIterations": 20,
+  "enableWebSearch": true
+}

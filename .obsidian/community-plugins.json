@@ -1,7 +1,8 @@
 [
+  "chatting-with-ai",
   "obsidian-git",
   "obsidian-importer",
-  "chatgpt-md",
   "pdf-folder-to-markdowns",
-  "obsidian-local-rest-api"
+  "obsidian-local-rest-api",
+  "pdf-plus"
 ]

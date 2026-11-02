@@ -62,7 +62,7 @@ Apply AI inside the firm, and drive it through every asset held. Neither half is
 2. **Optimise.** Execute those optimisations against hard KPIs, in the order the evidence supports rather than the order habit suggests.
 3. **Prove.** Maintain the record continuously, so the evidence exists before anyone asks for it. Buyers now want 12 to 24 months of clean, audited trailing performance, not run-rate adjustments.
 
-The order is not negotiable: invert it and the evidence disappears, because an improvement can only be proven against a baseline verified before it. 60% of GPs say robust data and KPIs are the hardest problem in the portfolio 2026-06-09-finance function; the sponsors who solve it in phase one never meet it in phase three.
+The order is not negotiable: invert it and the evidence disappears, because an improvement can only be proven against a baseline verified before it. 60% of GPs say robust data and KPIs are the hardest problem in the portfolio finance function; the sponsors who solve it in phase one never meet it in phase three.
 
 > **The arithmetic of failure:** $750k of unsupported EBITDA × 8x exit multiple = $6M of value lost, permanently, at signing.
 

@@ -265,7 +265,7 @@ The turnaround playbook:
 
 Each optimisation is tracked against the KPIs a buyer, a lender or a valuer will later test, and the set has to reflect the unit economics of the holding. At company level that means cash-conversion and rolling-forecast discipline, built on verified transaction data rather than projected accounts. At asset level it means net operating income, occupancy, tenant performance, lifespan and debt-service coverage, with value driven by growing NOI hard enough to compress the effective capitalisation rate. All of it draws on the phase one datasets, which a manager who skipped centralisation cannot compute credibly.
 
-60% of GPs say robust data and KPIs are the hardest problem in the portfolio 2026-06-09-finance function. The sponsors who solve it in phase one never meet it in phase three.
+60% of GPs say robust data and KPIs are the hardest problem in the portfolio finance function. The sponsors who solve it in phase one never meet it in phase three.
 
 
 
@@ -273,7 +273,7 @@ Each optimisation is tracked against the KPIs a buyer, a lender or a valuer will
 
 Build the proof continuously, not at the point of sale. Readiness was once a three-to-six-month exercise in assembling a data room. It is now continuous, and EY's 2026 data shows what that is worth. Among managers reporting much or a great deal of improvement in outcomes, 50% had begun preparing 12 to 24 months before sale and 46% had prepared continuously from acquisition. For those starting three to six months out, the figure falls to 29%4. The same discipline serves a manager who never sells. A refinancing, a recapitalisation, a continuation vehicle, an independent valuation and an investor's decision to stay all interrogate the same record. What changes is the audience, not the standard.
 
-In EY's 2026 study, 60% of general partners report that developing a robust set of data and KPIs is the most challenging issue in the 2026-06-09-finance function, down from 72% a year earlier but still top of the list. Evidencing value creation in exit EBITDA is both the top challenge, at 55%, and the biggest determinant of outcomes, at 59%4. Both describe one gap: the value was created, the evidence was not.
+In EY's 2026 study, 60% of general partners report that developing a robust set of data and KPIs is the most challenging issue in the finance function, down from 72% a year earlier but still top of the list. Evidencing value creation in exit EBITDA is both the top challenge, at 55%, and the biggest determinant of outcomes, at 59%4. Both describe one gap: the value was created, the evidence was not.
 
 
 
@@ -477,7 +477,7 @@ Bonaventure Wong, Co-Founder & CEO
 
 
 
-Bonaventure Wong is Co-Founder and Global Chief Executive Officer of Janus Digital. He brings a twenty-year career in global capital markets to the built environment, with senior roles at J.P. Morgan and Morgan Stanley across structured 2026-06-09-finance, principal investing, and emerging markets coverage. His capital markets work spanned cross-border financings, alternative credit structures, and direct investment in operating businesses across Asia, the Middle East, and Europe, experience that now informs Janus Digital's outcome-based commercial model and its institutional engagement strategy.
+Bonaventure Wong is Co-Founder and Global Chief Executive Officer of Janus Digital. He brings a twenty-year career in global capital markets to the built environment, with senior roles at J.P. Morgan and Morgan Stanley across structured finance, principal investing, and emerging markets coverage. His capital markets work spanned cross-border financings, alternative credit structures, and direct investment in operating businesses across Asia, the Middle East, and Europe, experience that now informs Janus Digital's outcome-based commercial model and its institutional engagement strategy.
 
 
 

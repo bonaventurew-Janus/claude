@@ -83,7 +83,7 @@ over US\$3bn of European investment during his time there. Before that
 
 he was **head of investment for Indonesia at JLL (2008–2013)**, with
 
-private-equity experience in Jakarta and earlier 2026-06-09-finance roles with the
+private-equity experience in Jakarta and earlier finance roles with the
 
 Brunei government. He is a London School of Economics graduate.
 

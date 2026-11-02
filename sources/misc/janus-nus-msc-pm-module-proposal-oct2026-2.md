@@ -143,7 +143,7 @@ Recess week
 
 
 
-The 2026-06-09-finance of operational value. Net operating income, cap-rate translation, green and sustainability-linked 2026-06-09-finance; who captures the value.
+The finance of operational value. Net operating income, cap-rate translation, green and sustainability-linked finance; who captures the value.
 
 
 

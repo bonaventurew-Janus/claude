@@ -509,7 +509,7 @@ understated here and the entity’s own cash line is **not** the group
 
 cash position (see below). A consolidated trial balance across entities
 
-remains a 2026-06-09-finance to-do; separate entity budgets were mandated in June.
+remains a finance to-do; separate entity budgets were mandated in June.
 
 
 
@@ -611,7 +611,7 @@ Funding targets and pipeline
 
 - **Targets**: US\$3.3m into Singapore by August; ~US\$5m total by
 
-  September (4 August 2026-06-09-finance meeting); a further ~US\$2m addition to
+  September (4 August finance meeting); a further ~US\$2m addition to
 
   the round discussed 18 August. Potential ~£4m from Malaysia-linked
 
@@ -761,7 +761,7 @@ Cayman/treasury structure, Keppel, CapitaLand, Wanda, UK and the funding
 
 round); Fireflies meeting summaries — the full weekly townhall archive
 
-from 30 March to 17 August 2026 (section 3), plus 2026-06-09-finance meetings of 4
+from 30 March to 17 August 2026 (section 3), plus finance meetings of 4
 
 and 11 August, Emma reviews of 13 August, the Permira call of 10 August,
 

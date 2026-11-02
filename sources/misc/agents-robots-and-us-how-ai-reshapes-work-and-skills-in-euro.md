@@ -3903,7 +3903,7 @@ Includes management of companies and enterprises.
 
 3
 
-Includes accommodation and food services, agriculture, arts and entertainment, 2026-06-09-finance and insurance, mining, real estate, transportation and warehousing,
+Includes accommodation and food services, agriculture, arts and entertainment, finance and insurance, mining, real estate, transportation and warehousing,
 
 utilities, and other services.
 
@@ -8771,7 +8771,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -11077,7 +11077,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -12523,7 +12523,7 @@ Rehabilitation
 
 
 
-General 2026-06-09-finance
+General finance
 
 
 
@@ -12721,7 +12721,7 @@ Rehabilitation
 
 
 
-General 2026-06-09-finance
+General finance
 
 
 
@@ -13417,7 +13417,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -15789,7 +15789,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -18133,7 +18133,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -20457,7 +20457,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -22787,7 +22787,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -25087,7 +25087,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -27423,7 +27423,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 
@@ -29795,7 +29795,7 @@ at least 40% of work hours require physical capabilities. ³Estimated by multipl
 
 full-time equivalents and 2024 wages. ⁴Includes customer-facing domains directly involved in delivering products or services. Excludes support domains, except
 
-where these constitute core operations within a given sector, for example, 2026-06-09-finance professionals in the 2026-06-09-finance and insurance industry. ⁵Includes management of
+where these constitute core operations within a given sector, for example, finance professionals in the finance and insurance industry. ⁵Includes management of
 
 companies and enterprises. ⁶“People-led” and “AI-led” skills are defined as those used in more than 80% of time spent on associated work activities. ⁷At least 1
 

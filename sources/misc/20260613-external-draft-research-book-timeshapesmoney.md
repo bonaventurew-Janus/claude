@@ -2391,7 +2391,7 @@ question changes. It is no longer whether the timing of money matters. It
 
 is what you intend to do about the timing you control.
 
-That question now belongs to every board, every treasury, every 2026-06-09-finance
+That question now belongs to every board, every treasury, every finance
 
 ministry, and every institution that touches settlement. It is not new. It is
 
@@ -2503,7 +2503,7 @@ to be enough. Strain gathers in the very places every indicator calls
 
 sound.
 
-A 2026-06-09-finance minister meets it as a deficit that widens even in the good
+A finance minister meets it as a deficit that widens even in the good
 
 years. A central banker meets it as a tightening that bites harder than the
 
@@ -2593,7 +2593,7 @@ day. Money still moves
 
 in batches, on calendars built in an age when it could move no other
 
-way. Production keeps one clock and 2026-06-09-finance keeps another, and the
+way. Production keeps one clock and finance keeps another, and the
 
 distance between them must be financed by someone, somewhere, on
 
@@ -3035,7 +3035,7 @@ s the point. The
 
 waiting was the system working as designed.
 
-Modern 2026-06-09-finance runs on clocks built for a world that no longer exists.
+Modern finance runs on clocks built for a world that no longer exists.
 
 This is not a charge of incompetence or indiscipline; it is an observation
 
@@ -3187,7 +3187,7 @@ inside the system they inherited, and in every case the wait does work
 
 by forcing someone to carry unresolved exposure.
 
-That yields the first mechanical truth of this book: much of what 2026-06-09-finance
+That yields the first mechanical truth of this book: much of what finance
 
 calls liquidity management is, on inspection, duration management.
 
@@ -4169,7 +4169,7 @@ higher price. The buyer negotiated no financing and agreed to no rate.
 
 The buyer simply pays more for the same goods because the supplier
 
-had to 2026-06-09-finance the wait. Priced in is not the resolution of Time Tax. It is its
+had to finance the wait. Priced in is not the resolution of Time Tax. It is its
 
 transmission mechanism.
 
@@ -5195,7 +5195,7 @@ growth can increase fragility even when demand is strong. As sales rise,
 
 receivables rise faster than cash, and the firm must commit more capital
 
-to 2026-06-09-finance its own success. The faster it grows, the larger the funding
+to finance its own success. The faster it grows, the larger the funding
 
 requirement. T he cause is not strategy. It is duration.
 
@@ -6165,7 +6165,7 @@ its statement carry bu
 
 
 
-t the supply - chain 2026-06-09-finance it already pays to
+t the supply - chain finance it already pays to
 
 
 
@@ -6779,7 +6779,7 @@ afford to wait, a third party steps in. Factoring, supply
 
 
 
-- chain 2026-06-09-finance, and
+- chain finance, and
 
 
 
@@ -6847,7 +6847,7 @@ jus tifies third - party assessment, supply
 
 
 
-- chain 2026-06-09-finance does genuine
+- chain finance does genuine
 
 
 
@@ -7821,7 +7821,7 @@ working against your supply
 
 chain's resilience and your own purchase prices. The entities absorbing
 
-the longest delays 2026-06-09-finance them at the highest cost, and that cost arrives
+the longest delays finance them at the highest cost, and that cost arrives
 
 in your procurement prices through every mechanism in this chapter.
 
@@ -7891,7 +7891,7 @@ ng power and the
 
 
 
-- capital 2026-06-09-finance at each level. The product of the
+- capital finance at each level. The product of the
 
 
 
@@ -7965,7 +7965,7 @@ architecture does.
 
 The cost consequence is severe, because it compounds on two axes at
 
-once. The firms at the bottom absorb the longest delays and 2026-06-09-finance
+once. The firms at the bottom absorb the longest delays and finance
 
 them at the highest cost of capital. An original equipment manufacturer
 
@@ -9439,7 +9439,7 @@ Stewardship does not expand mandate. Boards remain accountable to
 
 shareholders, executives to strategy and solvency, regulators to stability
 
-and fairness, policymakers to public 2026-06-09-finance and growth. Nothing in the
+and fairness, policymakers to public finance and growth. Nothing in the
 
 shift requires authority to exceed its remi
 
@@ -9589,7 +9589,7 @@ Governance adjusted quietly as capability improved, and the work was
 
 never to accelerate blindly but to recognize that a background constraint
 
-had become adjustable. Timing now occupies that role in 2026-06-09-finance.
+had become adjustable. Timing now occupies that role in finance.
 
 The work of stewardship is therefore not reform. It is design awareness:
 
@@ -9741,7 +9741,7 @@ Time Shapes Money | v13.7 | Draft
 
 fail to notice that inherited tools have fallen out of step with current
 
-capability. The responsibility of this era is not to accelerate 2026-06-09-finance
+capability. The responsibility of this era is not to accelerate finance
 
 indiscriminately. It is to recognize where time is still doing work and
 
@@ -10161,7 +10161,7 @@ captures this. At 1.
 
 
 
-- 2026-06-09-finance a full month of
+- finance a full month of
 
 
 
@@ -10535,7 +10535,7 @@ employers, renewed every cycle for as long as the architecture persists.
 
 Employer float is not the only capital held in the payroll architecture.
 
-Governments hold a second tranche, and a 2026-06-09-finance minister is the
+Governments hold a second tranche, and a finance minister is the
 
 representative figure here, the steward who must find the gilt issuance
 
@@ -10651,7 +10651,7 @@ t aligns with activity, the cost of carrying the gap
 
 
 
-disappears. In public 2026-06-09-finance that cost is denominated in gilt issuance. Its
+disappears. In public finance that cost is denominated in gilt issuance. Its
 
 removal is denominated in fiscal space.
 
@@ -12351,7 +12351,7 @@ not a treasury one. Supply
 
 
 
-- chain 2026-06-09-finance does its own job well: it delivers
+- chain finance does its own job well: it delivers
 
 
 
@@ -12441,7 +12441,7 @@ Time Shapes Money | v13.7 | Draft
 
 does not disappear. Calendars remain where uncertainty persists.
 
-Aggregation continues where it reduces risk. Streaming 2026-06-09-finance does not
+Aggregation continues where it reduces risk. Streaming finance does not
 
 eliminate cycles. It removes the assumption that cycles are neutral
 
@@ -12587,7 +12587,7 @@ advance. It records the outcomes.
 
 The mechanism is now visible across households, firms, and public
 
-2026-06-09-finance, and the responsibility for what it costs sits where it has always
+finance, and the responsibility for what it costs sits where it has always
 
 sat, with the institutions that govern timing. The question shifts from
 
@@ -12767,7 +12767,7 @@ Time Shapes Money | v13.7 | Draft
 
 inherited substitute for work already done. The objective is not speed. It
 
-is proportionality, and that reframes what the future means in 2026-06-09-finance.
+is proportionality, and that reframes what the future means in finance.
 
 The future is not instant settlement everywhere. It is a system in which
 
@@ -13161,7 +13161,7 @@ priced at the sovereign's
 
 own funding rate, not in a footnote. What it buys is structural. Public
 
-2026-06-09-finance does not become faster by default. It becomes more aligned.
+finance does not become faster by default. It becomes more aligned.
 
 Cash management relies less on precautionary buffers where receipts
 
@@ -14495,7 +14495,7 @@ is created. Exposure can be observed before it
 
 
 
-accumulates. Yet much of 2026-06-09-finance still behaves as if the messenger has
+accumulates. Yet much of finance still behaves as if the messenger has
 
 not arrived, and the cause is inheritance, not negligence. History's
 
@@ -14769,7 +14769,7 @@ ion steady. It runs a cost that compounds and a
 
 risk that grows.
 
-The most consequential changes in 2026-06-09-finance rarely begin with new
+The most consequential changes in finance rarely begin with new
 
 instruments or institutions. They begin when leaders realize that the
 
@@ -15403,7 +15403,7 @@ and pay to the monthly expense cycle. At 1.0, a household must self
 
 
 
-2026-06-09-finance one full month of expenses; at zero, income and expenditure are
+finance one full month of expenses; at zero, income and expenditure are
 
 synchronized. The index does not measure poverty. It measures how
 
@@ -16143,7 +16143,7 @@ longer matched economic reality. In each case the response was not
 
 ideological and not abrupt. It was architectural.
 
-In the late Edo period, rice 2026-06-09-finance functioned as both currency and
+In the late Edo period, rice finance functioned as both currency and
 
 credit system. Samurai stipends, merchant obligations, and regional
 
@@ -16171,11 +16171,11 @@ to circulate faster than
 
 
 
-land - tax - based public 2026-06-09-finance allowed. Leaders such as Ōkuma
+land - tax - based public finance allowed. Leaders such as Ōkuma
 
 Shigenobu and Matsukata Masayoshi restructured fiscal and monetary
 
-architecture so that state 2026-06-09-finance could synchronize with industrial
+architecture so that state finance could synchronize with industrial
 
 production; the establishment of t
 
@@ -16367,7 +16367,7 @@ than by the households that earned it. That f
 
 
 
-loat is the number a 2026-06-09-finance
+loat is the number a finance
 
 
 
@@ -16475,7 +16475,7 @@ Time Shapes Money | v13.7 | Draft
 
 
 
-precautionary saving, or reliance on consumer 2026-06-09-finance. The same delay
+precautionary saving, or reliance on consumer finance. The same delay
 
 produces a parallel effect on the sovereign balance sheet, where cash
 
@@ -16643,7 +16643,7 @@ funding proxy of 1.5% yields an annualized Time Tax of approximately
 
 ¥165 billion. For households with limited liquid buffers, the same delay is
 
-bridged using overdrafts, revolving credit, or consumer 2026-06-09-finance,
+bridged using overdrafts, revolving credit, or consumer finance,
 
 applying an 18% household bridge
 
@@ -18113,7 +18113,7 @@ Timing, Capital Velocity, and Sovereign Optionality
 
 D.1 Why This System Matters Now
 
-In a Dubai free - zone office, a 2026-06-09-finance manager queues the month
+In a Dubai free - zone office, a finance manager queues the month
 
 
 
@@ -19373,7 +19373,7 @@ seholds with limited liquid buffers, the same delay is
 
 
 
-bridged using overdrafts, revolving credit, or consumer 2026-06-09-finance, and
+bridged using overdrafts, revolving credit, or consumer finance, and
 
 applying a 24.66% household bridge
 
@@ -20301,7 +20301,7 @@ Tax of approximately $4.5 billion from the sovereign perspective. For
 
 households with limited liquid buffers, the same delay is bridged using
 
-overdrafts, revolving credit, or consumer 2026-06-09-finance, and applying a 21%
+overdrafts, revolving credit, or consumer finance, and applying a 21%
 
 household bridge
 

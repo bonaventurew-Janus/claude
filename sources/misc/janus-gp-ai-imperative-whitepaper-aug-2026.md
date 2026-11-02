@@ -130,13 +130,13 @@ The second phase is execution: process optimisation, procurement and supply-chai
 
 Each optimisation is tracked against the KPIs a buyer, a lender or a valuer will later test, and the set has to reflect the unit economics of the holding. At company level that means cash-conversion and rolling-forecast discipline, built on verified transaction data rather than projected accounts. At asset level it means net operating income, occupancy, tenant performance, lifespan and debt-service coverage, with value driven by growing NOI hard enough to compress the effective capitalisation rate. All of it draws on the phase one datasets, which a manager who skipped centralisation cannot compute credibly.
 
-> 60% of GPs say robust data and KPIs are the hardest problem in the portfolio 2026-06-09-finance function. The sponsors who solve it in phase one never meet it in phase three.
+> 60% of GPs say robust data and KPIs are the hardest problem in the portfolio finance function. The sponsors who solve it in phase one never meet it in phase three.
 
 ### 5.3 Phase three: Prove — build the proof continuously, not at the point of sale
 
 Readiness was once a three-to-six-month exercise in assembling a data room. It is now continuous, and EY's 2026 data shows what that is worth. Among managers reporting much or a great deal of improvement in outcomes, 50% had begun preparing 12 to 24 months before sale and 46% had prepared continuously from acquisition. For those starting three to six months out, the figure falls to 29% [4]. The same discipline serves a manager who never sells. A refinancing, a recapitalisation, a continuation vehicle, an independent valuation and an investor's decision to stay all interrogate the same record. What changes is the audience, not the standard.
 
-In EY's 2026 study, 60% of general partners report that developing a robust set of data and KPIs is the most challenging issue in the 2026-06-09-finance function, down from 72% a year earlier but still top of the list. Evidencing value creation in exit EBITDA is both the top challenge, at 55%, and the biggest determinant of outcomes, at 59% [4]. Both describe one gap: the value was created, the evidence was not.
+In EY's 2026 study, 60% of general partners report that developing a robust set of data and KPIs is the most challenging issue in the finance function, down from 72% a year earlier but still top of the list. Evidencing value creation in exit EBITDA is both the top challenge, at 55%, and the biggest determinant of outcomes, at 59% [4]. Both describe one gap: the value was created, the evidence was not.
 
 Our own view, put as a thesis rather than a finding, is that this is where the timeline compresses most directly. That window is work, not the trailing history a buyer wants to see. It runs to 12 to 24 months largely because the record has to be built rather than simply produced. Where it already exists, maintained continuously and audited from entry, most of that work is done. We attach no number to it, and make no claim about the balance of the hold.
 

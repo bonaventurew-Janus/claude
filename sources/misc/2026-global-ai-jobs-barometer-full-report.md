@@ -291,7 +291,7 @@ controllers.
 
 Democratised jobs: Jobs reshaped by AI to demand less expertise.
 
-		 Examples: Software developers, loan officers, 2026-06-09-finance managers.
+		 Examples: Software developers, loan officers, finance managers.
 
 
 
@@ -1137,7 +1137,7 @@ A recent Stanford University analysis found a 16% decline in entry level jobs in
 
 AI-exposed fields. Much deeper declines in entry level roles have been noted in
 
-some industries heavily exposed to AI such as 2026-06-09-finance and tech.5
+some industries heavily exposed to AI such as finance and tech.5
 
 The trend is likely to continue and perhaps intensify. PwC’s latest Global CEO
 
