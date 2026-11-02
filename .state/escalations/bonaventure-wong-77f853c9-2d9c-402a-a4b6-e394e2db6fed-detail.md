@@ -1,12 +1,12 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-02T06:13:07Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-02T09:58:30Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-3 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -16,7 +16,7 @@ Pages (3; the first 3 shown):
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (2; the first 2 shown):
 
@@ -25,7 +25,7 @@ Pages (2; the first 2 shown):
 
 ### Lessons below the quality bar [lint: lesson_quality]
 
-1 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -33,7 +33,7 @@ Pages (1; the first 1 shown):
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-256 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+256 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (115; the first 60 shown):
 
@@ -100,7 +100,7 @@ Pages (115; the first 60 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-103 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+103 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (81; the first 60 shown):
 
@@ -165,17 +165,9 @@ Pages (81; the first 60 shown):
 - `lessons/per-market-model-sovereignty-as-commercial-moat-3241e3.md`: `related:` entry `janus-singapore` does not resolve to any vault file
 - `lessons/per-market-model-sovereignty-as-commercial-moat.md`: `related:` entry `janus-singapore` does not resolve to any vault file
 
-### Waiting to take in colleagues' changes
-
-6 time(s), 0 fixed by the machine; 2026-11-01T09:17 to 2026-11-02T05:54 UTC.
-
-What the machine logged:
-
-- <person> — Fast-forward refused: error: Unable to create '<path-class:other>': File exists. Another git process seems to be running in this repository, or the lock file may be stale. Local uncommitted edits overlap incoming changes; they are left untouched.
-
 ### Weekly report written without its AI part: Claude signed out
 
-6 time(s), 0 fixed by the machine; 2026-11-02T06:11 to 2026-11-02T06:12 UTC.
+12 time(s), 0 fixed by the machine; 2026-11-02T06:11 to 2026-11-02T09:57 UTC.
 
 What the machine logged:
 
@@ -187,7 +179,7 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-6 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+6 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (5; the first 6 shown):
 
@@ -198,9 +190,17 @@ Pages (5; the first 6 shown):
 - `inbox/nus-engagement-meeting-brief-oct-2026.md`: `sources:` entry `nus-mba-built-environment-finance-deep-research-report` does not resolve to any vault file
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
 
+### Waiting to take in colleagues' changes
+
+5 time(s), 0 fixed by the machine; 2026-11-01T14:54 to 2026-11-02T05:54 UTC.
+
+What the machine logged:
+
+- <person> — Fast-forward refused: error: Unable to create '<path-class:other>': File exists. Another git process seems to be running in this repository, or the lock file may be stale. Local uncommitted edits overlap incoming changes; they are left untouched.
+
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -208,13 +208,13 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
-### The meeting backlog could not be counted
+### A problem in the `people-binding-audit` step
 
-1 time(s), 0 fixed by the machine; 2026-11-01T08:01 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-02T06:07 to 2026-11-02T09:50 UTC.
 
 What the machine logged:
 
-- Fireflies backlog probe failed — See <path-class:external>
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
 ### A problem in the `watchdog` step
 
@@ -223,14 +223,6 @@ What the machine logged:
 What the machine logged:
 
 - watchdog <person> a dead sync scheduler — last-status was stale (>=21h); re-enabled + started JanusBrainSync; Task Scheduler confirms the fire launched.
-
-### A problem in the `people-binding-audit` step
-
-1 time(s), 0 fixed by the machine; 2026-11-02T06:07 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
 
 ### The same person may have two pages
 
@@ -248,9 +240,26 @@ What the machine logged:
 
 - removed an orphaned git <file>.lock — A crashed git op left <path-class:other>
 
+### A problem in the `maintenance-pass` step
+
+1 time(s), 0 fixed by the machine; 2026-11-02T09:56 UTC.
+
+What the machine logged:
+
+- deterministic maintenance pass completed with 1 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
+
+### A maintenance step failed
+
+1 time(s), 0 fixed by the machine; 2026-11-02T09:56 UTC.
+
+What the machine logged:
+
+- deterministic maintenance pass had failing step(s) — See <path-class:external>
+- failing steps in the last maintenance pass: link-people-evidence (exit 124)
+
 ### Obsidian Sync and git both manage this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -258,7 +267,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -270,7 +279,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-4 time(s), 0 fixed by the machine; 2026-11-02T06:12 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-02T09:58 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -283,7 +292,7 @@ Pages (4; the first 4 shown):
 
 ### Required connections (Fireflies, Monday, …) were unusable
 
-2 time(s), 2 fixed by the machine; 2026-11-01T08:00 to 2026-11-02T05:54 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-02T05:54 to 2026-11-02T09:43 UTC.
 
 What the machine logged:
 
