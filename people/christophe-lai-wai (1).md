@@ -4,7 +4,7 @@ title: Christophe Lai Wai
 slug: christophe-lai-wai
 aliases: [Christophe Wai, Christophe, Christophe Lai Wai, christophe lai wai, christophe-lai-wai]
 created: 2026-09-11
-updated: 2026-10-21
+updated: 2026-11-02
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong
