@@ -1,8 +1,5 @@
 [
-  "chatting-with-ai",
-  "obsidian-git",
   "obsidian-importer",
-  "pdf-folder-to-markdowns",
-  "obsidian-local-rest-api",
-  "pdf-plus"
+  "pdf-plus",
+  "image-converter"
 ]
