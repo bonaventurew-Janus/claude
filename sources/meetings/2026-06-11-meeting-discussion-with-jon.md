@@ -14,7 +14,7 @@ dept_scope: [ai-office, marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:28Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS principal architect, to open an ongoing advisory relationship around Janus's AI-native build-out"
 topics: [institutional-memory, llm-wiki, agent-frameworks, build-vs-buy, crm-selection, edge-inference, multi-cloud-sovereignty, global-expansion]
 decisions: [markdown-llm-wiki-over-rag-for-institutional-memory, reject-salesforce-for-marketing-crm, claude-generated-html-decks-replace-powerpoint, guard-non-technical-access-behind-containerized-agent]

@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:10Z"
-parser_version: 5
+parser_version: 6
 summary: "Internal dry-run and deck review ahead of the Thursday 2026-04-23 10:00 pitch to Round Hill Capital at 16 Berkeley Street, London W1J, for a Manchester build-to-rent asset"
 topics: [round-hill-capital, build-to-rent, pitch-deck, opex-savings, cap-rate, digital-twin, predictive-maintenance, vendor-neutrality]
 decisions: [scope-savings-example-to-utilities, frame-unverified-claims-as-industry-benchmarks, remove-retrofit-cost-claim, deliver-deck-live-not-in-advance]

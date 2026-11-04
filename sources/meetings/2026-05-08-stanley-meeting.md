@@ -18,8 +18,8 @@ task_tracker: none
 related: [stanley-wang, 71-capital]
 migrated_from: people/bonaventure-wong/meetings/2026-05-08-stanley-meeting.md
 canonicalized_at: "2026-07-15T11:16:10Z"
-parser_version: 5
-parsed_at: 2026-09-16T10:03:07Z
+parser_version: 6
+parsed_at: 2026-11-04T13:17:50Z
 transcript_unavailable: true
 transcript_status: unavailable
 transcript_checked_at: "2026-09-16T14:12:26Z"

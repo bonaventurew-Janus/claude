@@ -3,7 +3,7 @@ type: person
 title: Peter Lawyer
 slug: peter-lawyer
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,31 @@ sources: [2026-08-17-townhall-uk-investor-tour-singapore-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: 579ee849dda4b048
 ---
-# Peter Lawyer
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Peter Lawyer
 
 ## Role
 
-(Title, team, primary department.)
+External legal counsel retained by Janus. No specific title, firm name, or practice area is given in the available source material.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Outside counsel to Janus (not a Janus employee). The source refers to him only as "Peter, the external lawyer" — note the page title likely derives from that description rather than a confirmed surname, so the identity here should be treated as provisional.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-08-17, he obtained compliance approval from [[mubadala]] on Janus's behalf, clearing an objection that had blocked Janus from doing business with Mubadala while Janus held an existing private-equity client relationship.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External counsel who surfaces in the 2026-08-17 company townhall covering the UK investor tour and the Singapore Keppel push, in the specific context of resolving a Mubadala compliance objection. No other engagements, ownership areas, or recurring role are documented yet.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[mubadala]] — compliance approval obtained for Janus, clearing a counterparty objection tied to a private-equity client conflict.
 
 ## Sources
 

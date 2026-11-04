@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:22Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption: money was moved out of the UAE, the local UAE business is paused (market-not-committed, not company-not-committed), and the company is emphasizing Singapore…"
 topics: [geopolitical-contingency, market-strategy, singapore, uk-expansion, tech-org-structure, ai-native, talent-sourcing, streaming-capital]
 decisions: [2026-04-07-pause-uae-emphasize-singapore-uk, 2026-04-07-localize-entities-per-market, 2026-04-07-certify-integrators-not-deploy-hardware]

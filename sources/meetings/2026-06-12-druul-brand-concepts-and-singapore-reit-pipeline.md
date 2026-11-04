@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:52Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and Andrew Soane covered two subjects: the Singapore REIT business-development pipeline and Druul's brand identity proposals"
 topics: [brand-identity, druul-creative-review, logo-lockup, reit-business-development, singapore-focus, benchmark-commercial-model, brand-production-cost, linkedin-profiles]
 decisions: [lead-with-concept-one, photography-colour-palette, real-asset-intelligence-tagline, benchmark-brand-against-aspirational-peers, focus-singapore-poc, reset-keppel-via-singapore-peer-introduction]

@@ -7,7 +7,7 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-16-ai-native-ceo]
+sources: [2026-06-16-ai-native-ceo, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-29-chat]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,8 @@ As of 2026-06-16, this is framed as the lead commercial vertical rather than som
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-06-16-ai-native-ceo|2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
+- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`
+- [[sources/meetings/2026-10-29-chat|2026-10-29-chat]] — `sources/meetings/2026-10-29-chat.md`
 
 ---
 

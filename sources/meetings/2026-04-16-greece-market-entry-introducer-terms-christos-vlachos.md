@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:09Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong walked Christos Vlachos through Janus's per-market expansion model and converted Christos from an interested contact into a defined introducer for Greece and South-East Europe"
 topics: [market-expansion, family-office-investors, introducer-terms, greece-entry, uk-london-investors, equity-and-carry, ipo-roadmap, real-estate]
 decisions: [greece-first-market, janus-pays-introducer-fee-not-the-investor, christos-vlachos-introducer-not-country-ceo]

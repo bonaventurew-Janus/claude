@@ -9,12 +9,12 @@ attendees: [bonaventure-wong, unidentified-jona]
 duration_min: 11
 fireflies_id: 01M208PFEV0993FX0VDDZAKDMJ
 audience: department
-departments: [engineering, office-of-ceo]
-dept_scope: [engineering, office-of-ceo]
+departments: [office-of-ceo, engineering]
+dept_scope: [office-of-ceo, engineering]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:06:04Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:26Z"
+parser_version: 6
 summary: "The scheduled CTO update between Bonaventure Wong and Jona never took place: the entire recording is repeated 'can you hear me' / 'I can't hear you' exchanges, one attempt to reopen the call on a new Google Meet link, and a closing suggestion to switch to WhatsApp"
 topics: [cto-update, audio-failure, no-content]
 decisions: []
@@ -26,7 +26,6 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jona]
 people_binding_sha: 6bfa4618d57b5fd7
 digest_body_sha: 8bdb9530f2dfe51e
-related: [whatsapp]
 ---
 
 # CTO Update (Call Failed on Audio)

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:59Z"
-parser_version: 5
+parser_version: 6
 summary: "First-round interview for the Head of ISO & Compliance role, run by the Janus side from the Dubai office room account (labelled 'jdg-cr02 DXB Office') with Fawad Mahmood, a Dubai-based compliance and cyber lead"
 topics: [hiring, iso-compliance, iso-9001, iso-27001, compliance-agents, continuous-compliance, candidate-assessment, global-expansion]
 decisions: [iso-mandate-scoped-to-internal-process-and-agents-not-certification]

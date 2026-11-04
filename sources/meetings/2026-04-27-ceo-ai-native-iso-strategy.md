@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:25Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure and Michael worked through how Janus turns its undocumented business processes into machine-readable specs as the foundation of an AI-native operating model, with ISO implementation (9004 plus layered security/privacy standards) named as the current top priority and Simon as the external"
 topics: [iso-implementation, process-digitization, ai-native-operating-model, saas-productization, rfq-procurement, process-tooling-selection, n8n-infrastructure, ai-spend-control]
 decisions: [processes-as-text-specs, rfq-minimum-three-comparable-quotes, department-heads-own-their-own-rfqs, iso-implementation-is-top-priority, n8n-hosted-on-hostinger-for-development, stay-model-agnostic-and-benchmark-continuously]

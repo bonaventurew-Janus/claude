@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:11Z"
-parser_version: 5
+parser_version: 6
 summary: Bonaventure Wong and Joyce Woo ran their weekly Singapore review
 topics: [singapore roundtable, event format, invite curation, guang investment, wework office, dubai team deployment, india market entry, senior hiring]
 decisions: [roundtable-topic-broadened-beyond-m-and-a, roundtable-format-fireside-chat, roundtable-invite-engaged-and-60-day-pipeline-clients, phase-dubai-team-into-singapore-hot-desks, guang-must-propose-terms-and-fund-first, india-entry-limited-to-capital-introductions]

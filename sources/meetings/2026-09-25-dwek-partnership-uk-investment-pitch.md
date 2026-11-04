@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-09T06:19:36Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:31Z"
+parser_version: 6
 summary: "Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client portfolios in universities, student accommodation and build-to-rent, where one client alone holds around 160 buildings and Greystar is named as a client"
 topics: [physics-based-ai, uk-market-entry, ecosystem-partnership, outcome-based-pricing, fundraising, building-retrofit, asset-management, competitive-intelligence]
 decisions: []
@@ -31,9 +31,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
-reparse_requested: people-labels
-digest_body_sha: 70304009418e3fdf
-related: [dwek, greystar]
+digest_body_sha: 62542c9f695b6c9d
 ---
 
 # Dwek Partnership and UK Investment Pitch
@@ -51,7 +49,7 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 
 ## 🎯 This week
 
-- @Samy Dwek Dwek's side will raise the Janus proposition informally with the clients and contacts they speak to closely, test where it could apply, and come back to Bonaventure; they explicitly asked for time before responding.
+- Samy Dwek: Dwek's side will raise the Janus proposition informally with the clients and contacts they speak to closely, test where it could apply, and come back to Bonaventure; they explicitly asked for time before responding.
 - @bonaventure-wong Keep the Blackstone POC discussion moving, since it is the live UK anchor opportunity Bonaventure named when explaining what the GBP 5 million round funds.
 
 ## 🏔️ Long horizon

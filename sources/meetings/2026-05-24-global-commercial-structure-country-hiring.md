@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-02T03:07:10Z"
-parser_version: 5
+parser_version: 6
 summary: "An informal two-person working lunch (recorded on a 240-minute capture, of which only the first ~57 minutes and two short later segments are actual conversation) covering how Janus should structure and staff its commercial organisation across markets"
 topics: [global commercial structure, country ceo hiring, fund manager sales, soft skills over domain expertise, recruitment communication gap, singapore candidate pipeline, uae market recovery]
 decisions: []

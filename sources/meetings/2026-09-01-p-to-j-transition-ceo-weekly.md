@@ -13,20 +13,20 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-23T08:05:48Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:21Z"
+parser_version: 6
 summary: "Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the Singapore POC pipeline, the P-to-J handover and delivery capacity"
 topics: [singapore-poc-pipeline, p-to-j-transition, poc-commercial-model, prime-radiant-training, delivery-capacity, bim-outsourcing, uk-funding-sequencing, reit-clients]
 decisions: [hold-uk-poc-until-london-funding-closes, cap-singapore-poc-portfolio-at-four, singapore-client-facing-roles-hired-locally, outsource-bim-modelling-for-pocs, move-training-material-into-prime-radiant]
 action_items_count: 4
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-09-03-oue-janus-platform-pitch-poc-terms, p-to-j-transition]
+related: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 51d70e9f3adf6ad2
-digest_body_sha: 98be9785864de415
+digest_body_sha: 820c7e3465f18fdd
 ---
 
 # P to J Transition CEO Weekly
@@ -46,9 +46,9 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
 
 - [[hold-uk-poc-until-london-funding-closes]] — Hold UK POC engagement until the London funding closes
 - [[cap-singapore-poc-portfolio-at-four]] — Cap the Singapore POC portfolio at four counterparties
-- [[singapore-client-facing-roles-hired-locally]] — Client-facing Singapore roles must be local; technical delivery may be fly-in
-- [[outsource-bim-modelling-for-pocs]] — Outsource POC BIM modelling rather than build it in-house
-- [[move-training-material-into-prime-radiant]] — Close the current training version and rebuild training inside Prime Radiant
+- [[singapore-client-facing-roles-hired-locally]] — Client-facing Singapore roles must be local; technical delivery may be fly-in (confidence: medium)
+- [[outsource-bim-modelling-for-pocs]] — Outsource POC BIM modelling rather than build it in-house (confidence: medium)
+- [[move-training-material-into-prime-radiant]] — Close the current training version and rebuild training inside Prime Radiant (confidence: medium)
 
 ## Action items
 
@@ -87,11 +87,11 @@ Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu 
 ## 🎯 This week
 
 - @bonaventure-wong Meet South Point and OUE on Thursday, including the counterparty's full operations team.
-- @Bonaventure Wong and the Dubai team Hold the PHE meeting on 8 September to discuss POC direction, with the Dubai team joining online. (raised by @bonaventure-wong)
-- @Steve Gray Let Steve Gray spend this week digesting the onboarding material, then run a one-on-one plus a team session once Bonaventure is back. (raised by @bonaventure-wong)
-- @jdg-cr02 DXB Office (Dubai room account) Share the POC discovery question set and the modelling cost breakdown with Bonaventure. (raised by @jdg-cr02)
-- @jdg-cr02 DXB Office (Dubai room account) Close out the last 10% of the Singapore infrastructure hardening, which needs a hardware purchase for the backup. (raised by @jdg-cr02)
-- @Bonaventure Wong and the Dubai team Set up a Keppel session ahead of the 1 October roundtable to capture their requirements for the next step. (raised by @jdg-cr02)
+- Bonaventure Wong and the Dubai team: Hold the PHE meeting on 8 September to discuss POC direction, with the Dubai team joining online. (raised by @bonaventure-wong)
+- Steve Gray: Let Steve Gray spend this week digesting the onboarding material, then run a one-on-one plus a team session once Bonaventure is back. (raised by @bonaventure-wong)
+- jdg-cr02 DXB Office (Dubai room account): Share the POC discovery question set and the modelling cost breakdown with Bonaventure. (raised by @jdg-cr02)
+- jdg-cr02 DXB Office (Dubai room account): Close out the last 10% of the Singapore infrastructure hardening, which needs a hardware purchase for the backup. (raised by @jdg-cr02)
+- Bonaventure Wong and the Dubai team: Set up a Keppel session ahead of the 1 October roundtable to capture their requirements for the next step. (raised by @jdg-cr02)
 
 ## 🏔️ Long horizon
 

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-08T08:24:51Z"
-parser_version: 5
+parser_version: 6
 summary: "Despite the Fireflies title, no OUE personnel were on this call: it was a 25-minute Google Meet between Janus Digital's Bonaventure Wong (with Joyce Woo also on the invite) and Michael Riady, an Indonesia-based real-estate and AI investor, reached on an Indonesian public holiday"
 topics: [oue-reit, poc-origination, indonesia-market-entry, keppel-south-central, outcome-based-pricing, market-expansion, private-equity-real-estate, warm-introduction]
 decisions: []

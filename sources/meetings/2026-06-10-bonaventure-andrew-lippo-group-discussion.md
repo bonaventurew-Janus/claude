@@ -9,12 +9,12 @@ attendees: [bonaventure-wong, andrew-soane]
 duration_min: 35
 fireflies_id: 01KTQY5A187TDSZG4C0VEBESBP
 audience: department
-departments: [marketing, office-of-ceo]
-dept_scope: [marketing, office-of-ceo]
+departments: [office-of-ceo, marketing]
+dept_scope: [office-of-ceo, marketing]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:13Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:59Z"
+parser_version: 6
 summary: "Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity, Starhill Global Capital (YTL Corporation, circa 43 prime Singapore malls, REIT domiciled in Singapore), and Bitdeer, a large crypto miner that builds its own ASIC "
 topics: [singapore-reit-pipeline, lippo-group, investor-deck, commercial-pricing, poc-gating, bitdeer, keppel, ipo-readiness]
 decisions: [lead-commercial-conversations-at-financial-layer, selective-poc-markets-given-finite-headcount]
@@ -30,8 +30,7 @@ meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, person_merge, topic_merge"
 meeting_qa_version: 1
-digest_body_sha: 76bfa8e8da287fea
-related: [lippo, lippo-group, starhill-global-capital, ytl-corporation, bitdeer]
+digest_body_sha: 2165350041b2f9f2
 ---
 
 # Lippo and Singapore REIT Pipeline Review
@@ -50,7 +49,7 @@ Bonaventure (in Singapore) walked Andrew through the live institutional pipeline
 ## Decisions
 
 - [[lead-commercial-conversations-at-financial-layer]] — Lead with the financial-data layer before the operating layer
-- [[selective-poc-markets-given-finite-headcount]] — Be selective about which markets get a POC
+- [[selective-poc-markets-given-finite-headcount]] — Be selective about which markets get a POC (confidence: medium)
 
 ## Action items
 
@@ -135,6 +134,7 @@ Bonaventure (in Singapore) walked Andrew through the live institutional pipeline
 ## Tool mentions
 
 - [[honeywell]] — named as the benchmark competitor that is absent from the financial-data layer
+- [[dev-connect]] — raised as a fast on-the-fly deployment approach relevant to the IoT agent prototype
 
 ## Topics
 

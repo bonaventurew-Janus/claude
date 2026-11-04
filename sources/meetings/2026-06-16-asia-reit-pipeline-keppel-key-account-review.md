@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:54Z"
-parser_version: 5
+parser_version: 6
 summary: "A long room-recorded session that opens with a ~42-minute commercial pipeline briefing led by the meeting chair (the CEO voice, captured only as 'Speaker 1' because Fireflies did not resolve speaker names), followed by several hours of fragmentary room audio containing a shorter but substantive IT and AI-tooling working session."
 topics: [reit-go-to-market, keppel-key-account, entity-structure-decoupling, poc-benchmarking, singapore-expansion, ai-data-centres, it-support-tooling, prime-radiant-knowledge-base]
 decisions: [keppel-entity-structure-full-transparency, asset-value-narrative-over-savings-optimisation, global-key-account-ownership-model, singapore-gtm-focus-on-reits]

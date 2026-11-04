@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:41Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:06Z"
+parser_version: 6
 summary: "Bonaventure Wong's first proper catch-up with Emma since she joined, covering how the certification and training programme should be built and how it plugs into the Keppel partnership"
 topics: [certification-programme, persona-led-learning, keppel-partnership, white-label-certification, prime-radiant-corpus, poc-capacity, ai-skills-framework, singapore-delivery-team]
 decisions: [certify-partner-engineers-to-connect-to-janus, persona-led-certification-not-generic-modules, no-domain-training-curated-references-instead, delivery-roles-move-to-customers-and-third-parties, treat-sister-company-training-material-as-unproven-reference, keppel-singapore-building-as-feature-lab, share-role-personas-and-job-descriptions-with-keppel]
@@ -25,8 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 435bf75022686446
-digest_body_sha: d3ca8da0e6416d62
-related: [keppel, keppel-partnership]
+digest_body_sha: 24aa375e77a0202f
 ---
 
 # Emma Sync: Persona-Led Certification and Keppel White-Label Model
@@ -46,11 +45,11 @@ Bonaventure Wong's first proper catch-up with Emma since she joined, covering ho
 
 - [[certify-partner-engineers-to-connect-to-janus]] — Invert the connection model: certify partner engineers to connect to Janus
 - [[persona-led-certification-not-generic-modules]] — Build the certification persona-led rather than as generic modules
-- [[no-domain-training-curated-references-instead]] — The programme will not teach domain knowledge, only supply current references
-- [[delivery-roles-move-to-customers-and-third-parties]] — Future-state delivery roles sit with customers and third parties, not inside Janus Digital
+- [[no-domain-training-curated-references-instead]] — The programme will not teach domain knowledge, only supply current references (confidence: medium)
+- [[delivery-roles-move-to-customers-and-third-parties]] — Future-state delivery roles sit with customers and third parties, not inside Janus Digital (confidence: medium)
 - [[treat-sister-company-training-material-as-unproven-reference]] — Treat the sister company's training material as unproven reference, not a template
 - [[keppel-singapore-building-as-feature-lab]] — Use the Keppel Singapore building as the feature lab
-- [[share-role-personas-and-job-descriptions-with-keppel]] — Give Keppel the role personas and job descriptions to staff from its own organisation
+- [[share-role-personas-and-job-descriptions-with-keppel]] — Give Keppel the role personas and job descriptions to staff from its own organisation (confidence: medium)
 
 ## Action items
 
@@ -102,8 +101,8 @@ Bonaventure Wong's first proper catch-up with Emma since she joined, covering ho
 
 ## 🎯 This week
 
-- @Emma Emma runs another large workshop with the project team the following day to push the learning-track structure to the next level, with Lysander Liu and Spike each working their own parts. (speaker unconfirmed)
-- @Emma Emma continues working through the process flows and persona requirements with the team so the underlying content is correct and legible before it is fed into Prime Radiant. (speaker unconfirmed)
+- Emma: Emma runs another large workshop with the project team the following day to push the learning-track structure to the next level, with Lysander Liu and Spike each working their own parts. (speaker unconfirmed)
+- Emma: Emma continues working through the process flows and persona requirements with the team so the underlying content is correct and legible before it is fed into Prime Radiant. (speaker unconfirmed)
 - @bonaventure-wong Bonaventure and Emma to hold a joint session on tooling to check where Emma is and where support is needed.
 - @bonaventure-wong Bonaventure runs the official Janus kickoff for the Keppel transition, covering the broader commercial working model and then the POC-stage list of people and requirements.
 

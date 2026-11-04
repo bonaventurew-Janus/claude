@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:21Z"
-parser_version: 5
+parser_version: 6
 summary: "A 35-minute Dubai office-admin procurement sync hosted by Bonaventure Wong out of the Office of the CEO, working through five live threads: a hotel-stay extension for two relocating staff, the branded glassware order, plastic ID card holders, office plant maintenance, and the office phone line"
 topics: [office-admin, procurement, glassware-branding, id-card-holders, plant-maintenance, vendor-sourcing, hotel-extension, meeting-capture-quality]
 decisions: [glassware-reprint-glass-one-as-approved-template, plant-maintenance-specify-scope-before-reselecting-vendor, source-office-consumables-via-chinese-platforms]

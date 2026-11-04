@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:44Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:10Z"
+parser_version: 6
 summary: "Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the Keppel commercial model"
 topics: [aws-migration, tencent-cloud-exit, cloud-security, keppel-partnership, poc-commercials, bim-ai-modeling, delivery-org-structure, morgan-stanley]
 decisions: [aws-developer-backdoor-treated-as-housekeeping, tencent-cloud-assets-consolidate-into-aws, single-communication-channel-through-pj, third-party-construction-and-hardware-out-of-janus-scope, no-outsourcing-of-modeling-work, defer-replacing-sister-company-rd-support, no-free-pocs, keppel-white-label-partnership-70-30, da-handled-without-joint-legal-meeting]
@@ -24,8 +24,7 @@ original_title: P to J Transition CEO weekly meeting
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
-digest_body_sha: 63e745d7eb5f7025
-related: [p-to-j-transition, persagy, keppel]
+digest_body_sha: dcba35cb92affcee
 ---
 
 # P to J Transition CEO Weekly
@@ -46,12 +45,12 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 - [[aws-developer-backdoor-treated-as-housekeeping]] — Handle the China developer back door as verified housekeeping, not an architecture change
 - [[tencent-cloud-assets-consolidate-into-aws]] — Rebuild remaining Tencent Cloud assets inside AWS within three months
 - [[single-communication-channel-through-pj]] — Route all cross-party infrastructure communication through PJ
-- [[third-party-construction-and-hardware-out-of-janus-scope]] — Client sources construction and hardware suppliers; Janus sets compatibility and audits
+- [[third-party-construction-and-hardware-out-of-janus-scope]] — Client sources construction and hardware suppliers; Janus sets compatibility and audits (confidence: medium)
 - [[no-outsourcing-of-modeling-work]] — No offshore outsourcing of modeling; AI builds, a local engineer verifies
 - [[defer-replacing-sister-company-rd-support]] — Keep sister-company R&D, procurement and modeling as backup for now
 - [[no-free-pocs]] — No free POCs
-- [[keppel-white-label-partnership-70-30]] — Pursue a white-label 70/30 partnership with Keppel rather than a vendor contract
-- [[da-handled-without-joint-legal-meeting]] — No two-legal-team meeting on the DA
+- [[keppel-white-label-partnership-70-30]] — Pursue a white-label 70/30 partnership with Keppel rather than a vendor contract (confidence: medium)
+- [[da-handled-without-joint-legal-meeting]] — No two-legal-team meeting on the DA (confidence: medium)
 
 ## Action items
 
@@ -130,10 +129,10 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 
 ## 🎯 This week
 
-- @CEO-side speaker (Fireflies label: Euclid Wong) Meet the Morgan Stanley contact in London on 3 August; the near-term value is introductions to Asian family clients rather than a direct deal.
-- @CEO-side speaker (Fireflies label: Euclid Wong) Meet the Keppel counterpart informally, over dinner and conversation, before anything is put in writing as an official proposal.
-- @DXB delivery team Respond to Keppel's phase-two POC extension email once Sandy sends it, setting out how the second phase would be built jointly.
-- @DXB office speaker (Fireflies label: jdg-cr02 DXB Office) Hold the status document back from John until he has returned his suggestions, while answering the specific worries he raised.
+- CEO-side speaker (Fireflies label: Euclid Wong): Meet the Morgan Stanley contact in London on 3 August; the near-term value is introductions to Asian family clients rather than a direct deal.
+- CEO-side speaker (Fireflies label: Euclid Wong): Meet the Keppel counterpart informally, over dinner and conversation, before anything is put in writing as an official proposal.
+- DXB delivery team: Respond to Keppel's phase-two POC extension email once Sandy sends it, setting out how the second phase would be built jointly.
+- DXB office speaker (Fireflies label: jdg-cr02 DXB Office): Hold the status document back from John until he has returned his suggestions, while answering the specific worries he raised.
 
 ## 🏔️ Long horizon
 

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:58Z"
-parser_version: 5
+parser_version: 6
 summary: "This recording captures the CEO-led segment of Fawad Mahmood's first interview for Head of ISO & Compliance: only Bonaventure Wong (speaking through the shared jdg-cr02 DXB Office room account) and the candidate speak, while the HR invitees on the calendar entry are silent throughout"
 topics: [iso-9001, iso-27001, head-of-iso-hire, candidate-assessment, agentic-compliance, continuous-audit, quality-management-system, ai-native-operations]
 decisions: [iso-programme-is-agent-embedded-not-certification-driven, head-of-iso-role-scoped-global-and-process-first]

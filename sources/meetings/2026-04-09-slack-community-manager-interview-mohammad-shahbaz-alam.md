@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:32Z"
-parser_version: 5
+parser_version: 6
 summary: "First-round interview run by Bonaventure Wong (CEO) with Mohammad Shahbaz Alam, a Hyderabad-based Slack administrator with roughly seven years of Slack experience, for the Slack Community Manager role based in Dubai"
 topics: [hiring, slack-community-manager, slack-governance, ai-native-transition, tool-integration, global-entity-expansion, dubai-relocation, geopolitical-contingency]
 decisions: [pause-uae-market, ai-native-buy-existing-models-not-build, slack-community-manager-dubai-onsite-first]

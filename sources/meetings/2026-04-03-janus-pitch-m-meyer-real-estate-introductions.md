@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:32Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong pitched Janus to M Meyer, an Italian real-estate investment banker based in Abu Dhabi who runs international business and capital raising outside North America for a US real-estate private equity firm that is 20% owned by Blackstone, and who previously built JLL's global…"
 topics: [janus-pitch, real-estate-capital, business-development, outcome-based-pricing, digital-twin, esg-compliance, network-introductions, market-expansion]
 decisions: [network-introductions-require-prior-approval]

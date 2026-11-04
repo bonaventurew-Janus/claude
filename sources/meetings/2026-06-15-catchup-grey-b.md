@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-05T01:46:11Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong used a routine catch-up with Steve Gray (external, ex-Tencent games and platform leader) to walk through where Janus now sits commercially and to test where Steve could contribute"
 topics: [reit-strategy, building-data-platform, engineer-training-certification, data-architecture, ai-adoption-behaviour, digital-twin-audit, singapore-london-markets, platform-ux]
 decisions: []

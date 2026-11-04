@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:20Z"
-parser_version: 5
+parser_version: 6
 summary: "Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew Lai'), with the Dubai office joining on one room device"
 topics: [keppel, uk-pipeline, knowledge-commercialization, service-not-vendor-positioning, recruitment, bim, certification, ai-tooling]
 decisions: [position-janus-as-ai-and-data-company-not-proptech, keppel-market-sequencing-singapore-vietnam-australia-not-korea, engage-keppel-directly-under-janus-nda, jll-engagement-focus-singapore-and-uk-not-germany, recruitment-is-priority-one-across-open-roles]

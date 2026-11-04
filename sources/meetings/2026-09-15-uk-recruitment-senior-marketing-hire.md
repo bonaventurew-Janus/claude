@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:06:15Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:27Z"
+parser_version: 6
 summary: Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks
 topics: [recruitment, senior marketing hire, remote vs hybrid, uk team location, compensation grading, go-to-market strategy, revenue stream decoupling, dubai tech hub]
 decisions: [hire-senior-marketing-leader-not-analyst, marketing-search-remote-first-hybrid-reserve, marketing-hire-english-articulation-global-experience, uk-poc-team-based-in-london, stay-in-dubai-pursue-tech-hub-compromise]
@@ -24,7 +24,7 @@ original_title: Recruitment UK
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: b5630e808ae43fb5
-digest_body_sha: ed931cf3910de786
+digest_body_sha: 8a514b8af013042a
 ---
 
 # UK Recruitment and Senior Marketing Hire
@@ -46,7 +46,7 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 - [[marketing-search-remote-first-hybrid-reserve]] — Re-open the marketing search fully remote, hold hybrid in reserve
 - [[marketing-hire-english-articulation-global-experience]] — Screen the marketing hire on English articulation and global experience
 - [[uk-poc-team-based-in-london]] — Base the UK POC team in London, not the regional cities
-- [[stay-in-dubai-pursue-tech-hub-compromise]] — Stay based in Dubai this year and pursue a tech hub as the fallback
+- [[stay-in-dubai-pursue-tech-hub-compromise]] — Stay based in Dubai this year and pursue a tech hub as the fallback (confidence: medium)
 
 ## Action items
 
@@ -89,8 +89,8 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 
 ## 🎯 This week
 
-- @Dubai recruitment team Re-open the senior marketing search advertised as fully remote and see what profiles come back before changing anything else. (raised by @bonaventure-wong)
-- @Dubai recruitment team Plan the candidate interview stages around Bonaventure being back in country so the later rounds can be run together on the ground.
+- Dubai recruitment team: Re-open the senior marketing search advertised as fully remote and see what profiles come back before changing anything else. (raised by @bonaventure-wong)
+- Dubai recruitment team: Plan the candidate interview stages around Bonaventure being back in country so the later rounds can be run together on the ground.
 
 ## 🏔️ Long horizon
 

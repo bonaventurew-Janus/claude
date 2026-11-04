@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:50Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:24Z"
+parser_version: 6
 summary: "Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues sharing one room account) and Joyce Woo in Singapore"
 topics: [pag, poc process, discovery stage, singapore real assets, sales collateral, nda sequencing, client onboarding, deal qualification]
 decisions: [send-pag-the-nine-step-poc-process, request-multiple-poc-candidate-buildings, share-poc-process-material-before-nda, stop-marketing-the-poc-as-free, one-page-limit-for-client-collateral]
@@ -26,7 +26,7 @@ parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e3c9d9916ff05689
-digest_body_sha: 161b7b4484e4c026
+digest_body_sha: b632ccbd35a8e545
 ---
 
 # PAG Singapore POC Process Next Steps
@@ -46,9 +46,9 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 
 - [[send-pag-the-nine-step-poc-process]] — Send PAG the step-by-step POC process before any further pitching
 - [[request-multiple-poc-candidate-buildings]] — Ask PAG for two or three candidate scenarios, not one
-- [[share-poc-process-material-before-nda]] — Share the POC process material without waiting for an NDA
-- [[stop-marketing-the-poc-as-free]] — Stop describing the POC as free
-- [[one-page-limit-for-client-collateral]] — Client-facing POC collateral must fit one page
+- [[share-poc-process-material-before-nda]] — Share the POC process material without waiting for an NDA (confidence: medium)
+- [[stop-marketing-the-poc-as-free]] — Stop describing the POC as free (confidence: medium)
+- [[one-page-limit-for-client-collateral]] — Client-facing POC collateral must fit one page (confidence: medium)
 
 ## Action items
 
@@ -74,7 +74,7 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 ## 🎯 This week
 
 - @joyce-woo Settle the POC step wording offline with the Dubai team, potentially producing two variants of the one-pager, before anything goes to PAG. (raised by @bonaventure-wong)
-- @team Hold off on sending PAG any further platform or marketing deck material and let the team regroup before re-engaging; there is no urgency on PAG's side. (raised by @joyce-woo)
+- Team: Hold off on sending PAG any further platform or marketing deck material and let the team regroup before re-engaging; there is no urgency on PAG's side. (raised by @joyce-woo)
 
 ## 🏔️ Long horizon
 

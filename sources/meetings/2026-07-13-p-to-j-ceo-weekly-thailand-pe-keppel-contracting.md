@@ -13,19 +13,19 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:41Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:05Z"
+parser_version: 6
 summary: "Bonaventure Wong opened the weekly by describing Thailand as the next market to open, to be entered through the top regional private equity house whose 30-year Rolodex and door-opening would act as third-party validation, structured two-way so Janus also helps that firm build its own internal compan"
 topics: [keppel-poc-closure, bca-green-mark-scorecard, nda-and-entity-structure, master-agreement-and-sow, thailand-market-entry, knowledge-navigation-site, official-website, data-first-strategy]
 decisions: [keppel-poc-closure-via-green-mark-scorecard, keppel-master-agreement-plus-per-building-sow, no-client-work-before-nda-signed, delivery-team-scope-features-not-commercial, keppel-poc-extension-requires-official-letter, no-commitments-to-keppel-pending-entity-clarity, platform-repo-and-release-process-owned-by-john]
 action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, keppel]
+related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 3d31b9a242fdfe92
-digest_body_sha: 8ba0d8ddeb7f1d5e
+digest_body_sha: 35970d3ef66a0d79
 ---
 
 # P-to-J CEO Weekly: Thailand PE Entry and Keppel Contracting Model
@@ -49,7 +49,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 - [[delivery-team-scope-features-not-commercial]] — Delivery team owns features and showcase; C-suite owns commercial and legal
 - [[keppel-poc-extension-requires-official-letter]] — Formalise the Keppel POC extension with an official letter
 - [[no-commitments-to-keppel-pending-entity-clarity]] — Make no commitments to Keppel until the engaging entity is settled
-- [[platform-repo-and-release-process-owned-by-john]] — Platform repository and release procedure assigned to John
+- [[platform-repo-and-release-process-owned-by-john]] — Platform repository and release procedure assigned to John (confidence: medium)
 
 ## Action items
 
@@ -140,7 +140,7 @@ Bonaventure Wong opened the weekly by describing Thailand as the next market to 
 - @bonaventure-wong Defer the deeper Keppel agreement discussion - what actually goes into the extension - until Bonaventure returns; he leaves for the UK from the 27th.
 - @bonaventure-wong Expect Peter's NDA review to come back this week, then sequence everything else behind it one step at a time.
 - @bonaventure-wong Wait rather than chase the contacts who have not replied to the email; they are in a board meeting, and the Morgan Stanley contact will only push if something is actually wrong.
-- @Peter Get Peter moving on Singapore once the NDAs are reviewed; he is Malaysia-based and can fly in to start the Keppel relationship directly. (raised by @bonaventure-wong)
+- Peter: Get Peter moving on Singapore once the NDAs are reviewed; he is Malaysia-based and can fly in to start the Keppel relationship directly. (raised by @bonaventure-wong)
 - @jdg-cr02 Continue the near-daily sessions with Emma on the human-readable knowledge navigation site, then pass it to the trainers as training material.
 
 ## 🏔️ Long horizon

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:35Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's London week starting Monday 3 August"
 topics: [uk-market-entry, property-owner-pipeline, channel-partners, bim-digital-twin, product-front-end, investor-outreach, london-trip]
 decisions: [uk-outreach-targets-real-estate-investment-groups, architects-as-bim-channel-partner]

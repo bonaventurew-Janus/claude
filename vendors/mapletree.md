@@ -6,7 +6,7 @@ created: 2026-08-31
 updated: 2026-08-31
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-29-country-head-commercial-sg-second-interview, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
 - [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`

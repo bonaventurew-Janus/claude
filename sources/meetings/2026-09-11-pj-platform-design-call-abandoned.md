@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-05T01:45:10Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:26Z"
+parser_version: 6
 summary: The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached
 topics: [meeting-abandoned, attendee-absence, reschedule, fireflies-speaker-labels, recording-hygiene, shared-room-device, office-of-ceo]
 decisions: []
@@ -30,7 +30,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_blocked_count: 2
-digest_body_sha: d6eb803d3fb817c3
+digest_body_sha: 6ecbcd8b2121d0aa
 ---
 
 # PJ-Platform Design (Call Abandoned)
@@ -43,12 +43,13 @@ digest_body_sha: d6eb803d3fb817c3
 ---
 
 ## Summary
-The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached. The phrase 'PJ-Platform' is never spoken anywhere in the transcript - it exists only in the calendar title. The opening minutes are an in-room group hunting for two invitees, Steve and Euclid; Euclid is named only this once and is never mentioned again or confirmed located - the exchange immediately pivots to addressing a third participant, Michael. Steve had been unreachable since that morning, so the remote participant concluded there was no reason to run the session without him and told the room to reach him first and then reschedule. Three supporting facts were stated about Steve's absence: HR had also been trying to contact him and was still waiting, his company laptop was still in the office so he could not be working remotely, and he was due to give fingerprints that morning - that last question is asked and the recording ends before any answer. The only other substantive thread was recording hygiene: because several people shared one room device, one participant advised against recording the room through Fireflies and recommended each person record from their own phone app or browser session so the voices can be told apart. The transcript carries only generic Speaker 1 / Speaker 2 / Speaker 3 labels, so nothing said on this call is attributed to a named person in this digest.
+
+The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached. The phrase 'PJ-Platform' is never spoken anywhere in the transcript - it exists only in the calendar title. The opening minutes are an in-room group hunting for two invitees, Steve and Euclid; Euclid is eventually accounted for, but Steve had been unreachable since that morning, so the remote participant concluded there was no reason to run the session without him and told the room to reach him first and then reschedule. Three supporting facts were stated about Steve's absence: HR had also been trying to contact him and was still waiting, his company laptop was still in the office so he could not be working remotely, and he was due to give fingerprints that morning - that last question is asked and the recording ends before any answer. The only other substantive thread was recording hygiene: because several people shared one room device, one participant advised against recording the room through Fireflies and recommended each person record from their own phone app or browser session so the voices can be told apart. The transcript carries only generic Speaker 1 / Speaker 2 / Speaker 3 labels, so nothing said on this call is attributed to a named person in this digest.
 
 ## 🎯 This week
 
-- @in-room participants Make contact with Steve and then re-book the PJ-Platform design call once he is reachable.
-- @HR HR continues its attempts to reach Steve; as of this call it was still waiting for a response.
+- in-room participants: Make contact with Steve and then re-book the PJ-Platform design call once he is reachable.
+- HR: HR continues its attempts to reach Steve; as of this call it was still waiting for a response.
 
 ## Findings
 

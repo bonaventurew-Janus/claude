@@ -14,7 +14,7 @@ dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-01T01:13:48Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong reviewed IT Ops with Andrey Timokhov, Euclid Wong and Dhyey Mehta across four threads: budget structure, Slack governance, conference-room AV procurement, and the Singapore office rollout"
 topics: [slack governance, shadow it, it budget, conference room av, wework facilities, singapore office, it service desk adoption, subscription billing]
 decisions: [it-budget-planned-globally-first, single-global-subscription-card-no-singapore-card, remove-and-reonboard-unapproved-slack-app, app-handover-requires-docs-and-policy-check, hire-slack-specialist-it-stays-on-infrastructure, standalone-all-in-one-conference-unit-per-office, singapore-wework-eight-desks]

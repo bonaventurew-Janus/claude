@@ -13,16 +13,16 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:00Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:41Z"
+parser_version: 6
 summary: "Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground, held their weekly Singapore market-entry call while the Middle East crisis had Dubai airspace only just reopening"
 topics: [singapore-market-entry, office-selection, investor-collateral, entity-setup, recruitment, capital-raising, geopolitical-risk, business-continuity]
 decisions: [singapore-as-temporary-remote-bridge, singapore-office-sized-for-ten-to-fifteen-with-hot-desks, singapore-office-must-include-training-facilities]
 action_items_count: 8
 confidence_overall: medium
 original_title: Singapore meeting
-related: [2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-01-30-citadel-cdd-janus-digital-singapore, singapore-market-entry]
-parent_meeting: 2026-03-01-regional-crisis-business-continuity-singapore-base
+related: [2026-03-01-emergency-meeting, 2026-01-30-citadel-cdd-janus-digital-singapore]
+parent_meeting: 2026-03-01-emergency-meeting
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: f79a81940d36fdb0
@@ -32,7 +32,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: f1e44d292a784e7d
+digest_body_sha: f9af5ed5d2064cff
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck
@@ -50,9 +50,9 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 
 ## Decisions
 
-- [[singapore-as-temporary-remote-bridge]] — Position Singapore as a temporary remote bridge for candidates
-- [[singapore-office-sized-for-ten-to-fifteen-with-hot-desks]] — Size the first Singapore office for 10-15 people with hot desks
-- [[singapore-office-must-include-training-facilities]] — Make in-house training facilities a Singapore office selection criterion
+- [[singapore-as-temporary-remote-bridge]] — Position Singapore as a temporary remote bridge for candidates (confidence: medium)
+- [[singapore-office-sized-for-ten-to-fifteen-with-hot-desks]] — Size the first Singapore office for 10-15 people with hot desks (confidence: medium)
+- [[singapore-office-must-include-training-facilities]] — Make in-house training facilities a Singapore office selection criterion (confidence: medium)
 
 ## Action items
 
@@ -213,7 +213,7 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 
 ## Related meetings
 
-- parent: [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
+- parent: [[2026-03-01-emergency-meeting]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
 - related: [[2026-01-30-citadel-cdd-janus-digital-singapore]] — the Citadel engagement opened in that CDD session is the source of the CorpPass, quotation and audit-firm items chased here; Gwendolyn is Gwendolin Lee from that meeting
 
 ---

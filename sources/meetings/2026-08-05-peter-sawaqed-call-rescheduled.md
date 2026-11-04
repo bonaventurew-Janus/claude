@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:53Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:15Z"
+parser_version: 6
 summary: "This call was cut short after Bonaventure Wong's phone was stolen while he was on the embankment in London, causing repeated connection drops"
 topics: [call-interrupted, phone-theft, connectivity-issues, rescheduling, london]
 decisions: []
@@ -24,7 +24,6 @@ original_title: Meet – Peter /Bonaventure
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: ea97b9f117755584
-reparse_requested: people-labels
 digest_body_sha: db8411053df45efe
 ---
 

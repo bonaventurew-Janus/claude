@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:51Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:15Z"
+parser_version: 6
 summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assist"
 topics: [recruitment, candidate-screening, scoring-rubric, workable, marketing-hire, ai-tooling, claude-cowork, google-drive]
 decisions: [workable-rubric-as-interim-candidate-screening, benchmark-in-house-rubric-engine-against-workable-top-five]
@@ -24,8 +24,7 @@ original_title: Recruitment call - Mike/Matt/Bonaventure
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
-digest_body_sha: 238c8913eba24996
-related: [claude]
+digest_body_sha: 6cd96bce24941b70
 ---
 
 # Marketing Recruitment Rubric Screening Sync
@@ -83,8 +82,8 @@ Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have
 ## 🎯 This week
 
 - @bonaventure-wong Run the rubric-engine comparison with the recruiting pair this week and get the screening setup complete.
-- @Michael Long Continue the current Workable screening run, filter down to the strongest marketing candidates and move the shortlist forward.
-- @Bonaventure Wong Explore distributing the in-house rubric engine's logic as a markdown document the recruiters can use while tool access is blocked. (raised by @bonaventure-wong)
+- Michael Long: Continue the current Workable screening run, filter down to the strongest marketing candidates and move the shortlist forward.
+- Bonaventure Wong: Explore distributing the in-house rubric engine's logic as a markdown document the recruiters can use while tool access is blocked. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 

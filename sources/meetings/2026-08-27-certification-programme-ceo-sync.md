@@ -13,21 +13,20 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:05Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:19Z"
+parser_version: 6
 summary: Bonaventure and Emma ran their CEO-to-training sync on the certification programme
 topics: [certification programme, learning modules, lms platform, keppel, prime radiant, knowledge map, resource prioritisation, endora joint venture]
 decisions: [learning-delivered-through-single-janus-portal, prioritise-certification-training-over-hr-workstream, endora-joint-venture, run-module-design-and-platform-selection-in-parallel]
 action_items_count: 4
 confidence_overall: high
 original_title: Certification update
-related: [2026-08-26-sme-knowledge-map-introduction, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, certification-programme]
+related: [2026-08-26-sme-knowledge-map-introduction, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 child_meetings: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
-reparse_requested: people-labels
-digest_body_sha: 8bbe5c2f45e03ad0
+digest_body_sha: e1a6f8686a252b8f
 ---
 
 # Certification Programme CEO Sync
@@ -48,7 +47,7 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 - [[learning-delivered-through-single-janus-portal]] — Learning and Certification Delivered Through the Single Janus Portal
 - [[prioritise-certification-training-over-hr-workstream]] — AI Office Prioritises Certification Training Ahead of HR Work
 - [[endora-joint-venture]] — Joint Venture Agreed with Endora
-- [[run-module-design-and-platform-selection-in-parallel]] — Module Design and Delivery Platform Progress in Parallel
+- [[run-module-design-and-platform-selection-in-parallel]] — Module Design and Delivery Platform Progress in Parallel (confidence: medium)
 
 ## Action items
 
@@ -91,8 +90,8 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 
 ## 🎯 This week
 
-- @certification programme working group The next session in the now-continuing SME knowledge-map series with the AI Office is scheduled for the following week, building on the first hour-and-a-half introduction held on 26 August. (raised by @emma-mccall)
-- @Steve Steve brings the BIM model side online on Monday and moves into fine-tuning it. (raised by @bonaventure-wong)
+- certification programme working group: The next session in the now-continuing SME knowledge-map series with the AI Office is scheduled for the following week, building on the first hour-and-a-half introduction held on 26 August. (raised by @emma-mccall)
+- Steve: Steve brings the BIM model side online on Monday and moves into fine-tuning it. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 

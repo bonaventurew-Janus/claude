@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:22Z"
-parser_version: 5
+parser_version: 6
 summary: "Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the operating stack (Google + Anthropic core, with n8n for workflow automation and NeMo Guardrails / Nemo Claw for enterprise agents), and the two systems of record…"
 topics: [ai-native-operations, linear-registry, notion-logging, claude-skills, slack-front-end, task-routing, xero-finance, town-hall-showcase]
 decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold-ai-office-help-on-xero-one-week, 2026-04-06-n8n-and-nemo-claw-for-automation-and-agents]

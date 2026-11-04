@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-08T08:24:48Z"
-parser_version: 5
+parser_version: 6
 summary: "William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and George Taylor, head of investment banking at Morgan Stanley, to test how Janus should be valued and what its capital-raising and IPO roadmap should look like"
 topics: [valuation, ipo-roadmap, capital-raising, persegi-parent-model, keppel-partnership, family-office-investors, per-market-franchise, morgan-stanley]
 decisions: [keppel-client-before-investor, keppel-urban-solutions-single-contract-rollout, prove-with-oue-before-indonesia-partnership]

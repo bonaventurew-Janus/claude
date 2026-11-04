@@ -14,7 +14,7 @@ dept_scope: [ai-office, finance, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T01:23:47Z"
-parser_version: 5
+parser_version: 6
 summary: "A three-way working session between the CEO, the AI Office lead and Finance to rebuild the AI Office budget and 12-month forecast"
 topics: [budget-forecast, token-costs, headcount-planning, ai-vendor-spend, cost-allocation, prime-radiant-scaling, build-vs-buy, ai-literacy]
 decisions: [ai-vendor-budget-split-subscription-and-tokens, rolling-twelve-month-forecast-horizon, quarterly-budget-rebaseline, retain-discontinued-tools-as-budget-line-items, production-infrastructure-cost-belongs-to-technology, saas-admin-and-approver-split, ai-office-adds-one-headcount-only]

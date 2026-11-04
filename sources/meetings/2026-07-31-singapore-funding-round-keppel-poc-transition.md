@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:49Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:12Z"
+parser_version: 6
 summary: "Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed advisory group serving high- and ultra-high-net-worth clients) have engaged, Alex himself is considering a USD 500k ticket, and the pair immediately identified three mu"
 topics: [safe-fundraising, finexis, keppel-poc, entity-transition, malaysia-expansion, dubai-investor-event, singapore-climate-adaptation, hiring-and-migration]
 decisions: [keppel-poc-extension-must-originate-from-keppel-singapore, keppel-fee-waiver-only-after-poc-scope-defined, close-three-million-safe-before-other-workstreams, defer-finexis-referral-fees-until-investor-interest-gauged, joyce-front-runs-investor-meetings-before-bonaventure-closes]
@@ -24,8 +24,7 @@ original_title: Joyce update
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
-digest_body_sha: 0daa8d54e2e20274
-related: [funding-round, keppel-poc, finexis]
+digest_body_sha: e83c3cfd56706ac2
 ---
 
 # Singapore Funding Round and Keppel POC Transition
@@ -46,7 +45,7 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 - [[keppel-poc-extension-must-originate-from-keppel-singapore]] — Keppel POC extension request must come from Keppel Singapore to Janus Digital Singapore
 - [[keppel-fee-waiver-only-after-poc-scope-defined]] — Consider the Keppel service-fee waiver only after the extended POC scope is defined and priced
 - [[close-three-million-safe-before-other-workstreams]] — Close the USD 3 million SAFE before opening other workstreams
-- [[defer-finexis-referral-fees-until-investor-interest-gauged]] — Defer Finexis referral-fee terms until investor interest is gauged
+- [[defer-finexis-referral-fees-until-investor-interest-gauged]] — Defer Finexis referral-fee terms until investor interest is gauged (confidence: medium)
 - [[joyce-front-runs-investor-meetings-before-bonaventure-closes]] — Joyce front-runs investor meetings, Bonaventure joins for the close
 
 ## Action items
@@ -136,11 +135,11 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 ## 🎯 This week
 
 - @joyce-woo Start meeting the prospective investors introduced by Finexis, qualifying real interest before Bonaventure is brought in.
-- @Veron (Finexis) Veron will follow up next week to arrange the investor meetings with the three identified prospects. (raised by @joyce-woo)
+- Veron (Finexis): Veron will follow up next week to arrange the investor meetings with the three identified prospects. (raised by @joyce-woo)
 - @joyce-woo Hold the meeting with Ivan that Matthew is arranging, with Tuesday or Wednesday offered and roughly an hour allotted.
 - @joyce-woo Schedule the call with Guang, who has messaged that he is likely back next week, at a workable hour rather than the middle of the night. (raised by @jdg-cr02)
 - @jdg-cr02 Run the London meetings with Richard Livingston, Damian Rubin, the Paul Smith chairman and Round Hill's CIO, including the conversation about Richard's Europe proposal.
-- @Joyce Woo and jdg-cr02@janusd.com Keep an ad hoc call slot open between Dubai and Singapore, working around the time gap with early Dubai mornings landing mid-afternoon Singapore time. (raised by @jdg-cr02)
+- Joyce Woo and jdg-cr02@janusd.com: Keep an ad hoc call slot open between Dubai and Singapore, working around the time gap with early Dubai mornings landing mid-afternoon Singapore time. (raised by @jdg-cr02)
 
 ## 🏔️ Long horizon
 

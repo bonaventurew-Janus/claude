@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:20Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjorn Niclas — a San Francisco-based prospective country lead for Sweden — through the complete Janus Global operating, commercial and capital model, and then put Sweden on the table for him"
 topics: [sweden-market, country-level-capital-raising, cap-table-and-ownership-waterfall, outcome-based-pricing, operator-channel-strategy, eu-energy-regulation, engineer-marketplace, hiring-and-may-4-readiness]
 decisions: [uniform-ten-percent-country-level-equity-raise, country-ceo-options-funded-from-janus-equity-not-local-ten-percent, outcome-based-pricing-thirty-percent-of-savings, sell-through-operators-behind-the-facility-management-contract, defer-engineering-rd-six-months-hire-business-units-first, may-4-global-operational-readiness-deadline, raise-through-individual-bankers-not-fund-managers]

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T13:21:46Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong ran Round Hill Capital (Tom France, Ollie Bowring) through a live demo of the Janus autonomous building-management platform, introduced by William Aitken of ACRS Capital"
 topics: [proptech, building-management-ai, outcome-based-pricing, uk-market-entry, strategic-partnership, fairfax-manchester-poc, asset-value-uplift, white-label-partner]
 decisions: []

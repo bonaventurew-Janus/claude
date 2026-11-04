@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-22T13:04:14Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:16Z"
+parser_version: 6
 summary: "Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the deposit and the first two months' rent, has never moved into the space, and is now being pressed for the full amount"
 topics: [dubai-office-lease, lease-exit-negotiation, payroll, airwallex-kyc, vat-portal-access, headcount-planning, market-expansion, operating-model]
 decisions: [dubai-office-lease-exit-posture, executive-chairman-per-market-operating-model]

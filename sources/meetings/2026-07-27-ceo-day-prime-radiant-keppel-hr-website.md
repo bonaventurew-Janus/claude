@@ -13,15 +13,15 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:43Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:09Z"
+parser_version: 6
 summary: "A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions"
 topics: [prime-radiant-rollout, monday-com-automation, keppel-poc, hr-operations, uk-entity-setup, website-launch, cloud-migration, partnership-economics]
 decisions: [monday-boards-by-department-not-person, prime-radiant-canonical-store-of-reasoning, slack-as-inter-department-agent-bus, no-free-pocs, keppel-commercial-joint-venture-70-30, singapore-roundtable-september, no-low-cost-outsourcing-of-modelling, linkedin-pilot-hiring-package, website-publish-at-seventy-percent, steve-kramer-start-september-singapore, hr-exit-end-of-month-with-notice-in-lieu]
 action_items_count: 14
 confidence_overall: medium
 original_title: "Jul 27, 03:05 PM"
-related: [2026-07-24-it-team-meeting, 2026-07-27-town-hall, prime-radiant, keppel]
+related: [2026-07-24-it-team-meeting, 2026-07-27-town-hall]
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-5, speaker-3]
@@ -32,7 +32,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, privacy"
 meeting_qa_blocked_count: 5
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: ab434d2dd4be7fb6
+digest_body_sha: bbe60235de45a5dd
 ---
 
 # CEO Day: Prime Radiant, Keppel, HR and Website
@@ -51,16 +51,16 @@ A four-hour rolling recording of Bonaventure Wong's working day, covering four b
 ## Decisions
 
 - [[monday-boards-by-department-not-person]] — Monday boards restructured by department, not per person
-- [[prime-radiant-canonical-store-of-reasoning]] — Prime Radiant, not CRM or Monday, holds the reasoning
-- [[slack-as-inter-department-agent-bus]] — Slack becomes the inter-department agent bus
+- [[prime-radiant-canonical-store-of-reasoning]] — Prime Radiant, not CRM or Monday, holds the reasoning (confidence: medium)
+- [[slack-as-inter-department-agent-bus]] — Slack becomes the inter-department agent bus (confidence: medium)
 - [[no-free-pocs]] — No free proofs of concept
-- [[keppel-commercial-joint-venture-70-30]] — Keppel engaged as a 70/30 commercial partnership, not a vendor
+- [[keppel-commercial-joint-venture-70-30]] — Keppel engaged as a 70/30 commercial partnership, not a vendor (confidence: medium)
 - [[singapore-roundtable-september]] — Singapore roundtable stays in September
 - [[no-low-cost-outsourcing-of-modelling]] — No low-cost outsourcing of modelling and delivery capability
-- [[linkedin-pilot-hiring-package]] — LinkedIn six-month pilot package approved for hiring
-- [[website-publish-at-seventy-percent]] — Publish the website at ~70% and iterate
-- [[steve-kramer-start-september-singapore]] — Steve Kramer starts in September, based with the client
-- [[hr-exit-end-of-month-with-notice-in-lieu]] — HR team member exited with pay in lieu of notice
+- [[linkedin-pilot-hiring-package]] — LinkedIn six-month pilot package approved for hiring (confidence: medium)
+- [[website-publish-at-seventy-percent]] — Publish the website at ~70% and iterate (confidence: medium)
+- [[steve-kramer-start-september-singapore]] — Steve Kramer starts in September, based with the client (confidence: medium)
+- [[hr-exit-end-of-month-with-notice-in-lieu]] — HR team member exited with pay in lieu of notice (confidence: medium)
 
 ## Action items
 
@@ -193,12 +193,12 @@ A four-hour rolling recording of Bonaventure Wong's working day, covering four b
 
 ## 🎯 This week
 
-- @team Run the Prime Radiant to Monday pipeline across everyone's system for the week and review the results together on Thursday, once there are more data points. (speaker unconfirmed)
+- Team: Run the Prime Radiant to Monday pipeline across everyone's system for the week and review the results together on Thursday, once there are more data points. (speaker unconfirmed)
 - @bonaventure-wong Travel to London next week and meet the Morgan Stanley contact on 3 August about building their complete AI stack and opening doors to family-office clients in Asia and Europe.
-- @HR, Andrew and Matthew Hold the online shortlist review tomorrow with Andrew and Matthew for the Head of Marketing and Growth role, focusing on hands-on candidates rather than desk-based ones. (speaker unconfirmed)
+- HR, Andrew and Matthew: Hold the online shortlist review tomorrow with Andrew and Matthew for the Head of Marketing and Growth role, focusing on hands-on candidates rather than desk-based ones. (speaker unconfirmed)
 - @joyce-woo Meet Temasek this week and follow with CapitaLand, building the invitation list for the September Singapore roundtable through the REIT sensor angle. (raised by @bonaventure-wong)
-- @Andrew Push the website to a publishable state by the end of the week, replacing the hero image, filling copy gaps and tidying typography. (speaker unconfirmed)
-- @Keppel (Sammy) Await Keppel's email extending the POC into Phase 2 and prepare the reply setting out how the second phase is built jointly.
+- Andrew: Push the website to a publishable state by the end of the week, replacing the hero image, filling copy gaps and tidying typography. (speaker unconfirmed)
+- Keppel (Sammy): Await Keppel's email extending the POC into Phase 2 and prepare the reply setting out how the second phase is built jointly.
 
 ## 🏔️ Long horizon
 

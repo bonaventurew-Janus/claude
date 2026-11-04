@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "Weekly CEO transition meeting covering Fairfax proposal, ISO workflow progress, and Wanda POC status — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:10Z"
-parser_version: 5
+parser_version: 6
 summary: "Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal draft is done and will go back to the counterparty with questions plus example cases for the pilot test, and the ISO workflow/input-output design (the big colour-coded macro flowchart) plus translated knowledge-base documents have been submitted for Simon to work on."
 topics: [iso-workflow, wanda-poc, fairfax-proposal, keppel, ceo-transition, knowledge-base, fundraising]
 decisions: [2026-05-11-defer-simon-iso-mapping, 2026-05-11-hold-wanda-deck-rework]

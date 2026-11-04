@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:23Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:23Z"
+parser_version: 6
 summary: "Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all sharing one Dubai room device)"
 topics: [recruitment, hiring-collateral, marketing-hire, ai-literacy-assessment, candidate-funnel, commercial-leadership-hiring, interview-process, employer-branding]
 decisions: [marketing-number-two-commercial-collateral-profile, continue-marketing-candidate-pipeline-despite-respec, live-ai-tool-assessment-final-interview-stage, ceo-one-pager-as-recruitment-collateral-source, ceo-final-interview-for-marketing-number-two, domain-knowledge-over-ai-literacy-for-now]
@@ -24,7 +24,7 @@ original_title: HR meeting
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 2ab927e54dc4c7ca
-digest_body_sha: ba6d98f2e44bd599
+digest_body_sha: 2041c6f18bdf9754
 ---
 
 # HR Recruitment Collateral and Hiring Bar Review
@@ -43,11 +43,11 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 ## Decisions
 
 - [[marketing-number-two-commercial-collateral-profile]] — Head of Marketing spec shifts to commercial and investor collateral
-- [[continue-marketing-candidate-pipeline-despite-respec]] — Keep the marketing pipeline moving instead of pausing for a re-spec
+- [[continue-marketing-candidate-pipeline-despite-respec]] — Keep the marketing pipeline moving instead of pausing for a re-spec (confidence: medium)
 - [[live-ai-tool-assessment-final-interview-stage]] — Add a live do-the-work AI assessment as a final interview stage
 - [[ceo-one-pager-as-recruitment-collateral-source]] — CEO one-pager becomes the source content for recruitment collateral
 - [[ceo-final-interview-for-marketing-number-two]] — CEO takes the final interview stage for the marketing number two hire
-- [[domain-knowledge-over-ai-literacy-for-now]] — Domain knowledge stays the top hiring priority over AI literacy
+- [[domain-knowledge-over-ai-literacy-for-now]] — Domain knowledge stays the top hiring priority over AI literacy (confidence: medium)
 
 ## Action items
 
@@ -104,9 +104,9 @@ Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus
 
 - @matthew-s Run the on-site assessment panel for the two second-stage marketing candidates on 2026-09-03, taking the role to four candidates in process.
 - @matthew-s Deliver the remaining two candidate assessment write-ups today so they are ready for tomorrow's panel.
-- @HR recruitment team (Mikel and Matthews with Jehad Altoutou) Design reusable assessment checkpoints - automated or test-based - that can be cross-pollinated across all open roles instead of traditional candidate presentations.
+- HR recruitment team (Mikel and Matthews with Jehad Altoutou): Design reusable assessment checkpoints - automated or test-based - that can be cross-pollinated across all open roles instead of traditional candidate presentations.
 - @matthew-s Work through the roughly 20 newly connected Singapore commercial leads from consultancy backgrounds and open conversations with those who accepted.
-- @HR recruitment team Tell Bonaventure directly which repeatable collateral pieces are missing - one-pager, slide or deck - so they get produced instead of being re-pitched verbally each time. (raised by @bonaventure-wong)
+- HR recruitment team: Tell Bonaventure directly which repeatable collateral pieces are missing - one-pager, slide or deck - so they get produced instead of being re-pitched verbally each time. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 

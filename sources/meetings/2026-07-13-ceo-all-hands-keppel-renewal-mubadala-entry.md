@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:40Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:04Z"
+parser_version: 6
 summary: Bonaventure Wong briefed the whole company on client and pipeline progress
 topics: [keppel, wonder, mubadala, poc-renewal, white-label-positioning, live-demo, sovereign-wealth-clients, market-presence]
 decisions: [client-owned-platform-powered-by-janus, live-generated-demos-as-platform-front-end-approach]
@@ -25,9 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 06b0a7c95d9f531d
-reparse_requested: people-labels
-digest_body_sha: 46721079ec04dbbf
-related: [keppel, mubadala]
+digest_body_sha: 33d59a7eaa371ba9
 ---
 
 # CEO All-Hands: Keppel Renewal and Mubadala Entry
@@ -45,8 +43,8 @@ Bonaventure Wong briefed the whole company on client and pipeline progress. Kepp
 
 ## Decisions
 
-- [[client-owned-platform-powered-by-janus]] — Position engagements as the client's own platform, powered by Janus
-- [[live-generated-demos-as-platform-front-end-approach]] — Build the platform front end the same way as the live demos
+- [[client-owned-platform-powered-by-janus]] — Position engagements as the client's own platform, powered by Janus (confidence: medium)
+- [[live-generated-demos-as-platform-front-end-approach]] — Build the platform front end the same way as the live demos (confidence: medium)
 
 ## 🏔️ Long horizon
 

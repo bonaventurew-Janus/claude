@@ -14,8 +14,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parser_version: 5
-parsed_at: 2026-09-26T08:27:50Z
+parser_version: 6
+parsed_at: 2026-11-04T13:17:55Z
 transcript_status: empty
 skipped_reason: empty_transcript
 migrated_from: people/bonaventure-wong/meetings/2026-06-03-dinner-difc.md

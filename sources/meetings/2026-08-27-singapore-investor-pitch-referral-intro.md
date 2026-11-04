@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-23T08:05:38Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:18Z"
+parser_version: 6
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
 topics: [investor-pitch, capital-raising, keppel-poc, green-mark-benchmark, singapore-market-entry, referral-pipeline, malaysia-expansion, verified-building-data]
 decisions: [lead-referrals-with-service-engagement-then-equity]
@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-alex]
 people_binding_sha: 228e8f88b132898f
-digest_body_sha: dc3b4a17f6e85ff2
+digest_body_sha: aeebf503dc219db4
 ---
 
 # Singapore Investor Pitch and Referral Intro
@@ -43,7 +43,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 ## Decisions
 
-- [[lead-referrals-with-service-engagement-then-equity]] — Lead investor referrals with a service engagement, then invite equity
+- [[lead-referrals-with-service-engagement-then-equity]] — Lead investor referrals with a service engagement, then invite equity (confidence: medium)
 
 ## Action items
 
@@ -78,7 +78,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 - @bonaventure-wong Bonaventure Wong is in Singapore until 5 September with his last meetings on 2-3 September and is available to meet any investor or prospect the adviser can line up in that window.
 - @bonaventure-wong Explore putting the prospective investor in front of the Phoenix Asset Management team, which Bonaventure judged a better-fit audience and which is located next door.
-- @Alex (external adviser) Alex's client is reviewing the Janus term sheet, which he has already forwarded, with feedback expected back to Joyce Woo. (raised by @joyce-woo)
+- Alex (external adviser): Alex's client is reviewing the Janus term sheet, which he has already forwarded, with feedback expected back to Joyce Woo. (raised by @joyce-woo)
 
 ## 🏔️ Long horizon
 
@@ -161,7 +161,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
 
 - Speaker 1 (Bonaventure Wong): inferred from context; currently `bonaventure-wong`. Inferred name verified in transcript.
-- Alex: could be more than one person; candidates: `alex`, `alex-financial-advisor`, `alex-finexis`, `alex-laurent`. Inferred from context; 4 people are called Alex.
+- Alex: could be more than one person; candidates: `alex-financial-advisor`, `alex-finexis`, `alex-laurent`. Inferred from context; 3 people are called Alex.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

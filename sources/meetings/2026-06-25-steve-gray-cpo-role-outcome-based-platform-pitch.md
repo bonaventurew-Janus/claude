@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:19:19Z"
-parser_version: 5
+parser_version: 6
 summary: "A 47-minute recruiting-and-strategy call between Bonaventure Wong (speaking from the Dubai office room account jdg-cr02) and Steve Gray, the ex-Tencent games and data executive Janus is courting for a Chief Platform Officer role"
 topics: [chief-platform-officer-hire, outcome-based-pricing, hidden-data-correlations, keppel-urban-solutions, engineer-certification-marketplace, build-to-rent-occupancy, dynamic-asset-pricing, singapore-first-market]
 decisions: [free-platform-access-for-whole-portfolio-onboarding, keppel-depth-over-short-term-revenue, janus-declines-sales-and-leasing-execution, certify-partner-engineers-to-connect-to-janus, electricity-first-outcome-sleeve-then-labour, chief-platform-officer-based-in-dubai-singapore-first-market]

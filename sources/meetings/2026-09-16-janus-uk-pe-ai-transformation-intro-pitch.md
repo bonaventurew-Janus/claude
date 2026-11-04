@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-09T06:19:22Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:27Z"
+parser_version: 6
 summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI s"
 topics: [uk-market-entry, fundraising, outcome-based-pricing, digital-twin, energy-savings-benchmarks, portfolio-company-introductions, client-references, investor-targeting]
 decisions: [janus-uk-pe-engagement-starts-with-portfolio-screening]
@@ -25,8 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-2, unidentified-max]
 people_binding_sha: 6d664c581c6c732e
-digest_body_sha: 9d4a3a81653d4486
-related: [reuben-brothers, fireflies]
+digest_body_sha: 7abf8ea3dc4fd87b
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead
@@ -44,7 +43,7 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 
 ## Decisions
 
-- [[janus-uk-pe-engagement-starts-with-portfolio-screening]] — Start the PE relationship with portfolio-company screening, not the cap table
+- [[janus-uk-pe-engagement-starts-with-portfolio-screening]] — Start the PE relationship with portfolio-company screening, not the cap table (confidence: medium)
 
 ## Action items
 

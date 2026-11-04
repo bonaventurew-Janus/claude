@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:11Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:57Z"
+parser_version: 6
 summary: "Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory role after an earlier conversation stalled"
 topics: [iso-compliance, data-sovereignty, ai-agent-as-a-service, singapore-pivot, hybrid-engagement, tech-hiring, data-rating, regulatory-engagement]
 decisions: [move-all-poc-work-from-uae-to-singapore, engage-external-iso-advisor-on-hybrid-basis]
@@ -30,8 +30,7 @@ meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
-digest_body_sha: 475d20e48b49096d
-related: [iso-compliance]
+digest_body_sha: 7611ee5ef394e13b
 ---
 
 # Christophe Lai Wai ISO Compliance Engagement
@@ -50,7 +49,7 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 ## Decisions
 
 - [[move-all-poc-work-from-uae-to-singapore]] — Move all proof-of-concept work from the UAE to Singapore
-- [[engage-external-iso-advisor-on-hybrid-basis]] — Structure the ISO advisory engagement as a phased hybrid, not a relocation
+- [[engage-external-iso-advisor-on-hybrid-basis]] — Structure the ISO advisory engagement as a phased hybrid, not a relocation (confidence: medium)
 
 ## Action items
 
@@ -130,6 +129,10 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 ## Related
 
 - Person: [[michael-bruck]] — named as head of the AI office and the person Bonaventure will put in front of Christophe; mentioned in the third person, not a participant in this call
+- Concept: [[data-rating]] — proposed as the data equivalent of a credit rating, with AAA-grade data as the basis for financial decisions on managed assets
+- Concept: [[agent-as-a-service]] — the 12-month product direction: serve clients from the cloud instead of transforming their legacy systems
+- Concept: [[data-sovereignty]] — per-market local models and operator-controlled ingestion described as the company's moat
+- Vendor: [[monetary-authority-of-singapore]] — Singapore central bank named as wanting verifiable data to detect carbon-credit greenwashing
 - Vendor: [[shangri-la]] — named as a Singapore proof-of-concept target after the move out of the UAE
 - Vendor: [[capitaland]] — named as a Singapore proof-of-concept target after the move out of the UAE
 - Vendor: [[ascott]] — named as a Singapore proof-of-concept target after the move out of the UAE

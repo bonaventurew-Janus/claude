@@ -14,7 +14,7 @@ dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, train
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:34Z"
-parser_version: 5
+parser_version: 6
 summary: "Company-wide townhall led by the CEO, covering the shift to an AI-native operating model and the current expansion agenda"
 topics: [knowledge base, bim digital twin, monday rollout, virtual coo, market expansion, iso certification, recruitment, ai operating model]
 decisions: [bim-engine-in-house-to-disrupt-bim-modelling, virtual-coo-instead-of-hiring-a-human-coo, task-status-changes-spoken-in-meetings, monday-boards-private-by-default]

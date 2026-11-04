@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:22Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and Andrew Soane (dialling in from the Dubai office room account) held a 44-minute CEO/marketing working session on the client collateral pack for OUE and PAG, the framing of the POC offer, and the Singapore roundtable topic"
 topics: [client-collateral-pack, one-pager-strategy, poc-framing, oue, pag, morgan-stanley-endura, singapore-roundtable, positioning-vocabulary, building-performance-proof-points]
 decisions: [hold-video-until-leaflets-defined, single-generic-client-one-pager, poc-framed-as-client-technical-due-diligence, nda-before-poc-building-selection, roundtable-topic-data-silos-to-predictive-correlation, no-printed-collateral-by-default]

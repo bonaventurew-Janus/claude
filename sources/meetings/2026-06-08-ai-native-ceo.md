@@ -14,7 +14,7 @@ dept_scope: [ai-office, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:26Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Altoutou, with Michael Bruck present on the Dubai side) covering how his Prime Radiant vault now works day to day: markdown dropped into inbox is picked up by the twice-daily ingest, every ten files triggers a lint for orp"
 topics: [prime-radiant-onboarding, vault-ingest-and-lint, cowork-vs-code, calendar-mcp-permissions, keppel-certification, sensor-provenance, arm-secure-enclave, lucena-onboarding, leave-bot-handover]
 decisions: [janus-builds-client-bim-model-in-house, internal-tool-handover-one-pager-standard]

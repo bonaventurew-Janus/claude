@@ -9,12 +9,12 @@ attendees: [lysander-liu, rosa-wu, spike-zhao]
 duration_min: 14
 fireflies_id: 01KY4MMAX2HPC7VD80X4Y6B0KR
 audience: department
-departments: [office-of-ceo, pm]
-dept_scope: [office-of-ceo, pm]
+departments: [pm, office-of-ceo]
+dept_scope: [pm, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:42Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:08Z"
+parser_version: 6
 summary: "Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is building, layer by layer, with Spike Zhao joining to answer modelling questions"
 topics: [delivery role ecosystem map, platform delivery team, global delivery experts, ppre placement, sister company boundary, bim modelling outsourcing, revit family library standard, vendor terminology]
 decisions: [platform-delivery-team-defined-by-function, ppre-on-its-own-row-keep-the-name, modelling-stays-inside-the-center-company-for-now, rename-third-party-block-to-vendor]
@@ -28,7 +28,7 @@ meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass
-digest_body_sha: e98818f2820ba102
+digest_body_sha: 6016c0f37483341b
 ---
 
 # Delivery Team Ecosystem Role Map
@@ -82,7 +82,7 @@ Lysander Liu walked Rosa Wu through the delivery role ecosystem map he is buildi
 
 ## 🎯 This week
 
-- @team Work from the agreed ecosystem structure - functional Platform Delivery Team, Global Delivery expert pool, separated PPRE row, modelling parked in the center/sister company, Vendor block - until the drawn map is circulated. (raised by @lysander-liu)
+- Team: Work from the agreed ecosystem structure - functional Platform Delivery Team, Global Delivery expert pool, separated PPRE row, modelling parked in the center/sister company, Vendor block - until the drawn map is circulated. (raised by @lysander-liu)
 - @rosa-wu Review the map from her own angle and raise any layer, role or boundary Lysander has not accounted for. (raised by @lysander-liu)
 
 ## 🏔️ Long horizon

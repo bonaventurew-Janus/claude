@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:37Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:45Z"
+parser_version: 6
 summary: "Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL positioning, corporate identity and Andrew's onboarding"
 topics: [jll-partnership, technology-partner-positioning, investor-access-map, marketing-onboarding, corporate-identity, ai-tooling-governance, country-operating-model, visa-and-hr]
 decisions: [build-marketing-assets-on-company-claude-account, focus-markets-uk-and-singapore, retitle-visa-contract-to-marketing-executive, defer-janus-logo-redesign-pending-exploration, marketing-runs-centrally-country-ceos-are-ambassadors, keppel-may-workshop-presented-by-ceo-or-marketing-lead]
@@ -31,7 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "privacy, topic_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-digest_body_sha: 8284662456e86886
+digest_body_sha: e8647d89b822a7c5
 ---
 
 # CEO Marketing Onboarding and JLL Positioning
@@ -52,9 +52,9 @@ Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of And
 - [[build-marketing-assets-on-company-claude-account]] — Build marketing assets on the company Claude account, not a personal one
 - [[focus-markets-uk-and-singapore]] — UK and Singapore are the focus markets, plus global-level material
 - [[retitle-visa-contract-to-marketing-executive]] — Re-title Andrew's visa contract to marketing executive to avoid degree attestation
-- [[defer-janus-logo-redesign-pending-exploration]] — Keep the current logo for now and explore alternatives before the website locks
-- [[marketing-runs-centrally-country-ceos-are-ambassadors]] — Marketing scope sits centrally with Andrew; country CEOs are ambassadors, not marketing owners
-- [[keppel-may-workshop-presented-by-ceo-or-marketing-lead]] — Escalate the Keppel May workshop presenter to the CEO or Andrew
+- [[defer-janus-logo-redesign-pending-exploration]] — Keep the current logo for now and explore alternatives before the website locks (confidence: medium)
+- [[marketing-runs-centrally-country-ceos-are-ambassadors]] — Marketing scope sits centrally with Andrew; country CEOs are ambassadors, not marketing owners (confidence: medium)
+- [[keppel-may-workshop-presented-by-ceo-or-marketing-lead]] — Escalate the Keppel May workshop presenter to the CEO or Andrew (confidence: medium)
 
 ## Action items
 
@@ -147,10 +147,10 @@ Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of And
 
 ## 🎯 This week
 
-- @Bonaventure Wong Lock the London trip dates once Simon Rubin and his number two Stefan Reuben come back, then fix a slot with Andrew, who is free all morning on 21 April. (speaker unconfirmed)
+- Bonaventure Wong: Lock the London trip dates once Simon Rubin and his number two Stefan Reuben come back, then fix a slot with Andrew, who is free all morning on 21 April. (speaker unconfirmed)
 - @andrew-soane Start producing content in the next two to three weeks to feed social media and the ABM activity behind the B2B2B motion, using the Keppel, JLL and ADIA-portfolio conversations as source material for nurturing assets.
-- @team Raise a support request with Anthropic asking when team and department project sharing will be available in Claude, or whether the current single-account model is deliberate. (speaker unconfirmed)
-- @Bonaventure Wong Get hold of the ADIA-chain contact in Lihao, who is reportedly ready to route around a thousand department stores to Janus; WhatsApp attempts during the call went unanswered. (speaker unconfirmed)
+- Team: Raise a support request with Anthropic asking when team and department project sharing will be available in Claude, or whether the current single-account model is deliberate. (speaker unconfirmed)
+- Bonaventure Wong: Get hold of the ADIA-chain contact in Lihao, who is reportedly ready to route around a thousand department stores to Janus; WhatsApp attempts during the call went unanswered. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 

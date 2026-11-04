@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:22Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and Andrew Soane (six or seven days into the marketing role) worked line-by-line through Janus brand positioning, the messaging boilerplate and two live commercial documents"
 topics: [brand-positioning, messaging-language, ai-native, tagline-and-logo-lockup, competitor-framing, roundhill-noi-model, crm-selection, b2b2b-partner-model]
 decisions: [drop-monitor-from-messaging, prefer-messaging-variant-a, prefer-agentic-over-autonomous-language, frame-competitors-as-not-physics-based, outcome-metrics-over-volume-vanity-metrics, message-human-augmentation-not-replacement, present-value-as-single-year-utility-sleeve]

@@ -13,7 +13,7 @@ departments: [ai-office, office-of-ceo]
 dept_scope: [ai-office, office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parser_version: 5
+parser_version: 6
 summary: Bonaventure Wong and Michael Bruck scoped the first hire into the AI-Native Office and rewrote the shape of the role
 topics: [hiring, role-definition, ai-native-office, candidate-screening, tool-evaluation, recruiter-sourcing, document-parsing]
 decisions: [ai-office-first-hire-not-senior, ai-office-hire-requirements, developer-candidates-must-have-github-id, multiple-tech-recruiters-in-parallel, job-descriptions-owned-by-hiring-individuals]

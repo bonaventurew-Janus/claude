@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-08T08:05:06Z"
-parser_version: 5
+parser_version: 6
 summary: "Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance platform (Accessify) followed by delivery priorities for the next 30 days"
 topics: [accessify-hr-platform, payroll-tax-sourcing, recruiting-automation, candidate-sourcing, poc-delivery, prime-radiant-commercialisation, agent-governance, reit-clients]
 decisions: [use-exa-for-candidate-search, multi-source-tax-data-with-third-party-validation, move-ceo-agent-execution-to-cloud, next-30-days-prioritise-poc-readiness-over-hr]
@@ -25,7 +25,6 @@ related: [2026-08-31-ai-native-ceo, ai-native, accessify]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 9e89950f6ae577aa
-reparse_requested: people-labels
 digest_body_sha: b28d02c1556c1db7
 ---
 

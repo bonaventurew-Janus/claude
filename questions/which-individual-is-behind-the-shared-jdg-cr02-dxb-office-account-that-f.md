@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-15T08:27:52.503685+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-08-10-it-ops-onboarding-payments-device-security]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-05-25-townhall-singapore-launch-ai-tooling]
 related: []
 ---
 
@@ -37,3 +37,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 ## Sources
 
 - [[2026-08-10-it-ops-onboarding-payments-device-security]]
+- [[2026-05-25-townhall-singapore-launch-ai-tooling]] (2026-05-25): raised again

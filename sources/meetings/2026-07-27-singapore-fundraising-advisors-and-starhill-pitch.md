@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:45Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:10Z"
+parser_version: 6
 summary: "Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform positioning"
 topics: [singapore-fundraising, investor-referral-terms, starhill-platform-strategy, keppel, bim-engine, bitdeer-poc, thailand-tech-hub, real-estate-pipeline]
 decisions: [joyce-leads-first-adviser-meeting-alone, starhill-platform-not-vendor-positioning, raise-price-ladder-uk-first-then-double, defer-modelling-and-engineering-hiring]
@@ -24,8 +24,7 @@ original_title: Singapore catch-up
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
-digest_body_sha: cfd5edf571c42eb4
-related: [starhill]
+digest_body_sha: 8156ce89beb4854f
 ---
 
 # Singapore Fundraising Advisors and Starhill Pitch
@@ -45,8 +44,8 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 
 - [[joyce-leads-first-adviser-meeting-alone]] — Joyce runs the first Veron and Alex meeting without Bonaventure
 - [[starhill-platform-not-vendor-positioning]] — Pitch Starhill as a platform layer with a free ingestion pilot, not as a vendor
-- [[raise-price-ladder-uk-first-then-double]] — Open the raise at the current price and double the price for later tranches
-- [[defer-modelling-and-engineering-hiring]] — Defer hiring modelling and engineering capacity until capital is in
+- [[raise-price-ladder-uk-first-then-double]] — Open the raise at the current price and double the price for later tranches (confidence: medium)
+- [[defer-modelling-and-engineering-hiring]] — Defer hiring modelling and engineering capacity until capital is in (confidence: medium)
 
 ## Action items
 
@@ -129,7 +128,7 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 - @bonaventure-wong Bonaventure meets Andrew Soane in London, where Ms. George from MFS will also be on the 3rd, to open up market access and IT contacts.
 - @bonaventure-wong Bonaventure will send a personal note to the Singapore investor whose 30 percent demand was refused, to keep the relationship open since he has offered to keep helping.
 - @joyce-woo Joyce offered to take a day trip to Johor Bahru to meet the Bitdeer engineers in person rather than waiting for the October principals' meeting.
-- @Bonaventure Wong and Joyce Woo The pair will keep this catch-up as a standing Monday slot before the town hall, with Joyce updating Bonaventure as adviser and investor conversations land. (raised by @joyce-woo)
+- Bonaventure Wong and Joyce Woo: The pair will keep this catch-up as a standing Monday slot before the town hall, with Joyce updating Bonaventure as adviser and investor conversations land. (raised by @joyce-woo)
 
 ## 🏔️ Long horizon
 

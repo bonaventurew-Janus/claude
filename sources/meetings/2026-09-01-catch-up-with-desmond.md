@@ -13,8 +13,8 @@ audience: department
 departments: [office-of-ceo]
 sensitivity: dept
 sensitivity_confidence: 0.8
-parser_version: 5
-parsed_at: 2026-09-08T08:24:52Z
+parser_version: 6
+parsed_at: 2026-11-04T13:18:21Z
 transcript_unavailable: true
 transcript_status: unavailable
 transcript_checked_at: "2026-09-16T14:11:52Z"

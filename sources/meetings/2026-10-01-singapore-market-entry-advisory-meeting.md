@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:16Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:32Z"
+parser_version: 6
 summary: "Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying firm (130 offices worldwide, 20+ in China and Hong Kong, about 20 in the US) through the Janus Digital operational building platform, then asked him how to open doo"
 topics: [business-development, singapore-market-entry, public-sector-pipeline, operational-bim, outcome-based-pricing, partner-introductions, nus-academic-partnership, keppel-south-central]
 decisions: []
@@ -31,8 +31,7 @@ meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_version: 1
-digest_body_sha: c8a4c01f8c714685
-related: [singapore-market-entry]
+digest_body_sha: b06973a2df927872
 ---
 
 # Singapore Market Entry Advisory Meeting
@@ -130,6 +129,7 @@ Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor 
 - Vendor: [[marina-bay-sands]] — its extension re-tender was lost by the advisor's firm to a price-led American competitor
 - Person: [[sam-graham]] — named as the advisor's firm's MD for the Middle East, based in Dubai, offered as an introduction
 - Concept candidate: Operational Bim — the central idea of the pitch: a BIM taken past design and construction into a constantly updated, live operational model
+- Concept: [[outcome-based-pricing]] — the roughly 30/70 shared-upside commercial model Janus Digital sells on
 
 ## People review
 

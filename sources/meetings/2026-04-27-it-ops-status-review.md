@@ -14,7 +14,7 @@ dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:27Z"
-parser_version: 5
+parser_version: 6
 summary: "Weekly IT review between Bonaventure Wong (CEO) and the Dubai IT team (Euclid Wong, Andrey Timokhov)"
 topics: [aws-migration, windows-licensing, email-signatures, offboarding, av-vendor, vendor-payment-cards, domain-registrar, it-scaling]
 decisions: [self-host-email-signature-images, per-vendor-payment-cards, microsoft-licences-funded-through-lw-com]

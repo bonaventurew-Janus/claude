@@ -13,21 +13,21 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-09T06:19:28Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:29Z"
+parser_version: 6
 summary: "Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring, near-term funding and an SME channel"
 topics: [singapore-pipeline, uk-cross-sell, poc-funding, bridge-loan, hiring-policy, fund-manager-gtm, sme-channel, university-certification]
 decisions: [singapore-hiring-open-to-prs-and-non-singaporeans, fund-and-asset-managers-as-primary-gtm, ceo-market-coverage-limited-to-singapore-and-uk, fund-poc-pipeline-via-existing-investor-bridge]
 action_items_count: 11
 confidence_overall: medium
 original_title: Singapore update
-related: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-investor-round-platform-roadmap, singapore-hiring]
+related: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-investor-round-platform-roadmap]
 child_meetings: [2026-09-18-singapore-funding-poc-strategy]
 people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Joyce Woo]
 people_binding_sha: 4d87868e0885ecd0
-digest_body_sha: ce6b62a45a027d2d
+digest_body_sha: 2ff69e7bbcaba106
 ---
 
 # Singapore Pipeline, Hiring and Bridge Funding
@@ -47,8 +47,8 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 
 - [[singapore-hiring-open-to-prs-and-non-singaporeans]] — Widen Singapore hiring to PRs and non-Singaporeans
 - [[fund-and-asset-managers-as-primary-gtm]] — Target fund and asset managers as the primary go-to-market
-- [[ceo-market-coverage-limited-to-singapore-and-uk]] — Limit CEO personal market coverage to Singapore and the UK
-- [[fund-poc-pipeline-via-existing-investor-bridge]] — Fund the POC pipeline with a bridge from existing investors
+- [[ceo-market-coverage-limited-to-singapore-and-uk]] — Limit CEO personal market coverage to Singapore and the UK (confidence: medium)
+- [[fund-poc-pipeline-via-existing-investor-bridge]] — Fund the POC pipeline with a bridge from existing investors (confidence: medium)
 
 ## Action items
 
@@ -150,9 +150,9 @@ Bonaventure Wong and Joyce Woo held their Singapore review covering visit schedu
 ## 🎯 This week
 
 - @bonaventure-wong Bonaventure plans to be in Singapore from 29 September to 2 October, and will fly in earlier if a counterparty specifically asks for an in-person meeting.
-- @Bonaventure Wong and Joyce Woo Use the Singapore visit to revisit every existing contact and close them out one by one, rather than chasing new logos. (raised by @bonaventure-wong)
+- Bonaventure Wong and Joyce Woo: Use the Singapore visit to revisit every existing contact and close them out one by one, rather than chasing new logos. (raised by @bonaventure-wong)
 - @bonaventure-wong Hold the 26th/27th slot open and wait for the counterparty, who lands back in Singapore late on the 25th, to confirm directly with Bonaventure.
-- @Marketing Marketing is expected to turn the accumulating market data points into an actual marketing strategy and mar-comm plan that decouples and explains the revenue story. (raised by @bonaventure-wong)
+- Marketing: Marketing is expected to turn the accumulating market data points into an actual marketing strategy and mar-comm plan that decouples and explains the revenue story. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 

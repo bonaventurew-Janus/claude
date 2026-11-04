@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T01:23:46Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and the finance lead spent roughly 100 substantive minutes working live inside Airwallex and Xero trying to make Janus Digital's multi-entity accounting (Janus Global/UAE, Janus Digital Singapore, Janus Great Britain) reconcile automatically, plus a wrap-around of group structure, c"
 topics: [airwallex-multi-entity, xero-accounting, intercompany-invoicing, transfer-pricing, group-structure, cash-runway, keppel-partnership, esop]
 decisions: [global-pays-all-with-monthly-intercompany-invoicing, trial-separate-airwallex-organisation-for-singapore, no-audited-accounts-this-year-or-next, keppel-powered-by-janus-engine-model]

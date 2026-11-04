@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:06:17Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:28Z"
+parser_version: 6
 summary: "Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware at large retail and high-consumption sites"
 topics: [energy-savings-validation, big-box-retail, ipmvp-measurement, partner-software-layer, uk-pilot, hvac-refrigeration, channel-partnership, nda]
 decisions: [benchmark-against-incumbent-energy-software-first, nda-before-partner-technical-disclosure, route-partner-dtu-telemetry-to-janus]
@@ -24,9 +24,7 @@ original_title: "Meeting: Janus Follow up"
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
-reparse_requested: people-labels
-digest_body_sha: a5ba921ff45cc619
-related: [hummingbird-capital, acrs-capital]
+digest_body_sha: da6dc1a21e8b63a6
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark
@@ -45,8 +43,8 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 ## Decisions
 
 - [[benchmark-against-incumbent-energy-software-first]] — Benchmark Janus against Hummingbird's incumbent software before any pilot
-- [[nda-before-partner-technical-disclosure]] — Execute an NDA before the technical and product-line exchange
-- [[route-partner-dtu-telemetry-to-janus]] — Point Hummingbird's DTU telemetry at Janus, not the supplier's software
+- [[nda-before-partner-technical-disclosure]] — Execute an NDA before the technical and product-line exchange (confidence: medium)
+- [[route-partner-dtu-telemetry-to-janus]] — Point Hummingbird's DTU telemetry at Janus, not the supplier's software (confidence: medium)
 
 ## Action items
 
@@ -94,7 +92,7 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 
 ## 🎯 This week
 
-- @Janus and Hummingbird technical teams Stand up a joint Janus-Hummingbird technical working session that walks the product line and the problems to solve line by line, once the data pack and NDA are in place. (raised by @bonaventure-wong)
+- Janus and Hummingbird technical teams: Stand up a joint Janus-Hummingbird technical working session that walks the product line and the problems to solve line by line, once the data pack and NDA are in place. (raised by @bonaventure-wong)
 - @bonaventure-wong Bonaventure will push the opportunity from his own level, allocating Janus resources and time to progress the partnership discussion.
 - @bonaventure-wong Janus waits on Joe's email with the UK data before its team starts coordinating the assessment.
 

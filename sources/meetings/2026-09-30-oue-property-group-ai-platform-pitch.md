@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:15Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:32Z"
+parser_version: 6
 summary: "Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore), with Keppel South Central used as the live Singapore reference: a POC started in November 2025 that now runs autonomously and takes 10% off utility consumption on"
 topics: [real-estate-ai, bms-integration, energy-efficiency, hotel-operations, outcome-based-pricing, poc-proposal, oue, keppel-south-central]
 decisions: []
@@ -31,9 +31,7 @@ meeting_qa_score: 0.84
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
-related: [keppel-south-central]
-reparse_requested: people-labels
-digest_body_sha: bf9d20eb7838801b
+digest_body_sha: d55c7a1fce9861f5
 ---
 
 # OUE Property Group AI Platform Pitch
@@ -51,8 +49,8 @@ Janus Digital pitched its physics-based building AI platform to the OUE group (o
 
 ## 🎯 This week
 
-- @OUE OUE to come back to Janus Digital on whether to proceed with the proposed discovery and POC.
-- @OUE Release three OUE properties and their operating data so Janus Digital can run the discovery audit and come back with a leak and retrofit proposal. (speaker unconfirmed)
+- OUE: OUE to come back to Janus Digital on whether to proceed with the proposed discovery and POC.
+- OUE: Release three OUE properties and their operating data so Janus Digital can run the discovery audit and come back with a leak and retrofit proposal. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -110,6 +108,7 @@ Janus Digital pitched its physics-based building AI platform to the OUE group (o
 - Vendor: [[accor]] — named as a hotel operator system Janus would integrate with
 - Vendor: [[aws]] — cloud provider for the Singapore-domiciled model
 - Vendor: [[adia]] — named shareholder affiliation and the presenter's former employer
+- Concept: [[outcome-based-pricing]] — the 70/30 zero-capex structure was the core commercial proposition
 - Concept candidate: Operating Bim — defined as taking BIM past design and construction into a live operating model
 
 ## People review

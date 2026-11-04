@@ -9,12 +9,12 @@ attendees: [bonaventure-wong, joyce-woo, rosa-wu, andrew-soane, euclid-wong, jdg
 duration_min: 63
 fireflies_id: 01M22820D7HX8DEQ4HQMZM27YA
 audience: department
-departments: [engineering, marketing, office-of-ceo]
-dept_scope: [engineering, marketing, office-of-ceo]
+departments: [office-of-ceo, marketing, engineering]
+dept_scope: [office-of-ceo, marketing, engineering]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:48Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:25Z"
+parser_version: 6
 summary: "Internal debrief of the previous day's PAG intro call, held before Bonaventure travelled that night"
 topics: [pag, poc process, singapore real assets, sales collateral, nda sequencing, client onboarding, domain strategy, deal qualification]
 decisions: [send-pag-the-nine-step-poc-process, request-multiple-poc-candidate-buildings, share-poc-process-material-before-nda, stop-marketing-the-poc-as-free, one-page-limit-for-client-collateral, default-client-deployments-to-janusd-subdomains]
@@ -32,7 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
-digest_body_sha: 8c2eb590a8b55a82
+digest_body_sha: 6fb6b5a235389ab2
 ---
 
 # PAG Singapore POC Next Steps
@@ -52,10 +52,10 @@ Internal debrief of the previous day's PAG intro call, held before Bonaventure t
 
 - [[send-pag-the-nine-step-poc-process]] — Send PAG the nine-step POC process and timeline as the next deliverable
 - [[request-multiple-poc-candidate-buildings]] — Ask PAG for two to three candidate buildings, not one
-- [[share-poc-process-material-before-nda]] — Share Janus's own POC process with prospects before an NDA is in place
-- [[stop-marketing-the-poc-as-free]] — Stop calling the POC "free" and present it as a Janus investment
-- [[one-page-limit-for-client-collateral]] — Client-facing POC collateral must fit on one page
-- [[default-client-deployments-to-janusd-subdomains]] — Default new client deployments to janusd subdomains
+- [[share-poc-process-material-before-nda]] — Share Janus's own POC process with prospects before an NDA is in place (confidence: medium)
+- [[stop-marketing-the-poc-as-free]] — Stop calling the POC "free" and present it as a Janus investment (confidence: medium)
+- [[one-page-limit-for-client-collateral]] — Client-facing POC collateral must fit on one page (confidence: medium)
+- [[default-client-deployments-to-janusd-subdomains]] — Default new client deployments to janusd subdomains (confidence: medium)
 
 ## Action items
 
@@ -81,7 +81,7 @@ Internal debrief of the previous day's PAG intro call, held before Bonaventure t
 ## 🎯 This week
 
 - @joyce-woo Finalise the revised POC one-pager offline with Bonaventure and marketing before the PAG email goes out; the room aimed to turn it around within about 24 hours but agreed there is no urgency on the send. (raised by @bonaventure-wong)
-- @team Hold the PAG follow-up email until the updated collateral is ready rather than rushing a reply; PAG has been told Janus is regrouping. (raised by @joyce-woo)
+- Team: Hold the PAG follow-up email until the updated collateral is ready rather than rushing a reply; PAG has been told Janus is regrouping. (raised by @joyce-woo)
 
 ## 🏔️ Long horizon
 

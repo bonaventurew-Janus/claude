@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:40Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:04Z"
+parser_version: 6
 summary: "Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff, translating Janus commercial strategy into an infrastructure mandate"
 topics: [infrastructure architecture, data sovereignty, persagy decoupling, edge computing, aws multi-market, keppel singapore poc, clean room governance, connectivity pricing]
 decisions: [persagy-technology-decoupling-within-12-months, persagy-clean-room-question-routing, per-market-forked-deployment-no-cross-border-operating-data, china-portfolio-prime-contract-and-financial-data-ownership, dubai-only-source-control-for-tax-substance, singapore-poc-priority-over-ai-office-infrastructure]
@@ -24,9 +24,7 @@ original_title: Infrastructure meeting
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
-reparse_requested: people-labels
-digest_body_sha: 6339ba3c8dab944f
-related: [data-sovereignty]
+digest_body_sha: 4257ab95c0ab6540
 ---
 
 # Infrastructure Brief: Market Forks, Edge, Data Sovereignty
@@ -47,9 +45,9 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 - [[persagy-technology-decoupling-within-12-months]] — Sever Janus technology from Persagy within 12 months
 - [[persagy-clean-room-question-routing]] — Route all Persagy questions through the PJ department clean room
 - [[per-market-forked-deployment-no-cross-border-operating-data]] — Every market is a locally isolated fork with no cross-border operating data
-- [[china-portfolio-prime-contract-and-financial-data-ownership]] — Janus holds the prime contract in China and owns the financial data layer
+- [[china-portfolio-prime-contract-and-financial-data-ownership]] — Janus holds the prime contract in China and owns the financial data layer (confidence: medium)
 - [[dubai-only-source-control-for-tax-substance]] — Stand up source control for Dubai only, not a global solution
-- [[singapore-poc-priority-over-ai-office-infrastructure]] — Singapore POC work takes priority over AI Office internal infrastructure
+- [[singapore-poc-priority-over-ai-office-infrastructure]] — Singapore POC work takes priority over AI Office internal infrastructure (confidence: medium)
 
 ## Action items
 
@@ -114,10 +112,10 @@ Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in
 
 ## 🎯 This week
 
-- @Rosa Wu / Michael Bruck Give Jon Austin access to the Obsidian knowledge base so he can onboard by asking it questions, with Jon acting as the first test of how well it answers. (raised by @bonaventure-wong)
+- Rosa Wu / Michael Bruck: Give Jon Austin access to the Obsidian knowledge base so he can onboard by asking it questions, with Jon acting as the first test of how well it answers. (raised by @bonaventure-wong)
 - @jon-austin Jon Austin will spend the coming week processing the briefing, expanding his question backlog and shaping his proposed next steps.
 - @jon-austin Jon Austin has an introductory call with Andrew Soane on Monday, alongside connecting with Michael Bruck.
-- @Dubai engineering (DXB office) The Dubai engineering team needs to identify a cost-effective replacement for the Chinese AI APIs it can no longer use.
+- Dubai engineering (DXB office): The Dubai engineering team needs to identify a cost-effective replacement for the Chinese AI APIs it can no longer use.
 
 ## 🏔️ Long horizon
 

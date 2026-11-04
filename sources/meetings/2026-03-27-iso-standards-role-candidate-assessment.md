@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:26Z"
-parser_version: 5
+parser_version: 6
 summary: "This was the closing assessment conversation for the group standards/ISO hire, run by Bonaventure Wong (transcribed under the Dubai room account 'jdg-cr02 DXB Office') with candidate Simon Tarskih after Simon's written test"
 topics: [iso-certification, multi-entity-certification, standards-role-hiring, ai-management-system, keppel-vendor-onboarding, global-expansion, dubai-relocation, standards-as-profit-centre]
 decisions: [extend-offer-to-simon-tarskih]

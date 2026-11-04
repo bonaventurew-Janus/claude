@@ -13,7 +13,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T01:22:58Z"
+parsed_at: "2026-11-04T13:17:36Z"
 parser_version: 6
 summary: "Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda plaza pilot passed its final project acceptance"
 topics: [wanda-pilot-acceptance, wanda-retrofit-economics, saas-business-model, adia-positioning, wanda-ipo, documentation-handover, oman-market-entry, ai-research-recruiting]
@@ -22,16 +22,15 @@ action_items_count: 6
 confidence_overall: medium
 people_review: pending
 speaker_resolution: labelled
-merged_speaker_ids: [Stanley Wang, Stanley Wang, jdg-cr02@janusd.com]
-people_binding_sha: 16e519f1d240f4c0
+merged_speaker_ids: [Stanley Wang, Stanley Wang, jdg-cr02@janusd.com, jdg-cr02@janusd.com]
+people_binding_sha: 547739650f2679c8
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
-digest_body_sha: c014a339a61db70c
-related: [wanda-pilot, adia, persagy, wanda]
+digest_body_sha: 00b7ff9888a8211a
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning
@@ -226,6 +225,7 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - Stanley Wang: Fireflies gives this name to more than one voice; currently `stanley-wang`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - Stanley Wang: Fireflies gives this name to more than one voice; currently `stanley-wang`. Email stanleyw@71capital.ae is on no person page; stanley-wang is the parser's choice; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
 

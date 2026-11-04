@@ -3,7 +3,7 @@ type: person
 title: Philip Permira
 slug: philip-permira
 created: 2026-08-10
-updated: 2026-08-10
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2026-08-10-permira-acrs-janus-platform-intro-call]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: 9de027520364db04
 ---
-# Philip Permira
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Philip Permira
 
 ## Role
 
-(Title, team, primary department.)
+No title is given in the available source. He is identified only as David Brueckmann's superior at Permira.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[permira]], the private equity firm. As of 2026-08-10, he is David Brueckmann's boss within Permira.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The source describes him only as strongly networked in the UK and relevant to Janus's UK market-entry path. No further detail on specific responsibilities, team, or decision authority is available.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-08-10, he had not had direct contact with Janus. His name surfaced only once, during the Permira / ACRS introductory call ([[2026-08-10-permira-acrs-janus-platform-intro-call]]) between Janus and David Brueckmann (Permira), where the participants noted his UK network could be relevant to Janus's UK entry strategy. No meeting, introduction, or commitment involving him had occurred as of that call.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[permira]] — the firm he belongs to.
+- [[david-brueckmann]] — the Permira partner who named him on the call as his boss.
 
 ## Sources
 

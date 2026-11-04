@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-05T01:46:09Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:00Z"
+parser_version: 6
 summary: "A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered knowledge asset"
 topics: [tacit-knowledge-capture, solution-architecture, context-engineering, knowledge-management, ai-augmented-delivery, tree-search, mobile-field-capture, keppel]
 decisions: []
@@ -30,7 +30,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
-digest_body_sha: 08773c5efde2a1f2
+digest_body_sha: c00f876edc732e2c
 ---
 
 # From Tacit Expertise to Scalable Knowledge
@@ -59,8 +59,8 @@ A short, exploratory two-person conversation about turning Rosa's tacit solution
 
 ## 🎯 This week
 
-- @Speaker 1 (Michael) Start capturing Rosa's work process as a solution architect - what she observes when she walks a building and how she gets from that to a recommendation - as structured input for the knowledge system.
-- @team Explore the phone - camera and video - as the field capture interface that feeds building observations into the solution-architecture knowledge tool.
+- Speaker 1 (Michael): Start capturing Rosa's work process as a solution architect - what she observes when she walks a building and how she gets from that to a recommendation - as structured input for the knowledge system.
+- Team: Explore the phone - camera and video - as the field capture interface that feeds building observations into the solution-architecture knowledge tool.
 
 ## 🏔️ Long horizon
 

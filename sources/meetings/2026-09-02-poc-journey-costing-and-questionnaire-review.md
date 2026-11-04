@@ -13,20 +13,20 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:26Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:22Z"
+parser_version: 6
 summary: "Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn into a one-page POC brochure and a 'POC Journey' document within hours, ahead of Bonaventure Wong's next-day meetings with OUE and Kuo International (the Foo fa"
 topics: [poc-journey, south-point-poc, poc-costing, client-questionnaire, bim-modelling, deployment-timeline, singapore-mcst, free-poc]
 decisions: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, allocate-aws-cost-across-five-singapore-pocs, poc-deployment-timeline-language]
 action_items_count: 6
 confidence_overall: medium
 original_title: Andrew / Rosa - POC questions
-related: [2026-09-01-south-point-poc-collateral-review, 2026-09-03-kuo-international-second-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms, poc-journey]
+related: [2026-09-01-south-point-poc-collateral-review, 2026-09-03-kuo-international-second-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms]
 parent_meeting: 2026-09-01-south-point-poc-collateral-review
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 6140f8dd1bd84f7f
-digest_body_sha: d61a35060990cd63
+digest_body_sha: 80faec0ec10e7fa6
 ---
 
 # POC Journey, Costing and Questionnaire Review
@@ -48,8 +48,8 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
 - [[janus-input-on-poc-asset-selection]] — Janus gets input into which asset is selected for a free POC
 - [[poc-success-criteria-quantified-in-proposal]] — POC proposals must carry quantified success KPIs
 - [[poc-duration-capped-three-to-six-months]] — POCs are time-boxed to between three and six months
-- [[allocate-aws-cost-across-five-singapore-pocs]] — Allocate AWS cost across an assumed five Singapore POCs
-- [[poc-deployment-timeline-language]] — Collateral says as little as 14 days, typically a month
+- [[allocate-aws-cost-across-five-singapore-pocs]] — Allocate AWS cost across an assumed five Singapore POCs (confidence: medium)
+- [[poc-deployment-timeline-language]] — Collateral says as little as 14 days, typically a month (confidence: medium)
 
 ## Action items
 

@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-15T13:35:11.839298+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
-sources: [2025-11-17-janus-digital-group-meeting]
+sources: [2025-11-17-janus-digital-group-meeting, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]
 related: [fireflies]
 ---
 
@@ -37,3 +37,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 ## Sources
 
 - [[2025-11-17-janus-digital-group-meeting]]
+- [[2026-09-16-janus-uk-pe-ai-transformation-intro-pitch]] (2026-09-16): raised again

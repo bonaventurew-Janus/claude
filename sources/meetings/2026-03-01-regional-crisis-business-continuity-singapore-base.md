@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:35:55Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:40Z"
+parser_version: 6
 summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior"
 topics: [business-continuity, regional-crisis, singapore-fallback, overseas-hiring, remote-work-security, client-prioritisation, onshore-offshore-compliance, cash-runway]
 decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-over-single-hotel-deal, keep-uae-client-engagement-offshore-until-local-ceo-hired]
@@ -31,7 +31,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: 450739125944a857
+digest_body_sha: cd767bfafb55779a
 ---
 
 # Regional Crisis Business Continuity Call
@@ -51,7 +51,7 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 - [[singapore-as-crisis-continuity-base]] — Singapore is the single continuity base if the UAE deteriorates
 - [[prioritise-wonder-and-keppel-over-single-hotel-deal]] — Wonder first, Keppel second; drop time spent on the single-hotel deal
-- [[keep-uae-client-engagement-offshore-until-local-ceo-hired]] — Hold the UAE client at consultancy-only until a local CEO is in place
+- [[keep-uae-client-engagement-offshore-until-local-ceo-hired]] — Hold the UAE client at consultancy-only until a local CEO is in place (confidence: medium)
 
 ## Action items
 
@@ -86,7 +86,7 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 - @bonaventure-wong Confirm at 3pm whether Dubai flights and airspace stay on schedule before making any movement decisions; changes are expected from 3pm onwards.
 - @bonaventure-wong Watch whether tomorrow's overseas interviews are cancelled and treat this week as the test of whether the hiring pipeline holds.
-- @Theresa Wong Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina. (speaker unconfirmed)
+- Theresa Wong: Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 

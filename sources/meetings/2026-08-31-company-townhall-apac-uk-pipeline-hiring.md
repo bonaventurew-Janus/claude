@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:06Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:20Z"
+parser_version: 6
 summary: Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK
 topics: [apac-expansion, uk-pipeline, poc-positioning, hiring, prime-radiant, certification, private-equity, market-sequencing]
 decisions: [market-entry-sequence-singapore-london-malaysia-spain, poc-positioned-as-client-owned-journey, exclude-middle-east-based-controls-candidates-from-commercial-searches, controls-vendors-positioned-as-channel-partners, prime-radiant-cloud-hosted-master-copy, federated-departmental-prime-radiant-instances, october-roundtable-framed-as-cross-segment-conversation, free-student-certification-as-talent-and-branding-engine]
@@ -24,9 +24,7 @@ original_title: Townhall
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 0bd150feb729fa17
-reparse_requested: people-labels
-digest_body_sha: 5617c8044e102805
-related: [prime-radiant]
+digest_body_sha: 601e42fc8999b6ac
 ---
 
 # Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant
@@ -47,11 +45,11 @@ Matthew Lai opened the company townhall with a long commercial update from Singa
 - [[market-entry-sequence-singapore-london-malaysia-spain]] — Market entry order set as Singapore, London, Malaysia, then Spain
 - [[poc-positioned-as-client-owned-journey]] — POCs are positioned as the client's POC and journey, not ours
 - [[exclude-middle-east-based-controls-candidates-from-commercial-searches]] — Do not pursue Middle East-based controls-industry candidates for commercial leadership
-- [[controls-vendors-positioned-as-channel-partners]] — Johnson Controls, Honeywell and peers are positioned as channel partners, not competitors
-- [[prime-radiant-cloud-hosted-master-copy]] — Prime Radiant moves to a cloud-hosted master copy
-- [[federated-departmental-prime-radiant-instances]] — Keep departmental Prime Radiant instances and share across them
-- [[october-roundtable-framed-as-cross-segment-conversation]] — October roundtable framed as a cross-segment conversation, not a pitch
-- [[free-student-certification-as-talent-and-branding-engine]] — Certify students on the platform for free as a talent and branding engine
+- [[controls-vendors-positioned-as-channel-partners]] — Johnson Controls, Honeywell and peers are positioned as channel partners, not competitors (confidence: medium)
+- [[prime-radiant-cloud-hosted-master-copy]] — Prime Radiant moves to a cloud-hosted master copy (confidence: medium)
+- [[federated-departmental-prime-radiant-instances]] — Keep departmental Prime Radiant instances and share across them (confidence: medium)
+- [[october-roundtable-framed-as-cross-segment-conversation]] — October roundtable framed as a cross-segment conversation, not a pitch (confidence: medium)
+- [[free-student-certification-as-talent-and-branding-engine]] — Certify students on the platform for free as a talent and branding engine (confidence: medium)
 
 ## Action items
 
@@ -103,11 +101,11 @@ Matthew Lai opened the company townhall with a long commercial update from Singa
 
 ## 🎯 This week
 
-- @HR lead (speaking via the Dubai room account) Run a working session with the team on the country-launch HR policy pack and circulate it for review, including to Bonaventure and Theresa.
-- @HR lead (speaking via the Dubai room account) Connect with Joyce Woo to structure the Singapore internship program, with the UK and UAE as the next two markets.
-- @delivery team Delivery team members start sorting out UK visas so they can be bridged across to London after the Singapore ramp-up. (raised by @matthew-lai)
-- @recruitment team Take the marketing analyst and head of marketing roles live this week and begin proactive profile screening and shortlisting.
-- @recruitment team Run the second-stage interview for the remaining Singapore project engineer candidate and put three candidates through assessments for the digitalization role.
+- HR lead (speaking via the Dubai room account): Run a working session with the team on the country-launch HR policy pack and circulate it for review, including to Bonaventure and Theresa.
+- HR lead (speaking via the Dubai room account): Connect with Joyce Woo to structure the Singapore internship program, with the UK and UAE as the next two markets.
+- delivery team: Delivery team members start sorting out UK visas so they can be bridged across to London after the Singapore ramp-up. (raised by @matthew-lai)
+- recruitment team: Take the marketing analyst and head of marketing roles live this week and begin proactive profile screening and shortlisting.
+- recruitment team: Run the second-stage interview for the remaining Singapore project engineer candidate and put three candidates through assessments for the digitalization role.
 - @matthew-lai Take the follow-up call in early September in which the asset manager decides internally which property to hand over as the first POC.
 
 ## 🏔️ Long horizon
@@ -175,7 +173,7 @@ Matthew Lai opened the company townhall with a long commercial update from Singa
 
 - Project: [[prime-radiant]] — rollout status, cloud master copy and cross-instance sharing discussed at length
 - Project: [[internship-program]] — structure being built out for Singapore, the UK and the UAE
-- Project: [[certification-program]] — engineer and student certification tied to the POC journey and the talent pipeline
+- Project: [[certification-programme]] — engineer and student certification tied to the POC journey and the talent pipeline
 - Project: [[client-roundtable]] — 1 October roundtable with asset managers, a regulator and family offices
 - Vendor: [[keppel]] — anchor client; NDA in internal review, time-compression proof point, request to follow into Vietnam
 - Vendor: [[mapletree]] — named as one of the Singapore key accounts behind the 10,000-property rollout potential

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T13:21:47Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous building-management platform to Round Hill Capital (Tom France and Ollie Bowring), introduced by William Aitken"
 topics: [proptech, uk-market-entry, round-hill-capital, investor-pitch, outcome-based-pricing, physics-based-ai, fairfax-manchester-poc, per-market-franchise-model]
 decisions: [pause-middle-east-focus-uk-singapore]

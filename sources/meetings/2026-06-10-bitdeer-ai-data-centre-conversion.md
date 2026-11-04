@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:12Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:59Z"
+parser_version: 6
 summary: "An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial representative of Bitdeer Technologies Group about Bitdeer's AI data-centre conversion programme"
 topics: [bitdeer, ai-data-centre-conversion, iot-digital-twin, esg-sustainability-reporting, data-centre-operations, malaysia-expansion, partnership-exploratory, entity-structure]
 decisions: []
@@ -31,8 +31,7 @@ meeting_qa_score: 0.91
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: other
 meeting_qa_version: 1
-digest_body_sha: e30b930b6b803dde
-related: [bitdeer]
+digest_body_sha: b7bb684c78dd9ad4
 ---
 
 # Bitdeer AI Data Centre Conversion Partnership Exploration
@@ -69,7 +68,7 @@ An exploratory first-contact meeting between the Janus side (the recording's org
 
 ## 🎯 This week
 
-- @Janus side Line up a Mandarin-capable colleague to join the Bitdeer Malaysia conversation once the introduction lands, since the Malaysia operations lead prefers to work in Mandarin.
+- Janus side: Line up a Mandarin-capable colleague to join the Bitdeer Malaysia conversation once the introduction lands, since the Malaysia operations lead prefers to work in Mandarin.
 
 ## 🏔️ Long horizon
 

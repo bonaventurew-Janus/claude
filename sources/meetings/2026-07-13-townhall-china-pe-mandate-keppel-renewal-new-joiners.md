@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:41Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:06Z"
+parser_version: 6
 summary: Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update
 topics: [china pe mandate, wanda portfolio, keppel poc renewal, new joiner onboarding, singapore launch, sovereign fund lps, recruitment, morgan stanley pe partnership]
 decisions: [janus-leads-china-pe-mandate-sister-company-subcontracts, sell-client-owned-platform-powered-by-janus, partner-with-ex-morgan-stanley-apac-pe-team, engage-peter-sawat-as-legal-support]
@@ -24,9 +24,7 @@ original_title: Townhall
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: e571810881ceed18
-reparse_requested: people-labels
-digest_body_sha: 015e291e51e7e123
-related: [keppel]
+digest_body_sha: b71e38a65bebfec6
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners
@@ -47,7 +45,7 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - [[janus-leads-china-pe-mandate-sister-company-subcontracts]] — Janus fronts the China PE mandate and subcontracts delivery to the sister company
 - [[sell-client-owned-platform-powered-by-janus]] — Sell the client's own platform powered by Janus, not a Janus vendor product
 - [[partner-with-ex-morgan-stanley-apac-pe-team]] — Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company
-- [[engage-peter-sawat-as-legal-support]] — Bring on Peter Sawat for legal support
+- [[engage-peter-sawat-as-legal-support]] — Bring on Peter Sawat for legal support (confidence: medium)
 
 ## Action items
 
@@ -70,7 +68,7 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 
 ## 🎯 This week
 
-- @team Get the NDA in place as the opening step of the China private equity engagement. (raised by @bonaventure-wong)
+- Team: Get the NDA in place as the opening step of the China private equity engagement. (raised by @bonaventure-wong)
 - @bonaventure-wong Hold the next discussion with the acquired management company's newly installed CFO and CCO, which the private equity owner has agreed to open up.
 - @jon-austin Work out a travel schedule to meet Joyce Woo and the other new joiners in person, and keep building the platform plan before shifting to execution.
 

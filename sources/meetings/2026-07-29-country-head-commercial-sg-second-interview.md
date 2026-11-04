@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T14:21:35Z"
-parser_version: 5
+parser_version: 6
 summary: "Second-round interview between Bonaventure Wong and external candidate Ivan (Ivan Seah) for Country Head of Commercial, Singapore"
 topics: [country head commercial hiring, singapore market entry, keppel partnership, outcome-based commercial model, model and data residency, llm vendor strategy, bim digital twin, regulatory and grants]
 decisions: [advance-ivan-seah-to-singapore-ceo-interview]

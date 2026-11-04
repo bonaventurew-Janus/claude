@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:54Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:15Z"
+parser_version: 6
 summary: "A short 1:1 between Bonaventure Wong and Peter Sawaqed, an external contact, that never reached business substance"
 topics: [external-contact, 1-1, rescheduled-call, transcript-gap]
 decisions: []

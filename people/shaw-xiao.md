@@ -3,7 +3,7 @@ type: person
 title: Shaw Xiao
 slug: shaw-xiao
 created: 2026-06-25
-updated: 2026-06-25
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: da088c4ce4e684f2
 ---
-# Shaw Xiao
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Shaw Xiao
 
 ## Role
 
-(Title, team, primary department.)
+China digital lead on the Keppel team, per the attendee description in the 2026-06-25 introduction meeting (listed alongside Bryan Ong for digital and Sean Pang for operational excellence).
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Keppel (Keppel Real Estate / Keppel Urban Solutions). Part of the senior Keppel delegation led by [[wong-liang]] at the first introduction meeting with Janus Digital leadership.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-06-25, no statements, findings, or action items in the available source are attributed directly to Shaw Xiao. They are named only as an attendee with a "China digital" remit on the Keppel side; the meeting's substantive points (outcome-based pricing, the Keppel South Central POC, the Singapore-law NDA) were voiced by [[wong-liang]] and bryan-ong.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External contact — part of the Keppel counterparty team in the first full introduction between Janus Digital and Keppel Real Estate / Keppel Urban Solutions. The meeting covered converting the [[keppel-south-central-poc]] into an outcome-based proposal and launched the broader [[keppel]] key-account relationship; Shaw Xiao's specific role in those workstreams is not yet documented.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]]
+- [[keppel-south-central-poc]]
+- [[wong-liang]]
 
 ## Sources
 

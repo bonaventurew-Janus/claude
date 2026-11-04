@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:12Z"
-parser_version: 5
+parser_version: 6
 summary: "Despite the 'VC meeting' title, this was Bonaventure Wong walking prospective senior hire Steve Gray (ex-Tencent) through the whole Janus thesis, the org design around him, the role he would own, and the equity on offer"
 topics: [senior hire role definition, outcome-based revenue model, keppel partnership, phg china poc, data sovereignty, physics research team, dashboard ux, pre-diluted equity]
 decisions: [outcome-based-revenue-split-with-asset-owners, free-platform-access-for-whole-portfolio-onboarding, engage-asset-owners-above-the-operating-level, keppel-technology-partner-not-joint-venture, research-focus-on-physics-models-not-language, oversight-only-access-for-corporate-layer, michael-bruck-stays-outward-facing, steve-gray-owns-ui-ux-and-data-presentation-layer]

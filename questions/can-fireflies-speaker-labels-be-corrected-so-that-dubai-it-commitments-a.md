@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-27T08:17:58.316643+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-06-17-dubai-it-infrastructure-procurement-review]
+sources: [2026-06-17-dubai-it-infrastructure-procurement-review, 2026-08-31-company-townhall-apac-uk-pipeline-hiring]
 related: [fireflies]
 ---
 
@@ -37,3 +37,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 ## Sources
 
 - [[2026-06-17-dubai-it-infrastructure-procurement-review]]
+- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] (2026-08-31): raised again

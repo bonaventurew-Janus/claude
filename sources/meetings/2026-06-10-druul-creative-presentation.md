@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-05T01:46:08Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:00Z"
+parser_version: 6
 summary: "Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the Janus Digital rebrand to Bonaventure Wong and Andrew Soane"
 topics: [brand-identity, creative-direction, competitive-analysis, brand-promise, visual-identity, tone-of-voice, druul-creative, janus-positioning]
 decisions: [real-asset-intelligence-tagline]
@@ -30,8 +30,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 1
-digest_body_sha: b8bf4c84f40f14d3
-related: [druul-creative, janus-digital-rebrand]
+digest_body_sha: 75919d825b7fb396
 ---
 
 # Druul Creative Brand Concept Presentation
@@ -49,7 +48,7 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
 
 ## Decisions
 
-- [[real-asset-intelligence-tagline]] — Adopt 'Real Asset Intelligence' as the Janus Digital brand promise
+- [[real-asset-intelligence-tagline]] — Adopt 'Real Asset Intelligence' as the Janus Digital brand promise (confidence: medium)
 
 ## Action items
 
@@ -83,7 +82,7 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
 
 ## 🎯 This week
 
-- @Druul Creative Druul Creative holds further creative development and will build out the specific list of deliverables once Janus confirms a route. (raised by @andrew-soane)
+- Druul Creative: Druul Creative holds further creative development and will build out the specific list of deliverables once Janus confirms a route. (raised by @andrew-soane)
 
 ## 🏔️ Long horizon
 
@@ -119,6 +118,8 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
 
 ## Tool mentions
 
+- [[brand-gap]] — Druul's own AI competitive-analysis product, demonstrated live and used as the strategic foundation for both concepts
+- [[miro]] — board hosting the full presentation; Janus to be given access with comment rights for offline review
 - [[bloomberg]] — deliberately added to the competitive set as a premium-enterprise financial-authority reference point
 - [[brainbox-ai]] — direct competitor in the Brand Gap set; Bonaventure characterised it as a big-box player limited to HVAC
 - [[passive-logic]] — named as one of the direct competitors Janus chose to benchmark against
@@ -146,6 +147,7 @@ Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand str
 - Project: [[janus-digital-rebrand]] — the engagement this presentation delivers into
 - Project: [[druul-rebranding]] — the Druul-run rebrand workstream whose next phase is gated on the concept decision
 - Project: [[brand-pillars-message-house]] — the taglines and headlines were mapped back to the purpose, apex proposition and three messaging pillars
+- Concept: [[real-asset-intelligence]] — the recommended brand promise, chosen over foresight-led alternatives
 - Concept: [[druul-creative-brand-project]] — the overall brand project this session belongs to
 - Vendor: [[bloomberg]] — added to the competitive set as a premium-enterprise financial-authority reference
 - Vendor: [[passive-logic]] — direct competitor benchmarked in the Brand Gap analysis

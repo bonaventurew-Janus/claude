@@ -5,7 +5,7 @@ title: Long Harbour AI Platform Pitch
 slug: 2026-10-02-janus-digital-long-harbour-teams-meeting
 created: 2026-10-02
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, rosa-wu, unidentified-rgc, unidentified-waitken, unidentified-euclid]
+attendees: [bonaventure-wong, rosa-wu, meeting-room-1-piccadilly, unidentified-rgc, unidentified-waitken, unidentified-euclid]
 duration_min: 16
 fireflies_id: 01M3C7FDNGRE7SZEARFHQDKCER
 audience: department
@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-05T01:45:12Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:33Z"
+parser_version: 6
 summary: "Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched the Janus Digital platform to Long Harbour's group technology officer at the firm's Piccadilly office, in a meeting brokered by Will Aitken of ACRS Capital"
 topics: [long-harbour, uk-real-estate, outcome-based-pricing, live-bim, predictive-maintenance, capex-constraints, asset-management-routing, pilot-building]
 decisions: [route-long-harbour-through-asset-management, offer-janus-funded-single-building-pilot]
@@ -31,16 +31,13 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
-non_person_attendees: [meeting-room-1-piccadilly]
-reparse_requested: people-labels
-digest_body_sha: 975791be72272241
-related: [long-harbour, acrs-capital]
+digest_body_sha: c456f0046034e0e1
 ---
 
 # Long Harbour AI Platform Pitch
 
 **Date:** 2026-10-02
-**Attendees:** [[bonaventure-wong]], [[rosa-wu]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Euclid)
+**Attendees:** [[bonaventure-wong]], [[rosa-wu]], [[meeting-room-1-piccadilly]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed: Euclid)
 **Duration:** 16 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER)
 
@@ -84,7 +81,7 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 
 ## 🎯 This week
 
-- @Janus Digital / Long Harbour jointly Shortlist the two or three Long Harbour buildings the counterpart flagged as plausible candidates and qualify them against the platform's data and complexity requirements.
+- Janus Digital / Long Harbour jointly: Shortlist the two or three Long Harbour buildings the counterpart flagged as plausible candidates and qualify them against the platform's data and complexity requirements.
 - @bonaventure-wong Keep the Long Harbour thread warm with Will Aitken at ACRS Capital, who brokered this meeting, so the referral chain stays active while the asset management introduction lands.
 
 ## 🏔️ Long horizon

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-08T08:06:19Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity housekeeping and the September finance checklist"
 topics: [remote hiring pivot, singapore poc programme, fundraising runway, entity restructuring, certification and training, lease litigation, tax and compliance, personnel changes]
 decisions: [remote-first-hiring-pivot, junior-marketing-hire-not-approved, deprioritise-keppel-focus-oue-phe-cook, three-building-poc-discovery-scope, poc-before-training-sequencing, entity-scoped-financial-disclosure, family-bridge-into-uk-and-singapore-entities, contest-disputed-office-lease-term, move-joyce-woo-out-of-fundraising-role, reject-sustainability-consultancy-sideline, retain-monday-com-subscription, steve-bim-one-month-review]

@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "Investor debrief and equity structure discussion with Singapore market lead; covers investor relations and fundraising pipeline — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
-parser_version: 5
+parser_version: 6
 summary: "Joyce Woo debriefs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore investor, Guang ('Guan'), who is interested and wants an active role rather than a passive stake"
 topics: [singapore-market-entry, investor-relations, equity-structure, iot-data, white-paper, first-mover, fundraising, partnerships]
 decisions: [2026-05-06-guang-malaysia-separate-equity-bucket]

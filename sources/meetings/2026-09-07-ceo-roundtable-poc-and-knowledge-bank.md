@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:33Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:23Z"
+parser_version: 6
 summary: "Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday slot, tied to the Monday-based COO/CEO office tracking that is about to come online"
 topics: [poc-strategy, knowledge-bank, keppel, oue, singapore-launch, bim-saas, ai-positioning, leadership-cadence]
 decisions: [monday-forum-monthly-town-hall-weekly-c-suite, janus-funds-poc-not-billed-to-client, five-pocs-per-market-conversion-playbook]
@@ -27,8 +27,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michaelb, unidentified-steveg, unidentified-jona]
 people_binding_sha: 059943fe25c8dc8f
-reparse_requested: people-labels
-digest_body_sha: 19cb4a67a212ccbf
+digest_body_sha: f9a3c9b77acf9ce6
 ---
 
 # CEO Roundtable: POC Strategy and Knowledge Bank
@@ -46,9 +45,9 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 
 ## Decisions
 
-- [[monday-forum-monthly-town-hall-weekly-c-suite]] — Monday forum splits into a monthly town hall and a weekly C-suite session
+- [[monday-forum-monthly-town-hall-weekly-c-suite]] — Monday forum splits into a monthly town hall and a weekly C-suite session (confidence: medium)
 - [[janus-funds-poc-not-billed-to-client]] — Janus funds the proof of concept rather than billing the client
-- [[five-pocs-per-market-conversion-playbook]] — Five POCs per market, converted to revenue, as the country KPI
+- [[five-pocs-per-market-conversion-playbook]] — Five POCs per market, converted to revenue, as the country KPI (confidence: medium)
 
 ## Action items
 
@@ -107,8 +106,8 @@ Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthl
 ## 🎯 This week
 
 - @bonaventure-wong Before flying out on Wednesday night, work through how the model, the infrastructure and Michael's and Steve's workstreams come together.
-- @team Hold tomorrow's conversation with the Asia-Pacific head of a US owner-operator that runs its own properties, positioning Janus as a collaborator rather than a competitor. (raised by @bonaventure-wong)
-- @team Confirm how many people go to Singapore and for how long, given the indication of three to four people on roughly two-week rotations against a 1 October target. (raised by @joyce-woo)
+- Team: Hold tomorrow's conversation with the Asia-Pacific head of a US owner-operator that runs its own properties, positioning Janus as a collaborator rather than a competitor. (raised by @bonaventure-wong)
+- Team: Confirm how many people go to Singapore and for how long, given the indication of three to four people on roughly two-week rotations against a 1 October target. (raised by @joyce-woo)
 - @joyce-woo Take the Singapore premises and accommodation requirement offline rather than resolving it in the roundtable.
 
 ## 🏔️ Long horizon

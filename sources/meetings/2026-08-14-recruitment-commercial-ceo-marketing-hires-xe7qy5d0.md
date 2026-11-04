@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T13:04:59Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role specifications"
 topics: [hiring, commercial-hire, country-ceo, marketing-hire, org-design, ai-fluency, candidate-pipeline, titles]
 decisions: [ivan-not-head-of-commercial, commercial-hire-target-consultancy-proptech-profile, country-ceo-search-starts-in-the-uk, ceo-out-of-interview-loops-except-direct-reports, rank-candidates-on-strength-not-relocation-risk, embedded-ai-builder-role-per-function, marketing-analyst-as-additional-headcount, defer-pj-title-repositioning-to-early-next-year]

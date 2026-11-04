@@ -5,23 +5,23 @@ title: "Townhall 25 May 2026: Singapore Launch and AI Tooling"
 slug: 2026-05-25-townhall-singapore-launch-ai-tooling
 created: 2026-05-25
 captured_by: bonaventure-wong
-attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, sunshine-v, wissam-e, jdg-cr01, jonathan-z, lysander-liu, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, andrey-timokhov, unidentified-myjwoo, unidentified-spikez]
+attendees: [jdg-cr03-dxb-office, joyce-woo, rosa-wu, euclid-wong, theresa-wong, michael-bruck, bonaventure-wong, unidentified-myjwoo, sunshine-v, wissam-e, jdg-cr01, jonathan-z, lysander-liu, unidentified-spikez, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, simon-tarskih, andrew-soane, andrey-timokhov]
 duration_min: 79
 fireflies_id: 01KSEVE2J8Z4SXMJH648ECSM0B
 audience: org
-departments: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, finance, hr, it-ops, marketing, office-of-ceo, pm, training]
+departments: [office-of-ceo, marketing, ai-office, hr, finance, it-ops, pm, training]
+dept_scope: [office-of-ceo, marketing, ai-office, hr, finance, it-ops, pm, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-02T03:07:10Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:54Z"
+parser_version: 6
 summary: Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN
 topics: [singapore-market-entry, uk-expansion, recruitment, budget-planning, ai-tooling-policy, prime-radiant, data-verification, mas-regulator]
 decisions: [sell-singapore-and-uk-not-dubai, gemini-default-claude-for-external-output, tool-evaluation-gate-before-adoption, asana-only-for-singapore-setup-monday-going-forward, joyce-woo-owns-singapore-setup-in-a-box-receiving, edge-infrastructure-responsibility-sits-with-operator, internal-decks-content-over-polish]
 action_items_count: 5
 confidence_overall: medium
 original_title: Townhall
-related: [2026-05-25-pj-meeting, singapore-launch]
+related: [2026-05-25-pj-meeting]
 child_meetings: [2026-05-25-pj-meeting]
 people_review: pending
 speaker_resolution: unresolved
@@ -34,14 +34,13 @@ meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
-reparse_requested: people-labels
-digest_body_sha: 6e678aca23864fbb
+digest_body_sha: 8f90f26420219918
 ---
 
 # Townhall 25 May 2026: Singapore Launch and AI Tooling
 
 **Date:** 2026-05-25
-**Attendees:** [[jdg-cr03-dxb-office]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], [[sunshine-v]], [[wissam-e]], [[jdg-cr01]], [[jonathan-z]], [[lysander-liu]], [[jdg-cr03]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[simon-tarskih]], [[andrew-soane]], [[andrey-timokhov]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed)
+**Attendees:** [[jdg-cr03-dxb-office]], [[joyce-woo]], [[rosa-wu]], [[euclid-wong]], [[theresa-wong]], [[michael-bruck]], [[bonaventure-wong]], Unidentified speaker (unconfirmed), [[sunshine-v]], [[wissam-e]], [[jdg-cr01]], [[jonathan-z]], [[lysander-liu]], Unidentified speaker (unconfirmed), [[jdg-cr03]], [[mariam-mahmood]], [[ann-greed]], [[jehad-altoutou]], [[simon-tarskih]], [[andrew-soane]], [[andrey-timokhov]]
 **Duration:** 79 min
 **Fireflies:** [original meeting](https://app.fireflies.ai/view/01KSEVE2J8Z4SXMJH648ECSM0B)
 
@@ -58,8 +57,8 @@ Company townhall run from the Dubai office with Joyce Woo dialling in from Hong 
 - [[tool-evaluation-gate-before-adoption]] — New tools must pass evaluation and approval before team use
 - [[asana-only-for-singapore-setup-monday-going-forward]] — Keep Asana only for the Singapore setup-in-a-box board; everything else on Monday
 - [[joyce-woo-owns-singapore-setup-in-a-box-receiving]] — Joyce Woo owns the receiving side of the Singapore deployment
-- [[edge-infrastructure-responsibility-sits-with-operator]] — Push edge hardware and connectivity responsibility onto the site operator by contract
-- [[internal-decks-content-over-polish]] — Internal presentations are judged on content, not polish
+- [[edge-infrastructure-responsibility-sits-with-operator]] — Push edge hardware and connectivity responsibility onto the site operator by contract (confidence: medium)
+- [[internal-decks-content-over-polish]] — Internal presentations are judged on content, not polish (confidence: medium)
 
 ## Action items
 
@@ -105,13 +104,13 @@ Company townhall run from the Dubai office with Joyce Woo dialling in from Hong 
 
 ## 🎯 This week
 
-- @marketing Finish the task-level breakdown of marketing work so it is clear which tasks can be handed to AI rather than hired for.
-- @marketing Prepare a five to ten minute walkthrough of the message house for an upcoming all-hands call so the organisation can align on the messaging pillars.
-- @team Prepare the job descriptions for the immediate hires so the incoming recruiter can start sourcing as soon as he is on board.
-- @team Trial Fireflies as the dictation path for a few days and report whether the transcribed output is good enough, before any Whisper Flow adoption is reconsidered.
-- @AI-native team Write up how the Slack-based agent front end to the company knowledge base works so the rest of the team can see and use it.
-- @team Install the replacement edge server board at the Singapore customer site using hardware already on the island, and define the spec the operator must meet going forward.
-- @team Consolidate the department budget returns into a single company view in the week after 5 June.
+- marketing: Finish the task-level breakdown of marketing work so it is clear which tasks can be handed to AI rather than hired for.
+- marketing: Prepare a five to ten minute walkthrough of the message house for an upcoming all-hands call so the organisation can align on the messaging pillars.
+- Team: Prepare the job descriptions for the immediate hires so the incoming recruiter can start sourcing as soon as he is on board.
+- Team: Trial Fireflies as the dictation path for a few days and report whether the transcribed output is good enough, before any Whisper Flow adoption is reconsidered.
+- AI-native team: Write up how the Slack-based agent front end to the company knowledge base works so the rest of the team can see and use it.
+- Team: Install the replacement edge server board at the Singapore customer site using hardware already on the island, and define the spec the operator must meet going forward.
+- Team: Consolidate the department budget returns into a single company view in the week after 5 June.
 
 ## 🏔️ Long horizon
 

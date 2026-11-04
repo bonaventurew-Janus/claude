@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:21Z"
-parser_version: 5
+parser_version: 6
 summary: "First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo on the invite) and Andrew, a Singapore-based private-equity investment professional at PAG, reached through a shared contact and a common Wanda reference point"
 topics: [pag, private-equity-real-estate, outcome-based-pricing, cap-table-structure, market-expansion, physics-based-ai, poc-origination, internal-ai-build-competition]
 decisions: [start-pag-engagement-with-singapore-portfolio]

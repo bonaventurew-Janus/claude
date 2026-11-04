@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-05T01:46:09Z"
-parser_version: 5
+parser_version: 6
 summary: "An unidentified host (Speaker 1, who presents as the company's super admin but is never named in the transcript) walked a visitor (Speaker 2) through Janus's Obsidian-based knowledge architecture, presented as a breakthrough because the vault has moved from individual note-taking to a shared departm"
 topics: [obsidian-knowledge-architecture, enterprise-knowledge-graph, agent-as-a-service, data-rating, certification-programme, permission-layer, ai-governance, speaker-attribution]
 decisions: [obsidian-enterprise-not-individual, certification-not-training]

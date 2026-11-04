@@ -13,20 +13,20 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:06:03Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:26Z"
+parser_version: 6
 summary: "Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group) and his headline conclusion is that BIM is as much a database-management problem as an AI problem: the datasets contain millions of interrelated records, and AI "
 topics: [bim-data-architecture, database-vs-knowledge-graph, postgresql, prime-radiant, scale, static-bim, poc-programme, data-sovereignty]
 decisions: [test-prime-radiant-before-building-a-bim-database, build-static-bim-before-modelling-time-and-operations]
 action_items_count: 2
 confidence_overall: medium
 original_title: BIM
-related: [2026-09-08-ceo-platform-bim-productisation-strategy, prime-radiant, pj-group]
+related: [2026-09-08-ceo-platform-bim-productisation-strategy]
 people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Steve Gray, Steve Gray]
 people_binding_sha: 106368c7254a521a
-digest_body_sha: ad62c2529d176cc4
+digest_body_sha: 1d82763ab6ab224c
 ---
 
 # BIM Data Architecture: Database vs Prime Radiant
@@ -44,8 +44,8 @@ Steve Gray reported back after working through the BIM source-file package he wa
 
 ## Decisions
 
-- [[test-prime-radiant-before-building-a-bim-database]] — Test Prime Radiant as the BIM linkage layer before building a database
-- [[build-static-bim-before-modelling-time-and-operations]] — Build the static BIM before modelling time and operations
+- [[test-prime-radiant-before-building-a-bim-database]] — Test Prime Radiant as the BIM linkage layer before building a database (confidence: medium)
+- [[build-static-bim-before-modelling-time-and-operations]] — Build the static BIM before modelling time and operations (confidence: medium)
 
 ## Action items
 
@@ -70,8 +70,8 @@ Steve Gray reported back after working through the BIM source-file package he wa
 
 ## 🎯 This week
 
-- @team Establish what conversion or preparation the current BIM source files need before Revit and Claude can generate the static BIM end to end, and define how QA is handled with as little human in the loop as possible. (raised by @bonaventure-wong)
-- @Steve Gray Steve Gray is visiting in person next week, which is the natural point to close out the database-versus-Prime-Radiant question with Michael Bruck and John Austin. (speaker unconfirmed)
+- Team: Establish what conversion or preparation the current BIM source files need before Revit and Claude can generate the static BIM end to end, and define how QA is handled with as little human in the loop as possible. (raised by @bonaventure-wong)
+- Steve Gray: Steve Gray is visiting in person next week, which is the natural point to close out the database-versus-Prime-Radiant question with Michael Bruck and John Austin. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 

@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-18T08:27:15Z"
-parser_version: 5
+parser_version: 6
 summary: "Strategic discussion between CEO and marketing team on global expansion priorities: finalize messaging framework this week with 2 executive decision options; hire two senior marketing roles with C-suite/analyst/finance capability prioritizing UK talent pool and Singapore placement; establish analyst"
 topics: [regional-expansion, marketing-positioning, hiring-strategy, analyst-relations, investor-relations, singapore-market, dubai-opportunity, consultancy-model, messaging-framework, video-content]
 decisions: [2026-06-10-marketing-roles-expansion, 2026-06-10-messaging-framework-delivery, 2026-06-10-singapore-trip-aug10, 2026-06-10-video-content-series, 2026-06-10-analyst-relations-strategy, 2026-06-10-target-operator-mapping, 2026-06-10-consultancy-entity-structure, 2026-06-10-dubai-innovation-city-exploration]

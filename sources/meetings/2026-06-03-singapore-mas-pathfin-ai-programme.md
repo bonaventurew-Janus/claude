@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-01T01:13:56Z"
-parser_version: 5
+parser_version: 6
 summary: "The call worked through MAS's Pathfin.AI programme form, which asks Janus to name a client already in production - something Janus does not yet have in Singapore, since it depends on which Keppel entity signs or whether another REIT manager can be reached first"
 topics: [mas-pathfin-ai, singapore-pipeline, reit-clients, keppel, adia-wanda-malls, festival-sponsorship, singapore-team-capacity, regulator-relationship]
 decisions: [joyce-woo-fronts-mas-pathfin-relationship, singapore-pathfin-festival-parallel-track, adia-mall-contract-owned-and-run-by-janus]

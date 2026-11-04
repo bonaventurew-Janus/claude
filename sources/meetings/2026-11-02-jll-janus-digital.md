@@ -13,7 +13,7 @@ departments: [office-of-ceo, pm]
 dept_scope: [office-of-ceo, pm]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T01:34:31Z"
+parsed_at: "2026-11-04T13:18:38Z"
 parser_version: 6
 summary: "First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China and several Procter & Gamble (P&G) accounts also on the call"
 topics: [jll-partnership, building-ai, proof-of-concept, bms-write-back, data-sovereignty, shared-savings-pricing, procter-and-gamble-account, uk-market-entry]
@@ -25,8 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-soto-d-4, unidentified-konevas-lk, unidentified-zhang-az-2]
 merged_speaker_ids: [Fitchett James]
-people_binding_sha: 9961732980c7d8a8
-reparse_requested: people-labels
+people_binding_sha: d2b88af25ac9a9e1
 digest_body_sha: 0d22f589e1cd2ac2
 ---
 

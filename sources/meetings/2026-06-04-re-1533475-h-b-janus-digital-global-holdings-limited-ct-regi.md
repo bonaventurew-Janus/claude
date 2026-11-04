@@ -14,8 +14,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parser_version: 5
-parsed_at: 2026-09-16T10:03:19Z
+parser_version: 6
+parsed_at: 2026-11-04T13:17:56Z
 transcript_status: unavailable
 skipped_reason: Email thread with no spoken content and transcript unavailable from Fireflies MCP; cannot parse as meeting
 migrated_from: people/bonaventure-wong/meetings/2026-06-04-re-1533475-h-b-janus-digital-global-holdings-limited-ct-regi.md

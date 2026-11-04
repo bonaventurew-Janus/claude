@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-22T08:15:48Z"
-parser_version: 5
+parser_version: 6
 summary: "First-round interview between Bonaventure Wong (joining from the Dubai office room account) and Ivan, an external candidate for Country Head of Commercial, Singapore"
 topics: [recruiting, country-head-of-commercial, singapore-market, keppel, reits, go-to-market, outcome-based-commercials, ai-operating-model]
 decisions: []

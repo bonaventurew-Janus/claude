@@ -9,12 +9,12 @@ attendees: [bonaventure-wong, euclid-wong, andrey-timokhov, jdg-cr02]
 duration_min: 20
 fireflies_id: 01KNRPH10THK24MG9G5TYP00F4
 audience: department
-departments: [it-ops, office-of-ceo]
-dept_scope: [it-ops, office-of-ceo]
+departments: [office-of-ceo, it-ops]
+dept_scope: [office-of-ceo, it-ops]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:39Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:46Z"
+parser_version: 6
 summary: "A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room"
 topics: [microsoft-licensing, procurement-approval, three-rfq-rule, cross-border-tax, oem-laptops, budget-control, dubai-office-setup, it-provisioning]
 decisions: [approve-dubai-microsoft-license-payment, hold-further-it-procurement-pending-three-rfq-review]
@@ -31,8 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-digest_body_sha: 0680b6177471a868
-related: [microsoft]
+digest_body_sha: 0e6ce208b10a5b6c
 ---
 
 # Dubai Office Microsoft License Purchase Approval
@@ -104,7 +103,7 @@ A short IT-Ops procurement approval call between Bonaventure Wong (joining remot
 ## 🎯 This week
 
 - @bonaventure-wong Hold a face-to-face procurement review with the Dubai IT side the day after this call to go through the license channel, jurisdiction, seat count, tax exposure and budget before any further spend is committed.
-- @IT-Ops, Dubai office Keep the wider license and laptop purchase paused until that review, treating the approved payment as covering only the immediate order. (raised by @bonaventure-wong)
+- IT-Ops, Dubai office: Keep the wider license and laptop purchase paused until that review, treating the approved payment as covering only the immediate order. (raised by @bonaventure-wong)
 
 ## 🏔️ Long horizon
 

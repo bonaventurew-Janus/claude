@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo, pm]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:11Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong, Andrew Soane and Rosa Wu pitched the Janus Digital / Persagy platform in person to PAG's Victor Chu (managing director, operations) and Kenneth from PAG's investment team, with Dr Jiang running a live platform demo"
 topics: [private-equity, wanda-commercial, digital-twin, lease-management, asset-light, ai-strategy, poc-scoping, data-provenance]
 decisions: [wanda-single-mall-poc-before-portfolio-rollout]

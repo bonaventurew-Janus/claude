@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-05T01:46:09Z"
-parser_version: 5
+parser_version: 6
 summary: "Two participants (unidentified in the transcript, labelled Speaker 1 and Speaker 2) worked through the operating architecture for country-by-country expansion and converged on a two-pillar local model: Commercial and Certification are the only functions that sit in a local market, while marketing, H"
 topics: [two-pillar-org-design, commercial-and-certification, sector-specialised-commercial, country-ceo-role, client-segmentation, reits-and-asset-managers, listing-strategy, e-learning-gamification, operating-vs-financial-data]
 decisions: [two-pillar-local-operating-model, sector-specialised-commercial-directors, no-local-marketing-hire-office-manager-instead, wework-as-default-local-office, no-executive-assistants-at-leadership-level, multi-listing-optionality-with-parent-shareholding]

@@ -9,12 +9,12 @@ attendees: [unidentified-emma, bonaventure-wong, rosa-wu, euclid-wong]
 duration_min: 48
 fireflies_id: 01KYRX2ASYSP7EQ8VV880ZACCV
 audience: department
-departments: [it-ops, office-of-ceo, pm, training]
-dept_scope: [it-ops, office-of-ceo, pm, training]
+departments: [office-of-ceo, training, pm, it-ops]
+dept_scope: [office-of-ceo, training, pm, it-ops]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:48Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:11Z"
+parser_version: 6
 summary: "Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Manager, Digitalization Engineer, Solution Delivery Consultant) rewritten so they can be handed to partners a"
 topics: [platform delivery roles, job descriptions, solution architect, keppel poc, certification design, bim onboarding, partner enablement, training paths]
 decisions: [solution-architect-stays-in-house, solution-architect-sits-with-technical-sales, delivery-role-map-drops-sister-company-block, share-full-pm-job-description-with-keppel, keppel-poc-as-partner-staffing-test-bed, certification-depth-per-delivery-role, keep-financial-data-scope-out-of-solution-architect-jd, de-process-unchanged-until-bim-server-matures]
@@ -27,8 +27,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
-reparse_requested: people-labels
-digest_body_sha: f16d9ba3fc537470
+digest_body_sha: 9d310281b45d796c
 ---
 
 # Platform Delivery Team Role Definitions
@@ -47,13 +46,13 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 ## Decisions
 
 - [[solution-architect-stays-in-house]] — Solution Architect role stays inside Janus Digital for now
-- [[solution-architect-sits-with-technical-sales]] — Solution Architect is positioned as a technical-sales role
+- [[solution-architect-sits-with-technical-sales]] — Solution Architect is positioned as a technical-sales role (confidence: medium)
 - [[delivery-role-map-drops-sister-company-block]] — Sister-company block folded into the Janus delivery support team
 - [[share-full-pm-job-description-with-keppel]] — Share the full Project Manager job description with Keppel unsimplified
 - [[keppel-poc-as-partner-staffing-test-bed]] — Keppel POC used as the test bed for the partner-staffed delivery model
-- [[certification-depth-per-delivery-role]] — Certification levels set per delivery role
-- [[keep-financial-data-scope-out-of-solution-architect-jd]] — Financial-data scope stays out of the Solution Architect job description
-- [[de-process-unchanged-until-bim-server-matures]] — Digitalization Engineer process stays unchanged until the in-house BIM engine matures
+- [[certification-depth-per-delivery-role]] — Certification levels set per delivery role (confidence: medium)
+- [[keep-financial-data-scope-out-of-solution-architect-jd]] — Financial-data scope stays out of the Solution Architect job description (confidence: medium)
+- [[de-process-unchanged-until-bim-server-matures]] — Digitalization Engineer process stays unchanged until the in-house BIM engine matures (confidence: medium)
 
 ## Action items
 
@@ -114,9 +113,9 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 
 ## 🎯 This week
 
-- @Emma Check through the three job descriptions to settle which external certifications, such as Green Mark, are prerequisites versus preferred specialisations. (raised by @bonaventure-wong) (speaker unconfirmed)
-- @Emma Complete the second-round review of the translated role material, going back to the original Chinese wherever the meaning is unclear. (raised by @euclid-wong) (speaker unconfirmed)
-- @team Confirm that no delivery role is missing from the ecosystem map before effort concentrates on the Keppel engagement, since going back later is harder than collecting the information now. (speaker unconfirmed)
+- Emma: Check through the three job descriptions to settle which external certifications, such as Green Mark, are prerequisites versus preferred specialisations. (raised by @bonaventure-wong) (speaker unconfirmed)
+- Emma: Complete the second-round review of the translated role material, going back to the original Chinese wherever the meaning is unclear. (raised by @euclid-wong) (speaker unconfirmed)
+- Team: Confirm that no delivery role is missing from the ecosystem map before effort concentrates on the Keppel engagement, since going back later is harder than collecting the information now. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 

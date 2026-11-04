@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-17T10:44:10Z"
-parser_version: 5
+parser_version: 6
 summary: "Joyce Woo, Euclid Wong and Rosa Wu worked through the Singapore REIT pipeline after Joyce's meeting with Jonathan, Starhill Global's investor relations lead"
 topics: [starhill-global-reit, haier-chiller-contract, reit-noi-dpu, outcome-based-pricing, keppel-nda, malaysia-expansion, noi-dashboard-demo, singapore-trip-planning]
 decisions: [starhill-pitch-income-levers-not-energy-savings, target-starhill-malaysia-portfolio, haier-ecosystem-partner-data-only-posture, route-haier-data-request-through-starhill, use-noi-dashboard-demo-in-client-proposals, keppel-nda-takes-priority-over-proposal]

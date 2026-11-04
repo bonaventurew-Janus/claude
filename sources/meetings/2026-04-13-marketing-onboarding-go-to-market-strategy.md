@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:20:18Z"
-parser_version: 5
+parser_version: 6
 summary: "Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CFO) and Andrew Soane, the newly joined marketing lead"
 topics: [go-to-market, localization, branding, capital-raising, social-media, platform-positioning, real-estate-ai, onboarding]
 decisions: [singapore-first-market-focus, localized-market-domains, neutral-technology-partner-positioning, reuben-brothers-uk-only-scope, centralised-global-admin-no-local-back-office, model-agnostic-ai-stack, time-zone-bounded-market-rollout]

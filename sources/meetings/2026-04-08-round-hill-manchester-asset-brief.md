@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:30Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:45Z"
+parser_version: 6
 summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look "
 topics: [round-hill-capital, manchester-apartment-asset, real-estate-operating-income, pre-poc-assessment, data-questionnaire, energy-and-operating-cost, uk-property-certification, client-pipeline]
 decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-questionnaire]
@@ -31,9 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-reparse_requested: people-labels
-digest_body_sha: e208ded339f1d283
-related: [round-hill, manchester-asset, round-hill-capital]
+digest_body_sha: b56b1a0091968ab9
 ---
 
 # Round Hill Manchester Asset Brief
@@ -52,7 +50,7 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 ## Decisions
 
 - [[round-hill-manchester-pre-poc-scope]] — Scope the Round Hill Manchester engagement as a pre-POC asset assessment, not a POC
-- [[round-hill-manchester-data-questionnaire]] — Request Manchester asset data from Round Hill via a structured questionnaire
+- [[round-hill-manchester-data-questionnaire]] — Request Manchester asset data from Round Hill via a structured questionnaire (confidence: medium)
 
 ## Action items
 
@@ -86,7 +84,7 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 
 ## 🎯 This week
 
-- @team Spend today and tomorrow working out exactly what information Janus needs to obtain from Round Hill about the Manchester asset. (raised by @bonaventure-wong)
+- Team: Spend today and tomorrow working out exactly what information Janus needs to obtain from Round Hill about the Manchester asset. (raised by @bonaventure-wong)
 - @bonaventure-wong Reconvene with the Dubai team the following day to review the data request and next steps on the Manchester asset.
 
 ## 🏔️ Long horizon

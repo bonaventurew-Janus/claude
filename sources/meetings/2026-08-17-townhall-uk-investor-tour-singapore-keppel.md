@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-16T10:03:28Z"
-parser_version: 5
+parser_version: 6
 summary: "Company-wide townhall dominated by the CEO's readout of a two-week UK business-development trip and the resulting commercial and operating direction"
 topics: [uk-business-development, fundraising, keppel-partnership, market-expansion, ai-native-operating-model, data-provenance, retrofitting, hiring]
 decisions: [keppel-single-master-contract-owned-by-singapore, ai-native-support-role-marketing-pilot, janus-positions-as-data-company-not-consultancy, outcome-based-model-defines-client-qualification]

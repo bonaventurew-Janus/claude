@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:23Z"
-parser_version: 5
+parser_version: 6
 summary: "A 1:1 catch-up between Bonaventure Wong and Simar Ghassane (an incoming legal/CLO hire) to reassess the business after roughly six weeks of Middle East geopolitical disruption"
 topics: [singapore-expansion, uae-pause, market-by-market-fundraising, ai-native-ops, product-differentiation, legal-ip-structure, engineering-recruiting, geopolitics]
 decisions: [2026-04-08-pause-uae-market, 2026-04-08-terminate-executive-centre-contract]

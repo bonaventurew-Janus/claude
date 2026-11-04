@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-07T01:23:40Z"
-parser_version: 5
+parser_version: 6
 summary: "The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were ingested, and the system correctly answered Steve's test question about sensor data storage (Redis collection, Kafka transport, cloud processing) without the source cod"
 topics: [shared knowledge vault, role-based access control, token efficiency, "bloom's taxonomy", xero airwallex entities, singapore cloud poc, hiring and headcount, data sovereignty]
 decisions: [centralised-shared-knowledge-vault-for-tech-stack, blooms-taxonomy-as-learning-framework, stay-on-xero-for-airwallex-compatibility, single-funding-account-not-per-country-floats, hire-external-xero-specialist-for-entity-setup, github-canonical-with-cloud-and-local-vaults, defer-uae-market-entry-keep-emaar-at-poc]
@@ -24,7 +24,6 @@ original_title: AI Native - CEO
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c4c015ff4c48a39a
-reparse_requested: people-labels
 digest_body_sha: 68d72ce6ac49581a
 related: [ai-native]
 ---

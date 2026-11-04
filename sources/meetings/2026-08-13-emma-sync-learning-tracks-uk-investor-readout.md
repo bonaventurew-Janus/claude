@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-22T13:04:22Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:16Z"
+parser_version: 6
 summary: "Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certification programme"
 topics: [uk-investor-trip, keppel-poc, learning-tracks, certification-programme, bim-onboarding, persona-led-hiring, pj-group-decoupling, ai-strategy-capital]
 decisions: [market-facing-entity-separation-with-independent-audit, hold-no-dilution-stance-in-current-round, keep-poc-delivery-domestic-per-market, build-generic-persona-programmes-not-keppel-specific]
@@ -25,9 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
-reparse_requested: people-labels
-digest_body_sha: 32e111b9ba300a4f
-related: [certification-programme]
+digest_body_sha: 9fae002363546415
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout
@@ -46,9 +44,9 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 ## Decisions
 
 - [[market-facing-entity-separation-with-independent-audit]] — Present Janus as a standalone national entity in every market, independently audited
-- [[hold-no-dilution-stance-in-current-round]] — Take no dilution in the current investment round
-- [[keep-poc-delivery-domestic-per-market]] — Keep POC delivery domestic to Singapore and the UK
-- [[build-generic-persona-programmes-not-keppel-specific]] — Build persona-led learning programmes generically rather than Keppel-specific
+- [[hold-no-dilution-stance-in-current-round]] — Take no dilution in the current investment round (confidence: medium)
+- [[keep-poc-delivery-domestic-per-market]] — Keep POC delivery domestic to Singapore and the UK (confidence: medium)
+- [[build-generic-persona-programmes-not-keppel-specific]] — Build persona-led learning programmes generically rather than Keppel-specific (confidence: medium)
 
 ## Action items
 
@@ -101,9 +99,9 @@ Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns
 ## 🎯 This week
 
 - @bonaventure-wong Bonaventure meets Keppel to push the combined proposition of the AI platform plus the certification side and BIM, having flagged that he flies to Singapore on the night of 18 August to close things out there.
-- @Emma Emma keeps refining the three delivery-role tracks with Lysander and Spike toward the 24 August completion point, working through them herself as a learner would to surface gaps. (speaker unconfirmed)
-- @Emma In parallel Emma storyboards the wider learning modules (team essentials, roles, collaboration, where the Janus Digital team fits) rather than waiting for Prime Radiant, factoring in learning frameworks, best practice and audience. (speaker unconfirmed)
-- @Emma Emma continues teaching the current manual BIM data-collection method as-is and will displace it with the streamlined approach for the Deployment Engineer once that tooling exists. (speaker unconfirmed)
+- Emma: Emma keeps refining the three delivery-role tracks with Lysander and Spike toward the 24 August completion point, working through them herself as a learner would to surface gaps. (speaker unconfirmed)
+- Emma: In parallel Emma storyboards the wider learning modules (team essentials, roles, collaboration, where the Janus Digital team fits) rather than waiting for Prime Radiant, factoring in learning frameworks, best practice and audience. (speaker unconfirmed)
+- Emma: Emma continues teaching the current manual BIM data-collection method as-is and will displace it with the streamlined approach for the Deployment Engineer once that tooling exists. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 

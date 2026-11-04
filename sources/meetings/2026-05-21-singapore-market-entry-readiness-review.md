@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-05T01:44:52Z"
-parser_version: 5
+parser_version: 6
 summary: "The Global CEO walked the Singapore country lead line-by-line through the market-entry readiness checklist, assigning every workstream to a global department owner rather than to the local office"
 topics: [singapore-market-entry, department-ownership, back-office-operating-model, ai-tooling-policy, hiring-and-work-permits, safe-note-fundraising, cloud-infrastructure-readiness, onboarding-manual]
 decisions: [back-office-produces-market-entry-artifacts, tax-ownership-sits-with-finance, employment-contract-ownership-split-legal-hr, partner-enablement-communications-owned-by-marketing, safe-note-before-shareholder-agreement, approved-ai-tools-only-on-company-devices, hire-local-commercial-lead-before-global, build-onboarding-manual-from-recorded-walkthrough, reposition-first-singapore-hire-on-malaysian-market]

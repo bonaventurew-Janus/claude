@@ -14,7 +14,7 @@ dept_scope: [hr, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-30T04:06:48Z"
-parser_version: 5
+parser_version: 6
 summary: "First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office (recorded under the generic room label 'jdg-cr02 DXB Office') with Singapore-based candidate Wayne Ang of Eastgate Capital; HR (Mariam Mahmood), Sunshine V and recru"
 topics: [hiring-interview, associate-investment-banker, real-estate-capital-markets, proptech-ai, go-to-market, esg-compliance, market-entry-structure, geopolitical-risk]
 decisions: [wayne-advance-to-next-interview]
@@ -31,7 +31,6 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-reparse_requested: people-labels
 digest_body_sha: a5ff7aca9973c7d8
 related: [eastgate-capital]
 ---

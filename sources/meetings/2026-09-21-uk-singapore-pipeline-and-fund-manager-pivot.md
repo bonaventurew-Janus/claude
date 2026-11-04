@@ -9,26 +9,25 @@ attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified
 duration_min: 67
 fireflies_id: 01M2EKRAG6F7RTR0G0AQPWMYN8
 audience: department
-departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
-dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-09T06:19:30Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:30Z"
+parser_version: 6
 summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]
 decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-kpi-gated-pocs, round-hill-pilot-on-london-asset-not-manchester, architect-application-as-b2b-professional-product]
 action_items_count: 6
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-14-ceo-roundtable, keppel]
+related: [2026-09-14-ceo-roundtable]
 child_meetings: [2026-09-14-ceo-roundtable]
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
 people_binding_sha: cd19e49484c8a33f
-reparse_requested: people-labels
-digest_body_sha: 179a2488667d4093
+digest_body_sha: 9bd4932843e81fc9
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot
@@ -48,8 +47,8 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 
 - [[sell-to-fund-managers-not-facility-managers]] — Sell to fund managers, not facility managers
 - [[no-cost-discovery-with-kpi-gated-pocs]] — No-cost three-building discovery, with KPI-gated POCs
-- [[round-hill-pilot-on-london-asset-not-manchester]] — Push Round Hill toward a London asset, not the Manchester property
-- [[architect-application-as-b2b-professional-product]] — Ship the architect application as a paid B2B professional product
+- [[round-hill-pilot-on-london-asset-not-manchester]] — Push Round Hill toward a London asset, not the Manchester property (confidence: medium)
+- [[architect-application-as-b2b-professional-product]] — Ship the architect application as a paid B2B professional product (confidence: medium)
 
 ## Action items
 
@@ -112,10 +111,10 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 
 - @joyce-woo Keppel's marked-up NDA is expected back this week with only two comments outstanding. (raised by @bonaventure-wong)
 - @bonaventure-wong Hold the deferred call with CBRE's head of AI and technology strategy, who owns the UK rollout and has twice postponed for annual leave.
-- @Blackstone UK head of UK markets Blackstone's head of UK markets has offered to introduce Janus internally to their AI strategy team; Janus is waiting on that introduction. (raised by @bonaventure-wong)
-- @team Two UK introductions are converting and want to move forward: one contact is available on the 7th and the other next week. (raised by @bonaventure-wong)
-- @certification team Assemble the drawings and supporting data set the certification programme needs for its written and practical test scenarios; the team said this work is happening this week.
-- @certification team Finish the first certification trial on a single task to see what the vault actually produces, before moving to the pilot.
+- Blackstone UK head of UK markets: Blackstone's head of UK markets has offered to introduce Janus internally to their AI strategy team; Janus is waiting on that introduction. (raised by @bonaventure-wong)
+- Team: Two UK introductions are converting and want to move forward: one contact is available on the 7th and the other next week. (raised by @bonaventure-wong)
+- certification team: Assemble the drawings and supporting data set the certification programme needs for its written and practical test scenarios; the team said this work is happening this week.
+- certification team: Finish the first certification trial on a single task to see what the vault actually produces, before moving to the pilot.
 
 ## 🏔️ Long horizon
 

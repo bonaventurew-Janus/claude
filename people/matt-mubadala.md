@@ -3,7 +3,7 @@ type: person
 title: Matt Mubadala
 slug: matt-mubadala
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,35 @@ sources: [2026-07-22-uk-expansion-endura-ai-partnership]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: dfd2405b401c6640
 ---
-# Matt Mubadala
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Matt Mubadala
 
 ## Role
 
-(Title, team, primary department.)
+External contact at [[mubadala]], the Abu Dhabi sovereign wealth fund. No specific title is given in the source; he is referenced only by first name plus firm.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[mubadala]] — one of the two Abu Dhabi sovereigns discussed as possible anchor investors for the [[endura]] AI-strategy partnership (the other being [[adia]]).
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Not detailed beyond his association with [[mubadala]]'s side of the AI strategy question: the meeting noted that, unlike [[adia]] (which has no internal AI strategy), Mubadala already has one, and Matt is the named point of reference for that side of the comparison.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-07-22, Matt came up while the group weighed which Abu Dhabi sovereign to anchor on for the [[endura]] partnership — [[adia]] versus [[mubadala]]. [[william-aitken]] reported that Matt is disengaging: being micromanaged, looking at the exit, and expected to be gone within six months (stated by William Aitken, confidence: medium). This was raised as a factor bearing on whether Mubadala remains a viable anchor relationship, though the meeting left the anchor choice ([[adia]] vs. [[mubadala]]) as an open question rather than resolving it.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[mubadala]]
+- [[adia]]
+- [[endura]]
+- [[acrs-capital]]
+- [[william-aitken]]
 
 ## Sources
 

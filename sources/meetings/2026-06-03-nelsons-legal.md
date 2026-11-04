@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:31:32Z"
-parser_version: 5
+parser_version: 6
 summary: Bonaventure Wong met with Joss Morris of Nelsons Legal (an external Cayman law firm affiliated with Trafalgar) to scope legal work for establishing a Cayman Islands holding company ahead of a potential IPO in roughly five years
 topics: [cayman-holdco, ipo-structuring, adgm-spv, tax-efficiency, economic-substance, shareholders-agreement, transfer-pricing, legal-services-quote]
 decisions: [2026-06-03-set-up-cayman-holdco-now, 2026-06-03-opco-revenue-rolls-up-to-cayman]

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-08T08:24:48Z"
-parser_version: 5
+parser_version: 6
 summary: "First introduction call between Janus (Bonaventure Wong, with William Aitken of ACRS Capital) and David Brueckmann, a Frankfurt-based Permira services-deals partner, to explore European market entry and a capital/partnership path"
 topics: [investor-intro, building-operations-ai, europe-market-entry, energy-procurement, outcome-based-pricing, real-estate-operators, permira-portfolio, westbridge-partnership]
 decisions: []

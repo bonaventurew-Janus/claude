@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:45Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:46Z"
+parser_version: 6
 summary: "Bonaventure Wong, dialling in from the Dubai office room account just back from a Janus board meeting in Singapore, escalated service-level and facilities problems at Janus's WeWork Dubai office with WeWork's Ganesh Rao and community manager Salah Medhat"
 topics: [wework, office-services, meeting-room-noise, hvac-air-balancing, service-credits, vendor-escalation, dubai-office, lease-experience]
 decisions: [wework-meeting-room-credit-waiver, janus-wework-service-compensation-not-rent-reduction]
@@ -30,8 +30,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-digest_body_sha: 8bb3d9340e7b0500
-related: [wework]
+digest_body_sha: 52276c33af1a7bb1
 ---
 
 # WeWork Dubai Service Level and HVAC Escalation
@@ -82,7 +81,7 @@ Bonaventure Wong, dialling in from the Dubai office room account just back from 
 ## 🎯 This week
 
 - @bonaventure-wong Reassess WeWork service levels on Monday 2026-04-13, once pantry, coffee and community staffing are expected back to normal, and decide whether further compensation needs to be pursued.
-- @Salah Medhat WeWork expects its on-site community team and full service levels to be back in the building from Monday 2026-04-13, provided the ceasefire holds over the weekend. (raised by @salah-medhat)
+- Salah Medhat: WeWork expects its on-site community team and full service levels to be back in the building from Monday 2026-04-13, provided the ceasefire holds over the weekend. (raised by @salah-medhat)
 
 ## 🏔️ Long horizon
 

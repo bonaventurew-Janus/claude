@@ -14,7 +14,7 @@ dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:56Z"
-parser_version: 5
+parser_version: 6
 summary: "A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai office (joining on the shared 'jdg-cr01 DXB Office' room account) covering office networking, licensing, procurement governance, ownership boundaries and shadow IT"
 topics: [dubai-office-it, wework-network, microsoft-365-licensing, it-procurement, facilities-vs-it-ownership, shadow-it, leave-tracking-app, offshore-dev-infrastructure]
 decisions: [wework-dedicated-wifi-floor-8, no-petty-cash-weekly-batched-it-purchasing, hardware-inventory-owned-by-facilities, retire-inhouse-leave-app-for-slack-marketplace, it-signoff-gate-for-internal-software-builds, no-development-infrastructure-in-dubai-office]

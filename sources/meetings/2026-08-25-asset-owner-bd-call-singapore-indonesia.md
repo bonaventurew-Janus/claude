@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T13:05:00Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:18Z"
+parser_version: 6
 summary: "A business-development call between the Janus Digital side (unlabelled Speaker 1) and an external principal addressed as Michael (Speaker 2) who controls hotels, hospitals and a new private equity fund"
 topics: [business development, physical-world ai, singapore market entry, indonesia expansion, proof of concept, real estate and reits, private equity, outcome-based pricing]
 decisions: []
@@ -30,7 +30,7 @@ meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.55
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
-digest_body_sha: 61ce56f2857d2376
+digest_body_sha: a00bd7e9b5a1c07b
 ---
 
 # Asset Owner BD Call: Singapore and Indonesia Expansion
@@ -67,9 +67,9 @@ A business-development call between the Janus Digital side (unlabelled Speaker 1
 
 ## 🎯 This week
 
-- @Michael (external counterparty, Speaker 2) The counterparty flies back to the United States on Thursday and returns to Asia in about two weeks; both sides agreed to reconnect at that point.
-- @Janus Digital presenter (Speaker 1) The Janus Digital presenter stays based in Singapore for the next two weeks before moving to open the UK market, which is the window for any Singapore meetings.
-- @team Agree a reconnect meeting for when the counterparty is back in Asia, to pick up the Singapore and Indonesia threads.
+- Michael (external counterparty, Speaker 2): The counterparty flies back to the United States on Thursday and returns to Asia in about two weeks; both sides agreed to reconnect at that point.
+- Janus Digital presenter (Speaker 1): The Janus Digital presenter stays based in Singapore for the next two weeks before moving to open the UK market, which is the window for any Singapore meetings.
+- Team: Agree a reconnect meeting for when the counterparty is back in Asia, to pick up the Singapore and Indonesia threads.
 
 ## 🏔️ Long horizon
 

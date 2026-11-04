@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-28T08:19:29Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong (CEO) and Andrew Soane (Marketing) ran their weekly sync across three threads: go-to-market sequencing, the design-agency RFP, and whether Janus needs a CRM"
 topics: [go-to-market, singapore-market, roundhill-fairfax, design-agency-rfp, crm-decision, ai-native, iso-governance, market-readiness]
 decisions: [singapore-as-primary-market, gate-uk-expansion-on-michael-bruck-confirmation, design-agency-choice-delegated-with-three-quote-documentation, hold-crm-vendor-process-pending-ceo-marketing-session]

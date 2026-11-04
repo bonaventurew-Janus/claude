@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-25T08:21:17Z"
-parser_version: 5
+parser_version: 6
 summary: "Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London airport and taxi with the Dubai office room account"
 topics: [keppel contract novation, persagy to janus transition, aws cost optimisation, monitoring and reliability, iso security lockdown, platform and bim ownership, uk and singapore pipeline, training certification]
 decisions: [route-keppel-contract-transfer-through-joyce-and-brian, self-built-monitoring-instead-of-aws-cloudwatch, no-upfront-payment-on-cloud-commitment-plans, uk-spend-on-hold-fund-singapore-pocs, steve-owns-customer-facing-platform-and-bim-funnel, keppel-poc-as-reference-for-platform-ui-rebuild]

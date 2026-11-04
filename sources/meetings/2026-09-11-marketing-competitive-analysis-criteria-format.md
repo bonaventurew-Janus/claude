@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T13:37:05Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure and Andrew worked line by line through the competitor comparison Andrew circulated the previous day and rejected its current shape: a wordy, platform-style feature grid that reads like a SaaS checklist and leaves too much room for interpretation"
 topics: [competitive-analysis, sales-collateral, positioning, differentiation-criteria, agnostic-positioning, outcome-based-pricing, faq, physics-based-model]
 decisions: [reject-platform-style-competitor-feature-grid, six-differentiation-criteria-for-competitive-analysis, score-criteria-with-marks-not-prose, state-criteria-as-claims-not-questions, keep-criterion-definitions-internal-only, present-differentiation-as-positioning-graph, exclude-subjective-timelines-from-competitive-collateral, one-page-collateral-long-faq-on-website]

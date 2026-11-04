@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:43Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:08Z"
+parser_version: 6
 summary: "This recording is not a Janus internal meeting: it is a roughly 23 minute conference fireside chat at a \"Sustainable Business Summit\", captured on Joyce Woo's account"
 topics: [sustainability, climate-adaptation, esg-retreat, geopolitics, hospitality-industry, family-business-succession, ai-and-jobs, capital-markets]
 decisions: []

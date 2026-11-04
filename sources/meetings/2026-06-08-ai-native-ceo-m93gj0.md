@@ -13,15 +13,15 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:20:42Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:57Z"
+parser_version: 6
 summary: "Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and therefore one Fireflies speaker label)"
 topics: [prime-radiant-onboarding, knowledge-graph-ingest, claude-cowork, calendar-automation, keppel-certification, bim-digital-twin, sensor-provenance, leave-bot-handover]
 decisions: [selective-ingest-for-large-external-corpora, internal-tool-handover-is-a-one-page-install-guide]
 action_items_count: 3
 confidence_overall: medium
 original_title: AI Native - CEO
-related: [2026-06-01-ai-native-ceo, ai-native, keppel, prime-radiant, fireflies]
+related: [2026-06-01-ai-native-ceo]
 child_meetings: [2026-06-01-ai-native-ceo]
 people_review: pending
 speaker_resolution: inferred
@@ -33,8 +33,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
-reparse_requested: people-labels
-digest_body_sha: a516cffea633d391
+digest_body_sha: 6b708e6771262a22
 ---
 
 # AI Native CEO Onboarding and Keppel Scoping
@@ -52,7 +51,7 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 
 ## Decisions
 
-- [[selective-ingest-for-large-external-corpora]] — Ingest the PM/training corpus selectively, not wholesale
+- [[selective-ingest-for-large-external-corpora]] — Ingest the PM/training corpus selectively, not wholesale (confidence: medium)
 - [[internal-tool-handover-is-a-one-page-install-guide]] — Internal tool handover is a one-page install and config guide
 
 ## Action items
@@ -84,10 +83,10 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 
 ## 🎯 This week
 
-- @Jehad Altoutou / Michael Bruck (AI Office - shared speaker label) Once the backlog has finished ingesting, move Bonaventure's vault to stage two - connecting it to Monday.com task management and adding skills - probably after he is back from the Singapore office.
-- @Jehad Altoutou / Michael Bruck (AI Office - shared speaker label) Run the next day's session with the PM/training side covering three things: ingest their existing meetings and transcripts, connect Monday.com so projects can be driven through the AI and build project templates there, and work out how to extract the pertinent information from their large file directory without replicating it.
-- @Jehad Altoutou / Michael Bruck (AI Office - shared speaker label) Raise the internal branding and naming of the bot with Andrew on the 4pm call, since the current internal name collides with a Chinese carmaker's in-dash assistant. (raised by @bonaventure-wong)
-- @Jehad Altoutou / Michael Bruck (AI Office - shared speaker label) Test the Fireflies mobile app on a company Android handset to confirm whether the slow start-to-record behaviour is Android-specific, since the iOS app starts immediately. (raised by @bonaventure-wong)
+- Jehad Altoutou / Michael Bruck (AI Office - shared speaker label): Once the backlog has finished ingesting, move Bonaventure's vault to stage two - connecting it to Monday.com task management and adding skills - probably after he is back from the Singapore office.
+- Jehad Altoutou / Michael Bruck (AI Office - shared speaker label): Run the next day's session with the PM/training side covering three things: ingest their existing meetings and transcripts, connect Monday.com so projects can be driven through the AI and build project templates there, and work out how to extract the pertinent information from their large file directory without replicating it.
+- Jehad Altoutou / Michael Bruck (AI Office - shared speaker label): Raise the internal branding and naming of the bot with Andrew on the 4pm call, since the current internal name collides with a Chinese carmaker's in-dash assistant. (raised by @bonaventure-wong)
+- Jehad Altoutou / Michael Bruck (AI Office - shared speaker label): Test the Fireflies mobile app on a company Android handset to confirm whether the slow start-to-record behaviour is Android-specific, since the iOS app starts immediately. (raised by @bonaventure-wong)
 - @bonaventure-wong Talk to Rosa about where Keppel's internal discussion stands on getting Janus across to contract, and whether the certification and training materials must be in place first.
 
 ## 🏔️ Long horizon
@@ -129,6 +128,9 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 - [[claude-code]] — used to run the vault enrolment because it can execute shell commands
 - [[obsidian]] — vault front end; mobile sync needs a paid subscription and vault key
 - [[monday-com]] — stage two of the rollout - task management plus project templates
+- [[google-calendar]] — MCP connector used to reshuffle the Singapore travel week
+- [[plaud]] — raw transcripts dropped into the vault inbox for ingest
+- [[gmail]] — connector that would send the drafted note to the Town Hall organiser
 - [[arm]] — secure enclave in low-end chips proposed as the root of sensor provenance
 - [[azbil]] — Japanese building-management vendor whose existing sensors Keppel uses (transcribed 'Abyssal'/'Abzil'/'Asvil')
 - [[schneider-electric]] — prior building system where data was retyped by hand into a spreadsheet
@@ -149,6 +151,7 @@ Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Offic
 - Project: [[prime-radiant]] — state of the CEO vault and its rollout was the first half of the meeting
 - Vendor: [[keppel]] — prospective certification client; delivery split and contract sequencing discussed at length
 - Vendor: [[arm]] — proposed partner for hardware-rooted sensor provenance
+- Concept: [[data-provenance]] — central theme - manual entry today, certification as the current control, signed device identity as the target
 - Person: [[rosa-wu]] — named as holding the Keppel priorities and the internal contract discussion
 - Person: [[lysander-liu]] — named alongside Rosa as knowing the delivery priorities
 - Person: [[euclid-wong]] — named in the leave-bot handover disagreement and in the prioritisation ask

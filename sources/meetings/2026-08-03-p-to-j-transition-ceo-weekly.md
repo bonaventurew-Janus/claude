@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:52Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:14Z"
+parser_version: 6
 summary: "Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room"
 topics: [keppel contract novation, persagy to janus transition, cloud cost optimisation, monitoring and reliability, iso security lockdown, platform and bim ownership, uk and singapore pipeline, training certification]
 decisions: [route-keppel-contract-transfer-through-joyce-and-brian, self-built-monitoring-instead-of-aws-cloudwatch, no-upfront-payment-on-cloud-commitment-plans, uk-spend-on-hold-fund-singapore-pocs, steve-owns-customer-facing-platform-and-bim-funnel]
@@ -25,8 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 8b2737a05edb3938
-digest_body_sha: 80d2e6dd5d9d33c3
-related: [p-to-j-transition, persagy]
+digest_body_sha: 2c2054b60c2dff34
 ---
 
 # P to J Transition CEO Weekly
@@ -45,7 +44,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 ## Decisions
 
 - [[route-keppel-contract-transfer-through-joyce-and-brian]] — Route the Keppel contract transfer through Joyce and Brian, not lawyers
-- [[self-built-monitoring-instead-of-aws-cloudwatch]] — Build monitoring in-house instead of enabling AWS CloudWatch
+- [[self-built-monitoring-instead-of-aws-cloudwatch]] — Build monitoring in-house instead of enabling AWS CloudWatch (confidence: medium)
 - [[no-upfront-payment-on-cloud-commitment-plans]] — No upfront payment on any cloud commitment plan
 - [[uk-spend-on-hold-fund-singapore-pocs]] — Hold UK spend, fund Singapore PoCs
 - [[steve-owns-customer-facing-platform-and-bim-funnel]] — Steve owns the whole customer-facing platform and BIM onboarding funnel
@@ -130,7 +129,7 @@ Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (
 - @rosa-wu Execute the quick-win cloud cost reductions worth roughly US$2,000/month and work through the checklist of larger moves worth a further ~US$1,400/month.
 - @rosa-wu Complete the security lockdown work against ISO security notification requirements as one of the three infrastructure workstreams running this week.
 - @rosa-wu Extend the monitoring build into a fuller alerting system wired to Slack and review the shared architecture with the infrastructure team this week or next.
-- @Keppel Keppel's contact is working with her own legal group on how the agreement can be transferred, and is expected to come back with the procedure. (raised by @rosa-wu)
+- Keppel: Keppel's contact is working with her own legal group on how the agreement can be transferred, and is expected to come back with the procedure. (raised by @rosa-wu)
 
 ## 🏔️ Long horizon
 

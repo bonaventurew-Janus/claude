@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:19Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a real-estate/technical contact evaluating it on behalf of Richard (of LNR/Reuben brothers circle), who had floated taking a UK/Europe licence"
 topics: [janus-pitch, uk-market-entry, digital-twin, building-energy-optimization, outcome-based-pricing, data-sovereignty, go-to-market, family-office]
 decisions: []

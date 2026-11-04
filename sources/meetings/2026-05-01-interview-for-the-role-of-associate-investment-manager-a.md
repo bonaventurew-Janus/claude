@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:46:09Z"
-parser_version: 5
+parser_version: 6
 summary: "First-round interview for an Associate Investment Manager role with candidate Alwyn Zaw, conducted by the Janus interviewer (organizer Bonaventure Wong)"
 topics: [hiring, investment-manager-interview, proptech-ai, real-estate, m-and-a, capital-raising, ipo-strategy, outcome-based-pricing]
 decisions: []

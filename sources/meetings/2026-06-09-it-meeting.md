@@ -14,7 +14,7 @@ dept_scope: [it-ops, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-02T03:07:11Z"
-parser_version: 5
+parser_version: 6
 summary: "Monthly IT operations review between Bonaventure Wong and the Dubai IT team covering the Microsoft 365 renewal, the IT budget model, hardware procurement and subscription costs"
 topics: [m365-licensing, it-budget-model, hardware-procurement, device-management, subscription-review, security-perimeter, fireflies-reliability, onboarding]
 decisions: [m365-renewal-approved-by-finance-not-ceo, it-budget-built-from-per-seat-cost-and-headcount, retail-laptops-with-spare-over-enterprise-warranty]
@@ -31,7 +31,6 @@ meeting_qa_score: 0.84
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
-reparse_requested: people-labels
 digest_body_sha: 289d14ba94899761
 related: [microsoft-365]
 ---

@@ -13,22 +13,21 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:05:38Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:24Z"
+parser_version: 6
 summary: "Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream ahead of the October POC wave"
 topics: [bim-productisation, live-bim, digital-twin, self-serve-pipeline, engineer-certification, data-dictionary, revenue-streams, poc-pipeline]
 decisions: [bim-accuracy-before-operating-dashboards, position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents]
 action_items_count: 2
 confidence_overall: medium
 original_title: Platform CEO - Conference Room 8G
-related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank, bim-productisation]
+related: [2026-09-07-ceo-roundtable-poc-and-knowledge-bank]
 parent_meeting: 2026-09-07-ceo-roundtable-poc-and-knowledge-bank
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
 people_binding_sha: e16ad93b03d918cc
-reparse_requested: people-labels
-digest_body_sha: 4aea4dc8784965dd
+digest_body_sha: 0c430ef0d75dece1
 ---
 
 # CEO Platform Review: BIM Productisation Strategy
@@ -46,11 +45,11 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 
 ## Decisions
 
-- [[bim-accuracy-before-operating-dashboards]] — Build BIM accuracy first, dashboards second
-- [[position-bim-as-live-bim-through-operations]] — Position the offering as a live BIM covering design, construction and upgrade
-- [[position-janus-as-data-company-not-proptech]] — Position Janus as a data company, not proptech
-- [[own-component-library-not-3d-modelling]] — Own the component library and data dictionary, not the 3D modelling
-- [[functional-names-for-ai-agents]] — Give AI agents functional names, not human names
+- [[bim-accuracy-before-operating-dashboards]] — Build BIM accuracy first, dashboards second (confidence: medium)
+- [[position-bim-as-live-bim-through-operations]] — Position the offering as a live BIM covering design, construction and upgrade (confidence: medium)
+- [[position-janus-as-data-company-not-proptech]] — Position Janus as a data company, not proptech (confidence: medium)
+- [[own-component-library-not-3d-modelling]] — Own the component library and data dictionary, not the 3D modelling (confidence: medium)
+- [[functional-names-for-ai-agents]] — Give AI agents functional names, not human names (confidence: medium)
 
 ## Action items
 
@@ -75,9 +74,9 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 
 ## 🎯 This week
 
-- @Janus platform side (speaker unidentified) Introduce the platform data dictionary and component library to Steve at the session scheduled for the following day.
-- @team Ingest the existing Emma component library and data dictionary into Prime Radiant so the model can use it directly. (raised by @bonaventure-wong)
-- @team Capture the user stories and personas - building engineer, architect, security - that the persona-specific dashboards must serve.
+- Janus platform side (speaker unidentified): Introduce the platform data dictionary and component library to Steve at the session scheduled for the following day.
+- Team: Ingest the existing Emma component library and data dictionary into Prime Radiant so the model can use it directly. (raised by @bonaventure-wong)
+- Team: Capture the user stories and personas - building engineer, architect, security - that the persona-specific dashboards must serve.
 
 ## 🏔️ Long horizon
 

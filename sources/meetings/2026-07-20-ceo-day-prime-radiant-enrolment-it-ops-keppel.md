@@ -14,7 +14,7 @@ dept_scope: [ai-office, it-ops, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:28:00Z"
-parser_version: 5
+parser_version: 6
 summary: A continuous 240-minute Dubai boardroom capture spanning three distinct working sessions plus a long private lunch
 topics: [prime radiant enrolment, speaker attribution, knowledge confidence rating, endpoint security, privileged access, device procurement, monday-com rollout, keppel poc closure, production environment takeover, certification curriculum]
 decisions: [multi-source-corroboration-sets-task-confidence, meetings-stored-at-department-level-under-sources, meeting-recording-must-meet-singapore-data-residency, microsoft-defender-for-endpoint-over-third-party-edr, admin-by-request-self-approval-for-delivery-leads, monday-com-upgrade-to-pro-tier, monday-com-seat-for-every-employee, janus-takes-over-gen-production-environment-from-persagy, close-keppel-poc-separately-before-next-proposal, no-preparatory-work-with-steve-gray-until-he-formally-joins, keppel-as-white-label-technology-partner, prioritise-overseas-markets-over-uae, joyce-leads-singapore-proposal]

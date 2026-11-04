@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:22Z"
-parser_version: 5
+parser_version: 6
 summary: Bonaventure Wong and Ann Greed worked through setting up Xero and connecting the Airwallex bank feed and expense integration
 topics: [xero-setup, airwallex, bank-feed, finance-onboarding, permissions, singapore-entity]
 decisions: [2026-04-07-ann-greed-finance-role-access, 2026-04-07-ann-owns-xero-connection]

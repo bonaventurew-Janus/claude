@@ -9,25 +9,25 @@ attendees: [andrew-soane, rosa-wu, bonaventure-wong, euclid-wong, jdg-cr02]
 duration_min: 69
 fireflies_id: 01KT3B7X5EWCWMJ8DKX3C321Q5
 audience: department
-departments: [marketing, office-of-ceo, pm]
-dept_scope: [marketing, office-of-ceo, pm]
+departments: [office-of-ceo, marketing, pm]
+dept_scope: [office-of-ceo, marketing, pm]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-01T01:13:55Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:55Z"
+parser_version: 6
 summary: "Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client presentation to Tom France, the Fairfax portfolio manager, who had offered next Monday or next Wednesday"
 topics: [round-hill-capital, fairfax, pitch-deck, rental-premium, predictive-maintenance, dynamic-pricing, energy-arbitrage, uk-proptech]
 decisions: [reposition-fairfax-deck-on-deliverable-today-value, drop-digital-twin-showcase-from-fairfax-pitch, position-janus-model-as-data-agnostic-not-data-provider, platform-integration-included-in-standard-onboarding]
 action_items_count: 9
 confidence_overall: medium
 original_title: Round Hill Capital next steps
-related: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-20-round-hill-capital-manchester-pitch-prep, round-hill, fairfax, round-hill-capital]
+related: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-04-20-round-hill-capital-manchester-pitch-prep]
 child_meetings: [2026-06-05-round-hill-fairfax-revised-deck, 2026-06-10-round-hill-fairfax-noi-proposal-review]
 people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Andrew Soane]
 people_binding_sha: 8f4c4097de7b5ea2
-digest_body_sha: ceb94f5e47c6e70e
+digest_body_sha: a719bf1e41c5ad2b
 ---
 
 # Round Hill Fairfax Pitch Deck Review
@@ -46,9 +46,9 @@ Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / 
 ## Decisions
 
 - [[reposition-fairfax-deck-on-deliverable-today-value]] — Lead the Fairfax deck with value Janus can deliver today
-- [[drop-digital-twin-showcase-from-fairfax-pitch]] — Cut the digital twin showcase from the Fairfax pitch
-- [[position-janus-model-as-data-agnostic-not-data-provider]] — Position the Janus model as data-agnostic, not as a data provider
-- [[platform-integration-included-in-standard-onboarding]] — Integrate with an existing client platform at no extra setup cost
+- [[drop-digital-twin-showcase-from-fairfax-pitch]] — Cut the digital twin showcase from the Fairfax pitch (confidence: medium)
+- [[position-janus-model-as-data-agnostic-not-data-provider]] — Position the Janus model as data-agnostic, not as a data provider (confidence: medium)
+- [[platform-integration-included-in-standard-onboarding]] — Integrate with an existing client platform at no extra setup cost (confidence: medium)
 
 ## Action items
 
@@ -136,9 +136,9 @@ Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / 
 
 ## 🎯 This week
 
-- @Andrew Soane and Rosa Wu Agree who presents which parts of the Round Hill call before the 10 June meeting; the question was raised at the start of this review and never closed. (speaker unconfirmed)
+- Andrew Soane and Rosa Wu: Agree who presents which parts of the Round Hill call before the 10 June meeting; the question was raised at the start of this review and never closed. (speaker unconfirmed)
 - @rosa-wu Decide whether to join the 10 June Round Hill presentation in person; Andrew wants to introduce her to Tom France but has made attendance optional. (speaker unconfirmed)
-- @Andrew Soane and Rosa Wu Add the additional client questions surfaced during this review to the deck's topic-grouped question set that Rosa has already built. (speaker unconfirmed)
+- Andrew Soane and Rosa Wu: Add the additional client questions surfaced during this review to the deck's topic-grouped question set that Rosa has already built. (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
@@ -201,6 +201,9 @@ Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / 
 - Project: [[round-hill-capital-pitch]] — the deck reviewed is the Round Hill pitch material
 - Vendor: [[round-hill-capital]] — the client being pitched; their asset, data and pricing were reviewed throughout
 - Person: [[tom-france]] — portfolio manager of the Fairfax project at Round Hill Capital; proposed the meeting dates and is the audience for the deck
+- Concept: [[digital-twin]] — explicitly scoped as a maintenance product and cut from the retail leasing pitch
+- Concept: [[real-time-noi-reporting]] — adopted as the replacement narrative for the unquantifiable OPEX and NOI claims on slide C1
+- Concept: [[predictive-maintenance]] — the core deliverable-today capability the restructured deck now leads with
 - Decision: [[position-janus-on-real-time-noi]] — prior positioning decision reinforced by the C1 slide rework
 - Decision: [[frame-unverified-claims-as-industry-benchmarks]] — prior decision directly relevant to the unsourced 18.1% OPEX ratio challenged in this review
 

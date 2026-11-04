@@ -15,7 +15,7 @@ sensitivity: dept
 sensitivity_reason: "CEO briefing of incoming Singapore market lead covering company progress, fundraising pipeline, and hiring strategy — business-confidential, no personal salary or private data."
 task_tracker: none
 parsed_at: "2026-06-04T13:46:08Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong briefed Joyce Woo (joining the company full-time the following Monday, moving from her prior shareholding to lead the Singapore market and secure funding) on company progress: ISO consultant Simon is now onboard documenting processes toward an ISO 9001 foundation, with the ambition of becoming the technology partner for real-time ISO auditing rather than just an ISO user."
 topics: [singapore-gtm, iso-9001, real-time-auditing, fundraising, hiring, marketing-content, agentic-ai, ecosystem-partners]
 decisions: [2026-04-29-one-client-at-a-time, 2026-04-29-keppel-first-capitaland-later, 2026-04-29-joyce-leads-funding-followups]

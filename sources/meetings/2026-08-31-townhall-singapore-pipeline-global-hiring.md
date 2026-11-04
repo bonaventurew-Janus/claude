@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:23Z"
-parser_version: 5
+parser_version: 6
 summary: "Company-wide townhall run from Singapore by the CEO, with the Dubai office joining on a room account"
 topics: [apac-pipeline, pag-keppel-oue, poc-positioning, market-sequencing, recruiting-pipeline, global-payroll, prime-radiant-rollout, certification-programme]
 decisions: [market-sequence-london-malaysia-spain-after-singapore, poc-positioned-as-client-owned-not-janus-owned, head-of-commercial-sourced-from-transformation-consultancies, roundtable-kept-as-general-industry-conversation, stop-paying-for-linkedin-job-posts]

@@ -13,15 +13,15 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:42Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:08Z"
+parser_version: 6
 summary: "A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's pending arrival, the Keppel POC close-out, the partnership model and the Dubai operations-and-reliability plan"
 topics: [keppel poc closure, janus as the engine positioning, steve onboarding, operations and reliability plan, production environment takeover, keppel partnership model, faq knowledge capture, speaker attribution defect]
 decisions: [close-keppel-poc-separately-before-next-proposal, no-work-with-steve-until-he-formally-joins]
 action_items_count: 4
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, keppel, persagy]
+related: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 child_meetings: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-p-to-j-transition-ceo-weekly]
 people_review: clear
 speaker_resolution: labelled
@@ -32,7 +32,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.87
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_status: awaiting-curator
-digest_body_sha: 2f981e0195ae0aab
+digest_body_sha: b77431c8e167d9c4
 ---
 
 # P to J CEO Weekly - Keppel Engine Positioning
@@ -50,8 +50,8 @@ A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's 
 
 ## Decisions
 
-- [[close-keppel-poc-separately-before-next-proposal]] — Close the current Keppel POC as a separate engagement before opening the next proposal
-- [[no-work-with-steve-until-he-formally-joins]] — Give Steve no work until he has resigned and formally joined
+- [[close-keppel-poc-separately-before-next-proposal]] — Close the current Keppel POC as a separate engagement before opening the next proposal (confidence: medium)
+- [[no-work-with-steve-until-he-formally-joins]] — Give Steve no work until he has resigned and formally joined (confidence: medium)
 
 ## Action items
 
@@ -95,9 +95,9 @@ A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's 
 ## 🎯 This week
 
 - @bonaventure-wong Hold the scheduled call with Steve the next day, aimed at getting Janus to a state where he can be immediately useful when he arrives rather than assigning him work now.
-- @Keppel account team Close the current Keppel POC within the next two weeks, working through the outstanding Keppel feedback that still has to be understood.
-- @Keppel account team Set up the working session on the next Keppel phase with John Austin on infrastructure security and compliance for last-mile delivery, alongside the delivery team.
-- @Keppel account team Pull a list of FAQs out of the recorded client calls so Emma McCall can see which questions keep repeating and what is missing from the material.
+- Keppel account team: Close the current Keppel POC within the next two weeks, working through the outstanding Keppel feedback that still has to be understood.
+- Keppel account team: Set up the working session on the next Keppel phase with John Austin on infrastructure security and compliance for last-mile delivery, alongside the delivery team.
+- Keppel account team: Pull a list of FAQs out of the recorded client calls so Emma McCall can see which questions keep repeating and what is missing from the material.
 
 ## 🏔️ Long horizon
 

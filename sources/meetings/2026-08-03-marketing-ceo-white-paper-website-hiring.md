@@ -9,12 +9,12 @@ attendees: [bonaventure-wong, andrew-soane, jdg-cr02]
 duration_min: 46.67
 fireflies_id: 01KYGEBCQXVGJ4NMAJE16TEXN1
 audience: department
-departments: [marketing, office-of-ceo]
-dept_scope: [marketing, office-of-ceo]
+departments: [office-of-ceo, marketing]
+dept_scope: [office-of-ceo, marketing]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T01:23:50Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:13Z"
+parser_version: 6
 summary: "Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams"
 topics: [investor white paper, case study anonymisation, market positioning, candidate screening, marketing hiring, singapore roundtable, website launch, fundraising, certification programme]
 decisions: [single-unified-candidate-screening-process, white-paper-drop-pag-wanda-case-study, position-as-domain-specialist-not-platform-builder, move-joyce-woo-to-investor-relations, certification-mandatory-singapore-pilot]
@@ -25,7 +25,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 523a51fccf7a80a1
-digest_body_sha: 91e491869674542e
+digest_body_sha: e5ebe9960a2854ad
 ---
 
 # CEO-Marketing Sync: White Paper, Website, Hiring
@@ -44,10 +44,10 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 ## Decisions
 
 - [[single-unified-candidate-screening-process]] — Re-screen all marketing candidates through one unified process
-- [[white-paper-drop-pag-wanda-case-study]] — Rewrite the white paper case study away from the PAG-Wanda deal
+- [[white-paper-drop-pag-wanda-case-study]] — Rewrite the white paper case study away from the PAG-Wanda deal (confidence: medium)
 - [[position-as-domain-specialist-not-platform-builder]] — Position Janus as a domain specialist, not a generalist platform
 - [[move-joyce-woo-to-investor-relations]] — Move Joyce Woo from CEO role to investor relations
-- [[certification-mandatory-singapore-pilot]] — Pilot the certification programme in Singapore and make it mandatory
+- [[certification-mandatory-singapore-pilot]] — Pilot the certification programme in Singapore and make it mandatory (confidence: medium)
 
 ## Action items
 
@@ -119,10 +119,10 @@ Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and
 
 - @andrew-soane Lock the roundtable topic this week and begin issuing invitations, staying ahead of the roughly six-week runway to the event on the 17th.
 - @andrew-soane Keep the website build as the top priority and strengthen the AI-model section in response to Joyce's feedback, without letting the extra depth delay launch.
-- @Bonaventure Wong Work through the London meeting block - the head of the King's Cross development, Pinnacle, the Hyde group, the owner of the Sheraton tower in Knightsbridge, and Richard and Jamie - to open up the UK. (speaker unconfirmed)
+- Bonaventure Wong: Work through the London meeting block - the head of the King's Cross development, Pinnacle, the Hyde group, the owner of the Sheraton tower in Knightsbridge, and Richard and Jamie - to open up the UK. (speaker unconfirmed)
 - @andrew-soane Write up what he wants to achieve on the ground in Singapore towards the end of this week or early next week, so he and Bonaventure can align the trip objectives.
-- @Bonaventure Wong Wait for Joyce's confirmation on the Singapore meeting schedule, then work out how to get Andrew out there alongside him rather than shadowing Joyce. (speaker unconfirmed)
-- @team Revisit Andrew's Singapore travel dates on Monday or next week, once Bonaventure is back in town and his own schedule is clear. (raised by @andrew-soane)
+- Bonaventure Wong: Wait for Joyce's confirmation on the Singapore meeting schedule, then work out how to get Andrew out there alongside him rather than shadowing Joyce. (speaker unconfirmed)
+- Team: Revisit Andrew's Singapore travel dates on Monday or next week, once Bonaventure is back in town and his own schedule is clear. (raised by @andrew-soane)
 
 ## 🏔️ Long horizon
 

@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-10-01T01:13:46Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and Andrew Soane walked through the two halves of the combined ADIA / Wanda pitch pack: the Persagy engineering deck (digital twin, system integration, AI agents, 90-day build) that Rosa prepared, and the Janus layer deck that Andrew generated with Claude"
 topics: [adia-wanda-pitch, investment-committee-positioning, capital-valuation-uplift, esg-reporting, persagy-janus-boundary, deck-production, marketing-resourcing, building-ontology]
 decisions: [present-900m-as-capital-uplift, persagy-operating-layer-janus-financial-layer, target-investment-committee-not-board, janus-first-persagy-appendix-pack-order, withhold-listing-multiple-from-adia-pack, anchor-esg-claim-on-verified-audited-data]
@@ -27,7 +27,6 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rosa]
 people_binding_sha: d8489261db30b018
-reparse_requested: people-labels
 digest_body_sha: a6be716786804643
 ---
 

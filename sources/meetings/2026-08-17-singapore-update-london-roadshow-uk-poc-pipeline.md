@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-14T13:48:01Z"
-parser_version: 5
+parser_version: 6
 summary: Bonaventure gave Joyce a readout of the London roadshow before returning to the UK to finalise due diligence with three investors
 topics: [uk-market-entry, investor-pipeline, poc-strategy, retrofit-financing, commercial-hiring, competitive-landscape, keppel, university-partnerships]
 decisions: [take-fast-cheque-as-personal-investment-to-stay-neutral, drop-ivan-as-commercial-candidate]

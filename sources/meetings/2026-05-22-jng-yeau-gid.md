@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
-parser_version: 5
+parser_version: 6
 summary: "Andrew Soane raised four concerns about Bonaventure Wong's V3 brand 'message house' document"
 topics: [brand-strategy, message-house, ai-model-positioning, esg-pillar, proptech-verticals, market-entry, singapore, platform-naming]
 decisions: [2026-05-22-ai-model-at-brand-apex, 2026-05-22-esg-its-own-pillar, 2026-05-22-brand-before-platform-rename, 2026-05-22-register-singapore-name-first]

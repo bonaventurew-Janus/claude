@@ -14,7 +14,7 @@ dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-11T09:06:23Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been pencilled in for 17 September"
 topics: [singapore-roundtable, event-planning, ai-readiness-positioning, invite-list-tiering, run-of-show, endura-partnership, keppel, lp-ai-demand]
 decisions: [singapore-roundtable-rescheduled-to-october, roundtable-moderated-run-of-show, roundtable-theme-ai-readiness-not-climate, roundtable-tiered-invite-list]

@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T08:17:58Z"
-parser_version: 5
+parser_version: 6
 summary: "A 64-minute exploratory call between Bonaventure Wong (dialling in from the Janus Dubai office) and Steve Gray, the external candidate he is courting for a Chief Platform Officer role"
 topics: [chief-platform-officer-hire, outcome-based-pricing, hidden-data-correlations, keppel, singapore-market-entry, real-estate-ai-platform, engineer-marketplace, regulatory-reporting]
 decisions: [janus-does-not-sell-or-lease-client-properties, keppel-depth-over-short-term-revenue, free-platform-for-full-portfolio-onboarding, push-regulators-to-continuous-verified-reporting]

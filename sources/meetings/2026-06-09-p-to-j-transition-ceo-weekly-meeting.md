@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-27T13:17:27Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard built for the Fairfax fund, the IT/OT ontology platform being built by the product team, and the state of the Keppel POC"
 topics: [Keppel POC extension and counter-proposal, Johnson Controls benchmarking and differentiation, NOI transparency dashboard for Fairfax, IT/OT ontology platform and July demo, ARM agent-controlled devices collaboration, Singapore POC pipeline and investor introductions, UK visa route and August relocation, UK investment deck and chairman review]
 decisions: [keppel-poc-extension-counter-not-commit, multiple-discrete-pocs-over-single-open-poc, uk-visa-six-month-route]

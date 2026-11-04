@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-09-28T13:36:26Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:44Z"
+parser_version: 6
 summary: "First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with external candidate Brian Mort, who is Dubai-based at the DIFC AI campus"
 topics: [cco-hiring, candidate-assessment, outcome-based-pricing, market-by-market-spv, digital-twin-bim, capital-structure, partner-strategy, ai-native-operating-model]
 decisions: [no-revenue-share-with-large-technology-partners, fund-market-expansion-through-local-spvs-not-vc-rounds, citizen-only-staffing-in-every-market, retire-per-project-delivery-team-and-poc-model, outcome-based-thirty-percent-delta-pricing]
@@ -25,9 +25,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 4906648643ece88d
-reparse_requested: people-labels
-digest_body_sha: 255fd5ddf9751c9d
-related: [difc]
+digest_body_sha: ad17f1381b2b1a24
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round)
@@ -48,7 +46,7 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - [[no-revenue-share-with-large-technology-partners]] — Partner with incumbent technology vendors as introducers, not revenue-share partners
 - [[fund-market-expansion-through-local-spvs-not-vc-rounds]] — Fund expansion through per-market working capital instead of dilutive VC rounds
 - [[citizen-only-staffing-in-every-market]] — Staff every market entirely with citizens of that country
-- [[retire-per-project-delivery-team-and-poc-model]] — Stop running per-project delivery teams and full proof-of-concept engagements
+- [[retire-per-project-delivery-team-and-poc-model]] — Stop running per-project delivery teams and full proof-of-concept engagements (confidence: medium)
 - [[outcome-based-thirty-percent-delta-pricing]] — Price on 30% of the savings Delta with a no-profit recovery cost fee
 
 ## Action items
@@ -65,8 +63,8 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 
 ## 🎯 This week
 
-- @Brian Mort Brian Mort digests the company material from this session and comes back with further questions for the second round. (raised by @bonaventure-wong)
-- @Bonaventure Wong / Brian Mort Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. (raised by @brian-mort)
+- Brian Mort: Brian Mort digests the company material from this session and comes back with further questions for the second round. (raised by @bonaventure-wong)
+- Bonaventure Wong / Brian Mort: Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. (raised by @brian-mort)
 
 ## 🏔️ Long horizon
 

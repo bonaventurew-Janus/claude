@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-27T13:17:29.216282+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-bruck
-sources: [2026-06-11-meeting-discussion-with-jon, sources/meetings/2026-06-11-meeting-discussion-with-jon.md]
+sources: [2026-06-11-meeting-discussion-with-jon, sources/meetings/2026-06-11-meeting-discussion-with-jon.md, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
 related: [2026-06-11-meeting-discussion-with-jon, twenty, attio, salesforce]
 ---
 
@@ -37,3 +37,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 ## Sources
 
 - [[2026-06-11-meeting-discussion-with-jon]]
+- [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] (2026-06-11): raised again

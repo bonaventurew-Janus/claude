@@ -9,25 +9,25 @@ attendees: [rosa-wu, jdg-cr02, bonaventure-wong, euclid-wong]
 duration_min: 60
 fireflies_id: 01KSFG2FDZZB4DE9SQM43V1T9K
 audience: department
-departments: [ai-office, iso, office-of-ceo, pm, training]
-dept_scope: [ai-office, iso, office-of-ceo, pm, training]
+departments: [office-of-ceo, ai-office, iso, training, pm]
+dept_scope: [office-of-ceo, ai-office, iso, training, pm]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-01T01:13:50Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:17:53Z"
+parser_version: 6
 summary: Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call
 topics: [keppel-poc, persagy transition, ai-native ontology, iso certification, ic pitch deck, wanda pilot, certification programme, cap rate research]
 decisions: [run-keppel-workshop-regardless-of-sponsor-support, sequence-ai-native-rollout-certification-then-marketing, scope-bim-programme-as-certification-not-training, fix-naming-conventions-before-iso-application, china-operating-layer-persagy-ic-layer-janus, present-operating-data-as-audited-not-self-reported, drop-named-institutions-and-first-mover-claim-from-ic-deck]
 action_items_count: 6
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, keppel-poc, persagy]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
 parent_meeting: 2026-05-19-p-to-j-transition-ceo-weekly-meeting
 people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: 8e77dcc79d748aae
-digest_body_sha: 7363a1fad2f6301b
+digest_body_sha: 30d8c5b2818b1169
 ---
 
 # P to J CEO Weekly: Keppel POC and IC Deck
@@ -112,8 +112,8 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 ## 🎯 This week
 
 - @rosa-wu Run Friday's Beijing client visit: start at the Persagy office in the morning and finish at Tongzhou Wanda Plaza, where Wanda's project building manager hosts an 11:00-13:00 window for a roughly 40-minute tour, with the project manager and project consultant introducing the platform, lunch flexed before or after, and a prepared backup route if a government inspection lands on the day.
-- @Dubai and Beijing group Meet at 08:30 on Friday at the Renaissance hotel and travel to the site together rather than separately, because the venue is hard to find on foot; Stanley is expected to drive and Joyce Woo is staying at the same hotel.
-- @jdg-cr02 DXB Office (unidentified Dubai room speaker) Hold the ISO alignment meeting with Simon within the hour after this call to confirm both sides are on the same track on naming conventions and documentation fundamentals before any certification application.
+- Dubai and Beijing group: Meet at 08:30 on Friday at the Renaissance hotel and travel to the site together rather than separately, because the venue is hard to find on foot; Stanley is expected to drive and Joyce Woo is staying at the same hotel.
+- jdg-cr02 DXB Office (unidentified Dubai room speaker): Hold the ISO alignment meeting with Simon within the hour after this call to confirm both sides are on the same track on naming conventions and documentation fundamentals before any certification application.
 - @rosa-wu Take the workflow-automation conversation directly to Jehad Altoutou and Michael Bruck rather than routing it through Simon, while the Obsidian knowledge base is being built out.
 
 ## 🏔️ Long horizon
@@ -147,7 +147,7 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 
 ## Blockers
 
-- The ISO certification application is being held until naming conventions and other documentation fundamentals are sorted out, even though the existing documentation has been judged sufficient. (blocks: iso-certification)
+- The ISO certification application is being held until naming conventions and other documentation fundamentals are sorted out, even though the existing documentation has been judged sufficient. (blocks: [[iso-certification]])
 - The Keppel workshop risks being attended only by the ground team because Wong Liang Kit's sponsorship is no longer assured, and no alternative high-level Keppel contact has been secured. (blocks: [[keppel-poc]])
 - Configuration work cannot be carried out on Keppel's live system, so a separate training environment has to be built before certification content can be practised on it. (blocks: [[training-environment]]; owner: @rosa-wu)
 - The deck's valuation and savings calculations cannot be finalised until the China retail cap-rate research is redone, because every dependent figure is built on the current 5-7% assumption. (blocks: [[adia-wanda-pitch]])
@@ -176,6 +176,7 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - Project: [[keppel-poc]] — POC end date of 30 June, workshop scheduling and the sponsorship risk occupied roughly a quarter of the call
 - Project: [[wanda-pilot]] — the Tongzhou pilot is the live proof point behind the deck and the destination of Friday's client visit
 - Project: [[adia-wanda-pitch]] — IC-level pitch deck reviewed slide by slide for roughly thirty minutes; project match inferred from the deck's Wanda pilot and IC-layer content
+- Project: [[iso-certification]] — application deliberately held pending naming conventions and documentation fundamentals
 - Project: [[certification-programme]] — named as the first AI-native workstream, starting from the BIM onboarding phase
 - Project: [[training-environment]] — being built because configuration cannot be done on the live Keppel system
 - Project: [[capital-land-poc]] — CapitaLand named as the fallback route if Keppel declines after the POC
@@ -185,6 +186,7 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - Vendor: [[wanda]] — host of Friday's site visit and of the live pilot underpinning the deck
 - Vendor: [[capitaland]] — fallback route into the Temasek estate; 70-plus mainland malls controlled from Singapore through a trust
 - Vendor: [[temasek]] — named as the real end client behind Mapletree, Keppel Land and CapitaLand
+- Vendor: [[monetary-authority-of-singapore]] — signalled it would sponsor Janus if financial data is driven to REIT level
 - Person: [[dr-jiang]] — source of the AI-native ontology briefing and the CapitaLand suggestion; wants Janus's technical team to learn the new structure from him
 - Person: [[michael-bruck]] — named as the recipient of the ontology materials and as AI Office support for the certification workstream and workflow automation
 - Person: [[jehad-altoutou]] — named with Michael Bruck as the direct route for workflow automation instead of the ISO consultant

@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-07T13:04:58Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:16Z"
+parser_version: 6
 summary: "This was a 1-minute recording of a call between Bonaventure Wong, Andrew Soane, and a third participant (jdg-cr02@janusd.com) that did not connect"
 topics: [connection-failure]
 decisions: []

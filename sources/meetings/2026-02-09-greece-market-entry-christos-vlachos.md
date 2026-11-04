@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-09-26T08:27:20Z"
-parser_version: 5
+parser_version: 6
 summary: "Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and sound him out as a local partner or investor introducer for a Greek market entry after Ramadan, sequenced with a planned UK trip"
 topics: [greece-market-entry, market-expansion-pipeline, ownership-restructure, common-law-ip-domicile, asset-value-uplift, outcome-based-pricing, per-market-sovereignty, uk-compliance-deadline]
 decisions: [lippo-group-client-not-partner, ip-in-common-law-jurisdiction, independent-per-market-model-deployment, family-office-franchise-market-entry-model]

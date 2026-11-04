@@ -14,7 +14,7 @@ dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-06-04T13:35:20Z"
-parser_version: 5
+parser_version: 6
 summary: Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition
 topics: [iso-process-mapping, training-environment, hiring, singapore-transition, uae-market, poc-reporting, infrastructure-cost, investor-visit]
 decisions: [2026-05-19-iso-start-with-one-sample-flow, 2026-05-19-refocus-headcount-on-singapore]

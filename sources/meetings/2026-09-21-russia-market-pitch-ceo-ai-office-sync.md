@@ -13,8 +13,8 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-10-08T08:06:18Z"
-parser_version: 5
+parsed_at: "2026-11-04T13:18:28Z"
+parser_version: 6
 summary: Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of ambient travel and dinner audio
 topics: [russia-market-entry, platform-pitch, value-share-pricing, prime-radiant, certification-programme, ip-bank, ai-cost-discipline, engineering-hiring]
 decisions: [russia-entry-via-three-building-discovery, per-market-local-model-and-entity, role-based-certification-over-generic-training, cheapest-capable-model-for-scheduled-runs]
@@ -31,7 +31,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: person_merge
 meeting_qa_status: awaiting-curator
-digest_body_sha: 66368c48d6a8ebf4
+digest_body_sha: 614ef3c692ee9968
 ---
 
 # Russia Market Pitch and CEO AI Office Sync
@@ -50,9 +50,9 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 ## Decisions
 
 - [[russia-entry-via-three-building-discovery]] — Enter Russia through a three-building discovery, not a commercial rollout
-- [[per-market-local-model-and-entity]] — Run a localised model instance and a local legal entity in every market
-- [[role-based-certification-over-generic-training]] — Certify client engineers by role rather than run generic training
-- [[cheapest-capable-model-for-scheduled-runs]] — Run scheduled and simple AI jobs on the cheapest capable model
+- [[per-market-local-model-and-entity]] — Run a localised model instance and a local legal entity in every market (confidence: medium)
+- [[role-based-certification-over-generic-training]] — Certify client engineers by role rather than run generic training (confidence: medium)
+- [[cheapest-capable-model-for-scheduled-runs]] — Run scheduled and simple AI jobs on the cheapest capable model (confidence: medium)
 
 ## Action items
 
@@ -132,9 +132,9 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 
 ## 🎯 This week
 
-- @Michael Interview the Indonesian payments engineer, the twenty-year-experience candidate put forward by Jono, on 22 September. (speaker unconfirmed)
-- @Michael Attend the Cortex launch and AI summit at the Dusit Thani in Dubai on Friday to see how their automatic model-routing layer works. (speaker unconfirmed)
-- @Emma Start the trial of the certification programme built on the certification instance of Prime Radiant. (raised by @bonaventure-wong) (speaker unconfirmed)
+- Michael: Interview the Indonesian payments engineer, the twenty-year-experience candidate put forward by Jono, on 22 September. (speaker unconfirmed)
+- Michael: Attend the Cortex launch and AI summit at the Dusit Thani in Dubai on Friday to see how their automatic model-routing layer works. (speaker unconfirmed)
+- Emma: Start the trial of the certification programme built on the certification instance of Prime Radiant. (raised by @bonaventure-wong) (speaker unconfirmed)
 
 ## 🏔️ Long horizon
 
