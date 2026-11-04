@@ -34,6 +34,7 @@ meeting_qa_blocked_on: "ambiguous_source, missing_transcript, person_merge"
 fact_checked_at: 2026-11-04
 fact_checked_claims: 12
 digest_body_sha: 6beca1d1a1601b98
+related: [cursor]
 ---
 
 # Always-On Agent Architecture Lecture

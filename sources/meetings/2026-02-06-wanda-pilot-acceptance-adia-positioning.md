@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 digest_body_sha: 00b7ff9888a8211a
+related: [wanda-pilot, adia, persagy, wanda]
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning

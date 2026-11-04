@@ -21,7 +21,7 @@ decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-
 action_items_count: 6
 confidence_overall: medium
 original_title: CEO RoundTable
-related: [2026-09-14-ceo-roundtable]
+related: [2026-09-14-ceo-roundtable, keppel]
 child_meetings: [2026-09-14-ceo-roundtable]
 people_review: pending
 speaker_resolution: unresolved

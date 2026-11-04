@@ -7,7 +7,7 @@ updated: 2026-09-24
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin]
+sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-09-01-p-to-j-transition-ceo-weekly, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-06-11-meeting-discussion-with-jon, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,4 @@ London-based (a London POC ask to Blackstone was specifically framed as landing 
 - [[2026-05-11-meetingdiscussion-with-jon-austin-online]] — `sources/meetings/2026-05-11-meetingdiscussion-with-jon-austin-online.md`
 - [[2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
 - [[2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
+- [[2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`

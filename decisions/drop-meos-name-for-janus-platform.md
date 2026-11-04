@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-28-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [meos]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

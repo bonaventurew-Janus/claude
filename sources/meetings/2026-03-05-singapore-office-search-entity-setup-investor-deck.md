@@ -21,7 +21,7 @@ decisions: [singapore-as-temporary-remote-bridge, singapore-office-sized-for-ten
 action_items_count: 8
 confidence_overall: medium
 original_title: Singapore meeting
-related: [2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-01-30-citadel-cdd-janus-digital-singapore]
+related: [2026-03-01-regional-crisis-business-continuity-singapore-base, 2026-01-30-citadel-cdd-janus-digital-singapore, singapore-market-entry]
 parent_meeting: 2026-03-01-emergency-meeting
 people_review: clear
 speaker_resolution: labelled

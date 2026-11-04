@@ -10,7 +10,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [key-account-management]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

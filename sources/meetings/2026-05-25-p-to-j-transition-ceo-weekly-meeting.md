@@ -21,7 +21,7 @@ decisions: [run-keppel-workshop-regardless-of-sponsor-support, sequence-ai-nativ
 action_items_count: 6
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting]
+related: [2026-05-19-p-to-j-transition-ceo-weekly-meeting, keppel-poc, persagy]
 parent_meeting: 2026-05-19-p-to-j-transition-ceo-weekly-meeting
 people_review: pending
 speaker_resolution: labelled

@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: simon-phillips-druul
 sources: [2026-06-10-druul-creative-presentation]
-related: [druul-creative-brand-project, ai-era-defensibility-shifts-from-patents-to-knowledge, apply-ai-to-owned-assets-over-buying-ai-companies, ai-tool-fluency-is-the-real-constraint]
+related: [druul-creative-brand-project, ai-era-defensibility-shifts-from-patents-to-knowledge, apply-ai-to-owned-assets-over-buying-ai-companies, ai-tool-fluency-is-the-real-constraint, druul]
 confidence: high
 ---
 

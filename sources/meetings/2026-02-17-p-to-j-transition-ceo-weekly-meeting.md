@@ -34,6 +34,7 @@ meeting_qa_score: 0.86
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
 reparse_requested: people-labels
 digest_body_sha: 97df5309e5d2bae7
+related: [p-to-j-transition, persagy]
 ---
 
 # P-to-J Transition CEO Weekly

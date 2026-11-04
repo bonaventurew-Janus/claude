@@ -32,6 +32,7 @@ meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
 digest_body_sha: 62542c9f695b6c9d
+related: [dwek, greystar]
 ---
 
 # Dwek Partnership and UK Investment Pitch

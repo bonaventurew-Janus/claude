@@ -32,6 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.72
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 digest_body_sha: 6dc28bbcac903a1e
+related: [p-to-j-transition, persagy]
 ---
 
 # P to J Transition CEO Weekly

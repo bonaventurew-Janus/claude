@@ -21,7 +21,7 @@ decisions: [sell-singapore-and-uk-not-dubai, gemini-default-claude-for-external-
 action_items_count: 5
 confidence_overall: medium
 original_title: Townhall
-related: [2026-05-25-pj-meeting]
+related: [2026-05-25-pj-meeting, singapore-launch]
 child_meetings: [2026-05-25-pj-meeting]
 people_review: pending
 speaker_resolution: unresolved

@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-09-it-meeting, 2026-06-15-catchup-grey-b, 2026-06-17-it-meeting]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-09-it-meeting, 2026-06-15-catchup-grey-b, 2026-06-17-it-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -64,3 +64,5 @@ As of 2026-08-10, the IT/Operations team was expected to start reporting to him 
   - Evidence: - Settle the data custody model: Janus already holds high-value client property data, the incoming CTO comes from banking core infrastructure for security and governance, and the o
 - [[2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`
   - Evidence: ar DWTC commitment) and a cheaper 12-month Thailand or Malaysia bridge site - because the incoming CTO needs a target architecture to rebuild the platform UI by year end at roughly
+- [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+  - Evidence: y hired Janus-employed, English-fluent liaison seconded to the team to interface with the incoming CTO or DevOps lead. - Remote DevOps access: unresolved. Shipping a preloaded lapt

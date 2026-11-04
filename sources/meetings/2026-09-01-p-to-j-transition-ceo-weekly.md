@@ -21,7 +21,7 @@ decisions: [hold-uk-poc-until-london-funding-closes, cap-singapore-poc-portfolio
 action_items_count: 4
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-09-03-oue-janus-platform-pitch-poc-terms]
+related: [2026-09-03-oue-janus-platform-pitch-poc-terms, p-to-j-transition]
 child_meetings: [2026-09-03-oue-janus-platform-pitch-poc-terms]
 people_review: pending
 speaker_resolution: inferred

@@ -21,7 +21,7 @@ decisions: [keppel-poc-closure-via-green-mark-scorecard, keppel-master-agreement
 action_items_count: 9
 confidence_overall: medium
 original_title: P to J Transition CEO weekly meeting
-related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
+related: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, keppel]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 3d31b9a242fdfe92

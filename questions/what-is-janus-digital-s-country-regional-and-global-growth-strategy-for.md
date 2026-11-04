@@ -9,7 +9,7 @@ captured_at: "2026-11-04T13:18:35.226019+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]
-related: [janus-digital-singapore]
+related: [janus-digital-singapore, singapore-market]
 ---
 
 # What is Janus Digital's country, regional and global growth strategy for this phase, and how does the Singapore Country Head of Commercial role fit into it?

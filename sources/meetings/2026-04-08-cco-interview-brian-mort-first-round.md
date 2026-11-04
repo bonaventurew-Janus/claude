@@ -27,6 +27,7 @@ unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 4906648643ece88d
 reparse_requested: people-labels
 digest_body_sha: ad17f1381b2b1a24
+related: [difc]
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round)

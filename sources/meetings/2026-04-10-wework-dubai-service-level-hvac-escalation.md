@@ -31,6 +31,7 @@ meeting_qa_blocked_on: ambiguous_source
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 digest_body_sha: 52276c33af1a7bb1
+related: [wework]
 ---
 
 # WeWork Dubai Service Level and HVAC Escalation

@@ -25,6 +25,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
 digest_body_sha: e83c3cfd56706ac2
+related: [funding-round, keppel-poc, finexis]
 ---
 
 # Singapore Funding Round and Keppel POC Transition

@@ -21,7 +21,7 @@ decisions: [learning-delivered-through-single-janus-portal, prioritise-certifica
 action_items_count: 4
 confidence_overall: high
 original_title: Certification update
-related: [2026-08-26-sme-knowledge-map-introduction, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
+related: [2026-08-26-sme-knowledge-map-introduction, 2026-08-13-emma-sync-learning-tracks-uk-investor-readout, certification-programme]
 child_meetings: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 people_review: pending
 speaker_resolution: inferred

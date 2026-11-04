@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.88
 meeting_qa_blocked_on: ambiguous_source
 digest_body_sha: 9e852e93e11f6ccf
+related: [korea-market-entry, endura]
 ---
 
 # Janus Digital Korea Market Entry Call

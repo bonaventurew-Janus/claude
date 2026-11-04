@@ -26,6 +26,7 @@ speaker_resolution: inferred
 merged_speaker_ids: [Bonaventure Wong]
 people_binding_sha: 8b2737a05edb3938
 digest_body_sha: 2c2054b60c2dff34
+related: [p-to-j-transition, persagy]
 ---
 
 # P to J Transition CEO Weekly

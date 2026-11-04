@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:41.746485+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [certification-first]
 ---
 
 # How long does a REIT POC take, and what therefore is the right balance between certification-first and POC-first delivery as Janus enters new markets?

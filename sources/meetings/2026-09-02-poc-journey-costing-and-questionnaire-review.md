@@ -21,7 +21,7 @@ decisions: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-select
 action_items_count: 6
 confidence_overall: medium
 original_title: Andrew / Rosa - POC questions
-related: [2026-09-01-south-point-poc-collateral-review, 2026-09-03-kuo-international-second-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms]
+related: [2026-09-01-south-point-poc-collateral-review, 2026-09-03-kuo-international-second-meeting, 2026-09-03-oue-janus-platform-pitch-poc-terms, poc-journey]
 parent_meeting: 2026-09-01-south-point-poc-collateral-review
 people_review: clear
 speaker_resolution: labelled

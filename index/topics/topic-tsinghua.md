@@ -26,5 +26,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong held the weekly P to J transition slot over Chinese New Year, with Rosa Wu dialling in from her holiday and at least one… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly]] — Bonaventure Wong ran the weekly Persagy-to-Janus transition call with Rosa Wu on the first day of Chinese New Year, joined from the Dubai… · 2026-02-17
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06

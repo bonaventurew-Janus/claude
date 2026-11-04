@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: [sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+sources: [sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 related: [endura, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,7 @@ External contact; first seen in [[2026-10-29-janus-digital-korea-bonaventure-won
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
 
 ---
 

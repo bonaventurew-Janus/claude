@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: michael-chung
 sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
-related: []
+related: [endura]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

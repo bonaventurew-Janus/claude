@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]
 related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 audience: department
 captured_by: bonaventure-wong
@@ -57,3 +57,4 @@ External advisor: Morgan Stanley banker evaluating and advising on Janus's valua
   - Evidence: d by the Crown Prince); Charles facilitated an informal Bali meeting that went very well; George Taylor (IB) involved. Next targets: Brookfield and other infrastructure/real-estate
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
+- [[2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`

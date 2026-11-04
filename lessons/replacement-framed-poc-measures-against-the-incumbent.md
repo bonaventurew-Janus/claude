@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-10-28-p-to-j-transition-ceo-weekly-meeting]
-related: [persagy-janus-transition, jll-technology-partnership, keppel-poc, prime-radiant]
+related: [persagy-janus-transition, jll-technology-partnership, keppel-poc, prime-radiant, siemens]
 confidence: high
 ---
 

@@ -9,7 +9,7 @@ captured_at: "2026-10-05T08:59:41.230091+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [certification-first]
 ---
 
 # Should the go-to-market sequence be certification first and then POC, or POC first and then certification, and how should that be templated per market?

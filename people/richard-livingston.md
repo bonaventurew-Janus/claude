@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-04-08-cco-interview-brian-mort-first-round, 2026-11-02-ceo-roundtable, 2026-03-05-patrimium-family-office-partner-pitch, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-04-08-cco-interview-brian-mort-first-round, 2026-11-02-ceo-roundtable, 2026-03-05-patrimium-family-office-partner-pitch, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,5 @@ Richard Livingston first appears on 2026-03-05 as one of several prospective UK-
 - [[2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
   - Evidence: so Europe, we're going to do that. **Bonaventure Wong** [37:42]: Let's say that because Richard Livingston had teased me anyways, I'm going to hold on him. **Bonaventure Wong** [37
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
+- [[2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
+- [[2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`

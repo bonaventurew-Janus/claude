@@ -21,7 +21,7 @@ decisions: [selective-ingest-for-large-external-corpora, internal-tool-handover-
 action_items_count: 3
 confidence_overall: medium
 original_title: AI Native - CEO
-related: [2026-06-01-ai-native-ceo]
+related: [2026-06-01-ai-native-ceo, ai-native, keppel, prime-radiant, fireflies]
 child_meetings: [2026-06-01-ai-native-ceo]
 people_review: pending
 speaker_resolution: inferred

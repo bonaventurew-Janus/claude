@@ -25,6 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: e571810881ceed18
 digest_body_sha: b71e38a65bebfec6
+related: [keppel]
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners

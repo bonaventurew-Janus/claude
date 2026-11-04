@@ -21,7 +21,7 @@ decisions: [test-prime-radiant-before-building-a-bim-database, build-static-bim-
 action_items_count: 2
 confidence_overall: medium
 original_title: BIM
-related: [2026-09-08-ceo-platform-bim-productisation-strategy]
+related: [2026-09-08-ceo-platform-bim-productisation-strategy, prime-radiant, pj-group]
 people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Steve Gray, Steve Gray]

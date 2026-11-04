@@ -256,3 +256,9 @@ Review ticket: `review/orphans/config-retired-pages.md`
 
 Answer is required:
 - people/alex.md
+- outcomes/2025-w47-bonaventure-wong.md
+- outcomes/2025-w47-joyce-woo.md
+- outcomes/2025-w48-bonaventure-wong.md
+- outcomes/2025-w48-joyce-woo.md
+- outcomes/2025-w49-bonaventure-wong.md
+- outcomes/2025-w49-joyce-woo.md

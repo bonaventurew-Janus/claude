@@ -32,6 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_version: 1
 digest_body_sha: b06973a2df927872
+related: [singapore-market-entry]
 ---
 
 # Singapore Market Entry Advisory Meeting

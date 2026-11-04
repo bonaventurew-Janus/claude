@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-10-28-always-on-agent-infrastructure-challenges]
-related: [prime-radiant, ai-native-infrastructure, pm-workflow-agent]
+related: [prime-radiant, ai-native-infrastructure, pm-workflow-agent, temporal]
 confidence: high
 ---
 

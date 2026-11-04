@@ -21,7 +21,7 @@ decisions: [singapore-hiring-open-to-prs-and-non-singaporeans, fund-and-asset-ma
 action_items_count: 11
 confidence_overall: medium
 original_title: Singapore update
-related: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-investor-round-platform-roadmap]
+related: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-investor-round-platform-roadmap, singapore-hiring]
 child_meetings: [2026-09-18-singapore-funding-poc-strategy]
 people_review: pending
 speaker_resolution: labelled

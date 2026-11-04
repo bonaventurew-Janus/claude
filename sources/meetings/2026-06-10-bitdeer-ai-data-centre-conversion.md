@@ -32,6 +32,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: other
 meeting_qa_version: 1
 digest_body_sha: b7bb684c78dd9ad4
+related: [bitdeer]
 ---
 
 # Bitdeer AI Data Centre Conversion Partnership Exploration

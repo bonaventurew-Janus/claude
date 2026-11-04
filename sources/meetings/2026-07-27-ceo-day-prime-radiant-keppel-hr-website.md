@@ -21,7 +21,7 @@ decisions: [monday-boards-by-department-not-person, prime-radiant-canonical-stor
 action_items_count: 14
 confidence_overall: medium
 original_title: "Jul 27, 03:05 PM"
-related: [2026-07-24-it-team-meeting, 2026-07-27-town-hall]
+related: [2026-07-24-it-team-meeting, 2026-07-27-town-hall, prime-radiant, keppel]
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-5, speaker-3]

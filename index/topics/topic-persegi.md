@@ -48,7 +48,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
 - [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round)]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong held the weekly P to J transition slot over Chinese New Year, with Rosa Wu dialling in from her holiday and at least one… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly]] — Bonaventure Wong ran the weekly Persagy-to-Janus transition call with Rosa Wu on the first day of Chinese New Year, joined from the Dubai… · 2026-02-17
 - [[sources/meetings/2025-11-17-janus-digital-group-meeting|Janus Digital Leadership Group Meeting]] — Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo,… · 2025-11-17
 
 ## Lessons

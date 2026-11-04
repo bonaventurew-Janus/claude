@@ -32,6 +32,7 @@ meeting_qa_blocked_on: person_merge
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
 digest_body_sha: 0e6ce208b10a5b6c
+related: [microsoft]
 ---
 
 # Dubai Office Microsoft License Purchase Approval

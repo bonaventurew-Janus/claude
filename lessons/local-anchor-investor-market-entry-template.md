@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
 sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
-related: [korea-market-entry, singapore-market-entry, capital-raising, global-expansion-2026]
+related: [korea-market-entry, singapore-market-entry, capital-raising, global-expansion-2026, green-mark]
 confidence: high
 ---
 

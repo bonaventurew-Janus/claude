@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 digest_body_sha: 7611ee5ef394e13b
+related: [iso-compliance]
 ---
 
 # Christophe Lai Wai ISO Compliance Engagement

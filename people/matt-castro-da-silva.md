@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-update-singapore-poc-bim-strategy, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-29-chat]
 related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,5 @@ Internal teammate in the Office of the CEO, functioning as the company's recruit
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires.md`
 - [[2026-09-01-cto-update-singapore-poc-bim-strategy]] — `sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
+- [[2026-10-29-chat]] — `sources/meetings/2026-10-29-chat.md`
+  - Evidence: ate:** 2026-10-29 **Attendees:** [[bonaventure-wong]], Unidentified speaker (unconfirmed: Matt Castro Da Silva) **Duration:** 8 min **Fireflies:** [original meeting](https://app.fi

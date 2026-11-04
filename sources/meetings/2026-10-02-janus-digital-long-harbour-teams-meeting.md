@@ -32,6 +32,7 @@ meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
 digest_body_sha: c456f0046034e0e1
+related: [long-harbour, acrs-capital]
 ---
 
 # Long Harbour AI Platform Pitch

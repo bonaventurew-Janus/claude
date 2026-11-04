@@ -25,6 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 0bd150feb729fa17
 digest_body_sha: 601e42fc8999b6ac
+related: [prime-radiant]
 ---
 
 # Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant

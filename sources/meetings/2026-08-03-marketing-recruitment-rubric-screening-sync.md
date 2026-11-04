@@ -25,6 +25,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
 digest_body_sha: 6cd96bce24941b70
+related: [claude]
 ---
 
 # Marketing Recruitment Rubric Screening Sync

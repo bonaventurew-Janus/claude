@@ -26,6 +26,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
 digest_body_sha: 9fae002363546415
+related: [certification-programme]
 ---
 
 # Emma Sync: Learning Tracks and UK Investor Readout
