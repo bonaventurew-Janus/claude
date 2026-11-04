@@ -4,7 +4,7 @@ title: Michael Chung
 slug: michael-chung
 created: 2026-10-29
 updated: 2026-10-29
-departments: []
+departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: medium

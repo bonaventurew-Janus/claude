@@ -9,8 +9,8 @@ attendees: [rosa-wu, jdg-cr02, bonaventure-wong, euclid-wong]
 duration_min: 60
 fireflies_id: 01KSFG2FDZZB4DE9SQM43V1T9K
 audience: department
-departments: [office-of-ceo, ai-office, iso, training, pm]
-dept_scope: [office-of-ceo, ai-office, iso, training, pm]
+departments: [ai-office, iso, office-of-ceo, pm, training]
+dept_scope: [ai-office, iso, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:53Z"

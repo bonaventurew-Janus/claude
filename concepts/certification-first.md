@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [poc-then-certification-sequence, prioritise-certification-training-over-hr-workstream, should-the-go-to-market-sequence-be-certification-first-and-then-poc-or, 2026-08-27-certification-programme-ceo-sync]
 related: [ai-certification-program, moat-through-certification, reit-poc-lighthouse]
+captured_by: claude
 ---
 
 # Certification-First vs POC-First Sequencing

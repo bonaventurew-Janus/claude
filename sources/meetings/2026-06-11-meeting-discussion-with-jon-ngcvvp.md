@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, jdg-cr02, jono-austin]
 duration_min: 72
 fireflies_id: 01KTTQ3BMPBDZD60A1AZNGCVVP
 audience: department
-departments: [ai-office, office-of-ceo, marketing]
-dept_scope: [ai-office, office-of-ceo, marketing]
+departments: [ai-office, marketing, office-of-ceo]
+dept_scope: [ai-office, marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:01Z"

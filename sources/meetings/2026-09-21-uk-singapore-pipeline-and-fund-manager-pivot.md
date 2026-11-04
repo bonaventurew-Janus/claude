@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, joyce-woo, euclid-wong, theresa-wong, unidentified
 duration_min: 67
 fireflies_id: 01M2EKRAG6F7RTR0G0AQPWMYN8
 audience: department
-departments: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
-dept_scope: [office-of-ceo, ai-office, marketing, hr, it-ops, finance, iso, pm, engineering, training]
+departments: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
+dept_scope: [ai-office, engineering, finance, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:30Z"

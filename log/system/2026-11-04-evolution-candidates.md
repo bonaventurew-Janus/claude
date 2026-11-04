@@ -232,3 +232,7 @@ No candidates found.
 - `defer-engineering-rd-six-months-hire-business-units-first` (`decisions/defer-engineering-rd-six-months-hire-business-units-first.md`) missing: related
 - `defer-modelling-and-engineering-hiring` (`decisions/defer-modelling-and-engineering-hiring.md`) missing: related
 - `defer-monday-integration` (`decisions/defer-monday-integration.md`) missing: related
+
+---
+
+Archived by janus-brain curator: operational report moved out of pulse

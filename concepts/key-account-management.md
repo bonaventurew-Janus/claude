@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [key-account-management-approach, bonaventure-opens-keppel-meeting-then-hands-to-joyce]
 related: [keppel-partnership, keppel-relationship]
+captured_by: claude
 ---
 
 # Key Account Management (Multi-Market Enterprise Clients)

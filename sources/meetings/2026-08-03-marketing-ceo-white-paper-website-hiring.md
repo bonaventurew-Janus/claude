@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, andrew-soane, jdg-cr02]
 duration_min: 46.67
 fireflies_id: 01KYGEBCQXVGJ4NMAJE16TEXN1
 audience: department
-departments: [office-of-ceo, marketing]
-dept_scope: [office-of-ceo, marketing]
+departments: [marketing, office-of-ceo]
+dept_scope: [marketing, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:13Z"

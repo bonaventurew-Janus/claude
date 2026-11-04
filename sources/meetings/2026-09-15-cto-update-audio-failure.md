@@ -9,8 +9,8 @@ attendees: [bonaventure-wong, unidentified-jona]
 duration_min: 11
 fireflies_id: 01M208PFEV0993FX0VDDZAKDMJ
 audience: department
-departments: [office-of-ceo, engineering]
-dept_scope: [office-of-ceo, engineering]
+departments: [engineering, office-of-ceo]
+dept_scope: [engineering, office-of-ceo]
 sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:26Z"

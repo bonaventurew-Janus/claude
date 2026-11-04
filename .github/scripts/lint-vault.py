@@ -64,6 +64,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
+import _fm_validate  # noqa: E402
 
 try:
     from _department_vocab import DEFAULT_DEPTS, load_department_slugs
@@ -848,7 +849,10 @@ class Issue:
     def __init__(self, severity: str, check: str, file: str, message: str):
         self.severity = severity
         self.check = check
-        self.file = file
+        # Vault paths are always written with `/`, as git prints them: the
+        # publish gate matches them against `git status`, and the private-path
+        # filters look for `/private/`. Windows paths used to keep `\`.
+        self.file = file.replace("\\", "/") if os.sep == "\\" and isinstance(file, str) else file
         self.message = message
 
     def to_dict(self) -> dict:
@@ -947,6 +951,15 @@ def lint(vault: Path, person: str = "") -> list[Issue]:
             continue
 
         fm, body = parse_frontmatter(text)
+        # v2.32.0: the line parser above accepts what Obsidian rejects ("Invalid
+        # properties": a glued fence, an unquoted ": ", a half-quoted title).
+        # repair-frontmatter-duplicates.py mends these at every maintenance pass,
+        # so one still here could not be mended (a block that never closes).
+        bad_fm = _fm_validate.problems(text.lstrip("\ufeff"))
+        if bad_fm:
+            issues.append(Issue("error", "frontmatter_parseable", str(rel),
+                                "Obsidian shows Invalid properties: "
+                                + ", ".join(f"{b['fault']} (line {b['line']})" for b in bad_fm[:3])))
         if fm is None:
             # Obsidian resolves a link by file name whether or not the page has
             # properties: the missing frontmatter is reported below, but links to
