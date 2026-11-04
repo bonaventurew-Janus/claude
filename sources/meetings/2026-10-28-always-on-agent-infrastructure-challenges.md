@@ -25,6 +25,12 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2]
 people_binding_sha: d21d4fd20f04b618
+meeting_qa_blocked_count: 5
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.76
+meeting_qa_blocked_on: "ambiguous_source, missing_transcript, person_merge"
 digest_body_sha: 6beca1d1a1601b98
 ---
 
@@ -117,3 +123,22 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M60XN79M91E8M2PACWSB8V3X)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.76
+- Rationale: The digest is rich and well-calibrated: it correctly refused to invent Janus decisions/actions from what is an external lecture, both lessons it promoted (durable-workflows-for-long-running-agents, prompt-cache-stability-in-agent-harnesses) are already well-formed on disk and correctly sourced, and its own digest_quality notes transparently document a genuine source-transcript gap and unresolved speaker identity rather than papering over them. Two real gaps remain. First, and most important: a direct vault search (not surfaced by the candidate-context retrieval at all) found that Janus already has a live decision, decisions/prime-radiant-always-on-cloud-agent.md (2026-09-28, owner bonaventure-wong), committing Prime Radiant to exactly the 'always-on agent / openclaw pattern' architecture this lecture dissects in technical depth - neither that decision nor projects/prime-radiant.md lists this meeting as a source, even though two of the meeting's own promoted lessons already list prime-radiant as related. Second, two of the five tool mentions (firecracker, grokbot) remain dangling wikilinks with no vendor page, unlike temporal/cursor/openclaw which were correctly auto-stubbed from the digest's related[] list. Neither gap is fatal - decision is revise, not reject.
+- Transcript coverage: partial
+- Parser rerun recommended: true
+- Recommended knowledge updates:
+  - enrich_existing: decisions/prime-radiant-always-on-cloud-agent (0.75)
+  - enrich_existing: projects/prime-radiant (0.65)
+  - create_candidate: concepts/context-engineering (0.55)
+- Rejected noise:
+  - finding: No Janus adoption, evaluation, or relationship of any kind - purely incidental technical colour describing a third party's own infrastructure. Unlike temporal.md/cursor.md/openclaw.md (each tied to an actual Janus discussion, cost, or benchmark), there is no Janus angle here; the existing in-meeting wikilink is sufficient and a dedicated vendor page would not meet the bar.
+- Review required:
+  - person_merge: people/lee-dung.md - Speaker 1 introduces himself only as 'I'm Lee' with no surname, organisation detail beyond the disputed 'SpaceX,' or other identifying fact. The vault carries three people slugged lee-* (lee-dung, lee-dunn, lee-howe) plus two more surnamed Lee (gwendolin-lee, kara-lee) - a bare first name cannot select among them. The meeting note already correctly leaves this attendee unbound (people_review: pending, speaker_resolution: unresolved); this entry confirms none of attendees_resolved's speaker-1-lee should be auto-merged to any lee-*.md page without a curator decision or a Fireflies speaker-name fix.
+  - person_merge: people/lee-dunn.md - Same ambiguity as Speaker 1 applies to the attendees_resolved speaker-2-lee entry. Transcript evidence (content continuity, the label flip at 46:11 and back at 58:31, and the final line at 58:47 repeating Speaker 1's opening sentence verbatim) strongly suggests Speaker 1 and Speaker 2 are the same physical lecturer mislabelled by Fireflies diarization, not two different people - which makes binding either label to a distinct lee-*.md page actively wrong, not merely uncertain. Do not merge to lee-dung, lee-dunn, or lee-howe.
+  - ambiguous_source: sources/meetings/2026-10-28-always-on-agent-infrastructure-challenges.md - Fireflies speaker diarization for this talk is unreliable: the label flips from Speaker 1 to Speaker 2 at 46:11 mid-argument, flips back at 58:31, and the final Speaker 2 line at 58:47 repeats Speaker 1's opening sentence verbatim. Any future enrichment pass that cites 'Speaker 2 said X' as distinct from Speaker 1 should be treated with suspicion - this reads as one continuous lecturer.
+  - ambiguous_source: vendors/grokbot.md (not yet created) - The product heard as 'GrokBot' (08:30, 18:40, 56:43) and the employer heard as 'SpaceX' (00:33, 11:33, 51:05) are both flagged by the digest itself as transcription-confidence risks. Given the speaker says he came from Cursor, 'SpaceX' is plausibly a mishearing of 'xAI' and 'GrokBot' may be xAI's actual 'Grok' assistant - a coherent and checkable hypothesis, but speculative. Do not create a vendor page under the heard name 'GrokBot,' and do not cite 'SpaceX' as this speaker's employer in any other vault page, without verifying against the original Fireflies audio/video.
+  - missing_transcript: sources/meetings/2026-10-28-always-on-agent-infrastructure-challenges.md - The cached raw transcript genuinely skips [20:20]-[33:32] (~13 minutes), renders everything from [33:32] onward as an interleaved English/Czech bilingual export, and ends at [58:47] with the promised Q&A never captured. Confirmed against .state/fireflies-raw/2026-10-28-always-on-agent-infrastructure-challenges-01m60xn79m91e8m2pacwsb8v3x.md that this is a source-capture defect rather than a parser error. Recommend a Fireflies re-fetch before treating the current transcript as final.

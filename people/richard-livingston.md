@@ -7,8 +7,8 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-04-08-cco-interview-brian-mort-first-round, 2026-11-02-ceo-roundtable, 2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-31-singapore-funding-round-keppel-poc-transition, 2026-07-30-uk-property-pipeline-london-trip, 2026-05-05-singapore-market, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-simar-bonaventure, 2026-04-16-greece-market-entry-introducer-terms-christos-vlachos, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-04-08-cco-interview-brian-mort-first-round, 2026-11-02-ceo-roundtable, 2026-03-05-patrimium-family-office-partner-pitch, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-20

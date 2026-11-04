@@ -8,8 +8,8 @@ departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo,
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: [2026-09-14-ceo-roundtable]
-related: [meos]
+sources: [2026-09-14-ceo-roundtable, sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md]
+related: [meos, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

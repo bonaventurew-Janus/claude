@@ -7,8 +7,8 @@ updated: 2026-10-29
 status: active
 owner: bonaventure-wong
 departments: []
-sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
-related: []
+sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
 ---

@@ -26,12 +26,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-c-188bnalshsetohveifsv61188hv9i]
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: b05ae3a1e586bb92
-meeting_qa_blocked_count: 3
+meeting_qa_blocked_count: 9
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-04T13:31:01Z
 meeting_qa_status: awaiting-curator
-meeting_qa_score: 0.85
-meeting_qa_blocked_on: "privacy, topic_merge"
+meeting_qa_score: 0.86
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"
 digest_body_sha: 97df5309e5d2bae7
 ---
 
@@ -219,14 +219,21 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KH7Y5W4A0JM85P9QPT
 
 ## Meeting QA Enrichment
 - Status: revise
-- Quality score: 0.85
-- Rationale: The v5 audience relabel from ceo-only to department is validated against the transcript: there is no individual compensation data (salary talk stays at the generic Persegi-headcount level), no termination action, no live M&A counterparty terms, and no board/investor material. The one borderline moment - a candid aside naming Lysander Liu's English proficiency as a placement constraint - was appropriately generalized in the published note ('to focus on the UAE market for now') rather than reproduced verbatim, so department audience is defensible. Revise is warranted for two pre-existing vendor duplicates this meeting reinforces (Persegi vs Persagy; Tsinghua vs Tsinghua University) and one still-stub project page.
+- Quality score: 0.86
+- Rationale: Transcript coverage is full and the v6 digest is sound: the two genuine Fireflies-labelled speakers (Bonaventure Wong, Rosa Wu) are correctly bound, the shared 'jdg-cr02 DXB Office' room account is correctly left unbound given its demonstrated multi-voice evidence (mid-sentence continuations of Bonaventure plus a distinct third-person answer at 26:47-26:53 referring to 'Rosanna' and 'Ching Hua'), and every decision, action item, finding, lesson and open question the digest proposes already has a matching, already-sourced vault page (confirmed by direct file inspection, not just the candidate-context excerpts). 'Revise' is warranted because this pass found that this single meeting's own content has been applied to the vault by more than one pipeline/parser generation, leaving five orphaned duplicate decision pages, one duplicate lesson pair, and reinforcing three pre-existing duplicate vendor pages that the 2026-10-05 QA pass had already flagged and that remain unresolved. None of this is a transcript or attribution problem; it is vault-hygiene debt from repeated processing of a recurring weekly meeting series, and it should be cleaned up before the next P-to-J weekly adds more sources to the wrong pages.
 - Transcript coverage: full
 - Recommended knowledge updates:
-  - defer_review: vendors/persegi (0.75)
-  - defer_review: vendors/tsinghua-university (0.7)
-  - enrich_existing: projects/global-project-delivery-standardisation (0.7)
+  - archive_noise: decisions/two-track-split-of-china-transition-ownership (0.92)
+  - archive_noise: decisions/one-person-one-focused-task-staffing-rule (0.92)
+  - archive_noise: decisions/china-rd-persegi-outsourcing-with-seconded-manager-and-dubai-liaison (0.85)
+  - archive_noise: decisions/persegi-outsourcing-plus-seconded-janus-manager (0.85)
+  - archive_noise: lessons/hiring-lead-time-paces-org-buildout-7f3040 (0.9)
 - Review required:
-  - topic_merge: vendors/persegi.md vs vendors/persagy.md - Both stubs describe the same Beijing/Shantou engineering-outsourcing counterparty central to the China R&D transition; needs a single canonical slug before more meetings add sources to the wrong one.
-  - topic_merge: vendors/tsinghua.md vs vendors/tsinghua-university.md - Same university named as the top campus-recruiting target in two different meetings under two different vendor slugs.
-  - privacy: sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md (Lysander Liu placement discussion) - Transcript includes a candid, named assessment of Lysander Liu's English proficiency as a market-placement constraint ('I know his English is not as where we like to see him... Middle East is okay... I want him to focus on UAE for now'). The published note already abstracts this away from the specific weakness commentary, which supports the department-audience call, but a human should confirm this abstraction is intentional policy for similar future cases rather than an incidental omission.
+  - topic_merge: decisions/p-to-j-transition-two-track-ownership-split.md vs decisions/two-track-split-of-china-transition-ownership.md - New finding this pass: exact duplicate decision pages from this single meeting, both created 2026-02-17. Recommend archiving two-track-split-of-china-transition-ownership.md (not in the meeting's current frontmatter decisions[] list) and keeping p-to-j-transition-two-track-ownership-split.md (which is).
+  - topic_merge: decisions/one-focused-role-per-hire.md vs decisions/one-person-one-focused-task-staffing-rule.md - New finding this pass: exact duplicate decision pages from this single meeting, both created 2026-02-17. Recommend archiving one-person-one-focused-task-staffing-rule.md (not in the meeting's current frontmatter decisions[] list) and keeping one-focused-role-per-hire.md (which is).
+  - topic_merge: decisions/china-rd-persegi-outsourcing-with-seconded-manager-and-dubai-liaison.md, decisions/persegi-outsourcing-plus-seconded-janus-manager.md, decisions/china-rd-capacity-via-persagy-outsourcing-contract.md, decisions/janus-employed-liaison-for-china-rd-team.md - Updated from the 2026-10-05 QA pass, which flagged only the first two as duplicates of each other. The cluster has since grown to four pages covering the same Persagy-outsourcing-plus-seconded-manager-plus-liaison evidence, because a later parser version split the decision into two (now the frontmatter-canonical pair). A curator should retire the two older combined pages and fold in any unique related[] links (persegi-outsourcing-plus-seconded-janus-manager.md already links [[persegi]]) before the next weekly in this recurring series adds more sources to a superseded slug.
+  - topic_merge: vendors/persagy.md vs vendors/persegi.md vs vendors/persegian.md - Three stub vendor pages for the same Persagy sister-company/outsourcing counterparty under three heard spellings, two of which (persagy.md, persegi.md) already both list this meeting as a source. Unresolved since the 2026-10-05 QA pass; a third spelling variant (persegian.md, sourced from a different meeting) was identified this pass. Needs a single canonical slug before more meetings in this recurring P-to-J series add sources to the wrong page.
+  - topic_merge: vendors/tsinghua.md vs vendors/tsinghua-university.md - Same university named as the top China campus-recruiting target, under two vendor slugs, both listing this meeting as a source. Unresolved since the 2026-10-05 QA pass.
+  - topic_merge: lessons/hiring-lead-time-paces-org-buildout.md vs lessons/hiring-lead-time-paces-org-buildout-7f3040.md - New finding this pass: byte-for-byte duplicate lesson pages, both sourced only to this meeting, differing only by a randomly suffixed slug. This is the same suffix-duplication pattern also visible elsewhere in the vault (e.g. the two 'pre-built-second-jurisdiction...' and two 'ai-tool-fluency-beats-seniority...' lesson pairs from other meetings), suggesting a systemic lesson-promotion pipeline bug that re-runs and re-slugs rather than detecting the existing page. Worth a pipeline fix, not just a one-off merge.
+  - ambiguous_source: people/lysander-liu.md - Carried forward from the 2026-10-05 QA pass: this meeting's 'Lanzanda' English-proficiency/market-placement remark (17:59) is almost certainly about Lysander Liu - his page already lists this meeting as a source and already carries the same non-native-English-speaker/placement narrative - but the current digest's attendees_resolved correctly declines to bind the name itself given the weak phonetic match. Recommend a curator confirm the identification is settled so future reparses of this meeting don't drop the already-established link, while leaving the sensitive English-proficiency judgement attributed only where the vault has already independently corroborated it.
+  - person_merge: people/michael-bruck.md - This meeting's digest binds a bare first name ('Michael', 16:39) to people/michael-bruck.md on role-context alone (AI office, product-evaluation headcount). The vault holds at least a dozen 'Michael' people pages, so per the people-binding check a first name alone is not an identification. The binding is plausible given Michael Bruck's well-established, heavily sourced AI-office role and is already reflected in his page's sources list, but a curator should confirm it was not inferred from name alone the way the Andrew Hawkyard/Andrew Soane mapping was (issue #87).

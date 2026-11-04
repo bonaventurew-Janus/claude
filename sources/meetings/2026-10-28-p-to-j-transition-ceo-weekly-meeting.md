@@ -25,6 +25,12 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-3, speaker-1]
 people_binding_sha: 28143d37c1d9c078
+meeting_qa_blocked_count: 4
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.72
+meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 digest_body_sha: 6dc28bbcac903a1e
 ---
 
@@ -271,3 +277,22 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M60QBQV12BW0AEENHFQ6S7J2)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.72
+- Rationale: Full-transcript parse with correctly cautious Speaker 1/2/3 attribution; the decisions, positions, lessons and questions already written to the vault are well-evidenced. Two concrete defects remain: a brand-new decision page duplicates an already-resolved MEOS-naming decision from 2026-09-14, and the explicitly-named investor Guang was never linked to his existing, richly-documented profile. A CEO statement about Prime Radiant sitting on a client's edge computer also appears to contradict a previously-resolved hard no-on-premise policy and needs curator reconciliation.
+- Transcript coverage: full
+- Applied:
+  - linked people/guang.md to sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md
+  - linked decisions/retire-meos-name-for-janus-digital-platform.md to sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md
+- Recommended knowledge updates:
+  - enrich_existing: people/guang (0.85)
+  - enrich_existing: people/dr-jiang (0.55)
+  - archive_noise: decisions/drop-meos-name-for-janus-platform (0.85)
+  - enrich_existing: decisions/retire-meos-name-for-janus-digital-platform (0.8)
+- Review required:
+  - person_merge: people/steve-gray.md - This meeting's unbound 'Steve' (BIM/DTX pipeline owner, subject of a CEO one-to-one and an end-of-November checkpoint) is plausibly Steve Gray (Chief Platform Officer; owns the in-house BIM server and Claude-to-IFC-to-Revit-to-GoPogo-to-Unreal pipeline per people/steve-gray.md), but no surname is ever spoken in this transcript, so the digest correctly left him unbound. Separately, the vault carries at least three more overlapping, unmerged stubs for what reads as the same person - people/steve.md (itself sourced from several earlier P-to-J weekly meetings in this same series), people/steve-g.md, and people/steve-grey.md - several sharing sources with people/steve-gray.md. A curator should confirm identity and consolidate the cluster before any future meeting in this series binds 'Steve' to a specific page.
+  - person_merge: people/jono-austin.md - The vault carries at least four overlapping stub pages for what appears to be one person - people/jono-austin.md (person_status: external, alias jono@austin.tc, the slug this meeting's 'Jono'/'John' references land on), people/jon-austin.md and people/jon-a.md (both person_status: internal, alias jona@janusd.com), and people/jono.md - with directly conflicting internal/external status across them. This meeting does not introduce the conflict but inherits it: the owner of the POC roadmap and Prime Radiant architecture design is being split across duplicate identities. A curator should consolidate before relying on any one of these pages for ownership tracking.
+  - ambiguous_source: vendors/procter-and-gamble.md - The digest's own missing_or_uncertain list flags the Beijing client as heard as 'PNG/PMG/PLC', which may be Procter & Gamble. vendors/procter-and-gamble.md already documents a JLL-routed P&G pilot (as of 2026-11-02) but for a UK/global office portfolio - a different scope than this meeting's Beijing industrial-site POC. A curator should confirm whether the Beijing site is part of the same global P&G account before any merge; do not auto-link on a phonetic guess alone.
+  - other: questions/can-a-client-facing-prime-radiant-run-on-the-on-premise-edge-computer-at.md - The CEO's statement that a client-facing Prime Radiant 'could' sit on a client's on-premise edge computer 'initially' appears to soften or contradict the already-resolved policy in questions/can-a-client-require-that-their-data-stays-physically-on-their-own-prope.md, which states on-premise/single-tenant deployment was dropped entirely on 2026-07-28 as a hard red line (attributed to Jon Austin). A curator should determine whether this is a deliberate, narrow exception for Prime Radiant specifically or an inconsistency that needs correcting in one of the two pages.

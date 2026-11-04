@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: []
-sources: []
-related: [endura]
+sources: [sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+related: [endura, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
 person_status: external

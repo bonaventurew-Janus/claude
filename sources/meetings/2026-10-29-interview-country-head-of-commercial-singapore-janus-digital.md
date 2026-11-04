@@ -25,6 +25,12 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-carl]
 people_binding_sha: 7ca37ef964b9e664
+meeting_qa_blocked_count: 2
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.86
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
 digest_body_sha: fc930a64321a1f7b
 ---
 
@@ -144,3 +150,21 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M62MA5D6N2GW9G4JE4S8AHVT)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.86
+- Rationale: Read the full 58-minute transcript end to end against the parser digest and the applied meeting note. The parse is strong: speaker attribution for the unverified external speaker ('cArL'/Calvin, surname never spoken) is correctly withheld from any person binding, and nearly every entity/project/lesson/question the digest proposed already exists in the vault, correctly sourced to this meeting (esr.md, the 'sell-building-ai-to-asset-managers' lesson, the country-strategy open question, reit-commercialisation, bim-model-engine, keppel-poc, singapore-hiring). Remaining gaps are all safe enrichment/linking, not re-parsing: (1) the new lesson from this meeting duplicates two pre-existing resolved decisions about the same GTM call and should be cross-linked to them; (2) this meeting linked to two empty stub projects (certification-programme, global-expansion-2026) that are near-duplicates of better-developed pages (engineer-certification-programme, janus-global-expansion) which should receive this meeting's new detail instead; (3) the transcript's detail that Keppel wants an operating-layer platform across its data-centre, infrastructure and residential portfolios (using the KSC building only as the benchmarking lab) was not captured anywhere, including in the still-stub vendors/keppel.md; (4) George Taylor's role arranging the Beijing meeting with ESR's Stuart Gibson is new corroborating evidence missing from the existing george-taylor.md stub; (5) a Stuart Gibson person stub is justified (name and role mutually confirmed by both speakers) but does not yet exist; (6) 'Matthew', the recruiter who sourced the candidate, cannot be safely auto-bound because the vault holds two different Matthew stubs.
+- Transcript coverage: full
+- Applied:
+  - linked lessons/sell-building-ai-to-asset-managers.md to sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md
+- Recommended knowledge updates:
+  - enrich_existing: lessons/sell-building-ai-to-asset-managers (0.85)
+  - enrich_existing: people/george-taylor (0.75)
+  - create_candidate: people/stuart-gibson (0.6)
+  - enrich_existing: vendors/keppel (0.65)
+  - enrich_existing: projects/engineer-certification-programme (0.6)
+  - enrich_existing: projects/janus-global-expansion (0.6)
+- Review required:
+  - person_merge: people/matthew-s.md - The transcript names the recruiter who sourced the candidate only as 'Matthew' (cArL: "Matthew, Matthew reached out to me"), with no surname. The vault holds two distinct Matthew stubs — people/matthew.md (generic, finance/platform-delivery context) and people/matthew-s.md (matthews@janusd.com, the recruiting coordinator who sourced Jan Lau for this same Singapore Country Head of Commercial role, and who also has an 8-minute '2026-10-29-chat' with Bonaventure on the same calendar day as this interview). The same-day chat and the parallel candidate-sourcing pattern make matthew-s.md the more likely match, but per the people-binding rule a bare first name with two same-named candidates in the vault is not an identification on its own; do not auto-bind.
+  - ambiguous_source: sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md (speaker 'cArL') - The external interviewee is labelled 'cArL' by Fireflies and self-introduces only as 'Calvin'; no surname is ever spoken. The digest and meeting note correctly withheld any person binding or stub. Flagging so a later pass does not create or merge a person page for 'Calvin' using only this first name — vendors/esr.md already correctly describes him as 'an asset manager at ESR' without naming a person page, and that pattern should hold until a surname is confirmed.

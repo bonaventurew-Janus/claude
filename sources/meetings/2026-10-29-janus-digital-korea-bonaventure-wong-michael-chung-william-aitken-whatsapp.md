@@ -24,6 +24,12 @@ original_title: Janus Digital Korea – Bonaventure Wong / Michael Chung / Willi
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 3f7b291346455502
+meeting_qa_blocked_count: 2
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.88
+meeting_qa_blocked_on: ambiguous_source
 digest_body_sha: 9e852e93e11f6ccf
 ---
 
@@ -188,3 +194,29 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 Raw transcript stays in Fireflies — fetch via MCP when needed.
 Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y50PGVQCGZNYRDQSHGFAJC)
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.88
+- Rationale: The parser digest and the applied meeting note are strong: full-coverage transcript read, both decisions and three of four open questions already promoted to their own pages, the lesson page already created, and most mentioned vendors/people already carry this meeting as a source. QA found no missing decisions or actions, but turned up: a central project page (korea-market-entry) left as unfilled placeholder text despite this being its only and very substantive source; three entity pages (guang, richard-livingston, vendors/oue) that are discussed at length here but are missing this meeting from their source lists; a technical 'model forking / decoupling' explanation that duplicates territory already owned by the ip-licensing-structure concept rather than warranting the new 'model domestication' concept the digest's own related-links section floated; two pre-existing vault duplicate pairs (endura vs endura-private-equity; richard-livingston vs richard-livingstone) surfaced while checking this meeting's entities; and two person bindings that must not be trusted without curator confirmation - the unresolved 'Andrew' (no surname spoken, six candidate Andrew pages in the vault) and William Aitken's own meeting file already flags his identity as inferred, not confirmed, from a second email domain.
+- Transcript coverage: full
+- Applied:
+  - withdrew inferred binding william-aitken pending curator confirmation
+  - linked projects/korea-market-entry.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
+  - linked people/michael-chung.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
+  - linked people/guang.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
+  - linked people/richard-livingston.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
+  - linked vendors/oue.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
+- Recommended knowledge updates:
+  - enrich_existing: projects/korea-market-entry (0.95)
+  - enrich_existing: people/michael-chung (0.9)
+  - link_only: people/guang (0.85)
+  - link_only: people/richard-livingston (0.85)
+  - link_only: vendors/oue (0.8)
+  - enrich_existing: concepts/ip-licensing-structure (0.7)
+  - link_only: questions/which-companies-constitute-the-defined-competitor-set-for-the-analysis-a (0.55)
+  - defer_review: vendors/endura-private-equity (0.55)
+  - defer_review: people/richard-livingstone (0.8)
+- Review required:
+  - ambiguous_source: people/andrew-endura.md (candidate only - not yet linked from this meeting) - Bonaventure says 'I'm seeing Andrew tomorrow' (09:31) and 'I'm going to speak with Andrew... with regards to Thailand and Taiwan' (44:42); no surname or company is spoken. The vault has at least six Andrew person pages (andrew-endura, andrew-hawkyard, andrew-hockyard, andrew-mtr, andrew-pag, andrew-soane). andrew-endura.md is contextually plausible - he already has an open thread with Bonaventure on exactly this topic (which markets to open Endura's LP access in first) and this call is itself with two Endura people - but per the people-binding rule (the Andrew Hawkyard / Andrew Soane precedent, issue #87) a bare first name with multiple vault candidates must not be auto-linked. A curator should confirm before any page cites this call as evidence for Andrew Endura or any other Andrew.
+  - ambiguous_source: people/william-aitken.md - The meeting's own People Review section already flags this as pending: 'William Aitken: inferred from context; currently william-aitken. Email william.aitken@enduramgmt.com is on no person page; william-aitken is the parser's choice.' The attendee list carries two different email domains for a William Aitken (waitken@acrscapital.com and william.aitken@enduramgmt.com); the established william-aitken.md identity is 'Principal at ACRS Capital.' He did not speak on this call, so no quote or action is currently mis-attributed, but the binding that this is the same person (rather than a second William Aitken connected to Endura) rests only on inference. A curator should confirm before this meeting is relied on as evidence of his ACRS Capital activity, and before merging any future @enduramgmt.com William Aitken content into this page.
