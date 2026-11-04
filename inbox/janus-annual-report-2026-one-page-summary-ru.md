@@ -4,7 +4,7 @@ title: "Janus Digital — Годовой отчёт 2026: краткая сво�
 slug: janus-annual-report-2026-one-page-summary-ru
 created: 2026-10-21
 updated: 2026-10-21
-departments: ["office-of-ceo"]
+departments: [office-of-ceo]
 countries: ["sg", "gb"]
 status: active
 owner: bonaventure-wong

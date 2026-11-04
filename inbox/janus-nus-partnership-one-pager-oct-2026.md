@@ -5,7 +5,7 @@ slug: janus-nus-partnership-one-pager-oct-2026
 created: 2026-10-16
 updated: 2026-10-19
 audience: org
-departments: ["office-of-ceo", "hr", "training"]
+departments: [hr, office-of-ceo, training]
 countries: ["sg"]
 confidence: high
 captured_by: bonaventure-wong

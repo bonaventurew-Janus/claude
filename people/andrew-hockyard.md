@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-28-singapore-market-entry-capital-update, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,3 +48,5 @@ External partner: Endora partnership counterpart and a recurring meeting subject
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-09-28-singapore-market-entry-capital-update]] — `sources/meetings/2026-09-28-singapore-market-entry-capital-update.md`
 - [[2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
+  - Evidence: are the capital raising next year. **Bonaventure Wong** [67:41]: But I spoke to Michael, Andrew Hockyard, Michael Yao and Michael Chong will be the main people that they will be th

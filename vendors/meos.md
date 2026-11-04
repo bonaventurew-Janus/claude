@@ -7,7 +7,7 @@ updated: 2026-09-06
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-05-12-marketing-ceo, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-05-12-marketing-ceo, 2026-09-03-oue-janus-platform-pitch-poc-terms, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-ceo-roundtable]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -31,3 +31,4 @@ Naming note: as of Aug 2026 the internal evidence pack still uses the MEOS name;
 - [[sources/meetings/2026-05-12-marketing-ceo|2026-05-12-marketing-ceo]] — `sources/meetings/2026-05-12-marketing-ceo.md`
 - [[sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms|2026-09-03-oue-janus-platform-pitch-poc-terms]] — `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
+- [[sources/meetings/2026-11-02-ceo-roundtable|2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`

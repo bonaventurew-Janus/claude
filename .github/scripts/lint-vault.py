@@ -103,6 +103,12 @@ TYPE_EXTRA_REQUIRED = {
     "presentation": ["status"],
 }
 
+# v2.31.0: a decision whose meeting named no decider says so
+# (`attribution: not-recorded`, or `unconfirmed-speaker` when the binding
+# withdrew the speaker) instead of crediting the person who ran the sync, so
+# its empty `owner:` is valid.
+ATTRIBUTION_NOT_RECORDED = {"not-recorded", "unconfirmed-speaker"}
+
 # Content-bearing types (carry audience + captured_by). Per Michael's
 # CLAUDE.md vocabulary.
 CONTENT_TYPES = {
@@ -132,6 +138,7 @@ FOLDER_EXPECTED_TYPE = {
     "processes":            "process",
     "lessons":              "lesson",
     "pulse":                "pulse",
+    "outcomes":             "pulse",     # v2.21.0 weekly/monthly outcome reports
     "concepts":             "concept",
     "briefs":               "brief",
     "questions":            "question",
@@ -165,7 +172,7 @@ FOLDER_EXPECTED_TYPE = {
 # real section".
 CANONICAL_SECTIONS = {
     "decisions", "projects", "vendors", "concepts", "processes", "people",
-    "lessons", "pulse", "questions", "briefs", "countries",
+    "lessons", "pulse", "questions", "briefs", "countries", "outcomes",
     "clients", "departments", "presentations", "assets", "review",
     "entities/clients", "entities/departments",
     "inbox", "sources",
@@ -404,10 +411,18 @@ def lesson_quality_reasons(slug: str, fm: dict, body: str) -> list[str]:
 # into the middle of a page's `## Sources`, and a frontmatter key `sources:`
 # renamed to `stub_filled_at:` — to Obsidian Sync's character-level three-way
 # merge running on the same files as Obsidian Git and janus-brain's writers.
-# Git is this vault's sync; a second, merge-happy sync layer on top of it has
-# no knowledge of either and resolves conflicts by splicing text. These rules
-# make the configuration and the damage visible (warn only; nothing is
+# The two corruption checks make that damage visible (warn only; nothing is
 # rewritten).
+#
+# v2.31.0: the configuration check names what is actually risky: two tools
+# moving the same files into one git working tree. Obsidian Sync on its own is
+# not the problem. AI Office uses it on purpose (since 2026-09-28): Sync
+# carries the vault between Jehad's Mac and Michael's laptop, and only
+# Michael's laptop runs git on it (Jehad's Mac is `single_writer: true`). The
+# check stays quiet on that arrangement: on a laptop that runs no git on the
+# vault, and on the laptop of the one committer a department records with
+# `sync: obsidian` in departments.yaml. It warns where Sync and git both move
+# the files on this laptop and nothing records one laptop as the committer.
 
 SYNC_CHECK = "obsidian-sync-enabled-on-git-vault"
 EMBEDDED_FM_CHECK = "embedded-frontmatter-block"
@@ -423,13 +438,132 @@ _COMMON_FM_KEYS = {
 _H1_LINE_RE = re.compile(r"^#[ \t]+(.+?)[ \t]*#*[ \t]*$")
 
 
-def obsidian_sync_on_git_vault(vault: Path) -> str | None:
-    """Warning text if Obsidian Sync is enabled on a git-synced vault."""
-    obsidian = vault / ".obsidian"
+SYNC_CHOICE = ("Two tools move the same files on this vault: Obsidian Sync and git. Choose one per vault "
+               "(git on every laptop, OR Obsidian Sync to one laptop that commits).")
+DEPT_ROSTER = SCRIPT_DIR.parent / "config" / "departments.yaml"
+_ORIGIN_DEPT_RE = re.compile(r"janus-prime-radiant-([a-z0-9-]+?)(?:\.git)?/?$")
+
+
+def _json_file(path: Path):
     try:
-        core = json.loads((obsidian / "core-plugins.json").read_text(encoding="utf-8"))
+        return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return None
+
+
+def _single_writer_here() -> bool:
+    """`single_writer: true` (or JB_SINGLE_WRITER=1): janus-brain runs no git
+    on this vault on this laptop; a teammate's laptop (or the Obsidian Git
+    plugin) commits it. Same reading as release-selfcheck.py."""
+    env = os.environ.get("JB_SINGLE_WRITER", "")
+    if env in ("0", "1"):
+        return env == "1"
+    try:
+        import _autopilot_config as ac
+        return str(ac.load_config().get("single_writer", "")).strip().lower() in ("true", "yes", "on", "1")
+    except Exception:  # noqa: BLE001 - a config problem must never stop lint
+        return False
+
+
+def _obsidian_git_automatic(vault: Path) -> bool:
+    """The Obsidian Git plugin is ENABLED here and commits or pulls on its own.
+    Its data.json alone proves nothing: it stays behind when the plugin is
+    turned off (AI Office on Jehad's Mac: data.json with autoPullOnBoot, and
+    an empty community-plugins.json)."""
+    enabled = _json_file(vault / ".obsidian" / "community-plugins.json")
+    if not (isinstance(enabled, list) and "obsidian-git" in enabled):
+        return False
+    try:
+        import _obsidian_git_state as og
+        return og.auto_settings(vault)[0] in (0, 3, 4)
+    except Exception:  # noqa: BLE001
+        return True
+
+
+def _origin_url(vault: Path) -> str:
+    """remote.origin.url from the clone's config file, read without running git."""
+    gitdir = vault / ".git"
+    try:
+        if gitdir.is_file():
+            ref = gitdir.read_text(encoding="utf-8").strip()
+            if not ref.startswith("gitdir:"):
+                return ""
+            gitdir = Path(ref[7:].strip())
+            gitdir = gitdir if gitdir.is_absolute() else vault / gitdir
+            common = gitdir / "commondir"
+            if common.is_file():
+                gitdir = gitdir / common.read_text(encoding="utf-8").strip()
+        lines = (gitdir / "config").read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return ""
+    section = ""
+    for line in lines:
+        head = re.match(r'\s*\[\s*([^\]]+?)\s*\]', line)
+        if head:
+            section = head.group(1).replace('"', "").lower()
+            continue
+        m = re.match(r"\s*url\s*=\s*(\S+)", line, re.I)
+        if m and section == "remote origin":
+            return m.group(1)
+    return ""
+
+
+def _person_departments(person: str, roster_file: Path) -> list[str]:
+    """`departments:` of the person under `people:` in departments.yaml."""
+    section, cur = "", None
+    try:
+        lines = roster_file.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return []
+    for raw in lines:
+        line = re.sub(r"\s+#.*$", "", raw).rstrip()
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if not line.startswith((" ", "-")):
+            section, cur = line.rstrip(":").strip(), None
+            continue
+        m = re.match(r"\s*-\s+slug:\s*([a-z0-9-]+)", line)
+        if m:
+            cur = m.group(1)
+            continue
+        m = re.match(r"\s+departments:\s*\[([^\]]*)\]", line)
+        if m and section == "people" and cur == person:
+            return [x.strip() for x in m.group(1).split(",") if x.strip()]
+    return []
+
+
+def _this_person(vault: Path, person: str) -> str:
+    if person and person != "unknown":
+        return person
+    data = _json_file(vault / ".state" / "last-status.json")
+    slug = str(data.get("person_slug") or "") if isinstance(data, dict) else ""
+    return slug or os.environ.get("JB_PERSON", "")
+
+
+def sync_committer(vault: Path, person: str = "", roster_file: Path = DEPT_ROSTER) -> tuple[str, str]:
+    """(department, committer) when the vault's department records that Obsidian
+    Sync carries the vault to ONE laptop that commits (`sync: obsidian`; the
+    committer is `committer:`, else the curator). ("", "") otherwise."""
+    try:
+        import _rulebook
+        depts = _rulebook.dept_settings(roster_file)
+    except Exception:  # noqa: BLE001
+        return "", ""
+    m = _ORIGIN_DEPT_RE.search(_origin_url(vault))
+    dept = m.group(1) if m and m.group(1) in depts else ""
+    if not dept and person:
+        dept = next((d for d in _person_departments(person, roster_file) if d in depts), "")
+    settings = depts.get(dept) or {}
+    if settings.get("sync", "").lower() != "obsidian":
+        return "", ""
+    return dept, settings.get("committer") or settings.get("curator") or ""
+
+
+def obsidian_sync_on_git_vault(vault: Path, person: str = "", roster_file: Path = DEPT_ROSTER) -> str | None:
+    """Warning text when Obsidian Sync and git both move this vault's files on
+    this laptop and nothing records it as a one-committer Sync vault."""
+    obsidian = vault / ".obsidian"
+    core = _json_file(obsidian / "core-plugins.json")
     # Obsidian >= 1.x stores {"plugin-id": bool}; older builds a list of ids.
     if isinstance(core, dict):
         sync_on = core.get("sync") is True
@@ -439,22 +573,26 @@ def obsidian_sync_on_git_vault(vault: Path) -> str | None:
         sync_on = False
     if not sync_on:
         return None
-    git_backed = (vault / ".git").exists()
-    if not git_backed:
-        try:
-            community = json.loads(
-                (obsidian / "community-plugins.json").read_text(encoding="utf-8"))
-            git_backed = isinstance(community, list) and "obsidian-git" in community
-        except (OSError, ValueError):
-            pass
-    if not git_backed:
-        return None
-    return ("Obsidian Sync is enabled on a git-synced vault. Obsidian Sync "
-            "merges edits character-by-character alongside Obsidian Git and "
-            "janus-brain, and has spliced whole documents into pages and "
-            "renamed frontmatter keys. Disable it (Settings -> Core plugins -> "
-            "Sync, off) on every machine that opens this vault; git is the "
-            "only sync this vault needs.")
+    community = _json_file(obsidian / "community-plugins.json")
+    plugin_on = isinstance(community, list) and "obsidian-git" in community
+    if not ((vault / ".git").exists() or plugin_on):
+        return None                      # Sync only: one tool moves the files
+    if _single_writer_here() and not _obsidian_git_automatic(vault):
+        return None                      # this laptop runs no git on the vault: Sync brings it here
+    person = _this_person(vault, person)
+    dept, committer = sync_committer(vault, person, roster_file)
+    if dept and committer and person == committer:
+        return None                      # the one laptop that commits what Sync carries to it
+    if dept and committer:
+        return (f"{SYNC_CHOICE} The {dept} department moves this vault by Obsidian Sync to {committer}'s laptop, "
+                "which commits it, but this laptop also runs git on it. If this laptop only receives the vault by "
+                "Sync, set `single_writer: true` in ~/.config/janus-brain/autopilot.yaml here (and keep the "
+                "Obsidian Git plugin's automatic commit and pull off).")
+    return (f"{SYNC_CHOICE} On this laptop Obsidian Sync is on and git also commits or pulls the same files, so "
+            "the two can undo each other's changes. If Sync carries the vault to one laptop that commits, "
+            "record that laptop's person as the department's committer (`sync: obsidian` in janus-brain's "
+            "departments.yaml) and set `single_writer: true` in ~/.config/janus-brain/autopilot.yaml on every "
+            "other laptop. If every laptop uses git instead, this vault does not need Obsidian Sync.")
 
 
 def corruption_exempt(rel_posix: str) -> bool:
@@ -614,9 +752,14 @@ def _matches_glob(rel_posix: str, globs: list[str]) -> bool:
     return any(fnmatch.fnmatch(rel_posix, g) for g in globs)
 
 
+# Vault settings (config/retired-pages.md, config/index-areas.md): top level only.
+# A folder named config deeper down (a laptop source folder) is content.
+TOP_LEVEL_SKIP = {"config"}
+
+
 def should_skip_markdown(rel: Path, md: Path) -> bool:
     """Return True for markdown files that are not knowledge pages."""
-    if any(p in SKIP_DIRS for p in rel.parts):
+    if any(p in SKIP_DIRS for p in rel.parts) or (rel.parts and rel.parts[0] in TOP_LEVEL_SKIP):
         return True
     if md.name == "_template.md":
         return True
@@ -638,15 +781,60 @@ def should_skip_markdown(rel: Path, md: Path) -> bool:
     return False
 
 
+# Third-party trees (v2.31.0): a project folder in someone's outputs/ carries
+# node_modules/ with thousands of package READMEs. They are never pages, at any
+# depth; Lysander's vault showed 5,709 lint errors, most from
+# people/lysander-liu/outputs/**/node_modules/**/*.md, which git already ignores.
+VENDOR_DIRS = {"node_modules", "bower_components", "jspm_packages", ".venv", "venv", ".tox",
+               "__pycache__", "site-packages", ".pytest_cache", ".mypy_cache", ".next", ".nuxt",
+               ".svelte-kit", ".turbo", ".parcel-cache"}
+
+
+def git_ignored(vault: Path, rels: list[str]) -> set[str]:
+    """Vault-relative POSIX paths the vault's git ignores (its .gitignore files
+    at any depth, .git/info/exclude). One `git check-ignore --stdin` for the
+    whole vault; a tracked file is never reported ignored. Empty set when the
+    vault is not a git repository or git is unavailable: lint then checks
+    everything, as before."""
+    if not rels or not (vault / ".git").exists():
+        return set()
+    try:
+        from _git_resolve import git_exe  # type: ignore
+        git = git_exe(vault)
+    except Exception:  # noqa: BLE001 - lint must run without the helper
+        git = "git"
+    try:
+        import subprocess
+        proc = subprocess.run(
+            [git, "-C", str(vault), "check-ignore", "-z", "--stdin"],
+            input="\0".join(rels).encode("utf-8"), capture_output=True, timeout=120,
+        )
+    except Exception:  # noqa: BLE001
+        return set()
+    if proc.returncode not in (0, 1):   # 0: some ignored, 1: none, else no usable repo
+        return set()
+    return {p for p in proc.stdout.decode("utf-8", "replace").split("\0") if p}
+
+
 def iter_markdown(vault: Path):
     """Crash-tolerant .md walk. Path.rglob dies on the first unreadable
     directory (Windows MAX_PATH inside .originals/ — issue #42); this prunes
-    SKIP_DIRS at walk time and skips unreadable dirs instead of raising."""
+    SKIP_DIRS and VENDOR_DIRS at walk time and skips unreadable dirs instead
+    of raising. Pages the vault's git ignores are not content (v2.31.0)."""
+    found: list[tuple[Path, str]] = []
     for dirpath, dirnames, filenames in os.walk(vault, onerror=lambda _e: None):
-        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS and d not in VENDOR_DIRS]
         for name in filenames:
             if name.endswith(".md"):
-                yield Path(dirpath) / name
+                md = Path(dirpath) / name
+                try:
+                    found.append((md, md.relative_to(vault).as_posix()))
+                except ValueError:
+                    found.append((md, ""))
+    ignored = git_ignored(vault, [rel for _md, rel in found if rel])
+    for md, rel in found:
+        if rel not in ignored:
+            yield md
 
 
 def is_person_self_page(rel: Path, slug: str) -> bool:
@@ -672,7 +860,7 @@ class Issue:
 NUMBERED_FOLDER_RE = re.compile(r"^[0-9]+[\s._-]+")
 
 
-def lint(vault: Path) -> list[Issue]:
+def lint(vault: Path, person: str = "") -> list[Issue]:
     issues: list[Issue] = []
     files_by_slug: dict[str, list[Path]] = defaultdict(list)
     excl = _load_lint_excludes()
@@ -701,9 +889,18 @@ def lint(vault: Path) -> list[Issue]:
     except OSError:
         pass
 
-    sync_warning = obsidian_sync_on_git_vault(vault)
+    sync_warning = obsidian_sync_on_git_vault(vault, person)
     if sync_warning:
         issues.append(Issue("warn", SYNC_CHECK, ".obsidian/core-plugins.json", sync_warning))
+
+    # v2.30.0: the layered rulebook (size, hand edits, release, dead section
+    # numbers, waiting rule ideas). Silent until a vault has moved to it.
+    try:
+        import _rulebook
+        for sev, check, rel, msg in _rulebook.checks(vault):
+            issues.append(Issue(sev, check, rel, msg))
+    except Exception:  # noqa: BLE001 - a rulebook check must never stop lint
+        pass
 
     # Transition check (Initiative A, 2026-06-11): if legacy log.md still
     # carries real entries (i.e. is not just a redirect stub), warn — don't
@@ -751,6 +948,11 @@ def lint(vault: Path) -> list[Issue]:
 
         fm, body = parse_frontmatter(text)
         if fm is None:
+            # Obsidian resolves a link by file name whether or not the page has
+            # properties: the missing frontmatter is reported below, but links to
+            # the page are not broken (v2.24.0: the generated index linked four
+            # such pages and each link was reported as broken).
+            resolvable_keys.add(link_key(md.stem))
             # Raw import trees (lint.raw_source_exclude_paths) hold foreign
             # files that were never Prime Radiant pages — frontmatter absence
             # there is expected, not an error (PM vault: 4,798 → ~280 errors).
@@ -793,6 +995,15 @@ def lint(vault: Path) -> list[Issue]:
 
         issues.extend(corruption_issues(_rel_posix_check, fm, body, rel_str))
 
+        # v2.20.0: the vaultmd merge driver resolved a both-sides edit on this
+        # page automatically. A WARNING (never an error: the publish gate
+        # blocks on new errors, and every auto-merged page would block itself).
+        if str(fm.get("merge_review") or "").strip().lower() == "pending":
+            issues.append(Issue("warn", "merge_review_pending", rel_str,
+                                "two people changed this page at once and janus-brain merged it automatically "
+                                "(the later `updated:` won a disagreement; both sides of an edited paragraph were "
+                                "kept). Check it, then delete the `merge_review` line."))
+
         # type_set + known
         if not ftype:
             issues.append(Issue("error", "type_set", rel_str, "frontmatter missing `type:`"))
@@ -808,13 +1019,19 @@ def lint(vault: Path) -> list[Issue]:
             required += TYPE_EXTRA_REQUIRED[ftype]
         for key in required:
             v = fm.get(key)
+            if key == "owner" and ftype == "decision" \
+                    and str(fm.get("attribution") or "").strip() in ATTRIBUTION_NOT_RECORDED:
+                continue  # v2.31.0: an honest "nobody was named", not a gap
             if v is None or v == "" or v == []:
                 issues.append(Issue("error", "required_fields", rel_str,
                                     f"missing required `{key}:` (for type `{ftype or '<unset>'}`)"))
 
         # slug_matches_filename
         expected = md.stem
-        if slug and slug != expected and not is_person_self_page(rel, slug):
+        # A readable file name matches the slug it spells (v2.28.10): the
+        # weekly report "2026-03-30 - Week 14.md" has slug 2026-03-30-week-14.
+        spelled = re.sub(r"[^a-z0-9]+", "-", expected.lower()).strip("-")
+        if slug and slug != expected and slug != spelled and not is_person_self_page(rel, slug):
             issues.append(Issue("error", "slug_matches_filename", rel_str,
                                 f"slug `{slug}` ≠ filename stem `{expected}`"))
 
@@ -1233,7 +1450,7 @@ def main() -> int:
     if args.orphans:
         return orphans_report(vault)
 
-    issues = lint(vault)
+    issues = lint(vault, args.person)
     error_count = sum(1 for i in issues if i.severity == "error")
     warn_count = sum(1 for i in issues if i.severity == "warn")
 

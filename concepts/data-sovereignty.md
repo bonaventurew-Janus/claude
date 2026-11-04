@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-09-call-with-christophe-wai-bonaventure-wong]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-11-02-jll-janus-digital]
 related: []
 captured_by: claude
 ---
@@ -36,3 +36,4 @@ It directly shapes technical architecture decisions (per-market data infrastruct
 ## Sources
 
 - [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
+- [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`

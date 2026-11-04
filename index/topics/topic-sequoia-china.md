@@ -2,7 +2,7 @@
 type: index
 title: "Sequoia China"
 slug: topic-sequoia-china
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -24,4 +24,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — First substantive introduction call between Janus Digital (Bonaventure Wong, Joyce Woo) and PAG's real assets team (Andy Nicholson plus his… · 2026-09-08
 - [[sources/meetings/2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-minute catch-up that turned into a substantive exchange on AI… · 2026-06-04
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office through the Janus Digital story and the franchise go-to-market,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05

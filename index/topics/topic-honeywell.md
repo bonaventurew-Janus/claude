@@ -2,7 +2,7 @@
 type: index
 title: "Honeywell"
 slug: topic-honeywell
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -50,5 +50,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|Bonaventure/Ahmed]] — Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption:… · 2026-04-07
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|CMO Candidate Marketing Strategy Presentation]] — Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami Naim, presented a 19-slide extract of a 34-35 slide… · 2026-03-12
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office through the Janus Digital story and the franchise go-to-market,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11

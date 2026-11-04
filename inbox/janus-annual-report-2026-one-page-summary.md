@@ -4,7 +4,7 @@ title: "Janus Digital — Annual Report 2026: one-page summary"
 slug: janus-annual-report-2026-one-page-summary
 created: 2026-10-21
 updated: 2026-10-21
-departments: ["office-of-ceo"]
+departments: [office-of-ceo]
 countries: ["sg", "gb"]
 status: active
 owner: bonaventure-wong

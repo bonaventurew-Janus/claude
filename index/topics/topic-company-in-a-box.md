@@ -2,7 +2,7 @@
 type: index
 title: "Company In A Box"
 slug: topic-company-in-a-box
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -25,4 +25,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — The call worked through MAS's Pathfin.AI programme form, which asks Janus to name a client already in production - something Janus does not… · 2026-06-03
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure used the weekly transition slot, held over Chinese New Year with Rosa Wu dialling in from holiday, to set the operating… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong held the weekly P to J transition slot over Chinese New Year, with Rosa Wu dialling in from her holiday and at least one… · 2026-02-17

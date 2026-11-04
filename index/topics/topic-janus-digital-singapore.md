@@ -2,7 +2,7 @@
 type: index
 title: "Janus Digital Singapore"
 slug: topic-janus-digital-singapore
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -64,7 +64,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|CMO Candidate Marketing Strategy Presentation]] — Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami Naim, presented a 19-slide extract of a 34-35 slide… · 2026-03-12
 - [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
 - [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|Regional Crisis Business Continuity Call]] — Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali… · 2026-03-01
-- [[sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore|Citadel CDD Session - Janus Digital Singapore]] — A client due diligence (CDD) session for Janus Digital Singapore, run by Germaine Goh and Gwendolin Lee of Citadel Corporate Services,… · 2026-01-30
+- [[sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore|Citadel CDD Session - Janus Digital Singapore]] — Citadel Corporate Services ran the client due diligence (CDD) identity session for Janus Digital Singapore over Microsoft Teams, with… · 2026-01-30
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 - [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|Janus Digital Transition and Singapore Trip Sync]] — Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK' (addressed in the room as 'Sue') used this call to line up… · 2025-12-08
 - [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|Janus Digital Global Singapore Rollout Strategy]] — Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan for the following week in Singapore and then through the… · 2025-12-02

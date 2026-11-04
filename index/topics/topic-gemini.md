@@ -2,7 +2,7 @@
 type: index
 title: "Gemini"
 slug: topic-gemini
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -67,7 +67,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|Slack Community Manager Interview - Mohammad Shahbaz Alam]] — First-round interview run by Bonaventure Wong (CEO) with Mohammad Shahbaz Alam, a Hyderabad-based Slack administrator with roughly seven… · 2026-04-09
 - [[sources/meetings/2026-04-06-ai-native-ceo|AI Native - CEO]] — Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the… · 2026-04-06
 - [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|Office Admin Support Procurement Sync]] — A 35-minute Dubai office-admin procurement sync hosted by Bonaventure Wong out of the Office of the CEO, working through five live threads:… · 2026-03-02
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11

@@ -3,7 +3,7 @@ type: person
 title: Dr Lin
 slug: dr-lin
 created: 2026-09-18
-updated: 2026-09-18
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-09-18-singapore-funding-poc-strategy]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: 766b2b08131b3568
 ---
-# Dr Lin
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Dr Lin
 
 ## Role
 
-(Title, team, primary department.)
+Title and institutional role not stated in the source; referred to only as "Dr. Lin".
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Org/affiliation not stated in the source — known only as a prospective Singapore investor contact.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-09-18, Dr Lin is a prospective investor being courted as part of Janus's Singapore fundraising effort. Joyce Woo had a lunch meeting scheduled with Dr Lin for the Wednesday following the 2026-09-18 meeting, specifically to discuss investing in Janus.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External contact — part of the investor outreach supporting [[janus-fundraising]] and the broader [[singapore-market-entry]] push, at a point where the team had concluded it could not self-fund further Singapore POCs and was actively courting outside capital (alongside [[guang]] and [[dr-tay]]).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[joyce-woo]] — holds the relationship and the scheduled lunch meeting
+- [[janus-fundraising]]
+- [[singapore-market-entry]]
+- [[dr-tay]] — fellow prospective Singapore investor named in the same outreach effort
 
 ## Sources
 

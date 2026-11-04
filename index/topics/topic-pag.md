@@ -2,7 +2,7 @@
 type: index
 title: "PAG"
 slug: topic-pag
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -62,7 +62,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 - [[sources/meetings/2026-05-14-adia|ADIA]] — Bonaventure and Rosa scoped the ADIA/PAG package built around the Wonder property engagement · 2026-05-14
 - [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 
 ## Lessons

@@ -6,7 +6,7 @@ created: 2026-05-26
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-05-patrimium-family-office-partner-pitch, 2026-05-26-90-day-plan-presentation-jon-austin, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-cco-interview-brian-mort-first-round, 2026-04-13-marketing-onboarding-go-to-market-strategy]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, janus-uk-onepager-feb-1826, janus-digital-chief-commercial-officer-jd, capitaland-singapore-ai-buildings, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-03-05-patrimium-family-office-partner-pitch, 2026-05-26-90-day-plan-presentation-jon-austin, janus-competitor-charts, strategic-market-intelligence-report-netherlands-commercial-real-estate-autonomo, janus-digital-uk-country-ceo-job-description, 2026-04-08-incoming-clo-briefing-market-reset-legal-remit, 2026-04-08-cco-interview-brian-mort-first-round, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-11-02-jll-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -57,3 +57,4 @@ Janus Digital itself is scored 3 across every theme in both passes, per the 11 S
 - [[sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit|2026-04-08-incoming-clo-briefing-market-reset-legal-remit]] — `sources/meetings/2026-04-08-incoming-clo-briefing-market-reset-legal-remit.md`
 - [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`
+- [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`

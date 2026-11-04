@@ -3,7 +3,7 @@ type: person
 title: Elliot Pinnacle
 slug: elliot-pinnacle
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,33 @@ sources: [2026-08-24-townhall-keppel-uk-pipeline-recruitment]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: 21a41680f7b6c539
 ---
-# Elliot Pinnacle
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Elliot Pinnacle
 
 ## Role
 
-(Title, team, primary department.)
+Founder and CEO.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[pinnacle]] — a UK property/estates operator managing roughly 700,000 properties, described as a trusted operator for UK pension funds and government since the 1970s.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-08-24, Elliot Pinnacle leads Pinnacle, a long-established UK operator serving pension funds and government bodies. Pinnacle was walked through as part of the Janus UK pipeline during this meeting, named alongside Equinox, a 3-billion-pound build-to-rent fund, Knight Frank, CBRE and a JLL CEO introduction, all being entered through the same single-building POC motion.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External contact and UK pipeline prospect. Pinnacle (the organisation Elliot Pinnacle founded and runs) is one of the named UK opportunities supporting [[uk-market-entry]], surfaced in the townhall's walkthrough of UK pipeline progress.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[pinnacle]] — the organisation Elliot Pinnacle founded and leads
+- [[uk-market-entry]]
+- [[matthew-lai]] — walked the UK pipeline, including Pinnacle, through in this meeting
 
 ## Sources
 

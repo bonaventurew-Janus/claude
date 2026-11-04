@@ -3,7 +3,7 @@ type: person
 title: Jonathan Starhill Global
 slug: jonathan-starhill-global
 created: 2026-06-24
-updated: 2026-06-24
+updated: 2026-11-04
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,34 @@ sources: [2026-06-24-company-townhall-singapore-market-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-04
+stub_fill_body_sha: 1a39d6b82acdf2f8
 ---
-# Jonathan Starhill Global
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Jonathan Starhill Global
 
 ## Role
 
-(Title, team, primary department.)
+Corporate planning and investor relations lead at [[starhill-global]] (Starhill Global REIT).
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Starhill Global REIT, a 20-year-old Singapore-listed REIT within Malaysia's [[ytl-corporation]], whose assets include Wisma Atria and Ngee Ann City. Jonathan previously worked at [[capitaland]] before moving to Starhill Global. (confidence: medium, per the 2026-06-24 townhall)
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Oversees corporate planning and investor relations for Starhill Global REIT, and acted as the introducer who brought Starhill Global into Janus's commercial pipeline.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-06-24, Jonathan was named in the company townhall as the contact through whom Janus was introduced to Starhill Global REIT — one of several large counterparties (alongside [[keppel]] and the PAG/Wanda relationship) entering the pipeline as Singapore market entry ramps up. No dedicated meeting with Jonathan has been logged yet; he appears as a named reference in the townhall's discussion of pipeline prospects rather than as a meeting participant.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[starhill-global]] — the REIT Jonathan works for and the counterparty Janus is pursuing
+- [[ytl-corporation]] — Starhill Global's Malaysian parent group
+- [[capitaland]] — Jonathan's previous employer
+- [[singapore-market]] — the broader Singapore market-entry pipeline this introduction supports
 
 ## Sources
 

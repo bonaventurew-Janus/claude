@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-04-singapore-setup-in-a-box, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, company-setup-weekly-deck-pptx, janus-digital-accountant-manager-jd, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-03-01-regional-crisis-business-continuity-singapore-base, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md, 2026-05-19-hr-weekly, 2026-05-18-townhall-beijing-term-sheet-data-rating]
+sources: [2026-06-04-singapore-setup-in-a-box, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, company-setup-weekly-deck-pptx, janus-digital-accountant-manager-jd, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-03-01-regional-crisis-business-continuity-singapore-base, sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, sources/meetings/2026-05-21-singapore-market-entry-readiness-review.md, 2026-05-19-hr-weekly, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-01-30-citadel-cdd-janus-digital-singapore]
 related: [2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-05-21-singapore-market-entry-readiness-review]
 audience: department
 captured_by: bonaventure-wong
@@ -60,3 +60,5 @@ Stand up the Janus Digital Singapore legal entity — legal, finance, HR, IT, op
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
 - [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore|2026-01-30-citadel-cdd-janus-digital-singapore]] — `sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore.md`

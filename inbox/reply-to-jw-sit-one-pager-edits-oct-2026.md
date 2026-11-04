@@ -5,7 +5,7 @@ slug: reply-to-jw-sit-one-pager-edits-oct-2026
 created: 2026-10-19
 updated: 2026-10-19
 audience: department
-departments: ["office-of-ceo"]
+departments: [office-of-ceo]
 countries: ["sg"]
 confidence: high
 captured_by: bonaventure-wong

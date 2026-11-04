@@ -2,7 +2,7 @@
 type: index
 title: "Reuben Brothers"
 slug: topic-reuben-brothers
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -46,9 +46,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions|Janus Pitch to M Meyer for Real-Estate Introductions]] — Bonaventure Wong pitched Janus to M Meyer, an Italian real-estate investment banker based in Abu Dhabi who runs international business and… · 2026-04-03
 - [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|UK Second Market Plan and Singapore Funding Close]] — Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the sequencing of Janus's market rollout: the Singapore round is… · 2026-04-01
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office through the Janus Digital story and the franchise go-to-market,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|Greece Market Entry Call with Christos Vlachos]] — Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and… · 2026-02-09
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01
 - [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|Singapore Market Entry and Investor Plan]] — Bonaventure Wong and Michael Bruck met Joyce Woo to prepare Bonaventure's December Singapore visit and to get her first read on the Janus… · 2025-11-28
 - [[sources/meetings/2025-11-17-janus-digital-group-meeting|Janus Digital Leadership Group Meeting]] — Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo,… · 2025-11-17

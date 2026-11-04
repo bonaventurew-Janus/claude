@@ -5,7 +5,7 @@ slug: nus-engagement-meeting-brief-oct-2026
 created: 2026-10-16
 updated: 2026-10-16
 audience: department
-departments: ["office-of-ceo", "hr", "training"]
+departments: [hr, office-of-ceo, training]
 countries: ["sg"]
 confidence: medium
 owner: bonaventure-wong

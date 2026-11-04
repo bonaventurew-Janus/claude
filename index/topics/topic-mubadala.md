@@ -2,7 +2,7 @@
 type: index
 title: "Mubadala"
 slug: topic-mubadala
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -60,7 +60,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 - [[sources/meetings/2026-05-22-stanley|Stanley]] — Bonaventure Wong updated his technical co-founder (Dr · 2026-05-22
 - [[sources/meetings/2026-05-14-adia|ADIA]] — Bonaventure and Rosa scoped the ADIA/PAG package built around the Wonder property engagement · 2026-05-14
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 
 ## Lessons
 

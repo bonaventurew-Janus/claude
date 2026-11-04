@@ -2,7 +2,7 @@
 type: index
 title: "Github"
 slug: topic-github
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -56,7 +56,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair|Interview - For the role of CCO - Alastair]] — Interview for the Chief Commercial Officer role with external candidate Alastair Sinclair, conducted by the Janus founder/operating CEO · 2026-04-30
 - [[sources/meetings/2026-04-06-ai-native-ceo|AI Native - CEO]] — Michael Bruck walked Bonaventure (CEO) through the AI Office's first week of foundation work: a Claude-generated weekly status deck, the… · 2026-04-06
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with… · 2026-03-05
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — Bonaventure Wong walked Zaid Al-Qaimi of the Patrimium multi-family office through the Janus Digital story and the franchise go-to-market,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2026-02-18-hiring-for-ai-native-office|Hiring for the AI-Native Office]] — Bonaventure Wong and Michael Bruck scoped the first hire into the AI-Native Office and rewrote the shape of the role · 2026-02-18
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|Greece Market Entry Call with Christos Vlachos]] — Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and… · 2026-02-09
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01

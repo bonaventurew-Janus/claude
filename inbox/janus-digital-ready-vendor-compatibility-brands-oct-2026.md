@@ -5,7 +5,7 @@ slug: janus-digital-ready-vendor-compatibility-brands-oct-2026
 created: 2026-10-23
 updated: 2026-10-23
 audience: department
-departments: ["office-of-ceo", "marketing", "engineering"]
+departments: [engineering, marketing, office-of-ceo]
 status: active
 captured_by: bonaventure-wong
 confidence: medium

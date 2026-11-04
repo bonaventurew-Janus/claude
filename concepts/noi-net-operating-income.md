@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-10-bonaventure-andrew-lippo-group-discussion]
+sources: [2026-06-10-round-hill-fairfax-noi-proposal-review, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-11-03-oue-discussion]
 related: []
 ---
 
@@ -34,3 +34,7 @@ NOI is the common financial language Janus uses to talk to fund managers, REIT b
 - `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 
 ## Related
+
+## Sources
+
+- [[sources/meetings/2026-11-03-oue-discussion|2026-11-03-oue-discussion]] — `sources/meetings/2026-11-03-oue-discussion.md`

@@ -2,7 +2,7 @@
 type: index
 title: "Wanda"
 slug: topic-wanda
-created: 2026-10-21
+created: 2026-11-04
 generated_by: janus-brain
 ---
 
@@ -69,7 +69,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-05-20-adia-wanda|ADIA / Wanda Investment Committee Pack Review]] — Bonaventure Wong and Andrew Soane walked through the two halves of the combined ADIA / Wanda pitch pack: the Persagy engineering deck… · 2026-05-20
 - [[sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal draft is done and will go back to the counterparty with… · 2026-05-11
 - [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|Associate Investment Banker Interview - Wayne Ang]] — First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office… · 2026-04-21
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner sync between the Janus Dubai side (recorded on the jdg-cr02 DXB Office room account, almost certainly Bonaventure Wong as meeting… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
