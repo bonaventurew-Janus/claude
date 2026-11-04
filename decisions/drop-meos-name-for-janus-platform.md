@@ -36,3 +36,7 @@ The deployed platform will in practice belong to the client, so the company does
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`

@@ -36,3 +36,7 @@ The inherited AI report product was dropped by the client because it generated w
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`

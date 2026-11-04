@@ -31,6 +31,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other"
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_version: 1
+reparse_requested: people-labels
 digest_body_sha: b56b1a0091968ab9
 ---
 

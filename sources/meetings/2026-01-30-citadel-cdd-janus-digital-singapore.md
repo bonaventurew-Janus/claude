@@ -31,8 +31,10 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: missing_transcript
 reparse_requested: people-labels
-digest_body_sha: d2bf5c6d92bd1708
 related: [citadel, janus-digital-singapore, citadel-corporate-services, microsoft-teams]
+fact_checked_at: 2026-11-04
+fact_checked_claims: 2
+digest_body_sha: d2bf5c6d92bd1708
 ---
 
 # Citadel CDD Session - Janus Digital Singapore
@@ -91,6 +93,15 @@ Agreed: Settled as the Fireflies AI note-taker. Bonaventure Wong confirmed it wa
 
 - Citadel requires the individual's passport to be physically present on the CDD video call, and treats it as a precondition rather than a formality: Germaine Goh was about to start recording, asked whether Bonaventure Wong had his passport, confirmed it was needed when he said no, and the session was abandoned on the spot. (stated by @germaine-goh)
 - The Fireflies note-taker auto-joined this externally hosted Teams call and Citadel could not tell it apart from the human participant it had invited: Gwendolin Lee was on the point of messaging Daniel Huang about it, Germaine Goh had assumed it was the expected attendee, and roughly the first five minutes of a thirteen-minute session went on resolving it. (stated by @gwendolin-lee)
+
+## Fact-check
+
+Claims from the meeting, checked against primary sources on 4 Nov 2026. Legal and regulatory points are a starting brief for Legal, not legal advice.
+
+| Claim (speaker) | Check | Result |
+|---|---|---|
+| A corporate service provider's remote customer due diligence verification session requires the individual to have their passport physically with them during the video call, and cannot proceed without it (Germaine Goh, unconfirmed, 11:45) | Regulator guidance, three jurisdictions | **Partly.** It depends on the regulator, and the document need not be a passport. Guernsey's regulator does require that for a video-call verification "the individual has with them their original identity document during the call and not a copy". But Cayman's authority accepts a clear colour scan or photograph of the identity document plus a photo of the person holding it, and India's central bank allows digital documents (Aadhaar XML, DigiLocker) in place of a physical original. As of 2026-11-04 there is no universal original-passport rule. [Can video calling be used to verify the identity of individuals?](https://www.gfsc.gg/news/can-video-calling-be-used-verify-identity-individuals); [Non-Face-to-Face Customer Due Diligence Measures](https://www.cima.ky/financial-service-providers-fsps); [Master Direction – Know Your Customer (KYC), V-CIP provisions](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566) |
+| A corporate service provider records its customer due diligence verification video sessions as part of the process (Germaine Goh, unconfirmed, 11:35) | Regulator guidance, three jurisdictions | **Partly.** Some do, because their regulator requires it; others do not. India's central bank requires the official performing video identification to "record audio-video as well as capture photograph of the customer", with the data and recordings stored in India. Guernsey's regulator instead asks for good-quality screenshots of the identity document and a file note of who verified identity and the date and time of the call, and Cayman's non-face-to-face guidance sets no recording mandate. As of 2026-11-04 it turns on the firm's own regulator and policy. [Master Direction – Know Your Customer (KYC), V-CIP provisions](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566); [Can video calling be used to verify the identity of individuals?](https://www.gfsc.gg/news/can-video-calling-be-used-verify-identity-individuals); [Non-Face-to-Face Customer Due Diligence Measures](https://www.cima.ky/financial-service-providers-fsps) |
 
 ## Blockers
 
