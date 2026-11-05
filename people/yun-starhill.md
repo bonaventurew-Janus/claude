@@ -3,7 +3,7 @@ type: person
 title: Yun
 slug: yun-starhill
 created: 2026-06-30
-updated: 2026-06-30
+updated: 2026-11-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,33 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: external
+stub_filled_at: 2026-11-05
+stub_fill_body_sha: 970e7e6f0cec3954
 ---
-# Yun
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Yun
 
 ## Role
 
-(Title, team, primary department.)
+As of 2026-06-30, Yun attended the Starhill Global REIT Platform Pitch call as part of the [[starhill-global-reit]] delegation. The meeting's own summary describes Starhill as "represented by Jonathan Kuah and a sustainability colleague"; since the attendee list names only [[jonathan-kuah]] and Yun from Starhill's side, Yun is inferred by elimination (not stated directly) to be that sustainability colleague. No title or formal role is given in the source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[starhill-global-reit]] — a prospect client (Singapore REIT with assets in Singapore, Australia and Malaysia). External contact; the relationship with Janus Digital is at the discovery/pitch stage.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+The source does not attribute any specific statement, question, or action to Yun individually — all of Starhill's positions recorded in the meeting digest (the chiller build-own-operate contract blocker, the request to retain a share of incremental savings, the portfolio structure at Wisma Atria and Ngee Ann City) are attributed to Jonathan Kuah. The "sustainability colleague" description suggests Yun's presence relates to sustainability or ESG reporting, but this is not stated outright in the source and should not be overstated.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Yun's only recorded interaction with Janus Digital is the single 2026-06-30 discovery call, where Janus (represented by [[joyce-woo]], [[euclid-wong]] and [[rosa-wu]]) pitched its agentic AI platform to [[starhill-global-reit]]. No action items, decisions, or follow-up commitments in the source are assigned to Yun specifically; the agreed next steps (sending track-record material, engaging the incumbent chiller contractor [[kaer]], arranging a tri-party meeting) are owned by Joyce Woo and Jonathan Kuah.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[starhill-global-reit]]
+- [[jonathan-kuah]]
+- [[joyce-woo]]
 
 ## Sources
 

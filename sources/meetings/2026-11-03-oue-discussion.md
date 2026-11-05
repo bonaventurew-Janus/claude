@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, joyce-woo, euclid-wong, rosa-wu, jdg-cr02, unidentified-jona]
 duration_min: 84
 fireflies_id: 01M6FP4YRS10400Q6T33F0NCD3
+alternate_fireflies_ids: [01M6FXJFX64TXY1RP6XY8Y7TJ8]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]

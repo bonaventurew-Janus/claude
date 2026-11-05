@@ -1,13 +1,15 @@
 ---
 type: source
 source_type: meeting
-title: From Tacit Expertise to Scalable Knowledge
+title: From Tacit Expertise to Scalable Knowledge — 10 Jun 2026
 slug: 2026-06-10-from-tacit-expertise-to-scalable-knowledge
 created: 2026-06-10
+recorded_at: "2026-06-10T08:15:00Z"
 captured_by: bonaventure-wong
 attendees: [unidentified-michael, unidentified-bonaventure, speaker-1, speaker-2]
 duration_min: 14
 fireflies_id: 01KTR9NDR4PFQAS6AMK8EW6CXX
+fireflies_url: "https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX"
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -15,11 +17,13 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:00Z"
 parser_version: 6
+page_layout: 2
 summary: "A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered knowledge asset"
 topics: [tacit-knowledge-capture, solution-architecture, context-engineering, knowledge-management, ai-augmented-delivery, tree-search, mobile-field-capture, keppel]
 decisions: []
 action_items_count: 1
 confidence_overall: medium
+original_title: From Tacit Expertise to Scalable Knowledge
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-bonaventure, speaker-1, speaker-2]
@@ -30,68 +34,46 @@ meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_at: 2026-10-05T09:08:47Z
 meeting_qa_blocked_count: 4
-digest_body_sha: c00f876edc732e2c
+digest_body_sha: de8637de44138882
 ---
 
-# From Tacit Expertise to Scalable Knowledge
+# From Tacit Expertise to Scalable Knowledge — 10 Jun 2026
 
-**Date:** 2026-06-10
-**Attendees:** Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Bonaventure), Speaker 1 (unconfirmed: Michael), Speaker 2 (unconfirmed)
-**Duration:** 14 min
-**Fireflies:** [original meeting](https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX)
-
----
+**Source:** Fireflies recording, 14 minutes, with Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Bonaventure), Speaker 1 (unconfirmed: Michael) and Speaker 2 (unconfirmed). Not yet confirmed: Unidentified speaker, Unidentified speaker, Speaker 1, Speaker 2. Written by janus-brain from the transcript.
 
 ## Summary
 
 A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered knowledge asset. It opened on context engineering - managing which tokens the model is given, retrieval plus search, continuous learning, and recency weighting so older material is ranked down - and on the unresolved question of how much research is enough before the system should act. The commercial frame was that clients buy Janus delivery precisely because they lack the knowledge base themselves, and that if AI absorbs feature coding the team gains capacity for this higher-order knowledge work. The concrete target named was Rosa's assessment process as a solution architect - how she walks a building and derives a recommendation - which one speaker proposed packaging the same way an equivalent AI knowledge package had already been given to a marketing colleague referred to only as 'Andrew'. The recommendation logic itself was characterised as a tree search (if this, then this) rather than a hard AI problem, with the phone camera and video proposed as the field capture interface and Keppel named as where the whole approach would be tried. A call with Rosa was pending for the following Monday or Tuesday covering the document translation (the white paper) and progress on the agent. Nothing was closed - no vendor, scope or ownership choice was made - and the final third of the recording is unrelated office small talk.
 
-## Action items
+## This week
 
-- [ ] @Speaker 1 (Michael) Call Rosa about document translation and the agent knowledge work (due: 2026-06-15; owner confidence: low)
-  - Why: Rosa owns both open threads: the document/white-paper translation feeding the agent, and the solution-architecture assessment process the team wants to codify into a reusable AI knowledge asset. The call was deferred from 10 June because she was busy, and it gates both threads.
-  - Definition of done: Call held with Rosa; translation status and remaining scope confirmed, and a concrete next step agreed for capturing her solution-architecture assessment process as agent input.
-  - Depends / related: Depends on Rosa's availability (Monday or Tuesday following 10 June 2026) and on the in-progress white-paper translation. Related to the Keppel deployment, which was named as where the packaged solution-architecture capability would be tried first.
-  - Owner reasoning: First-person commitment, not delegation: the same voice reports 'So I spoke to Rosa, she's busy today, so we'll speak Monday' and then confirms the Monday/Tuesday slot. Ownership is unambiguous within the conversation; what is not confirmed is the owner's identity, because Fireflies labelled the voice 'Speaker 1'. The only naming evidence is the other speaker addressing him as 'Michael', and the vault holds twelve Michael pages, so no roster slug is asserted. Frontmatter lists michael as an attendee, which a curator can use to confirm.
-  - Parent task hint: Capture Rosa's solution-architecture process as a reusable AI knowledge asset
-  - Dedupe search terms: Rosa, document translation, white paper, solution architecture agent, knowledge capture
-  - Evidence: Speaker 1: So I spoke to Rosa, she's busy today, so we'll speak Monday.
+- **Start capturing Rosa's work process as a solution architect.** What she observes when she walks a building and how she gets from that to a recommendation - as structured input for the knowledge system. Owner: not confirmed.
+- **Explore the phone.** Camera and video - as the field capture interface that feeds building observations into the solution-architecture knowledge tool. Owner: the team.
 
-## 🎯 This week
+## Longer horizon
 
-- Speaker 1 (Michael): Start capturing Rosa's work process as a solution architect - what she observes when she walks a building and how she gets from that to a recommendation - as structured input for the knowledge system.
-- Team: Explore the phone - camera and video - as the field capture interface that feeds building observations into the solution-architecture knowledge tool.
+- [ ] **Call Rosa about document translation and the agent knowledge work.** Rosa is the subject-matter owner of both workstreams in play: the document translation (the white paper and related agent material) and the solution-architecture process the team wants to codify. The call is the gate on both - it was pushed from the meeting day because she was busy. Owner: not confirmed. Due Mon 15 Jun.
+- Package Rosa's solution-architecture expertise as an AI knowledge asset on the same template already delivered for marketing, and trial the whole approach at Keppel rather than building by building. Horizon: quarter.
+- Automate solution recommendation itself as a decision-tree capability delivered to people in the field, so the senior expert supervises and trains rather than performing every assessment. Horizon: quarter.
+- **Build out the general capability to turn raw data into reusable knowledge.** Beyond summarisation - and apply it across many different problems once captured.
+- Shift feature delivery onto AI coding so the team's time moves from building features to the knowledge work that differentiates Janus. Horizon: quarter.
 
-## 🏔️ Long horizon
+## Context
 
-- Package Rosa's solution-architecture expertise as an AI knowledge asset on the same template already delivered for marketing, and trial the whole approach at Keppel rather than building by building. (horizon: quarter)
-- Automate solution recommendation itself as a decision-tree capability delivered to people in the field, so the senior expert supervises and trains rather than performing every assessment. (horizon: quarter)
-- Build out the general capability to turn raw data into reusable knowledge - beyond summarisation - and apply it across many different problems once captured.
-- Shift feature delivery onto AI coding so the team's time moves from building features to the knowledge work that differentiates Janus. (horizon: quarter)
-
-## Findings
-
-- Solution recommendation in solution architecture was characterised as a tree search - if this, then this, walking down a tree - rather than a hard AI problem. The expert's judgement can therefore be written down as explicit decision paths and automated, with AI used to collect the inputs and navigate the tree rather than to invent the reasoning.
-- Recency weighting is an explicit design principle of the knowledge system: the most valuable context is the most recent, and older material is filtered so it ranks as less relevant.
-- A live demonstration was described in which the system answered a question about a person by searching for who she was, cross-referencing what the vault already held, and synthesising a contextual answer - why she matters, what she did, what she does now - in about a minute. The point made was that this is conversion of data into knowledge, not summarisation. (confidence: medium)
-- Rosa's solution-architecture expertise is tacit and uncodified: she assesses a building and produces a recommendation instinctively, from years of doing it, and the delivery side knows how to execute it because they run the projects. None of that process is written down. (confidence: medium)
-- An equivalent AI knowledge package has already been delivered to a colleague referred to only as 'Andrew' for marketing and other purposes, and was offered as the template for Rosa's solution-architecture equivalent. The surname is not spoken in the transcript. (confidence: medium)
+- **Solution recommendation in solution architecture was characterised as a tree search.** If this, then this, walking down a tree - rather than a hard AI problem. The expert's judgement can therefore be written down as explicit decision paths and automated, with AI used to collect the inputs and navigate the tree rather than to invent the reasoning.
+- **Recency weighting is an explicit design principle of the knowledge system.** The most valuable context is the most recent, and older material is filtered so it ranks as less relevant.
+- A live demonstration was described in which the system answered a question about a person by searching for who she was, cross-referencing what the vault already held, and synthesising a contextual answer - why she matters, what she did, what she does now - in about a minute. The point made was that this is conversion of data into knowledge, not summarisation.
+- **Rosa's solution-architecture expertise is tacit and uncodified.** She assesses a building and produces a recommendation instinctively, from years of doing it, and the delivery side knows how to execute it because they run the projects. None of that process is written down.
+- An equivalent AI knowledge package has already been delivered to a colleague referred to only as 'Andrew' for marketing and other purposes, and was offered as the template for Rosa's solution-architecture equivalent. The surname is not spoken in the transcript.
 
 ## Open questions
 
 - How much research is enough - what tells the system it has gathered sufficient context to stop and answer?
 - In the Keppel model, does the senior solution architect stay in an oversight and training role while the AI performs assessments directly, or is the expert's direct involvement replaced?
 
-## Topics
+## Transcript
 
-- tacit-knowledge-capture
-- solution-architecture
-- context-engineering
-- knowledge-management
-- ai-augmented-delivery
-- tree-search
-- mobile-field-capture
-- keppel
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX).
 
 ## Related
 
@@ -101,21 +83,14 @@ A short, exploratory two-person conversation about turning Rosa's tacit solution
 
 ## People review
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
-- Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
+- Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-chung`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
 - Bonaventure: could be more than one person; candidates: `bonaventure-wong`. Inferred surname 'wong' is never said in the transcript.
-- Speaker 1 (Michael): could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred from context; 12 people are called Michael.
+- Speaker 1 (Michael): could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-chung`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred from context; 13 people are called Michael.
 - Speaker 2: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
----
-
-## Transcript
-
-Raw transcript stays in Fireflies — fetch via MCP when needed.
-Fireflies: [original meeting](https://app.fireflies.ai/view/01KTR9NDR4PFQAS6AMK8EW6CXX)
 
 ## Meeting QA Enrichment
 - Status: revise

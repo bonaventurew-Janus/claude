@@ -1,13 +1,15 @@
 ---
 type: source
 source_type: meeting
-title: Singapore Fundraising Advisors and Starhill Pitch
+title: Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026
 slug: 2026-07-27-singapore-fundraising-advisors-and-starhill-pitch
 created: 2026-07-27
+recorded_at: "2026-07-27T04:40:00Z"
 captured_by: bonaventure-wong
 attendees: [bonaventure-wong, joyce-woo]
 duration_min: 60
 fireflies_id: 01KYGY3P34QR1B1JZYK7RKQH3B
+fireflies_url: "https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B"
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -15,6 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:10Z"
 parser_version: 6
+page_layout: 2
 summary: "Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform positioning"
 topics: [singapore-fundraising, investor-referral-terms, starhill-platform-strategy, keppel, bim-engine, bitdeer-poc, thailand-tech-hub, real-estate-pipeline]
 decisions: [joyce-leads-first-adviser-meeting-alone, starhill-platform-not-vendor-positioning, raise-price-ladder-uk-first-then-double, defer-modelling-and-engineering-hiring]
@@ -24,164 +27,80 @@ original_title: Singapore catch-up
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c4981241a34a1257
-digest_body_sha: 8156ce89beb4854f
 related: [starhill]
+digest_body_sha: a5ee20ff7000c9b4
 ---
 
-# Singapore Fundraising Advisors and Starhill Pitch
+# Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026
 
-**Date:** 2026-07-27
-**Attendees:** [[bonaventure-wong]], [[joyce-woo]]
-**Duration:** 60 min
-**Fireflies:** [original meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B)
-
----
+**Source:** Fireflies recording, 60 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[joyce-woo|Joyce Woo]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
 Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform positioning. Joyce has given the latest deck to Veron, a Singapore financial adviser whose team lead is Alex; they will meet late this week on two tracks - finding investors for a stake in Janus Engineers Digital, and a client-referral arrangement (Veron knows the Lianhuat founder and the owner of the Hilton in Johor Bahru) for which Janus is prepared to discuss referral terms. They agreed Joyce takes that first meeting alone so she keeps negotiating room, with Bonaventure joining only afterwards. On the earlier Singapore investor who walked away, Joyce confirmed the only sticking point was his demand for a 30 percent stake for USD 5m, which Janus refused; Bonaventure anchored on a Chinese comparable with the same roughly USD 30m ARR valued at about half a billion with Tencent and Sequoia on the cap table, and set the pricing line that the UK tranche opens at the current price while later tranches double. For Starhill and similar asset owners the agreed go-to-market is to stop selling vendor services and instead offer free monitoring and data ingestion for up to three months, becoming the building operating system - 'your platform, powered by us'. Other threads: the Keppel NDA and POC extension are still pending and are blocking Joyce's cadence with Brian, a Bitdeer AI-data-centre PoC is to be scoped with their engineers before an October Singapore meeting, the BIM engine Steve Grey is building undercuts a USD 20k-500k per building market with about an hour of compute, a Thailand tech hub on nomad visas is the contingency if capital stays tight, and John Austin's Singapore server cleanup leaves a MAS licence application open as an option.
 
-## Decisions
+## Decisions and directions
 
-- [[joyce-leads-first-adviser-meeting-alone]] — Joyce runs the first Veron and Alex meeting without Bonaventure
-- [[starhill-platform-not-vendor-positioning]] — Pitch Starhill as a platform layer with a free ingestion pilot, not as a vendor
-- [[raise-price-ladder-uk-first-then-double]] — Open the raise at the current price and double the price for later tranches (confidence: medium)
-- [[defer-modelling-and-engineering-hiring]] — Defer hiring modelling and engineering capacity until capital is in (confidence: medium)
+- **Joyce runs the first Veron and Alex meeting without Bonaventure.** Joyce Woo will hold the first commercial meeting with financial advisers Veron and Alex alone, with Bonaventure Wong joining only after she has gauged their approach. See [[joyce-leads-first-adviser-meeting-alone]].
+- **Pitch Starhill as a platform layer with a free ingestion pilot, not as a vendor.** Janus will approach Starhill and similar asset owners as the building operating system - offering free monitoring and data ingestion alongside the incumbent chiller vendor for up to three months - rather than selling itself as another vendor service. See [[starhill-platform-not-vendor-positioning]].
+- **Open the raise at the current price and double the price for later tranches.** The UK tranche is priced at the current level and subsequent tranches will be priced at roughly double, framed to early investors as a one-time ground-floor entry. Not fully settled. See [[raise-price-ladder-uk-first-then-double]].
+- **Defer hiring modelling and engineering capacity until capital is in.** Bonaventure Wong will keep deferring the hire of modelling and engineering staff until the raise closes, accepting POC delivery bottlenecks in the meantime. Not fully settled. See [[defer-modelling-and-engineering-hiring]].
 
-## Action items
+## By Tue 28 Jul
 
-- [ ] @joyce-woo Confirm date for first Veron and Alex investor and referral meeting (due: 2026-07-31)
-  - Why: Gateway meeting for both the Janus Engineers Digital stake sale and the client-referral arrangement; also decides whether the CEO needs to travel before 3 August.
-  - Definition of done: Confirmed date, time and location communicated to Bonaventure.
-  - Depends / related: Depends on Veron and Alex confirming availability; related to the Singapore fundraising process and Bonaventure's UK trip from 3 August.
-  - Owner reasoning: First-person commitment from Joyce, who owns the adviser relationship and has already briefed Veron on the two-track agenda.
-  - Parent task hint: Singapore fundraising process
-  - Related existing tasks: Singapore fundraising process
-  - Dedupe search terms: Veron, Alex, Singapore investor meeting, referral terms
-  - Evidence: Joyce Woo: So I'm going to circle back and answer exactly when.
-- [ ] @joyce-woo Pitch Jonathan a no-charge data ingestion pilot over coffee (due: 2026-07-27)
-  - Why: Tests the platform-not-vendor pitch with a warm contact and keeps a Malaysia route open while Keppel is pending.
-  - Definition of done: Jonathan contacted and a coffee meeting scheduled or a response received on the pilot.
-  - Depends / related: Depends on the joint pilot walkthrough material Bonaventure offered to prepare; related to the Starhill platform positioning.
-  - Owner reasoning: First-person commitment by Joyce in the same exchange where Bonaventure asked for a prepared walkthrough of the free-pilot approach.
-  - Parent task hint: Starhill and Malaysia asset-owner outreach
-  - Related existing tasks: Starhill platform pitch
-  - Dedupe search terms: Jonathan, free pilot, data ingestion, Malaysia
-  - Evidence: Joyce Woo: I'll reach out to him today.
-- [ ] @joyce-woo Re-approach Frasers Property REIT manager after Bernard's introduction (due: 2026-07-27)
-  - Why: Frasers Property is a large multi-asset portfolio in the Singapore pipeline and the silence is believed to be restructuring noise, not disinterest.
-  - Definition of done: Follow-up note sent and response or stall reason recorded.
-  - Depends / related: Depends on Bernard's relationship with the REIT manager; complicated by the Thai family stakeholder restructuring. Eric from MFS is also close to that group.
-  - Owner reasoning: First-person commitment by Joyce, who is running the Singapore real-estate pipeline.
-  - Parent task hint: Singapore real-estate pipeline
-  - Related existing tasks: Singapore real-estate pipeline
-  - Dedupe search terms: Frasers Property, Bernard, REIT manager
-  - Evidence: Joyce Woo: I'm going to circle back to Fraser's property because you know, Bernard introduces but they haven't come back
-- [ ] @bonaventure-wong Start Bitdeer engineer-level PoC scoping on their AI data centre
-  - Why: Principals only meet in October in Singapore and the CEO is not travelling to the US, so technical scoping must run in parallel.
-  - Definition of done: Bitdeer engineers engaged and an outline PoC scope agreed before October.
-  - Depends / related: Depends on Sheriff and Wu Jihan; Joyce offered a day trip to Johor Bahru to meet their engineers.
-  - Owner reasoning: First-person commitment - Bonaventure holds the relationship with Sheriff and Wu Jihan and said he would get hold of Bitdeer.
-  - Parent task hint: Bitdeer AI data centre opportunity
-  - Dedupe search terms: Bitdeer, AI data centre, PoC, Wu Jihan
-  - Evidence: Bonaventure Wong: we'll get the engineer from his side to start talking about PoC with their AI data centre.
-- [ ] @bonaventure-wong Send Joyce the trimmed investor deck version for review
-  - Why: Joyce uses the deck live with Veron and Alex and has already walked them through the prior version.
-  - Definition of done: Revised deck delivered to Joyce and her comments returned.
-  - Depends / related: Depends on Bonaventure's trimming edits; feeds the Veron and Alex meeting later this week.
-  - Owner reasoning: First-person commitment by Bonaventure, who is doing the deck edits himself.
-  - Parent task hint: Investor deck
-  - Related existing tasks: Investor deck
-  - Dedupe search terms: investor deck, Veron, Singapore raise
-  - Evidence: Bonaventure Wong: Yeah, too much of it I'll give you a version see what you think about it.
-- [ ] @bonaventure-wong Add Joyce and Matthew to the Keppel NDA and next-phase thread
-  - Why: Joyce cannot start a regular cadence with Brian at Keppel until the POC extension and NDA are out, and she and Matthew need to be on the thread.
-  - Definition of done: Joyce and Matthew added to the Keppel NDA and next-phase thread; new NDA issued.
-  - Depends / related: Depends on closing out the current Keppel reporting and on the POC extension.
-  - Owner reasoning: First-person commitment by Bonaventure, who said he is acting as the commercial lead himself because there is no commercial hire.
-  - Parent task hint: Keppel POC
-  - Related existing tasks: Keppel POC
-  - Dedupe search terms: Keppel, NDA, POC extension, Brian, Matthew
-  - Evidence: Bonaventure Wong: I'll get the team to circle you and Matthew in.
-- [ ] @joyce-woo Meet Wingtai-linked contact to open a property introduction (due: 2026-08-07)
-  - Why: Another Singapore property-owner route while Dr. Fu is unresponsive and Frasers is stalled.
-  - Definition of done: Meeting held and viability of a Wingtai introduction recorded.
-  - Depends / related: Depends on the contact's availability; he was tied up the week of 27 July.
-  - Owner reasoning: First-person commitment by Joyce; it is her personal contact and she already tried to schedule it this week.
-  - Parent task hint: Singapore real-estate pipeline
-  - Related existing tasks: Singapore real-estate pipeline
-  - Dedupe search terms: Wingtai, Singapore property introduction
-  - Evidence: Joyce Woo: I'm also meeting up with someone whose mom used to be quite senior at Wingtai.
-- [ ] @joyce-woo Re-engage Dr. Fu on a building for a pilot and her foundation plans (raised by @bonaventure-wong)
-  - Why: Bonaventure asked for at least one building from Dr. Fu; she has also signalled she wants help structuring her estate with her nieces involved.
-  - Definition of done: Dr. Fu responds and a building is identified or a follow-up meeting is scheduled.
-  - Depends / related: Depends on Dr. Fu responding; she has been unresponsive to Joyce's outreach.
-  - Owner reasoning: Bonaventure asked for a building from Dr. Fu and Joyce confirmed she is already chasing her; Joyce holds the relationship.
-  - Parent task hint: Singapore real-estate pipeline
-  - Related existing tasks: Singapore real-estate pipeline
-  - Dedupe search terms: Dr. Fu, building pilot, foundation, nieces
-  - Evidence: Joyce Woo: I've reached out to her but she hasn't responded.
+- [ ] **Pitch Jonathan a no-charge data ingestion pilot over coffee.** It tests the agreed platform-not-vendor pitch on a warm contact and keeps a Malaysia route open alongside Singapore rather than waiting on Keppel. Owner: [[joyce-woo|Joyce Woo]]. Due Mon 27 Jul.
+- [ ] **Re-approach Frasers Property REIT manager after Bernard's introduction.** Frasers Property covers retail, commercial and serviced apartments and is one of the larger portfolios in the Singapore pipeline; the silence is believed to be restructuring noise rather than disinterest. Owner: [[joyce-woo|Joyce Woo]]. Due Mon 27 Jul.
 
-## 🎯 This week
+## This week
 
-- @joyce-woo Joyce stays fully focused on the funding process this week, deferring events and client courting until the raise is closer to done.
-- @bonaventure-wong Bonaventure leaves for the UK on 3 August and wants a call at the start of this week to line up Veron and the other Singapore contacts before he travels.
-- @bonaventure-wong Bonaventure meets Andrew Soane in London, where Ms. George from MFS will also be on the 3rd, to open up market access and IT contacts.
-- @bonaventure-wong Bonaventure will send a personal note to the Singapore investor whose 30 percent demand was refused, to keep the relationship open since he has offered to keep helping.
-- @joyce-woo Joyce offered to take a day trip to Johor Bahru to meet the Bitdeer engineers in person rather than waiting for the October principals' meeting.
-- Bonaventure Wong and Joyce Woo: The pair will keep this catch-up as a standing Monday slot before the town hall, with Joyce updating Bonaventure as adviser and investor conversations land. (raised by @joyce-woo)
+- [ ] **Confirm date for first Veron and Alex investor and referral meeting.** The meeting is the gateway to both the investor search for a stake in Janus Engineers Digital and the client-referral arrangement, and it also determines whether Bonaventure needs to fly in before his 3 August UK trip. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 31 Jul.
+- [ ] **Start Bitdeer engineer-level PoC scoping on their AI data centre.** The principals only meet in October in Singapore and Bonaventure is not travelling to the US, so the technical scoping has to run in parallel or the October meeting starts from zero. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Send Joyce the trimmed investor deck version for review.** Joyce has already walked Veron through the previous deck and is the one using it in live investor conversations, so she needs the current version before the adviser meeting. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Add Joyce and Matthew to the Keppel NDA and next-phase thread.** Joyce is blocked from building a regular cadence with Brian at Keppel until the POC extension and NDA land, and she and Matthew need to be on the thread to run the relationship locally. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- [ ] **Re-engage Dr. Fu on a building for a pilot and her foundation plans.** Bonaventure asked specifically for at least one building from Dr. Fu, and she has separately signalled she wants help structuring her estate with her nieces involved, which is a second reason to keep the relationship warm. Owner: [[joyce-woo|Joyce Woo]].
+- Joyce stays fully focused on the funding process this week, deferring events and client courting until the raise is closer to done. Owner: [[joyce-woo|Joyce Woo]].
+- Bonaventure leaves for the UK on 3 August and wants a call at the start of this week to line up Veron and the other Singapore contacts before he travels. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Bonaventure meets Andrew Soane in London, where Ms. George from MFS will also be on the 3rd, to open up market access and IT contacts. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Bonaventure will send a personal note to the Singapore investor whose 30 percent demand was refused, to keep the relationship open since he has offered to keep helping. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Joyce offered to take a day trip to Johor Bahru to meet the Bitdeer engineers in person rather than waiting for the October principals' meeting. Owner: [[joyce-woo|Joyce Woo]].
+- The pair will keep this catch-up as a standing Monday slot before the town hall, with Joyce updating Bonaventure as adviser and investor conversations land. Owner: Bonaventure Wong and Joyce Woo.
 
-## 🏔️ Long horizon
+## Longer horizon
 
-- Sequence the raise UK first, then Singapore, then Malaysia and possibly Australia - small early cheques buy market presence, and a closed Singapore round gives Joyce a story to sell in Malaysia while the UK story also carries weight there. (owner: @bonaventure-wong; horizon: quarter)
-- Investors are being offered an 18-month exit horizon on the expectation that the shares at least double once clients are on board and the platform is in place. (owner: @bonaventure-wong; horizon: year)
-- Build a standalone business that standardises BIM models across the industry, so that every building's BIM is Janus-ready and becomes the connection point for e-commerce and other services. (owner: @bonaventure-wong)
-- Turn the internal knowledge base into a custody business - 'knowledge as a bank' - where Janus holds client knowledge in a protected data centre while clients retain data sovereignty, built first for Janus and later turned into a P&L line. (owner: @bonaventure-wong)
-- Productise the programme-building step: once a client's data is ingested and AI-ready, the resulting training or operating programme itself becomes a sellable service to large corporations. (owner: @bonaventure-wong; horizon: quarter)
-- Stand up an accelerator or innovation programme with Keppel Pacific Urban Solutions, using the flow of startups already approaching Keppel for innovation. (owner: @bonaventure-wong; horizon: quarter)
-- If capital stays tight, set up a temporary tech hub in Thailand with staff contracted from the existing entities on Thai nomad visas, chosen partly for team quality of life and for having a single government to negotiate tax substance with. (owner: @bonaventure-wong; horizon: quarter)
-- Pursue Singapore government certification for the Janus offering, which would open access to government buildings and connections if it can be obtained. (owner: @bonaventure-wong)
+- [ ] **Meet Wingtai-linked contact to open a property introduction.** Adds another Singapore property-owner route while Dr. Fu is unresponsive and Frasers Property is stalled by its restructuring. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 7 Aug.
+- **Sequence the raise UK first, then Singapore, then Malaysia and possibly Australia.** Small early cheques buy market presence, and a closed Singapore round gives Joyce a story to sell in Malaysia while the UK story also carries weight there. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- Investors are being offered an 18-month exit horizon on the expectation that the shares at least double once clients are on board and the platform is in place. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
+- Build a standalone business that standardises BIM models across the industry, so that every building's BIM is Janus-ready and becomes the connection point for e-commerce and other services. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Turn the internal knowledge base into a custody business.** 'knowledge as a bank' - where Janus holds client knowledge in a protected data centre while clients retain data sovereignty, built first for Janus and later turned into a P&L line. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Productise the programme-building step.** Once a client's data is ingested and AI-ready, the resulting training or operating programme itself becomes a sellable service to large corporations. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- Stand up an accelerator or innovation programme with Keppel Pacific Urban Solutions, using the flow of startups already approaching Keppel for innovation. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- If capital stays tight, set up a temporary tech hub in Thailand with staff contracted from the existing entities on Thai nomad visas, chosen partly for team quality of life and for having a single government to negotiate tax substance with. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- Pursue Singapore government certification for the Janus offering, which would open access to government buildings and connections if it can be obtained. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Findings
+## Context
 
-- BIM model production costs between USD 20,000 and half a million per building in the market depending on size; a Keppel-scale model that would cost about USD 100,000 can be produced by the Janus engine in roughly an hour, which Bonaventure expects to collapse that market. (stated by @bonaventure-wong)
-- Buyers cannot absorb the full AI-transformation pitch, so the effective sales motion is to agree one specific outcome first, ask only for the data subset relevant to that outcome, and demonstrate the model on it. (stated by @joyce-woo)
-- A Chinese company with the same business model and the same roughly USD 30m ARR was valued at about half a billion dollars, with Tencent and Sequoia already invested - the external anchor Bonaventure uses against discount offers. (stated by @bonaventure-wong; confidence: medium)
-- The earlier Singapore investor conversation failed only on the size of the stake - he wanted 30 percent, reportedly to meet the local-ownership threshold for local-company status - not on lack of interest, and he has stayed friendly and offered to keep helping. (stated by @joyce-woo)
-- John Austin has cleaned up the Singapore server so that it would pass MAS scrutiny, keeping open the option of applying for a licence, and his next brief is how the company's knowledge is retained. (stated by @bonaventure-wong; confidence: medium)
-- Insurance buying is trust-driven: UAE-based Arabs will not buy Singapore-underwritten policies, so a Singapore adviser's Dubai push realistically targets Malaysian and Singaporean expatriates, and selling in the UAE requires going through a licensed local operator. (stated by @bonaventure-wong; confidence: medium)
-- Frasers Property's non-response is attributed to an ongoing restructuring in which its Thai family stakeholder's share is being carved out, rather than to a lack of interest. (stated by @joyce-woo; confidence: medium)
-- The Thailand tech-hub plan avoids work permits entirely: staff stay contracted to the existing entities and obtain five-year Thai nomad visas, leaving Janus with a single government to negotiate tax substance with. (stated by @bonaventure-wong; confidence: medium)
-- The marketing agencies engaged so far underdelivered and everything is being rebuilt in-house, leaving Joyce short of sales and marketing materials for the Singapore market. (stated by @bonaventure-wong)
+- BIM model production costs between USD 20,000 and half a million per building in the market depending on size; a Keppel-scale model that would cost about USD 100,000 can be produced by the Janus engine in roughly an hour, which Bonaventure expects to collapse that market. (Bonaventure Wong)
+- Buyers cannot absorb the full AI-transformation pitch, so the effective sales motion is to agree one specific outcome first, ask only for the data subset relevant to that outcome, and demonstrate the model on it. (Joyce Woo)
+- A Chinese company with the same business model and the same roughly USD 30m ARR was valued at about half a billion dollars, with Tencent and Sequoia already invested - the external anchor Bonaventure uses against discount offers. (Bonaventure Wong, not certain)
+- **The earlier Singapore investor conversation failed only on the size of the stake.** He wanted 30 percent, reportedly to meet the local-ownership threshold for local-company status - not on lack of interest, and he has stayed friendly and offered to keep helping. (Joyce Woo)
+- John Austin has cleaned up the Singapore server so that it would pass MAS scrutiny, keeping open the option of applying for a licence, and his next brief is how the company's knowledge is retained. (Bonaventure Wong, not certain)
+- **Insurance buying is trust-driven.** UAE-based Arabs will not buy Singapore-underwritten policies, so a Singapore adviser's Dubai push realistically targets Malaysian and Singaporean expatriates, and selling in the UAE requires going through a licensed local operator. (Bonaventure Wong, not certain)
+- Frasers Property's non-response is attributed to an ongoing restructuring in which its Thai family stakeholder's share is being carved out, rather than to a lack of interest. (Joyce Woo, not certain)
+- **The Thailand tech-hub plan avoids work permits entirely.** Staff stay contracted to the existing entities and obtain five-year Thai nomad visas, leaving Janus with a single government to negotiate tax substance with. (Bonaventure Wong, not certain)
+- The marketing agencies engaged so far underdelivered and everything is being rebuilt in-house, leaving Joyce short of sales and marketing materials for the Singapore market. (Bonaventure Wong)
+- **Blocked.** Joyce cannot start a regular working cadence with Brian at Keppel until the POC extension and the new NDA are issued. Blocks [[keppel]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Blocked.** Joyce lacks sales and marketing materials for the Singapore market because the agency work has to be rebuilt in-house. Blocks [[joyce-woo]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Blocked.** Deferring the modelling and engineering hires until capital is raised will bottleneck POC delivery once clients are on the ground. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
-- What referral terms will Janus offer introducers such as Veron, Alex and their contacts for bringing in clients? (raised by @joyce-woo)
-- Which Singapore insurer, if any, will write life policies for UAE-resident insureds, and under what licensing route can they legally be sold in the UAE? (raised by @joyce-woo)
-- How much time and cost has Janus actually saved by running itself AI-natively, and how should that be measured? (raised by @bonaventure-wong)
+- What referral terms will Janus offer introducers such as Veron, Alex and their contacts for bringing in clients? (Joyce Woo)
+- Which Singapore insurer, if any, will write life policies for UAE-resident insureds, and under what licensing route can they legally be sold in the UAE? (Joyce Woo)
+- How much time and cost has Janus actually saved by running itself AI-natively, and how should that be measured? (Bonaventure Wong)
 
-## Blockers
+## Transcript
 
-- Joyce cannot start a regular working cadence with Brian at Keppel until the POC extension and the new NDA are issued. (blocks: [[keppel]]; owner: @bonaventure-wong)
-- Joyce lacks sales and marketing materials for the Singapore market because the agency work has to be rebuilt in-house. (blocks: [[joyce-woo]]; owner: @bonaventure-wong)
-- Deferring the modelling and engineering hires until capital is raised will bottleneck POC delivery once clients are on the ground. (owner: @bonaventure-wong)
-
-## Tool mentions
-
-- [[monday-com]] — being set up as the company's task and project system
-- [[binance]] — cited as an example of how deeply AI has been embedded into a consumer product experience
-- [[remarkable]] — Bonaventure's daily planning surface, cited in his argument that he does not need an EA
-
-## Topics
-
-- singapore-fundraising
-- investor-referral-terms
-- starhill-platform-strategy
-- keppel
-- bim-engine
-- bitdeer-poc
-- thailand-tech-hub
-- real-estate-pipeline
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B).
 
 ## Related
 
@@ -208,9 +127,8 @@ Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the
 - Concept candidate: Knowledge As A Bank — proposed custody business holding client knowledge in a protected data centre with client data sovereignty
 - Concept candidate: Ai Readiness Data Ingestion — defined as the first consultancy step: ingest all client data and paper so a model can sit on top of it
 
----
+## Tool mentions
 
-## Transcript
-
-Raw transcript stays in Fireflies — fetch via MCP when needed.
-Fireflies: [original meeting](https://app.fireflies.ai/view/01KYGY3P34QR1B1JZYK7RKQH3B)
+- [[monday-com]] — being set up as the company's task and project system
+- [[binance]] — cited as an example of how deeply AI has been embedded into a consumer product experience
+- [[remarkable]] — Bonaventure's daily planning surface, cited in his argument that he does not need an EA

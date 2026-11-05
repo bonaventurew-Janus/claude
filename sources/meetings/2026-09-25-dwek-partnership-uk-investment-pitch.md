@@ -1,13 +1,15 @@
 ---
 type: source
 source_type: meeting
-title: Dwek Partnership and UK Investment Pitch
+title: Dwek Partnership and UK Investment Pitch — 25 Sep 2026
 slug: 2026-09-25-dwek-partnership-uk-investment-pitch
 created: 2026-09-25
+recorded_at: "2026-09-25T10:00:00Z"
 captured_by: bonaventure-wong
 attendees: [bonaventure-wong, unidentified-samy-dwek-biz]
 duration_min: 50
 fireflies_id: 01M39C5SJJXYSHZHSR21748PFG
+fireflies_url: "https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG"
 audience: ceo-only
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -15,6 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:31Z"
 parser_version: 6
+page_layout: 2
 summary: "Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client portfolios in universities, student accommodation and build-to-rent, where one client alone holds around 160 buildings and Greystar is named as a client"
 topics: [physics-based-ai, uk-market-entry, ecosystem-partnership, outcome-based-pricing, fundraising, building-retrofit, asset-management, competitive-intelligence]
 decisions: []
@@ -31,88 +34,67 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
-digest_body_sha: 62542c9f695b6c9d
 related: [dwek, greystar]
+digest_body_sha: 00064c23a99f9cfa
 ---
 
-# Dwek Partnership and UK Investment Pitch
+# Dwek Partnership and UK Investment Pitch — 25 Sep 2026
 
-**Date:** 2026-09-25
-**Attendees:** [[bonaventure-wong]], Unidentified speaker (unconfirmed: samy@dwek.biz)
-**Duration:** 50 min
-**Fireflies:** [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG)
-
----
+**Source:** Fireflies recording, 50 minutes, with [[bonaventure-wong|Bonaventure Wong]] and Unidentified speaker (unconfirmed: samy@dwek.biz). Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
 Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client portfolios in universities, student accommodation and build-to-rent, where one client alone holds around 160 buildings and Greystar is named as a client. He positioned the company as a physics-based model for the built environment rather than an LLM - claiming 94% realism against a roughly 50/50 hallucination risk in word-token models - running across about 10,000 buildings with 50,000-60,000 live data sets per building, read-and-write control of HVAC and chillers under human-in-the-loop approval, and a live BIM bridged from design into operations. The commercial model was explained in detail: Janus does no retrofitting and takes no capex, agrees a benchmark and splits created value 70/30 with the client, needs about ten buildings per market to break even, runs each country as its own P&L with its own CEO and team while R&D stays in Dubai, and prices a London asset such as the Park Tower Knightsbridge retrofit at roughly GBP 13,000 per month baseline plus a possible GBP 3,000-4,000 uplift. Bonaventure also disclosed the raise: a first round of GBP 5 million to stand up the UK team as pure opex, a Blackstone POC in discussion, a three-to-six-month POC-to-contract journey that has to be funded, and a target of 10 to 15 countries by the end of next year with the UK and Singapore as lighthouse markets. Samy pressed hardest on revenue mechanics - specifically how a benchmark is set on a new build with no historical reference point - and on where his firm fits; Bonaventure proposed an ecosystem partnership in which Dwek's retrofit and IoT work connects to the Janus model and Dwek's engineers are certified for the last mile, and floated Dwek operating assets on Janus technology at a ratio of about ten people to 20-30 buildings. Nothing was agreed and no decisions were taken: Samy said he would sound out close contacts where the proposition could apply, flagged Prefect Controls as an existing player in the university space, and asked for time before coming back.
 
-## 🎯 This week
+## This week
 
-- Samy Dwek: Dwek's side will raise the Janus proposition informally with the clients and contacts they speak to closely, test where it could apply, and come back to Bonaventure; they explicitly asked for time before responding.
-- @bonaventure-wong Keep the Blackstone POC discussion moving, since it is the live UK anchor opportunity Bonaventure named when explaining what the GBP 5 million round funds.
+- Dwek's side will raise the Janus proposition informally with the clients and contacts they speak to closely, test where it could apply, and come back to Bonaventure; they explicitly asked for time before responding. Owner: Samy Dwek.
+- Keep the Blackstone POC discussion moving, since it is the live UK anchor opportunity Bonaventure named when explaining what the GBP 5 million round funds. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## 🏔️ Long horizon
+## Longer horizon
 
-- Be operating in 10 to 15 country markets by the end of next year, with each market running its own P&L, CEO and delivery team and R&D kept centralised in Dubai. (owner: @bonaventure-wong; horizon: year)
-- Treat the UK and Singapore as lighthouse markets whose proof points carry the rest of the region, because that is where the real estate capital sits and is deployed from, so heavy POC work does not have to be repeated in every other market. (owner: @bonaventure-wong; horizon: year)
-- Convert single proof-of-concept wins into portfolio-scale rollouts and become the operating system for the asset manager, as with Keppel's roughly 2,000 properties in Singapore. (owner: @bonaventure-wong; horizon: quarter)
-- Build the platform for the global general partners and agency houses - Blackstone, JLL, CBRE - rather than selling building by building. (owner: @bonaventure-wong; horizon: quarter)
-- Build an ecosystem-partner layer instead of doing the last mile: retrofit, IoT and facilities firms connect their work to the Janus model and are certified to deliver, so Janus never carries the installation headcount. (owner: @bonaventure-wong)
-- Open an SME and independent-owner segment once headcount allows; Bonaventure confirmed there is a business there but that Janus is currently prioritising its larger clients. (owner: @bonaventure-wong)
-- Stream live building data into the financial layer so asset owners get real-time net operating income, valuation and debt control, and define new KPIs beyond the ones the industry has used for the last fifty years - framed as finding new alpha for asset managers. (owner: @bonaventure-wong)
-- Pursue OEM-style partnerships where an equipment manufacturer's product gains AI capability by connecting to the Janus model - a conversation already running with one of the largest refrigeration manufacturers in the UK. (owner: @bonaventure-wong)
+- Be operating in 10 to 15 country markets by the end of next year, with each market running its own P&L, CEO and delivery team and R&D kept centralised in Dubai. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
+- Treat the UK and Singapore as lighthouse markets whose proof points carry the rest of the region, because that is where the real estate capital sits and is deployed from, so heavy POC work does not have to be repeated in every other market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
+- Convert single proof-of-concept wins into portfolio-scale rollouts and become the operating system for the asset manager, as with Keppel's roughly 2,000 properties in Singapore. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- **Build the platform for the global general partners and agency houses.** Blackstone, JLL, CBRE - rather than selling building by building. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
+- **Build an ecosystem-partner layer instead of doing the last mile.** Retrofit, IoT and facilities firms connect their work to the Janus model and are certified to deliver, so Janus never carries the installation headcount. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Open an SME and independent-owner segment once headcount allows.** Bonaventure confirmed there is a business there but that Janus is currently prioritising its larger clients. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Stream live building data into the financial layer so asset owners get real-time net operating income, valuation and debt control, and define new KPIs beyond the ones the industry has used for the last fifty years - framed as finding new alpha for asset managers. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Pursue OEM-style partnerships where an equipment manufacturer's product gains AI capability by connecting to the Janus model - a conversation already running with one of the largest refrigeration manufacturers in the UK. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Findings
+## Context
 
-- Janus positions itself against LLMs on safety grounds: because OpenAI, Anthropic and Grok tokenise words and letters they carry what Bonaventure described as a 50/50 hallucination risk, whereas the Janus model is physics-based and claimed at 94% realism - the argument being that critical infrastructure cannot be run on a pattern model. (stated by @bonaventure-wong)
-- Janus's building health check routinely finds that about 20% of the building management system is not working, and broken instrumentation has to be fixed before any of the data is usable - provenance must be established so that a reading genuinely comes from the equipment it claims to. (stated by @bonaventure-wong)
-- The commercial model is outcome-based: Janus is paid only on value created above a benchmark agreed with the client, splitting roughly 70% to the client and 30% to Janus, which deliberately makes Janus an opex service rather than a capex purchase. (stated by @bonaventure-wong)
-- Unit economics per market: about ten buildings to recoup and break even with a local team in place, after which growth leans on the client's own engineers; each country carries its own P&L, strategy, CEO and deployment team while R&D stays centralised in Dubai as the tech hub. (stated by @bonaventure-wong)
-- Park Tower in Knightsbridge is a complete retrofit in progress with a stated baseline of about GBP 13,000 per month and an anticipated additional GBP 3,000-4,000 per month given the latest equipment; Janus is also helping the owner select the operator. (stated by @bonaventure-wong; confidence: medium)
-- UK regulation is the demand driver: buildings at an EPC C rating must reach B by 2030 or face enforcement, described as being unable to rent out, unable to sell, and taking a brand discount. (stated by @bonaventure-wong; confidence: medium)
-- In the UK market every unit of annual saving translates to roughly 10-11 times that in asset value uplift through the cap rate, which is the argument that lands with REITs, asset owners and asset managers. (stated by @bonaventure-wong)
-- The constraint on growth is not the sales pipeline but market comprehension - clients do not understand what the AI does, what their AI strategy should be, or where to retrofit first, so Janus has to walk them through the journey step by step. (stated by @bonaventure-wong)
-- The model is deliberately decoupled per market - Singapore has its own model, the UK its own model under its own entity - because local nuance does not transfer; the example given was learning UK weather and how long a church takes to warm up and cool down. Bonaventure described the core model as having topped out, with no further improvement available. (stated by @bonaventure-wong; confidence: medium)
-- Delivery leverage comes from certifying the client's own engineers rather than hiring: Janus trains and certifies them for the last mile, claims a ratio of about ten people to 20-30 buildings, and says a building can be brought on without pre-training the data set in about two weeks at best. (stated by @bonaventure-wong)
-- Company history as told to the counterparty: the model began about 15 years ago in China with Bonaventure as a seed investor; roughly a year ago the founder asked him to be global CEO, he swapped his shares to acquire the model, and it is now decoupled financially, legally and technologically, running on AWS rather than Alibaba, with the last seven months spent translating documents and repositioning for the global market. (stated by @bonaventure-wong)
-- Counterparty profile: Dwek's firm works across retrofit and new build for client portfolios, with one client holding around 160 buildings and others 30-40, operating in the university, student accommodation and build-to-rent spaces, with Greystar named as a client and existing framework agreements giving them an incumbent position. (speaker unconfirmed; confidence: medium)
-- Competitive intelligence: Prefect Controls was named as a player pushing into the university space, selling its own hardware plus a system to remotely manage, monitor and control infrastructure through AI. Bonaventure's qualifying question for any such competitor is whether the AI is based on physics and whether it tokenises thermodynamics and airflow. (stated by @bonaventure-wong)
-- Predictive maintenance is a named value line: Janus has observed equipment losing over 30% of its lifetime, and also manages the contingency budget for buildings with problems, because the model listens to everything in the building. (stated by @bonaventure-wong; confidence: medium)
-- Pinnacle, managing over 70,000 facilities that are predominantly single-family housing, is in discussion and wants to cluster and operate them centrally for just-in-time service - described as exactly the go-to client profile. (stated by @bonaventure-wong; confidence: medium)
-- The differentiator shown on screen was a live BIM rather than a static one: buildings use BIM through design and construction, and Janus claims to be the first to bridge that model into operations so it keeps updating against the running building. (stated by @bonaventure-wong; confidence: medium)
+- **Janus positions itself against LLMs on safety grounds.** Because OpenAI, Anthropic and Grok tokenise words and letters they carry what Bonaventure described as a 50/50 hallucination risk, whereas the Janus model is physics-based and claimed at 94% realism - the argument being that critical infrastructure cannot be run on a pattern model. (Bonaventure Wong)
+- Janus's building health check routinely finds that about 20% of the building management system is not working, and broken instrumentation has to be fixed before any of the data is usable - provenance must be established so that a reading genuinely comes from the equipment it claims to. (Bonaventure Wong)
+- **The commercial model is outcome-based.** Janus is paid only on value created above a benchmark agreed with the client, splitting roughly 70% to the client and 30% to Janus, which deliberately makes Janus an opex service rather than a capex purchase. (Bonaventure Wong)
+- **Unit economics per market.** About ten buildings to recoup and break even with a local team in place, after which growth leans on the client's own engineers; each country carries its own P&L, strategy, CEO and deployment team while R&D stays centralised in Dubai as the tech hub. (Bonaventure Wong)
+- Park Tower in Knightsbridge is a complete retrofit in progress with a stated baseline of about GBP 13,000 per month and an anticipated additional GBP 3,000-4,000 per month given the latest equipment; Janus is also helping the owner select the operator. (Bonaventure Wong, not certain)
+- **UK regulation is the demand driver.** Buildings at an EPC C rating must reach B by 2030 or face enforcement, described as being unable to rent out, unable to sell, and taking a brand discount. (Bonaventure Wong, not certain)
+- In the UK market every unit of annual saving translates to roughly 10-11 times that in asset value uplift through the cap rate, which is the argument that lands with REITs, asset owners and asset managers. (Bonaventure Wong)
+- **The constraint on growth is not the sales pipeline but market comprehension.** Clients do not understand what the AI does, what their AI strategy should be, or where to retrofit first, so Janus has to walk them through the journey step by step. (Bonaventure Wong)
+- **The model is deliberately decoupled per market.** Singapore has its own model, the UK its own model under its own entity - because local nuance does not transfer; the example given was learning UK weather and how long a church takes to warm up and cool down. Bonaventure described the core model as having topped out, with no further improvement available. (Bonaventure Wong, not certain)
+- **Delivery leverage comes from certifying the client's own engineers rather than hiring.** Janus trains and certifies them for the last mile, claims a ratio of about ten people to 20-30 buildings, and says a building can be brought on without pre-training the data set in about two weeks at best. (Bonaventure Wong)
+- **Company history as told to the counterparty.** The model began about 15 years ago in China with Bonaventure as a seed investor; roughly a year ago the founder asked him to be global CEO, he swapped his shares to acquire the model, and it is now decoupled financially, legally and technologically, running on AWS rather than Alibaba, with the last seven months spent translating documents and repositioning for the global market. (Bonaventure Wong)
+- **Counterparty profile.** Dwek's firm works across retrofit and new build for client portfolios, with one client holding around 160 buildings and others 30-40, operating in the university, student accommodation and build-to-rent spaces, with Greystar named as a client and existing framework agreements giving them an incumbent position. (speaker not confirmed, not certain)
+- **Competitive intelligence.** Prefect Controls was named as a player pushing into the university space, selling its own hardware plus a system to remotely manage, monitor and control infrastructure through AI. Bonaventure's qualifying question for any such competitor is whether the AI is based on physics and whether it tokenises thermodynamics and airflow. (Bonaventure Wong)
+- **Predictive maintenance is a named value line.** Janus has observed equipment losing over 30% of its lifetime, and also manages the contingency budget for buildings with problems, because the model listens to everything in the building. (Bonaventure Wong, not certain)
+- Pinnacle, managing over 70,000 facilities that are predominantly single-family housing, is in discussion and wants to cluster and operate them centrally for just-in-time service - described as exactly the go-to client profile. (Bonaventure Wong, not certain)
+- **The differentiator shown on screen was a live BIM rather than a static one.** Buildings use BIM through design and construction, and Janus claims to be the first to bridge that model into operations so it keeps updating against the running building. (Bonaventure Wong, not certain)
+- **Blocked: The UK rollout is gated on a first round of GBP 5 million.** The money is needed as opex to stand up and certify a local team, and to fund the three-to-six-month journey from POC to contract. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Blocked.** Headcount is what stops Janus serving the SME and smaller independent owner segment, which Bonaventure confirmed is a real business. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Blocked: Client comprehension of AI is the stated bottleneck to getting to market.** The sales pipeline is not the problem, buyers not understanding what the model does is. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Blocked: Client journey time is a structural drag.** The client's behavioural understanding, not the technology, is what Bonaventure named as the bottleneck when scaling through partners such as Keppel and OUE. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
-- What form should the Janus-Dwek ecosystem partnership take: referral, connecting Dwek's retrofit and IoT installations to the Janus model, or Dwek operating assets on Janus technology? (raised by @bonaventure-wong)
-- Is Dwek's group a potential investor in the GBP 5 million UK round, or purely a commercial partner? (speaker unconfirmed)
-- How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against? (speaker unconfirmed)
-- How should Janus serve the SME and independent-owner segment when it does not have the headcount to cover it? (raised by @bonaventure-wong)
+- What form should the Janus-Dwek ecosystem partnership take: referral, connecting Dwek's retrofit and IoT installations to the Janus model, or Dwek operating assets on Janus technology? (Bonaventure Wong)
+- Is Dwek's group a potential investor in the GBP 5 million UK round, or purely a commercial partner? (speaker not confirmed)
+- How is the outcome benchmark defined for a new build, where there is no historical consumption reference point to measure savings against? (speaker not confirmed)
+- How should Janus serve the SME and independent-owner segment when it does not have the headcount to cover it? (Bonaventure Wong)
 
-## Blockers
+## Transcript
 
-- The UK rollout is gated on a first round of GBP 5 million; the money is needed as opex to stand up and certify a local team, and to fund the three-to-six-month journey from POC to contract. (blocks: [[uk-market-entry]]; owner: @bonaventure-wong)
-- Headcount is what stops Janus serving the SME and smaller independent owner segment, which Bonaventure confirmed is a real business. (owner: @bonaventure-wong)
-- Client comprehension of AI is the stated bottleneck to getting to market - the sales pipeline is not the problem, buyers not understanding what the model does is. (blocks: [[uk-market-entry]]; owner: @bonaventure-wong)
-- Client journey time is a structural drag: the client's behavioural understanding, not the technology, is what Bonaventure named as the bottleneck when scaling through partners such as Keppel and OUE. (owner: @bonaventure-wong)
-
-## Tool mentions
-
-- [[aws]] — confirmed as the hosting platform after moving off Chinese cloud infrastructure
-- [[alibaba-cloud]] — raised by the counterparty as a China-hosting diligence question and ruled out
-- [[prefect-controls]] — named competitor selling hardware plus remote AI monitoring into the UK university space
-
-## Topics
-
-- physics-based-ai
-- uk-market-entry
-- ecosystem-partnership
-- outcome-based-pricing
-- fundraising
-- building-retrofit
-- asset-management
-- competitive-intelligence
+Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG).
 
 ## Related
 
@@ -138,21 +120,20 @@ Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm 
 - Vendor: [[dwek]] — counterparty firm: retrofit and new-build delivery across UK client portfolios in university, student accommodation and build-to-rent
 - Vendor: [[morgan-stanley]] — cited by Bonaventure as his own background when explaining how he came to acquire the model
 
+## Tool mentions
+
+- [[aws]] — confirmed as the hosting platform after moving off Chinese cloud infrastructure
+- [[alibaba-cloud]] — raised by the counterparty as a China-hosting diligence question and ruled out
+- [[prefect-controls]] — named competitor selling hardware plus remote AI monitoring into the UK university space
+
 ## People review
 
-Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed below.
+Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - samy@dwek.biz: not identified. Curator/QA override: Diarization is corrupted for long stretches and a probable third participant on the Dwek side (Samy's business partner, name garbled by ASR) is never resolved to an attendee. Some quotes and findings .
 - Unattributed until confirmed: 1 in findings, 2 in open questions
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
----
-
-## Transcript
-
-Raw transcript stays in Fireflies — fetch via MCP when needed.
-Fireflies: [original meeting](https://app.fireflies.ai/view/01M39C5SJJXYSHZHSR21748PFG)
 
 ## Meeting QA Enrichment
 - Status: revise
