@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]
-related: [persagy-janus-transition, p-to-j-transition, infrastructure-migration, prime-radiant]
+related: [persagy-janus-transition, p-to-j-transition, infrastructure-migration, prime-radiant, persagy]
 confidence: high
 ---
 

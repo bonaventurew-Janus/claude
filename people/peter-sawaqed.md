@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-05-peter-sawat-call-cut-short-rescheduled, 2026-08-05-peter-sawat-call-cut-short-rescheduled]
+sources: [2026-06-26-peter-sawaqed-investor-legal-hire-call, 2026-08-05-peter-sawat-call-cut-short-rescheduled]
 related: []
 audience: department
 captured_by: bonaventure-wong

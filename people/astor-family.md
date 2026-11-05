@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: []
 audience: department
 captured_by: bonaventure-wong

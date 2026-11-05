@@ -9,7 +9,7 @@ status: resolved
 owner: []
 decided_by: []
 sources: [2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]
-related: []
+related: [github]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

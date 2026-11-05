@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-22-ceo-finance-runway-poc-fundraising-review]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-09-22-ceo-finance-runway-poc-fundraising-review]
 related: []
 audience: department
 captured_by: bonaventure-wong

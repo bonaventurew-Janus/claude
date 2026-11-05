@@ -10,7 +10,7 @@ departments: [office-of-ceo]
 status: observed
 stated_by:
 sources: [2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]
-related: [reit-commercialisation, singapore-market-entry, keppel-poc]
+related: [reit-commercialisation, singapore-market-entry, keppel-poc, proptech]
 confidence: high
 ---
 

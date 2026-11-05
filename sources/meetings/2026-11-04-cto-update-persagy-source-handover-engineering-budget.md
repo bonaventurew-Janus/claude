@@ -25,7 +25,7 @@ decisions: [rebuild-persagy-platform-from-source-under-janusd, joyce-woo-owns-th
 action_items_count: 6
 confidence_overall: high
 original_title: CTO update
-related: [2026-11-03-oue-discussion, 2026-11-02-jll-janus-digital, 2026-11-02-cto-update]
+related: [2026-11-03-oue-discussion, 2026-11-02-jll-janus-digital, 2026-11-02-cto-update, persagy]
 parent_meeting: 2026-11-03-oue-discussion
 child_meetings: [2026-11-02-cto-update]
 people_review: clear

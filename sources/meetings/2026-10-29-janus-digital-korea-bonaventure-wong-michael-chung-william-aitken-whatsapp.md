@@ -36,6 +36,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.88
 meeting_qa_blocked_on: ambiguous_source
 digest_body_sha: f5ec163367bbcd42
+related: [korea-market-entry, endura]
 ---
 
 # Janus Digital Korea Market Entry Call — 29 Oct 2026

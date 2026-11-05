@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-cto-update]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-11-02-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong

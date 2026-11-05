@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-03-05-uk-market-entry-executive-search-briefing, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-03-05-uk-market-entry-executive-search-briefing, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch]
 related: []
 audience: department
 captured_by: bonaventure-wong

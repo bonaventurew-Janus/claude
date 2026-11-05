@@ -7,7 +7,7 @@ updated: 2026-07-20
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2025-11-28-singapore-market-entry-investor-plan]
+sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-01-30-citadel-cdd-janus-digital-singapore]
 related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
@@ -33,3 +33,5 @@ Person stub. Created automatically when this person was first mentioned in a mee
 
 - [[2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
   - Evidence: # Singapore Market Entry and Investor Plan **Date:** 2025-11-28 **Attendees:** myjwoo@gmail.com, michaelb@janusd.com, bonaventurew@janusd.com, bonaventure-wong,
+- [[2026-01-30-citadel-cdd-janus-digital-singapore]] — `sources/meetings/2026-01-30-citadel-cdd-janus-digital-singapore.md`
+  - Evidence: or Citadel with her colleague Gwendolin Lee; Citadel's Daniel Huang and a second invitee (myjwoo@gmail.com) were on the invitation but never spoke. Citadel is the Singapore corpora

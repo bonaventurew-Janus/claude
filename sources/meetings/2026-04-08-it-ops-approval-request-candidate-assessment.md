@@ -35,6 +35,7 @@ meeting_qa_score: 0.93
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
 digest_body_sha: d48b02bb5bbc377f
+related: [fireflies]
 ---
 
 # IT Ops Approval Request and Candidate Assessment — 8 Apr 2026

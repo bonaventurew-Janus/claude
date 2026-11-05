@@ -9,7 +9,7 @@ status: resolved
 owner: jon-austin
 decided_by: jon-austin
 sources: [2026-11-04-cto-update-persagy-source-handover-engineering-budget]
-related: []
+related: [persagy, github]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
