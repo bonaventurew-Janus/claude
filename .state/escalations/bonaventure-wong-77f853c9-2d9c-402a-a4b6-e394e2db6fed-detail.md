@@ -1,19 +1,27 @@
 # janus-brain health detail: office-of-ceo/bonaventure-wong
 
-_Generated 2026-11-04T14:30:41Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
+_Generated 2026-11-05T09:35:50Z. Linked from this machine's issue in janus-brain-bootstrap. Private pages are counted, never named._
 
 ## Needs attention
 
 ### Links to pages that do not exist [lint: wikilinks_resolve]
 
-279 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+283 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
-Pages (123; the first 60 shown):
+Pages (130; the first 60 shown):
 
+- `decisions/bill-monthly-cogs-to-a-client-credit-card.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `decisions/build-the-platform-from-source-in-janus-pipeline.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `decisions/joyce-woo-owns-the-oue-ihg-client.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `decisions/move-github-management-under-janus.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `decisions/raise-for-europe-as-a-region.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
 - `inbox/nus-engagement-meeting-brief-oct-2026.md`: broken wikilink `[[winston-hauw]]` — no note resolves to it (by slug, filename, or alias)
 - `inbox/nus-engagement-meeting-brief-oct-2026.md`: broken wikilink `[[guan-ong]]` — no note resolves to it (by slug, filename, or alias)
 - `index/topics/topic-vault-maintenance-review.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
 - `index/types/type-presentations.md`: broken wikilink `[[presentations/janus-singapore-investor-one-pager]]` — no note resolves to it (by slug, filename, or alias)
+- `lessons/small-vendor-cannot-finance-enterprise-payment-terms.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `lessons/take-the-source-not-the-binary.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
+- `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: broken wikilink `[[2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]]` — no note resolves to it (by slug, filename, or alias)
 - `sources/meetings/2025-11-17-janus-digital-group-meeting.md`: broken wikilink `[[sana]]` — no note resolves to it (by slug, filename, or alias)
 - `sources/meetings/2025-11-17-janus-digital-group-meeting.md`: broken wikilink `[[google-gemini]]` — no note resolves to it (by slug, filename, or alias)
 - `sources/meetings/2025-11-17-janus-digital-group-meeting.md`: broken wikilink `[[wechat]]` — no note resolves to it (by slug, filename, or alias)
@@ -62,18 +70,10 @@ Pages (123; the first 60 shown):
 - `sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review.md`: broken wikilink `[[microsoft-powerpoint]]` — no note resolves to it (by slug, filename, or alias)
 - `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`: broken wikilink `[[2026-05-19-weekly-hr-meeting]]` — no note resolves to it (by slug, filename, or alias)
 - `sources/meetings/2026-05-20-adia-wanda.md`: broken wikilink `[[Bonaventure Wong]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-05-20-adia-wanda.md`: broken wikilink `[[Andrew Soane]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`: broken wikilink `[[thoughtworks]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-05-25-it-meeting.md`: broken wikilink `[[2026-05-25-finance-meeting]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`: broken wikilink `[[whisper-flow]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`: broken wikilink `[[2026-05-25-pj-meeting]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`: broken wikilink `[[autocad]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-06-02-round-hill-capital-next-steps.md`: broken wikilink `[[airbnb]]` — no note resolves to it (by slug, filename, or alias)
-- `sources/meetings/2026-06-03-training-certification-design-market-update.md`: broken wikilink `[[dingtalk]]` — no note resolves to it (by slug, filename, or alias)
 
 ### Pages with no properties block [lint: frontmatter_present]
 
-4 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -84,7 +84,7 @@ Pages (4; the first 4 shown):
 
 ### The Claude step of the sync ran out of time
 
-2 time(s), 0 fixed by the machine; 2026-11-04T01:33 to 2026-11-04T13:34 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-04T13:34 to 2026-11-05T08:34 UTC.
 
 What the machine logged:
 
@@ -92,16 +92,25 @@ What the machine logged:
 
 ### A page's slug differs from its file name [lint: slug_matches_filename]
 
-2 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+2 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (2; the first 2 shown):
 
 - `inbox/charts-v3-build/research/BRIEF.md`: slug `charts-v3-competitor-scoring-brief` ≠ filename stem `BRIEF`
 - `people/christophe-lai-wai (1).md`: slug `christophe-lai-wai` ≠ filename stem `christophe-lai-wai (1)`
 
+### Two pages share one name (slug) [lint: slug_unique]
+
+2 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
+
+Pages (2; the first 2 shown):
+
+- `concepts/global-entity-expansion.md`: slug `global-entity-expansion` used in 2 files: concepts\global-entity-expansion.md, projects\global-entity-expansion.md
+- `projects/global-entity-expansion.md`: slug `global-entity-expansion` used in 2 files: concepts\global-entity-expansion.md, projects\global-entity-expansion.md
+
 ### Lessons below the quality bar [lint: lesson_quality]
 
-1 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -109,9 +118,9 @@ Pages (1; the first 1 shown):
 
 ### `related:` entries that match no page [lint: related_resolve]
 
-107 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+106 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
-Pages (81; the first 60 shown):
+Pages (80; the first 60 shown):
 
 - `briefs/fifth-dimension-competitive-analysis.md`: `related:` entry `gb` does not resolve to any vault file
 - `briefs/fifth-dimension-competitive-analysis.md`: `related:` entry `sg` does not resolve to any vault file
@@ -176,7 +185,7 @@ Pages (81; the first 60 shown):
 
 ### Meetings skipped: Fireflies has no transcript for them
 
-7 time(s), 0 fixed by the machine; 2026-11-04T13:17 to 2026-11-04T13:17 UTC.
+35 time(s), 0 fixed by the machine; 2026-11-04T13:17 to 2026-11-05T08:42 UTC.
 
 What the machine logged:
 
@@ -188,7 +197,7 @@ What the machine logged:
 
 ### Meetings skipped
 
-6 time(s), 0 fixed by the machine; 2026-11-04T13:17 to 2026-11-04T13:18 UTC.
+30 time(s), 0 fixed by the machine; 2026-11-04T13:17 to 2026-11-05T08:43 UTC.
 
 What the machine logged:
 
@@ -200,32 +209,87 @@ What the machine logged:
 
 ### `sources:` entries that match no page [lint: sources_resolve]
 
-6 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+14 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
-Pages (5; the first 6 shown):
+Pages (13; the first 14 shown):
 
 - `concepts/streaming-capital.md`: `sources:` entry `2026-04-07-bonaventureahmed-01knn652egbty28csaabdy9ngx` does not resolve to any vault file
 - `concepts/streaming-capital.md`: `sources:` entry `2026-04-08-bonaventureahmed-01kng2ch7x4hwp1tev74wrs0x3` does not resolve to any vault file
+- `decisions/bill-monthly-cogs-to-a-client-credit-card.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+- `decisions/build-the-platform-from-source-in-janus-pipeline.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+- `decisions/joyce-woo-owns-the-oue-ihg-client.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+- `decisions/move-github-management-under-janus.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+- `decisions/raise-for-europe-as-a-region.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 - `inbox/janus-digital-ready-vendor-compatibility-oct-2026.md`: `sources:` entry `smart-building-brands-protocols-and-integration-methods` does not resolve to any vault file
 - `inbox/janus-nus-partnership-one-pager-oct-2026.md`: `sources:` entry `nus-mba-built-environment-finance-deep-research-report` does not resolve to any vault file
 - `inbox/nus-engagement-meeting-brief-oct-2026.md`: `sources:` entry `nus-mba-built-environment-finance-deep-research-report` does not resolve to any vault file
+- `lessons/small-vendor-cannot-finance-enterprise-payment-terms.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
+- `lessons/take-the-source-not-the-binary.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 - `questions/ingest-2026-09-06-1300-new-entities-kode-labs-quadreal-peter-fu-kuo.md`: `sources:` entry `kuo-international-nda-mutual-2026-09-janus-redline-v2` does not resolve to any vault file
+- `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: `sources:` entry `2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf` does not resolve to any vault file
 
-### Meeting speakers not confirmed
+### A meeting recorded twice was merged into one page
 
-5 time(s), 0 fixed by the machine; 2026-11-04T01:23 to 2026-11-04T13:22 UTC.
+8 time(s), 0 fixed by the machine; 2026-11-05T08:28 to 2026-11-05T08:28 UTC.
 
 What the machine logged:
 
-- people review needed on 6 meeting(s): speakers not confirmed — 2026-01-30 Citadel CDD Session - Janus Digital Singapore; 2026-02-06 Wanda Pilot Acceptance and ADIA Positioning; 2026-03-05 Patrimium Family-Office Partner Pitch; 2026-11-02 CEO RoundTable - Singapore/London POC Focus and Holdco Raise; 2026-11-02 JLL Partnership Intro and Building AI PoC Scoping; 2026-11-03 OUE Airport Hotel POC Strat
-- people review needed on 1 meeting(s): speakers not confirmed — 2026-02-17 P to J Transition CEO Weekly Meeting. Each page has a ## People review section.
+- 1 page(s) of one meeting recorded twice retired into 2026-06-08-ai-<person> — recordings 01KT080DKD04SW4S0PGRM93GJ0, 01KTK6B7EM4SCPZ5874R8DN7X8; kept 2026-06-08-ai-<person> (curator page (ownership legacy) over a machine page); 2026-06-08-ai-<person> and 2026-06-08-ai-<person> overlap 45 of 45 min, both name bonaventure-wong, <person>, <person>; merged 0 unique item(s) from + retired 2026-06-08-ai
+- 1 page(s) of one meeting recorded twice retired into 2026-06-09-<person> — recordings 01KT2TFDHMC360RTXV2ZWF2849, 01KTNHF0AQ9HD4XAAFHB8WJ78K; kept 2026-06-09-<person> (curator page (ownership human) over a machine page); 2026-06-09-finance and 2026-06-09-<person> overlap 23 of 23 min, both name <person>, bonaventure-wong; merged 0 unique item(s) from + retired 2026-06-09-finance; 2026-06-09-<perso
+- 1 page(s) of one meeting recorded twice retired into 2026-07-13-<person> — recordings 01KWTBKH6K5VQ8GS16W22VP4CG, 01KXD1DQVJPMPMHPNHAV7TP1M9; kept 2026-07-13-<person> (longer recording (48 vs 16 min on 2026-07-13-<person>)); 2026-07-13-<person> and 2026-07-13-<person> overlap 16 of 16 min, both name <person>, <person>, <person>, bonaventure-wong, dhyey-m, <person>, <person>, henry-m, <person>, <pe
+- 1 page(s) of one meeting recorded twice retired into 2026-07-13-p-to-j-<person> — recordings 01KXD48MAXEAZ4T2H9SQ5PMBN8, 01KXD4KN5BCF4CQDA44XTV0SWS; kept 2026-07-13-p-to-j-<person> (curator page (ownership legacy) over a machine page); 2026-07-13-p-to-j-<person> and 2026-07-13-p-to-j-<person> overlap 44 of 48 min, both name bonaventure-wong, <person>; merged 0 unique item(s) from + retired 2026-07
+- 1 page(s) of one meeting recorded twice retired into 2026-07-20-<person> — recordings 01KXZ8ZR4KTJF4V0QGYHG5GHFB, 01KXZKS4E779P0ATZ760W5K0K4; kept 2026-07-20-<person> (curator page (ownership legacy) over a machine page); 2026-07-20-<person> and 2026-07-20-p-to-j-<person> overlap 14 of 14 min, both name bonaventure-wong, <person>, <person>; merged 0 unique item(s) from + retired 2026-07-20-p-to-j-
+
+### Pages cite a meeting that does not exist
+
+8 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
+
+What the machine logged:
+
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=decisions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=questions/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+- Frontmatter source references missing meeting slug: 2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf — check=source_meeting_slug_resolves; file=lessons/<file>.md; evidence={"source": "2026-11-04-<person>-01m6k9mwj0kw0awbdcs9cqkrrf"}
+
+### Pages citing a meeting that does not exist [qa: source_meeting_slug_resolves]
+
+8 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
+
+Pages (8; the first 8 shown):
+
+- `decisions/bill-monthly-cogs-to-a-client-credit-card.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `decisions/build-the-platform-from-source-in-janus-pipeline.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `decisions/joyce-woo-owns-the-oue-ihg-client.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `decisions/move-github-management-under-janus.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `decisions/raise-for-europe-as-a-region.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `questions/which-payment-provider-should-janus-use-to-take-recurring-client-card-pa.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `lessons/small-vendor-cannot-finance-enterprise-payment-terms.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+- `lessons/take-the-source-not-the-binary.md`: Frontmatter source references missing meeting slug: 2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf
+
+### Meeting speakers not confirmed
+
+4 time(s), 0 fixed by the machine; 2026-11-04T13:18 to 2026-11-05T08:20 UTC.
+
+What the machine logged:
+
 - people review needed on 28 meeting(s): speakers not confirmed — 2026-02-06 Wanda Pilot Acceptance and ADIA Positioning; 2026-07-13 CEO All-Hands: Keppel Renewal and Mubadala Entry; 2026-07-27 Townhall: Knowledge Base, BIM Engine, Market Expansion; 2026-07-29 Country Head of Commercial SG Second Interview - Ivan; 2026-07-30 Platform Delivery Team Role Definitions; 2026-07-30 UK Property Owner Pipel
 - people review needed on 1 meeting(s): speakers not confirmed — 2026-02-17 P-to-J Transition CEO Weekly. Each page has a ## People review section.
 - people review needed on 1 meeting(s): speakers not confirmed — 2026-10-28 P to J Transition CEO Weekly. Each page has a ## People review section.
+- people review needed on 3 meeting(s): speakers not confirmed — 2026-04-08 IT Ops Approval Request and Candidate Assessment; 2026-10-29 Janus Digital Korea Market Entry Call; 2026-11-04 CTO update: code ownership and the OUE roundtable. Each page has a ## People review section.
+
+### A problem in the `orchestrator` step
+
+4 time(s), 0 fixed by the machine; 2026-11-04T13:20 to 2026-11-05T08:18 UTC.
+
+What the machine logged:
+
+- <person> reparse: reparse_requested flag survives a completed v6 parse, so the same meetings re-list every fire — <file>.py --<person> lists 59 meetings, 34 of them only because <person> set 'reparse_requested: <person>'. <file>.py skips them at the 'parser_version 6 already applied' guard, which runs before the allow_reparse/ownership checks, so the flag is never satisfied by a re-parse - it is o
+- <person> device accounts are typed as people and keep being queued for profile enrichment — people/<file>.md (53 sources), <person> (22), <person> (7), <person> (7), <person> (2), <person> (2), bc-11-<person> (1) are Fireflies room/device speaker labels, not humans. _people_identity.py not_a_person_name() keys off STATUS_WORDS, which does not match slugs of the shape <person> / <person> / bc-11-<p
+- Fireflies is emitting multiple recording ids per meeting; <person> filter does not catch them — 2 of the 5 prefetched meetings this fire were second captures of calls already in the vault under a DIFFERENT fireflies_id: 01M637VKJE21FKE9TNAP9XRN3E duplicates 01M5Y50PGVQCGZNYRDQSHGFAJC (2026-10-29 Korea call, 44min vs 54min) and 01M6FXJFX64TXY1RP6XY8Y7TJ8 duplicates 01M6FP4YRS10400Q6T33F0NCD3 (2026-
+- <file>.py re-retired a concept that had already passed <person> review — concepts/<file>.md was recreated at full quality by the <person> pass on 2026-10-05 (real definition, Janus examples, two cited sources: a CEO strategic briefing and an EY UAE call). On 2026-10-20 <file>.py swept it back out with reason 'legacy archive' - <file>.e. it was retired for sitting in the legacy _archive tree, not b
 
 ### A meeting was held for the next sync
 
-5 time(s), 0 fixed by the machine; 2026-11-04T01:33 to 2026-11-04T13:34 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-04T13:34 UTC.
 
 What the machine logged:
 
@@ -234,9 +298,17 @@ What the machine logged:
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M60TYMNASE5W2WYJA33V2ZX1 transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 - queued Fireflies meeting for parser after failed headless fire: <file>.md — fireflies_id=01M60T5GH65GFAMKZC9WN50QFG transcript_path=.state\<person>\<file>.md; no visible recovery marker was published
 
+### Meeting pages credit the wrong person
+
+4 time(s), 0 fixed by the machine; 2026-11-04T13:47 to 2026-11-05T08:45 UTC.
+
+What the machine logged:
+
+- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
+
 ### Source pages edited after capture [lint: source_immutability]
 
-3 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+3 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (3; the first 3 shown):
 
@@ -244,9 +316,33 @@ Pages (3; the first 3 shown):
 - `sources/meetings/2026-09-03-kuo-international-second-meeting.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 - `sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms.md`: file in `sources/` has `updated:` — sources should be frozen at capture time
 
+### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
+
+2 time(s), 0 fixed by the machine; 2026-11-04T13:00 to 2026-11-05T08:00 UTC.
+
+What the machine logged:
+
+- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
+
+### A sync ran without Claude
+
+2 time(s), 0 fixed by the machine; 2026-11-04T13:34 to 2026-11-05T08:34 UTC.
+
+What the machine logged:
+
+- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=124). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
+
+### Two pages may be one meeting recorded twice
+
+2 time(s), 0 fixed by the machine; 2026-11-05T08:28 to 2026-11-05T08:43 UTC.
+
+What the machine logged:
+
+- 13 meeting page(s) may be one meeting recorded twice (6 group(s), not merged) — Each group's recordings overlap in time and name the same person, so they may be one meeting. Merge them by hand, or list the absorbed recording in alternate_fireflies_ids on the page that keeps it. 2026-06-11-ai-<person>, 2026-06-11-<person>, 2026-06-11-<person> (would keep 2026-06-11-<person>): two curator pages for 
+
 ### Meeting notes waiting for a curator decision
 
-2 time(s), 0 fixed by the machine; 2026-11-04T01:25 to 2026-11-04T13:15 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-04T13:15 UTC.
 
 What the machine logged:
 
@@ -254,43 +350,11 @@ What the machine logged:
 
 ### Same-day meeting pages that may be duplicates
 
-2 time(s), 0 fixed by the machine; 2026-11-04T01:25 to 2026-11-04T13:15 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-04T13:15 UTC.
 
 What the machine logged:
 
 - 26 <person> meeting page(s) may be duplicates — Same date, <person> slug. NOT merged automatically: fuzzy title matching also pairs genuinely different meetings (<person> vs <person> at <file>.868). Companions (-raw/-transcript) are excluded. Review with: <file>.py --vault <v> --<person>
-
-### A sync ran without Claude
-
-2 time(s), 0 fixed by the machine; 2026-11-04T01:33 to 2026-11-04T13:34 UTC.
-
-What the machine logged:
-
-- degraded fire: claude CLI unavailable — ran native heal floor — claude -p sync failed (exit=124). <file>.sh exit=0 — deterministic maintenance (git pull, repo guards, binary guard, inbox discover, lint remediation) ran natively; LLM heal stages were skipped this fire. See <path-class:external>
-
-### Meeting pages credit the wrong person
-
-2 time(s), 0 fixed by the machine; 2026-11-04T01:34 to 2026-11-04T13:47 UTC.
-
-What the machine logged:
-
-- 11 meeting page(s) name the wrong person — <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person>; <file>.md: <person> should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: bonaventure-wong should be <person>; <file>.md: <person> should be <person
-
-### Obsidian Git commits or pulls on its own in a vault janus-brain also publishes
-
-1 time(s), 0 fixed by the machine; 2026-11-04T13:00 UTC.
-
-What the machine logged:
-
-- <person> commits the whole vault and pulls on its own (autoSaveInterval=5 (Auto <person> interval (minutes))) in a vault janus-brain also commits and pulls. Two writers with different merge strategies on one branch diverge it and can leave an unfinished merge that stops all publishing. In Obsidian: Settings -> Community plugins -> Git -> Options, section "Automatic": set "Auto <person> interval (m
-
-### A problem in the `orchestrator` step
-
-1 time(s), 0 fixed by the machine; 2026-11-04T13:20 UTC.
-
-What the machine logged:
-
-- <person> reparse: reparse_requested flag survives a completed v6 parse, so the same meetings re-list every fire — <file>.py --<person> lists 59 meetings, 34 of them only because <person> set 'reparse_requested: <person>'. <file>.py skips them at the 'parser_version 6 already applied' guard, which runs before the allow_reparse/ownership checks, so the flag is never satisfied by a re-parse - it is o
 
 ### A meeting's fact-check job wrote no result
 
@@ -300,9 +364,17 @@ What the machine logged:
 
 - <person> failed: 2026-11-03-<person> (web) — Claude ran past the job's 600s limit and was stopped. See <path-class:external>
 
+### A maintenance step failed
+
+1 time(s), 0 fixed by the machine; 2026-11-05T08:34 UTC.
+
+What the machine logged:
+
+- deterministic maintenance pass completed with 2 failing step(s) — <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> exit=0; <person> ex
+
 ### Two tools move the same files on this vault [lint: obsidian-sync-enabled-on-git-vault]
 
-1 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+1 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (1; the first 1 shown):
 
@@ -310,7 +382,7 @@ Pages (1; the first 1 shown):
 
 ### Meetings whose decisions were not all filed [qa: manifest_decisions_persisted]
 
-5 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+5 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (5; the first 5 shown):
 
@@ -322,7 +394,7 @@ Pages (5; the first 5 shown):
 
 ### Meetings with fewer actions than were found [qa: manifest_action_items_applied]
 
-4 time(s), 0 fixed by the machine; 2026-11-04T14:30 UTC.
+4 time(s), 0 fixed by the machine; 2026-11-05T09:35 UTC.
 
 Pages (4; the first 4 shown):
 
@@ -335,8 +407,9 @@ Pages (4; the first 4 shown):
 
 ### A meeting's parser credited the wrong person, and it was corrected
 
-1 time(s), 1 fixed by the machine; 2026-11-04T13:18 UTC.
+2 time(s), 2 fixed by the machine; 2026-11-04T13:18 to 2026-11-05T08:20 UTC.
 
 What the machine logged:
 
 - parser named the wrong person 4 time(s); corrected before writing — 2026-07-27 P to J Transition CEO Weekly: <person> DXB Office is <person>, not <person>; 2026-07-30 UK Property Owner Pipeline and London Trip: <person> DXB Office is <person>, not bonaventure-wong; 2026-07-31 Singapore Funding Round and Keppel POC Transition: <person> DXB Office is <person>, not bonaventure-wong; 2026-11-02 JLL Pa
+- parser named the wrong person 1 time(s); corrected before writing — 2026-11-04 CTO Update: Persagy Source Handover and Engineering Budget: <person> DXB Office is <person>, not bonaventure-wong
