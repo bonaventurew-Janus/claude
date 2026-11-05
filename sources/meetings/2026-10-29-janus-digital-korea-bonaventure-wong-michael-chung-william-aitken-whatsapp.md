@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, michael-chung, william-aitken]
 duration_min: 54
 fireflies_id: 01M5Y50PGVQCGZNYRDQSHGFAJC
+alternate_fireflies_ids: [01M637VKJE21FKE9TNAP9XRN3E]
 audience: ceo-only
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
