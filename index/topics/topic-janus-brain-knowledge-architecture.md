@@ -2,7 +2,7 @@
 type: index
 title: "Janus Brain (Knowledge Architecture)"
 slug: topic-janus-brain-knowledge-architecture
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge|From Tacit Expertise to Scalable Knowledge]] — A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered… · 2026-06-10
+- [[sources/meetings/2026-06-10-from-tacit-expertise-to-scalable-knowledge|From Tacit Expertise to Scalable Knowledge — 10 Jun 2026]] — A short, exploratory two-person conversation about turning Rosa's tacit solution-architecture expertise into a reusable, AI-delivered… · 2026-06-10
 - [[sources/meetings/2026-06-03-training-certification-design-market-update|Training Certification Design and Market Update]] — A near-four-hour always-on capture containing three substantive work segments separated by long stretches of personal ambient audio · 2026-06-03
 
 ## Lessons

@@ -2,7 +2,7 @@
 type: index
 title: "Workable"
 slug: topic-workable
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,13 +28,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|HR Recruitment Collateral and Hiring Bar Review]] — Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all… · 2026-09-02
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|HR Recruitment Collateral and Hiring Bar Review — 2 Sep 2026]] — Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all… · 2026-09-02
 - [[sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities|AI Native CEO: Accessify Build and Singapore POC Priorities]] — Weekly CEO session with the AI Office: a walkthrough of the in-house HR/finance platform (Accessify) followed by delivery priorities for… · 2026-08-31
 - [[sources/meetings/2026-08-31-ai-native-ceo|AI Native CEO Strategy Session]] — Weekly CEO strategy session covering the in-house Accessify HR/recruiting/payroll platform, the Keppel/PAG POC delivery pipeline, and the… · 2026-08-31
 - [[sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update|Townhall: UK Investor Trip and Hiring Update]] — All-hands townhall covering two blocks: a live recruitment update and the CEO's two-week UK trip report · 2026-08-17
 - [[sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring|Townhall: UK Pipeline, Singapore Entry and Hiring]] — Company-wide townhall, almost entirely a CEO trip-and-pipeline report from London plus a recruitment update from the Dubai room · 2026-08-10
-- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|Marketing Recruitment Rubric Screening Sync]] — Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role… · 2026-08-03
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|Marketing Recruitment Rubric Screening Sync — 3 Aug 2026]] — Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role… · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 
 ## Lessons
 

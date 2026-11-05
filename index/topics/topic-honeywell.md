@@ -2,7 +2,7 @@
 type: index
 title: "Honeywell"
 slug: topic-honeywell
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -31,7 +31,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|Janus Digital Korea Market Entry Call]] — Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying to do in Korea, after Michael said the earlier email and… · 2026-10-29
+- [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|Janus Digital Korea Market Entry Call — 29 Oct 2026]] — Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying to do in Korea, after Michael said the earlier email and… · 2026-10-29
 - [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew walked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
 - [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew worked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
 - [[sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — First substantive introduction call between Janus Digital (Bonaventure Wong, Joyce Woo) and PAG's real assets team (Andy Nicholson plus his… · 2026-09-08
@@ -39,17 +39,17 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|Steve Gray Role, Platform Strategy and Equity]] — Despite the 'VC meeting' title, this was Bonaventure Wong walking prospective senior hire Steve Gray (ex-Tencent) through the whole Janus… · 2026-07-10
 - [[sources/meetings/2026-06-29-townhall-keppel-win-global-rollout|Townhall: Keppel Win and Global Rollout]] — Company-wide townhall led from the Dubai office, opening with confirmation that the Keppel account transition to the new Janus entity was… · 2026-06-29
 - [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|Client Certification Programme Design Kickoff]] — Bonaventure Wong walked Emma McCall, Head of Training and Certifications, through the Janus client-certification product alongside Euclid… · 2026-06-29
-- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10
-- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review — 10 Jun 2026]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10
+- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
 - [[sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin|90-day plan presentation - Jon Austin]] — CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month one for listening/diagnosis… · 2026-05-26
 - [[sources/meetings/2026-05-05-singapore-market|Singapore Market]] — Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Singapore market, agreeing… · 2026-05-05
 - [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|Associate Investment Banker Interview - Wayne Ang]] — First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office… · 2026-04-21
 - [[sources/meetings/2026-04-20-round-hill-capital-manchester-pitch-prep|Round Hill Capital Manchester BTR Pitch Prep]] — Internal dry-run and deck review ahead of the Thursday 2026-04-23 10:00 pitch to Round Hill Capital at 16 Berkeley Street, London W1J, for… · 2026-04-20
-- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
-- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round)]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08
 - [[sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent|Bonaventure/Ahmed]] — Bonaventure briefs Ahmed (an external AI advisor, ex-Apple) on Janus's geopolitical contingency response: amid Middle East conflict the… · 2026-04-08
 - [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|Bonaventure/Ahmed]] — Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption:… · 2026-04-07
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|CMO Candidate Marketing Strategy Presentation]] — Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami Naim, presented a 19-slide extract of a 34-35 slide… · 2026-03-12
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch — 5 Mar 2026]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11

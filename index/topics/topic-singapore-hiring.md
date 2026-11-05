@@ -2,7 +2,7 @@
 type: index
 title: "Singapore Hiring"
 slug: topic-singapore-hiring
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -25,16 +25,16 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
-- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|Singapore Pipeline, Hiring and Bridge Funding]] — Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring,… · 2026-09-21
+- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview — 29 Oct 2026]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|Singapore Pipeline, Hiring and Bridge Funding — 21 Sep 2026]] — Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring,… · 2026-09-21
 - [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|CTO Sync: Keppel POC and Commercial Strategy]] — Bonaventure Wong and Jono Austin ran their recurring CTO sync across the Keppel engagement, the Singapore commercial hire, and product… · 2026-09-08
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
-- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly — 1 Sep 2026]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
 - [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0|Recruitment Review: Commercial, CEO and Marketing Hires]] — Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role specifications · 2026-08-14
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 - [[sources/meetings/2026-05-24-global-commercial-structure-country-hiring|Global Commercial Structure and Country Hiring]] — An informal two-person working lunch (recorded on a 240-minute capture, of which only the first ~57 minutes and two short later segments… · 2026-05-24
 - [[sources/meetings/2026-05-19-hr-weekly|HR Weekly: HRIS, Payroll and Hiring Hold]] — Mariam Mahmood opened with the news that the Deel-PaySpace integration is off for an unspecified period because of an issue between the two… · 2026-05-19
-- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
 
 ## Lessons

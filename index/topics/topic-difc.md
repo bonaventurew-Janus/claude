@@ -2,7 +2,7 @@
 type: index
 title: "Difc"
 slug: topic-difc
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,4 +30,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-17-it-meeting|IT Meeting]] — An 88-minute CEO / IT-Ops working session between Bonaventure Wong and the Dubai office, who joined on the shared 'jdg-cr01-janusd-com DXB… · 2026-06-17
 - [[sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review|Dubai IT Infrastructure and Procurement Review]] — A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai office (joining on the shared 'jdg-cr01 DXB Office' room… · 2026-06-17
 - [[sources/meetings/2026-06-03-dinner-difc|Dinner DIFC]] · 2026-06-03
-- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round)]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08

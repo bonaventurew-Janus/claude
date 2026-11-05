@@ -2,7 +2,7 @@
 type: index
 title: "China Rd Team"
 slug: topic-china-rd-team
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,10 +22,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners]] — Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update · 2026-07-13
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026]] — Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update · 2026-07-13
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 - [[sources/meetings/2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]] — A company-wide townhall opened with a report from the Beijing trip: investor Guang completed technical due diligence (including a site… · 2026-06-01
-- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly]] — Bonaventure Wong ran the weekly Persagy-to-Janus transition call with Rosa Wu on the first day of Chinese New Year, joined from the Dubai… · 2026-02-17
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|P-to-J Transition CEO Weekly — 17 Feb 2026]] — Bonaventure Wong ran the weekly Persagy-to-Janus transition call with Rosa Wu on the first day of Chinese New Year, joined from the Dubai… · 2026-02-17
 - [[sources/meetings/2025-12-08-janus-digital-transition-singapore-sync|Janus Digital Transition and Singapore Trip Sync]] — Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK' (addressed in the room as 'Sue') used this call to line up… · 2025-12-08
 
 ## Lessons

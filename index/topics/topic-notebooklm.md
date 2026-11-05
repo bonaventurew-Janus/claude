@@ -2,7 +2,7 @@
 type: index
 title: "Notebooklm"
 slug: topic-notebooklm
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -25,7 +25,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-07-16-country-head-commercial-sg-first-interview|Country Head of Commercial SG - First Interview]] — First-round interview between Bonaventure Wong (joining from the Dubai office room account) and Ivan, an external candidate for Country… · 2026-07-16
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|Marketing Onboarding and Go-to-Market Strategy]] — Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CFO) and Andrew Soane, the newly joined marketing lead · 2026-04-13
-- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
 
 ## Lessons

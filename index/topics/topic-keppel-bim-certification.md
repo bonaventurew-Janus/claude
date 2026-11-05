@@ -2,7 +2,7 @@
 type: index
 title: "Keppel Bim Certification"
 slug: topic-keppel-bim-certification
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -26,8 +26,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy]] — Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream… · 2026-09-08
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026]] — Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream… · 2026-09-08
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
 - [[sources/meetings/2026-08-20-keppel-janus-partnership-nda-poc|Keppel × Janus — partnership direction, NDA, POC extension]] · 2026-08-20
 - [[sources/meetings/2026-06-08-ai-native-ceo|CEO AI-Native Onboarding and Keppel Provenance]] — Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Altoutou, with Michael Bruck present on the Dubai side)… · 2026-06-08
 

@@ -2,7 +2,7 @@
 type: index
 title: "Nvidia"
 slug: topic-nvidia
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -27,5 +27,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-09-14-ceo-roundtable|CEO Roundtable]] — Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an… · 2026-09-14
-- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|Bitdeer AI Data Centre Conversion Partnership Exploration]] — An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial… · 2026-06-10
-- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round)]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08
+- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|Bitdeer AI Data Centre Conversion Partnership Exploration — 10 Jun 2026]] — An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial… · 2026-06-10
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026]] — First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with… · 2026-04-08

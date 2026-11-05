@@ -2,7 +2,7 @@
 type: index
 title: "Finexis"
 slug: topic-finexis
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -27,4 +27,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31

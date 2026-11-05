@@ -2,7 +2,7 @@
 type: index
 title: "Round Hill"
 slug: topic-round-hill
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -59,17 +59,17 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
 - [[sources/meetings/2026-09-14-ceo-roundtable|CEO Roundtable]] — Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an… · 2026-09-14
-- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps]] — Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues… · 2026-09-09
-- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps — 9 Sep 2026]] — Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues… · 2026-09-09
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
 - [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|UK Expansion and Endura AI Partnership]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip and agreed the shape of the Europe push · 2026-07-22
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal follow-up on two stalled POC conversations, run across a Singapore WeWork room (9 Battery Road) and the Dubai office room · 2026-06-11
 - [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|Round Hill Fairfax NOI Proposal Review]] — Andrew Soane walked Tom France (Round Hill Capital, head of UK/Ireland acquisitions and European development) through the Janus NOI… · 2026-06-10
 - [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|Round Hill / Fairfax Revised Deck Review]] — Andrew Soane walked the team slide-by-slide through a completely rebuilt Round Hill Capital / Fairfax proposal deck ahead of the client… · 2026-06-05
-- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review — 2 Jun 2026]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
 - [[sources/meetings/2026-05-05-singapore-market|Singapore Market]] — Bonaventure Wong and Joyce Woo (Janus's Singapore-based business development lead) plan Janus's entry into the Singapore market, agreeing… · 2026-05-05
-- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|Round Hill Manchester Asset Brief]] — Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a… · 2026-04-08
+- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|Round Hill Manchester Asset Brief — 8 Apr 2026]] — Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a… · 2026-04-08
 
 ## Lessons
 

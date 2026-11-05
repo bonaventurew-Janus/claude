@@ -2,7 +2,7 @@
 type: index
 title: "Funding Round"
 slug: topic-funding-round
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,5 +24,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup|Finance: Cash Flow, Fundraising and Entity Setup]] — Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the live funding round,… · 2026-09-01
-- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
 - [[sources/meetings/2026-05-12-marketing-ceo|Marketing -CEO]] — Bonaventure and Andrew aligned on a go-to-market strategy for Janus in real estate that targets capital owners (LPs, GPs, REITs, family… · 2026-05-12

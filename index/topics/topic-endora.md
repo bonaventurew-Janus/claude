@@ -2,7 +2,7 @@
 type: index
 title: "Endora"
 slug: topic-endora
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -27,6 +27,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|CEO Roundtable: Prime Radiant and POC Sequencing]] — The CEO roundtable covered the commercial pipeline, the departure of the marketing lead, and how Prime Radiant should be sequenced against… · 2026-10-05
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — Weekly CEO roundtable spanning product architecture, the Singapore pipeline, the certification programme and a new capital-markets… · 2026-09-28
-- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|Certification Programme CEO Sync]] — Bonaventure and Emma ran their CEO-to-training sync on the certification programme · 2026-08-27
+- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|Certification Programme CEO Sync — 27 Aug 2026]] — Bonaventure and Emma ran their CEO-to-training sync on the certification programme · 2026-08-27
 - [[sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro|Michael Riady Intro Call - OUE REIT and Indonesia]] — Despite the Fireflies title, no OUE personnel were on this call: it was a 25-minute Google Meet between Janus Digital's Bonaventure Wong… · 2026-08-25
-- [[sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia|Asset Owner BD Call: Singapore and Indonesia Expansion]] — A business-development call between the Janus Digital side (unlabelled Speaker 1) and an external principal addressed as Michael (Speaker… · 2026-08-25
+- [[sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia|Asset Owner BD Call: Singapore and Indonesia Expansion — 25 Aug 2026]] — A business-development call between the Janus Digital side (unlabelled Speaker 1) and an external principal addressed as Michael (Speaker… · 2026-08-25

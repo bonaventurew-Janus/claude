@@ -2,7 +2,7 @@
 type: index
 title: "Predictive Maintenance"
 slug: topic-predictive-maintenance
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,4 +30,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review — 2 Jun 2026]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02

@@ -2,7 +2,7 @@
 type: index
 title: "PAG"
 slug: topic-pag
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,14 +30,14 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|CEO Roundtable: Prime Radiant and POC Sequencing]] — The CEO roundtable covered the commercial pipeline, the departure of the marketing lead, and how Prime Radiant should be sequenced against… · 2026-10-05
 - [[sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership|CTO Update: Remote Policy and PE Partnership]] — Short pre-travel call between Bonaventure Wong and incoming CTO Jon Austin, held while Bonaventure was flying to Singapore · 2026-09-29
 - [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|Guan Ong Singapore Investment Catch-Up]] — Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's Singapore progress and then worked the open terms of the… · 2026-09-26
-- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
 - [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|Singapore Funding and POC Strategy]] — Bonaventure Wong and Joyce Woo reviewed the Singapore pipeline against a hard funding constraint and concluded that Janus cannot self-fund… · 2026-09-18
 - [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure Wong briefed Rosa Wu on the Keppel Real Estate NDA, which has been returned: Ryan and Peter are Keppel's legal contacts,… · 2026-09-14
-- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps]] — Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues… · 2026-09-09
-- [[sources/meetings/2026-09-09-pag-singapore-poc-next-steps|PAG Singapore POC Next Steps]] — Internal debrief of the previous day's PAG intro call, held before Bonaventure travelled that night · 2026-09-09
+- [[sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps|PAG Singapore POC Process Next Steps — 9 Sep 2026]] — Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues… · 2026-09-09
+- [[sources/meetings/2026-09-09-pag-singapore-poc-next-steps|PAG Singapore POC Next Steps — 9 Sep 2026]] — Internal debrief of the previous day's PAG intro call, held before Bonaventure travelled that night · 2026-09-09
 - [[sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — First substantive introduction call between Janus Digital (Bonaventure Wong, Joyce Woo) and PAG's real assets team (Andy Nicholson plus his… · 2026-09-08
 - [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|CTO Sync: Keppel POC and Commercial Strategy]] — Bonaventure Wong and Jono Austin ran their recurring CTO sync across the Keppel engagement, the Singapore commercial hire, and product… · 2026-09-08
-- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly — 1 Sep 2026]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
 - [[sources/meetings/2026-09-01-finance-cashflow-fundraising-entity-setup|Finance: Cash Flow, Fundraising and Entity Setup]] — Bonaventure Wong and Ann Greed ran the weekly finance review from Singapore, covering payments infrastructure, the live funding round,… · 2026-09-01
 - [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|CTO Update: Singapore POCs and BIM Strategy]] — Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable · 2026-09-01
 - [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|Company Townhall - Singapore Pipeline and Global Hiring]] — Company-wide townhall run from Singapore by the CEO, with the Dubai office joining on a room account · 2026-08-31
@@ -48,8 +48,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|PAG Private Equity Intro and Real Estate Fit]] — First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo on the invite) and Andrew, a Singapore-based private-equity… · 2026-08-25
 - [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|Morgan Stanley Janus Valuation and IPO Discussion]] — William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and George Taylor, head of investment banking at… · 2026-08-12
 - [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|CEO Marketing Sync: White Paper and Hiring]] — Weekly CEO-Marketing 1:1 between Bonaventure Wong and Andrew Soane covering three threads · 2026-08-10
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
-- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners]] — Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update · 2026-07-13
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026]] — Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joiners) that was almost entirely a CEO update · 2026-07-13
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10
 - [[sources/meetings/2026-07-07-pag-wanda-commercial-ai-partnership-briefing|PAG Wanda Commercial AI Partnership Briefing]] — Bonaventure Wong, Andrew Soane and Rosa Wu pitched the Janus Digital / Persagy platform in person to PAG's Victor Chu (managing director,… · 2026-07-07
@@ -59,10 +59,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-17-druul-creative-work|Druul Creative Brand Work Review]] — Bonaventure Wong (CEO, Janus Digital) and Andrew Soane (Marketing) walked through the latest brand package delivered by Druul Creative, the… · 2026-06-17
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong ran the weekly CEO briefing with the Dubai delivery team (joined on the shared jdg-cr02 DXB Office room account) covering… · 2026-06-16
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong briefed the Dubai delivery team on the Southeast Asia pipeline and the P-to-J transition · 2026-06-16
-- [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
+- [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel — 5 Jun 2026]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 - [[sources/meetings/2026-05-14-adia|ADIA]] — Bonaventure and Rosa scoped the ADIA/PAG package built around the Wonder property engagement · 2026-05-14
-- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 
 ## Lessons

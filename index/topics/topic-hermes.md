@@ -2,7 +2,7 @@
 type: index
 title: "Hermes"
 slug: topic-hermes
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,4 +28,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin — 11 Jun 2026]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11

@@ -2,7 +2,7 @@
 type: index
 title: "Real Asset Intelligence"
 slug: topic-real-asset-intelligence
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -23,4 +23,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
+- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10

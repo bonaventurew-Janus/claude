@@ -2,7 +2,7 @@
 type: index
 title: "Microsoft"
 slug: topic-microsoft
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -44,7 +44,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|Company Townhall: Singapore Market and Hiring]] — Company-wide townhall run from the Dubai office room account, with Joyce Woo dialling in from Singapore · 2026-06-24
 - [[sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review|Dubai IT Infrastructure and Procurement Review]] — A 70-minute CEO/IT-Ops working session between Bonaventure Wong and the Dubai office (joining on the shared 'jdg-cr01 DXB Office' room… · 2026-06-17
 - [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|M365 licenses invoice approval request]] — IT walked Bonaventure through the current Microsoft 365 / Intune licensing setup: Janus currently pays for Intune and Entra (device/user… · 2026-05-14
-- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|Dubai Office Microsoft License Purchase Approval]] — A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room · 2026-04-09
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|Dubai Office Microsoft License Purchase Approval — 9 Apr 2026]] — A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room · 2026-04-09
 
 ## Lessons
 

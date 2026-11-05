@@ -2,7 +2,7 @@
 type: index
 title: "Google Drive"
 slug: topic-google-drive
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -31,17 +31,17 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|Townhall: Keppel, UK Pipeline and Recruitment]] — Matthew Lai ran a company-wide update dominated by the Keppel Urban Solutions relationship: the NDA went out the same day, Keppel's… · 2026-08-24
 - [[sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring|Townhall: Keppel Buy-In, UK Pipeline and Hiring]] — Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew Lai'), with the Dubai office joining on one room device · 2026-08-24
 - [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room while travelling, opening by restating that the weekly… · 2026-08-11
-- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|Marketing Recruitment Rubric Screening Sync]] — Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role… · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|Marketing Recruitment Rubric Screening Sync — 3 Aug 2026]] — Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role… · 2026-08-03
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-06-08-marketing-ceo|Marketing - CEO]] — Andrew Soane walked Bonaventure Wong through his H2 marketing plan deck, themed 'the rubber hits the road' — building traction in H2 to… · 2026-06-08
 - [[sources/meetings/2026-06-03-training-certification-design-market-update|Training Certification Design and Market Update]] — A near-four-hour always-on capture containing three substantive work segments separated by long stretches of personal ambient audio · 2026-06-03
-- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
 - [[sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition · 2026-05-19
 - [[sources/meetings/2026-05-18-ai-native-ceo-weekly-platform-review|AI Native CEO Weekly Platform Review]] — Weekly AI-native review between Bonaventure Wong (Singapore) and Jehad Altoutou (Dubai), with Joyce joining on Bonaventure's side · 2026-05-18
 - [[sources/meetings/2026-05-12-ai-native-ceo|AI Native - CEO]] — Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 wiki pages from 79 source files), the federation/mesh model… · 2026-05-12
 - [[sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — Rosa Wu reviewed last week's progress with Bonaventure: the Fairfax proposal draft is done and will go back to the counterparty with… · 2026-05-11
 - [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure and the Dubai PJ lead ran the weekly transition review across hiring, process automation, product positioning and commercial… · 2026-04-27
-- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
+- [[sources/meetings/2026-04-09-ceo-marketing-onboarding-jll-positioning|CEO Marketing Onboarding and JLL Positioning — 9 Apr 2026]] — Bonaventure Wong briefed Andrew Soane, the incoming marketing lead, ahead of Andrew's start date, covering the commercial pipeline, JLL… · 2026-04-09
 - [[sources/meetings/2025-11-25-janus-digital-group-meeting|Janus Digital Group Meeting]] — A two-hour leadership session covering compensation and cash, global HR policy architecture, market expansion sequencing, and the client… · 2025-11-25
 
 ## Lessons

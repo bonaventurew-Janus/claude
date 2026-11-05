@@ -2,7 +2,7 @@
 type: index
 title: "Engineer Certification Programme"
 slug: topic-engineer-certification-programme
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,7 +24,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch — 25 Sep 2026]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
 - [[sources/meetings/2026-09-01-cto-update-singapore-poc-bim-strategy|CTO Update: Singapore POCs and BIM Strategy]] — Bonaventure briefed Jon Austin on the run-up to the October Singapore roundtable · 2026-09-01
 - [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|Client Certification Programme Design Kickoff]] — Bonaventure Wong walked Emma McCall, Head of Training and Certifications, through the Janus client-certification product alongside Euclid… · 2026-06-29
 - [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|Steve Gray CPO Role and Outcome-Based Platform Pitch]] — A 47-minute recruiting-and-strategy call between Bonaventure Wong (speaking from the Dubai office room account jdg-cr02) and Steve Gray,… · 2026-06-25

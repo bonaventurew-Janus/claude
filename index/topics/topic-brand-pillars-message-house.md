@@ -2,7 +2,7 @@
 type: index
 title: "Brand Pillars Message House"
 slug: topic-brand-pillars-message-house
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,7 +28,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew walked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
 - [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew worked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
-- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
+- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
 - [[sources/meetings/2026-05-18-marketing-ceo|Marketing -CEO]] — Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a three-pillar 'message house' covering asset/data… · 2026-05-18
 
 ## Lessons

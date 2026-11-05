@@ -2,7 +2,7 @@
 type: index
 title: "Singapore Launch"
 slug: topic-singapore-launch
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,7 +28,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|Round Hill / Fairfax Revised Deck Review]] — Andrew Soane walked the team slide-by-slide through a completely rebuilt Round Hill Capital / Fairfax proposal deck ahead of the client… · 2026-06-05
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall 25 May 2026: Singapore Launch and AI Tooling]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
 - [[sources/meetings/2026-05-18-marketing-ceo|Marketing -CEO]] — Andrew Soane and Joyce Woo worked through Janus's brand messaging framework (a three-pillar 'message house' covering asset/data… · 2026-05-18
 - [[sources/meetings/2026-05-18-ai-native-ceo|AI Native - CEO]] — Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through… · 2026-05-18

@@ -2,7 +2,7 @@
 type: index
 title: "Capitaland"
 slug: topic-capitaland
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -29,23 +29,23 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
+- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview — 29 Oct 2026]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — Weekly CEO roundtable spanning product architecture, the Singapore pipeline, the certification programme and a new capital-markets… · 2026-09-28
 - [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|CEO Finance Review: Runway, POCs and Fundraising]] — Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity… · 2026-09-22
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|Townhall: Keppel, UK Pipeline and Recruitment]] — Matthew Lai ran a company-wide update dominated by the Keppel Urban Solutions relationship: the NDA went out the same day, Keppel's… · 2026-08-24
 - [[sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring|Townhall: Keppel Buy-In, UK Pipeline and Hiring]] — Company townhall run remotely by the CEO (Fireflies labelled his audio 'Matthew Lai'), with the Dubai office joining on one room device · 2026-08-24
 - [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|Morgan Stanley Janus Valuation and IPO Discussion]] — William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and George Taylor, head of investment banking at… · 2026-08-12
 - [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|CTO Update: Tech In-Housing and Keppel Rollout]] — Weekly CTO check-in between Bonaventure Wong and Jon Austin covering the technology in-housing (onshoring) programme and the… · 2026-07-28
-- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch]] — Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform… · 2026-07-27
-- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
+- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026]] — Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform… · 2026-07-27
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
 - [[sources/meetings/2026-07-20-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side · 2026-07-20
 - [[sources/meetings/2026-06-26-peter-sawaqed-investor-legal-hire-call|Peter Sawaqed Investor and Legal Hire Call]] — An external call between the Janus side (joined from the shared jdg-cr02 DXB Office room account) and Peter Sawaqed, a senior legal… · 2026-06-26
 - [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|Company Townhall: Singapore Market and Hiring]] — Company-wide townhall run from the Dubai office room account, with Joyce Woo dialling in from Singapore · 2026-06-24
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal follow-up on two stalled POC conversations, run across a Singapore WeWork room (9 Battery Road) and the Dubai office room · 2026-06-11
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard built for the Fairfax fund, the IT/OT ontology platform being… · 2026-06-09
-- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|Singapore MAS Pathfin.AI Programme]] — The call worked through MAS's Pathfin.AI programme form, which asks Janus to name a client already in production - something Janus does not… · 2026-06-03
-- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
+- [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026]] — Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call · 2026-05-25
 - [[sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time|Discussion/Meeting with Jon Austin (11am SG time)]] — Exploratory CTO-candidate conversation between Bonaventure Wong (CEO) and Jono Austin, a Singapore-based CTO with an AWS and… · 2026-05-22
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
 - [[sources/meetings/2026-04-29-joyce-call|Joyce call]] — Bonaventure Wong briefed Joyce Woo (joining the company full-time the following Monday, moving from her prior shareholding to lead the… · 2026-04-29

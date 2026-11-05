@@ -2,7 +2,7 @@
 type: index
 title: "Openclaw"
 slug: topic-openclaw
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -26,10 +26,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-28-always-on-agent-infrastructure-challenges|Always-On Agent Architecture Lecture]] — An external technical lecture, recorded by Michael Bruck, on how \"always-on\" proactive agents are built — delivered by a speaker who… · 2026-10-28
+- [[sources/meetings/2026-10-28-always-on-agent-infrastructure-challenges|Always-On Agent Architecture Lecture — 28 Oct 2026]] — An external technical lecture, recorded by Michael Bruck, on how \"always-on\" proactive agents are built — delivered by a speaker who… · 2026-10-28
 - [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|AI Native CEO: Alexandria Shared Knowledge Vault]] — The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were… · 2026-07-06
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon|AI-Native Strategy Discussion with Jono Austin]] — Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS… · 2026-06-11
 - [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|AI-Native Stack Intro with Jono Austin]] — Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, external at this point) and the AI Office lead speaking from… · 2026-06-11
-- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin — 11 Jun 2026]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
 - [[sources/meetings/2026-04-27-it-ops-status-review|IT Ops Status Review]] — Weekly IT review between Bonaventure Wong (CEO) and the Dubai IT team (Euclid Wong, Andrey Timokhov) · 2026-04-27

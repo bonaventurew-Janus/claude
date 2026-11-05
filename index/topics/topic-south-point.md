@@ -2,7 +2,7 @@
 type: index
 title: "South Point"
 slug: topic-south-point
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,7 +28,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|POC Journey, Costing and Questionnaire Review]] — Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn… · 2026-09-02
+- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|POC Journey, Costing and Questionnaire Review — 2 Sep 2026]] — Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn… · 2026-09-02
 - [[sources/meetings/2026-09-01-south-point-poc-collateral-review|South Point POC Collateral and Positioning Review]] — Bonaventure Wong and Andrew Soane worked through the marketing control sheet ahead of Bonaventure's Thursday meeting with Fiona at South… · 2026-09-01
-- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly — 1 Sep 2026]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
 - [[sources/meetings/2026-09-01-marketing-ceo-south-point-poc-collateral|Marketing–CEO: South Point POC Collateral]] — Bonaventure Wong and Andrew Soane worked through the marketing collateral needed for the South Point proof of concept in Singapore, ahead… · 2026-09-01

@@ -2,7 +2,7 @@
 type: index
 title: "71 Capital"
 slug: topic-71-capital
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -32,12 +32,12 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|HR Recruitment Alignment - IR Comp and Equity]] — Bonaventure and Michael Long opened on two security items: Bonaventure's phone was snatched from his hand while he was running on the… · 2026-08-06
-- [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
+- [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel — 5 Jun 2026]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 - [[sources/meetings/2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]] — A company-wide townhall opened with a report from the Beijing trip: investor Guang completed technical due diligence (including a site… · 2026-06-01
 - [[sources/meetings/2026-05-08-stanley-meeting|Stanley meeting]] · 2026-05-08
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with… · 2026-03-05
 - [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|Sweden Market Entry Briefing with Bjorn Niclas]] — Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjorn Niclas — a San Francisco-based prospective country lead… · 2026-02-19
-- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
+- [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026]] — Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda… · 2026-02-06
 - [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|Singapore Market Entry and Investor Plan]] — Bonaventure Wong and Michael Bruck met Joyce Woo to prepare Bonaventure's December Singapore visit and to get her first read on the Janus… · 2025-11-28
 - [[sources/meetings/2025-11-17-janus-digital-group-meeting|Janus Digital Leadership Group Meeting]] — Bonaventure Wong ran the weekly Janus Digital leadership meeting from the UAE with Michael Bruck, Euclid Wong, Rosa Wu and Sue Lynn Koo,… · 2025-11-17
 

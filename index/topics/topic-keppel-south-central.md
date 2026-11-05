@@ -2,7 +2,7 @@
 type: index
 title: "Keppel South Central"
 slug: topic-keppel-south-central
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -31,6 +31,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|Singapore Market Entry Advisory Meeting]] — Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying… · 2026-10-01
-- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
+- [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|Singapore Market Entry Advisory Meeting — 1 Oct 2026]] — Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying… · 2026-10-01
+- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch — 30 Sep 2026]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
 - [[sources/meetings/2026-07-16-country-head-commercial-sg-first-interview|Country Head of Commercial SG - First Interview]] — First-round interview between Bonaventure Wong (joining from the Dubai office room account) and Ivan, an external candidate for Country… · 2026-07-16

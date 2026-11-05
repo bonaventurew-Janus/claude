@@ -2,7 +2,7 @@
 type: index
 title: "Investor White Paper"
 slug: topic-investor-white-paper
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,7 +24,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|CEO Marketing Sync: White Paper and Hiring]] — Weekly CEO-Marketing 1:1 between Bonaventure Wong and Andrew Soane covering three threads · 2026-08-10
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal follow-up on two stalled POC conversations, run across a Singapore WeWork room (9 Battery Road) and the Dubai office room · 2026-06-11
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|Townhall 18 May 2026: Beijing Term Sheet and Data Rating]] — Company-wide townhall run from the Dubai office with Bonaventure Wong dialling in and most department voices captured through the shared… · 2026-05-18
 

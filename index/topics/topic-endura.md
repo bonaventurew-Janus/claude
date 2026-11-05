@@ -2,7 +2,7 @@
 type: index
 title: "Endura"
 slug: topic-endura
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -32,8 +32,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
-- [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|Janus Digital Korea Market Entry Call]] — Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying to do in Korea, after Michael said the earlier email and… · 2026-10-29
+- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
+- [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|Janus Digital Korea Market Entry Call — 29 Oct 2026]] — Bonaventure Wong briefed Michael Chung of Endura on what Janus Digital is trying to do in Korea, after Michael said the earlier email and… · 2026-10-29
 - [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|Guan Ong Singapore Investment Catch-Up]] — Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's Singapore progress and then worked the open terms of the… · 2026-09-26
 - [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been pencilled in… · 2026-08-27
 - [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|UK Expansion and Endura AI Partnership]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip and agreed the shape of the Europe push · 2026-07-22

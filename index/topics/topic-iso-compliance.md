@@ -2,7 +2,7 @@
 type: index
 title: "Iso Compliance"
 slug: topic-iso-compliance
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -26,7 +26,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2|ISO & Compliance Head Interview: Fawad Mahmood (Part 2)]] — This recording captures the CEO-led segment of Fawad Mahmood's first interview for Head of ISO & Compliance: only Bonaventure Wong… · 2026-07-15
 - [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|Head of ISO & Compliance Interview - Fawad Mahmood]] — First-round interview for the Head of ISO & Compliance role, run by the Janus side from the Dubai office room account (labelled 'jdg-cr02… · 2026-07-15
-- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
 - [[sources/meetings/2026-05-12-ai-native-ceo|AI Native - CEO]] — Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 wiki pages from 79 source files), the federation/mesh model… · 2026-05-12
 - [[sources/meetings/2026-05-04-townhall|Townhall]] — Company townhall led by the CEO (Bonaventure Wong, speaking via the DXB conference room device) covering the Singapore market launch, ISO… · 2026-05-04
 - [[sources/meetings/2026-03-27-iso-standards-role-candidate-assessment|ISO Standards Role Candidate Assessment]] — This was the closing assessment conversation for the group standards/ISO hire, run by Bonaventure Wong (transcribed under the Dubai room… · 2026-03-27

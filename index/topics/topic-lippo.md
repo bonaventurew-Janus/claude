@@ -2,7 +2,7 @@
 type: index
 title: "Lippo"
 slug: topic-lippo
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -34,4 +34,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|CEO Finance Review: Runway, POCs and Fundraising]] — Bonaventure Wong and Ann Greed ran a wide CEO-to-finance review covering hiring, the Singapore POC programme, fundraising, entity… · 2026-09-22
-- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review — 10 Jun 2026]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10

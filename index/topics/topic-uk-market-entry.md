@@ -2,7 +2,7 @@
 type: index
 title: "UK Market Entry"
 slug: topic-uk-market-entry
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -27,10 +27,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
-- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
+- [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|CTO Update: Persagy Source Handover and Engineering Budget — 4 Nov 2026]] — Jon Austin has a pathway agreed with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov to move code ownership into the janusd.com entity and,… · 2026-11-04
+- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
+- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 28 Oct 2026]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|CEO Roundtable: Prime Radiant and POC Sequencing]] — The CEO roundtable covered the commercial pipeline, the departure of the marketing lead, and how Prime Radiant should be sequenced against… · 2026-10-05
-- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch — 25 Sep 2026]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
 - [[sources/meetings/2026-09-18-singapore-funding-poc-strategy|Singapore Funding and POC Strategy]] — Bonaventure Wong and Joyce Woo reviewed the Singapore pipeline against a hard funding constraint and concluded that Janus cannot self-fund… · 2026-09-18
 - [[sources/meetings/2026-09-14-ceo-roundtable|CEO Roundtable]] — Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an… · 2026-09-14
 - [[sources/meetings/2026-09-08-cto-sync-keppel-poc-commercial-strategy|CTO Sync: Keppel POC and Commercial Strategy]] — Bonaventure Wong and Jono Austin ran their recurring CTO sync across the Keppel engagement, the Singapore commercial hire, and product… · 2026-09-08
@@ -41,22 +42,21 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires|Recruitment Review: Commercial, CEO and Marketing Hires]] — Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role specifications · 2026-08-14
 - [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room while travelling, opening by restating that the weekly… · 2026-08-11
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London airport and taxi with the Dubai office room account · 2026-08-03
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room · 2026-08-03
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 - [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's London week starting… · 2026-07-30
 - [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|AI Native CEO: Alexandria Shared Knowledge Vault]] — The AI office reported that the tech-stack knowledge system has been proven out: the entire code base and supporting documents were… · 2026-07-06
 - [[sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration|Jake Wimbush Singapore IR Role Exploration]] — Bonaventure Wong (dialling in from the Dubai office room account, hence the 'jdg-cr02 DXB Office' speaker label) ran an exploratory career… · 2026-06-25
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-06-01-townhall|Company Townhall: Singapore Pivot and Investor Close]] — A company-wide townhall opened with a report from the Beijing trip: investor Guang completed technical due diligence (including a site… · 2026-06-01
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall 25 May 2026: Singapore Launch and AI Tooling]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
 - [[sources/meetings/2026-05-11-simar-bonaventure|Simar - Bonaventure]] — Bonaventure gave Simar (joining July 1st) a market-expansion and strategy update ahead of her start · 2026-05-11
 - [[sources/meetings/2026-04-01-uk-second-market-plan-singapore-funding-close|UK Second Market Plan and Singapore Funding Close]] — Bonaventure Wong and William Aitken (ACRS Capital) used this call to lock the sequencing of Janus's market rollout: the Singapore round is… · 2026-04-01
 - [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|Round Hill Capital UK Market Entry Pitch]] — Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous building-management platform to Round Hill Capital (Tom France and… · 2026-03-25
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|CMO Candidate Marketing Strategy Presentation]] — Andrew Soane, an external CMO candidate introduced by Guildhall recruiter Rami Naim, presented a 19-slide extract of a 34-35 slide… · 2026-03-12
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with… · 2026-03-05
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
-- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|Regional Crisis Business Continuity Call]] — Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali… · 2026-03-01
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch — 5 Mar 2026]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
+- [[sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base|Regional Crisis Business Continuity Call — 1 Mar 2026]] — Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali… · 2026-03-01
 - [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|Sweden Market Entry Briefing with Bjorn Niclas]] — Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjorn Niclas — a San Francisco-based prospective country lead… · 2026-02-19
 - [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|Janus Digital Global Singapore Rollout Strategy]] — Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan for the following week in Singapore and then through the… · 2025-12-02
 

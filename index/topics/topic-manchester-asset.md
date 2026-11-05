@@ -2,7 +2,7 @@
 type: index
 title: "Manchester Asset"
 slug: topic-manchester-asset
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|Steve Gray CPO Role and Outcome-Based Platform Pitch]] — A 47-minute recruiting-and-strategy call between Bonaventure Wong (speaking from the Dubai office room account jdg-cr02) and Steve Gray,… · 2026-06-25
 - [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|Round Hill Fairfax NOI Proposal Review]] — Andrew Soane walked Tom France (Round Hill Capital, head of UK/Ireland acquisitions and European development) through the Janus NOI… · 2026-06-10
-- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|Round Hill Manchester Asset Brief]] — Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a… · 2026-04-08
+- [[sources/meetings/2026-04-08-round-hill-manchester-asset-brief|Round Hill Manchester Asset Brief — 8 Apr 2026]] — Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a… · 2026-04-08
 - [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|Round Hill Capital UK Market Entry Pitch]] — Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous building-management platform to Round Hill Capital (Tom France and… · 2026-03-25
 
 ## Lessons

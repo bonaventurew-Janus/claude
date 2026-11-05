@@ -2,7 +2,7 @@
 type: index
 title: "Digital Twin"
 slug: topic-digital-twin
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -36,7 +36,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
+- [[sources/meetings/2026-06-02-round-hill-capital-next-steps|Round Hill Fairfax Pitch Deck Review — 2 Jun 2026]] — Andrew Soane and in-room Janus colleagues walked Rosa Wu's Round Hill Capital / Fairfax pitch deck slide by slide ahead of a client… · 2026-06-02
 - [[sources/meetings/2026-05-20-adia-wanda|ADIA / Wanda Investment Committee Pack Review]] — Bonaventure Wong and Andrew Soane walked through the two halves of the combined ADIA / Wanda pitch pack: the Persagy engineering deck… · 2026-05-20
 - [[sources/meetings/2026-01-01-persagy-partnership-janus-global-structure|Persagy Partnership and Janus Global Structure]] — An uploaded two-hour working session between the Persagy side (Chinese building-AI and digital-twin company, unlabelled as Speaker 1) and… · 2026-01-01
 

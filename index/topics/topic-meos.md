@@ -2,7 +2,7 @@
 type: index
 title: "Meos"
 slug: topic-meos
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -32,8 +32,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
-- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
+- [[sources/meetings/2026-11-02-ceo-roundtable|CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026]] — Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account… · 2026-11-02
+- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 28 Oct 2026]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — Weekly CEO roundtable spanning product architecture, the Singapore pipeline, the certification programme and a new capital-markets… · 2026-09-28
 - [[sources/meetings/2026-09-14-singapore-investor-round-platform-roadmap|Singapore Investor Round and Platform Roadmap]] — Bonaventure Wong briefed Joyce Woo on the Singapore fundraising round and then walked her through the company's revised platform strategy · 2026-09-14
 - [[sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms|OUE x Janus — platform demo, POC journey and commercial terms]] · 2026-09-03

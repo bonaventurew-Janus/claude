@@ -2,7 +2,7 @@
 type: index
 title: "Data Sovereignty"
 slug: topic-data-sovereignty
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -46,11 +46,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping]] — First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China… · 2026-11-02
+- [[sources/meetings/2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]] — First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China… · 2026-11-02
 - [[sources/meetings/2026-08-04-cto-update-data-sovereignty-engineering-insourcing|CTO Update: Data Sovereignty and Engineering Insourcing]] — Bonaventure Wong and Jon Austin ran their weekly CTO update, covering four threads · 2026-08-04
-- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|Infrastructure Brief: Market Forks, Edge, Data Sovereignty]] — Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff,… · 2026-07-10
+- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|Infrastructure Brief: Market Forks, Edge, Data Sovereignty — 10 Jul 2026]] — Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff,… · 2026-07-10
 - [[sources/meetings/2026-06-29-townhall-keppel-win-global-rollout|Townhall: Keppel Win and Global Rollout]] — Company-wide townhall led from the Dubai office, opening with confirmation that the Keppel account transition to the new Janus entity was… · 2026-06-29
-- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
 - [[sources/meetings/2026-05-26-90-day-plan-presentation-jon-austin|90-day plan presentation - Jon Austin]] — CTO candidate Jono Austin walked Bonaventure Wong through his proposed first-90-day plan for Janus: month one for listening/diagnosis… · 2026-05-26
 
 ## Lessons

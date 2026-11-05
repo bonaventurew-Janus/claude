@@ -2,7 +2,7 @@
 type: index
 title: "Asana"
 slug: topic-asana
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -34,7 +34,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|Company Townhall: Singapore Market and Hiring]] — Company-wide townhall run from the Dubai office room account, with Joyce Woo dialling in from Singapore · 2026-06-24
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
-- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall 25 May 2026: Singapore Launch and AI Tooling]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|Townhall : Singapore Launch and AI Tooling — 25 May 2026]] — Company townhall run from the Dubai office with Joyce Woo dialling in from Hong Kong/travel and Rosa Wu from Beijing over VPN · 2026-05-25
 - [[sources/meetings/2026-05-12-singapore-ceo|Singapore - CEO]] — Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip arriving 18 May, agreeing to use that week and… · 2026-05-12
 - [[sources/meetings/2026-05-11-townhall|Townhall]] — Company townhall led by Bonaventure Wong covering business development and the internal AI 'brain' initiative · 2026-05-11
 - [[sources/meetings/2026-05-04-townhall|Townhall]] — Company townhall led by the CEO (Bonaventure Wong, speaking via the DXB conference room device) covering the Singapore market launch, ISO… · 2026-05-04

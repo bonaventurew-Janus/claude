@@ -2,7 +2,7 @@
 type: index
 title: "The Executive Centre"
 slug: topic-the-executive-centre
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -31,7 +31,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|Executive Centre Lease Exit Talks with Landlord Counsel]] — An in-person meeting at the Dubai business centre between Janus Digital's finance lead (recorded under the anng@janusd.com account, so… · 2026-08-12
-- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
 - [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|Singapore Market Entry and Investor Plan]] — Bonaventure Wong and Michael Bruck met Joyce Woo to prepare Bonaventure's December Singapore visit and to get her first read on the Janus… · 2025-11-28
 
 ## Lessons

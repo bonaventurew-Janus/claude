@@ -2,7 +2,7 @@
 type: index
 title: "Pj Group"
 slug: topic-pj-group
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -26,8 +26,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant|BIM Data Architecture: Database vs Prime Radiant]] — Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group)… · 2026-09-15
+- [[sources/meetings/2026-09-15-bim-data-architecture-database-vs-prime-radiant|BIM Data Architecture: Database vs Prime Radiant — 15 Sep 2026]] — Steve Gray reported back after working through the BIM source-file package he was given (the files he attributes to Rosa and the PJ group)… · 2026-09-15
 - [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew walked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
 - [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew worked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
-- [[sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout|Emma Sync: Learning Tracks and UK Investor Readout]] — Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certification programme · 2026-08-13
+- [[sources/meetings/2026-08-13-emma-sync-learning-tracks-uk-investor-readout|Emma Sync: Learning Tracks and UK Investor Readout — 13 Aug 2026]] — Weekly CEO 1:1 between Bonaventure Wong (calling from the UK) and Emma, who owns the learning-track and certification programme · 2026-08-13
 - [[sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout|CTO Update: Tech In-Housing and Keppel Rollout]] — Weekly CTO check-in between Bonaventure Wong and Jon Austin covering the technology in-housing (onshoring) programme and the… · 2026-07-28

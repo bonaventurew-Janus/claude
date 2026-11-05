@@ -2,7 +2,7 @@
 type: index
 title: "Capital Land"
 slug: topic-capital-land
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -25,7 +25,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
+- [[sources/meetings/2026-09-01-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly — 1 Sep 2026]] — Bonaventure Wong ran a compressed half-hour weekly with the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account) covering the… · 2026-09-01
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard built for the Fairfax fund, the IT/OT ontology platform being… · 2026-06-09
 - [[sources/meetings/2026-05-22-stanley|Stanley]] — Bonaventure Wong updated his technical co-founder (Dr · 2026-05-22
 - [[sources/meetings/2026-05-12-singapore-ceo|Singapore - CEO]] — Bonaventure Wong and Joyce Woo planned the Singapore market launch around Bonaventure's trip arriving 18 May, agreeing to use that week and… · 2026-05-12

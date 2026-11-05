@@ -2,7 +2,7 @@
 type: index
 title: "Keppel Reit"
 slug: topic-keppel-reit
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|PAG Private Equity Intro and Real Estate Fit]] — First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo on the invite) and Andrew, a Singapore-based private-equity… · 2026-08-25
 - [[sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model|Keppel Partnership Introduction and Outcome Model]] — First full introduction meeting between Janus Digital's leadership (Bonaventure Wong, Andrew Soane, Joyce Woo, Rosa Wu, Euclid Wong) and… · 2026-06-25
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — Bonaventure Wong and Andrew Soane covered two subjects: the Singapore REIT business-development pipeline and Druul's brand identity… · 2026-06-12

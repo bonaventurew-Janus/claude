@@ -2,7 +2,7 @@
 type: index
 title: "Accor"
 slug: topic-accor
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,9 +30,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
+- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch — 30 Sep 2026]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
 - [[sources/meetings/2026-09-03-kuo-international-second-meeting|Kuo International x Janus — second meeting, implementation team walkthrough]] · 2026-09-03
-- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
 - [[sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup|Steve Gray Hiring and Keppel Strategy Catchup]] — A one-to-one catchup between Bonaventure Wong (speaking through the Dubai office room account) and Steve Gray, covering both Steve's… · 2026-07-21
 - [[sources/meetings/2026-07-16-country-head-commercial-sg-first-interview|Country Head of Commercial SG - First Interview]] — First-round interview between Bonaventure Wong (joining from the Dubai office room account) and Ivan, an external candidate for Country… · 2026-07-16
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
@@ -50,7 +50,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-03-25-round-hill-capital-platform-demo-fairfax-poc|Round Hill Capital Platform Demo and Fairfax POC]] — Bonaventure Wong ran Round Hill Capital (Tom France, Ollie Bowring) through a live demo of the Janus autonomous building-management… · 2026-03-25
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|UK Market Entry and Executive Search Briefing]] — Bonaventure Wong briefed UK executive recruiters Tracy Flowerday and Alex Laurent on Janus ahead of the UK market spin-out, opening with… · 2026-03-05
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch — 5 Mar 2026]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas|Sweden Market Entry Briefing with Bjorn Niclas]] — Bonaventure Wong, dialling from the jdg-cr02 DXB office room account, walked Bjorn Niclas — a San Francisco-based prospective country lead… · 2026-02-19
 - [[sources/meetings/2026-01-05-janus-digital-2026-kickoff-strategy-briefing|Janus Digital 2026 Kickoff Strategy Briefing]] — Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled strategy briefing covering human capital, a six-month… · 2026-01-05
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01

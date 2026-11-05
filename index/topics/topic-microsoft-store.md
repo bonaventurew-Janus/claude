@@ -2,7 +2,7 @@
 type: index
 title: "Microsoft Store"
 slug: topic-microsoft-store
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,4 +22,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|Dubai Office Microsoft License Purchase Approval]] — A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room · 2026-04-09
+- [[sources/meetings/2026-04-09-dubai-office-microsoft-license-approval|Dubai Office Microsoft License Purchase Approval — 9 Apr 2026]] — A short IT-Ops procurement approval call between Bonaventure Wong (joining remotely) and the Dubai office, held in the JDG-CR02 meeting room · 2026-04-09

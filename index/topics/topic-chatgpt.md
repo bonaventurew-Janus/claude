@@ -2,7 +2,7 @@
 type: index
 title: "Chatgpt"
 slug: topic-chatgpt
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,15 +24,15 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|CEO Roundtable: Prime Radiant and POC Sequencing]] — The CEO roundtable covered the commercial pipeline, the departure of the marketing lead, and how Prime Radiant should be sequenced against… · 2026-10-05
-- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
-- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|Russia Market Pitch and CEO AI Office Sync]] — Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of… · 2026-09-21
+- [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|OUE Property Group AI Platform Pitch — 30 Sep 2026]] — Janus Digital pitched its physics-based building AI platform to the OUE group (office buildings, shopping malls and hotels in Singapore),… · 2026-09-30
+- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|Russia Market Pitch and CEO AI Office Sync — 21 Sep 2026]] — Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of… · 2026-09-21
 - [[sources/meetings/2026-09-14-ceo-roundtable|CEO Roundtable]] — Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an… · 2026-09-14
 - [[sources/meetings/2026-09-11-bonaventure-andrew-competitor-comparison|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew walked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
 - [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|Marketing Competitive Analysis Criteria and Format]] — Bonaventure and Andrew worked line by line through the competitor comparison Andrew circulated the previous day and rejected its current… · 2026-09-11
-- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|HR Recruitment Collateral and Hiring Bar Review]] — Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all… · 2026-09-02
+- [[sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review|HR Recruitment Collateral and Hiring Bar Review — 2 Sep 2026]] — Bonaventure Wong reviewed recruitment with the HR/talent side (Theresa Wong plus two non-roster internal staff, Mikel and Matthews, all… · 2026-09-02
 - [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|CEO Marketing Sync: White Paper and Hiring]] — Weekly CEO-Marketing 1:1 between Bonaventure Wong and Andrew Soane covering three threads · 2026-08-10
 - [[sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|Townhall: Knowledge Base, BIM Engine, Market Expansion]] — Company-wide townhall led by the CEO, covering the shift to an AI-native operating model and the current expansion agenda · 2026-07-27
-- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
 - [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|UK Expansion and Endura AI Partnership]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed William's Asia trip and agreed the shape of the Europe push · 2026-07-22
 - [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|Steve Gray Role, Platform Strategy and Equity]] — Despite the 'VC meeting' title, this was Bonaventure Wong walking prospective senior hire Steve Gray (ex-Tencent) through the whole Janus… · 2026-07-10
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17

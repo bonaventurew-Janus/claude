@@ -2,7 +2,7 @@
 type: index
 title: "Nus"
 slug: topic-nus
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
-- [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|Singapore Market Entry Advisory Meeting]] — Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying… · 2026-10-01
+- [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|Singapore Country Head of Commercial Interview — 29 Oct 2026]] — Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital · 2026-10-29
+- [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|Singapore Market Entry Advisory Meeting — 1 Oct 2026]] — Joyce Woo and two Janus Digital colleagues walked a semi-retired senior advisor from a global project-management and quantity-surveying… · 2026-10-01
 - [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|Guan Ong Singapore Investment Catch-Up]] — Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's Singapore progress and then worked the open terms of the… · 2026-09-26
-- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|Singapore Pipeline, Hiring and Bridge Funding]] — Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring,… · 2026-09-21
+- [[sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan|Singapore Pipeline, Hiring and Bridge Funding — 21 Sep 2026]] — Bonaventure Wong and Joyce Woo held their Singapore review covering visit scheduling, the UK-to-Singapore pipeline, Singapore hiring,… · 2026-09-21

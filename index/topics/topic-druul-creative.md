@@ -2,7 +2,7 @@
 type: index
 title: "Druul Creative"
 slug: topic-druul-creative
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -26,7 +26,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-06-17-druul-creative-work|Druul Creative Brand Work Review]] — Bonaventure Wong (CEO, Janus Digital) and Andrew Soane (Marketing) walked through the latest brand package delivered by Druul Creative, the… · 2026-06-17
 - [[sources/meetings/2026-06-12-druul-proposals|Bonaventure / Andrew - discuss Druul proposals]] — Bonaventure Wong and Andrew Soane reviewed two brand/creative concept executions submitted by the vendor Druul (a creative agency) · 2026-06-12
-- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
+- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
 
 ## Related subjects
 

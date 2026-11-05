@@ -2,7 +2,7 @@
 type: index
 title: "Malaysia Market Entry"
 slug: topic-malaysia-market-entry
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,9 +22,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|Finance Sync: Dubai Lease Exit and Payroll Release]] — Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the… · 2026-08-11
+- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|Finance Sync: Dubai Lease Exit and Payroll Release — 11 Aug 2026]] — Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the… · 2026-08-11
 - [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|HR Recruitment Alignment - IR Comp and Equity]] — Bonaventure and Michael Long opened on two security items: Bonaventure's phone was snatched from his hand while he was running on the… · 2026-08-06
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
-- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-07-31-singapore-funding-round-keppel-poc-transition|Singapore Funding Round and Keppel POC Transition — 31 Jul 2026]] — Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed… · 2026-07-31
 - [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|Singapore REIT Pipeline: Starhill, Haier and Keppel]] — Joyce Woo, Euclid Wong and Rosa Wu worked through the Singapore REIT pipeline after Joyce's meeting with Jonathan, Starhill Global's… · 2026-07-02
 - [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|Janus Digital Global Singapore Rollout Strategy]] — Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan for the following week in Singapore and then through the… · 2025-12-02

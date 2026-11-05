@@ -2,7 +2,7 @@
 type: index
 title: "Tencent Cloud"
 slug: topic-tencent-cloud
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,8 +24,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|PAG Private Equity Intro and Real Estate Fit]] — First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo on the invite) and Andrew, a Singapore-based private-equity… · 2026-08-25
 - [[sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion|Townhall: Knowledge Base, BIM Engine, Market Expansion]] — Company-wide townhall led by the CEO, covering the shift to an AI-native operating model and the current expansion agenda · 2026-07-27
-- [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the… · 2026-07-27
-- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
+- [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly — 27 Jul 2026]] — Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the… · 2026-07-27
+- [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|CEO Day: Prime Radiant, Keppel, HR and Website — 27 Jul 2026]] — A four-hour rolling recording of Bonaventure Wong's working day, covering four back-to-back sessions · 2026-07-27
 - [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|CTO Update: AWS Security and Cost Review]] — First structured weekly CTO one-to-one between Jon Austin and Bonaventure Wong, run off a rough deck that Jon intends to become a rolling… · 2026-07-21
 - [[sources/meetings/2026-05-19-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO weekly meeting]] — Weekly CEO sync between Bonaventure Wong and Rosa Wu covering the Singapore/China transition · 2026-05-19
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|Greece Market Entry Call with Christos Vlachos]] — Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and… · 2026-02-09

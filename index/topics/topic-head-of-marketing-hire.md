@@ -2,7 +2,7 @@
 type: index
 title: "Head Of Marketing Hire"
 slug: topic-head-of-marketing-hire
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -31,7 +31,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires|Recruitment Review: Commercial, CEO and Marketing Hires]] — Bonaventure Wong, Michael Long and Matthew De Castro Silva reviewed the live hiring slate and reset two role specifications · 2026-08-14
 - [[sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring|Townhall: UK Pipeline, Singapore Entry and Hiring]] — Company-wide townhall, almost entirely a CEO trip-and-pipeline report from London plus a recruitment update from the Dubai room · 2026-08-10
 - [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|CEO Marketing Sync: White Paper and Hiring]] — Weekly CEO-Marketing 1:1 between Bonaventure Wong and Andrew Soane covering three threads · 2026-08-10
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 
 ## Lessons
 

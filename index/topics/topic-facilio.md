@@ -2,7 +2,7 @@
 type: index
 title: "Facilio"
 slug: topic-facilio
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -24,5 +24,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — Bonaventure Wong and Andrew Soane covered two subjects: the Singapore REIT business-development pipeline and Druul's brand identity… · 2026-06-12
-- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
+- [[sources/meetings/2026-06-10-druul-creative-presentation|Druul Creative Brand Concept Presentation — 10 Jun 2026]] — Druul Creative (Stuart Anthony, creative director, and Simon Phillips, brand strategist) presented their first creative output for the… · 2026-06-10
 - [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|Marketing Brand Positioning and Messaging]] — Bonaventure Wong and Andrew Soane (six or seven days into the marketing role) worked line-by-line through Janus brand positioning, the… · 2026-04-21

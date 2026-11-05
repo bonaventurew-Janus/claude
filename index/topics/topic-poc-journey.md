@@ -2,7 +2,7 @@
 type: index
 title: "Janus Digital POC journey (NDA to roll-out, nine steps)"
 slug: topic-poc-journey
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-09-03-oue-janus-platform-pitch-poc-terms|OUE x Janus — platform demo, POC journey and commercial terms]] · 2026-09-03
 - [[sources/meetings/2026-09-03-kuo-international-second-meeting|Kuo International x Janus — second meeting, implementation team walkthrough]] · 2026-09-03
-- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|POC Journey, Costing and Questionnaire Review]] — Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn… · 2026-09-02
+- [[sources/meetings/2026-09-02-poc-journey-costing-and-questionnaire-review|POC Journey, Costing and Questionnaire Review — 2 Sep 2026]] — Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn… · 2026-09-02
 - [[sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro|Michael Riady Intro Call - OUE REIT and Indonesia]] — Despite the Fireflies title, no OUE personnel were on this call: it was a 25-minute Google Meet between Janus Digital's Bonaventure Wong… · 2026-08-25
 
 ## Lessons

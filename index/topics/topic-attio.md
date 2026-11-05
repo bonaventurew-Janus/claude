@@ -2,7 +2,7 @@
 type: index
 title: "Attio"
 slug: topic-attio
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,7 +28,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon|AI-Native Strategy Discussion with Jono Austin]] — Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS… · 2026-06-11
 - [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|AI-Native Stack Intro with Jono Austin]] — Bonaventure Wong convened an introduction between Jono Austin (incoming CTO, external at this point) and the AI Office lead speaking from… · 2026-06-11
-- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin — 11 Jun 2026]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
 - [[sources/meetings/2026-06-04-singapore-setup-in-a-box|Singapore Setup in a Box]] — Bonaventure Wong walked Joyce Woo (incoming Janus Digital Singapore CEO) through the 'setup in a box' task tracker for standing up the… · 2026-06-04
 
 ## Lessons

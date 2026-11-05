@@ -2,7 +2,7 @@
 type: index
 title: "Tencent"
 slug: topic-tencent
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,11 +28,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping]] — First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China… · 2026-11-02
-- [[sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch|Janus UK Intro Pitch to PE AI Transformation Lead]] — Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the… · 2026-09-16
+- [[sources/meetings/2026-11-02-jll-janus-digital|JLL Partnership Intro and Building AI PoC Scoping — 2 Nov 2026]] — First introduction between Janus Digital and JLL's global technology function, brokered through an existing relationship, with JLL China… · 2026-11-02
+- [[sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch|Janus UK Intro Pitch to PE AI Transformation Lead — 16 Sep 2026]] — Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the… · 2026-09-16
 - [[sources/meetings/2026-09-08-samer-geissah-investor-advisory-intro|Samer Geissah Investor and Advisory Intro]] — Bonaventure Wong reconnected with Samer Geissah - a contact of 21 years, now Chief AI Officer at Nokia, previously head of network strategy… · 2026-09-08
 - [[sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro|PAG Real Assets AI Platform Intro]] — First substantive introduction call between Janus Digital (Bonaventure Wong, Joyce Woo) and PAG's real assets team (Andy Nicholson plus his… · 2026-09-08
-- [[sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro|Singapore Investor Pitch and Referral Intro]] — A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser… · 2026-08-27
+- [[sources/meetings/2026-08-27-singapore-investor-pitch-referral-intro|Singapore Investor Pitch and Referral Intro — 27 Aug 2026]] — A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser… · 2026-08-27
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|PAG Private Equity Intro and Real Estate Fit]] — First introduction call between Bonaventure Wong (Janus Digital, with Joyce Woo on the invite) and Andrew, a Singapore-based private-equity… · 2026-08-25
 - [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|Morgan Stanley Janus Valuation and IPO Discussion]] — William Aitken (ACRS Capital) brokered an introduction call between Bonaventure Wong and George Taylor, head of investment banking at… · 2026-08-12
 - [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's London week starting… · 2026-07-30
@@ -48,5 +48,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-04-catch-up|Physical AI Pitch and Game-Dev Collaboration Catch-Up]] — Bonaventure Wong caught up with Steve, an external US-based game-industry veteran (ex-Tencent gaming, previously at Odd World, now leading… · 2026-06-04
 - [[sources/meetings/2026-06-04-catch-up-am|Janus Physical AI and Game Studio Collaboration Catch-Up]] — Bonaventure Wong and Steve, a US-based games and film technologist, held a 76-minute catch-up that turned into a substantive exchange on AI… · 2026-06-04
 - [[sources/meetings/2026-03-20-janus-uk-licence-pitch-tim-weston-lnr|bonaventurew@janusd.com - Fri, 20 Mar 2026 09:22:50 GMT - Untitled]] — Bonaventure Wong (CEO of Janus) gave a cold introductory pitch of the Janus building-intelligence platform to Tim Weston, a… · 2026-03-20
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch — 5 Mar 2026]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|Greece Market Entry Call with Christos Vlachos]] — Bonaventure Wong used this 35-minute call with Christos Vlachos, an external contact in Greece, to brief him on the company's state and… · 2026-02-09

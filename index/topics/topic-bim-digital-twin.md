@@ -2,7 +2,7 @@
 type: index
 title: "Bim Digital Twin"
 slug: topic-bim-digital-twin
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -23,11 +23,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
+- [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly — 28 Oct 2026]] — The weekly Persagy-to-Janus transition call between the CEO and two colleagues covering the China platform side and Singapore operations · 2026-10-28
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|CEO Roundtable: Platform Unbundling and Singapore Pipeline]] — Weekly CEO roundtable spanning product architecture, the Singapore pipeline, the certification programme and a new capital-markets… · 2026-09-28
-- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
-- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
-- [[sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch|Janus UK Intro Pitch to PE AI Transformation Lead]] — Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the… · 2026-09-16
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch — 25 Sep 2026]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
+- [[sources/meetings/2026-09-16-janus-uk-pe-ai-transformation-intro-pitch|Janus UK Intro Pitch to PE AI Transformation Lead — 16 Sep 2026]] — Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the… · 2026-09-16
 - [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|Client Certification Programme Design Kickoff]] — Bonaventure Wong walked Emma McCall, Head of Training and Certifications, through the Janus client-certification product alongside Euclid… · 2026-06-29
 
 ## Lessons

@@ -2,7 +2,7 @@
 type: index
 title: "Certification And Ecosystem Partners"
 slug: topic-certification-and-ecosystem-partners
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
+- [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|Dwek Partnership and UK Investment Pitch — 25 Sep 2026]] — Bonaventure Wong pitched Janus to Samy Dwek and his business partner, a UK firm delivering retrofit and new-build work across client… · 2026-09-25
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11
 
 ## Lessons

@@ -2,7 +2,7 @@
 type: index
 title: "Janus Website"
 slug: topic-janus-website
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,5 +22,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 - [[sources/meetings/2026-04-21-marketing-brand-positioning-messaging|Marketing Brand Positioning and Messaging]] — Bonaventure Wong and Andrew Soane (six or seven days into the marketing role) worked line-by-line through Janus brand positioning, the… · 2026-04-21

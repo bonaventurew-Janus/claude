@@ -2,7 +2,7 @@
 type: index
 title: "Ascott"
 slug: topic-ascott
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,4 +22,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09
+- [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026]] — Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory… · 2026-06-09

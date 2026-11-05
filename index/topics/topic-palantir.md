@@ -2,7 +2,7 @@
 type: index
 title: "Palantir"
 slug: topic-palantir
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,9 +22,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
 - [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|CEO/Marketing: Client One-Pagers and Roundtable Topic]] — Bonaventure Wong and Andrew Soane (dialling in from the Dubai office room account) held a 44-minute CEO/marketing working session on the… · 2026-08-26
-- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
+- [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|CEO-Marketing Sync: White Paper, Website, Hiring — 3 Aug 2026]] — Weekly CEO-Marketing sync between Bonaventure Wong (dialling in from London) and Andrew Soane, covering four workstreams · 2026-08-03
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|Druul Brand Concepts and Singapore REIT Pipeline]] — Bonaventure Wong and Andrew Soane covered two subjects: the Singapore REIT business-development pipeline and Druul's brand identity… · 2026-06-12
 - [[sources/meetings/2026-06-12-druul-proposals-reit-bd|Bonaventure / Andrew — Druul proposals + REIT business development]] — Bonaventure discussed a productive week of REIT business development in Singapore, including a promising meeting with Star Hill Global REIT… · 2026-06-12
 - [[sources/meetings/2026-03-25-round-hill-capital-uk-market-entry-pitch|Round Hill Capital UK Market Entry Pitch]] — Bonaventure Wong pitched Janus's physics-based, outcome-based autonomous building-management platform to Round Hill Capital (Tom France and… · 2026-03-25

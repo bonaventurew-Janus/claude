@@ -2,7 +2,7 @@
 type: index
 title: "Training Modules"
 slug: topic-training-modules
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|Certification Programme CEO Sync]] — Bonaventure and Emma ran their CEO-to-training sync on the certification programme · 2026-08-27
+- [[sources/meetings/2026-08-27-certification-programme-ceo-sync|Certification Programme CEO Sync — 27 Aug 2026]] — Bonaventure and Emma ran their CEO-to-training sync on the certification programme · 2026-08-27
 - [[sources/meetings/2026-08-11-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong ran the weekly with Rosa Wu and Euclid Wong from the Dubai room while travelling, opening by restating that the weekly… · 2026-08-11
 - [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure and the Dubai PJ lead ran the weekly transition review across hiring, process automation, product positioning and commercial… · 2026-04-27
 

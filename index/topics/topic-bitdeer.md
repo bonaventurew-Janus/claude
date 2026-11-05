@@ -2,7 +2,7 @@
 type: index
 title: "Bitdeer"
 slug: topic-bitdeer
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -33,15 +33,15 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|Guan Ong Singapore Investment Catch-Up]] — Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's Singapore progress and then worked the open terms of the… · 2026-09-26
 - [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been pencilled in… · 2026-08-27
-- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch]] — Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform… · 2026-07-27
+- [[sources/meetings/2026-07-27-singapore-fundraising-advisors-and-starhill-pitch|Singapore Fundraising Advisors and Starhill Pitch — 27 Jul 2026]] — Bonaventure Wong and Joyce Woo held their weekly Singapore catch-up covering the Singapore raise, the real-estate pipeline and platform… · 2026-07-27
 - [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|Company Townhall: Singapore Market and Hiring]] — Company-wide townhall run from the Dubai office room account, with Joyce Woo dialling in from Singapore · 2026-06-24
 - [[sources/meetings/2026-06-23-singapore-go-to-market-tender-route-and-investor-deck|Singapore go-to-market: town-council tender route and investor deck]] — Bonaventure Wong and Joyce Woo reviewed the Singapore go-to-market and the investor (Guang) deck. They concluded the route to HDB work is… · 2026-06-23
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|Townhall: Singapore Pipeline and Prime Radiant Rollout]] — Company-wide townhall chaired from Bangkok, opening with two people losses: Seema declined the offer after a two-month wait (she was… · 2026-06-17
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Bonaventure Wong ran the weekly CEO briefing with the Dubai delivery team (joined on the shared jdg-cr02 DXB Office room account) covering… · 2026-06-16
 - [[sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Bonaventure Wong briefed the Dubai delivery team on the Southeast Asia pipeline and the P-to-J transition · 2026-06-16
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal follow-up on two stalled POC conversations, run across a Singapore WeWork room (9 Battery Road) and the Dubai office room · 2026-06-11
-- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10
-- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|Bitdeer AI Data Centre Conversion Partnership Exploration]] — An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial… · 2026-06-10
+- [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|Lippo and Singapore REIT Pipeline Review — 10 Jun 2026]] — Bonaventure (in Singapore) walked Andrew through the live institutional pipeline: Lippo Group via its Singapore REIT and the OUE entity,… · 2026-06-10
+- [[sources/meetings/2026-06-10-bitdeer-ai-data-centre-conversion|Bitdeer AI Data Centre Conversion Partnership Exploration — 10 Jun 2026]] — An exploratory first-contact meeting between the Janus side (the recording's organiser email is bonaventurew@janusd.com) and a commercial… · 2026-06-10
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure Wong and the Dubai office reviewed the NOI transparency dashboard built for the Fairfax fund, the IT/OT ontology platform being… · 2026-06-09
 - [[sources/meetings/2026-06-08-townhall|Townhall: Singapore Office Opening and Recruitment]] — Company townhall run across the new Singapore room and the Dubai office room, opening with the introduction of Matthew, the Singapore… · 2026-06-08
 

@@ -2,7 +2,7 @@
 type: index
 title: "Notion"
 slug: topic-notion
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -28,7 +28,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|AI Office Budget and Token Cost Forecast]] — A three-way working session between the CEO, the AI Office lead and Finance to rebuild the AI Office budget and 12-month forecast · 2026-07-30
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon|AI-Native Strategy Discussion with Jono Austin]] — Bonaventure Wong convened an introduction between Michael Bruck (AI Office, Dubai) and Jono Austin, an Australian technologist and ex-AWS… · 2026-06-11
-- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
+- [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|AI-Native Architecture Intro with Jono Austin — 11 Jun 2026]] — Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal… · 2026-06-11
 - [[sources/meetings/2026-05-18-ai-native-ceo|AI Native - CEO]] — Weekly AI-native review where the AI Office team (Michael Bruck, Jehad Altoutou) walked Bonaventure Wong and Singapore's Joyce Woo through… · 2026-05-18
 - [[sources/meetings/2026-05-12-ai-native-ceo|AI Native - CEO]] — Michael walked Bonaventure through the state of the Prime Radiant 'brain' (128 wiki pages from 79 source files), the federation/mesh model… · 2026-05-12
 - [[sources/meetings/2026-05-08-iso-implentation|ISO Implentation]] — An ISO-implementation working session reviewing how the AI Operations department is encoding its processes (task development, AI tool… · 2026-05-08

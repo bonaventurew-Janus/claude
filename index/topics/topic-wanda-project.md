@@ -2,7 +2,7 @@
 type: index
 title: "Wanda Project"
 slug: topic-wanda-project
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -23,7 +23,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London airport and taxi with the Dubai office room account · 2026-08-03
-- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|Infrastructure Brief: Market Forks, Edge, Data Sovereignty]] — Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff,… · 2026-07-10
+- [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|Infrastructure Brief: Market Forks, Edge, Data Sovereignty — 10 Jul 2026]] — Bonaventure Wong briefed Jon Austin, the newly onboarded infrastructure lead, in the first working session after Monday's kickoff,… · 2026-07-10
 - [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Bonaventure and the Dubai PJ lead ran the weekly transition review across hiring, process automation, product positioning and commercial… · 2026-04-27
 - [[sources/meetings/2025-12-02-janus-digital-global-singapore-strategy|Janus Digital Global Singapore Rollout Strategy]] — Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan for the following week in Singapore and then through the… · 2025-12-02
 

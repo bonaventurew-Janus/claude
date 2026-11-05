@@ -2,7 +2,7 @@
 type: index
 title: "Wework"
 slug: topic-wework
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -46,10 +46,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
-- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|UK Recruitment and Senior Marketing Hire]] — Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks · 2026-09-15
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
-- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|Finance Sync: Dubai Lease Exit and Payroll Release]] — Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the… · 2026-08-11
+- [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026]] — Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on… · 2026-09-21
+- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|UK Recruitment and Senior Marketing Hire — 15 Sep 2026]] — Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks · 2026-09-15
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release|Finance Sync: Dubai Lease Exit and Payroll Release — 11 Aug 2026]] — Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the… · 2026-08-11
 - [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|Finance Weekly: Entity Structure and Funding]] — Bonaventure Wong (dialling in from the UK) and Ann Greed ran the Finance weekly across funding status, group entity structure, near-term… · 2026-08-04
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10
@@ -71,8 +71,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-05-12-finance|Finance Budget, Headcount & Capital Raise Review]] — Ann Greed screen-shared the first draft of the FY2026 company budget/forecast workbook and walked Bonaventure Wong through it tab by tab · 2026-05-12
 - [[sources/meetings/2026-05-11-townhall|Townhall]] — Company townhall led by Bonaventure Wong covering business development and the internal AI 'brain' initiative · 2026-05-11
 - [[sources/meetings/2026-05-04-townhall|Townhall]] — Company townhall led by the CEO (Bonaventure Wong, speaking via the DXB conference room device) covering the Singapore market launch, ISO… · 2026-05-04
-- [[sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation|WeWork Dubai Service Level and HVAC Escalation]] — Bonaventure Wong, dialling in from the Dubai office room account just back from a Janus board meeting in Singapore, escalated service-level… · 2026-04-10
-- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
+- [[sources/meetings/2026-04-10-wework-dubai-service-level-hvac-escalation|WeWork Dubai Service Level and HVAC Escalation — 10 Apr 2026]] — Bonaventure Wong, dialling in from the Dubai office room account just back from a Janus board meeting in Singapore, escalated service-level… · 2026-04-10
+- [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026]] — Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground,… · 2026-03-05
 - [[sources/meetings/2026-03-02-office-admin-support-procurement-sync|Office Admin Support Procurement Sync]] — A 35-minute Dubai office-admin procurement sync hosted by Bonaventure Wong out of the Office of the CEO, working through five live threads:… · 2026-03-02
 
 ## Lessons

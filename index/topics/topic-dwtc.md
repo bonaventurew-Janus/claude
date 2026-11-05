@@ -2,7 +2,7 @@
 type: index
 title: "Dwtc"
 slug: topic-dwtc
-created: 2026-11-04
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -40,7 +40,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|Finance: Payroll Timing, Budget Control, Cayman and Treasury]] — Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll timing, budget governance, entity structure and treasury · 2026-06-09
 - [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|Bonaventure/Ahmed]] — Bonaventure briefed Ahmed (an external advisor, ex-Apple) on the company's contingency response to Middle East geopolitical disruption:… · 2026-04-07
 - [[sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call|EY UAE Tax Structuring Intro Call]] — Bonaventure Wong ran a short introductory call with three EY UAE advisers (Mohamed Araji on corporate tax, Gianmaria Favaloro on free-zone… · 2026-03-27
-- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
+- [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch — 5 Mar 2026]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05
 
 ## Lessons
 

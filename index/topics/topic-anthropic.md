@@ -2,7 +2,7 @@
 type: index
 title: "Anthropic"
 slug: topic-anthropic
-created: 2026-10-22
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -30,11 +30,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up|Guan Ong Singapore Investment Catch-Up]] — Bonaventure Wong and Joyce Woo briefed prospective investor Guan Ong on Janus's Singapore progress and then worked the open terms of the… · 2026-09-26
 - [[sources/meetings/2026-09-23-singapore-country-head-commercial-interview-jan-lau|Singapore Country Head of Commercial Interview - Jan Lau]] — Bonaventure Wong interviewed Jan Lau, an APAC go-to-market lead at Altus Group and previously at Procore, for the Country Head of… · 2026-09-23
-- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|Russia Market Pitch and CEO AI Office Sync]] — Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of… · 2026-09-21
-- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|UK Recruitment and Senior Marketing Hire]] — Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks · 2026-09-15
+- [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|Russia Market Pitch and CEO AI Office Sync — 21 Sep 2026]] — Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of… · 2026-09-21
+- [[sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire|UK Recruitment and Senior Marketing Hire — 15 Sep 2026]] — Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks · 2026-09-15
 - [[sources/meetings/2026-09-14-ceo-roundtable|CEO Roundtable]] — Bonaventure walked the leadership team through the Keppel NDA (now essentially closed, and framed by Keppel as collaborating on an… · 2026-09-14
-- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy]] — Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream… · 2026-09-08
-- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
+- [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026]] — Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream… · 2026-09-08
+- [[sources/meetings/2026-09-07-ceo-roundtable-poc-and-knowledge-bank|CEO Roundtable: POC Strategy and Knowledge Bank — 7 Sep 2026]] — Bonaventure Wong reset the Monday leadership forum: the town hall becomes monthly and a weekly C-suite strategy session takes the Monday… · 2026-09-07
 - [[sources/meetings/2026-08-31-ai-native-ceo|AI Native CEO Strategy Session]] — Weekly CEO strategy session covering the in-house Accessify HR/recruiting/payroll platform, the Keppel/PAG POC delivery pipeline, and the… · 2026-08-31
 - [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|CEO/Marketing: Client One-Pagers and Roundtable Topic]] — Bonaventure Wong and Andrew Soane (dialling in from the Dubai office room account) held a 44-minute CEO/marketing working session on the… · 2026-08-26
 - [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|AI Office Budget and Token Cost Forecast]] — A three-way working session between the CEO, the AI Office lead and Finance to rebuild the AI Office budget and 12-month forecast · 2026-07-30

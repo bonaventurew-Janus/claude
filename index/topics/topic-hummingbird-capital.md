@@ -2,7 +2,7 @@
 type: index
 title: "Hummingbird Capital"
 slug: topic-hummingbird-capital
-created: 2026-10-21
+created: 2026-11-05
 generated_by: janus-brain
 ---
 
@@ -22,4 +22,4 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|Hummingbird Big-Box Energy Savings Benchmark]] — Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's… · 2026-09-16
+- [[sources/meetings/2026-09-16-hummingbird-big-box-energy-savings-benchmark|Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026]] — Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's… · 2026-09-16
