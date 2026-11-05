@@ -215,7 +215,7 @@ swept_at: "2026-10-17T08:04:06Z"
       <div class="col">
         <div class="sec">
           <h2><span class="num">03</span> &nbsp;WHAT NUS GAINS</h2>
-          <div class="box blue"><b>Industry-current teaching</b> on AI in operations, outcome-based contracts and green 2026-06-09-finance, delivered with practitioners who run live buildings.</div>
+          <div class="box blue"><b>Industry-current teaching</b> on AI in operations, outcome-based contracts and green 2026-06-09-finance-payroll-budget-control-cayman-treasury, delivered with practitioners who run live buildings.</div>
           <div class="box blue"><b>Research on live data:</b> a continuously updated campus dataset for theses and projects, beyond this one module.</div>
         </div>
         <div class="sec">

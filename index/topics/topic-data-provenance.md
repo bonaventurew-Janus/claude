@@ -29,7 +29,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
+- [[sources/meetings/2026-06-08-ai-native-ceo|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
 - [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 
 ## Lessons

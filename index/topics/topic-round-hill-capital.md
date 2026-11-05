@@ -32,7 +32,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London airport and taxi with the Dubai office room account · 2026-08-03
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room · 2026-08-03
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room · 2026-08-03
 - [[sources/meetings/2026-07-30-uk-property-pipeline-london-trip|UK Property Owner Pipeline and London Trip]] — Bonaventure Wong and William Aitken (ACRS Capital) reviewed the UK property-owner pipeline ahead of Bonaventure's London week starting… · 2026-07-30
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|Fairfax / Round Hill and Keppel POC Strategy]] — Internal follow-up on two stalled POC conversations, run across a Singapore WeWork room (9 Battery Road) and the Dubai office room · 2026-06-11
 - [[sources/meetings/2026-06-10-round-hill-fairfax-noi-proposal-review|Round Hill Fairfax NOI Proposal Review]] — Andrew Soane walked Tom France (Round Hill Capital, head of UK/Ireland acquisitions and European development) through the Janus NOI… · 2026-06-10

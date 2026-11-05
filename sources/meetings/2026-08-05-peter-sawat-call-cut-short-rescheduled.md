@@ -10,6 +10,7 @@ attendees: [bonaventure-wong, peter-sawaqed]
 duration_min: 19
 fireflies_id: 01KZ34VCQZR56VQ88VGB0PC9VW
 fireflies_url: "https://app.fireflies.ai/view/01KZ34VCQZR56VQ88VGB0PC9VW"
+alternate_fireflies_ids: [01KZ891WTR9W3ADYN232DM50KB]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]

@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-06-09-finance]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [stay-on-xero, ann-owns-xero-connection, disable-airwallex-bill-import, xero-entity-setup, xero, airwallex]
 confidence: high
 ---
@@ -38,7 +38,7 @@ Silent one-directional sync failures that omit transactions entirely, which prod
 
 ## Source
 
-- [[2026-06-09-finance]]
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]]
 
 ## Evidence
 

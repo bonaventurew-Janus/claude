@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [separate-entity-budgets, ann-greed]
 audience: department
 captured_by: bonaventure-wong
@@ -42,5 +42,5 @@ Funds take 1-3 days to clear through partner banks; paying Thursday mitigates we
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

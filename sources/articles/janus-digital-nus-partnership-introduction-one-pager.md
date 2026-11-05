@@ -57,7 +57,7 @@ Janus Digital runs commercial buildings with physics-based AI. It connects a bui
 
 ## 03 What NUS gains
 
-- **Industry-current teaching** on AI in operations, outcome-based contracts and green 2026-06-09-finance, delivered with practitioners who run live buildings.
+- **Industry-current teaching** on AI in operations, outcome-based contracts and green 2026-06-09-finance-payroll-budget-control-cayman-treasury, delivered with practitioners who run live buildings.
 - **Research on live data:** a continuously updated campus dataset for theses and projects, beyond this one module.
 
 ## 04 Who it's for

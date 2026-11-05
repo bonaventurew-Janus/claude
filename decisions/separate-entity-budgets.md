@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [budget-review-process, hiring-strategy-per-market, opco-revenue-rolls-up-to-cayman]
 audience: department
 captured_by: bonaventure-wong
@@ -42,5 +42,5 @@ Enables accurate per-market profitability tracking and cost accountability; trea
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

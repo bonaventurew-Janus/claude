@@ -76,7 +76,7 @@ A strategy session between the Janus side and its China technology partner cover
   - Why: Infrastructure and LLM token costs differ by user and market and must be allocated correctly; the model feeds valuation, investor reporting and ARR security.
   - Definition of done: CFO-owned financial model covering pricing, per-client cost allocation and the valuation/ARR roll-up is complete.
   - Depends / related: Depends on the CFO hire, real usage/token data, and the white-label pricing decisions.
-  - Owner reasoning: First-person commitment ('as I get the CFO on'), but the recording has no speaker labels so the individual cannot be named. Placed on 2026-06-09-finance because the speaker explicitly assigns the cost-allocation role to 2026-06-09-finance.
+  - Owner reasoning: First-person commitment ('as I get the CFO on'), but the recording has no speaker labels so the individual cannot be named. Placed on 2026-06-09-finance-payroll-budget-control-cayman-treasury because the speaker explicitly assigns the cost-allocation role to 2026-06-09-finance-payroll-budget-control-cayman-treasury.
   - Parent task hint: Commercial structure finalisation
   - Dedupe search terms: CFO, financial model, token cost, pricing model, ARR
   - Evidence: Speaker 2: By end of January we'll have much more in depth as I get the CFO on for the financial model
@@ -132,7 +132,7 @@ A strategy session between the Janus side and its China technology partner cover
 
 ## Blockers
 
-- The 2026-06-09-finance and governance structure cannot be finalised until the required people are hired.
+- The 2026-06-09-finance-payroll-budget-control-cayman-treasury and governance structure cannot be finalised until the required people are hired.
 - Commercial terms negotiation on the Wanda phase-two deal cannot proceed until Wanda's single-vendor dependency concern is answered, which requires the identity and ADIA-affiliation briefing to happen first.
 - Janus involvement in the Wanda process is gated on Wanda's own internal work: the mid-January phase-two evaluation report, IT reliability and cost/value validation, and revision of the design SOPs for all their malls.
 

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: michael-bruck
 decided_by: michael-bruck
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: [prime-radiant]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Each departmental instance is an expert in that department's work, and a weekend
 
 ## When
 
-2026-08-31 · meeting [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] · decided by [[michael-bruck]]
+2026-08-31 · meeting [[2026-08-31-townhall-singapore-pipeline-global-hiring]] · decided by [[michael-bruck]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Each departmental instance is an expert in that department's work, and a weekend
 
 ## Sources
 
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

@@ -22,7 +22,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant]] — Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK · 2026-08-31
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant]] — Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK · 2026-08-31
 - [[sources/meetings/2026-08-27-singapore-ai-roundtable-planning|Singapore AI Roundtable Planning]] — Bonaventure Wong, Joyce Woo and Andrew Soane replanned Janus Digital's inaugural Singapore client roundtable, which had been pencilled in… · 2026-08-27
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms|CEO-SG Weekly: Roundtable Format and Guang Terms]] — Bonaventure Wong and Joyce Woo ran their weekly Singapore review · 2026-07-10

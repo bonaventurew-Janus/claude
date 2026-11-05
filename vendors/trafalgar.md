@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-09-28
 status: active
 confidence: low
-sources: [2026-06-09-finance, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-03-nelsons-legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,6 @@ stub_fill_body_sha: 529ebfb32895fa54
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-03-nelsons-legal|2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

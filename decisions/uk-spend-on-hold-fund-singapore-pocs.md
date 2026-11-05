@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [shangri-la]
 audience: department
 sensitivity: dept
@@ -32,7 +32,7 @@ The UK positions in play (Fairfax, Round Hill) are at the closing-investment and
 
 ## When
 
-2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly]] · decided by [[bonaventure-wong]] · owned by [[bonaventure-wong]]
+2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]] · owned by [[bonaventure-wong]]
 
 ## Implications
 
@@ -40,5 +40,5 @@ The UK positions in play (Fairfax, Round Hill) are at the closing-investment and
 
 ## Sources
 
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

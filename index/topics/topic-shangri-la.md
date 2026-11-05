@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly Meeting]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from a London airport and taxi with the Dubai office room account · 2026-08-03
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room · 2026-08-03
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|P to J Transition CEO Weekly]] — Weekly Persagy-to-Janus transition call, taken by Bonaventure Wong from London (airport/car) with the Dubai office room · 2026-08-03
 - [[sources/meetings/2026-07-16-country-head-commercial-sg-first-interview|Country Head of Commercial SG - First Interview]] — First-round interview between Bonaventure Wong (joining from the Dubai office room account) and Ivan, an external candidate for Country… · 2026-07-16
 - [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|Singapore REIT Pipeline: Starhill, Haier and Keppel]] — Joyce Woo, Euclid Wong and Rosa Wu worked through the Singapore REIT pipeline after Joyce's meeting with Jonathan, Starhill Global's… · 2026-07-02
 - [[sources/meetings/2026-06-24-company-townhall-singapore-market-hiring|Company Townhall: Singapore Market and Hiring]] — Company-wide townhall run from the Dubai office room account, with Joyce Woo dialling in from Singapore · 2026-06-24

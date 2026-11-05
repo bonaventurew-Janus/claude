@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,9 +43,9 @@ As of 2026-07-13, the goal captured in the sole source is to produce a verified,
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting|2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 
 ---
 
-_Stub created from meeting [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] on 2026-07-13._
+_Stub created from meeting [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] on 2026-07-13._
 _Mention context:_ Rosa is supplying capability content and Bonaventure owes Andrew a positioning brief

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [mikel@janusd.com, mike l, mike-l]
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,7 +37,7 @@ Internal Janus employee (HR / People team), reporting into work directly delegat
 
 Internal HR/People teammate. Works most closely with [[bonaventure-wong]] (who delegates comp/recruitment work directly to him), [[theresa-wong]] (HR team), [[peter-sawat]] (legal, on incentive structuring), [[matt-castro-da-silva]] and [[andrew-soane]] (hiring pipelines), and [[michael-bruck]] (recruitment/tooling, AI software developer hiring). Also touches the Keppel relationship as a source of candidate CVs for testing the HR platform commercially.
 
-As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in every source except one: the 2026-08-11 2026-06-09-finance meeting attributes an outstanding headcount-model update to "Michael Long," but that source itself flags the name as a likely transcription error for Michael Bruck ("confirm this is Michael Bruck before assigning") and it is not corroborated elsewhere. That single action item is not treated as this person's work here.
+As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in every source except one: the 2026-08-11 2026-06-09-finance-payroll-budget-control-cayman-treasury meeting attributes an outstanding headcount-model update to "Michael Long," but that source itself flags the name as a likely transcription error for Michael Bruck ("confirm this is Michael Bruck before assigning") and it is not corroborated elsewhere. That single action item is not treated as this person's work here.
 
 ## Related
 
@@ -57,7 +57,7 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-11-finance-dubai-lease-exit-payroll-release]] — `sources/meetings/2026-08-11-finance-dubai-lease-exit-payroll-release.md`
-  - Evidence: 2026-06-09-finance model. - Depends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suit
+  - Evidence: 2026-06-09-finance-payroll-budget-control-cayman-treasury model. - Depends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suit
 - [[2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
 - [[2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0]] — `sources/meetings/2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0.md`
@@ -66,7 +66,7 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
@@ -103,5 +103,5 @@ Attended multiple company townhalls (2026-08-24, 2026-08-31) covering Keppel pip
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [euclid-wong, theresa-wong, bonaventure-wong, rosa-wu, joyce-woo, sunshinev@janusd.com@janusd.com, andrey-timokhov, lysander-liu, jdg-cr03, mariam-mahmood, ann-greed, jehad-altoutou, andrew-soane, dhyey-m, matthew-lai, henry-m, matthew-s, michael-long, michael-bruck, john-austin, emma-m, wissam-e, jdg-cr03-dxb-office, sunshine-v, spike-z, mike-l]
 duration_min: 83
 fireflies_id: 01M0RHDY3N0NSRP13RWR5TSA2Y
+alternate_fireflies_ids: [01M1B71A7NTEC3SXBSVNE6BTG5]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]

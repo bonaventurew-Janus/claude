@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: rosa-wu
-sources: [2026-08-03-p-to-j-transition-ceo-weekly]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [aws, ai-native-infrastructure]
 confidence: high
 ---
@@ -38,7 +38,7 @@ The self-built monitoring stack carries its own maintenance and reliability burd
 
 ## Source
 
-- [[2026-08-03-p-to-j-transition-ceo-weekly]]
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]]
 
 ## Evidence
 

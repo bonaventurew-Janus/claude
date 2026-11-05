@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Airwallex cannot connect to the account and, although Xero could, Bonaventure ju
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-finance]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
+2026-06-09 · meeting [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] · decided by [[bonaventure-wong]] · owned by [[ann-greed]]
 
 ## Implications
 
@@ -38,5 +38,5 @@ Airwallex cannot connect to the account and, although Xero could, Bonaventure ju
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-26T08:27:56.280165+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 related: [keppel]
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]]
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]]

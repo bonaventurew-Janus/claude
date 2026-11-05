@@ -6,7 +6,7 @@ created: 2026-06-10
 updated: 2026-06-10
 status: active
 confidence: low
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-03-p-to-j-transition-ceo-weekly, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-20-round-hill-capital-manchester-pitch-prep]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-06-05-round-hill-fairfax-revised-deck, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-06-10-bonaventure-andrew-lippo-group-discussion, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-04-13-marketing-onboarding-go-to-market-strategy, 2026-04-20-round-hill-capital-manchester-pitch-prep]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,7 +32,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[sources/meetings/2026-06-05-round-hill-fairfax-revised-deck|2026-06-05-round-hill-fairfax-revised-deck]] — `sources/meetings/2026-06-05-round-hill-fairfax-revised-deck.md`
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion|2026-06-10-bonaventure-andrew-lippo-group-discussion]] — `sources/meetings/2026-06-10-bonaventure-andrew-lippo-group-discussion.md`
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|2026-04-13-marketing-onboarding-go-to-market-strategy]] — `sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy.md`

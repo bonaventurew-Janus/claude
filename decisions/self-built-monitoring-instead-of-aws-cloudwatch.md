@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [slack]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ The two-day CloudWatch trial cost US$300, projecting to roughly US$4,500/month a
 
 ## When
 
-2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly]] · decided by [[rosa-wu]]
+2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] · decided by [[rosa-wu]]
 
 ## Implications
 
@@ -38,5 +38,5 @@ The two-day CloudWatch trial cost US$300, projecting to roughly US$4,500/month a
 
 ## Sources
 
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

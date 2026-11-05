@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: matthew-lai
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: [prime-radiant]
 confidence: high
 ---
@@ -38,7 +38,7 @@ Divergence can also mean unverified numbers stated as fact, which is exactly wha
 
 ## Source
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]]
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]]
 
 ## Evidence
 

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,9 +42,9 @@ Person stub. Created automatically when this person was first mentioned in a mee
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 
 ---
 
-_Stub created from meeting [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] on 2026-07-13._
+_Stub created from meeting [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] on 2026-07-13._
 _Mention context:_ named as part of the C-suite group deciding commercial and legal terms; no other context given

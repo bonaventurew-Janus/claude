@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [separate-entity-budgets, budget-first-sheet]
 audience: department
 captured_by: bonaventure-wong
@@ -42,5 +42,5 @@ Current spending is fragmented across departments with no budget coordination. T
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

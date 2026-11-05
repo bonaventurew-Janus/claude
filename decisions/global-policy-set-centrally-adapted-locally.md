@@ -1,6 +1,6 @@
 ---
 type: decision
-title: "HR, legal, 2026-06-09-finance and training policy set globally, adapted per market"
+title: "HR, legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury and training policy set globally, adapted per market"
 slug: global-policy-set-centrally-adapted-locally
 created: 2025-11-25
 updated: 2025-11-25
@@ -14,11 +14,11 @@ audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-# HR, legal, 2026-06-09-finance and training policy set globally, adapted per market
+# HR, legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury and training policy set globally, adapted per market
 
 ## Decision
 
-Policy, HR, legal, 2026-06-09-finance and training are global functions owned by head office, with each local entity responsible for adapting and enforcing compliance in its own jurisdiction; local CEOs own P&L, structure and people, with dotted-line reporting on legal and 2026-06-09-finance into head office.
+Policy, HR, legal, 2026-06-09-finance-payroll-budget-control-cayman-treasury and training are global functions owned by head office, with each local entity responsible for adapting and enforcing compliance in its own jurisdiction; local CEOs own P&L, structure and people, with dotted-line reporting on legal and 2026-06-09-finance-payroll-budget-control-cayman-treasury into head office.
 
 ## Why
 

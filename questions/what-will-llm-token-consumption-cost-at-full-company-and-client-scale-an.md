@@ -16,7 +16,7 @@ related: [deepseek]
 
 ## Context
 
-Token cost was raised as a live concern after establishing that DeepSeek is cheaper than GPT and that self-hosting does not eliminate token charges. The financial model is expected to carry it, with 2026-06-09-finance owning the allocation because it holds the full cost picture. Token cost is a direct per-client margin item in a platform priced per building, and mis-allocating shared infrastructure cost across very different usage profiles would distort both pricing and market-level profitability.
+Token cost was raised as a live concern after establishing that DeepSeek is cheaper than GPT and that self-hosting does not eliminate token charges. The financial model is expected to carry it, with 2026-06-09-finance-payroll-budget-control-cayman-treasury owning the allocation because it holds the full cost picture. Token cost is a direct per-client margin item in a platform priced per building, and mis-allocating shared infrastructure cost across very different usage profiles would distort both pricing and market-level profitability.
 
 ## Why This Matters
 

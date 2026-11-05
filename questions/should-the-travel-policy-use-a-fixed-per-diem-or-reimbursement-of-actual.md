@@ -16,11 +16,11 @@ related: []
 
 ## Context
 
-A long exchange weighed a fixed per diem covering everything except hotel and travel against reimbursing real costs within set parameters. Client entertainment was agreed to sit outside the per diem and be reimbursed separately, and hotel rates are to be set centrally in a travel policy. Precedents cited were AT&T and Cisco, which set per diem rates on a per-country basis. The item closed with an explicit intention to work on it rather than a conclusion. It determines the expense-handling workload for a 2026-06-09-finance function that does not yet exist, sets the cost ceiling for a globally distributed team, and has to be written into the employee handbook HR is drafting now.
+A long exchange weighed a fixed per diem covering everything except hotel and travel against reimbursing real costs within set parameters. Client entertainment was agreed to sit outside the per diem and be reimbursed separately, and hotel rates are to be set centrally in a travel policy. Precedents cited were AT&T and Cisco, which set per diem rates on a per-country basis. The item closed with an explicit intention to work on it rather than a conclusion. It determines the expense-handling workload for a 2026-06-09-finance-payroll-budget-control-cayman-treasury function that does not yet exist, sets the cost ceiling for a globally distributed team, and has to be written into the employee handbook HR is drafting now.
 
 ## Why This Matters
 
-It determines the expense-handling workload for a 2026-06-09-finance function that does not yet exist, sets the cost ceiling for a globally distributed team, and has to be written into the employee handbook HR is drafting now.
+It determines the expense-handling workload for a 2026-06-09-finance-payroll-budget-control-cayman-treasury function that does not yet exist, sets the cost ceiling for a globally distributed team, and has to be written into the employee handbook HR is drafting now.
 
 ## Evidence
 

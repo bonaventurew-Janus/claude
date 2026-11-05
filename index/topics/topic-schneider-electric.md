@@ -26,10 +26,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant]] — Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK · 2026-08-31
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|Company Townhall: APAC and UK Pipeline, Hiring, Prime Radiant]] — Matthew Lai opened the company townhall with a long commercial update from Singapore and the UK · 2026-08-31
 - [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|Company Townhall - Singapore Pipeline and Global Hiring]] — Company-wide townhall run from Singapore by the CEO, with the Dubai office joining on a room account · 2026-08-31
 - [[sources/meetings/2026-06-08-ai-native-ceo|CEO AI-Native Onboarding and Keppel Provenance]] — Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Altoutou, with Michael Bruck present on the Dubai side)… · 2026-06-08
-- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
+- [[sources/meetings/2026-06-08-ai-native-ceo|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
 - [[sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang|Associate Investment Banker Interview - Wayne Ang]] — First-round screening interview for the Associate Investment Banker role at Janus Digital, run by the global CEO from the Dubai office… · 2026-04-21
 - [[sources/meetings/2026-04-13-marketing-onboarding-go-to-market-strategy|Marketing Onboarding and Go-to-Market Strategy]] — Onboarding and go-to-market strategy 1:1 between Bonaventure Wong (CEO/acting CFO) and Andrew Soane, the newly joined marketing lead · 2026-04-13
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|Patrimium Family-Office Partner Pitch]] — A Janus Digital side calling from a shared conference-room account pitched Zaid Al-Qaimi of the Patrimium multi-family office on becoming,… · 2026-03-05

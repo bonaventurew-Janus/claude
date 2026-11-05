@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, michael-bruck, jehad-altoutou]
 duration_min: 45
 fireflies_id: 01KTK6B7EM4SCPZ5874R8DN7X8
+alternate_fireflies_ids: [01KT080DKD04SW4S0PGRM93GJ0]
 audience: department
 departments: [ai-office, office-of-ceo]
 dept_scope: [ai-office, office-of-ceo]

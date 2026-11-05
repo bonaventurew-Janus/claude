@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-25T08:21:17.654069+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [keppel, persagy]
 ---
 
@@ -37,4 +37,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 ## Sources
 
 - [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]]
-- [[2026-08-03-p-to-j-transition-ceo-weekly]] (2026-08-03): raised again
+- [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] (2026-08-03): raised again

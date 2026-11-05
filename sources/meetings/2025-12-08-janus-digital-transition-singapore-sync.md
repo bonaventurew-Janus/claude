@@ -163,7 +163,7 @@ Michael Bruck, Euclid Wong, Rosa Wu and a fourth participant labelled only 'SLK'
 - Current travel policy is economy unless the flight is 8+ hours, and Singapore to Dubai at about 7 hours 20 minutes falls just under the threshold; Michael said Janus will pay for the upgrade rather than leave it uncovered. (stated by @michael-bruck; confidence: medium)
 - Emirates operates a business account that accrues corporate points in parallel with the traveller's personal miles, which HR surfaced as a way to fund business-class upgrades for staff. (stated by @michael-bruck; confidence: medium)
 - Keppel's investment counterpart controls real estate plus power plants and other infrastructure, and their model is to buy assets from other owners, refurbish and operate them for around ten years, then sell, so they are actively looking for a business model that embeds new technology to raise building value. (stated by @rosa-wu)
-- Internal 2026-06-09-finance tooling is unreliable: Michael reported problems with the normal payment accounts and said the expense reporting system does not work, offering to reimburse team spending personally. (stated by @michael-bruck; confidence: low)
+- Internal 2026-06-09-finance-payroll-budget-control-cayman-treasury tooling is unreliable: Michael reported problems with the normal payment accounts and said the expense reporting system does not work, offering to reimburse team spending personally. (stated by @michael-bruck; confidence: low)
 
 ## Open questions
 

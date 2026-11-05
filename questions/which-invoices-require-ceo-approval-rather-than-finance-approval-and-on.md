@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-11T13:44:28.791383+00:00"
 captured_by: bonaventure-wong
 raised_by: ann-greed
-sources: [2026-06-09-finance]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-06-09-finance]]
+- [[2026-06-09-finance-payroll-budget-control-cayman-treasury]]

@@ -9,7 +9,7 @@ audience: department
 departments: [office-of-ceo]
 status: observed
 stated_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo-m93gj0]
+sources: [2026-06-08-ai-native-ceo]
 related: [claude-cowork]
 confidence: high
 ---
@@ -38,7 +38,7 @@ Availability analysis only sees calendars the assistant is connected to, so cros
 
 ## Source
 
-- [[2026-06-08-ai-native-ceo-m93gj0]]
+- [[2026-06-08-ai-native-ceo]]
 
 ## Evidence
 

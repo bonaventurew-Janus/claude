@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-06-08-ai-native-ceo, 2026-06-08-ai-native-ceo-m93gj0, 2026-06-05-stanley]
+sources: [2026-06-08-ai-native-ceo, 2026-06-08-ai-native-ceo, 2026-06-05-stanley]
 related: [keppel-partnership]
 captured_by: claude
 ---
@@ -39,5 +39,5 @@ It underpins the credibility of Janus's BIM/digital-twin certification work (e.g
 
 ## Sources
 
-- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|2026-06-08-ai-native-ceo-m93gj0]] — `sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md`
+- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[sources/meetings/2026-06-05-stanley|2026-06-05-stanley]] — `sources/meetings/2026-06-05-stanley.md`

@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
-sources: [2026-08-03-p-to-j-transition-ceo-weekly, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
 related: [keppel, persagy]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Bonaventure's read is that nobody has yet agreed to move to the next stage, so i
 
 ## When
 
-2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly]] · decided by [[bonaventure-wong]] · owned by [[joyce-woo]]
+2026-08-03 · meeting [[2026-08-03-p-to-j-transition-ceo-weekly-meeting]] · decided by [[bonaventure-wong]] · owned by [[joyce-woo]]
 
 ## Implications
 
@@ -38,5 +38,5 @@ Bonaventure's read is that nobody has yet agreed to move to the next stage, so i
 
 ## Sources
 
-- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly|2026-08-03-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md`
+- [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting|2026-08-03-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly-meeting.md`

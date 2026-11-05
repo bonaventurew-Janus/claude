@@ -10,6 +10,7 @@ confidence: high
 created_by: concept-quality-review
 sources: [ceo-strategic-briefing-pptx, 2026-03-27-ey-uae-tax-structuring-intro-call]
 related: [ip-licensing-structure, ipo-positioning]
+captured_by: claude
 ---
 
 # Global Entity Expansion

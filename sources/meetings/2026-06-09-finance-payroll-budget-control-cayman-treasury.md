@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, ann-greed]
 duration_min: 23
 fireflies_id: 01KTNHF0AQ9HD4XAAFHB8WJ78K
+alternate_fireflies_ids: [01KT2TFDHMC360RTXV2ZWF2849]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -21,7 +22,7 @@ decisions: [salary-payment-timing-thursday, budget-review-process, separate-enti
 action_items_count: 9
 confidence_overall: high
 original_title: Finance
-related: [2026-06-09-finance]
+related: [2026-06-09-finance-payroll-budget-control-cayman-treasury]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 813c823f35c8ba02
@@ -215,7 +216,7 @@ Bonaventure Wong and Ann Greed ran a CEO-to-finance session covering payroll tim
 
 ## Related meetings
 
-- related: [[2026-06-09-finance]] — a separate 58-minute Fireflies recording of the same 9 June 2026-06-09-finance session covering the same payroll, budget, Cayman and treasury content plus the Xero reconciliation line items; this 23-minute recording is the overlapping segment
+- related: [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] — a separate 58-minute Fireflies recording of the same 9 June 2026-06-09-finance-payroll-budget-control-cayman-treasury session covering the same payroll, budget, Cayman and treasury content plus the Xero reconciliation line items; this 23-minute recording is the overlapping segment
 
 ---
 
@@ -227,5 +228,5 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNHF0AQ9HD4XAAFHB
 ## Meeting QA Enrichment
 - Status: pass
 - Quality score: 0.93
-- Rationale: Spot-checked four evidence quotes (payment timing, Harney's cost, OCBC access request, the 5-million-per-market injection line) directly against the transcript at their cited timestamps and all match exactly. All nine decisions, the nine action items, findings and open questions are well supported by the 23-minute transcript, and both speakers carry real Fireflies labels (Bonaventure Wong, Ann Greed) so attribution is unambiguous — no person-binding concern. Extra check requested: verified that all nine decision pages (salary-payment-timing-thursday, budget-review-process, separate-entity-budgets, singapore-treasury-vehicle, singapore-treasury-consolidation, cayman-island-holding-company-setup, let-adgm-holding-lapse, hiring-strategy-per-market, statement-only-reconciliation-for-low-volume-accounts) already correctly cite sources from both this 23-minute recording and the separately-captured 58-minute 2026-06-09-finance recording (or, for singapore-treasury-vehicle/singapore-treasury-consolidation/cayman-island-holding-company-setup, additional later meetings that revisited the same topic) rather than being duplicated under separate slugs. The parser's claim to have deliberately reused existing decision slugs to enrich rather than duplicate is confirmed true. No decision was double-minted; nothing further to change.
+- Rationale: Spot-checked four evidence quotes (payment timing, Harney's cost, OCBC access request, the 5-million-per-market injection line) directly against the transcript at their cited timestamps and all match exactly. All nine decisions, the nine action items, findings and open questions are well supported by the 23-minute transcript, and both speakers carry real Fireflies labels (Bonaventure Wong, Ann Greed) so attribution is unambiguous — no person-binding concern. Extra check requested: verified that all nine decision pages (salary-payment-timing-thursday, budget-review-process, separate-entity-budgets, singapore-treasury-vehicle, singapore-treasury-consolidation, cayman-island-holding-company-setup, let-adgm-holding-lapse, hiring-strategy-per-market, statement-only-reconciliation-for-low-volume-accounts) already correctly cite sources from both this 23-minute recording and the separately-captured 58-minute 2026-06-09-finance-payroll-budget-control-cayman-treasury recording (or, for singapore-treasury-vehicle/singapore-treasury-consolidation/cayman-island-holding-company-setup, additional later meetings that revisited the same topic) rather than being duplicated under separate slugs. The parser's claim to have deliberately reused existing decision slugs to enrich rather than duplicate is confirmed true. No decision was double-minted; nothing further to change.
 - Transcript coverage: full

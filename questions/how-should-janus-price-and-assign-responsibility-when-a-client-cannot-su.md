@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-28T13:20:43.923840+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo-m93gj0]
+sources: [2026-06-08-ai-native-ceo]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-06-08-ai-native-ceo-m93gj0]]
+- [[2026-06-08-ai-native-ceo]]

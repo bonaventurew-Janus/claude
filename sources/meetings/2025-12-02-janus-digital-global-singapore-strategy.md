@@ -97,7 +97,7 @@ Bonaventure Wong walked Rosa Wu, Euclid Wong and Sue Lynn Koo through the plan f
   - Dedupe search terms: executive centre, singapore trip, venue, location pin, december dates
   - Evidence: Bonaventure Wong: Where we go with the executive center, and then we'll use a pin as a center point.
 - [ ] @bonaventure-wong Ask the CFO candidate to walk through his pricing model and KPI dashboard approach
-  - Why: Per-market pricing and the feature-level P&L rule both depend on 2026-06-09-finance owning budget, infrastructure cost and pricing; the CFO hire gates that.
+  - Why: Per-market pricing and the feature-level P&L rule both depend on 2026-06-09-finance-payroll-budget-control-cayman-treasury owning budget, infrastructure cost and pricing; the CFO hire gates that.
   - Definition of done: Candidate has walked through pricing model and KPI dashboard; documented decision on proceeding or continuing the search.
   - Depends / related: Depends on candidate availability; related to the per-market pricing decision and the feature-level P&L rule.
   - Owner reasoning: First-person commitment: 'I'm going to go and ask him a few questions'; he remains open to other candidates, so the assessment is his.

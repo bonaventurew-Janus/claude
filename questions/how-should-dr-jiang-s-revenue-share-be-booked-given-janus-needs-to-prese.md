@@ -28,7 +28,7 @@ It determines which entity recognises UAE-originated revenue, how the share is p
 
 ## Expected Answer
 
-An entity and revenue-recognition structure confirmed with 2026-06-09-finance and approved by the chairman and board.
+An entity and revenue-recognition structure confirmed with 2026-06-09-finance-payroll-budget-control-cayman-treasury and approved by the chairman and board.
 
 ## Answer
 

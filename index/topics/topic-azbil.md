@@ -23,5 +23,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Meetings
 
 - [[sources/meetings/2026-06-08-ai-native-ceo|CEO AI-Native Onboarding and Keppel Provenance]] — Bonaventure Wong ran a follow-up onboarding session with the AI Office (Jehad Altoutou, with Michael Bruck present on the Dubai side)… · 2026-06-08
-- [[sources/meetings/2026-06-08-ai-native-ceo-m93gj0|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
+- [[sources/meetings/2026-06-08-ai-native-ceo|AI Native CEO Onboarding and Keppel Scoping]] — Bonaventure Wong reviewed the state of his Prime Radiant vault with the AI Office (Jehad Altoutou and Michael Bruck, sharing one device and… · 2026-06-08
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|Singapore Offsite: Entity, Investors and AI Policy]] — Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, Rosa Wu and Sue Lynn Koo covering three blocks:… · 2025-12-11

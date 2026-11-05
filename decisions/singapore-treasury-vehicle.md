@@ -9,7 +9,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-08-04-finance-entity-structure-funding-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-08-04-finance-entity-structure-funding-review, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
 related: [dwtc]
 audience: department
 captured_by: bonaventure-wong
@@ -32,7 +32,7 @@ Singapore provides regulatory advantage for treasury operations, enables multi-c
 
 ## When
 
-2026-06-09 · meeting [[2026-06-09-finance]] · decided by [[bonaventure-wong]]
+2026-06-09 · meeting [[2026-06-09-finance-payroll-budget-control-cayman-treasury]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -40,6 +40,6 @@ Singapore provides regulatory advantage for treasury operations, enables multi-c
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

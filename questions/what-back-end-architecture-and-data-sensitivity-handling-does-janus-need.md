@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-17T10:44:13.278203+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]
 related: []
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry]]
+- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]]

@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, rosa-wu, euclid-wong, jdg-cr02-dxb-office]
 duration_min: 54
 fireflies_id: 01KXD48MAXEAZ4T2H9SQ5PMBN8
+alternate_fireflies_ids: [01KXD4KN5BCF4CQDA44XTV0SWS]
 audience: ceo-only
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]

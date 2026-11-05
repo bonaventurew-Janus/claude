@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-10-05T09:08:47Z
-digest_body_sha: ad1ca7200d01d783
+digest_body_sha: d1991505bf0288bf
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026
@@ -128,7 +128,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- parent: [[2026-03-01-emergency-meeting]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
+- parent: [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
 - related: [[2026-01-30-citadel-cdd-janus-digital-singapore]] — the Citadel engagement opened in that CDD session is the source of the CorpPass, quotation and audit-firm items chased here; Gwendolyn is Gwendolin Lee from that meeting
 
 ## Tool mentions

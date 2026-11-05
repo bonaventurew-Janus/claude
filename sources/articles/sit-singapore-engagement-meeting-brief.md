@@ -22,11 +22,11 @@ swept_at: "2026-10-16T13:04:33Z"
 
 The ask today: agree a single SIT proposition and one owner, so we approach SIT with a coherent offer rather than four separate requests. The recommended lead idea is **SIT's Punggol campus as a Janus living-lab deployment**, with talent, certification and R&D tracks hanging off it.
 
-SIT is the engineering-and-operations half of our Singapore academic story. NUS (via Winston Hauw and Guan Ong) covers project management, real estate and 2026-06-09-finance; SIT covers the people who actually run building systems. Together they let us credibly say Janus is training Singapore's next generation of building operators.
+SIT is the engineering-and-operations half of our Singapore academic story. NUS (via Winston Hauw and Guan Ong) covers project management, real estate and 2026-06-09-finance-payroll-budget-control-cayman-treasury; SIT covers the people who actually run building systems. Together they let us credibly say Janus is training Singapore's next generation of building operators.
 
 ## Why SIT fits Janus
 
-SIT is Singapore's applied, industry-linked autonomous university. It has no MBA, 2026-06-09-finance or architecture degree, so it is not an investor or real-estate channel. Its strength is exactly our operating layer: HVAC, district cooling, facilities and asset management, BIM and digital twins.
+SIT is Singapore's applied, industry-linked autonomous university. It has no MBA, 2026-06-09-finance-payroll-budget-control-cayman-treasury or architecture degree, so it is not an investor or real-estate channel. Its strength is exactly our operating layer: HVAC, district cooling, facilities and asset management, BIM and digital twins.
 
 | SIT asset | Why it matters to Janus |
 | --- | --- |
@@ -72,7 +72,7 @@ Commercial angle: SIT's industry partners (ENGIE, Woh Hup, agencies like BCA and
 - **Data provenance questions.** A public university will run diligence on data handling and technology origin. Have the IP and technology-separation story ready.
 - **Capacity.** A campus deployment, intern supervision and a certification module all draw on the same small Singapore team. Sequence them; don't launch all five tracks at once.
 - **Pace.** University curriculum and partnership approvals run on academic calendars. Treat certification as a 6–12 month track, not a quick win.
-- **Don't overreach on 2026-06-09-finance.** SIT has no MBA or real-estate 2026-06-09-finance programme; keep the investor and asset-owner narrative with NUS.
+- **Don't overreach on 2026-06-09-finance-payroll-budget-control-cayman-treasury.** SIT has no MBA or real-estate 2026-06-09-finance-payroll-budget-control-cayman-treasury programme; keep the investor and asset-owner narrative with NUS.
 
 ## Agenda and decisions
 

@@ -75,9 +75,9 @@ Bonaventure Wong opened the first company meeting of 2026 with an AI-assembled s
   - Dedupe search terms: fireflies, shared capture account, meeting knowledge base, transcript aggregation
   - Evidence: Bonaventure Wong: Maybe we create a dummy account and we invite it to the meetings.
 - [ ] @michael-bruck Extend the automated invoice capture beyond AWS to all vendor invoices (owner confidence: medium)
-  - Why: The AWS invoice automation removed a recurring manual chase; the same pattern applies to other vendors and to feeding 2026-06-09-finance and payroll systems.
+  - Why: The AWS invoice automation removed a recurring manual chase; the same pattern applies to other vendors and to feeding 2026-06-09-finance-payroll-budget-control-cayman-treasury and payroll systems.
   - Definition of done: Remaining vendor invoices auto-extracted to the centralised admin drive with Slack notification, and finance-system API path assessed.
-  - Depends / related: Depends on 2026-06-09-finance system APIs, the centralised Google Workspace admin account, and the 2026-06-09-finance team for the payment step.
+  - Depends / related: Depends on 2026-06-09-finance-payroll-budget-control-cayman-treasury system APIs, the centralised Google Workspace admin account, and the 2026-06-09-finance-payroll-budget-control-cayman-treasury team for the payment step.
   - Owner reasoning: First-person commitment by the person who wrote and deployed the original script and published it; speaker identified from context because of the merged in-room speaker label.
   - Parent task hint: Internal AI automation backlog
   - Dedupe search terms: invoice automation, apps script, aws invoice, slack notification

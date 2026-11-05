@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: rosa-wu
 decided_by: rosa-wu
-sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]
+sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 related: [keppel-poc, green-mark, keppel-south-central-poc, keppel]
 audience: department
 captured_by: bonaventure-wong
@@ -39,5 +39,5 @@ Keppel asked how it should evaluate the POC outcome, which is the point where a 
 ## Sources
 
 - [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting|2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`

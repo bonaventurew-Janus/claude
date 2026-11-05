@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-09-16T10:03:40.041108+00:00"
 captured_by: bonaventure-wong
 raised_by: matthew-lai
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: [prime-radiant]
 ---
 
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]]
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]]

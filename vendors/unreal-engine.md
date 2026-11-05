@@ -6,7 +6,7 @@ created: 2026-07-20
 updated: 2026-07-20
 status: active
 confidence: low
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-21-steve-gray-hiring-keppel-strategy-catchup, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -32,11 +32,11 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
-- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
 - [[sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup|2026-07-21-steve-gray-hiring-keppel-strategy-catchup]] — `sources/meetings/2026-07-21-steve-gray-hiring-keppel-strategy-catchup.md`
 - [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
 
 ---
 
-_Stub created from meeting [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] on 2026-07-20._
+_Stub created from meeting [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] on 2026-07-20._
 _Mention context:_ named as the number one of the world's two game engines in the positioning analogy

@@ -43,7 +43,7 @@ Bonaventure Wong ran a ~3-hour Singapore offsite with Joyce Woo, Michael Bruck, 
 
 - [[no-institutional-investors-for-singapore-round]] — Raise from private investors only, not institutions
 - [[incorporate-janus-digital-singapore-in-parallel-with-fundraising]] — Incorporate the Singapore entity now, in parallel with investor follow-up
-- [[decentralised-market-ceo-operating-model]] — Decentralised country model with centralised R&D, marketing, HR and 2026-06-09-finance
+- [[decentralised-market-ceo-operating-model]] — Decentralised country model with centralised R&D, marketing, HR and 2026-06-09-finance-payroll-budget-control-cayman-treasury
 - [[white-label-as-primary-product-strategy]] — White label is the lead product, with no client exclusivity
 - [[reject-closed-ai-tools-that-block-audio-export]] — Reject AI tools that lock in data; require exportable audio and transcripts
 - [[dingtalk-approved-only-for-beijing-chinese-recordings]] — DingTalk approved narrowly for Beijing Chinese-language recording only

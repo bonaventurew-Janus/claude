@@ -263,3 +263,11 @@ Answer is required:
 - outcomes/2025-w49-bonaventure-wong.md
 - outcomes/2025-w49-joyce-woo.md
 - sources/meetings/2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf.md
+- sources/meetings/2026-06-08-ai-native-ceo-m93gj0.md
+- sources/meetings/2026-06-09-finance.md
+- sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry.md
+- sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md
+- sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md
+- sources/meetings/2026-08-03-p-to-j-transition-ceo-weekly.md
+- sources/meetings/2026-08-05-peter-sawaqed-call-rescheduled.md
+- sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md

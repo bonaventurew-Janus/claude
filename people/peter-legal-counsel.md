@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-27-ceo-day-prime-radiant-keppel-hr-website, 2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -56,5 +56,5 @@ Note: the vault's own QA pass has flagged that several partial-name "Peter" stub
 - [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
   - Evidence: visioning - Related existing tasks: new joiner IT provisioning - Dedupe search terms: peter legal counsel, legal email account, google drive provisioning, onboarding access - Evide
-- [[2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-thailand-pe-keppel-contracting.md`
+- [[2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`

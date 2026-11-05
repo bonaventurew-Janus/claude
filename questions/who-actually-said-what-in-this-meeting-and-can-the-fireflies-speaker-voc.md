@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-15T13:35:46.009154+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2025-11-25-janus-digital-group-meeting, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
-related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, fireflies]
+sources: [2025-11-25-janus-digital-group-meeting, sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md]
+related: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, fireflies]
 ---
 
 # Who actually said what in this meeting, and can the Fireflies speaker vocabulary be corrected so in-room participants are separated?

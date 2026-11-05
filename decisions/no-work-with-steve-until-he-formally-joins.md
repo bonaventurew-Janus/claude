@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
-related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, keppel]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md]
+related: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, keppel]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
@@ -31,7 +31,7 @@ Steve is still employed by another company in California and has to resign befor
 
 ## When
 
-2026-07-20 · meeting [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] · decided by [[bonaventure-wong]]
+2026-07-20 · meeting [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] · decided by [[bonaventure-wong]]
 
 ## Implications
 
@@ -39,4 +39,4 @@ Steve is still employed by another company in California and has to resign befor
 
 ## Sources
 
-- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — `sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md`
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`

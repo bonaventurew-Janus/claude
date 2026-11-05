@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-25T13:22:12.786488+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
-sources: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning.md]
-related: [2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, keppel-poc, keppel]
+sources: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md]
+related: [2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, keppel-poc, keppel]
 ---
 
 # What exactly is being closed in the current Keppel POC, and what is deliberately left open as a lead into the next POC?
@@ -36,4 +36,4 @@ Pending evidence-backed resolution by the Phase 7.5 evolution pass or curator in
 
 ## Sources
 
-- [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]]
+- [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]]

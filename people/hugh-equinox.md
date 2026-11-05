@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,5 +48,5 @@ As of 2026-09-21, Equinox is one of five UK proof-of-concepts Bonaventure Wong i
 ## Sources
 
 - [[2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
-- [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`

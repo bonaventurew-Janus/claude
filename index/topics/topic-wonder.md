@@ -36,7 +36,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-07-13-ceo-all-hands-keppel-renewal-mubadala-entry|CEO All-Hands: Keppel Renewal and Mubadala Entry]] — Bonaventure Wong briefed the whole company on client and pipeline progress · 2026-07-13
+- [[sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners|CEO All-Hands: Keppel Renewal and Mubadala Entry]] — Bonaventure Wong briefed the whole company on client and pipeline progress · 2026-07-13
 - [[sources/meetings/2026-07-10-steve-gray-role-platform-strategy-equity|Steve Gray Role, Platform Strategy and Equity]] — Despite the 'VC meeting' title, this was Bonaventure Wong walking prospective senior hire Steve Gray (ex-Tencent) through the whole Janus… · 2026-07-10
 - [[sources/meetings/2026-06-05-stanley|PAG Access and World-Model Benchmark Panel]] — Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account, about… · 2026-06-05
 - [[sources/meetings/2026-05-14-adia|ADIA]] — Bonaventure and Rosa scoped the ADIA/PAG package built around the Wonder property engagement · 2026-05-14

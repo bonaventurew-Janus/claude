@@ -133,7 +133,7 @@ Bonaventure Wong and Michael Bruck met Joyce Woo to prepare Bonaventure's Decemb
 - Janus has meaningful Singapore commercial traction with no local presence: Keppel is engaged, CapitaLand is looking, Shangri-La contacts are live, and Shangri-La's global engineering lead was flying to Beijing straight after a call. (stated by @bonaventure-wong)
 - The person set to run the Janus UK office has worked with the Reuben Brothers for over ten years and is bringing them in as a strategic investor for the UK. (stated by @bonaventure-wong)
 - Joyce Woo's Singapore network covers the policymaker track directly: a nominated Member of Parliament, prior involvement in the MAS AI initiative, and an A*STAR deputy director contact. (stated by @joyce-woo; confidence: medium)
-- Janus currently has no CFO, which is why Michael Bruck is covering the 2026-06-09-finance and investor-document workload alongside Bonaventure. (stated by @bonaventure-wong)
+- Janus currently has no CFO, which is why Michael Bruck is covering the 2026-06-09-finance-payroll-budget-control-cayman-treasury and investor-document workload alongside Bonaventure. (stated by @bonaventure-wong)
 
 ## Open questions
 

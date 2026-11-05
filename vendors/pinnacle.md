@@ -6,7 +6,7 @@ created: 2026-09-01
 updated: 2026-09-01
 status: active
 confidence: low
-sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
+sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-03-marketing-ceo-white-paper-website-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-09-14-ceo-roundtable, 2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-09-08-samer-geissah-investor-advisory-intro, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,7 +34,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring|2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring|2026-08-03-marketing-ceo-white-paper-website-hiring]] — `sources/meetings/2026-08-03-marketing-ceo-white-paper-website-hiring.md`
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring|2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
 - [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`

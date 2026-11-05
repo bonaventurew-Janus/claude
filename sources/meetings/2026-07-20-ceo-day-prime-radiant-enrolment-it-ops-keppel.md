@@ -8,6 +8,7 @@ captured_by: bonaventure-wong
 attendees: [bonaventure-wong, michael-bruck, jehad-altoutou, andrey-timokhov, dhyey-m, euclid-wong, rosa-wu]
 duration_min: 240
 fireflies_id: 01KXZ8ZR4KTJF4V0QGYHG5GHFB
+alternate_fireflies_ids: [01KXZKS4E779P0ATZ760W5K0K4]
 audience: department
 departments: [ai-office, it-ops, office-of-ceo, pm, training]
 dept_scope: [ai-office, it-ops, office-of-ceo, pm, training]
@@ -21,7 +22,7 @@ decisions: [multi-source-corroboration-sets-task-confidence, meetings-stored-at-
 action_items_count: 15
 confidence_overall: medium
 original_title: "Jul 20, 12:06 PM"
-related: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning, 2026-07-20-townhall-data-as-capital-ai-native-definition, prime-radiant, keppel]
+related: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-07-20-townhall-data-as-capital-ai-native-definition, prime-radiant, keppel]
 people_review: pending
 ---
 
@@ -314,7 +315,7 @@ A continuous 240-minute Dubai boardroom capture spanning three distinct working 
 
 - related: [[2026-07-20-it-ops-security-device-fleet-monday-upgrade]] — this room-account recording contains the same IT/Operations review session covering Defender for Endpoint, Admin By Request, the laptop invoice and the Monday.com upgrade
 - related: [[2026-07-20-p-to-j-transition-ceo-weekly]] — this recording contains the same Persagy-to-Janus CEO weekly covering the reliability plan, the AWS audit, certification with Emma McCall and the recruitment pipeline
-- related: [[2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning]] — this recording contains the same Keppel engine-positioning discussion covering POC closure, the NDA and Steve Gray's onboarding
+- related: [[2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — this recording contains the same Keppel engine-positioning discussion covering POC closure, the NDA and Steve Gray's onboarding
 - related: [[2026-07-20-townhall-data-as-capital-ai-native-definition]] — same-day company townhall covering the Monday.com rollout wired to Prime Radiant and the Keppel NDA, both of which are carried forward in this session
 
 ---

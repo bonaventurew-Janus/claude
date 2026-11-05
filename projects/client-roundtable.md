@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-31-company-townhall-apac-uk-pipeline-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,5 +48,5 @@ Run a recurring series of small-format Singapore client events (fireside chats /
 
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms.md`
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`

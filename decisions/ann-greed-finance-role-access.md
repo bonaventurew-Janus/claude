@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-06-09-finance, 2026-04-07-finance-airwallex-xero-bank-feed-setup]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-04-07-finance-airwallex-xero-bank-feed-setup]
 related: [ann-greed, xero, airwallex, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
@@ -38,5 +38,5 @@ Ann could not perform the setup because she lacked permission; granting her the 
 
 ## Sources
 
-- [[sources/meetings/2026-06-09-finance|2026-06-09-finance]] — `sources/meetings/2026-06-09-finance.md`
+- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup|2026-04-07-finance-airwallex-xero-bank-feed-setup]] — `sources/meetings/2026-04-07-finance-airwallex-xero-bank-feed-setup.md`

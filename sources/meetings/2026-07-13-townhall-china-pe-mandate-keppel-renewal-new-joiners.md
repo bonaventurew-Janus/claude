@@ -10,6 +10,7 @@ attendees: [bonaventure-wong, euclid-wong, theresa-wong, michael-bruck, rosa-wu,
 duration_min: 48
 fireflies_id: 01KWTBKH6K5VQ8GS16W22VP4CG
 fireflies_url: "https://app.fireflies.ai/view/01KWTBKH6K5VQ8GS16W22VP4CG"
+alternate_fireflies_ids: [01KXD1DQVJPMPMHPNHAV7TP1M9]
 audience: department
 departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
@@ -28,7 +29,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: e571810881ceed18
 related: [keppel]
-digest_body_sha: a70b9347df85e57e
+digest_body_sha: 32afc444d1dcff39
 ---
 
 # Townhall: China PE Mandate, Keppel Renewal, New Joiners — 13 Jul 2026
@@ -45,6 +46,8 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - **Sell the client's own platform powered by Janus, not a Janus vendor product.** Keppel and Wanda engagements are positioned as the client's own platform powered by Janus, with Janus absorbing the technology responsibility rather than selling a vendor product. See [[sell-client-owned-platform-powered-by-janus]].
 - **Work with the exited Morgan Stanley Asia-Pac PE team as a new PE company.** Janus will work with the Morgan Stanley Asia-Pac private equity team that has just exited as a new private equity company, giving them the technology and platform while they open Asia-Pac family and institutional doors for Janus. See [[partner-with-ex-morgan-stanley-apac-pe-team]].
 - **Bring on Peter Sawat for legal support.** Janus is taking on Peter Sawat, formerly global head of legal at Mubadala, to provide legal support on the institutional and private equity engagements, with only minor engagement details left to finalise. Not fully settled. See [[engage-peter-sawat-as-legal-support]].
+- **Position engagements as the client's own platform, powered by Janus.** Janus will not be positioned as a vendor to Keppel and Wonder; each engagement is sold as the client's own platform, powered by Janus. Not fully settled. See [[client-owned-platform-powered-by-janus]].
+- **Build the platform front end the same way as the live demos.** The dynamically generated, standalone demo approach used in the Wonder pitch becomes how Janus builds its platform front end, with the front end treated as interchangeable. Not fully settled. See [[live-generated-demos-as-platform-front-end-approach]].
 
 ## This week
 
@@ -63,6 +66,11 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - The client offering evolves toward bespoke learning built for each client's own employees and teams, on top of a knowledge base the AI keeps improving with a human in the loop to fine-tune it. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Internally the aim is to stop using third-party SaaS platforms altogether, replacing them with the company's own knowledge base and generated artefacts such as per-market investment decks. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - The eventual product line is AI agent services for private equity and fund delivery, aimed at the point where funds exit their assets. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Use Peter's Mubadala relationship to open a Mubadala engagement covering not only better management of assets, buildings and properties but ground-up transformation of internal processes and the tech stack. Owner: not confirmed. Horizon: quarter.
+- Build presence in roughly ten countries so Janus can serve global institutional clients instead of bringing them in without local coverage. Owner: not confirmed. Horizon: year.
+- Standardise on a client operating model where the client team stays thin and nimble, Janus carries the tech responsibility and workload as the AI-native partner, and the goal is client revenue growth without added headcount. Owner: not confirmed.
+- Take Wonder from manual and digitised processes (forms and PDFs) straight to an ingested memory plus AI model spanning every asset and person, rather than selling automation of the existing workflow. Owner: not confirmed. Horizon: quarter.
+- **Keep the client base focused on LP-scale institutions.** Sovereign wealth funds, pensions and infrastructure funds - and stay out of the small-client segment entirely. Owner: not confirmed.
 
 ## Context
 
@@ -81,6 +89,13 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - Bonaventure now generates market-specific investment decks on demand from the accumulated knowledge base and reports it also makes his email responses more detailed; the pattern is heavy work at the start followed by a fast payoff. (Bonaventure Wong, not certain)
 - **Blocked.** Janus can open doors with global clients faster than it can establish local presence and people in their markets, which is why China execution had to be subcontracted to the sister company ('peasants' is a mistranscription of 'presence'). Blocks [[janus-global-expansion]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Blocked.** A set of back-end issues around sensitivity has to be worked out before the discussion with the acquired company's CFO and CCO can go far, and Bonaventure has explicitly deferred it. Blocks [[wanda-poc]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Keppel has renewed/extended the PoC from a legal perspective and invited Janus to the next step of opening up its portfolio, moving the relationship toward an on-the-ground commercial engagement. (speaker not confirmed)
+- Peter, head of Mubadala Legal globally with 15-20 years there and experience with Temasek, has come on board and is now based in Malaysia; he is expected to introduce Janus into Mubadala, and the engagement starts with an NDA. (speaker not confirmed, not certain)
+- **Janus is engaging two clients adjacent to the LP universe.** Sovereign funds, pensions and infrastructure funds described as the largest in the world - having deliberately left the small-client segment. (speaker not confirmed, not certain)
+- **Janus can now generate a dynamic, live, standalone client demo inside the meeting itself.** Bonaventure built the Wonder dashboard mock-up this way and showed asset values changing live - replacing a cycle that previously took two to three weeks of going back to developers before returning to the client. (speaker not confirmed)
+- **Wonder said it does not need the information in real time.** What it actually wants is new KPIs beyond its current 1-2% baseline improvement, and Janus's answer was to take as much data as possible and find the correlations. (speaker not confirmed, not certain)
+- Janus can bring these global clients but has no local presence in their markets, which makes country coverage rather than demand the current expansion constraint. (speaker not confirmed, not certain)
+- Janus cannot capture the roughly 30% upside its clients see, even though those clients are rethinking how they operate and how they pitch to their LPs over the next five to ten years on the back of this transformation. (speaker not confirmed, not certain)
 
 ## Open questions
 
@@ -88,6 +103,9 @@ Bonaventure Wong ran a company-wide townhall (Dubai room account plus remote joi
 - How can Janus participate in the private equity owner's roughly 30 percent upside rather than earning fees alone? (Bonaventure Wong)
 - Is the UAE a viable base for growing technical headcount, or should technical hiring move to the markets where Janus has presence? (Bonaventure Wong)
 - Who fills the chief commercial officer role, and should it be based in Singapore? (Bonaventure Wong)
+- What commercial relationship and term should Janus structure with Keppel once the renewed PoC moves to execution on the ground? (speaker not confirmed)
+- Who engages Keppel on the ground for the post-PoC phase, and what has to be lined up before the portfolio conversation? (speaker not confirmed)
+- What back-end architecture and data-sensitivity handling does Janus need before running institutional client data at scale? (speaker not confirmed)
 
 ## Transcript
 
@@ -113,6 +131,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Person: [[peter-sawat]] — former global head of legal at Mubadala, being taken on for legal support; not present
 - Person: [[george-taylor]] — Morgan Stanley Asia-Pac head of investment banking supporting the PE partnership; not present
 - Person: [[joyce-woo]] — named as the Keppel engagement counterpart and the person Jon Austin will meet in Singapore
+- Vendor: [[wonder]] — dashboard mock-up pitched to them; KPI and leapfrog-from-PDF discussion
 
 ## Tool mentions
 

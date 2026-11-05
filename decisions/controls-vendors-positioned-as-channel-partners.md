@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: matthew-lai
 decided_by: matthew-lai
-sources: [2026-08-31-company-townhall-apac-uk-pipeline-hiring]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring]
 related: [johnson-controls, honeywell]
 audience: department
 captured_by: bonaventure-wong
@@ -30,7 +30,7 @@ Matthew explicitly rejected competitor framing. Those vendors run multiple busin
 
 ## When
 
-2026-08-31 · meeting [[2026-08-31-company-townhall-apac-uk-pipeline-hiring]] · decided by [[matthew-lai]]
+2026-08-31 · meeting [[2026-08-31-townhall-singapore-pipeline-global-hiring]] · decided by [[matthew-lai]]
 
 ## Implications
 
@@ -38,4 +38,4 @@ Matthew explicitly rejected competitor framing. Those vendors run multiple busin
 
 ## Sources
 
-- [[sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring|2026-08-31-company-townhall-apac-uk-pipeline-hiring]] — `sources/meetings/2026-08-31-company-townhall-apac-uk-pipeline-hiring.md`
+- [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`

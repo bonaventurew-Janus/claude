@@ -26,7 +26,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-07-20-p-to-j-ceo-weekly-keppel-engine-positioning|P to J CEO Weekly - Keppel Engine Positioning]] — A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's pending arrival, the Keppel POC close-out, the partnership… · 2026-07-20
+- [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|P to J CEO Weekly - Keppel Engine Positioning]] — A 14-minute capture of the weekly Persagy-to-Janus CEO review, covering Steve's pending arrival, the Keppel POC close-out, the partnership… · 2026-07-20
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01
 
 ## Outcomes reports
