@@ -32,6 +32,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: other
 digest_body_sha: 4ca3ed8e6c63c820
 related: [fireflies]
+allow_reparse: true
 ---
 
 # IT Ops Approval Request and Candidate Assessment
