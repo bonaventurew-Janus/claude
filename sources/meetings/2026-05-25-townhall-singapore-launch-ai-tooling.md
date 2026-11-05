@@ -37,6 +37,7 @@ meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
+reparse_requested: people-labels
 digest_body_sha: d9e2e8121ce577af
 ---
 
