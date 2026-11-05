@@ -6,7 +6,7 @@ created: 2026-11-02
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-02-jll-janus-digital]
+sources: [2026-11-02-jll-janus-digital, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,7 @@ stub_fill_body_sha: 8aa392a6e3f5368a
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`
+- [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 
 ---
 

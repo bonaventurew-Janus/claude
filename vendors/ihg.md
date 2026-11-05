@@ -6,7 +6,7 @@ created: 2026-11-03
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-03-oue-discussion]
+sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,6 +35,8 @@ The operator side has already stated that autonomous control of building systems
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-11-03-oue-discussion|2026-11-03-oue-discussion]] — `sources/meetings/2026-11-03-oue-discussion.md`
+- [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
+- [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 
 ---
 

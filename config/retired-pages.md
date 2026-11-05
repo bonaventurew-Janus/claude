@@ -262,3 +262,4 @@ Answer is required:
 - outcomes/2025-w48-joyce-woo.md
 - outcomes/2025-w49-bonaventure-wong.md
 - outcomes/2025-w49-joyce-woo.md
+- sources/meetings/2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf.md

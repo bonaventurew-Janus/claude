@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]
+sources: [2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -18,3 +18,4 @@ Stripe is a payments platform referenced in Janus discussions as an architectura
 ## Sources
 
 - [[sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time|2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
+- [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`

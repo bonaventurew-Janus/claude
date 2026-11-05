@@ -3,7 +3,7 @@ type: person
 title: jdg-cr01@janusd.com
 slug: jdg-cr01
 created: 2026-02-06
-updated: 2026-07-20
+updated: 2026-11-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,22 +13,40 @@ audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 aliases: [jdg-cr01, jdg dxb office, jdg-dxb-office]
+stub_filled_at: 2026-11-05
+stub_fill_body_sha: f0acf129a664b41e
 ---
-# jdg-cr01@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# jdg-cr01@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+This is not a person. `jdg-cr01@janusd.com` is a Janus Digital ("jdg") conference-room / Fireflies capture account in the Dubai (DXB) office — sources refer to it directly as "the jdg-cr01 DXB Office room account" and "the shared jdg-cr01 DXB Office room account." It has no role, title or team; it is a notetaker identity Fireflies attaches to whichever person or people are speaking in that room.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+As of 2026-11-05, 22 meeting sources carry `jdg-cr01` as an attendee or speaker label, making it one of the highest-evidence unfilled entries in the people-stub queue.
+
+What the sources establish:
+
+- The 2026-06-05 "Stanley" meeting (external investor call with 71 Capital's Stanley Wang and [[rosa-wu]]) is summarised as "Stanley Wang (71 Capital) and Rosa Wu spoke with the Janus side, which joined on the shared jdg-cr01 DXB Office room account." The same note states plainly: "Speaker attribution is unreliable throughout: the Janus voice sits on a room account," and lists an open question — "Who was actually speaking on the jdg-cr01 DXB Office room account in this meeting?" — with candidates `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office` left unresolved.
+- The 2026-05-19 IT meeting lists `jdg-cr01` as a `non_person_attendees` entry (`jdg-cr01-dxb-room`) separately from the named human attendees, consistent with it being treated internally as a non-person resource rather than a participant.
+- Two resolved decision pages, `[[adopt-data-rating-as-competitive-moat]]` and `[[engage-pag-for-investment-access]]`, carry `decided_by: jdg-cr01`. The vault's own identity-fragmentation review flags this explicitly: "Both decision pages set `decided_by: jdg-cr01`, linking to people/jdg-cr01.md — a Dubai conference-room device account, not a confirmed human ... The transcript never identifies who sat in that room on this call, so decided_by on both decisions is currently an unverifiable attribution rather than a resolved one." Three further decisions — `[[allocate-aws-cost-across-five-singapore-pocs]]`, `[[m365-monthly-trial-then-annual]]` and `[[retrofit-delivery-outside-poc-scope]]` — also carry `decided_by: jdg-cr01`.
+
+Consequence for readers: statements, findings and action items recorded under `jdg-cr01` cannot be attributed to a named individual from the transcript alone. The five decision pages above that list `jdg-cr01` as `decided_by` are, in substance, unattributed decisions — someone in the Dubai room made the call, but the sources do not establish who.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+People whose voices or presence sources connect to this account (none confirmed as the exclusive user — see caveats above):
+
+- [[rosa-wu]] — present on the one call where the room account's identity was discussed as ambiguous between her and others
+- [[bonaventure-wong]] — recurring co-attendee on calls where this account appears
+- [[euclid-wong]] — recurring co-attendee on calls where this account appears
+
+Recurring meeting series / projects this account's sources are concentrated in:
+
+- [[p-to-j-transition]] — several of this account's sources are P-to-J transition weekly and townhall meetings that this project page already tracks
+- [[engage-pag-for-investment-access]] / [[adopt-data-rating-as-competitive-moat]] — decisions formally "decided_by" this account but, per the vault's own review, unattributable to a specific person
 
 ## Sources
 

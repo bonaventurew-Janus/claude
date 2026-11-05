@@ -3,7 +3,7 @@ type: person
 title: jdg-cr03 DXB Office (jdg-cr03@janusd.com)
 slug: jdg-cr03-dxb-office
 created: 2026-08-10
-updated: 2026-08-10
+updated: 2026-11-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,36 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
+stub_filled_at: 2026-11-05
+stub_fill_body_sha: a9e09ca1698c2dca
 ---
-# jdg-cr03 DXB Office (jdg-cr03@janusd.com)
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# jdg-cr03 DXB Office (jdg-cr03@janusd.com)
 
 ## Role
 
-(Title, team, primary department.)
+This is not a person. The page title itself gives the same email address as [[jdg-cr03]] — `jdg-cr03@janusd.com` — a Janus Digital ("jdg") conference-room / Fireflies capture account in the Dubai (DXB) office. It has no role, title or team; it is a notetaker identity Fireflies attaches to whoever is speaking in that room.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Internal Janus Digital office infrastructure (Dubai), not a company, vendor or client.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Nothing — it is a device/account label, not an actor. Two of this page's own sources (`2026-08-17-townhall-uk-investor-trip-hiring-update` and `2026-09-14-ceo-roundtable`) list `jdg-cr03-dxb-office` and `jdg-cr03` as separate co-attendees of the same meeting, even though both resolve to the same `jdg-cr03@janusd.com` account — strong evidence this page is a duplicate created by a slug-normalisation gap rather than a second room. The 2026-09-14 roundtable's own QA notes state directly that "Fireflies gives 'jdg cr03 dxb office' to more than one voice," meaning speech recorded under this label on different calls has come from different, unidentified people.
+
+On the 2026-08-17 townhall, action items raised under this label are tentatively (medium confidence only) attributed to a recruitment lead referred to as "Matthew," but the same call's attendee list has two different Matthews, so no specific person can be bound to the label from the transcript.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+Appears as an attendee/speaker label across 7 sources, all company townhalls, an all-hands and a CEO roundtable. It is not an internal teammate, external contact or vendor counterparty — it is recording infrastructure that happens to carry whichever employee was in the room during these all-hands-style meetings.
+
+Consequence for readers: nothing said under `jdg-cr03-dxb-office` can be attributed to a named individual unless corroborated elsewhere. Any apparent commitment or action item "owned" by this label is in fact unattributed to a specific person.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[jdg-cr03]] — the same underlying jdg-cr03@janusd.com account, evidenced by shared meeting sources that list both slugs as separate attendees of one call; these two pages should be merged or one retired
+- [[jdg-cr02]] — companion Dubai conference-room account referenced in related townhall sources
 
 ## Sources
 

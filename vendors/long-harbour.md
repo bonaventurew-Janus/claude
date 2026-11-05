@@ -6,7 +6,7 @@ created: 2026-09-21
 updated: 2026-09-21
 status: active
 confidence: low
-sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable]
+sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: [2026-10-02-janus-digital-long-harbour-teams-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
 - [[sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting|2026-10-02-janus-digital-long-harbour-teams-meeting]] — `sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md`
 - [[sources/meetings/2026-11-02-ceo-roundtable|2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
+- [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 
 ---
 

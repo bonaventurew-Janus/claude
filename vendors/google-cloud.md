@@ -6,7 +6,7 @@ created: 2026-07-30
 updated: 2026-07-30
 status: active
 confidence: low
-sources: [2026-07-30-ai-office-budget-token-cost-forecast, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-08-25-pag-private-equity-intro-real-estate-fit]
+sources: [2026-07-30-ai-office-budget-token-cost-forecast, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-08-25-pag-private-equity-intro-real-estate-fit, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,6 +35,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
 - [[sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review|2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
 - [[sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit|2026-08-25-pag-private-equity-intro-real-estate-fit]] — `sources/meetings/2026-08-25-pag-private-equity-intro-real-estate-fit.md`
+- [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 
 ---
 

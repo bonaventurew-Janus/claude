@@ -3,7 +3,7 @@ type: person
 title: jdg-cr02@janusd.com
 slug: jdg-cr02
 created: 2026-06-04
-updated: 2026-07-20
+updated: 2026-11-05
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,22 +13,41 @@ audience: department
 captured_by: bonaventure-wong
 person_status: unknown
 aliases: [jdg-cr02@janusd.com, jdg cr02 dxb office, jdg cr02 dxb, jdg cr02 janusd, m meyer, jdg cr02 dxb room, fireflies notetaker, jdg-cr02-dxb-office, jdg-cr02-dxb, jdg-cr02-janusd, m-meyer, jdg-cr02-dxb-room, fireflies-notetaker]
+stub_filled_at: 2026-11-05
+stub_fill_body_sha: 18893efb54c8ba30
 ---
-# jdg-cr02@janusd.com
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# jdg-cr02@janusd.com
 
 ## Role
 
-(Title, team, primary department.)
+This is not a person. `jdg-cr02@janusd.com` is a Janus Digital ("jdg") conference-room / Fireflies capture account in the Dubai (DXB) office, referred to directly in meeting notes as "the Dubai room" or "the shared jdg-cr02 account." It has no role, title or team — it is a notetaker identity that Fireflies attaches to whoever is speaking in that room.
 
 ## Context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty?)
+As of 2026-11-05, 53 meeting sources carry `jdg-cr02` as an attendee or speaker label, making it the single highest-evidence unfilled entry in the people-stub queue (the people-intelligence-audit keeps re-queueing it for "profile enrichment" because of that volume, not because it is a person).
+
+What the sources establish about who actually speaks under this label varies meeting to meeting, and in most cases cannot be pinned to one individual:
+
+- The 2026-09-01 P-to-J transition weekly explicitly glosses it as "the Dubai room (Rosa Wu / Euclid Wong on the shared jdg-cr02 account)" — i.e. the account is shared between at least two named internal staff on that recurring call.
+- A 2026-09-27 identity-fragmentation review (`.review-queue/people-identity-fragmentation-2026-09-27.md`) found that on the 2026-06-11 call, content analysis (Jono greeting the speaker by name, biography matching) proved the "jdg-cr02 DXB Office" voice on that specific call was actually [[michael-bruck]] — a third, different person using the same label on a different day. A separate stub page that had been minted for that appearance (`michael-dxb-office`) was flagged for retirement into his real page as a result.
+- On the 2026-04-03 external pitch meeting (`2026-04-03-janus-pitch-m-meyer-real-estate-introductions`), a "People review" correction note states: "m-meyer: the page's parse named `m-meyer`; it is `jdg-cr02`." In other words, a turn in that call was first auto-labelled with the guest's name (M Meyer, an external real-estate contact) and then reassigned to the room account — the device/notetaker identity, not a human, is what Fireflies actually attached to that speech. This is also why `m-meyer` and `fireflies-notetaker` ended up merged into this page's alias list: a bookkeeping/identity-resolution defect, not evidence that M Meyer is this account.
+- Decision pages `[[keppel-fee-waiver-only-after-poc-scope-defined]]`, `[[keppel-poc-extension-must-originate-from-keppel-singapore]]` and `[[move-training-material-into-prime-radiant]]` all carry `decided_by: jdg-cr02`. A fourth decision (`model-benchmark-timeline`) carries `decided_by: jdg-cr02-dxb-office`, a further spelling variant of this same account that never got its own page — more evidence of how badly this identity has fragmented across the vault.
+
+Consequence for readers: nothing recorded under the `jdg-cr02` label can be attributed to a named individual unless a source separately corroborates who was speaking (as happened for the 2026-06-11 Michael Bruck call). Any action item, finding or "decision" that appears to be owned by `jdg-cr02` — including the three decision pages above — is in fact unattributed; the room did not decide anything, some unidentified (or only probabilistically identified) person in it did.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+People whose voices sources connect to this account (with the caveats above):
+
+- [[rosa-wu]] — named co-user of the shared jdg-cr02 account on the recurring P-to-J transition weekly
+- [[euclid-wong]] — named co-user of the shared jdg-cr02 account on the recurring P-to-J transition weekly
+- [[michael-bruck]] — identified by content analysis as the actual speaker under this label on the 2026-06-11 call only
+
+Recurring meeting series / projects this account's sources are concentrated in:
+
+- [[p-to-j-transition]] — the account appears as attendee across most of the recurring "P-to-J transition CEO weekly" meetings
+- [[keppel-south-central-poc]] — source of two decisions nominally "decided_by" this account
 
 ## Sources
 

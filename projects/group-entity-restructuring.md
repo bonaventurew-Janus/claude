@@ -7,7 +7,7 @@ updated: 2026-09-22
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-03-27-ey-uae-tax-structuring-intro-call]
+sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-03-27-ey-uae-tax-structuring-intro-call, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,6 +44,7 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review|2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`
 - [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
 - [[sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call|2026-03-27-ey-uae-tax-structuring-intro-call]] — `sources/meetings/2026-03-27-ey-uae-tax-structuring-intro-call.md`
+- [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 
 ---
 

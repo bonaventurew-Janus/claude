@@ -6,7 +6,7 @@ created: 2026-11-03
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-03-oue-discussion]
+sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,6 +33,7 @@ No source material describes who holds the other side of the Japan joint venture
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-11-03-oue-discussion|2026-11-03-oue-discussion]] — `sources/meetings/2026-11-03-oue-discussion.md`
+- [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 
 ---
 

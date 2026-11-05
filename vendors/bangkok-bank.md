@@ -6,7 +6,7 @@ created: 2026-07-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-07-22-uk-expansion-endura-ai-partnership]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
+- [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
