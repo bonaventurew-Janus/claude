@@ -94,6 +94,6 @@ Live market-data feeds, building-level Janus telemetry, and any Keppel-branded t
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

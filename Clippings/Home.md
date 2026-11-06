@@ -199,6 +199,6 @@ Enjoy the full functionality of KODE OS in the palm of your hand, ensuring seaml
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/clippings-home.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

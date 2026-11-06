@@ -1,0 +1,35 @@
+/* janusd.com design tokens — see DESIGN.md */
+:root {
+  --bg: #FFFFFF; --surface: #F7F9FB; --surface-navy: #0F3C72; --border: #E3E9EF;
+  --text: #18222E; --text-muted: #58626E; --text-on-navy: #FFFFFF; --text-on-navy-muted: #AFC0D6;
+  --primary: #0F3C72; --action: #F2A024; --action-hover: #E8941C; --on-action: #18222E;
+  --success: #2E8B57; --warning: #B7791F; --error: #C0392B;
+
+  --font-display: 'Poppins', 'Roboto', Arial, sans-serif;
+  --font-body: 'Roboto', Arial, Helvetica, sans-serif;
+  --fs-display: clamp(2.25rem, 1.4rem + 3.4vw, 3.5rem);
+  --fs-h1: clamp(1.875rem, 1.5rem + 1.6vw, 2.5rem);
+  --fs-h2: clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem);
+  --fs-h3: 1.25rem; --fs-lede: clamp(1.125rem, 1rem + 0.4vw, 1.25rem);
+  --fs-body: 1.0625rem; --fs-small: 0.875rem; --fs-eyebrow: 0.75rem; --fs-stat: 3rem;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px;
+  --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --content-width: 1200px; --text-width: 720px;
+
+  --r-sm: 6px; --r-md: 10px; --r-lg: 16px;
+  --shadow-1: 0 1px 2px rgba(15,60,114,.06), 0 8px 24px rgba(15,60,114,.08);
+  --top-band: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A1626; --surface: #102033; --border: #22364F;
+    --text: #EEF2F6; --text-muted: #AFC0D6; --primary: #7FA8DC;
+    --action-hover: #F7B54D; --success: #4CB97E; --warning: #E0A84A; --error: #E5675A;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0A1626; --surface: #102033; --border: #22364F;
+  --text: #EEF2F6; --text-muted: #AFC0D6; --primary: #7FA8DC;
+  --action-hover: #F7B54D; --success: #4CB97E; --warning: #E0A84A; --error: #E5675A;
+}
