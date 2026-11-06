@@ -6,7 +6,7 @@ created: 2026-09-14
 updated: 2026-09-14
 status: active
 confidence: low
-sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
+sources: [2026-09-14-singapore-investor-round-platform-roadmap, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-27-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
 - [[sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership|2026-09-29-cto-update-remote-policy-pe-partnership]] — `sources/meetings/2026-09-29-cto-update-remote-policy-pe-partnership.md`
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
+- [[sources/meetings/2026-10-27-ceo-roundtable|2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`

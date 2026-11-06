@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2026-05-14-m365-licenses-invoice-approval-request]
+sources: [2026-05-14-m365-licenses-invoice-approval-request, 2026-10-27-ai-native-ceo]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -20,3 +20,4 @@ As of the May 2026 [[microsoft-365]] licensing review, Janus pays for Entra and 
 ## Sources
 
 - [[sources/meetings/2026-05-14-m365-licenses-invoice-approval-request|2026-05-14-m365-licenses-invoice-approval-request]] — `sources/meetings/2026-05-14-m365-licenses-invoice-approval-request.md`
+- [[sources/meetings/2026-10-27-ai-native-ceo|2026-10-27-ai-native-ceo]] — `sources/meetings/2026-10-27-ai-native-ceo.md`

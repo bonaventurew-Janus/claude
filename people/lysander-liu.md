@@ -3,7 +3,7 @@ type: person
 title: Lysander Liu
 slug: lysander-liu
 created: 2026-08-13
-updated: 2026-09-24
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,36 +13,37 @@ sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-20-townha
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: 4460570d59e98076
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: 3ed597b1c15ba476
 ---
 
 # Lysander Liu
 
 ## Role
 
-Project Manager on Janus's platform delivery team, working alongside [[rosa-wu]] and Spike under the CTO/PJ delivery line. He is a non-native English speaker, noted (alongside [[henry-m]]) as one of the recent hires HR is working out how to place and support as the company scales.
-
-## Org / affiliation
-
-Internal Janus employee, part of the Dubai-based delivery/PJ team. First referenced as early as the 2026-02-17 P-to-J transition weekly (discussing delivery documentation with Rosa, focused on the UAE market at the time), and being "spun up on Prime Radiant" by mid-June 2026.
+Project Manager on Janus's platform delivery team (Dubai-based PJ/CTO delivery line), working alongside [[rosa-wu]] and [[spike-zhao]]. First referenced as early as the 2026-02-17 P-to-J transition weekly, discussing delivery documentation with Rosa and focused on the UAE market at the time, and described as "spun up on Prime Radiant" by mid-June 2026. As of 2026-08-31, he and Rosa Wu were cited as the hiring profile for three planned Singapore-based delivery/trainer hires. He is a non-native English speaker, noted (alongside [[henry-m]]) as one of the recent hires HR is working out how to place and support as the company scales.
 
 ## What they do
 
-Lysander built the platform delivery role ecosystem map — the layer structure (later revised from "customer" to "end user") underpinning the three generic delivery job descriptions (Project Manager, Solution Delivery Consultant, Digitalization Engineer) that Janus hands to partners and clients such as Keppel. He personally owns the Project Manager and Solution Delivery Consultant training paths and learning tracks (handed the SDC/PM material to Emma McCall to progress while he was on vacation in late July, then resumed backporting Digitalization-Engineer-track format changes into them through August). He is one of three people (with Rosa Wu and Spike) tasked with validating the AI expert system's answers on the tech stack for accuracy before it is relied on for certification content, and is credited with having built the comprehensive knowledge repository the training programme draws from. He attends the recurring SME knowledge-map sessions with Euclid Wong, Rosa Wu, Spike, Michael Bruck and Jehad Altoutou that feed Prime Radiant.
+Lysander owns the end-to-end delivery-process knowledge base that the certification programme is built from. At the 2026-06-29 certification design kickoff he set out Janus's seven-phase delivery methodology (pre-sales; initiation with project charter, stakeholder analysis and WBS; planning with schedule baseline and risk analysis; five-workstream execution; system testing with the client; and a one-to-three-month trial run) and the five parallel execution workstreams (on-site construction and sensor installation, software deployment, static digital-twin modelling, dynamic third-party BMS integration, and a business survey feeding consulting delivery). As of that meeting, this knowledge base sat on his personal laptop and was flagged as a candidate for migration into a shared store such as Obsidian or Prime Radiant.
 
-## Janus context
+He built the platform delivery role ecosystem map (2026-07-22, walking Rosa Wu through it with Spike Zhao answering modelling questions) — the layer structure underpinning the three generic delivery job descriptions (Project Manager, Solution Delivery Consultant, Digitalization Engineer) that Janus hands to partners and clients such as [[keppel]]. He personally owns the PM and Solution Delivery Consultant training/learning tracks, handing that material to [[emma-mccall]] to progress while he was on vacation in late July, then backporting Digitalization-Engineer-track format changes into them through mid-August (due 18 August). He is one of three people (with Rosa Wu and Spike) validating the AI expert system's tech-stack answers for accuracy before certification content relies on it, and is credited with having built the knowledge repository the training programme draws from. He attends the recurring SME knowledge-map sessions (e.g. 26 August 2026) with Euclid Wong, Rosa Wu, Spike, Michael Bruck and Jehad Altoutou that feed Prime Radiant. As of 8 September 2026 he was also pulled into a CEO-level platform strategy session on BIM productisation alongside Euclid Wong, Michael Bruck, Andrew Soane and Jono Austin — his delivery-process expertise being drawn on beyond pure PM/training work.
 
-Lysander sits at the intersection of platform delivery and the certification programme: his role-ecosystem map and job descriptions are the artefacts shared with [[keppel]] for partner role-matching, and his PM/SDC learning-track content is what [[emma-mccall]]'s certification build packages into training material bound for [[prime-radiant]]. His documentation pace is explicitly called out (by Rosa Wu) as needing to catch up to the more detailed Digitalization Engineer material, and Emma's own certification progress is rate-limited by how quickly he and Spike produce and refine the underlying content.
+## How Janus interacts with them
+
+Lysander sits at the intersection of platform delivery and the certification programme and functions as the de-facto curator of Janus's PM-track knowledge: his role-ecosystem map and job descriptions are the artefacts shared with Keppel for partner role-matching, and his PM/SDC learning-track content is what Emma McCall's certification build packages into training material bound for [[prime-radiant]]. His documentation pace has been explicitly called out (by Rosa Wu) as needing to catch up to the more detailed Digitalization Engineer material, and Emma's own certification progress is rate-limited by how quickly he and Spike produce and refine the underlying content. He was also named (with Rosa Wu) as an Admin-By-Request self-approval delegate for client-site travel (2026-07-20). As of 2026-11-05, open threads include: closing the documentation gap with the Digitalization Engineer track, completing migration of his delivery-process knowledge off his personal laptop into a shared system, and whether Keppel will mirror Janus's PM/SDC/Digitalization-Engineer delivery structure with its own internal staff.
 
 ## Related
 
-- [[rosa-wu]] — delivery-team colleague and documentation counterpart
-- [[emma-mccall]] — certification lead who inherited his PM/SDC training paths and depends on his output pace
-- [[keppel]] — recipient of the job descriptions and role map he built
-- [[prime-radiant]] — destination for the validated tech-stack knowledge and learning-track content
+- [[rosa-wu]] — delivery-team colleague, co-author of the role ecosystem map and PM/SDC/DE job descriptions, documentation counterpart
+- [[spike-zhao]] — delivery-team colleague, joint owner of tech-stack validation and the Digitalization Engineer track
+- [[emma-mccall]] — certification/training lead who inherited his PM/SDC training paths and whose progress is rate-limited by his output pace
+- [[keppel]] — recipient of the job descriptions and role map he built; partner for the delivery-role structure
+- [[prime-radiant]] — destination for his validated tech-stack knowledge and learning-track content
 - [[michael-bruck]] — AI Office lead he works with on SME knowledge-map sessions and Prime Radiant ingestion
-- [[certification-programme]] — the wider training/certification effort his PM and SDC tracks feed
+- [[jehad-altoutou]] — fellow attendee of the SME knowledge-map sessions feeding Prime Radiant
+- [[certification-programme]] — wider training/certification effort his PM and SDC tracks feed
+- [[bim-productisation]] — CEO-level platform strategy track he was drawn into in September 2026
 
 ## Sources
 

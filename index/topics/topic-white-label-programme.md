@@ -26,7 +26,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Meetings
 
-- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital is centralising its AI tooling rather than letting each office pick its own: Fireflies stays the mandated recorder for client… · 2026-01-05
+- [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|Group AI Tooling Policy and Keppel Transition — 5 Jan 2026]] — Janus Digital is centralising AI tooling rather than letting each office pick and share its own: Fireflies stays the mandated recorder for… · 2026-01-05
 - [[sources/meetings/2026-01-05-cmo-technology-partner-positioning|CMO Strategy: Technology Partner Positioning — 5 Jan 2026]] — A three-minute solo dictation sets out one marketing strategy for the chief marketing officer: build a programme that showcases Janus as a… · 2026-01-05
 - [[sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy|Wanda SaaS Deal and White-Label Partnership Strategy]] — A strategy session between the Janus side and its China technology partner covering four blocks: the Wanda mall phase-two commercial deal,… · 2026-01-01
 

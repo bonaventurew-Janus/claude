@@ -8,8 +8,8 @@ departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
-sources: [2026-01-05-group-ai-tooling-policy-keppel-transition]
-related: []
+sources: [2026-01-05-group-ai-tooling-policy-keppel-transition, sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md]
+related: [2026-01-05-group-ai-tooling-policy-keppel-transition]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

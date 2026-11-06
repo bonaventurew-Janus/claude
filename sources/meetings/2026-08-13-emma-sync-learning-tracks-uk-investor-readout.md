@@ -29,6 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emmam]
 people_binding_sha: 5da7adbdfe46133f
 related: [certification-programme]
+reparse_requested: people-labels
 digest_body_sha: f88a67f22538ed33
 ---
 

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro]
+sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-08-pag-real-assets-ai-platform-intro, 2026-10-26-singapore-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,4 @@ External prospective-client contact. Along with Andy Nicholson, he is one of PAG
 
 - [[2026-09-09-pag-singapore-poc-process-next-steps]] — `sources/meetings/2026-09-09-pag-singapore-poc-process-next-steps.md`
 - [[2026-09-08-pag-real-assets-ai-platform-intro]] — `sources/meetings/2026-09-08-pag-real-assets-ai-platform-intro.md`
+- [[2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`

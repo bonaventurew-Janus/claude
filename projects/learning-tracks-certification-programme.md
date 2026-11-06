@@ -7,8 +7,8 @@ updated: 2026-08-13
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-27-certification-programme-ceo-sync, 2026-07-15-emma-sync-persona-certification-keppel-white-label-model, 2026-06-29-client-certification-programme-design-kickoff, 2026-10-28-certification-programme-ceo-check-in]
-related: []
+sources: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout, 2026-08-27-certification-programme-ceo-sync, 2026-07-15-emma-sync-persona-certification-keppel-white-label-model, 2026-06-29-client-certification-programme-design-kickoff, 2026-10-28-certification-programme-ceo-check-in, 2026-10-27-ceo-roundtable, sources/meetings/2026-10-27-ceo-roundtable.md]
+related: [2026-10-27-ceo-roundtable]
 audience: department
 captured_by: bonaventure-wong
 ---
@@ -44,3 +44,4 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model|2026-07-15-emma-sync-persona-certification-keppel-white-label-model]] — `sources/meetings/2026-07-15-emma-sync-persona-certification-keppel-white-label-model.md`
 - [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
 - [[sources/meetings/2026-10-28-certification-programme-ceo-check-in|2026-10-28-certification-programme-ceo-check-in]] — `sources/meetings/2026-10-28-certification-programme-ceo-check-in.md`
+- [[sources/meetings/2026-10-27-ceo-roundtable|2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`

@@ -3,7 +3,7 @@ type: person
 title: spikez@janusd.com
 slug: spike-z
 created: 2026-05-04
-updated: 2026-09-24
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -12,25 +12,29 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: 24bee2ae15a279b5
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: 866ee774ee47d575
 ---
 
-# spikez@janusd.com
+# Spike Z
 
 ## Role
 
-Known internally simply as "Spike" (spikez@janusd.com). The sources give no formal title, team, or department. Spike shows up as a listed attendee across a long run of company-wide townhalls (the recurring Dubai-room / Singapore-hiring townhalls, May-August 2026) but is never quoted or discussed in the transcript body of any of those meetings. The one place Spike is actually discussed rather than just listed: two versions of a 2026-08-14 recruitment/marketing-hires write-up name Spike, paired with [[henry-m]] ("Henry and Spike"), as holding concentrated domain knowledge that the rest of the team depends on — described as a current bottleneck the company planned to relieve by extracting that knowledge through a buddy system, with [[emma-mccall]]'s incoming training workstream expected to carry much of the transfer.
+Known internally as "Spike" (email spikez@janusd.com). No formal title, team, or department is stated anywhere in the sources reviewed. Spike appears as a listed attendee across a long run of recurring company-wide Dubai-room townhalls spanning 2026-05-04 through 2026-08-31, but several of those meeting notes explicitly flag that Fireflies did not identify Spike as a speaker — Spike is on the attendee list but not recorded as talking. The only place Spike is actually discussed, rather than merely listed, is a pair of near-duplicate write-ups of a 2026-08-14 commercial/marketing-hires recruitment meeting, which name Spike (paired with [[henry-m]]) as holding concentrated domain knowledge the rest of the team depends on.
 
-## Context
+## What they do
 
-Internal Janus Digital colleague (@janusd.com email address; person_status recorded as internal). Attends the same recurring Dubai-room company townhalls as [[henry-m]], [[dhyey-m]], [[wissam-e]], and [[sunshine-v]]. As of 2026-08-14, Spike (with Henry) was identified as a domain-knowledge bottleneck rather than as an owner of a specific project, vendor, or deal — no source in this entity's backlink set ties Spike to a named client, product area, or decision.
+As of 2026-08-14, the only documented substance is that Spike — together with Henry — was named as one of two people in whom domain knowledge is concentrated, making the pair a bottleneck: the rest of the team is described as "domain novices" who depend on Spike's and Henry's availability to progress domain work. The sources do not say what that domain knowledge covers, what Spike's day-to-day responsibilities are, or tie Spike to any specific client, product area, project, or decision. No other recorded output, ownership, or decision is attributed to Spike across the full backlinking source set.
+
+## How Janus interacts with them
+
+Spike attends the same recurring company-wide townhalls as [[henry-m]], [[dhyey-m]], [[wissam-e]], and [[sunshine-v]], but the sources give no evidence of active participation — no quoted statements, findings, or decisions attributed to Spike in any townhall transcript. The one concrete interaction on record: in the 2026-08-14 recruitment/hiring meeting, the group (per the notes, raised by [[bonaventure-wong]]) identified the Henry-and-Spike domain-knowledge bottleneck as a problem to solve, and agreed a buddy-system plan to extract that knowledge into the wider team, with [[emma-mccall]]'s incoming training workstream expected to carry most of the transfer, on a weeks-to-quarter horizon. No further open threads involving Spike are recorded as of the latest source (2026-08-31).
 
 ## Related
 
-- [[henry-m]] - paired with Spike as the other domain-knowledge holder/bottleneck named for buddy-system knowledge transfer
-- [[emma-mccall]] - training workstream expected to carry the knowledge-transfer work
-- [[bonaventure-wong]] - raised the buddy-system plan to relieve the bottleneck
+- [[henry-m]] - paired with Spike throughout as the other domain-knowledge holder and bottleneck
+- [[emma-mccall]] - owns the training/buddy-system workstream expected to carry the knowledge transfer
+- [[bonaventure-wong]] - raised the bottleneck and the buddy-system plan in the 2026-08-14 meeting
 
 ## Sources
 

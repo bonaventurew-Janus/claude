@@ -3,7 +3,7 @@ type: person
 title: henrym@janusd.com
 slug: henry-m
 created: 2026-08-24
-updated: 2026-09-24
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,34 +14,32 @@ related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: 06e29267adde32c5
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: 96a78af72ba578c3
 ---
 
 # Henry M
 
 ## Role
 
-Platform reliability engineer at Janus, introduced as a new joiner at the 2026-07-13 company townhall. Sources never give a surname beyond the initial "M"; his Janus identifying alias is henrym@janusd.com.
-
-## Org / affiliation
-
-Internal Janus employee, on the Dubai-based infrastructure/platform team under [[jon-austin]]'s CTO line. He joined from Janus's China-based sister company, where he had previously worked on that company's own version of the knowledge-base platform, and low English proficiency (relative to a largely English-speaking team) is noted as an active consideration in how he is placed and supported as the company scales.
+Internal Janus employee: a platform reliability engineer, introduced as a new joiner at the 2026-07-13 company townhalls. He owns AWS resources and platform/system stability. Sources never give a surname beyond the initial "M"; his Janus identifying alias is henrym@janusd.com. Before joining Janus he worked at Janus's China-based sister company, where he built that company's own parallel version of the Obsidian-based knowledge-base platform.
 
 ## What they do
 
-Henry owns AWS resources and platform/system stability, working in close day-to-day pairing with [[rosa-wu]] on operations: the two ran the AWS review session that adjusted disk and CPU settings to a reduced footprint and closed out the initial engineering hygiene and basics backlog (phase one of Jon Austin's remediation plan) in August 2026. He is also described as the bridge between Janus and the sister company on platform matters, since he worked on its parallel knowledge-base build. Jon Austin's assessment (requested by Bonaventure Wong in early August 2026) found deep platform and AWS domain knowledge and well-thought-out written investigation notes, with the language barrier as the main open question — Bonaventure's explicit instruction was to repurpose rather than exit him over it. Along with Spike, he is named as a domain-knowledge bottleneck: the wider team is dependent on his availability, which is why Emma McCall's certification/training workstream is tasked with running a "buddy system" to extract and transfer his (and Spike's) domain knowledge more broadly.
+As of 2026-11-05, Henry works on Janus's AWS-hosted platform infrastructure, pairing closely day-to-day with [[rosa-wu]]. In July 2026 he was credited with finding idle AWS resources that were being billed, and by 11 August 2026 he had closed out his part of the initial engineering-hygiene and basics backlog (phase one of [[jon-austin]]'s remediation plan) — around the same time, he and Rosa ran an AWS review session that right-sized disk and CPU settings to a reduced footprint as part of cost optimisation. Jon Austin's technical assessment of him (requested by [[bonaventure-wong]] in early August 2026, after Henry's low English proficiency relative to the largely English-speaking team was raised as a consideration) found deep platform and AWS domain knowledge and well-thought-out written investigation notes, with the language barrier as the main open question; Bonaventure's explicit instruction was to repurpose rather than exit him over it. Through mid-to-late August 2026, Henry — along with Spike — was repeatedly named a domain-knowledge bottleneck, since the wider team depends on his availability; this is why Emma McCall's certification/training workstream was tasked with running a "buddy system" to extract and transfer his (and Spike's) domain knowledge more broadly. Most recently, in the 2026-11-04 CTO update, Jon Austin discovered that Henry had built much of the Persagy-side DevOps and build pipeline and can debug it; Henry is now one of the people (with Rosa Wu, Euclid Wong and Andrey Timokhov) on the agreed pathway to move code ownership into the janusd.com entity and rebuild the [[persagy]] platform from source rather than keep deploying Persagy's compiled Docker images.
 
-## Janus context
+## How Janus interacts with them
 
-Henry sits inside the platform-engineering/infrastructure function, reporting operationally to Jon Austin and pairing directly with Rosa Wu on AWS operations and cost optimisation. His sister-company background makes him a de facto liaison point during the technology in-housing/decoupling programme, and his concentrated domain knowledge is explicitly flagged as an organisational risk the certification/knowledge-transfer programme is meant to address.
+Henry sits inside the platform-engineering/infrastructure function, working operationally under [[jon-austin]] (who assessed his role fit and briefs him on review findings) and in direct day-to-day pairing with [[rosa-wu]] on AWS operations, reliability and cost work. Because he previously built the sister company's parallel knowledge-base platform, he is treated as a bridge between Janus and the China-based sister company on platform matters. His inherited familiarity with the Persagy build pipeline has also made him central to the technology in-housing/decoupling programme, specifically the [[rebuild-persagy-platform-from-source-under-janusd]] effort agreed in the 2026-11-04 CTO update. His concentrated domain knowledge is explicitly flagged as an organisational risk that [[emma-mccall]]'s certification/knowledge-transfer programme is meant to address through a buddy system.
 
 ## Related
 
-- [[jon-austin]] — CTO he reports to; commissioned the technical assessment of his fit
-- [[rosa-wu]] — close operational pairing on AWS reliability and cost work
+- [[jon-austin]] — CTO he works under; commissioned and delivered the technical assessment of his fit
+- [[rosa-wu]] — close day-to-day pairing on AWS reliability, cost optimisation and the Persagy pipeline handover
 - [[emma-mccall]] — certification lead tasked with running the buddy system to transfer his domain knowledge
 - [[aws]] — the platform whose resources and stability he owns
+- [[persagy]] — the vendor platform whose DevOps/build pipeline he built and is now helping rebuild from source
+- [[spike-z]] — named alongside him as the other concentrated domain-knowledge bottleneck
 
 ## Sources
 

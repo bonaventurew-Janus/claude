@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-11-02-ceo-roundtable]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-11-02-ceo-roundtable, 2026-10-27-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,3 +46,4 @@ External prospective hire for the Singapore team build-out, referenced in a 2026
 - [[2026-09-18-singapore-funding-poc-strategy]] — `sources/meetings/2026-09-18-singapore-funding-poc-strategy.md`
 - [[2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
   - Evidence: ming up on the agenda next week is the meeting with resort world Sentosa and then we have Chen Hao joining us as well. **Bonaventure Wong** [27:22]: Let's get that one. **Bonaventu
+- [[2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`

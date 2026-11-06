@@ -28,6 +28,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
 related: [hummingbird-capital, acrs-capital]
+reparse_requested: people-labels
 digest_body_sha: 4ed0c1fe64d96e58
 ---
 

@@ -8,7 +8,7 @@ updated: 2026-09-11
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-08-janus-digital-transition-singapore-sync, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-27-certification-programme-ceo-sync, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-01-06-p-to-j-transition-technical-team-and-code-handover, 2026-01-05-singapore-country-head-onboarding-launch-plan]
+sources: [2026-09-01-p-to-j-transition-ceo-weekly, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-08-janus-digital-transition-singapore-sync, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-27-certification-programme-ceo-sync, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-06-16-p-to-j-transition-ceo-weekly, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-01-06-p-to-j-transition-technical-team-and-code-handover, 2026-01-05-singapore-country-head-onboarding-launch-plan, 2026-10-26-singapore-update]
 related: [euclid-wong, rosa-wu, china-rd-team]
 audience: department
 captured_by: bonaventure-wong
@@ -60,3 +60,4 @@ Complete the transition from the previous Persegi-era leadership and technical s
 - [[sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend|2026-10-28-cto-update-prime-radiant-cloud-it-spend]] — `sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md`
 - [[sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover|2026-01-06-p-to-j-transition-technical-team-and-code-handover]] — `sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover.md`
 - [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
+- [[sources/meetings/2026-10-26-singapore-update|2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`

@@ -6,7 +6,7 @@ created: 2026-08-31
 updated: 2026-08-31
 status: active
 confidence: low
-sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-30-uk-property-pipeline-london-trip, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
+sources: [2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-30-uk-property-pipeline-london-trip, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-22-meet-great-janus-digital-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 - [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
+- [[sources/meetings/2026-10-22-meet-great-janus-digital-uk|2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`

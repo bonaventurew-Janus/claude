@@ -34,8 +34,8 @@ meeting_qa_score: 0.9
 meeting_qa_blocked_on: missing_transcript
 fact_checked_at: 2026-11-06
 fact_checked_claims: 2
-digest_body_sha: 7173d09198ece7d1
 related: [citadel, janus-digital-singapore, citadel-corporate-services]
+digest_body_sha: 7173d09198ece7d1
 ---
 
 # Citadel CDD Session - Janus Digital Singapore — 30 Jan 2026

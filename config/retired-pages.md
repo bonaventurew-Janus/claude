@@ -359,3 +359,4 @@ Answer is required:
 - review/orphans/vendors-tolaram-group.md
 - review/orphans/vendors-trafalgar-corporate.md
 - sources/meetings/2026-10-28-certification-production-ceo-check-in.md
+- people/jon-a.md

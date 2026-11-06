@@ -29,6 +29,7 @@ child_meetings: [2026-08-13-emma-sync-learning-tracks-uk-investor-readout]
 people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
+reparse_requested: people-labels
 digest_body_sha: 5cedd6e04f7d8d8c
 ---
 

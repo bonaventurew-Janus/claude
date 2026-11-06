@@ -6,7 +6,7 @@ created: 2026-10-01
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
+sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,8 @@ The lead depends entirely on the advisor making the introduction — the same me
 - [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
 - [[sources/meetings/2026-11-02-ceo-roundtable|2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
 - [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
+- [[sources/meetings/2026-10-27-ceo-roundtable|2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`
+- [[sources/meetings/2026-10-26-singapore-update|2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
 
 ---
 

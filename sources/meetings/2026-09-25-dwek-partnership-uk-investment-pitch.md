@@ -35,6 +35,7 @@ meeting_qa_score: 0.8
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
 meeting_qa_status: awaiting-curator
 related: [dwek, greystar]
+reparse_requested: people-labels
 digest_body_sha: 00064c23a99f9cfa
 ---
 

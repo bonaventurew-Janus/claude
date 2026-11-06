@@ -30,6 +30,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
 people_binding_sha: e16ad93b03d918cc
+reparse_requested: people-labels
 digest_body_sha: 0b4f1cc7eb9e1e2f
 ---
 

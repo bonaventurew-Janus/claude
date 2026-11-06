@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-11-06T05:33:32.985791+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review]
+sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-10-27-ai-native-ceo]
 related: [prime-radiant]
 ---
 
@@ -37,3 +37,4 @@ Not answered yet. When a later meeting or decision settles it, janus-brain write
 ## Sources
 
 - [[2026-10-27-ceo-prime-radiant-hosting-ip-review]]
+- [[2026-10-27-ai-native-ceo]] (2026-10-27): raised again

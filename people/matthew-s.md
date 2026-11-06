@@ -3,44 +3,48 @@ type: person
 title: matthews@janusd.com
 slug: matthew-s
 created: 2026-08-31
-updated: 2026-09-24
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-09-23-singapore-country-head-commercial-interview-jan-lau, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-22-meet-great-janus-digital-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: 3eb59eea77f8d496
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: ff1e45823162d4be
 ---
 
-# matthews@janusd.com
+# Matthew S
 
 ## Role
 
-No formal title is stated in the sources. Across most company townhalls (2026-07 through 2026-08) Matthew S appears only as a silent attendee. The one source with real content is a 2026-09-23 interview meeting for the Singapore Country Head of Commercial role, where the meeting summary states Bonaventure Wong interviewed candidate Jan Lau "after Matthew S sourced her on LinkedIn," and an action item notes that follow-up scheduling "most likely sits with Matthew S, who sourced the candidate." A separate 2026-08-31 townhall action item assigns Matthew S to arrange a second-stage AI software developer interview with [[john-austin]] and to present shortlisted Head of ISO candidates to [[bonaventure-wong]].
-
-## Org / affiliation
-
-Internal Janus Digital colleague (@janusd.com email address).
+No formal title is stated anywhere in the sources. Across company-wide townhalls (2026-07 through 2026-11) Matthew S is almost always a silent attendee, identified only by his email address (matthews@janusd.com). The substantive evidence instead comes from a run of small recruiting-specific meetings (2026-08-03, 2026-08-14, 2026-09-02, 2026-09-15) and one 2026-09-23 hiring interview, where he functions as a recruiter / talent-acquisition coordinator in the Office of the CEO, working alongside [[michael-long]] and reporting results to [[bonaventure-wong]].
 
 ## What they do
 
-Functions in a recruiting/hiring-coordination capacity: sourcing candidates (LinkedIn sourcing of the Singapore Country Head of Commercial candidate), arranging interview stages, and presenting shortlists to Bonaventure Wong for go/no-go decisions across at least two open searches (an AI software developer role and the Head of ISO search).
+As of 2026-11-06, Matthew S's documented work is entirely recruiting and hiring coordination:
 
-## Janus context
+- Sources and screens candidates: he sourced [[jan-lau]] for the Singapore Country Head of Commercial role via LinkedIn (2026-09-23), and in a 2026-09-02 review was working through roughly 20 newly-connected Singapore commercial leads.
+- Runs candidate scoring and interview logistics: in the 2026-08-03 and 2026-08-14 meetings he, with Michael Long and [[andrew-soane]], loaded Andrew Soane's marketing rubric into Workable, re-entered a revised version after Andrew updated it, and organised the on-site second-round marketing interview panel; in the 2026-08-14 meeting he declined a Head of Commercial candidate ("Ivan") on Bonaventure Wong's instruction and was tasked with standing up UK CEO/commercial headhunting.
+- Produces recruiting collateral: built LinkedIn recruiting creatives that, as of 2026-09-02, were still awaiting Andrew Soane's sign-off.
+- Appears, with lower confidence, in several company townhalls as "the recruitment lead" or "Matthew" handling a wider slate of open roles: drafting a marketing delivery analyst role profile, screening AI software developer candidates with [[michael-bruck]], headhunting for Head of ISO Implementation, and relaunching the Singapore Head of Commercial search. These townhall attributions carry only medium-to-low owner confidence because Fireflies collapses multiple in-room speakers under one shared Dubai room account label, and more than one source explicitly flags "two Matthews on the attendee list" or asks outright whether a given action belongs to him or a colleague.
 
-Touches Janus's hiring pipeline directly — the Singapore Country Head of Commercial search, an AI software developer hire, and the Head of ISO search all show Matthew S in a sourcing or coordination role, reporting decisions up to [[bonaventure-wong]].
+## How Janus interacts with them
+
+Matthew S reports hiring progress and shortlists up to [[bonaventure-wong]] (direct evidence: the 2026-09-23 interview note and the 2026-08-14 and 2026-09-02 recruiting reviews) and works day-to-day alongside [[michael-long]] and, on marketing specifically, [[andrew-soane]]. He is relied on as the company's day-to-day sourcing and screening engine across several simultaneous open searches (Singapore Country Head of Commercial, UK Head of Commercial/country-CEO, Head of ISO, AI software developer, senior marketing hire). Open threads as of the latest sources: who actually schedules the Jan Lau / [[joyce-woo]] follow-up interview (the 2026-09-23 note infers it "most likely sits with Matthew S" without him confirming it directly); and a separate 2026-09-15 open question asking which of two Dubai-based people, "Matt" or "Mike L," owns a specific set of UK/marketing head-hunting actions.
 
 ## Related
 
-- [[bonaventure-wong]] - receives shortlists and interview updates from Matthew S
+- [[bonaventure-wong]] - receives shortlists, interview outcomes and hiring recommendations from Matthew S
+- [[michael-long]] - recurring recruiting co-pilot across the Workable rubric build, candidate reviews and the UK/marketing searches
 - [[jan-lau]] - candidate Matthew S sourced on LinkedIn for the Singapore Country Head of Commercial role
-- [[john-austin]] - paired with Matthew S on the AI software developer second-stage interview
+- [[andrew-soane]] - marketing hiring manager whose rubric Matthew S implemented and whose LinkedIn creatives awaited his sign-off
+- [[john-austin]] - paired with Matthew S on an AI software developer second-stage interview per a 2026-08-31 townhall action item
+- [[michael-bruck]] - hiring manager Matthew S was tasked with screening AI software developer candidates alongside
 
 ## Sources
 
@@ -65,3 +69,5 @@ Touches Janus's hiring pipeline directly — the Singapore Country Head of Comme
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
 - [[2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
   - Evidence: m Essadki]], [[lysander-liu|Lysander Liu]], [[henry-m|henrym@janusd.com]] and [[matthew-s|matthews@janusd.com]]. Some speakers are not yet confirmed. Written by janus-brain from th
+- [[2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`
+  - Evidence: Office]], [[william-hulls|William Hulls]], [[jdg-cr02|jdg-cr02 DXB Office]], [[matthew-s|matthews@janusd.com]] and [[bonaventure-wong|Bonaventure Wong]]. Speakers as labelled in Fi

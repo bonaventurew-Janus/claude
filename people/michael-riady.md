@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-25-michael-riady-oue-reit-indonesia-intro, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md]
-related: [2026-06-16-p-to-j-transition-ceo-weekly]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-to-j-transition-ceo-weekly, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-01-01-persagy-partnership-janus-global-structure, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-25-michael-riady-oue-reit-indonesia-intro, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly.md, 2026-10-26-singapore-update, sources/meetings/2026-10-26-singapore-update.md]
+related: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-25
@@ -66,3 +66,4 @@ Whether Janus actually enters Indonesia through the Riady family, and on what co
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
 - [[2026-08-25-michael-riady-oue-reit-indonesia-intro]] — `sources/meetings/2026-08-25-michael-riady-oue-reit-indonesia-intro.md`
+- [[2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`

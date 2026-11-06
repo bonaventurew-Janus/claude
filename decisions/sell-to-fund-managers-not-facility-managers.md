@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-10-27-commercial-and-ceo-role-jd-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ Bonaventure found that facility managers frame AI narrowly as IoT and sensors an
 ## Sources
 
 - [[sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot|2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot]] — `sources/meetings/2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot.md`
+- [[sources/meetings/2026-10-27-commercial-and-ceo-role-jd-update|2026-10-27-commercial-and-ceo-role-jd-update]] — `sources/meetings/2026-10-27-commercial-and-ceo-role-jd-update.md`

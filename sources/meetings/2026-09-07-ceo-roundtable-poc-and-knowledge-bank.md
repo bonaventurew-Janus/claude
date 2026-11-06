@@ -30,6 +30,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michaelb, unidentified-steveg, unidentified-jona]
 people_binding_sha: 059943fe25c8dc8f
+reparse_requested: people-labels
 digest_body_sha: 996da3f39ccef93a
 ---
 

@@ -35,6 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_version: 1
 related: [keppel-south-central]
+reparse_requested: people-labels
 digest_body_sha: f19d5894049e5c2f
 ---
 

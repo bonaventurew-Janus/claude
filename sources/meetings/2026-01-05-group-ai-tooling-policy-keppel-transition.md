@@ -6,7 +6,7 @@ slug: 2026-01-05-group-ai-tooling-policy-keppel-transition
 created: 2026-01-05
 recorded_at: "2026-01-05T07:15:00Z"
 captured_by: bonaventure-wong
-attendees: [euclid-wong, bonaventure-wong, rosa-wu, theresa-wong, joyce-woo, michael-bruck, bonaventure-wong-voice-1, bonaventure-wong-voice-2]
+attendees: [euclid-wong, rosa-wu, bonaventure-wong, theresa-wong, joyce-woo, michael-bruck]
 duration_min: 59
 fireflies_id: 01KE6G3XW6X16QZDKPTE7KA07A
 fireflies_url: "https://app.fireflies.ai/view/01KE6G3XW6X16QZDKPTE7KA07A"
@@ -15,86 +15,92 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-06T08:25:44Z"
+parsed_at: "2026-11-06T13:22:24Z"
 parser_version: 6
 page_layout: 2
-summary: "Janus Digital is centralising its AI tooling rather than letting each office pick its own: Fireflies stays the mandated recorder for client and internal capture, tool testing stays inside a controlled sandbox, and Michael Bruck will publish the group tooling policy plus a curated set of public tutor"
-topics: [ai tooling policy, fireflies, tool training, keppel, persagy transition, white label model, market territory]
-decisions: [fireflies-is-the-standard-recording-tool, tool-evaluation-stays-in-a-controlled-sandbox, curate-external-tool-tutorials, tool-expansion-training-sits-outside-the-policy-role]
+summary: "Janus Digital is centralising AI tooling rather than letting each office pick and share its own: Fireflies stays the mandated recorder for client and internal capture, tool testing stays inside a sandbox the tester controls, any move off a tool is decided once and rolled out to every office, and the"
+topics: [ai-tooling-policy, fireflies, tool-training, keppel, persagy-transition, white-label-model, market-territory, speaker-labels]
+decisions: [fireflies-is-the-standard-recording-tool, tool-evaluation-stays-in-a-controlled-sandbox, curate-external-tool-tutorials]
 action_items_count: 3
 confidence_overall: medium
-original_title: Janus Digital Group Meeting
 people_review: pending
 speaker_resolution: inferred
-merged_speaker_ids: [Bonaventure Wong]
-people_binding_sha: 42ace8845acac20d
+merged_speaker_ids: [Bonaventure Wong, Bonaventure Wong]
+people_binding_sha: 61e4756706dcba54
 fact_checked_at: 2026-11-06
 fact_checked_claims: 5
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-06T13:32:18Z
+meeting_qa_status: revise
+meeting_qa_score: 0.86
 reparse_requested: people-labels
-digest_body_sha: 39ccd1d82c585836
+digest_body_sha: 3d7193da31c8f7a1
 related: [group-ai-tooling-policy, keppel, fireflies]
 ---
 
 # Group AI Tooling Policy and Keppel Transition — 5 Jan 2026
 
-**Source:** Fireflies recording, 59 minutes, with [[euclid-wong|Euclid Wong]], [[bonaventure-wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[theresa-wong|Theresa Wong]], [[joyce-woo|Joyce Woo]], [[michael-bruck|Michael Bruck]], [[bonaventure-wong-voice-1|Bonaventure Wong Voice 1]] and [[bonaventure-wong-voice-2|Bonaventure Wong Voice 2]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 59 minutes, with [[euclid-wong|Euclid Wong]], [[rosa-wu|Rosa Wu]], [[bonaventure-wong|Bonaventure Wong]], [[theresa-wong|Theresa Wong]], [[joyce-woo|Joyce Woo]] and [[michael-bruck|Michael Bruck]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
-Janus Digital is centralising its AI tooling rather than letting each office pick its own: Fireflies stays the mandated recorder for client and internal capture, tool testing stays inside a controlled sandbox, and Michael Bruck will publish the group tooling policy plus a curated set of public tutorials for Fireflies and Gemini. Euclid Wong argued instead for Michael to pass on short-cuts and tips he finds inside tools the offices already use; the chair separated that from policy work, said training on expanded usage is someone else's job, and closed the topic on capacity grounds. Nobody was named to take that training work.
+Janus Digital is centralising AI tooling rather than letting each office pick and share its own: Fireflies stays the mandated recorder for client and internal capture, tool testing stays inside a sandbox the tester controls, any move off a tool is decided once and rolled out to every office, and the learning material will be a curated set of public videos for Fireflies and Gemini rather than anything produced in-house. Euclid Wong pushed the other way for ten minutes, asking only that the person testing tools publish the short-cuts and tips he finds inside tools the offices already use; he said twice that the two sides were talking past each other and his narrower ask was never separately answered. The chair closed the topic on capacity grounds, pointed him at a forthcoming written policy and the resource list, and said training on expanded usage belongs to someone else — nobody was named. Rosa Wu accepted the central-policy framing and will take her tooling problems to Michael directly.
 
-The second half turned to Keppel. Keppel contracts with Persagy and has no contract with Janus Digital, so joining a Janus workshop raises a compliance problem for them, and the route for transferring the relationship from Persagy to Janus Digital is still unworked. Keppel wants the operations workshop kept on the operation site and a separate session, with the right counterpart, for the cooperation and white-label discussion; Rosa Wu will draft the topics and schedule that session alongside the operations workshop, provisionally Tuesday or Wednesday. Hong Kong coverage is still open and needs an agreement with Dr John; India was ruled out.
+The second half is Keppel. Keppel contracts with Persagy and has no contract with Janus Digital, so Janus Digital joining the Keppel workshop may breach Keppel's own compliance policy, and the route for moving the relationship from Persagy to Janus Digital has not been worked out. Keppel wants the operations workshop kept on the operation site and a separate session, with the right counterpart, for the cooperation and white-label discussion, and wants an agenda from Janus Digital before the appointment can be made; Rosa Wu will write the topics and book that session alongside the operations workshop, provisionally Tuesday or Wednesday. Hong Kong coverage is still open and depends on an agreement with Dr John; India was ruled out. The whole tooling half of this recording is unattributable: Fireflies gives one name, Bonaventure Wong, to two different voices, so no decision or position in it can be tied to a person until the labels are fixed.
 
 ## Decisions and directions
 
-- **Use Fireflies as the standard recording tool for client and internal discussions.** Fireflies must be used to record client-facing and internal discussions across the group, and may also be used to turn captured material into templates such as the strategic briefing. Not fully settled: the speaker is one of two voices Fireflies merged under a single name, so the decision cannot be attributed, and the written policy that would record it does not exist yet. See [[fireflies-is-the-standard-recording-tool]].
-- **Keep tool evaluation in a controlled sandbox and roll any change out group-wide.** New tools and tool upgrades are tested in a controlled sandbox rather than passed to individual offices as tips, and if a tool is replaced the change is decided once and implemented across every office. Not fully settled: euclid never accepted the answer, saying twice that the two sides were on different pages, and the speaker who stated it is an unverified merged voice. See [[tool-evaluation-stays-in-a-controlled-sandbox]].
-- **Point people to existing public tutorials instead of producing training content in-house.** Tool learning will start from a curated collection of publicly available videos, covering an introduction and more advanced usage per tool for Fireflies and Gemini, rather than material produced internally. Not fully settled: euclid disagreed and the topic was closed on time grounds rather than by agreement, and the person who will assemble the collection is an unverified merged voice. See [[curate-external-tool-tutorials]].
-- **Training on expanded tool usage is someone else's job, not the policy owner's.** The tool policy role covers keeping tool choice and usage controlled; producing and delivering training on expanded use of those tools is assigned elsewhere and has no named owner yet. Not fully settled: no one was named to take the training work, and the speaker is an unverified merged voice. See [[tool-expansion-training-sits-outside-the-policy-role]].
+- **Use Fireflies as the standard recording tool for client and internal discussions.** Fireflies must be used to record client-facing and internal discussions across the group, and may also be used to turn captured material into reusable templates such as the strategic briefing. Not fully settled: the speaker is one of two voices Fireflies merged under a single name, so the decision cannot be attributed to a person, and the written policy that would record it does not exist yet. See [[fireflies-is-the-standard-recording-tool]].
+- **Keep tool evaluation in a controlled sandbox and roll any change out group-wide.** New tools and tool upgrades are tested in a sandbox the tester controls rather than passed to individual offices as tips, and if a tool is replaced the change is decided once and implemented across every office. Not fully settled: euclid never accepted the answer and said twice that the two sides were on different pages, and the speaker who stated it is an unverified merged voice. See [[tool-evaluation-stays-in-a-controlled-sandbox]].
+- **Point people to existing public tutorials instead of producing training content in-house.** Tool learning will start from a curated collection of publicly available videos — an introduction plus more advanced usage per tool, Fireflies and Gemini first — rather than material produced internally. Not fully settled: euclid disagreed, the topic was closed on time grounds rather than by agreement, and the person who said he would assemble the collection is an unverified merged voice. See [[curate-external-tool-tutorials]].
+- **Training on expanded tool usage is someone else's job, not the policy owner's.** The tool policy role covers keeping tool choice and usage controlled; producing and delivering training on expanded use of those tools is assigned elsewhere. Not fully settled: no one was named to take the training work, the boundary was drawn while closing the topic on time grounds, and the speaker is an unverified merged voice.
 
 ## This week
 
-- **Collect public tool tutorials.** An introduction plus advanced links for Fireflies and Gemini, to hand to the offices as the learning resource. Owner: Bonaventure Wong [voice 2 of 2, shared name, unverified].
-- **Keppel workshops in the next few days.** The cooperation session is targeted for the following Tuesday or Wednesday, alongside the operations workshop. Owner: [[rosa-wu|Rosa Wu]].
-- **Internal follow-up pushed to tomorrow.** Rosa has the Keppel meeting later today and will bring back their comments on the letter. Owner: [[rosa-wu|Rosa Wu]].
+- **Collect public tool tutorials.** An introduction plus advanced links for Fireflies and Gemini, to hand to the offices as the learning resource instead of in-house material. Owner: Bonaventure Wong [voice 2 of 2, shared name, unverified].
+- **Bring back Keppel's comments on the letter.** She has the Keppel meeting later today and the internal follow-up moves to tomorrow. Owner: [[rosa-wu|Rosa Wu]].
+- **Take tooling problems to Michael directly.** Rosa will work through her own AI-tool problems with him rather than wait for shared tips. Owner: [[rosa-wu|Rosa Wu]].
 
 ## Longer horizon
 
-- **FAQ agents on top of the knowledge base.** Once the reports and knowledge base are complete, the next phase is training FAQ agents on them. Owner: [[rosa-wu|Rosa Wu]].
-- **One standard tool set across every office.** Tools are upgraded in place, and replacing one is a single group-wide strategic change.
-- **Moving Keppel from Persagy to Janus Digital.** The contracting and compliance route still has to be worked out. Owner: [[rosa-wu|Rosa Wu]]. Horizon: quarter.
-- **Territory split with Persagy.** Hong Kong is undecided and India is ruled out.
+- **One standard tool set across every office.** Tools are upgraded in place and replacing one is a single group-wide strategic change, never a local choice. Owner: [[michael-bruck|Michael Bruck]].
+- **FAQ agents on top of the knowledge base.** Once the reports and the knowledge base are complete, the next phase is training FAQ agents on them. Owner: [[rosa-wu|Rosa Wu]]. Horizon: quarter.
+- **Moving Keppel from Persagy to Janus Digital.** The contracting and compliance route for transferring the relationship still has to be worked out. Owner: [[rosa-wu|Rosa Wu]]. Horizon: quarter.
+- **Territory split with Persagy.** Hong Kong is undecided and depends on an agreement with Dr John; India was ruled out. Owner: [[rosa-wu|Rosa Wu]]. Horizon: quarter.
 
 ## Context
 
-- **Sharing tool tips across offices.** Closed without agreement; the chair kept tool testing in the sandbox and pointed Euclid to a forthcoming policy and resource list rather than ad-hoc tips.
-- **Tool training content.** Curate public videos for now; producing our own was rejected on capacity grounds, and training on expanded usage was declared outside Michael's remit with no replacement owner named.
-- **Fireflies as the standard.** Unchanged; a move off Fireflies would only ever happen as a single group-wide change, not office by office.
-- **Keppel workshops.** Split in two; the operations workshop stays on the operation site and a separate cooperation/white-label session is to be booked alongside it, provisionally Tuesday or Wednesday.
-- **Persagy-to-Janus transfer.** Unresolved; Keppel's contract sits with Persagy, so the compliance route has to be worked out before the account moves.
-- **Market coverage.** Hong Kong undecided and dependent on an agreement with Dr John; India explicitly ruled out.
-- **Keppel contracts with Persagy, not Janus Digital.** A joint workshop may breach Keppel's own compliance policy. (Rosa Wu)
-- **Keppel wants two separate workshops.** Operations on site, cooperation with the right counterpart. (Rosa Wu)
-- **The handbook defines the approved tools.** Each group only tests whether a tool fits its own work.
-- **Most public tool tutorials serve their creators' businesses.** Neutrality and fit vary. (Euclid Wong, not certain)
-- **China staff gathered in Beijing for a full-day town hall.** Dr Jiang is running it today. (Euclid Wong, not certain)
-- **Should the person testing tools pass on tips and short-cuts directly to other offices?**
-  - Euclid Wong: Michael sees far more tools and tool upgrades than anyone else, so he should publish the tips and hints he finds. Euclid may not need a tool today but will next week, and a short-cut from Michael would save his office the discovery work. He insisted this is not about learning to use a tool. (00:16, 02:03, 04:18, 08:01)
-  - Bonaventure Wong [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Michael tests for the company, not for individual offices, and works in a sandbox he controls; he is not allowed to share from it as policy. The handbook states what may be used, a tool change is decided centrally and rolled out everywhere, and training on expanded usage belongs to someone else entirely. (00:05, 01:10, 03:50, 07:05)
-  - Bonaventure Wong [voice 2 of 2, shared name, unverified] (speaker unconfirmed): Offered a middle route: rather than write guidance for every tool and task across a growing company, assemble a collection of existing public videos, from a beginner's guide to Fireflies through to advanced Gemini usage, and hand that to the offices as the learning resource. (04:34, 05:10, 05:33)
-  - Not settled: The chair closed the discussion on capacity grounds and redirected it to a forthcoming tooling policy and a curated resource list; Euclid's narrower ask, for short-cuts inside tools his office already uses, was never separately answered, and he said twice that the two sides were talking past each other.
+- **Sharing tool tips across offices.** Closed without agreement. The chair kept tool testing inside the sandbox and pointed Euclid at a forthcoming written policy and a resource list instead of ad-hoc tips; Euclid's narrower ask, short-cuts inside tools his office already uses, was never answered on its own terms.
+- **Tool training content.** Curate public videos for now. Producing material in-house was rejected on capacity grounds and the scope was narrowed to basic usage of the existing tool set; Euclid's suggestion to rework external content into a Janus Digital version was not taken up.
+- **Fireflies as the standard.** Unchanged and mandated. Recording client and internal discussions with it is policy, and a move away from it would only ever happen as a single group-wide strategic change, never office by office.
+- **Training on expanded usage.** Declared out of scope and left ownerless. The policy role covers keeping tool choice and usage controlled; the training content and delivery were assigned to an unnamed someone else.
+- **Keppel workshops.** Split in two and to be run back to back. The operations workshop stays on the operation site; a separate cooperation and white-label session with the right counterpart is to be booked alongside it, provisionally Tuesday or Wednesday, once Janus Digital supplies an agenda.
+- **Persagy, territory and the transfer.** All still open. Keppel's contract sits with Persagy so the compliance route has to be worked out before the account moves, Hong Kong depends on an agreement with Dr John, and India was ruled out.
+- **Keppel contracts with Persagy, not Janus Digital.** Joining the Keppel workshop as Janus Digital may breach Keppel's own compliance policy, which is why the transfer route has to come first. (Rosa Wu)
+- **Keppel wants two separate workshops.** Operations stays on the operation site, and cooperation plus the white-label model goes to a separate session with the correct counterpart. (Rosa Wu)
+- **The handbook defines the approved tools.** Each group only tests whether an approved tool fits its own work, not which tool to adopt.
+- **Michael's policy work is group-wide, not office support.** Rosa read the sandbox position as a Janus Digital policy role rather than a refusal to help her office. (Rosa Wu)
+- **Public tool tutorials carry a creator agenda.** Euclid's objection is that most are made to promote the creator's own consulting business, so neutrality and fit vary. (Euclid Wong, not certain)
+- **China staff gathered in Beijing for a full-day town hall.** Everyone was brought in and the session ran the whole day, which is why attention was split. (Rosa Wu, not certain)
+- **Should the person who tests tools for the group pass tips and short-cuts directly to the other offices?**
+  - Euclid Wong: The person testing tools sees far more tools and tool upgrades than anyone else, so he should publish the tips and hints he finds. Euclid may not need a given tool today but will next week, and a short-cut would save his office the discovery work. He repeated that this is not about learning to use a tool and not about expanding usage. (00:16, 02:03, 03:35, 04:18, 08:01)
+  - Bonaventure Wong [voice 1 of 2, shared name, unverified] (speaker unconfirmed): The tester works for the company, not for individual offices, and operates in a sandbox he controls; sharing out of it is not allowed as policy. The handbook states what may and may not be used, each group only tests whether an approved tool fits its own work, and a tool change is decided centrally and implemented across every office. (00:05, 00:39, 01:10, 02:40, 03:50, 07:04)
+  - Bonaventure Wong [voice 2 of 2, shared name, unverified] (speaker unconfirmed): Offered a middle route: rather than write guidance for every tool and task across a growing company, assemble a collection of existing public videos — a beginner's guide to Fireflies through to advanced Gemini usage — and hand that to the offices as the learning resource. (04:34, 05:10, 05:33)
+  - Rosa Wu: Accepted the central-policy framing and stepped out of the argument: she will bring her own problems to Michael and use AI tools with him from now on, on the understanding that his policy work is for the whole of Janus Digital rather than support for one office. (12:24, 12:36)
+  - Not settled: The chair closed the discussion on capacity grounds and redirected it to a forthcoming tooling policy and a curated resource list. Euclid's narrower ask — short-cuts inside tools his office already uses, such as a Fireflies version upgrade — was never separately answered, and he said twice that the two sides were on different pages. It depends on the written policy saying whether sandbox findings may be shared at all.
 - **Should tool training material be curated from public videos or produced in-house?**
-  - Bonaventure Wong [voice 2 of 2, shared name, unverified] (speaker unconfirmed): There is already a lot of good material on YouTube, so the fastest route is to collect introductory and advanced links per tool instead of producing anything internally. (05:23)
-  - Euclid Wong: Most YouTube creators make tutorials to promote their own consulting businesses, so the content serves their purposes rather than ours; better to take useful parts and build our own version. (05:50, 06:23, 06:32)
-  - Bonaventure Wong [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Rejected producing in-house material outright on capacity grounds and told the group to stay on basic usage of the current tool set instead of expanding scope. (06:00, 06:39)
-  - Agreed: Curate for now. Producing our own was rejected on capacity grounds and the scope was narrowed to basic usage of the existing tools; Euclid's suggestion to rework external content into our own material was not taken up.
-- **Blocked: Keppel's compliance position blocks Janus Digital joining the workshop.** Keppel contracts with Persagy and has no contract with Janus Digital. Blocks [[persagy-janus-transition]].
-- **Blocked.** Two voices share the name Bonaventure Wong in this recording, so none of the tooling-policy statements can be attributed to a person until the Fireflies speaker labels are corrected.
+  - Bonaventure Wong [voice 2 of 2, shared name, unverified] (speaker unconfirmed): There is already a lot of good material on YouTube, so the fastest route is to collect introductory and advanced links per tool — Fireflies and Gemini were the examples — instead of producing anything internally for a company whose task mix is growing. (04:50, 05:18, 05:23)
+  - Euclid Wong: Most people publishing tutorials are doing it for their own purposes, typically to promote a consulting business, so the content serves them rather than Janus Digital. Better to take the useful parts and make a Janus Digital version, or at minimum reduce it to a simple hint plus link. (05:50, 06:04, 06:23, 06:32)
+  - Bonaventure Wong [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Rejected producing in-house material outright on capacity grounds, agreed with Euclid's read of creator motives but declined to act on it, and told the group to stay on basic usage of the current tools rather than expand scope. (06:00, 06:30, 06:39)
+  - Agreed: Curate for now. Producing material in-house was rejected on capacity grounds and the scope was narrowed to basic usage of the current tool set. Euclid's counter — take useful parts of external videos and build a Janus Digital version — was acknowledged but not taken up, and the chair ended the topic rather than answering it.
+- **Blocked: Keppel's compliance position blocks Janus Digital joining the Keppel workshop.** Keppel contracts with Persagy and has no contract with Janus Digital. Blocks [[persagy-janus-transition]]. Owner: [[rosa-wu|Rosa Wu]].
+- **Blocked.** Two voices share the name Bonaventure Wong in this recording, so none of the tooling-policy statements, decisions or positions can be attributed to a person until the Fireflies speaker labels are corrected. Blocks [[group-ai-tooling-policy]].
 
 ## Open questions
 
 - Does Janus Digital take the Hong Kong market itself, or leave it to Persagy? (Rosa Wu)
 - How does Keppel's engagement move from Persagy to Janus Digital when Keppel's contract sits with Persagy? (Rosa Wu)
+- Who owns producing and delivering training on expanded tool usage, now that it has been declared outside the tooling policy role?
 
 ## Fact-check
 
@@ -110,9 +116,9 @@ Claims from the meeting, checked against primary sources and the vault on 6 Nov 
 
 ## External / other-department follow-ups
 
-- [ ] **Publish the group AI tooling policy naming the approved tools.** Euclid's whole line of questioning came from not knowing which tools he may use or how far he may go with them; the handbook entry is what settles that for every office. Owner: [[michael-bruck|Michael Bruck]] (not certain).
-- [ ] **Draft the topic list for the Keppel cooperation and white-label workshop.** Keppel will only discuss cooperation and the white-label model in a separate workshop with the right person, and the appointment cannot be made until there is an agenda to put to them. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Book the Keppel cooperation workshop alongside the operations workshop.** Keppel wants its operations workshop kept on the operation site and a separate session for cooperation, so running the two together is the only way to get the commercial conversation in without a second trip. Owner: [[rosa-wu|Rosa Wu]].
+- [ ] **Publish the group AI tooling policy naming the approved tools.** Euclid's entire line of questioning came from not knowing which tools he may use or how far he may go with them. The handbook entry is what settles that for every office and ends the ad-hoc requests. Owner: [[michael-bruck|Michael Bruck]] (not certain).
+- [ ] **Draft the topic list for the Keppel cooperation and white-label workshop.** Keppel will only discuss cooperation and the white-label model in a separate workshop with the right person, and asked Janus Digital for an agenda; the appointment cannot be made until there is one. Owner: [[rosa-wu|Rosa Wu]] (not certain). Due Tue 6 Jan.
+- [ ] **Book the Keppel cooperation workshop alongside the operations workshop.** Keppel wants its operations workshop kept on the operation site and a separate session for cooperation, so running the two together is the only way to get the commercial conversation in without a second trip. Owner: [[rosa-wu|Rosa Wu]]. Due Wed 7 Jan.
 
 ## Transcript
 
@@ -120,27 +126,42 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related
 
-- Project: [[group-ai-tooling-policy]] — the policy being written is the main subject of the first ten minutes
+- Project: [[group-ai-tooling-policy]] — the policy being written is the subject of the first ten minutes
 - Project: [[persagy-janus-transition]] — Keppel's contract sits with Persagy and the transfer route to Janus Digital was raised as unresolved
-- Project: [[white-label-programme]] — Keppel wants a separate workshop to discuss the cooperation and white-label model
+- Project: [[white-label-programme]] — Keppel wants a separate workshop to discuss cooperation and the white-label model
 - Vendor: [[keppel]] — client account discussed for the last five minutes: letter comments, compliance and two workshops
-- Vendor: [[persagy]] — holds the Keppel contract and the territory split is to be agreed with them
-- Vendor: [[fireflies]] — the mandated recording tool and the running example throughout the tooling discussion
+- Vendor: [[persagy]] — holds the Keppel contract and is the counterparty to the territory split
+- Vendor: [[fireflies]] — mandated recording tool and the baseline nobody switches away from locally
 - Vendor: [[gemini]] — example tool for the curated resource collection
-- Person: [[dr-jiang]] — named as running the China all-staff town hall in Beijing that day
+- Vendor: [[youtube]] — proposed source of the curated tool training material
+- Person: [[michael-bruck]] — named in the third person as the person testing tools and writing the group tooling policy; not a labelled speaker
 - Person: [[dr-john]] — named as the counterpart an agreement on the Hong Kong market is needed with
 
 ## Tool mentions
 
-- [[fireflies]] — named as the mandated recording tool and the baseline nobody switches away from locally
-- [[gemini]] — used as the worked example of a tool people can start on immediately but need tips for
-- [[youtube]] — proposed as the source of curated tool training material instead of in-house content
+- [[fireflies]] — the mandated recording tool and the running example throughout the tooling argument
+- [[gemini]] — worked example of a tool people can start on immediately but need tips for
+- [[youtube]] — proposed source of curated tool training material instead of in-house content
 
 ## People review
 
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
+- Bonaventure Wong: Fireflies gives this name to more than one voice; currently `bonaventure-wong`. Fireflies label matches the page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - Bonaventure Wong: Fireflies gives this name to more than one voice; currently `bonaventure-wong`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.86
+- Rationale: The reparse fixed the people-binding fault this fire was queued for: no bonaventure-wong-voice-1/2 pseudo-person survives on the page, in frontmatter, or as a people/ file, and the merged-voice material is correctly left unattributed with a people-review surface pointing the curator at Fireflies. Coverage of the transcript is honest (partial, with the 09:00-51:00 one-sided stretch and the 42:33 Dr. T / 30% exchange correctly dropped as unreconstructable rather than guessed). All linked decisions/projects/vendors/questions already exist and already carry this meeting as a source. One small repair remains: the fourth decision bullet and the frontmatter decisions list are missing a link to an existing decision page that already cites this meeting.
+- Transcript coverage: partial
+- Applied:
+  - linked decisions/tool-expansion-training-sits-outside-the-policy-role.md to sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md
+- Recommended knowledge updates:
+  - link_only: decisions/tool-expansion-training-sits-outside-the-policy-role (0.85)
+- Rejected noise:
+  - decision: Correctly kept as context inside the long-horizon territory-split item rather than a standalone decision; only one side of the surrounding exchange is audible so the full reasoning is not recoverable. No change needed.
+  - finding: Correctly omitted: only Rosa's side is audible, the counterparty and full subject cannot be established, and promoting a guess would misattribute a commercial term. No change needed.

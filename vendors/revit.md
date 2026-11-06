@@ -6,7 +6,7 @@ created: 2026-09-15
 updated: 2026-09-15
 status: active
 confidence: low
-sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-07-30-platform-delivery-team-role-definitions, 2026-09-14-ceo-roundtable, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-07-22-delivery-team-ecosystem-role-map]
+sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-07-30-platform-delivery-team-role-definitions, 2026-09-14-ceo-roundtable, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, 2026-09-14-p-to-j-transition-ceo-weekly-meeting, 2026-09-08-ceo-platform-bim-productisation-strategy, 2026-07-22-delivery-team-ecosystem-role-map, 2026-10-27-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting|2026-09-14-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-09-14-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy|2026-09-08-ceo-platform-bim-productisation-strategy]] — `sources/meetings/2026-09-08-ceo-platform-bim-productisation-strategy.md`
 - [[sources/meetings/2026-07-22-delivery-team-ecosystem-role-map|2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
+- [[sources/meetings/2026-10-27-ceo-roundtable|2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`

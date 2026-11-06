@@ -7,7 +7,7 @@ updated: 2026-09-30
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-07-advisor-market-contingency-tech-org-design]
+sources: [2026-04-07-advisor-market-contingency-tech-org-design, 2026-10-27-ceo-roundtable]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -43,6 +43,7 @@ As of 2026-04-07, described as a completed worked example: the second-generation
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design|2026-04-07-advisor-market-contingency-tech-org-design]] — `sources/meetings/2026-04-07-advisor-market-contingency-tech-org-design.md`
+- [[sources/meetings/2026-10-27-ceo-roundtable|2026-10-27-ceo-roundtable]] — `sources/meetings/2026-10-27-ceo-roundtable.md`
 
 ---
 

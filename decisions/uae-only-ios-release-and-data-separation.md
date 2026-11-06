@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: euclid-wong
 decided_by: euclid-wong
-sources: [2025-11-25-janus-digital-group-meeting]
+sources: [2025-11-25-janus-digital-group-meeting, 2026-10-27-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,3 +39,4 @@ App Store provenance and data residency are both at stake, and VPN-based uploads
 ## Sources
 
 - [[sources/meetings/2025-11-25-janus-digital-group-meeting|2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
+- [[sources/meetings/2026-10-27-ai-native-ceo|2026-10-27-ai-native-ceo]] — `sources/meetings/2026-10-27-ai-native-ceo.md`

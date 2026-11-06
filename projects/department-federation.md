@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-05-12-ai-native-ceo]
+sources: [2026-07-20-it-ops-security-device-fleet-monday-upgrade, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-08-11-ceo-ai-office-operating-model-sync, 2026-05-12-ai-native-ceo, 2026-10-27-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,3 +47,4 @@ As of 2026-08-11, active. On 2026-05-12 Michael Bruck described the federation/m
 - [[sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault|2026-07-06-ai-native-ceo-alexandria-knowledge-vault]] — `sources/meetings/2026-07-06-ai-native-ceo-alexandria-knowledge-vault.md`
 - [[sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync|2026-08-11-ceo-ai-office-operating-model-sync]] — `sources/meetings/2026-08-11-ceo-ai-office-operating-model-sync.md`
 - [[sources/meetings/2026-05-12-ai-native-ceo|2026-05-12-ai-native-ceo]] — `sources/meetings/2026-05-12-ai-native-ceo.md`
+- [[sources/meetings/2026-10-27-ai-native-ceo|2026-10-27-ai-native-ceo]] — `sources/meetings/2026-10-27-ai-native-ceo.md`
