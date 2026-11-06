@@ -25,6 +25,6 @@ _Extracted from `Downloads/Compliance_Capital_Advantage.pdf` on 2026-06-04._
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-compliance-capital-advantage.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

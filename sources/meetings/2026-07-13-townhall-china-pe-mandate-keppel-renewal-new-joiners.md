@@ -29,6 +29,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: e571810881ceed18
 related: [keppel]
+reparse_requested: people-labels
 digest_body_sha: 32afc444d1dcff39
 ---
 

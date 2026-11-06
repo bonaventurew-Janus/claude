@@ -3,11 +3,11 @@ type: vendor
 title: Kuo Family International
 slug: kuo-family-international
 created: 2026-09-01
-updated: 2026-09-01
+updated: 2026-11-06
 status: active
 confidence: low
-sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-02-poc-journey-costing-and-questionnaire-review]
-related: []
+sources: [2026-09-01-finance-cashflow-fundraising-entity-setup, 2026-09-02-poc-journey-costing-and-questionnaire-review, 2026-09-03-kuo-international-second-meeting]
+related: [janus-digital-singapore]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]

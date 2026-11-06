@@ -27,7 +27,7 @@ original_title: "Delivery Team Collaboration Jul 22, 02:06 PM"
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 2e81d6819bfada7d
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_version: 1
 meeting_qa_score: 0.9
 meeting_qa_status: pass

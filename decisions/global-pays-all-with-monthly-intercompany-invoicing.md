@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: [airwallex]
+related: [airwallex, transfer-pricing]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -34,6 +34,12 @@ reparse_requested: people-labels
 related: [changi-airport]
 fact_checked_at: 2026-11-05
 fact_checked_claims: 8
+meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_count: 3
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.85
 digest_body_sha: c8784ee587a92b89
 ---
 
@@ -178,3 +184,17 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.85
+- Rationale: The digest is thorough and matches the full 1794-line transcript closely; its refusal to bind any statement to a named person is correct given Fireflies collapsed five attendees onto two labels (one a shared Dubai room account carrying a senior, self-described 'global officer' voice, the other a 'Joyce Woo' label that itself carries a third-person reference to Joyce). All six decisions are genuine durable choices, not disguised actions; the two blockers were correctly kept as blockers rather than manufactured into questions; lessons and the new vendor/concept links already created from this meeting (carbon-commitments-stall-where-brand-and-capital-split, real-time-noi-reporting, reit-poc-lighthouse) are well evidenced. The remaining work is vault-linking hygiene: confirm the existing 'Jon Austin' person stub covers this meeting's jona@ attendee, flag an Andrew-Soane confusion risk on the departed-approver action item (echoing the exact issue #87 failure mode), and attach the recurring first-name-only OUE contacts (Jordan, Isaac, Austin) to the existing open question about OUE people rather than letting them re-appear as a fresh mystery each meeting. Checked the newly delivered known-names.txt against every misheard term the parser flagged (ISG/ASG/IHD for IHG, 'Shanghai Airport Group', 'Plaudit'); none has an exact match or a curator-confirmed alternate spelling in that file, so all three are correctly left as heard and the parser's context-based inferences should not be treated as confirmed.
+- Transcript coverage: full
+- Recommended knowledge updates:
+  - enrich_existing: people/jon-a (0.7)
+  - link_only: vendors/oue (0.75)
+  - enrich_existing: questions/ingest-2026-09-06-1700-oue-kuo-people-and-pipeline-claims (0.6)
+- Review required:
+  - person_merge: people/andrew-soane.md - The AI-maintained engagement canvas names a departed approver referred to only as 'Andrew' on the OUE/operator side ('It mentioned Andrew has to sign off and everything else because he doesn't exist anymore', 23:39-23:47; reiterated at 81:56). No surname is spoken and no page_action in this manifest binds him to any page, but the vault's roster includes multiple Andrews, including Janus's own active CMO Andrew Soane. This is exactly the issue #87 failure pattern (a guest/counterparty-side Andrew mistaken for an internal Andrew): a curator correcting the engagement canvas must not substitute Andrew Soane for this departed external contact — the context (departed from the counterparty org, sign-off role on an external deal) makes clear they are not the same person.
+  - ambiguous_source: people/joyce-woo.md - Confirming the meeting's own disclosure: the Fireflies 'Joyce Woo' voice label carries more than one speaker (at 22:37 the line under that label is 'And Joyce said we are going to have a meeting', referring to Joyce in the third person). No statement under this label should be attributed to joyce-woo until Fireflies speaker labels are corrected or a curator hand-reconciles the transcript.
+  - ambiguous_source: jdg-cr02 DXB Office room account - This shared Dubai conference-room label carries the large majority of the meeting's audio, including at least one senior voice who self-describes as 'a global officer' (30:28), and plainly covers multiple attendees. No decision, action item, or finding carried under this label should be bound to a specific named attendee (including bonaventure-wong) without a curator confirming who was actually speaking.

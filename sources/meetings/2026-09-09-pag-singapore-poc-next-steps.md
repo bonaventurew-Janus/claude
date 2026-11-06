@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 4f393e31d3451898
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_score: 0.82

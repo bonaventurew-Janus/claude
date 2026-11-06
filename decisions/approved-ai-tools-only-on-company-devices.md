@@ -3,18 +3,17 @@ type: decision
 title: Only approved AI tools on company devices
 slug: approved-ai-tools-only-on-company-devices
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
-related: []
+related: [ai-tool-selection-centralised-in-ai-office, tool-evaluation-gate-before-adoption]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Only approved AI tools on company devices
 
 ## Decision

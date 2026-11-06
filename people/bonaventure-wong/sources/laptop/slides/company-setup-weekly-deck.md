@@ -1008,6 +1008,6 @@ Company Setup in a Box - Singapore Template v1.0
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

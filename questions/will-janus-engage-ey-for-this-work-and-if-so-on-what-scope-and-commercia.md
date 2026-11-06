@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:30.437326+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-27-ey-uae-tax-structuring-intro-call]
-related: []
+related: [transfer-pricing]
 ---
 
 # Will Janus engage EY for this work, and if so on what scope and commercial terms?

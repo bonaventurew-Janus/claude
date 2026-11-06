@@ -8,8 +8,8 @@ audience: department
 captured_at: "2026-09-27T13:17:27.013353+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
-sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo.md, sources/meetings/2026-06-08-ai-native-ceo.md]
-related: [2026-06-08-ai-native-ceo, 2026-06-08-ai-native-ceo, fireflies]
+sources: [2026-06-08-ai-native-ceo, sources/meetings/2026-06-08-ai-native-ceo.md]
+related: [2026-06-08-ai-native-ceo, fireflies]
 ---
 
 # Who actually spoke the Dubai-side contributions in this recording - Jehad Altoutou or Michael Bruck?

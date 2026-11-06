@@ -6,7 +6,7 @@ created: 2026-06-03
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-06-03-singapore-mas-pathfin-ai-programme]
+sources: [2026-06-03-singapore-mas-pathfin-ai-programme, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,6 +46,7 @@ Because Hong Leong has holdings across multiple markets, Janus's own "one partne
 
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
 
 ---
 

@@ -27,7 +27,7 @@ original_title: Call with Christophe Wai / Bonaventure Wong
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 086e65d4d564c91d
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
@@ -113,8 +113,6 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Quality score: 0.93
 - Rationale: The v5 re-parse and its already-applied vault state (decisions, action items, lesson, questions, concepts, vendor stubs) check out against the raw transcript line by line: the Speakers line is only Bonaventure Wong and Christophe Lai Wai, Michael Bruck is referred to only in the third person ('I'll get Michael also talk to you, who's our head of our AI office') and was correctly dropped from attendees to related[], Theresa Wong is correctly excluded despite being a calendar invitee, audience=department is correct (routine external BD call, no board/investor/legal/personnel content), and all three surviving action items are explicit first-person commitments with owner+object+outcome. The only gap is a stale, generic person stub that should be enriched now that the transcript gives a clear role.
 - Transcript coverage: full
-- Applied:
-  - linked people/christophe-lai-wai.md to sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md
 - Recommended knowledge updates:
   - enrich_existing: people/christophe-lai-wai (0.9)
 - Review required:

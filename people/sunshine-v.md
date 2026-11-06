@@ -3,7 +3,7 @@ type: person
 title: Sunshine Vundisa
 slug: sunshine-v
 created: 2026-03-02
-updated: 2026-09-28
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: active
 confidence: medium
@@ -15,23 +15,32 @@ person_status: internal
 employee_id:
 aliases: [Sunshine Vundisa, sunshine janusd, sunshine-janusd, sunshinev@janusd.com, sunshinev janusd com, sunshinev-janusd-com]
 merged_from: [sunshinev-janusd-com]
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: 4434a38a5c4a1204
 ---
+
 # Sunshine Vundisa
 
 ## Overview
 
+Sunshine Vundisa is an internal Janus Digital employee working in administrative/HR support for the Office of the CEO. As of 2026-08-31, she is a near-constant presence across company-wide and Office-of-CEO townhalls and hiring interviews, functioning as a recruitment and executive-admin support contact rather than a commercial or technical lead.
 
 ## Role
 
-Executive Assistant — Executive Office department. Attends hiring interviews and townhall meetings as administrative support.
+Executive/administrative support within the Office of the CEO, with an HR-adjacent recruitment function. She co-attends first-round hiring interviews alongside HR's [[mariam-mahmood]] — for example the 2026-05-01 Associate Investment Manager interview (candidate Alwyn Zaw) and the 2026-04-21 Associate Investment Banker interview (candidate Wayne Ang) — consistent with a recruitment-support or interview-coordination role. She is also named, together with [[wissam-e]], as one of the two HR-side Slack contacts staff are directed to for administrative process questions: the 2026-08-11 CTO update has Bonaventure Wong telling a colleague needing a travel-and-expense policy ahead of a Singapore trip to "go to Wisam and Sunshine."
 
 ## Context
 
-Internal Janus employee. Dubai-based EA referenced across interviews, townhalls, and admin support meetings.
+Sunshine attends nearly every captured company-wide and Office-of-CEO townhall between May and August 2026, suggesting she is a fixture of the executive-office support layer rather than a participant in commercial, technical, or strategy discussion. In the 2026-07-10 CEO-SG weekly roundtable, the summary notes that she was "pressing for an answer on whether the board has granted [[joyce-woo]] signing authority," indicating she tracks and chases governance/administrative approvals on behalf of the executive office. In the 2026-08-06 HR recruitment/compensation-alignment meeting, she is used as the worked example for how a below-C-suite employee participates in the company's phantom-share scheme, implying she herself holds or is eligible for phantom-share equity as a non-C-suite employee.
+
+Her office location is not explicitly confirmed in the available sources; she appears as a separate attendee alongside the Dubai conference-room device in several townhalls, which is suggestive of a Dubai base but not stated outright.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[mariam-mahmood]] — HR counterpart she co-attends hiring interviews with.
+- [[wissam-e]] — paired with her as the other HR/admin Slack contact for staff process questions.
+- [[joyce-woo]] — subject of the signing-authority question she chased on the executive office's behalf.
+- [[bonaventure-wong]] — CEO; directs staff to Sunshine for HR/admin needs.
 
 ## Sources
 

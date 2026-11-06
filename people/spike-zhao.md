@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff]
+sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -50,6 +50,7 @@ Spike shows up as an internal delivery/modelling specialist that [[lysander-liu]
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[2026-07-22-delivery-team-ecosystem-role-map]] — `sources/meetings/2026-07-22-delivery-team-ecosystem-role-map.md`
 - [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
+- [[2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
 
 ---
 

@@ -24,6 +24,6 @@ _Extracted from `Downloads/Janus Slack Download/JD - Senior Manager, Cloud Opera
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-senior-manager-cloud-operations-devops-technology-transfer-1.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

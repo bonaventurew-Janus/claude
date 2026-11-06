@@ -596,6 +596,6 @@ A pack that tells the founder exactly how long they have — and what to do abou
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

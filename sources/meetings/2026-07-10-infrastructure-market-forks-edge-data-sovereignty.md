@@ -28,6 +28,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 857195bfc04904b2
 related: [data-sovereignty]
+reparse_requested: people-labels
 digest_body_sha: 0622707563c79f70
 ---
 

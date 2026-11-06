@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:18.769201+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: []
+related: [transfer-pricing]
 ---
 
 # How should the global ESOP framework and the inter-market transfer-pricing arrangement be structured?

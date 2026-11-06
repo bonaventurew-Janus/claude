@@ -9,9 +9,9 @@ captured_at: "2026-09-26T08:27:59.686710+00:00"
 captured_by: bonaventure-wong
 raised_by: fawad-mahmood
 sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]
-related: [iso-programme]
+related: [iso-programme, iso-mandate-scoped-to-internal-process-and-agents-not-certification]
+updated: 2026-11-06
 ---
-
 # How will Janus maintain consistent quality and standard conformance as it scales into many countries with different local requirements, clients and objectives?
 
 ## Context

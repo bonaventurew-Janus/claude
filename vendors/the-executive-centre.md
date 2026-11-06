@@ -6,7 +6,7 @@ created: 2026-06-04
 audience: department
 sensitivity: dept
 stub: false
-sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
+sources: [2025-11-28-singapore-market-entry-investor-plan, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-03-05-singapore-office-search-entity-setup-investor-deck, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 captured_by: bonaventure-wong
 status: active
 confidence: 0.5
@@ -22,3 +22,4 @@ It surfaced as one of two shortlisted office options (alongside [[wework]]) duri
 - [[sources/meetings/2025-11-28-singapore-market-entry-investor-plan|2025-11-28-singapore-market-entry-investor-plan]] — `sources/meetings/2025-11-28-singapore-market-entry-investor-plan.md`
 - [[sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel|2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
 - [[sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck|2026-03-05-singapore-office-search-entity-setup-investor-deck]] — `sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md`
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`

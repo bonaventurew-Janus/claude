@@ -3,18 +3,17 @@ type: decision
 title: Charge the recurring POC fee to a client credit card every month rather than invoice it
 slug: charge-recurring-poc-fees-to-a-client-credit-card
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: jdg-cr02
 decided_by: jdg-cr02
 sources: [2026-11-04-cto-update-persagy-source-handover-engineering-budget]
-related: []
+related: [bill-monthly-cogs-to-a-client-credit-card]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Charge the recurring POC fee to a client credit card every month rather than invoice it
 
 ## Decision

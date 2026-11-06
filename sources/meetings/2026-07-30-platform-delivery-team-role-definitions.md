@@ -30,6 +30,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
+reparse_requested: people-labels
 digest_body_sha: 0835c0afd2cdb2fb
 ---
 

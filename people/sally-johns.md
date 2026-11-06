@@ -9,8 +9,8 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-03-05-patrimium-family-office-partner-pitch]
-related: []
+sources: [2026-03-05-patrimium-family-office-partner-pitch, sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md]
+related: [2026-03-05-patrimium-family-office-partner-pitch]
 audience: department
 captured_by: bonaventure-wong
 person_status: unknown

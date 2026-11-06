@@ -3,7 +3,7 @@ type: pulse
 title: "October 2026 — Office of CEO"
 slug: 2026-10-october
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-06
 period: 2026-10
 period_start: 2026-10-01
 period_end: 2026-10-31
@@ -15,17 +15,17 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 22
-decisions_count: 35
-meetings_count: 12
-meeting_hours: 10.7
-outputs_count: 17
+decisions_count: 51
+meetings_count: 14
+meeting_hours: 12.7
+outputs_count: 19
 generated_by: janus-brain
 ---
 
 # October 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **12** meetings (10.7 h) · **35** decisions (18 with no recorded decider) · **17** outputs · **22** highlights across 3 weekly report(s)
+> **14** meetings (12.7 h) · **51** decisions (20 with no recorded decider) · **19** outputs · **22** highlights across 3 weekly report(s)
 
 ## Week by week
 
@@ -33,13 +33,13 @@ generated_by: janus-brain
 | --- | --- | --- | --- | --- |
 | 28 Sep – 4 Oct | 6 | 21 | 9 | [[2026-09-28 - Week 40\|Week 40]] |
 | 5 Oct – 11 Oct | 1 | 5 | 2 | [[2026-10-05 - Week 41\|Week 41]] |
-| 26 Oct – 1 Nov | 5 | 9 | 6 | [[2026-10-26 - Week 44\|Week 44]] |
+| 26 Oct – 1 Nov | 7 | 25 | 8 | [[2026-10-26 - Week 44\|Week 44]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 12 (10.7 h) | 15 | 17 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 14 (12.7 h) | 25 | 19 |
 | [[joyce-woo\|Joyce Woo]] | 3 | 6 (7.1 h) | 0 | 0 |
 
 ## Highlights
@@ -242,7 +242,9 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 - [[outcome-based-pilots-unlock-capex-frozen-accounts|Outcome-based, vendor-funded pilots unlock capex-frozen real estate accounts]] — lesson
 - [[role-brief-before-recruiter-engagement|Write the role brief before engaging a recruiter]] — lesson
 - [[outcome-based-pricing-dissolves-budget-objection|Outcome-based pricing dissolves the budget objection]] — lesson
+- [[review-capacity-caps-learning-content-production|Review capacity, not authoring speed, sets the ceiling on learning-content production]] — lesson
 - [[replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] — lesson
+- [[prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] — lesson
 - [[prompt-cache-stability-in-agent-harnesses|Treat prompt-cache stability as a first-class harness constraint]] — lesson
 - [[durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] — lesson
 - [[local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] — lesson

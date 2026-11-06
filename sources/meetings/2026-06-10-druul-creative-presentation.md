@@ -31,7 +31,7 @@ meeting_qa_score: 0.88
 meeting_qa_blocked_on: person_merge
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_blocked_count: 1
 related: [druul-creative, janus-digital-rebrand]
 digest_body_sha: ecc1a20de8679f78

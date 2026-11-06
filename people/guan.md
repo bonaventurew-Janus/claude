@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-05-12-singapore-ceo, 2026-05-05-singapore-market, 2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-06-singapore, 2026-09-26-guan-ong-singapore-investment-catch-up]
+sources: [2026-05-12-singapore-ceo, 2026-05-05-singapore-market, 2026-07-17-singapore-weekly-meeting, 2026-05-18-marketing-ceo, 2026-05-06-singapore, 2026-09-26-guan-ong-singapore-investment-catch-up, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,5 @@ As of 2026-07-17, Guan is a prospective investor in Janus's ~US$5M Singapore fun
 - [[2026-05-06-singapore]] — `sources/meetings/2026-05-06-singapore.md`
   - Evidence: fs Bonaventure Wong on her 2.5-hour dinner with a prospective Singapore investor, Guang ('Guan'), who is interested and wants an active role rather than a passive stake. Guang rais
 - [[2026-09-26-guan-ong-singapore-investment-catch-up]] — `sources/meetings/2026-09-26-guan-ong-singapore-investment-catch-up.md`
+- [[2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
+  - Evidence: fee share tied to Keppel's own management-fee KPIs. Joyce opens the Singapore raise with Guan, Bijun and the Hong Leong contact and expects the initial US$5M to come easily, with a

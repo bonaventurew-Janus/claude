@@ -9,7 +9,7 @@ captured_at: "2026-09-25T08:21:13.108169+00:00"
 captured_by: bonaventure-wong
 raised_by:
 sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
-related: []
+related: [transfer-pricing]
 people_review: pending
 ---
 

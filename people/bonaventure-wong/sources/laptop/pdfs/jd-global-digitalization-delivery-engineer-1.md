@@ -24,6 +24,6 @@ _Extracted from `Downloads/Janus Slack Download/JD Global Digitalization Deliver
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-global-digitalization-delivery-engineer-1.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

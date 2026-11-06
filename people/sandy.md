@@ -3,7 +3,7 @@ type: person
 title: Sandy
 slug: sandy
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,30 +13,32 @@ sources: [2026-07-27-p-to-j-transition-ceo-weekly]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: ca9216c0e5551d89
 ---
-# Sandy
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Sandy
 
 ## Role
 
-(Title, team, primary department.)
+Not stated in the source. Sandy is named only as the expected sender of a specific email, not by title or function.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Not stated directly. The phrasing used — "Keppel's phase-two POC extension email once Sandy sends it" and "phase two now waits on an extension email from Sandy" — implies Sandy is acting on Keppel's (the client's) side of the proof-of-concept rather than being a Janus team member, but this is an inference from context, not a confirmed affiliation.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+As of 2026-07-27, responsible for sending the extension email that formally carries the [[keppel-poc]] from its closed and paid phase one into a scoped phase two. The Dubai delivery team's next step — responding with how phase two would be built jointly — is gated on Sandy sending that email first.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+External counterparty contact encountered only through this single administrative/commercial step of extending the Keppel POC. No evidence in the source of any direct meeting between Sandy and Janus staff.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[keppel]] — the account whose POC extension Sandy's email concerns
+- [[keppel-poc]] — the proof-of-concept moving from phase one to phase two pending Sandy's email
 
 ## Sources
 

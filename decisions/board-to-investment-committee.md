@@ -3,13 +3,13 @@ type: decision
 title: Reframe audience from board to investment committee
 slug: board-to-investment-committee
 created: 2026-05-20
-updated: 2026-05-20
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
-sources: []
-related: [drop-energy-price-risk-slide, janus-first-persegy-last, unify-deck-look-and-feel]
+sources: [2026-05-20-adia-wanda]
+related: [drop-energy-price-risk-slide, janus-first-persegy-last, unify-deck-look-and-feel, target-investment-committee-not-board]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

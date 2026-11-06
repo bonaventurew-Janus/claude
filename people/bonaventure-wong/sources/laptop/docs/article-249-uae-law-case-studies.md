@@ -1920,6 +1920,6 @@ the face of unprecedented regional hostility.
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

@@ -3,18 +3,17 @@ type: decision
 title: Global-side hires require CEO approval
 slug: ceo-approval-required-for-global-hires
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [recruitment-frozen-outside-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Global-side hires require CEO approval
 
 ## Decision

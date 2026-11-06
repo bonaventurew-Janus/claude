@@ -25,7 +25,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.92
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "person_merge, privacy"
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_version: 1
 ---
 

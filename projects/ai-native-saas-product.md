@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-27-ceo-ai-native-iso-strategy]
+sources: [2026-08-24-ceo-knowledge-platform-commercialization, 2026-04-27-ceo-ai-native-iso-strategy, 2026-01-05-cmo-technology-partner-positioning]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -57,3 +57,4 @@ Build the AI-native operating engine inside Janus itself as the proving ground, 
 
 - [[sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization|2026-08-24-ceo-knowledge-platform-commercialization]] — `sources/meetings/2026-08-24-ceo-knowledge-platform-commercialization.md`
 - [[sources/meetings/2026-04-27-ceo-ai-native-iso-strategy|2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
+- [[sources/meetings/2026-01-05-cmo-technology-partner-positioning|2026-01-05-cmo-technology-partner-positioning]] — `sources/meetings/2026-01-05-cmo-technology-partner-positioning.md`

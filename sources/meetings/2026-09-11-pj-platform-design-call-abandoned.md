@@ -28,13 +28,13 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3, unidentified-bonaventure, unidentified-michael, unidentified-rosa, unidentified-euclid, unidentified-steve]
 people_binding_sha: 2a7038e25c9f396a
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_blocked_count: 2
-digest_body_sha: 297cd8dd9faf8e57
+digest_body_sha: c961d2856b583354
 ---
 
 # PJ-Platform Design (Call Abandoned) — 11 Sep 2026
@@ -42,8 +42,7 @@ digest_body_sha: 297cd8dd9faf8e57
 **Source:** Fireflies recording, 8 minutes, with Speaker 1 (unconfirmed), Speaker 2 (unconfirmed), Speaker 3 (unconfirmed: Michael), Unidentified speaker (unconfirmed: Bonaventure), Unidentified speaker (unconfirmed: Michael), Unidentified speaker (unconfirmed: Rosa), Unidentified speaker (unconfirmed: Euclid) and Unidentified speaker (unconfirmed: Steve). Not yet confirmed: Speaker 1, Speaker 2, Speaker 3, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
-
-The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached. The phrase 'PJ-Platform' is never spoken anywhere in the transcript - it exists only in the calendar title. The opening minutes are an in-room group hunting for two invitees, Steve and Euclid; Euclid is eventually accounted for, but Steve had been unreachable since that morning, so the remote participant concluded there was no reason to run the session without him and told the room to reach him first and then reschedule. Three supporting facts were stated about Steve's absence: HR had also been trying to contact him and was still waiting, his company laptop was still in the office so he could not be working remotely, and he was due to give fingerprints that morning - that last question is asked and the recording ends before any answer. The only other substantive thread was recording hygiene: because several people shared one room device, one participant advised against recording the room through Fireflies and recommended each person record from their own phone app or browser session so the voices can be told apart. The transcript carries only generic Speaker 1 / Speaker 2 / Speaker 3 labels, so nothing said on this call is attributed to a named person in this digest.
+The scheduled PJ-Platform design session never took place; the recording is roughly eight minutes of a call abandoned before any platform or design content was reached. The phrase 'PJ-Platform' is never spoken anywhere in the transcript - it exists only in the calendar title. The opening minutes are an in-room group hunting for two invitees, Steve and Euclid; Euclid is named only this once and is never mentioned again or confirmed located - the exchange immediately pivots to addressing a third participant, Michael. Steve had been unreachable since that morning, so the remote participant concluded there was no reason to run the session without him and told the room to reach him first and then reschedule. Three supporting facts were stated about Steve's absence: HR had also been trying to contact him and was still waiting, his company laptop was still in the office so he could not be working remotely, and he was due to give fingerprints that morning - that last question is asked and the recording ends before any answer. The only other substantive thread was recording hygiene: because several people shared one room device, one participant advised against recording the room through Fireflies and recommended each person record from their own phone app or browser session so the voices can be told apart. The transcript carries only generic Speaker 1 / Speaker 2 / Speaker 3 labels, so nothing said on this call is attributed to a named person in this digest.
 
 ## This week
 

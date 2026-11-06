@@ -3,7 +3,7 @@ type: concept
 slug: vault-maintenance-review
 title: Vault Maintenance Review
 created: 2026-07-20
-updated: 2026-11-02
+updated: 2026-11-06
 captured_by: bonaventure-wong
 audience: department
 sensitivity: dept
@@ -18,66 +18,51 @@ tags: [vault-maintenance, orphan-review, qa]
 This hub keeps unresolved real pages visible to the graph while autonomous maintenance searches for stronger evidence.
 
 ## Pages awaiting evidence
-- [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans/claude-outputs-keppel-dashboard-design-brief.md`
-- [[Clippings/Home]] - `review/orphans/clippings-home.md`
-- [[briefs/janus-architect-subscription-structure]] - `review/orphans/briefs-janus-architect-subscription-structure.md`
-- `config/retired-pages` - `review/orphans/config-retired-pages.md`
-- [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-03-14-reshaping-real-estate-operations-with-agentic-ai-transcript.md`
-- [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-article-249-uae-law-case-studies.md`
-- [[people/bonaventure-wong/sources/laptop/docs/based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build.md`
-- [[people/bonaventure-wong/sources/laptop/docs/calculating-combined-electricity-usage]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-calculating-combined-electricity-usage.md`
-- [[people/bonaventure-wong/sources/laptop/docs/it-support-specialist-problem-solving-test-md]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-it-support-specialist-problem-solving-test-md.md`
-- [[people/bonaventure-wong/sources/laptop/docs/jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-ai-native-video-script]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-ai-native-video-script.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-ai-software-engineer]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-ai-software-engineer.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-associate-investment-banker-reib]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-associate-investment-banker-reib.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-technology-officer-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-chief-technology-officer-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-infrastructure-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-infrastructure-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-it-administration-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-head-of-it-administration-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-human-resource-manager-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-human-resource-manager-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-privacy-policy-combo]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-privacy-policy-combo.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-devops-engineer-jd]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-devops-engineer-jd.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-project-manager-global-delivery-sg]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-senior-project-manager-global-delivery-sg.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-solutions-architect-global-markets-sg]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-solutions-architect-global-markets-sg.md`
-- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-value-realization-business-consultant-vrm-sg-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-value-realization-business-consultant-vrm-sg-1.md`
-- [[people/bonaventure-wong/sources/laptop/docs/reply-for-motcomb-estates]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-reply-for-motcomb-estates.md`
-- [[people/bonaventure-wong/sources/laptop/docs/research-reit-energy-spend]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-research-reit-energy-spend.md`
-- [[people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-singapore-reit-margin-factors-research.md`
-- [[people/bonaventure-wong/sources/laptop/docs/starhill-global-reit-research]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-starhill-global-reit-research.md`
-- [[people/bonaventure-wong/sources/laptop/docs/world-privacy-policy]] - `review/orphans/people-bonaventure-wong-sources-laptop-docs-world-privacy-policy.md`
-- [[people/bonaventure-wong/sources/laptop/html/janus-clo-job-description-2]] - `review/orphans/people-bonaventure-wong-sources-laptop-html-janus-clo-job-description-2.md`
-- [[people/bonaventure-wong/sources/laptop/html/janus-digital-solution-offline]] - `review/orphans/people-bonaventure-wong-sources-laptop-html-janus-digital-solution-offline.md`
-- [[people/bonaventure-wong/sources/laptop/html/noi-transparency-dashboard-standalone]] - `review/orphans/people-bonaventure-wong-sources-laptop-html-noi-transparency-dashboard-standalone.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/406-9770771-5881123-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-406-9770771-5881123-1.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-lh-260305-145637]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-7-seas-lh-260305-145637.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-license-l-3718]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-7-seas-license-l-3718.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-adia-call-briefing-for-persagy.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/agentic-ai-drives-real-asset-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-drives-real-asset-growth.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/agentic-ai-valuation-multiples-research]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-agentic-ai-valuation-multiples-research.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/asset-value-creation-through-compliance]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-asset-value-creation-through-compliance.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-autonomous-intelligence-for-real-assets-1.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-2]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-autonomous-intelligence-for-real-assets-2.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/basic-tax-information-bulletin-free-zone-person-english]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-basic-tax-information-bulletin-free-zone-person-english.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/bim-modeler-jd-docx]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-bim-modeler-jd-docx.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/brainbox-ai-research-and-analysis]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-brainbox-ai-research-and-analysis.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/building-intelligence-evolved]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-building-intelligence-evolved.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/capital-recycling-for-exponential-ai]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-capital-recycling-for-exponential-ai.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/compliance-capital-advantage]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-compliance-capital-advantage.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/cto-jd-janus-digital-docx]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-cto-jd-janus-digital-docx.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/janus-marketing-strategy-2026]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-janus-marketing-strategy-2026.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/jd-global-digitalization-delivery-engineer-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-global-digitalization-delivery-engineer-1.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/jd-senior-manager-cloud-operations-devops-technology-transfer-1]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-senior-manager-cloud-operations-devops-technology-transfer-1.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/jd-solution-architect]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-jd-solution-architect.md`
-- [[people/bonaventure-wong/sources/laptop/pdfs/malaysia-vs-thailand-quick-comparison]] - `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-malaysia-vs-thailand-quick-comparison.md`
-- [[people/bonaventure-wong/sources/laptop/sheets/quotation-topersagy-2servers-202601222324]] - `review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md`
-- [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-company-setup-weekly-deck.md`
-- [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans/people-bonaventure-wong-sources-laptop-slides-startup-monthly-reporting-pack-prerevenue-early-growth.md`
-- [[presentations/how-janus-build-digital-twin]] - `review/orphans/presentations-how-janus-build-digital-twin.md`
-- `presentations/janus-singapore-investor-one-pager` - `review/orphans/presentations-janus-singapore-investor-one-pager.md`
-- [[vendors/dic-2-0]] - `review/orphans/vendors-dic-2-0.md`
-- [[vendors/dubai-innovation-city]] - `review/orphans/vendors-dubai-innovation-city.md`
-- [[vendors/forester]] - `review/orphans/vendors-forester.md`
-- [[vendors/gartner]] - `review/orphans/vendors-gartner.md`
-- [[vendors/harney-company]] - `review/orphans/vendors-harney-company.md`
-- [[vendors/trafalgar-corporate]] - `review/orphans/vendors-trafalgar-corporate.md`
+- [[2026-06-04]] - `review/orphans-index.md`
+- [[Claude outputs/keppel-dashboard-design-brief]] - `review/orphans-index.md`
+- [[Clippings/Home]] - `review/orphans-index.md`
+- [[briefs/janus-architect-subscription-structure]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/03-14-reshaping-real-estate-operations-with-agentic-ai-transcript]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/article-249-uae-law-case-studies]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/based-on-the-latest-available-data-here-is-the-breakdown-of-the-commercial-build]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/calculating-combined-electricity-usage]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/it-support-specialist-problem-solving-test-md]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-ai-software-engineer]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-associate-investment-banker-reib]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-technology-officer-jd]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-head-of-it-administration-jd]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-privacy-policy-combo]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-senior-project-manager-global-delivery-sg]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-solutions-architect-global-markets-sg]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/janus-digital-value-realization-business-consultant-vrm-sg-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/reply-for-motcomb-estates]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/research-reit-energy-spend]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/singapore-reit-margin-factors-research]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/starhill-global-reit-research]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/docs/world-privacy-policy]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/html/janus-clo-job-description-2]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/html/janus-digital-solution-offline]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/406-9770771-5881123-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-lh-260305-145637]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/7-seas-license-l-3718]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/agentic-ai-drives-real-asset-growth]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/asset-value-creation-through-compliance]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/autonomous-intelligence-for-real-assets-2]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/basic-tax-information-bulletin-free-zone-person-english]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/bim-modeler-jd-docx]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/brainbox-ai-research-and-analysis]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/building-intelligence-evolved]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/capital-recycling-for-exponential-ai]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/compliance-capital-advantage]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/jd-global-digitalization-delivery-engineer-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/jd-senior-manager-cloud-operations-devops-technology-transfer-1]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/jd-solution-architect]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/pdfs/malaysia-vs-thailand-quick-comparison]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/sheets/quotation-topersagy-2servers-202601222324]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/slides/company-setup-weekly-deck]] - `review/orphans-index.md`
+- [[people/bonaventure-wong/sources/laptop/slides/startup-monthly-reporting-pack-prerevenue-early-growth]] - `review/orphans-index.md`
+- `presentations/janus-singapore-investor-one-pager` - `review/orphans-index.md`
+- [[vendors/dic-2-0]] - `review/orphans-index.md`
+- [[vendors/forester]] - `review/orphans-index.md`
+- [[vendors/harney-company]] - `review/orphans-index.md`

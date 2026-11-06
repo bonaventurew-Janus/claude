@@ -87,6 +87,6 @@ _Extracted from `Downloads/Janus Slack Download/Quotation-toPersagy-2Servers-202
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-sheets-quotation-topersagy-2servers-202601222324.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

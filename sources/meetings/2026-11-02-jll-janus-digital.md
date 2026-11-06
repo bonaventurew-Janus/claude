@@ -31,6 +31,12 @@ merged_speaker_ids: [Fitchett James]
 people_binding_sha: d2b88af25ac9a9e1
 fact_checked_at: 2026-11-04
 fact_checked_claims: 10
+meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_version: 1
+meeting_qa_blocked_on: "ambiguous_source, person_merge"
+meeting_qa_blocked_count: 2
+meeting_qa_status: awaiting-curator
+meeting_qa_score: 0.82
 digest_body_sha: 8cf3e3149d85f2cd
 ---
 
@@ -151,3 +157,18 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email zhang.az.2@pg.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Meeting QA Enrichment
+- Status: revise
+- Quality score: 0.82
+- Rationale: Read the complete 1180-line transcript end to end; the digest's content coverage is accurate and thorough, and its refusal to attribute anything is the right call given an even sharper merge problem than usual: Fireflies collapsed the Janus Digital presenter and the actual external JLL technology lead (james.fitchett@jll.com) onto a single shared label, 'Fitchett, James', so the label does not even reliably indicate which side of the deal is speaking. The sole decision, four action items, and open questions all pass the durability bar, and noise rejection (small talk, unconfirmed site selection, pleasantries) is appropriate. The revisions here are duplicate-prevention and identity hygiene: the funded-PoC decision and the JLL-decision-chain finding both restate commercial/sales patterns the vault already holds as standalone lessons from an earlier meeting, and the parser's own hypothesis that zhang.az.2@pg.com may be the same person as avril.zhang@jll.cn never made it into the meeting's formal people-review surface. Checked known-names.txt against every misheard term flagged ('Brooklyn's', 'James Burcheck', 'Xiao Dan', 'Mobidala'); none has an exact match or curator-confirmed alternate spelling in that file (the closest is 'Mubadala' as an existing org, but 'Mobidala' is not a listed alternate for it), so all four remain correctly unresolved and unbound rather than guessed.
+- Transcript coverage: full
+- Applied:
+  - linked vendors/jll.md to sources/meetings/2026-11-02-jll-janus-digital.md
+- Recommended knowledge updates:
+  - link_only: vendors/jll (0.8)
+  - enrich_existing: lessons/real-estate-technology-officer-is-sponsor-not-buyer (0.7)
+  - enrich_existing: lessons/outcome-based-pilots-unlock-capex-frozen-accounts (0.6)
+- Review required:
+  - ambiguous_source: people/fitchett-james.md (or wherever the JLL attendee stub lands) - The Fireflies label 'Fitchett, James' covers two clearly opposite-side voices in this call, not two unidentified people on the same side as in a typical merge: voice 1 is unmistakably the Janus Digital presenter (pitches 'our model', 'we'll Pay for the PoC', directs Rosa Wu and 'Joseph' to share screens) and voice 2 is unmistakably the external JLL technology lead (james.fitchett@jll.com; 'we've had the png relationship for 23 years', 'I sit across globally for technology'). A curator fixing this canvas must not attribute any of voice 1's sales-pitch lines to the external JLL contact james-fitchett, and must not attribute voice 2's commitments (reading the pack, briefing Xiao Dan and Nick, checking P&G infosec) to any internal Janus Digital staff member. This is a higher-stakes mislabeling than the usual shared-name merge and should be prioritised for Fireflies correction.
+  - person_merge: people/avril-zhang.md (or zhang-avril-non-pg) vs zhang.az.2@pg.com - The parser's own digest-quality notes raise, but never formally surface in the meeting's People Review section, the hypothesis that zhang.az.2@pg.com (a P&G attendee address) may be the same person as avril.zhang@jll.cn (whose Teams label itself carries a '[Non-PG]' tag, consistent with joining via a P&G guest account). Nothing in the transcript confirms this. A curator should confirm or reject the merge before any page conflates the two; until then they should remain two separate unresolved attendees, and this hypothesis should not be lost by living only inside internal digest JSON.

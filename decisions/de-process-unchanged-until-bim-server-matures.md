@@ -3,13 +3,13 @@ type: decision
 title: Digitalization Engineer process stays unchanged until the in-house BIM engine matures
 slug: de-process-unchanged-until-bim-server-matures
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+related: [delivery-role-map-drops-sister-company-block]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

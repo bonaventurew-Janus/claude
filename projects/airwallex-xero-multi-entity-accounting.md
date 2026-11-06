@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md, 2026-05-18-townhall-beijing-term-sheet-data-rating]
+sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]
 audience: department
 captured_by: bonaventure-wong
@@ -50,6 +50,7 @@ Make Janus Digital's multi-entity accounting — Janus Global/UAE, Janus Digital
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
 
 ---
 

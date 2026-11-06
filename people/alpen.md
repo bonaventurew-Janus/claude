@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Alpan, alpan]
-sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2025-11-17-janus-digital-group-meeting, ceo-strategic-briefing-pptx]
+sources: [2026-07-06-ai-native-ceo-alexandria-knowledge-vault, 2026-01-05-janus-digital-2026-kickoff-strategy-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-12-02-janus-digital-global-singapore-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2025-11-17-janus-digital-group-meeting, ceo-strategic-briefing-pptx, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -55,6 +55,8 @@ Janus was preparing to issue Alpen's formal offer as of 2025-11-25, with Rixos e
 - [[2025-11-17-janus-digital-group-meeting]] — `sources/meetings/2025-11-17-janus-digital-group-meeting.md`
 - [[ceo-strategic-briefing-pptx]] — `people/bonaventure-wong/sources/laptop/pdfs/ceo-strategic-briefing-pptx.md`
   - Evidence: port team Execute client projects with local expertise ONBOARDING STRATEGY Joyce & Alpan: Feb/March Start Their onboarding will trigger deeper discussions regarding Singapore-ba
+- [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
+  - Evidence: e rather than to a local market entity, because he is not yet settled in a country, while Alpen goes to the UAE subsidiary and Joyce Woo to the Singapore office. See [[rotation-hir
 
 ## Merged Identity Notes
 

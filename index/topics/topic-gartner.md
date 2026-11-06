@@ -2,7 +2,7 @@
 type: index
 title: "Gartner"
 slug: topic-gartner
-created: 2026-10-21
+created: 2026-11-06
 generated_by: janus-brain
 ---
 
@@ -24,7 +24,3 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Open questions
 
 - [[questions/what-single-format-lets-a-salesperson-recite-the-differentiation-almost|What single format lets a salesperson recite the differentiation almost verbatim]] · open · 2026-09-11
-
-## Related subjects
-
-[[index/topics/topic-vault-maintenance-review|Vault Maintenance Review]]

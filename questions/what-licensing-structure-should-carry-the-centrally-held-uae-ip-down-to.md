@@ -9,7 +9,7 @@ captured_at: "2026-09-26T08:27:30.436326+00:00"
 captured_by: bonaventure-wong
 raised_by: gianmaria-favaloro
 sources: [2026-03-27-ey-uae-tax-structuring-intro-call]
-related: []
+related: [transfer-pricing]
 ---
 
 # What licensing structure should carry the centrally held UAE IP down to roughly ten market subsidiaries that each have their own investors, and how should the licence fees be priced?

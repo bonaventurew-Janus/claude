@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-myjwoo, unidentified-spikez]
 merged_speaker_ids: [jdg-cr03 DXB Office (jdg-cr03@janusd.com)]
 people_binding_sha: 9d994f4cc872f919
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_blocked_count: 8
 meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator

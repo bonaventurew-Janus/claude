@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
-related: []
+related: [transfer-pricing]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

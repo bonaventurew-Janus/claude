@@ -3,18 +3,17 @@ type: decision
 title: Build the onboarding manual from a recorded walkthrough
 slug: build-onboarding-manual-from-recorded-walkthrough
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
-related: []
+related: [back-office-produces-market-entry-artifacts]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Build the onboarding manual from a recorded walkthrough
 
 ## Decision

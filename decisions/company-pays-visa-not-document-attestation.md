@@ -3,13 +3,13 @@ type: decision
 title: Company pays visa costs but not personal document attestation
 slug: company-pays-visa-not-document-attestation
 created: 2025-11-25
-updated: 2025-11-25
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: theresa-wong
 decided_by: theresa-wong
 sources: [2025-11-25-janus-digital-group-meeting]
-related: []
+related: [global-policy-set-centrally-adapted-locally]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

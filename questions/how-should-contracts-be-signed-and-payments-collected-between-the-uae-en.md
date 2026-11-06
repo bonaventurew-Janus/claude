@@ -9,7 +9,7 @@ captured_at: "2026-09-15T13:35:18.767169+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-01-01-wanda-saas-deal-white-label-strategy]
-related: [wanda, adia]
+related: [wanda, adia, transfer-pricing]
 ---
 
 # How should contracts be signed and payments collected between the UAE entity and the China sister company that serves the China market?

@@ -3,7 +3,7 @@ type: pulse
 title: "January 2026 — Office of CEO"
 slug: 2026-01-january
 created: 2026-10-23
-updated: 2026-11-04
+updated: 2026-11-06
 period: 2026-01
 period_start: 2026-01-01
 period_end: 2026-01-31
@@ -15,32 +15,32 @@ audience: department
 confidence: medium
 outcomes_report: monthly
 achievements_count: 17
-decisions_count: 23
-meetings_count: 4
-meeting_hours: 6.3
-outputs_count: 2
+decisions_count: 62
+meetings_count: 9
+meeting_hours: 11.2
+outputs_count: 7
 generated_by: janus-brain
 ---
 
 # January 2026 — Office of CEO
 
 > [!info] The month at a glance
-> **4** meetings (6.3 h) · **23** decisions (22 with no recorded decider) · **2** outputs · **17** highlights across 3 weekly report(s)
+> **9** meetings (11.2 h) · **62** decisions (27 with no recorded decider) · **7** outputs · **17** highlights across 3 weekly report(s)
 
 ## Week by week
 
 | Week | Meetings | Decisions | Outputs | Report |
 | --- | --- | --- | --- | --- |
 | 29 Dec – 4 Jan | 2 | 16 | 0 | [[2025-12-29 - Week 1\|Week 1]] |
-| 5 Jan – 11 Jan | 1 | 6 | 1 | [[2026-01-05 - Week 2\|Week 2]] |
+| 5 Jan – 11 Jan | 6 | 45 | 6 | [[2026-01-05 - Week 2\|Week 2]] |
 | 26 Jan – 1 Feb | 1 | 1 | 1 | [[2026-01-26 - Week 5\|Week 5]] |
 
 ## By person
 
 | Person | Weeks with work | Meetings | Decisions credited | Outputs |
 | --- | --- | --- | --- | --- |
-| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 4 (6.3 h) | 1 | 2 |
-| [[joyce-woo\|Joyce Woo]] | 2 | 3 (6.1 h) | 0 | 0 |
+| [[bonaventure-wong\|Bonaventure Wong]] | 3 | 9 (11.2 h) | 32 | 7 |
+| [[joyce-woo\|Joyce Woo]] | 2 | 7 (10.9 h) | 0 | 0 |
 
 ## Highlights
 
@@ -194,7 +194,12 @@ _[[bonaventure-wong|Bonaventure Wong]]_
 
 ## Outputs
 
+- [[singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] — lesson
 - [[shared-capture-account-for-company-meeting-memory|Meeting capture defaults to personal drives, so company memory needs a shared capture account]] — lesson
+- [[engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] — lesson
+- [[technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] — lesson
+- [[cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] — lesson
+- [[local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] — lesson
 - [[announce-the-ai-notetaker-on-external-calls|Announce the AI note-taker on externally hosted calls, or the counterparty takes it for an uninvited guest]] — lesson
 
 ## Coverage and caveats

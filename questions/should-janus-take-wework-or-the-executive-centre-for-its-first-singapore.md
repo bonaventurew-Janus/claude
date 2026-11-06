@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-03-05-singapore-office-search-entity-setup-investor-deck, sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md]
 related: [wework, the-executive-centre]
-answered_at: 2026-10-05T09:08:47Z
+answered_at: 2026-11-06T08:28:44Z
 ---
 
 # Should Janus take WeWork or The Executive Centre for its first Singapore office?

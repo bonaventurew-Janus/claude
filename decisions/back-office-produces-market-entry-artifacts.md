@@ -3,18 +3,17 @@ type: decision
 title: "Country offices receive, the Dubai back office produces"
 slug: back-office-produces-market-entry-artifacts
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-21-singapore-market-entry-readiness-review]
-related: []
+related: [build-onboarding-manual-from-recorded-walkthrough]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Country offices receive, the Dubai back office produces
 
 ## Decision

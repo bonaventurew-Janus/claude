@@ -3,18 +3,17 @@ type: decision
 title: "Model capital raises in USD, not local currency"
 slug: capital-raise-modelled-in-usd
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: ann-greed
 decided_by: bonaventure-wong
 sources: [2026-05-12-finance]
-related: []
+related: [uk-raise-fund-buckets]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Model capital raises in USD, not local currency
 
 ## Decision

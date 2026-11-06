@@ -3,13 +3,13 @@ type: decision
 title: Keep the marketing pipeline moving instead of pausing for a re-spec
 slug: continue-marketing-candidate-pipeline-despite-respec
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-09-02-hr-recruitment-collateral-hiring-bar-review]
-related: []
+related: [marketing-number-two-commercial-collateral-profile, ceo-final-interview-for-marketing-number-two]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -27,13 +27,13 @@ unresolved_speakers: [unidentified-michael, unidentified-euclid, unidentified-je
 merged_speaker_ids: [Rosa Wu]
 people_binding_sha: 5ccb9070951fd901
 meeting_qa_score: 0.82
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_blocked_count: 1
-digest_body_sha: 84af067327dda47e
 related: [certification-programme]
+digest_body_sha: 84af067327dda47e
 ---
 
 # Emma Certification Strategy Briefing

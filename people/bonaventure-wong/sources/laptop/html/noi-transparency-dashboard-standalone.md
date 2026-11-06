@@ -18,7 +18,7 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\.incoming\sources\laptop\html\_media\noi-transparency-dashboard-standalone'
 language: en
 sensitivity_reason: "Bundled standalone HTML NOI Transparency Dashboard demo (Janus Digital product); loading-stub only, no client-specific financial data visible in extracted text."
-related: [vault-maintenance-review]
+related: []
 ---
 > **Related:** real-time-noi-reporting
 
@@ -47,9 +47,3 @@ Unpacking...
 
 
 </div>
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-html-noi-transparency-dashboard-standalone.md`
-
-Answer is required:

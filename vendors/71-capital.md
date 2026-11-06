@@ -6,7 +6,7 @@ created: 2026-06-05
 updated: 2026-06-05
 status: active
 confidence: low
-sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-06-05-stanley, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-06-01-townhall, 2026-02-06-wanda-pilot-acceptance-adia-positioning]
+sources: [2025-11-17-janus-digital-group-meeting, 2025-11-28-singapore-market-entry-investor-plan, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-06-05-stanley, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-06-01-townhall, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,3 +38,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing|2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
 - [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 - [[sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning|2026-02-06-wanda-pilot-acceptance-adia-positioning]] — `sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md`
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`

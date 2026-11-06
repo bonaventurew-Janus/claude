@@ -3,7 +3,7 @@ type: person
 title: Andy
 slug: andy
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,34 @@ sources: []
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-06
+stub_fill_body_sha: fce0e3e421d34169
 ---
 
 # Andy
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+External point of contact at [[oue]]. Exact title is not stated in the source.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+[[oue]] — a Singapore property group Janus was pursuing as a POC prospect as of September 2026.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Acts as the OUE-side contact that [[joyce-woo]] coordinates with to schedule and confirm meetings with Janus, including the 30 September 2026 OUE meeting slot ahead of [[bonaventure-wong]]'s Singapore visit.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-09-28, external contact / prospect-side scheduling contact at OUE, part of the Singapore market-entry pipeline. Joyce Woo was tasked with emailing Andy to confirm the Wednesday meeting as part of the OUE NDA and POC outreach (see [[singapore-market-entry]]).
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- [[oue]]
+- [[joyce-woo]]
+- [[bonaventure-wong]]
+- [[singapore-market-entry]]
 
 ## Sources
 

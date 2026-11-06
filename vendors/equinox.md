@@ -6,7 +6,7 @@ created: 2026-08-24
 updated: 2026-08-24
 status: active
 confidence: low
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable]
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-18-singapore-funding-poc-strategy, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-14-ceo-roundtable, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,3 +36,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring|2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment|2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
+- [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`

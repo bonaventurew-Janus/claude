@@ -7,7 +7,7 @@ updated: 2026-09-30
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
+sources: [2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -41,3 +41,4 @@ During the 2026-02-19 briefing, Bjorn supplied Swedish investor target names (th
 ## Sources
 
 - [[2026-02-19-sweden-market-expansion-bjorn-niclas]] — `sources/meetings/2026-02-19-sweden-market-expansion-bjorn-niclas.md`
+- [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`

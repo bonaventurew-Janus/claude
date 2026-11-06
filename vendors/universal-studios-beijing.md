@@ -6,7 +6,7 @@ created: 2026-09-25
 updated: 2026-09-25
 status: active
 confidence: low
-sources: [2026-09-25-dwek-partnership-uk-investment-pitch, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-01-townhall, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-jll-janus-digital]
+sources: [2026-09-25-dwek-partnership-uk-investment-pitch, 2026-02-09-greece-market-entry-christos-vlachos, 2026-06-01-townhall, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-jll-janus-digital, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,7 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 - [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
 - [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`
+- [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
 
 ---
 

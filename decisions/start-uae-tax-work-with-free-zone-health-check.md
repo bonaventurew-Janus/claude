@@ -9,7 +9,7 @@ status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-03-27-ey-uae-tax-structuring-intro-call]
-related: []
+related: [qualifying-free-zone-person]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

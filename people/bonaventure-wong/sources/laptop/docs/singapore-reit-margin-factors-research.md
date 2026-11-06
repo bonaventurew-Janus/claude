@@ -1791,6 +1791,6 @@ https://investor.clint.com.sg/misc/OCBC_Buy_24_April_2026.pdf
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-singapore-reit-margin-factors-research.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

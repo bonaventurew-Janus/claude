@@ -3,18 +3,17 @@ type: decision
 title: Bill the monthly COGS charge to a client credit card
 slug: bill-monthly-cogs-to-a-client-credit-card
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf]
-related: []
+sources: [2026-11-04-cto-update-01m6k9mwj0kw0awbdcs9cqkrrf, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
+related: [charge-recurring-poc-fees-to-a-client-credit-card]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Bill the monthly COGS charge to a client credit card
 
 ## Decision

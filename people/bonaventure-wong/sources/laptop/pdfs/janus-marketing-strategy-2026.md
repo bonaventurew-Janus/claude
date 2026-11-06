@@ -15,7 +15,7 @@ category: pdfs
 extracted_with: pdftotext
 extracted_at: '2026-06-08T20:49:17Z'
 language: en
-related: [vault-maintenance-review]
+related: []
 ---
 # janus_marketing_strategy_2026
 
@@ -408,9 +408,3 @@ the cost of equivalent hires in Dubai.
 
 
 Open for discussion -- Andrew Soane, CMO
-
-## Review status
-This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-pdfs-janus-marketing-strategy-2026.md`
-
-Answer is required:

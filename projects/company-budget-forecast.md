@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-05-12-finance, 2026-05-19-hr-weekly]
+sources: [2026-05-12-finance, 2026-05-19-hr-weekly, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,3 +48,4 @@ As of 2026-05-12, Ann Greed and Bonaventure Wong agreed the workbook's structure
 
 - [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
+- [[sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend|2026-10-28-cto-update-prime-radiant-cloud-it-spend]] — `sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md`

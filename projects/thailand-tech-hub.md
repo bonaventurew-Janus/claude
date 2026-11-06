@@ -7,7 +7,7 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]
+sources: [2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ As of 2026-04-08, this remains an unactivated contingency rather than a live bui
 ## Sources
 
 - [[sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent|2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
+- [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`

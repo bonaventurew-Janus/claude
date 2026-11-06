@@ -303,6 +303,6 @@ clear, feasible blueprint to follow.
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-janus-digital-solutions-architect-global-markets-sg.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

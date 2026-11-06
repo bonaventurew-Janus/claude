@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-11-02-jll-janus-digital]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-06-09-call-with-christophe-wai-bonaventure-wong, 2026-11-02-jll-janus-digital, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-10-28-cto-update-prime-radiant-cloud-it-spend]
 related: []
 captured_by: claude
 ---
@@ -37,3 +37,5 @@ It directly shapes technical architecture decisions (per-market data infrastruct
 
 - [[sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong|2026-06-09-call-with-christophe-wai-bonaventure-wong]] — `sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md`
 - [[sources/meetings/2026-11-02-jll-janus-digital|2026-11-02-jll-janus-digital]] — `sources/meetings/2026-11-02-jll-janus-digital.md`
+- [[sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review|2026-10-27-ceo-prime-radiant-hosting-ip-review]] — `sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review.md`
+- [[sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend|2026-10-28-cto-update-prime-radiant-cloud-it-spend]] — `sources/meetings/2026-10-28-cto-update-prime-radiant-cloud-it-spend.md`

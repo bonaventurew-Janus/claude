@@ -31,12 +31,12 @@ unresolved_speakers: [unidentified-william]
 people_binding_sha: ae75c149325e2415
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.88
 meeting_qa_blocked_on: ambiguous_source
-digest_body_sha: f5ec163367bbcd42
 related: [korea-market-entry, endura]
+digest_body_sha: f5ec163367bbcd42
 ---
 
 # Janus Digital Korea Market Entry Call — 29 Oct 2026
@@ -155,7 +155,6 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 - Rationale: The parser digest and the applied meeting note are strong: full-coverage transcript read, both decisions and three of four open questions already promoted to their own pages, the lesson page already created, and most mentioned vendors/people already carry this meeting as a source. QA found no missing decisions or actions, but turned up: a central project page (korea-market-entry) left as unfilled placeholder text despite this being its only and very substantive source; three entity pages (guang, richard-livingston, vendors/oue) that are discussed at length here but are missing this meeting from their source lists; a technical 'model forking / decoupling' explanation that duplicates territory already owned by the ip-licensing-structure concept rather than warranting the new 'model domestication' concept the digest's own related-links section floated; two pre-existing vault duplicate pairs (endura vs endura-private-equity; richard-livingston vs richard-livingstone) surfaced while checking this meeting's entities; and two person bindings that must not be trusted without curator confirmation - the unresolved 'Andrew' (no surname spoken, six candidate Andrew pages in the vault) and William Aitken's own meeting file already flags his identity as inferred, not confirmed, from a second email domain.
 - Transcript coverage: full
 - Applied:
-  - withdrew inferred binding william-aitken pending curator confirmation
   - linked projects/korea-market-entry.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
   - linked people/michael-chung.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md
   - linked people/guang.md to sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md

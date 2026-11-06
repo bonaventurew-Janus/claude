@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]
+sources: [2026-07-20-p-to-j-transition-ceo-weekly, 2026-07-27-p-to-j-transition-ceo-weekly, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-10-27-ceo-prime-radiant-hosting-ip-review, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-06-p-to-j-transition-technical-team-and-code-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -56,3 +56,6 @@ As of 2026-09-25, in an external investor/partner pitch, Janus's decoupling from
 - [[sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly|2026-07-27-p-to-j-transition-ceo-weekly]] — `sources/meetings/2026-07-27-p-to-j-transition-ceo-weekly.md`
 - [[sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch|2026-09-25-dwek-partnership-uk-investment-pitch]] — `sources/meetings/2026-09-25-dwek-partnership-uk-investment-pitch.md`
 - [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
+- [[sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review|2026-10-27-ceo-prime-radiant-hosting-ip-review]] — `sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review.md`
+- [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
+- [[sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover|2026-01-06-p-to-j-transition-technical-team-and-code-handover]] — `sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover.md`

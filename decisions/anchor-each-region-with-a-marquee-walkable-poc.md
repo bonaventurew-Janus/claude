@@ -3,18 +3,17 @@ type: decision
 title: "Anchor each region with one marquee, walkable PoC building"
 slug: anchor-each-region-with-a-marquee-walkable-poc
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-05-acrs-regional-capital-raise-europe-pipeline]
-related: []
+related: [hold-the-asia-regional-valuation-and-discount-instead, sequence-the-raise-asia-then-europe-middle-east-later]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Anchor each region with one marquee, walkable PoC building
 
 ## Decision

@@ -3,18 +3,17 @@ type: decision
 title: Janus owns every cross-border key account; local partners execute
 slug: cross-border-key-accounts-owned-by-janus
 created: 2026-06-16
-updated: 2026-06-16
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-16-p-to-j-transition-ceo-weekly]
-related: []
+related: [keppel-disclose-decoupled-entity-structure]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Janus owns every cross-border key account; local partners execute
 
 ## Decision

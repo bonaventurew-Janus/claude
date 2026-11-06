@@ -3,18 +3,17 @@ type: decision
 title: Phase the platform chatbot behind dynamic dashboard generation
 slug: chatbot-dashboard-ui-first-phasing
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-28-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [client-ai-reporting-on-prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Phase the platform chatbot behind dynamic dashboard generation
 
 ## Decision

@@ -29,12 +29,12 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-boardroom]
 merged_speaker_ids: [Janus Digital]
 people_binding_sha: dfc540eca8944e35
-meeting_qa_score: 0.83
+meeting_qa_score: 0.88
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_blocked_on: "person_merge, topic_merge"
-meeting_qa_blocked_count: 2
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+meeting_qa_blocked_count: 3
+meeting_qa_at: 2026-11-06T08:28:44Z
 reparse_requested: people-labels
 related: [patrimium]
 digest_body_sha: bffb401607182d99
@@ -156,16 +156,17 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 ## Meeting QA Enrichment
 - Status: revise
-- Quality score: 0.83
-- Rationale: The parser digest (v5) is unusually thorough and already correctly matches the full 750-line raw transcript: the four decisions, four open questions, and two lessons it produced are not new candidates but already exist in the vault as fully-written pages sourced from this exact meeting, so no digest repair is needed. The QA-level issues found instead live at the vault-dedup layer, which the parser cannot see: two duplicate stub pages for the same external entities (Patrimium the vendor, and Richard Livingston the person), one generated-noise person stub for a boardroom device account, and one under-filled high-confidence external contact (Zaid Al-Qaimi) that this meeting gives enough evidence to enrich.
+- Quality score: 0.88
+- Rationale: The v6 reparse is accurate and an improvement, not a regression. It correctly withdrew the v5 pass's unsupportable Janus-side attributions (the raw transcript's 'Speakers: Janus Digital, Janus Digital, Zaid Al-Qaimi' line, plus two-voice evidence at 03:08-03:11 and a second, audibly different Janus-side speaker re-explaining the platform at 44:22, confirm the room account genuinely merges at least two people), and it correctly narrowed audience to ceo-only with a specific sensitivity_note (fundraising/cap-table terms, named prospective external investors, client-level ARR). All four digest decisions, all four open questions, and both promoted lessons already exist as full vault pages sourced from this exact meeting, so no digest repair is needed. Remaining issues live at the vault-dedup layer: two duplicate low-content vendor stubs for Zaid's employer, a spelling-variant duplicate person page for Richard Livingston/Livingstone, a generated noise stub for a conference-room device mistakenly filed as a person, and two attendee stub pages that understate what the transcript metadata already supports about their organisational affiliation.
 - Transcript coverage: full
 - Applied:
-  - linked people/zaid-al-qaimi.md to sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md
+  - linked people/nikita-nelson.md to sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md
+  - linked people/sally-johns.md to sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md
 - Recommended knowledge updates:
-  - enrich_existing: people/zaid-al-qaimi (0.85)
-  - archive_noise: people/patrimium-boardroom (0.85)
-- Rejected noise:
-  - finding: Illustrative color that duplicates the already-captured, more concrete Rich Source project finding (chiller underutilisation, AED 200,000 penalty); adds no new durable fact.
+  - enrich_existing: people/nikita-nelson (0.8)
+  - enrich_existing: people/sally-johns (0.8)
+  - archive_noise: people/patrimium-boardroom (0.9)
 - Review required:
-  - topic_merge: vendors/patrimium.md vs vendors/patrimium-mfo.md - Both are low-confidence auto-generated stubs for the same organisation; merging requires a human or the deterministic applier to reconcile frontmatter (sources, related, departments) before archiving the duplicate rather than a blind overwrite.
-  - person_merge: people/richard-livingstone.md vs people/richard-livingston.md - High-confidence spelling-variant duplicate of an actively-maintained person page with 11+ sources. Recommend redirecting/merging richard-livingstone.md into richard-livingston.md and updating this meeting's wikilink target, but the merge itself should be reviewed rather than auto-applied since richard-livingston.md is a substantial, human-curated profile.
+  - topic_merge: vendors/patrimium.md vs vendors/patrimium-mfo.md - Same organisation, two auto-generated stubs, both sourced only from this meeting. Needs a curator or the deterministic applier to pick a canonical slug, merge frontmatter (sources, related), and redirect/archive the other rather than a blind overwrite.
+  - person_merge: people/richard-livingstone.md vs people/richard-livingston.md - High-confidence spelling-variant duplicate of an actively-maintained, multi-source person profile. Recommend merging richard-livingstone.md into richard-livingston.md and confirming no other meeting still wikilinks the misspelled variant, but the merge itself should be curator-reviewed since richard-livingston.md is a substantial, human/system-curated page, not a stub.
+  - ambiguous_source: people/zaid-al-qaimi.md - The parser's attendees_resolved and open_questions context both describe Zaid Al-Qaimi as a 'former ADIA executive,' but no line in the raw transcript supports an ADIA career background for him specifically. The existing person page correctly omits this claim; it should not be added to the page without independent corroboration, and future reparses of this meeting should not re-introduce it as if it were transcript-evidenced.

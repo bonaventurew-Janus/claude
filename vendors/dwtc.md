@@ -6,7 +6,7 @@ created: 2026-03-27
 updated: 2026-03-27
 status: active
 confidence: low
-sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-06-09-finance-payroll-budget-control-cayman-treasury]
+sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-04-07-advisor-market-contingency-tech-org-design, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent, 2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
 - [[sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent|2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent]] — `sources/meetings/2026-04-08-ahmed-tewfik-advisory-tech-c-suite-ai-talent.md`
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
+- [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`

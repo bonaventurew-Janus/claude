@@ -3,18 +3,17 @@ type: decision
 title: Concentrate POC delivery in Singapore and London
 slug: concentrate-pocs-in-singapore-and-london
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-06
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-02-ceo-roundtable]
-related: []
+related: [hire-for-domain-depth-in-uk-delivery-roles]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Concentrate POC delivery in Singapore and London
 
 ## Decision

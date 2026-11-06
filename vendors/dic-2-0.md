@@ -30,6 +30,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/vendors-dic-2-0.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

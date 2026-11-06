@@ -9,7 +9,7 @@ status: resolved
 owner: euclid-wong
 decided_by: bonaventure-wong
 sources: [2025-11-17-janus-digital-group-meeting]
-related: []
+related: [godaddy]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

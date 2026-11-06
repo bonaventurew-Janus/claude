@@ -25,6 +25,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 28a4026ffe9654a1
 digest_body_sha: 9af6bcbd556c48ac
+related: [transfer-pricing]
 ---
 
 # EY UAE Tax Structuring Intro Call

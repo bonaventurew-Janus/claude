@@ -1661,6 +1661,6 @@ https://www.poems.com.sg/reports/daily-morning-note-18-august-2025/
 
 ## Review status
 This page is awaiting stronger evidence or a human answer before it can be linked to a more specific page.
-Review ticket: `review/orphans/people-bonaventure-wong-sources-laptop-docs-research-reit-energy-spend.md`
+Review ticket: `review/orphans-index.md`
 
 Answer is required:

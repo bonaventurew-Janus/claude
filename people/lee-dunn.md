@@ -7,7 +7,7 @@ updated: 2026-10-02
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-04-29-joyce-call]
+sources: [2026-04-29-joyce-call, 2026-10-28-certification-programme-ceo-check-in]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,3 +37,4 @@ This name sits in a known spelling-variant cluster flagged elsewhere in the vaul
 ## Sources
 
 - [[2026-04-29-joyce-call]] — `sources/meetings/2026-04-29-joyce-call.md`
+- [[2026-10-28-certification-programme-ceo-check-in]] — `sources/meetings/2026-10-28-certification-programme-ceo-check-in.md`

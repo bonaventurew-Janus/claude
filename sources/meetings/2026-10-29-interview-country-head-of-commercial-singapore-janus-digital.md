@@ -30,7 +30,7 @@ unresolved_speakers: [unidentified-carl]
 people_binding_sha: 7ca37ef964b9e664
 meeting_qa_blocked_count: 2
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-04T13:31:01Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.86
 meeting_qa_blocked_on: "ambiguous_source, person_merge"

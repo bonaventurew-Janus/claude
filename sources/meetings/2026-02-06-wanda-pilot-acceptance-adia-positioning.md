@@ -28,11 +28,11 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [Stanley Wang, Stanley Wang, jdg-cr02@janusd.com, jdg-cr02@janusd.com]
 people_binding_sha: 547739650f2679c8
-meeting_qa_blocked_count: 2
+meeting_qa_blocked_count: 4
 meeting_qa_version: 1
-meeting_qa_at: 2026-10-05T09:08:47Z
+meeting_qa_at: 2026-11-06T08:28:44Z
 meeting_qa_status: awaiting-curator
-meeting_qa_score: 0.82
+meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 related: [wanda-pilot, adia, persagy, wanda]
 digest_body_sha: bc497fda10a6d268
@@ -167,14 +167,13 @@ To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this
 
 ## Meeting QA Enrichment
 - Status: revise
-- Quality score: 0.82
-- Rationale: The v5 digest is thorough and transcript-faithful on the two flagged items: the Alpen/Ahmed correction is verified correct against the raw transcript, and the DXB-room attribution is well hedged. Revise is warranted for three smaller issues: a duplicate open question that should link to two existing Keppel/Persagy transition questions instead of risking a third near-duplicate page, a pre-existing inconsistency in decisions/defer-ahmed-transition-six-months.md whose related field points at the wrong Ahmed stub, and a still-stub wanda-portfolio project page that should absorb this meeting's blocker/finding content.
+- Quality score: 0.85
+- Rationale: The v7 reparse is transcript-faithful and more disciplined than the v5 digest it replaces: it correctly withdraws any named-person binding for both Fireflies labels because the merge is demonstrably real (the 'Stanley Wang' label refers to Stanley in the third person at 00:28/01:03, and the Dubai side thanks 'Dr. Jiang' at 10:54 for the Wanda-acceptance update that the same label just delivered), and the per-plaza vs per-month unit ambiguity is resolved correctly in favour of per-plaza (the transcript's own 'one time... 1 billion' and '500 means 1 billion' arithmetic at 08:22-08:29 only works if the unit is per-plaza, so the 'per month' reading at 13:45 is the mis-hearing). Revise is warranted because that withdrawal exposes a gap between this careful reparse and four already-published vault pages from the earlier, less careful parse: four decision pages and one question page still carry owner/decided_by/raised_by bindings to bonaventure-wong or stanley-wang that this reparse would no longer support on its own evidence. There is also a still-open duplicate-question cluster and a wanda-portfolio project page that is still an unfilled stub despite being sourced by three meetings including this one.
 - Transcript coverage: full
 - Recommended knowledge updates:
-  - enrich_existing: questions/how-does-the-keppel-relationship-transfer-contractually-from-persige-to (0.72)
-  - create_candidate: questions/what-commercial-model-can-wanda-actually-afford-for-the-500-existing-plazas (0.78)
-  - enrich_existing: projects/wanda-portfolio (0.75)
-  - defer_review: people/bonaventure-wong (0.6)
+  - enrich_existing: projects/wanda-portfolio (0.78)
 - Review required:
-  - ambiguous_source: sources/meetings/2026-02-06-wanda-pilot-acceptance-adia-positioning.md (speaker attribution, jdg-cr02 DXB Office) - Stanley Wang says 'Bye, Michael' at ~38:29 while the whole DXB-side transcript is attributed to bonaventure-wong. The attribution is well supported by other evidence (host email, first-person CEO-level content) and is already hedged in the note, but the stray name is unexplained and Janus has a known internal Michael (Michael Bruck, AI Office, Dubai-based) who is not on this meeting's attendee list. Recommend a human confirm no second person was in the DXB room before treating the attribution as fully settled.
-  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - The applied decision page links 'ahmed-tawazi' but this meeting's own person reference and sources trail point to the separate 'ahmed' stub. Confirm whether Ahmed (AI research recruiting, transitioning in six months) and Ahmed Tawazi (later, unrelated finance/IPO-context meetings) are the same person; if not, the decision's related field needs correcting to 'ahmed'.
+  - person_merge: decisions/approach-wanda-chairman-after-internal-consensus.md - This page's owner and decided_by are both set to stanley-wang, but this reparse found hard evidence that the 'Stanley Wang' Fireflies label covers at least two voices and that the substantive Wanda-acceptance briefing under that label (which this decision's sequencing logic rests on) was given by someone the Dubai side thanks by name as 'Dr. Jiang' at 10:54, not by Stanley Wang. The decision content itself is sound, but attributing it to Stanley Wang specifically may be the wrong named person under a merged label - exactly the Andrew Hawkyard/Andrew Soane failure mode this check exists to catch. Recommend a curator confirm whether 'decided_by' should be stanley-wang, dr-jiang, or left unbound.
+  - person_merge: decisions/binder-handover-before-wanda-payment.md and decisions/keppel-transition-hire-incumbent-team-common-law-ip.md - Both pages set owner and decided_by to bonaventure-wong on the strength of the jdg-cr02 DXB Office room label. This reparse declines to make that binding at all (unlike the v5 parse these pages were created from), because Fireflies merges multiple voices under that label and the sign-off 'Bye, Michael' at 38:29 is unexplained and not on the attendee list. The binding is plausible (host/organiser email is bonaventurew@janusd.com and the content is first-person CEO-level), but it now rests on inference the current parser itself will no longer make. Recommend a curator confirm the binding before further pages treat it as settled.
+  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - Still unresolved: this decision page's related field points at ahmed-tawazi.md, but this meeting's own AI-research-recruiting context (Ahmed being briefed by Lee Dung ahead of a six-month-delayed transition) matches people/ahmed.md, whose sources include this meeting, not ahmed-tawazi.md, whose sources are all later and unrelated (catch-ups, a Morgan Stanley IPO valuation discussion). This was already flagged inside people/ahmed-tawazi.md itself by a prior phase ('Open identity question ... not acted on here') and remains open; it should be resolved rather than carried forward again.
+  - ambiguous_source: questions/what-commercial-model-can-wanda-actually-afford-for-the-roughly-500-exis.md - raised_by is set to stanley-wang, which carries the same merged-label risk as the decision pages above: the question was raised during the substantive Wanda-acceptance briefing that the Dubai side credits to 'Dr. Jiang' under the Stanley Wang label. Low stakes since raised_by does not drive ownership the way decided_by does, but should be corrected or unbound for consistency with this reparse's own findings.

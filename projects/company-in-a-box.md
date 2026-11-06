@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, company-setup-weekly-deck-pptx, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-03-singapore-mas-pathfin-ai-programme, 2026-05-18-townhall-beijing-term-sheet-data-rating]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, company-setup-weekly-deck-pptx, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-06-03-singapore-mas-pathfin-ai-programme, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -48,3 +48,4 @@ No decision page has been created yet from the sourced meetings — placeholder.
 - [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme|2026-06-03-singapore-mas-pathfin-ai-programme]] — `sources/meetings/2026-06-03-singapore-mas-pathfin-ai-programme.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
+- [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`

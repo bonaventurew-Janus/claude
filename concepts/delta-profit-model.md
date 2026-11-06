@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [janus-digital-chief-commercial-officer-jd, janus-digital-country-head-of-commercial-jd-june10, janus-knowledge-handover]
+sources: [janus-digital-chief-commercial-officer-jd, janus-digital-country-head-of-commercial-jd-june10, janus-knowledge-handover, 2026-01-05-cmo-technology-partner-positioning]
 related: []
 captured_by: claude
 ---
@@ -33,3 +33,7 @@ It is Janus's central revenue mechanism and the CCO's primary accountability met
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-chief-commercial-officer-jd.md`
 - `people/bonaventure-wong/sources/laptop/docs/janus-digital-country-head-of-commercial-jd-june10.md`
 - `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
+
+## Sources
+
+- [[sources/meetings/2026-01-05-cmo-technology-partner-positioning|2026-01-05-cmo-technology-partner-positioning]] — `sources/meetings/2026-01-05-cmo-technology-partner-positioning.md`
