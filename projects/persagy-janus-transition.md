@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-06-04-catch-up-am, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-05-group-ai-tooling-policy-keppel-transition]
+sources: [2026-01-01-persagy-partnership-janus-global-structure, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel, 2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp, 2026-06-04-catch-up-am, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-05-group-ai-tooling-policy-keppel-transition, 2026-10-20-cto-update, 2026-10-19-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -68,3 +68,5 @@ As of 2026-08-03, active and mid-transition. The relationship began as a January
 - [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
 - [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|2026-01-05-group-ai-tooling-policy-keppel-transition]] — `sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md`
+- [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
+- [[sources/meetings/2026-10-19-townhall|2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`

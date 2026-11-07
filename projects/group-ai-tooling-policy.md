@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-01-05-group-ai-tooling-policy-keppel-transition]
-related: []
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-01-05-group-ai-tooling-policy-keppel-transition, sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md]
+related: [2026-01-05-group-ai-tooling-policy-keppel-transition]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26

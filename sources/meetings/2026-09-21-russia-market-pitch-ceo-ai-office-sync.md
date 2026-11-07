@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-emma, unidentified-nikolai]
 people_binding_sha: b6dfe3803414091b
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_version: 1
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9

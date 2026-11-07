@@ -7,8 +7,8 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-28-p-to-j-transition-ceo-weekly-meeting]
-related: []
+sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-09-16-janus-uk-pe-ai-transformation-intro-pitch, 2026-09-25-dwek-partnership-uk-investment-pitch, 2026-06-29-client-certification-programme-design-kickoff, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-06-bms-ai-for-60-anson, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
 stub_filled_at: 2026-09-26
@@ -53,3 +53,5 @@ No decision page in the vault is filed specifically for this workstream yet. The
 - [[sources/meetings/2026-06-29-client-certification-programme-design-kickoff|2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
 - [[sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline|2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline]] — `sources/meetings/2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline.md`
 - [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-11-06-bms-ai-for-60-anson|2026-11-06-bms-ai-for-60-anson]] — `sources/meetings/2026-11-06-bms-ai-for-60-anson.md`
+- [[sources/meetings/2026-10-16-cbre-building-operations-platform-pitch|2026-10-16-cbre-building-operations-platform-pitch]] — `sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md`

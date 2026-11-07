@@ -6,7 +6,7 @@ created: 2026-06-09
 updated: 2026-06-09
 status: active
 confidence: low
-sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-05-24-global-commercial-structure-country-hiring]
+sources: [2026-06-09-finance-payroll-budget-control-cayman-treasury, 2026-05-24-global-commercial-structure-country-hiring, 2026-10-20-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-05-24-global-commercial-structure-country-hiring|2026-05-24-global-commercial-structure-country-hiring]] — `sources/meetings/2026-05-24-global-commercial-structure-country-hiring.md`
+- [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`

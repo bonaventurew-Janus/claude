@@ -3,18 +3,17 @@ type: decision
 title: Delay POC launch to complete delivery readiness
 slug: delay-poc-for-delivery-readiness
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-29-cto-update-remote-policy-pe-partnership]
-related: []
+related: [keppel, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Delay POC launch to complete delivery readiness
 
 ## Decision

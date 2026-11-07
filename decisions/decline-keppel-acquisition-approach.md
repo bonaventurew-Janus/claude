@@ -3,11 +3,11 @@ type: decision
 title: "Decline Keppel's buyout approach until revenue scales"
 slug: decline-keppel-acquisition-approach
 created: 2026-06-26
-updated: 2026-06-26
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-06-26-peter-sawaqed-investor-legal-hire-call]
-related: []
+related: [keppel-poc, keppel]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

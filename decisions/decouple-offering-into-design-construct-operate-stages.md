@@ -3,13 +3,13 @@ type: decision
 title: "Decouple the offering into three separately monetised stages"
 slug: decouple-offering-into-design-construct-operate-stages
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-14-ceo-roundtable]
-related: []
+related: [decouple-janus-digital-stack-into-standalone-products, bim-productisation]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

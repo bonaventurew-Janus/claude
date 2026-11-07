@@ -17,7 +17,8 @@ category: docs
 extracted_with: pandoc
 extracted_at: '2026-07-11T08:05:16Z'
 language: en
-related: []
+related: [ai-native-transformation, ai-native-operations]
+updated: 2026-11-07
 ---
 # janus-ai-native-video-script
 

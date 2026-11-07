@@ -3,13 +3,13 @@ type: decision
 title: Defer the CFO and HQ support hires
 slug: defer-cfo-and-hq-support-hires
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-11-07
 departments: [ai-office, engineering, hr, iso, it-ops, marketing, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-10-finance-budget-entity-structure-review]
-related: []
+related: [ann-greed]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

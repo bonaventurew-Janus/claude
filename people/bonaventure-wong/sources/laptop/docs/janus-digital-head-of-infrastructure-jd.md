@@ -18,7 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-head-of-infrastructure-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Head of Infrastructure role with detailed tech stack information; no personal data."
-related: []
+related: [data-sovereignty, digital-twin, physics-based-ai]
+updated: 2026-11-07
 ---
 > **Related:** data-sovereignty, digital-twin, physics-based-ai
 

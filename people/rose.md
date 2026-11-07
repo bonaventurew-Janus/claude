@@ -3,32 +3,43 @@ type: person
 title: Rose
 slug: rose
 created: 2026-04-27
-updated: 2026-09-24
+updated: 2026-11-07
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
-sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo-go-to-market-sync, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research, 2026-07-22-sustainable-business-summit-banyan-chairman-panel, 2026-06-05-stanley, 2026-11-02-ceo-roundtable]
+sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketing-ceo-go-to-market-sync, comprehensive-bottom-up-analysis-of-commercial-building-stock-in-singapore, 20260613-external-draft-research-book-timeshapesmoney, singapore-building-statistics-research-plan, oue-reit-singapore-real-estate-analysis, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic, 2026-06-17-druul-creative-work, 2026-06-17-it-meeting, singapore-energy-sector-breakdown, uk-energy-usage-breakdown-research, 2026-07-22-sustainable-business-summit-banyan-chairman-panel, 2026-06-05-stanley, 2026-11-02-ceo-roundtable, 2026-10-20-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: 2d122fcc53218b6a
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: 0244fa2019c3ccfb
 ---
 
 # Rose
 
 ## Role
 
-A marketing/creative contact who works alongside [[andrew-soane]] (Janus's marketing lead) on client-facing branding and deck materials. A 2026-04-27 marketing/CEO meeting names Rose as aligning Keppel branding and marketing materials with Andrew. A 2026-06-17 meeting between [[bonaventure-wong]] and Andrew Soane about Druul Creative's brand work notes, as a same-week action, that Andrew would "spend time with Rose tomorrow helping with the Keppel deck" ahead of a 25th-of-the-month client call. No source states Rose's employer, title, or whether she is internal Janus staff or an external/agency contact.
+No source gives Rose's surname, employer, or title, and none confirms whether she is internal Janus staff or an external/agency contact. Through 2026-06-17, the evidence placed her as a marketing/creative contact working alongside [[andrew-soane]] (Janus's marketing lead) on client-facing branding and deck materials, specifically for Keppel. As of 2026-10-20, a CTO-update meeting in the office of the CEO names her -- alongside [[bonaventure-wong]] and [[euclid-wong]] -- as one of the people in whom undocumented product knowledge about the Janus platform backlog currently sits. This is a materially broader role than the marketing-only picture from earlier sources and suggests closer, ongoing involvement with Janus's product/project work, not only creative output.
 
-## Context
+## What they do
 
-Rose surfaces specifically around Keppel-facing marketing collateral (branding materials, the Keppel deck) in the same period Janus was engaging Druul Creative on brand work, but no source directly places her at Druul or names another employer — the affiliation is genuinely not established in these sources. A later 2026-08-26 marketing/CEO meeting contains an evidence line referencing "notes from Rose's conversation" inside an action item whose surrounding text otherwise discusses notes from a Rosa Wu session, which introduces some transcription ambiguity in that one instance. However, the 2026-04-27 and 2026-06-17 sources independently and unambiguously name "Rose" (not Rosa) in a marketing/creative-materials context distinct from [[rosa-wu]]'s documented role as a Dubai-based operations/delivery lead — so, on balance, Rose reads as a real, distinct person rather than simply a mis-transcription of Rosa Wu, though the two names being visually/phonetically close means some individual mentions could be misattributed.
+- As of 2026-04-27: named in a marketing/CEO go-to-market sync as aligning Keppel branding and marketing materials together with Andrew Soane.
+- As of 2026-06-17: a meeting between [[bonaventure-wong]] and Andrew Soane about Druul Creative's brand work notes, as a same-week action item, that Andrew would spend time with Rose the next day helping with the Keppel deck, ahead of a 25th-of-the-month client call.
+- As of 2026-06-05: an action item records that Rose is going to talk to Michael and compare tool options -- a technology/tooling comparison task, distinct from the Keppel creative work.
+- As of 2026-10-20: CTO Jon Austin, discussing why the Prime Radiant / platform engineering backlog cannot be properly resourced, states that product knowledge sits with Bonaventure, Rose and Euclid rather than in a written list, so investment cannot be allocated against it. This frames Rose as one of a small group (with the CEO and [[euclid-wong]]) holding undocumented knowledge of what the product backlog should contain -- a notably more central, technical role than any prior source had shown.
+- The 2026-11-02 CEO roundtable was reviewed for this update but, as currently parsed, does not mention Rose by name anywhere in its body or decisions. (See Notes below -- this source's own metadata flags its speaker labelling as unresolved and queued for re-parsing, so a prior citation referencing a Rose-related visa remark could not be reconfirmed from the file as it stands.)
+
+## How Janus interacts with them
+
+Rose has two distinct threads of contact with Janus that no source has yet tied together under a single relationship: (1) client-facing creative/marketing work on Keppel materials, run through [[andrew-soane]], and (2) as of 2026-10-20, informal ownership of platform/product backlog knowledge alongside the CEO and Euclid Wong -- knowledge that Jon Austin says needs to be captured in writing before engineering investment in [[prime-radiant]] can be properly allocated. There is an open thread, as of 2026-10-20, to compile that scattered product knowledge (Bonaventure's, Rose's, and Euclid's) into a written backlog; no owner or timeline specific to Rose's portion has been recorded yet. Her affiliation (internal vs. external, and any title) remains unestablished across all sources to date.
 
 ## Related
 
 - [[andrew-soane]] - marketing lead she works with directly on Keppel branding and deck materials
 - [[keppel]] - client whose branding/deck materials Rose has worked on
+- [[euclid-wong]] - named alongside Rose, as of 2026-10-20, as a holder of undocumented product/backlog knowledge
+- [[jon-austin]] - CTO who, as of 2026-10-20, identified Rose as holding product knowledge needed to resource the backlog
+- [[prime-radiant]] - the platform/product whose backlog is blocked partly on knowledge held informally by Rose
 - [[rosa-wu]] - distinct person with a similar name; see note on transcription ambiguity in one source
 
 ## Sources
@@ -59,3 +70,5 @@ Rose surfaces specifically around Keppel-facing marketing collateral (branding m
   - Evidence: g comparison, Stanley Wang model stack, Rosa Wu, HDTFT - Evidence: jdg-cr01 DXB Office: Rose is going to talk to Michael and see where the comparable tools from here as well - [ ]
 - [[2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
   - Evidence: be around just after Christmas, like February onwards. **Bonaventure Wong** [64:06]: So Rose and Lizenda have visas already, right? **Joyce Woo** [64:09]: Yes. **jdg-cr02 DXB Offic
+- [[2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
+  - Evidence: backlog is undefined and spread across people.** Product knowledge sits with Bonaventure, Rose and Euclid rather than in a written list, so investment cannot be allocated against i

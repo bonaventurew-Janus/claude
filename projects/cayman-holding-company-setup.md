@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-22-meet-great-janus-digital-uk]
+sources: [2026-07-28-ceo-finance-multi-entity-airwallex-xero-review, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-22-meet-great-janus-digital-uk, 2026-10-20-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,6 +46,7 @@ Consolidate Janus Digital's group corporate structure under a single Cayman hold
 - [[sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review|2026-07-28-ceo-finance-multi-entity-airwallex-xero-review]] — `sources/meetings/2026-07-28-ceo-finance-multi-entity-airwallex-xero-review.md`
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 - [[sources/meetings/2026-10-22-meet-great-janus-digital-uk|2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`
+- [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
 
 ---
 

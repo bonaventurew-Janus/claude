@@ -28,7 +28,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rosa]
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: 020fb28afcfaa2b0
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_count: 5
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge, topic_merge"

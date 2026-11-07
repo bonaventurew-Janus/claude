@@ -3,19 +3,18 @@ type: decision
 title: Point people to existing public tutorials instead of producing training content in-house
 slug: curate-external-tool-tutorials
 created: 2026-01-05
-updated: 2026-01-05
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-01-05-group-ai-tooling-policy-keppel-transition]
-related: []
+related: [group-ai-tooling-policy, fireflies]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Point people to existing public tutorials instead of producing training content in-house
 
 ## Decision

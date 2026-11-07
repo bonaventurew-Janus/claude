@@ -3,19 +3,18 @@ type: decision
 title: "Future-state delivery roles sit with customers and third parties, not inside Janus Digital"
 slug: delivery-roles-move-to-customers-and-third-parties
 created: 2026-07-15
-updated: 2026-07-15
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by:
 sources: [2026-07-15-emma-sync-persona-certification-keppel-white-label-model]
-related: []
+related: [client-enablement-delivery-model, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 people_review: pending
 ---
-
 # Future-state delivery roles sit with customers and third parties, not inside Janus Digital
 
 ## Decision

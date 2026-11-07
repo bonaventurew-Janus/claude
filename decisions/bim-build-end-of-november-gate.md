@@ -3,18 +3,17 @@ type: decision
 title: Give Steve until the end of November to wire the BIM front end and get it exporting
 slug: bim-build-end-of-november-gate
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-28-certification-programme-ceo-check-in]
-related: []
+related: [bim-productisation, redirect-bim-hire-away-from-development-background-candidate]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Give Steve until the end of November to wire the BIM front end and get it exporting
 
 ## Decision

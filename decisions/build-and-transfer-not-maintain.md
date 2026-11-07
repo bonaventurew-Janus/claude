@@ -3,18 +3,17 @@ type: decision
 title: Janus builds and transfers applications rather than maintaining them
 slug: build-and-transfer-not-maintain
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review]
-related: []
+related: [build-and-transfer-operating-model, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Janus builds and transfers applications rather than maintaining them
 
 ## Decision

@@ -27,7 +27,7 @@ unresolved_speakers: [unidentified-michael, unidentified-euclid, unidentified-je
 merged_speaker_ids: [Rosa Wu]
 people_binding_sha: 5ccb9070951fd901
 meeting_qa_score: 0.82
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source

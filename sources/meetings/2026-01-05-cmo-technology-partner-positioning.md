@@ -30,6 +30,10 @@ unresolved_speakers: [speaker-1]
 people_binding_sha: a8630597d887b801
 fact_checked_at: 2026-11-06
 fact_checked_claims: 2
+meeting_qa_score: 0.95
+meeting_qa_version: 1
+meeting_qa_at: 2026-11-07T08:32:10Z
+meeting_qa_status: pass
 digest_body_sha: 9e5c2c2472f45362
 ---
 
@@ -92,3 +96,13 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 1: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
+
+## Meeting QA Enrichment
+- Status: pass
+- Quality score: 0.95
+- Rationale: Read the full raw transcript: seven utterances, three minutes twenty-three seconds, one unnamed 'Speaker 1', no counterpart. Every utterance is reflected in the note's summary, longer-horizon list and context section, and the digest's checkable_claims/findings are traceable to specific lines (e.g. 00:20 'off the shelf product that is generic', 02:07-02:15 on the SaaS connection fee versus operating-profit-sharing). The parser's restraint is correct, not a gap: zero decisions, zero action items, and zero open questions is the right call because nobody closed an option, no owner besides an unnamed 'chief marketing officer' role exists, and no date was set. The digest_quality.noise_rejected block already shows the parser considered and correctly declined to manufacture a decision ('Position Janus as a bespoke technology partner...'), an action ('Develop the technology-partner showcase programme...'), and a question ('How would a margin share...be contracted?') - each for the right reason (no closed option, no named owner, never actually voiced as a question). The sole speaker label is honestly left unresolved (Speaker 1, confidence low, no name ever spoken) with no attribution invented. The five concepts/projects referenced in Related (b2b2b, delta-profit-model, digital-twin, white-label-programme, ai-native-saas-product) are all pre-existing vault pages and all five already list this meeting as a source, so the enrichment that should happen already has. No vault changes are needed.
+- Transcript coverage: full
+- Rejected noise:
+  - decision: Correctly rejected by the parser: a single unidentified voice stating a direction to themself in a solo dictation, with no counterparty and no option closed. Captured as long-horizon direction and findings instead, which is the right placement.
+  - action: No named owner (the CMO is referenced only as a role) and no date. Correctly held as a long-horizon item rather than an action item.
+  - question: Never voiced as a question in the recording; it is an implication a reader would draw. Correctly kept out of open_questions and folded into a finding's watch_for instead.

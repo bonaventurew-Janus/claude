@@ -23,7 +23,7 @@ confidence_overall: high
 original_title: CEO - SG weekly update
 related: [2026-07-10-steve-gray-role-platform-strategy-equity, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms]
 meeting_qa_score: 0.62
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

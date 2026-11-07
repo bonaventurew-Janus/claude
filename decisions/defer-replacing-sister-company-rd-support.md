@@ -3,11 +3,11 @@ type: decision
 title: "Keep sister-company R&D, procurement and modeling as backup for now"
 slug: defer-replacing-sister-company-rd-support
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [delivery-role-map-drops-sister-company-block, decoupling-work-is-the-only-sister-company-backlog-priority]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

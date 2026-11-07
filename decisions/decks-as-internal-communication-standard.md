@@ -3,18 +3,17 @@ type: decision
 title: "All internal communication goes out as decks, not write-ups"
 slug: decks-as-internal-communication-standard
 created: 2026-01-08
-updated: 2026-01-08
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
-related: []
+related: [ai-positioning-growth-not-headcount-reduction, assess-staff-on-ai-usage, aws-replatform-of-acquired-technology]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # All internal communication goes out as decks, not write-ups
 
 ## Decision

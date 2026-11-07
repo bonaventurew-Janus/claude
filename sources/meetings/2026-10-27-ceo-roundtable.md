@@ -32,13 +32,14 @@ people_binding_sha: 57a8651706bb6e26
 meeting_qa_blocked_count: 4
 meeting_qa_version: 1
 meeting_qa_score: 0.78
-meeting_qa_at: 2026-11-06T13:32:18Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 fact_checked_at: 2026-11-06
 fact_checked_claims: 12
-digest_body_sha: 059e5832d7f58bb5
 related: [certification-programme]
+reparse_requested: people-labels
+digest_body_sha: 059e5832d7f58bb5
 ---
 
 # CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026

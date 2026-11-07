@@ -30,11 +30,12 @@ people_binding_sha: 5eb3f58b21bf0ed9
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
 meeting_qa_score: 0.82
-meeting_qa_at: 2026-11-06T13:32:18Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: person_merge
 fact_checked_at: 2026-11-06
 fact_checked_claims: 7
+reparse_requested: people-labels
 digest_body_sha: a6909ae8e7398be4
 ---
 

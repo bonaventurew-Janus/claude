@@ -3,7 +3,7 @@ type: person
 title: Mikel
 slug: mikel
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -14,30 +14,31 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: db05a8488c62b60b
 ---
-# Mikel
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
+# Mikel
 
 ## Role
 
-(Title, team, primary department.)
+Status: no source material yet — populate when context grows.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Status: no source material yet — populate when context grows. The page's existing frontmatter marks him/her as internal, but the source gives no team or department.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Status: no source material yet — populate when context grows.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-08-17, Mikel is recorded only as an attendee of the company-wide townhall covering the UK investor trip and hiring update. The source lists dozens of attendees for this 133-minute meeting, and Mikel is one of them; the record explicitly notes he/she is not among the speakers Fireflies identified, and no role, team, or topic is otherwise attached to the name.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- No projects, decisions, or vendors can be confidently attributed to him/her from the single bare attendee mention.
 
 ## Sources
 

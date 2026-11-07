@@ -7,8 +7,8 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
-related: []
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-25-round-hill-capital-uk-market-entry-pitch, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+related: [2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
 person_status: external
@@ -67,3 +67,6 @@ Note on aliasing: Fireflies attendee parsing has produced alias sprawl for this 
 - [[2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
   - Evidence: # Janus Digital Korea – Bonaventure Wong / Michael Chung / William Aitken (WhatsApp) **Date:** 2026-10-29 **Attendees:** bonaventurew@janusd.com, michael.chung@en
 - [[2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
+- [[2026-10-17-bitdeer-oman-bitcoin-mining-introduction]] — `sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md`
+  - Evidence: Summary Bonaventure Wong introduced Bitdeer's bitcoin mining and AI data centre model to William Aitken and the Omani principal Shahab, and closed with a concrete next step: he spe
+- [[2026-10-16-cbre-building-operations-platform-pitch]] — `sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md`

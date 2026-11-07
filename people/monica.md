@@ -3,7 +3,7 @@ type: person
 title: Monica
 slug: monica
 created: 2026-07-13
-updated: 2026-07-13
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,31 +13,31 @@ sources: [2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: 465443369e6556f0
 ---
 
 # Monica
 
-Person stub. Created automatically when this person was first mentioned in a meeting or source. Replace this notice with real content as you learn more.
-
 ## Role
 
-(Title, team, primary department.)
+Status: no source material yet — populate when context grows.
 
 ## Org / affiliation
 
-(Company, vendor, client, department, or unknown.)
+Status: no source material yet — populate when context grows. "Monica" is a bare first name; nothing in the source pins down which company or team she belongs to, and no other vault entity could be matched to her.
 
 ## What they do
 
-(Responsibilities, ownership areas, decision authority, or expertise.)
+Status: no source material yet — populate when context grows.
 
 ## Janus context
 
-(Where in Janus's work does this person show up? Internal teammate, external contact, vendor counterparty, project collaborator?)
+As of 2026-07-13, Monica is named only once, in passing, during the P-to-J CEO weekly on Keppel POC closure: the meeting record attributes to the group a decision that commercial and legal terms for Keppel sit with the "C-suite" rather than the delivery team, and the page's own sourced mention context names her alongside Joyce Woo and Bryant as part of that small decision-making group. She is not listed among the meeting's formal attendees and appears nowhere else in the source. No title, company, or further detail is given.
 
 ## Related
 
-- (Wikilinks to projects / decisions / vendors this person owns or touches.)
+- No projects, decisions, or vendors can be confidently attributed to her from this single passing mention.
 
 ## Sources
 

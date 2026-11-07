@@ -3,19 +3,18 @@ type: decision
 title: "Any DemandLogic deal has to work across every market, not the UK alone"
 slug: demandlogic-deal-must-work-across-all-markets
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-22-meet-great-janus-digital-uk]
-related: []
+related: [demandlogic, uk-market, start-demandlogic-relationship-as-integration-project]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Any DemandLogic deal has to work across every market, not the UK alone
 
 ## Decision

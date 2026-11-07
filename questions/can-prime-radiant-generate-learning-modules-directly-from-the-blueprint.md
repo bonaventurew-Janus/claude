@@ -8,7 +8,7 @@ audience: department
 captured_at: "2026-11-06T05:28:36.561999+00:00"
 captured_by: bonaventure-wong
 raised_by: emma-mccall
-sources: [2026-10-28-certification-programme-ceo-check-in, 2026-10-28-certification-programme-ceo-check-in]
+sources: [2026-10-28-certification-programme-ceo-check-in, 2026-10-19-townhall]
 related: [prime-radiant]
 ---
 
@@ -38,3 +38,4 @@ Not answered yet. When a later meeting or decision settles it, janus-brain write
 
 - [[2026-10-28-certification-programme-ceo-check-in]]
 - [[2026-10-28-certification-programme-ceo-check-in]] (2026-10-28): raised again
+- [[2026-10-19-townhall]] (2026-10-19): raised again

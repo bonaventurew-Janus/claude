@@ -3,18 +3,17 @@ type: decision
 title: Assess every employee on how much AI they use
 slug: assess-staff-on-ai-usage
 created: 2026-01-08
-updated: 2026-01-08
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
-related: []
+related: [ai-positioning-growth-not-headcount-reduction]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Assess every employee on how much AI they use
 
 ## Decision

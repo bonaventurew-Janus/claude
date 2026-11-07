@@ -3,18 +3,17 @@ type: decision
 title: "Position AI as 10x top-line growth with the same team, never as labour reduction"
 slug: ai-positioning-growth-not-headcount-reduction
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: andrew-soane
 decided_by: bonaventure-wong
 sources: [2026-05-18-townhall-beijing-term-sheet-data-rating]
-related: []
+related: [ai-native-transformation, assess-staff-on-ai-usage]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Position AI as 10x top-line growth with the same team, never as labour reduction
 
 ## Decision

@@ -21,9 +21,9 @@ action_items_count: 2
 confidence_overall: high
 original_title: hiring for AI Native office
 meeting_qa_status: awaiting-curator
-meeting_qa_score: 0.88
+meeting_qa_score: 0.9
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T13:15:22Z
 parsed_at: 2026-09-28T13:20:39Z
 meeting_qa_blocked_count: 1
 meeting_qa_blocked_on: topic_merge
@@ -134,14 +134,11 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KHQNXA2ZRENDQQRWJA
 
 ## Meeting QA Enrichment
 - Status: revise
-- Quality score: 0.88
-- Rationale: Read the full 222-line transcript against the new parser manifest line by line: all five decisions, both action items, all five findings, the blocker, both open questions, this-week and long-horizon items are supported by transcript evidence with no fabrication or misattribution, and both attendees are unambiguous fireflies-labelled internal speakers. The rerun genuinely fixed the two defects the prior QA named: it no longer re-promotes the two lesson-grade findings (they already exist as canonical lessons, so promote_to_lesson=false, correctly avoiding new duplicates), and the Word tool mention is now bound to the real vendors/microsoft-office page instead of the phantom microsoft-word slug. What remains is bounded, mechanical vault cleanup outside the parser's control: vendors/microsoft-office.md does not yet list this meeting as a source even though the digest now points at it; two hash-suffixed lesson pages (duplicates of the canonical PDF and evaluation-bottleneck lessons) are still live in the vault; and two separately worded open-question pages about AI tooling invoking locally licensed apps, both sourced to this same meeting, were never merged. None of these require touching the note's own content.
+- Quality score: 0.9
+- Rationale: Independently re-read the full 241-line raw Fireflies transcript end to end against the parser digest and candidate-context JSON. All five decisions, both action items, all five findings, the blocker, both open questions, both this-week items, and all three long-horizon items trace to specific transcript lines with no fabrication or misattribution. Both attendees (Bonaventure Wong, Michael Bruck) are the only two Speakers listed in the raw transcript header, both labelled by real name throughout with no shared-name collisions, so the person binding is sound. The digest's own content needs no repair. What remains outstanding is vault-side duplicate cleanup that the note itself cannot fix: two hash-suffixed lesson pages are live duplicates of canonical lesson pages, and two differently-worded open-question pages cover the same unanswered licensing question raised in this meeting. These are bounded, high-confidence cleanup actions, which is why the verdict is revise rather than pass.
 - Transcript coverage: full
-- Applied:
-  - linked vendors/microsoft-office.md to sources/meetings/2026-02-18-hiring-for-ai-native-office.md
 - Recommended knowledge updates:
-  - link_only: vendors/microsoft-office (0.85)
   - archive_noise: lessons/llm-document-workflows-avoid-pdf-source-597418 (0.95)
   - archive_noise: lessons/tool-evaluation-is-the-human-bottleneck-870549 (0.95)
 - Review required:
-  - topic_merge: questions/when-an-ai-assistant-reaches-for-locally-licensed-applications-such-as-w.md - Overlaps with questions/when-an-ai-assistant-reaches-for-locally-licensed-applications-to-proces.md — both are open questions about AI tooling invoking locally licensed desktop apps, sourced only to this meeting, created by different parse passes on 2026-09-24 and 2026-09-26 with different wording. Needs a curator to pick the canonical slug, merge the context/evidence from both, and archive or redirect the other rather than leaving two live open-question pages for one unanswered question.
+  - topic_merge: questions/when-an-ai-assistant-reaches-for-locally-licensed-applications-such-as-w.md - Overlaps with questions/when-an-ai-assistant-reaches-for-locally-licensed-applications-to-proces.md — both are open questions about AI tooling invoking locally licensed desktop apps, sourced only to this meeting, created by different parse passes (2026-09-24 and 2026-09-26) with different wording and context prose. A curator needs to pick the canonical slug, merge the context/evidence from both, and archive or redirect the other rather than leaving two live open-question pages for one unanswered question. Not auto-merged because the wording and context differ enough that an automatic merge risks losing content.

@@ -7,7 +7,7 @@ updated: 2026-10-29
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md]
+sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md, 2026-10-16-sit-nus-university-partnership-strategy]
 related: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Project stub. Replace this notice with real content as the project develops.
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp|2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]] — `sources/meetings/2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp.md`
+- [[sources/meetings/2026-10-16-sit-nus-university-partnership-strategy|2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
 
 ---
 

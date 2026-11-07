@@ -3,19 +3,18 @@ type: decision
 title: Decouple the Janus Digital stack so every part earns on its own
 slug: decouple-janus-digital-stack-into-standalone-products
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-11-05-company-town-hall-payroll-pipeline-roadmap]
-related: []
+related: [decouple-offering-into-design-construct-operate-stages, prime-radiant, bim-productisation]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Decouple the Janus Digital stack so every part earns on its own
 
 ## Decision

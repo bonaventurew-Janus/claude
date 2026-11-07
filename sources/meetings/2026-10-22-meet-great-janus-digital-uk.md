@@ -6,7 +6,7 @@ slug: 2026-10-22-meet-great-janus-digital-uk
 created: 2026-10-22
 recorded_at: "2026-10-22T12:00:00Z"
 captured_by: bonaventure-wong
-attendees: [William Hulls, jdg-cr02 DXB Office, william-hulls, jdg-cr02, matthew-s, bonaventure-wong]
+attendees: [william-hulls, jdg-cr02, matthew-s, bonaventure-wong]
 duration_min: 68
 fireflies_id: 01M5AGA2S7TYR8VW1A2PSXY59Y
 fireflies_url: "https://app.fireflies.ai/view/01M5AGA2S7TYR8VW1A2PSXY59Y"
@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-06T13:22:33Z"
+parsed_at: "2026-11-07T08:19:05Z"
 parser_version: 6
 page_layout: 2
 summary: "Janus Digital walked William Hulls of DemandLogic through its AI model for building operations and ended the call with two live tracks and neither of them closed: a possible acquisition of DemandLogic as the route into the UK, and William as a candidate to lead the UK market"
@@ -26,20 +26,20 @@ confidence_overall: medium
 original_title: Meet & Great - Janus Digital - UK
 people_review: clear
 speaker_resolution: labelled
-people_binding_sha: 45d8c653d1d74df9
+people_binding_sha: 111a085046f02df7
 meeting_qa_blocked_count: 3
 meeting_qa_version: 1
 meeting_qa_score: 0.84
-meeting_qa_at: 2026-11-06T13:32:18Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, topic_merge"
-digest_body_sha: aecd8c3b0fda8586
+digest_body_sha: d84d644e6c2401f6
 related: [demandlogic, uk-market-entry, uk-market]
 ---
 
 # DemandLogic UK Market Entry Intro — 22 Oct 2026
 
-**Source:** Fireflies recording, 68 minutes, with [[William Hulls|William Hulls]], [[jdg-cr02 DXB Office|Jdg Cr02 Dxb Office]], [[william-hulls|William Hulls]], [[jdg-cr02|jdg-cr02 DXB Office]], [[matthew-s|matthews@janusd.com]] and [[bonaventure-wong|Bonaventure Wong]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 68 minutes, with [[william-hulls|William Hulls]], [[jdg-cr02|jdg-cr02 DXB Office]], [[matthew-s|matthews@janusd.com]] and [[bonaventure-wong|Bonaventure Wong]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 

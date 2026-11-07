@@ -3,9 +3,9 @@ type: person
 title: John Austin
 slug: john-austin
 created: 2026-09-01
-updated: 2026-11-06
+updated: 2026-11-07
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 identity_confidence: low
 aliases: [jona@janusd.com, jon a, jon-a]
@@ -13,8 +13,8 @@ sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-25
-stub_fill_body_sha: 4e895536c79c5428
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: fc57bc492a6b68b7
 merged_from: [jon-a]
 ---
 
@@ -22,31 +22,39 @@ merged_from: [jon-a]
 
 ## Role
 
-Referred to consistently across sources as CTO (Chief Technology Officer) of Janus Digital, in transition from a remote/part-time arrangement to full-time. As of 2026-07-10, the CEO Singapore weekly roundtable described him as "onboard as CTO on remote terms pending a Dubai move," alongside Steve Gray and Peter as senior-bench hires. By 2026-08-10, IT/Operations was expected to report to him as CTO from September, pending confirmation after a Singapore meeting. As of 2026-09-01, he continued on a "Mission Plus" arrangement with no formal employment contract, with a full-time start planned for 1 October. He is also referred to by the alias "jono" and associated with Australia in one source (2026-07-16 recruitment-org-planning).
+CTO (Chief Technology Officer) of Janus Digital, also referred to across sources as "Jono" or "Jon Austin" (email jona@janusd.com). As of 2026-07-10, he was onboard as CTO on remote terms pending a move, alongside Steve Gray and Peter as senior-bench hires. As of 2026-09-01, he was still on a "Mission Plus" arrangement with no formal employment contract, with a full-time start planned for 1 October 2026. As of 2026-09-28, the CEO roundtable confirmed he is joining 1 October as the company's first fully remote hire, based in Australia, and is still not listed on the departments.yaml roster — consistent with his title not yet being formalised in company systems even as he is treated and addressed as CTO in practice.
 
 ## Org / affiliation
 
-Janus Digital — incoming/transitioning CTO. Prior to full conversion to employee status, his engagement ran through a "Mission Plus" arrangement with no direct employment contract (as of 2026-09-01).
+Janus Digital — CTO, transitioning from a remote/part-time "Mission Plus" engagement (no direct employment contract as of 2026-09-01) to a full-time, fully remote hire based in Australia from 1 October 2026 (as of 2026-09-28). Internal to Janus, not a vendor or external contact. Appears consistently in company/CEO-track (office-of-ceo) meetings rather than a single functional department's meetings, and as of 2026-09-08 attended a CEO platform review on BIM productisation strategy alongside [[bonaventure-wong]], [[euclid-wong]], [[michael-bruck]], [[lysander-liu]], and [[andrew-soane]].
 
 ## What they do
 
+- As of 2026-09-28, assigned by the CEO to define bank-grade security and audit-logging requirements (agent authorisation, in/out logging, retention and audit reporting) for the new client knowledge/IP-custody layer — one of three independently priced layers (knowledge/IP custody, platform, applications) the CEO decided to split Janus Digital into (see [[unbundle-janus-digital-into-three-priced-layers]]). His requirements note is to be accepted by [[michael-bruck]], who was separately tasked with designing the knowledge layer itself as a standalone product. Owner confidence on this item was recorded as low, since room-account attribution made it unclear the CEO was addressing him directly at that moment, and the task could not yet be assigned in Monday because his account does not exist on the roster.
 - Infrastructure and hosting counterpart on the BIM data-layer / [[prime-radiant]] scale question: Steve Gray committed to consulting both [[michael-bruck]] and John Austin before any database architecture for the BIM engine is finalized (2026-09-15).
 - Cloud hosting and security for Prime Radiant: Michael Bruck was tasked with agreeing Prime Radiant's cloud hosting infrastructure and security with him, since Prime Radiant then ran on individual machines with no remote management (2026-08-31 townhall).
 - Owns AWS operations: an AWS operations email reply from him was pending action by Rosa Wu, and the AWS operations workstream stalled for roughly two weeks while he was on medical leave (2026-08-11).
 - Cleaned up the Singapore server so it would pass MAS scrutiny, keeping open the option of applying for a licence; his next brief, per Bonaventure Wong, was how the company's knowledge is retained (2026-07-27).
 - Named as the second-stage interviewer for a Dubai AI software developer candidate (2026-08-31 townhall).
 - IT/Operations was slated to report to him once his CTO appointment was confirmed (2026-08-10).
+- As of 2026-07-27, committed in first person to drafting a development-transition roadmap for Janus's move to in-house development (due 2026-07-28, reviewed with the CEO in a 1:1), driven by leadership wanting Janus to run its own development rather than the then-current model.
+- Same week, was set to discuss the ISO 9001 and ISO 27001 auditor requirement with the CEO, drawing on his own prior ISO experience — the only concrete background detail these sources give about his prior work.
+- A scheduled 2026-11-02 "CTO update" meeting with Bonaventure Wong produced no substantive transcript (only a greeting was captured), so it adds no new evidence beyond confirming he was still the CEO's CTO-track counterpart at that date.
 
 ## Janus context
 
-Internal teammate — incoming/transitioning CTO, tracked as one of the senior-bench hires (with Steve Gray and Peter) reviewed at the 2026-07-10 CEO Singapore roundtable. Sits at the center of infrastructure, hosting, and security decisions touching [[prime-radiant]] and the BIM model engine work, and is a named stakeholder in the Singapore tech-team deployment and infrastructure migration tied to Steve Gray's 1 September start (2026-07-31: "After Steve Gray joins on 1 September and John Austin moves full time, deploy the tech team and migrate all infrastructure within three months"). His ability to run and manage a team, and therefore his permanence, was still an open question as of 2026-08-11.
+Internal teammate — CTO, tracked since 2026-07-10 as one of the senior-bench hires (with Steve Gray and Peter). As of 2026-09-28, he is central to the CEO's platform-unbundling strategy: he owns the cyber-security and audit-logging side of the new knowledge/IP-custody layer that Michael Bruck is productising, directly tying him to Prime Radiant's commercialisation and to the BIM model engine work. He is also a named stakeholder in the Singapore tech-team deployment and infrastructure migration tied to Steve Gray's 1 September start (2026-07-31: "After Steve Gray joins on 1 September and John Austin moves full time, deploy the tech team and migrate all infrastructure within three months"). His one clearly sourced strategic deliverable beyond infrastructure/security is ownership of the in-house development-transition roadmap, plus an ISO 9001/27001 audit discussion with the CEO, tying him to Janus's platform/engineering direction and compliance readiness. His ability to run and manage a team, and therefore his permanence, was still an open question as of 2026-08-11. As of 2026-09-28, he remains off the departments.yaml roster pending his 1 October start, which has practical effects (e.g. his tasks cannot yet be assigned in Monday).
+
+Note for curator identity-resolution: separate vault pages `people/jono.md` and `people/jono-austin.md` likely resolve to this same individual under different name/slug variants; the 2026-09-28 source itself flags this as an open identity-merge question rather than something resolved here.
 
 ## Related
 
 - [[prime-radiant]] — hosting, scale, and cloud-infrastructure counterpart for the platform
-- [[michael-bruck]] — joint consultation on Prime Radiant/BIM scale and on Prime Radiant cloud hosting and security
+- [[michael-bruck]] — joint consultation on Prime Radiant/BIM scale and cloud hosting/security; counterpart on the knowledge-layer security and audit-logging requirements
 - [[steve-gray]] — reviewed together as senior-bench hires; their respective start dates were treated as linked triggers for the Singapore tech-team and infrastructure migration
 - [[rosa-wu]] — recipient of, and follow-up owner on, his AWS operations review comments
+- [[bonaventure-wong]] — CEO; direct delegator of his security/audit-logging and development-roadmap responsibilities
+- [[unbundle-janus-digital-into-three-priced-layers]] — the platform-architecture decision whose knowledge-layer component he is responsible for securing
 
 ## Sources
 

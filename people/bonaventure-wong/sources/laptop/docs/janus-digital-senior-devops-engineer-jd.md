@@ -18,7 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-senior-devops-engineer-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Senior DevOps Engineer role; intended for external distribution."
-related: []
+related: [data-sovereignty, ai-native-operations]
+updated: 2026-11-07
 ---
 > **Related:** data-sovereignty, ai-native-operations
 

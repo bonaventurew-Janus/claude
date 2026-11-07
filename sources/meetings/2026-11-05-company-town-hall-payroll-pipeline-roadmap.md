@@ -30,12 +30,13 @@ unresolved_speakers: [unidentified-jona, unidentified-legal, unidentified-c-188b
 people_binding_sha: ac09802274710aea
 fact_checked_at: 2026-11-06
 fact_checked_claims: 6
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, privacy"
 meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.74
+reparse_requested: people-labels
 digest_body_sha: 0c9765ba8501eb8b
 ---
 

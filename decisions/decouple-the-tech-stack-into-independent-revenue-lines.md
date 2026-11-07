@@ -3,18 +3,17 @@ type: decision
 title: Decouple the tech stack into independently revenue-generating parts
 slug: decouple-the-tech-stack-into-independent-revenue-lines
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-05-acrs-regional-capital-raise-europe-pipeline]
-related: []
+related: [decoupling-work-is-the-only-sister-company-backlog-priority, separate-from-sister-company-and-fork-the-stack]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Decouple the tech stack into independently revenue-generating parts
 
 ## Decision

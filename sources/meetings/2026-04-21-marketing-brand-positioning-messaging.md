@@ -22,7 +22,7 @@ action_items_count: 7
 confidence_overall: high
 original_title: Marketing
 meeting_qa_status: awaiting-curator
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.92
 meeting_qa_version: 1

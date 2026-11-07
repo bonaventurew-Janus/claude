@@ -28,13 +28,13 @@ speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: e6abf3856ae099af
 meeting_qa_status: pass
-meeting_qa_at: 2026-11-06T13:32:18Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 1
 meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_blocked_on: other
-digest_body_sha: 9541c0d0164e13e8
 related: [fireflies]
+digest_body_sha: 9541c0d0164e13e8
 ---
 
 # IT Ops Approval Request and Candidate Assessment — 8 Apr 2026

@@ -3,18 +3,17 @@ type: decision
 title: "Run the CEO search outside real estate, on digital transformation profiles"
 slug: ceo-search-runs-outside-real-estate-on-transformation-profiles
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: michael-long
 sources: [2026-10-27-commercial-and-ceo-role-jd-update]
-related: []
+related: [country-ceo-profile-financial-services-background, country-ceo-search-starts-in-the-uk]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Run the CEO search outside real estate, on digital transformation profiles
 
 ## Decision

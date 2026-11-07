@@ -6,7 +6,7 @@ created: 2026-07-22
 updated: 2026-07-22
 status: active
 confidence: low
-sources: [2026-07-22-uk-expansion-endura-ai-partnership, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md, 2026-06-25-jake-wimbush-singapore-ir-role-exploration, 2026-10-19-townhall]
 related: [2026-06-25-jake-wimbush-singapore-ir-role-exploration]
 audience: department
 captured_by: bonaventure-wong
@@ -32,3 +32,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 
 - [[sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership|2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
 - [[sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration|2026-06-25-jake-wimbush-singapore-ir-role-exploration]] — `sources/meetings/2026-06-25-jake-wimbush-singapore-ir-role-exploration.md`
+- [[sources/meetings/2026-10-19-townhall|2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`

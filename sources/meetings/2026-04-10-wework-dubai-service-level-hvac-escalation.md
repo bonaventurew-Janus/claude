@@ -31,7 +31,7 @@ meeting_qa_blocked_count: 1
 meeting_qa_score: 0.93
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 related: [wework]
 digest_body_sha: 90a3b4f7d196fdb7

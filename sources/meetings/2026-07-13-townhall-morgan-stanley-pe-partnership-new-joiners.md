@@ -23,7 +23,7 @@ confidence_overall: medium
 original_title: Townhall
 related: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, morgan-stanley]
 meeting_qa_score: 0.7
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

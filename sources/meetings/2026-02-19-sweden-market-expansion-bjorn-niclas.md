@@ -22,7 +22,7 @@ action_items_count: 6
 confidence_overall: high
 original_title: Sweden Market Expansion Call with Bjorn Niclas
 meeting_qa_status: pass
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 2
 meeting_qa_score: 0.93
 meeting_qa_version: 1

@@ -24,7 +24,7 @@ original_title: Bonaventure / Andrew - discuss Druul proposals
 related: [2026-06-10-druul-creative-presentation, 2026-06-11-branding-concept-discussion, 2026-06-12-druul-proposals-reit-bd, 2026-06-12-druul-proposals, druul]
 parent_meeting: 2026-06-10-druul-creative-presentation
 meeting_qa_blocked_count: 1
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: topic_merge
 meeting_qa_version: 1

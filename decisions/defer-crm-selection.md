@@ -3,13 +3,13 @@ type: decision
 title: Defer CRM adoption despite pressure from the AI office
 slug: defer-crm-selection
 created: 2025-12-11
-updated: 2025-12-11
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [crm]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

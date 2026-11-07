@@ -3,18 +3,17 @@ type: decision
 title: Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development
 slug: bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-10-26-singapore-update]
-related: []
+sources: [2026-10-26-singapore-update, sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md]
+related: [janus-digital-singapore, singapore-poc-ownership-moves-to-the-ceo, joyce-woo, 2026-10-19-singapore-pipeline-country-role-review]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Bonaventure takes ownership of Singapore and Joyce moves to IR and corporate development
 
 ## Decision

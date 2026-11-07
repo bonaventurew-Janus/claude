@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-14-ceo-roundtable, 2026-10-28-certification-programme-ceo-check-in]
+sources: [2026-09-14-ceo-roundtable, 2026-10-28-certification-programme-ceo-check-in, 2026-10-20-cto-update]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -44,3 +44,4 @@ Remove Janus's dependence on third-party BIM modelling — named as the single b
 
 - [[sources/meetings/2026-09-14-ceo-roundtable|2026-09-14-ceo-roundtable]] — `sources/meetings/2026-09-14-ceo-roundtable.md`
 - [[sources/meetings/2026-10-28-certification-programme-ceo-check-in|2026-10-28-certification-programme-ceo-check-in]] — `sources/meetings/2026-10-28-certification-programme-ceo-check-in.md`
+- [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`

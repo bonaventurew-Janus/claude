@@ -3,18 +3,17 @@ type: decision
 title: Measure production time on one clean learning module before committing to the certification timeline
 slug: baseline-module-production-time-before-committing-certification-timeline
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: emma-mccall
 sources: [2026-10-28-certification-programme-ceo-check-in]
-related: []
+related: [certification-programme, certification-rollout-trial-pilot-production]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Measure production time on one clean learning module before committing to the certification timeline
 
 ## Decision

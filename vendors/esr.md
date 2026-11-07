@@ -6,7 +6,7 @@ created: 2026-11-02
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-02-ceo-roundtable, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-29-chat]
+sources: [2026-11-02-ceo-roundtable, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-29-chat, 2026-10-19-singapore-pipeline-country-role-review]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,7 @@ stub_fill_body_sha: 079cbcc1d75cf0e4
 - [[sources/meetings/2026-11-02-ceo-roundtable|2026-11-02-ceo-roundtable]] — `sources/meetings/2026-11-02-ceo-roundtable.md`
 - [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`
 - [[sources/meetings/2026-10-29-chat|2026-10-29-chat]] — `sources/meetings/2026-10-29-chat.md`
+- [[sources/meetings/2026-10-19-singapore-pipeline-country-role-review|2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`
 
 ---
 

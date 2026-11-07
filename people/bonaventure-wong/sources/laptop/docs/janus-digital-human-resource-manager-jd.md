@@ -18,7 +18,8 @@ media_count: 1
 media_dir: 'people\bonaventure-wong\sources\laptop\docs\_media\janus-digital-human-resource-manager-jd'
 language: en
 sensitivity_reason: "Public-facing job description for Human Resource Manager role; intended for external recruitment with no personal compensation or identity data."
-related: []
+related: [janus-digital-hiring-plan]
+updated: 2026-11-07
 ---
 # Janus_Digital_Human_Resource_Manager_JD
 

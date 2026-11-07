@@ -3,19 +3,18 @@ type: decision
 title: Defer the outcome-based commercial model until the POC proves value
 slug: defer-outcome-based-commercial-model
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-11-03-oue-discussion]
-related: []
+related: [oue]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Defer the outcome-based commercial model until the POC proves value
 
 ## Decision

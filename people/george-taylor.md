@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-11-05-acrs-regional-capital-raise-europe-pipeline]
+sources: [2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-09-14-singapore-investor-round-platform-roadmap, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, 2026-07-17-singapore-weekly-meeting, sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-19-singapore-pipeline-country-role-review]
 related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]
 audience: department
 captured_by: bonaventure-wong
@@ -59,3 +59,4 @@ External advisor: Morgan Stanley banker evaluating and advising on Janus's valua
 - [[2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
 - [[2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`
 - [[2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
+- [[2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`

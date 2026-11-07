@@ -3,18 +3,17 @@ type: decision
 title: Re-platform the acquired technology onto AWS over eighteen months
 slug: aws-replatform-of-acquired-technology
 created: 2026-01-08
-updated: 2026-01-08
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
-related: []
+related: [persagy-janus-transition, sister-company-decoupling, aws]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Re-platform the acquired technology onto AWS over eighteen months
 
 ## Decision

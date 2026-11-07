@@ -3,7 +3,7 @@ type: person
 title: Gabriel
 slug: gabriel
 created: 2026-09-14
-updated: 2026-09-24
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,8 +13,8 @@ sources: [2026-09-18-singapore-funding-poc-strategy, 2026-09-14-singapore-invest
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-24
-stub_fill_body_sha: b885bc280f17cd08
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: b0b1f67df12f26e4
 ---
 
 # Gabriel
@@ -25,11 +25,11 @@ Not stated in sources.
 
 ## Org / affiliation
 
-External investor — as of 2026-09-14, on the active investor list for Janus's current (Singapore) funding raise. Otherwise unstated.
+External investor -- as of 2026-09-14, on the active investor list for Janus Digital's current (Singapore) funding raise. Separately used as a pricing benchmark for sustainability-report work in Indonesia (per the 2026-09-18 source's own related-entities list), which suggests Gabriel runs or is affiliated with a consultancy producing Green-Mark-style discovery/sustainability reports there. Otherwise unstated.
 
 ## What they do
 
-Investor being courted for the current raise, and separately used as a pricing benchmark: as of 2026-09-18, [[joyce-woo]] was to benchmark a discovery-report/Green Mark consultancy proposal's pricing against Gabriel (Bonaventure doubted a USD 25,000 price point was competitive and put the benchmark closer to USD 10,000-20,000).
+Investor being courted for the current raise, and separately used as a pricing benchmark: as of 2026-09-18, [[joyce-woo]] was to benchmark a discovery-report/Green Mark consultancy proposal's pricing against Gabriel's Indonesia sustainability-report pricing (Bonaventure doubted a USD 25,000 price point was competitive and put the benchmark closer to USD 10,000-20,000).
 
 ## Janus context
 

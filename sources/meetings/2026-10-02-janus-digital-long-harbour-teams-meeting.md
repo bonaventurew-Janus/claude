@@ -6,7 +6,7 @@ slug: 2026-10-02-janus-digital-long-harbour-teams-meeting
 created: 2026-10-02
 recorded_at: "2026-10-02T09:00:00Z"
 captured_by: bonaventure-wong
-attendees: [bonaventure-wong, rosa-wu, meeting-room-1-piccadilly, unidentified-rgc, unidentified-waitken, unidentified-euclid]
+attendees: [bonaventure-wong, rosa-wu, unidentified-rgc, unidentified-waitken, unidentified-euclid]
 duration_min: 16
 fireflies_id: 01M3C7FDNGRE7SZEARFHQDKCER
 fireflies_url: "https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER"
@@ -32,15 +32,17 @@ meeting_qa_score: 0.82
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_blocked_count: 4
 related: [long-harbour, acrs-capital]
-digest_body_sha: d09755e59a6aa7fd
+non_person_attendees: [meeting-room-1-piccadilly]
+reparse_requested: people-labels
+digest_body_sha: 1a814c4548f35dc2
 ---
 
 # Long Harbour AI Platform Pitch — 2 Oct 2026
 
-**Source:** Fireflies recording, 16 minutes, with [[bonaventure-wong|Bonaventure]], [[rosa-wu|Rosa Wu]], [[meeting-room-1-piccadilly|Meeting Room 1 Piccadilly]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed: Euclid). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 16 minutes, with [[bonaventure-wong|Bonaventure]] and [[rosa-wu|Rosa Wu]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed: Euclid). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 

@@ -3,13 +3,13 @@ type: decision
 title: "Defer hiring modelling and engineering capacity until capital is in"
 slug: defer-modelling-and-engineering-hiring
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-27-singapore-fundraising-advisors-and-starhill-pitch]
-related: []
+related: [deploy-thailand-contingency, starhill]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

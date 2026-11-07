@@ -28,7 +28,7 @@ speaker_resolution: labelled
 people_binding_sha: 520cf2b377f00bb8
 meeting_qa_blocked_count: 1
 meeting_qa_version: 1
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: missing_transcript

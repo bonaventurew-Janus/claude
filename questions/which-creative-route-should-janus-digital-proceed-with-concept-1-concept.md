@@ -10,7 +10,7 @@ captured_by: bonaventure-wong
 raised_by: andrew-soane
 sources: [2026-06-10-druul-creative-presentation, sources/meetings/2026-06-10-druul-creative-presentation.md]
 related: [druul]
-answered_at: 2026-11-06T08:28:44Z
+answered_at: 2026-11-07T08:32:10Z
 ---
 
 # Which creative route should Janus Digital proceed with — Concept 1, Concept 2, or a named hybrid of elements from each?

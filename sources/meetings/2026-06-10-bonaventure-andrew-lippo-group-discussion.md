@@ -27,7 +27,7 @@ original_title: Bonaventure / Andrew - Lippo Group discussion
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: c02916395e92ecd4
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_blocked_count: 4
 meeting_qa_score: 0.85
 meeting_qa_status: awaiting-curator

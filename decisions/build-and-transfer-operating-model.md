@@ -3,18 +3,17 @@ type: decision
 title: "Build it, hand it over, and do not become its support team"
 slug: build-and-transfer-operating-model
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-27-ai-native-ceo]
-related: []
+related: [build-and-transfer-not-maintain, prime-radiant]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Build it, hand it over, and do not become its support team
 
 ## Decision

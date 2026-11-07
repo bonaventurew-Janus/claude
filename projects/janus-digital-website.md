@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-08-24-crm-rollout-marketing-priority-reset, 2026-06-17-druul-creative-work, sources/meetings/2026-06-17-druul-creative-work.md, 2026-11-06-bms-ai-for-60-anson]
 related: [2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
@@ -49,3 +49,4 @@ Build and launch a website for Janus Digital carrying the new Druul Creative bra
 - [[sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format|2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
 - [[sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset|2026-08-24-crm-rollout-marketing-priority-reset]] — `sources/meetings/2026-08-24-crm-rollout-marketing-priority-reset.md`
 - [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
+- [[sources/meetings/2026-11-06-bms-ai-for-60-anson|2026-11-06-bms-ai-for-60-anson]] — `sources/meetings/2026-11-06-bms-ai-for-60-anson.md`

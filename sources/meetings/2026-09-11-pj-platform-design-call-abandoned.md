@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [speaker-1, speaker-2, speaker-3, unidentified-bonaventure, unidentified-michael, unidentified-rosa, unidentified-euclid, unidentified-steve]
 people_binding_sha: 2a7038e25c9f396a
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:11Z
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
 meeting_qa_version: 1

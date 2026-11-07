@@ -3,18 +3,17 @@ type: decision
 title: "Agree Joyce's contract terms now but set the official start date after 30 April"
 slug: contract-joyce-now-start-after-30-april
 created: 2026-01-05
-updated: 2026-01-05
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-01-05-singapore-country-head-onboarding-launch-plan]
-related: []
+related: [joyce-woo, janus-digital-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Agree Joyce's contract terms now but set the official start date after 30 April
 
 ## Decision

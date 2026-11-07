@@ -3,9 +3,9 @@ type: person
 title: Michael Riady
 slug: michael-riady
 created: 2026-08-12
-updated: 2026-09-25
+updated: 2026-11-07
 departments: [office-of-ceo]
-status: stub
+status: active
 confidence: low
 identity_confidence: low
 aliases: []
@@ -13,8 +13,8 @@ sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-p-
 related: [2026-06-16-p-to-j-transition-ceo-weekly, 2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-25
-stub_fill_body_sha: aa42609048f8f80f
+stub_filled_at: 2026-11-07
+stub_fill_body_sha: 9ac468514fc7484e
 ---
 
 # Michael Riady
@@ -33,20 +33,21 @@ By his own account on the 2026-08-25 introduction call: raising a roughly US$300
 
 ## Janus context
 
-As of 2026-09-21, Bonaventure Wong personally owns the Michael Riady relationship. It has moved through several stages:
+As of 2026-10-26, Bonaventure Wong personally owns the Michael Riady relationship. It has moved through several stages:
 
 - **2026-01-01** — In the Persagy/Janus global-structure session, Janus explicitly decided to drop the Riady/Lippo family as an Indonesia market partner ([[drop-riady-lippo-as-indonesia-partner]]).
 - **2026-07-20 to 2026-08-10** — The relationship reopened as a lead-generation channel: a CEO-weekly action item floated using a Riady introduction to reach OUE REIT (his cousin, per an unconfirmed, low-confidence transcript reading), and by the 10 August townhall Riady was arranging an OUE family meeting for 25 August.
 - **2026-08-12** — At the Morgan Stanley valuation/IPO discussion, Janus decided to prove the model with OUE in Singapore before any Indonesia partnership ([[prove-with-oue-before-indonesia-partnership]]), and Bonaventure was advised against partnering with the Lippo Group on Indonesia even while continuing to meet Riady personally.
 - **2026-08-25** — Dedicated 25-minute intro call (Bonaventure Wong, Joyce Woo, Michael Riady). Bonaventure asked Riady to broker two things: (1) an introduction to OUE REIT's Singapore team for a Janus-funded, single-building proof of concept, and (2) Indonesian market entry using the Riady family's own assets as first deployments and their network for local investors. Riady asked to discuss internally and revert; Bonaventure committed to sending a case-study deck (Keppel South Central plus a 500-mall China private-equity portfolio); both agreed to reconnect once Riady was back in Asia roughly two weeks later. This call is recorded as the origin of the 3 September 2026 in-person OUE pitch (where the broker is logged only as an unidentified "Michael").
 - **2026-08-31** — Company townhalls report OUE and the Riady family may release the Bayfront property as a POC, with Riady expected to meet again "in two weeks."
-- **2026-09-21** — Most recent source: OUE has asked Janus back for a follow-up meeting on 30 September, reached via Michael Riady of the Lippo family.
+- **2026-09-21** — OUE asked Janus back for a follow-up meeting on 30 September, reached via Michael Riady of the Lippo family.
+- **2026-10-26** — The OUE thread has since gone cold: per the Singapore-update meeting, OUE has not replied since the Janus contact switched from Jordan to Isaac, and the deal is now logged as blocked. Bonaventure's stated remedy is an escalation through Michael Riady (named in that transcript only as "Michael Ri") as the sole remaining lever if OUE stays silent — a step down from the active, meeting-brokering role he played in August and September. Who the actual decision-maker is at OUE (Jordan, Isaac, or someone else) remains an open question as of this source.
 
-Whether Janus actually enters Indonesia through the Riady family, and on what commercial basis, remains an open question as of the latest source ([[should-janus-enter-the-indonesian-market-through-the-riady-family-their]]). No Indonesia deal has closed; the live, concrete thread is the OUE REIT Singapore introduction and the 30 September follow-up.
+Whether Janus actually enters Indonesia through the Riady family, and on what commercial basis, remains an open question as of the latest sources ([[should-janus-enter-the-indonesian-market-through-the-riady-family-their]]). No Indonesia deal has closed; the live, concrete thread is the OUE REIT Singapore introduction, which as of 2026-10-26 is stalled and now depends on Riady as an escalation path rather than an active broker.
 
 ## Related
 
-- [[oue]] — the REIT introduction Riady is brokering; follow-up meeting set for 30 September
+- [[oue]] — the REIT introduction Riady originally brokered; as of 2026-10-26 the thread is stalled and Riady is the escalation route
 - [[lippo-group]] — the Riady family conglomerate; originally rejected, then reconsidered, as an Indonesia entry partner
 - [[keppel]] — Janus's live Singapore POC, cited to Riady as proof-of-model evidence
 - [[endura-private-equity]] — the Morgan Stanley-linked PE spinout Riady advises on AI strategy
@@ -55,6 +56,7 @@ Whether Janus actually enters Indonesia through the Riady family, and on what co
 - [[drop-riady-lippo-as-indonesia-partner]] — the original decision to drop this partnership route
 - [[prove-with-oue-before-indonesia-partnership]] — the decision gating any Indonesia move on OUE success first
 - [[should-janus-enter-the-indonesian-market-through-the-riady-family-their]] — the still-open Indonesia entry question
+- [[capital-raising]] — the wider Singapore fundraising effort the stalled OUE thread sits inside
 
 ## Sources
 

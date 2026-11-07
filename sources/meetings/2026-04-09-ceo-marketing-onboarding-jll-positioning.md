@@ -32,7 +32,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "privacy, topic_merge"
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 digest_body_sha: 1e4bb412dcd30b0d
 ---

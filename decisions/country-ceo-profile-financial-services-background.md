@@ -3,18 +3,17 @@ type: decision
 title: Country CEO profile shifts to financial and asset-management backgrounds
 slug: country-ceo-profile-financial-services-background
 created: 2026-05-19
-updated: 2026-05-19
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-05-19-hr-weekly]
-related: []
+related: [ceo-search-runs-outside-real-estate-on-transformation-profiles, country-ceo-search-starts-in-the-uk]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Country CEO profile shifts to financial and asset-management backgrounds
 
 ## Decision

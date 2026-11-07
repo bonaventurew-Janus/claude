@@ -3,13 +3,13 @@ type: decision
 title: "Defer the PJ title and repositioning exercise to early next year"
 slug: defer-pj-title-repositioning-to-early-next-year
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires]
-related: []
+related: [pj, emma-mccall]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

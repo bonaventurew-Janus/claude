@@ -3,7 +3,7 @@ type: person
 title: Sharif
 slug: sharif
 created: 2026-06-24
-updated: 2026-09-24
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: stub
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-06-23-singapore-go-to-market-tender-route-and-investor-deck, 2026
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-09-24
+stub_filled_at: 2026-11-07
 stub_fill_body_sha: d64adc2f0e18f38e
 ---
 

@@ -4,13 +4,13 @@ type: decision
 title: Contingency plan to shift UAE operations to Thailand if market conditions deteriorate
 slug: deploy-thailand-contingency
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-04-catch-up-am, 2026-06-04-catch-up]
-related: []
+related: [defer-modelling-and-engineering-hiring]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

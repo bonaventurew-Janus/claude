@@ -3,13 +3,13 @@ type: decision
 title: "Sister-company block folded into the Janus delivery support team"
 slug: delivery-role-map-drops-sister-company-block
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-11-07
 departments: [it-ops, office-of-ceo, pm, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-07-30-platform-delivery-team-role-definitions]
-related: []
+related: [defer-replacing-sister-company-rd-support, decoupling-work-is-the-only-sister-company-backlog-priority]
 audience: department
 sensitivity: dept
 captured_by: bonaventure-wong

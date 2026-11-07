@@ -3,13 +3,13 @@ type: decision
 title: Defer Monday.com integration to after Bonaventure returns
 slug: defer-monday-integration
 created: 2026-06-08
-updated: 2026-06-14
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: jehad-altoutou
 decided_by: jehad-altoutou
 sources: [2026-06-08-ai-native-ceo]
-related: []
+related: [monday-com]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -21,7 +21,7 @@ decisions: [2026-04-06-asana-not-ai-tool-excluded-from-registry, 2026-04-06-hold
 action_items_count: 0
 confidence_overall: high
 meeting_qa_blocked_count: 3
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_score: 0.8
 meeting_qa_blocked_on: "other, topic_merge"
 meeting_qa_version: 1
@@ -149,4 +149,6 @@ Fireflies: [original meeting](https://app.fireflies.ai/view/01KMZ6F2SWDTZWDQ1SXM
 ## People review
 Checked against Fireflies' current speaker labels (people retrofit). This page was edited by a person, so nothing on it was changed; please confirm:
 
-- DXB Wework-8-CR02 (5) [Ideahub]: not confirmed by the transcript (inferred surname 'wework 8' is never said in the transcript); candidates: `dxb-wework-cr01`, `dxb-wework-cr02-ideahub`, `jdg-cr03`.
+- jdg-cr02@janusd.com: Fireflies gives this name to more than one voice.
+- jdg-cr02 DXB Office [second in-room voice]: not confirmed by the transcript (inferred surname 'voice' is never said in the transcript); candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03`, `jdg-cr03-dxb-office`.
+- c_1884sqi5fjfuch7fmoromctbid992@resource.calendar.google.com: not confirmed by the transcript (email c_1884sqi5fjfuch7fmoromctbid992@resource.calendar.google.com is on no person page); candidates: no matching page.

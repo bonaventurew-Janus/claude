@@ -27,7 +27,7 @@ meeting_qa_blocked_count: 3
 meeting_qa_score: 0.87
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: "ambiguous_source, other, topic_merge"
-meeting_qa_at: 2026-11-06T08:28:44Z
+meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 ---
 

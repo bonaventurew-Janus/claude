@@ -9,7 +9,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-05-26-90-day-plan-presentation-jon-austin, janus-knowledge-handover]
+sources: [2026-05-26-90-day-plan-presentation-jon-austin, janus-knowledge-handover, 2026-10-20-cto-update]
 related: []
 ---
 
@@ -34,3 +34,7 @@ Janus's China heritage is a recurring, sensitive question from regulators (MAS),
 - `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
 
 ## Related
+
+## Sources
+
+- [[sources/meetings/2026-10-20-cto-update|2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`

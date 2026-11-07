@@ -3,18 +3,17 @@ type: decision
 title: Defer restructuring for Singapore local-shareholding rules
 slug: defer-singapore-local-shareholding-restructure
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-07
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: bonaventure-wong
 sources: [2026-09-28-singapore-market-entry-capital-update]
-related: []
+related: [janus-digital-singapore]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Defer restructuring for Singapore local-shareholding rules
 
 ## Decision
