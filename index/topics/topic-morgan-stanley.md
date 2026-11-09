@@ -67,8 +67,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/prove-foundation-model-ownership-for-ai-valuation-c1c3af|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
+- [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
 - [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
 - [[lessons/sell-ai-to-gps-on-fund-velocity-not-operating-savings|Sell AI to fund managers on fund velocity, not operating savings]] · observed · 2026-07-13
-- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck-7d39d2|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
+- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
 - [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16

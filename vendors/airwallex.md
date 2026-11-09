@@ -80,7 +80,6 @@ stub_fill_body_sha: c0c57df5bbf88281
 - [[sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel|2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel]] — `sources/meetings/2026-07-20-ceo-day-prime-radiant-enrolment-it-ops-keppel.md`
 - [[sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners|2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
 - [[sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review|2026-06-17-dubai-it-infrastructure-procurement-review]] — `sources/meetings/2026-06-17-dubai-it-infrastructure-procurement-review.md`
-- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-05-25-it-meeting|2026-05-25-it-meeting]] — `sources/meetings/2026-05-25-it-meeting.md`
 - [[sources/meetings/2026-05-19-hr-weekly|2026-05-19-hr-weekly]] — `sources/meetings/2026-05-19-hr-weekly.md`
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`

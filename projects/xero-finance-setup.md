@@ -3,7 +3,7 @@ type: project
 title: Xero Finance Setup
 slug: xero-finance-setup
 created: 2026-04-06
-updated: 2026-11-07
+updated: 2026-11-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,7 +11,7 @@ sources: [2026-04-06-ai-native-ceo]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: eb0e04328a6e8b31
 ---
 

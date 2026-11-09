@@ -28,5 +28,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/sell-ai-to-asset-owners-as-capital-growth-9c1b9b|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16
+- [[lessons/sell-ai-to-asset-owners-as-capital-growth|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16
 - [[lessons/sell-ai-to-asset-owners-as-capital-growth|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16

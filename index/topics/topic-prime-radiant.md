@@ -197,35 +197,35 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/take-the-source-not-the-binary|Take the source, not the binary, when you inherit a platform]] · observed · 2026-11-04
-- [[lessons/ai-context-packs-carry-stale-org-facts-9b57b0|AI context packs inherit yesterday's org chart, so curate the approvals before you act on them]] · observed · 2026-11-03
 - [[lessons/ai-context-packs-carry-stale-org-facts|AI context packs inherit yesterday's org chart, so curate the approvals before you act on them]] · observed · 2026-11-03
-- [[lessons/asset-manager-buys-decision-latency-not-technology-a11d30|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
+- [[lessons/ai-context-packs-carry-stale-org-facts|AI context packs inherit yesterday's org chart, so curate the approvals before you act on them]] · observed · 2026-11-03
 - [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
-- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features-2a40f1|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
+- [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
 - [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
-- [[lessons/prompt-cache-stability-in-agent-harnesses-54a8e9|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
+- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
 - [[lessons/prompt-cache-stability-in-agent-harnesses|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
-- [[lessons/prototype-elapsed-time-is-not-a-production-baseline-1e0d71|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
+- [[lessons/prompt-cache-stability-in-agent-harnesses|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
 - [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
-- [[lessons/durable-workflows-for-long-running-agents-543b67|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
+- [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
 - [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
-- [[lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
+- [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
 - [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
-- [[lessons/model-availability-is-market-specific-92824f|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
+- [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
 - [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
-- [[lessons/ai-drafting-moves-the-bottleneck-to-review-cd5c85|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
+- [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
 - [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
-- [[lessons/tree-index-beats-flat-index-at-scale-59c633|A flat knowledge index stops working as it grows; branch it into a tree]] · observed · 2026-10-27
+- [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
 - [[lessons/tree-index-beats-flat-index-at-scale|A flat knowledge index stops working as it grows; branch it into a tree]] · observed · 2026-10-27
-- [[lessons/expert-knowledge-to-learning-module-pipeline-12c48d|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
+- [[lessons/tree-index-beats-flat-index-at-scale|A flat knowledge index stops working as it grows; branch it into a tree]] · observed · 2026-10-27
+- [[lessons/expert-knowledge-to-learning-module-pipeline|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
 - [[lessons/expert-knowledge-to-learning-module-pipeline|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
 - [[lessons/retrofit-discovery-is-data-work-not-ai|Discovery is data work, not AI work — and saying so builds credibility]] · observed · 2026-09-28
 - [[lessons/buy-only-agent-accessible-vendor-agnostic-systems|Buy only agent-accessible, vendor-agnostic systems]] · observed · 2026-09-28
-- [[lessons/token-spend-is-not-an-adoption-metric-18faae|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
-- [[lessons/bms-data-integrity-precedes-optimisation-d4653d|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
+- [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
-- [[lessons/ai-retrieval-needs-a-relational-accelerator-at-scale-957333|AI retrieval needs a relational accelerator at BIM scale]] · observed · 2026-09-15
+- [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
+- [[lessons/ai-retrieval-needs-a-relational-accelerator-at-scale|AI retrieval needs a relational accelerator at BIM scale]] · observed · 2026-09-15
 - [[lessons/ai-retrieval-needs-a-relational-accelerator-at-scale|AI retrieval needs a relational accelerator at BIM scale]] · observed · 2026-09-15
 - [[lessons/ai-era-defensibility-shifts-from-patents-to-knowledge|In the AI era, defensibility shifts from patents to knowledge and deployment control]] · observed · 2026-09-14
 - [[lessons/ai-programmes-gated-by-data-readiness|AI programmes are gated by data readiness, not model capability]] · observed · 2026-09-14
@@ -233,51 +233,51 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[lessons/asset-manager-data-sources-are-mostly-common|Asset-manager data sources are ~80 percent common, so POC learning is reusable inventory]] · observed · 2026-09-08
 - [[lessons/persona-matched-training-beats-exhaustive-documentation|Persona-matched training beats exhaustive documentation]] · observed · 2026-09-01
 - [[lessons/run-agents-where-you-can-observe-them|Unobserved local agents drift; run them where you can watch them]] · observed · 2026-08-31
-- [[lessons/prime-radiant-instances-diverge-by-owner-cc4039|Prime Radiant instances diverge by owner, and that divergence is the asset]] · observed · 2026-08-31
 - [[lessons/prime-radiant-instances-diverge-by-owner|Prime Radiant instances diverge by owner, and that divergence is the asset]] · observed · 2026-08-31
-- [[lessons/federated-departmental-agents-cross-check-95f067|Federated departmental agents that cross-check each other beat one company-wide agent]] · observed · 2026-08-31
+- [[lessons/prime-radiant-instances-diverge-by-owner|Prime Radiant instances diverge by owner, and that divergence is the asset]] · observed · 2026-08-31
+- [[lessons/federated-departmental-agents-cross-check|Federated departmental agents that cross-check each other beat one company-wide agent]] · observed · 2026-08-31
 - [[lessons/federated-departmental-agents-cross-check|Federated departmental agents that cross-check each other beat one company-wide agent]] · observed · 2026-08-31
 - [[lessons/verify-agent-sources-render-for-humans|Agent-fetched sources must render for humans, not just for the crawler]] · observed · 2026-08-31
 - [[lessons/zero-retention-covers-api-not-consumer-frontends|Zero-Retention Guarantees Cover the Contract Surface, Not the Model]] · observed · 2026-08-27
-- [[lessons/manual-first-iterations-are-template-production-83247c|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
+- [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
 - [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
 - [[lessons/shared-business-ownership-for-ai-pilots|Business Units, Not IT, Must Own AI Pilots]] · observed · 2026-08-27
 - [[lessons/client-context-is-the-moat-not-the-model|The model is commodity; the client's context is the moat]] · observed · 2026-08-24
 - [[lessons/silent-sync-failure-erodes-tool-adoption|Silent sync failures make a system look worthless before anyone checks whether it is broken]] · observed · 2026-08-24
 - [[lessons/reasoning-rich-email-wins-external-engagement|Reasoning-rich AI-drafted email wins external engagement]] · observed · 2026-08-24
 - [[lessons/human-gate-before-ai-generated-knowledge-lands|Put a human junk gate in front of AI-generated knowledge]] · observed · 2026-08-11
-- [[lessons/build-the-ledger-buy-the-licensed-rails-03ce2e|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
 - [[lessons/build-the-ledger-buy-the-licensed-rails|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
-- [[lessons/ai-token-budgets-rebaselined-on-actuals-755934|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
+- [[lessons/build-the-ledger-buy-the-licensed-rails|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
 - [[lessons/ai-token-budgets-rebaselined-on-actuals|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
-- [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines-4d18b5|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
+- [[lessons/ai-token-budgets-rebaselined-on-actuals|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
 - [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
-- [[lessons/model-parity-continuous-learning-is-the-moat-79574d|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
+- [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
 - [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
-- [[lessons/raw-transcript-over-vendor-summary-81e382|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
+- [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
 - [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
-- [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day-87bcde|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
+- [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
 - [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
-- [[lessons/room-account-recordings-collapse-speaker-identity-8196b8|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
+- [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
+- [[lessons/room-account-recordings-collapse-speaker-identity|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
 - [[lessons/room-account-recordings-collapse-speaker-identity|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
 - [[lessons/new-platforms-mimic-before-they-become-native|New platforms mimic the old medium before they become native]] · observed · 2026-07-20
-- [[lessons/sell-to-capital-layer-not-operator-layer-c8ec0a|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
 - [[lessons/sell-to-capital-layer-not-operator-layer|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
-- [[lessons/audit-knowledge-base-ingestion-not-just-versioning-2eacf1|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
+- [[lessons/sell-to-capital-layer-not-operator-layer|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
 - [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
-- [[lessons/ai-knowledge-base-needs-human-navigation-layer-963507|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
+- [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
 - [[lessons/ai-knowledge-base-needs-human-navigation-layer|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
-- [[lessons/publish-derived-knowledge-withhold-source-code-6fe034|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
+- [[lessons/ai-knowledge-base-needs-human-navigation-layer|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
 - [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
-- [[lessons/compile-knowledge-so-retrieval-runs-on-cpu-e8ad2b|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
+- [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
+- [[lessons/compile-knowledge-so-retrieval-runs-on-cpu|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
 - [[lessons/compile-knowledge-so-retrieval-runs-on-cpu|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
 - [[lessons/knowledge-access-gap-causes-off-strategy-selling|Teams without access to current positioning sell the wrong company]] · observed · 2026-06-17
-- [[lessons/reit-buyers-buy-against-tax-erosion-cebfd4|REIT buyers buy against tax erosion, not compliance]] · observed · 2026-06-16
 - [[lessons/reit-buyers-buy-against-tax-erosion|REIT buyers buy against tax erosion, not compliance]] · observed · 2026-06-16
-- [[lessons/progressive-discovery-beats-rag-for-institutional-memory-666df4|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
+- [[lessons/reit-buyers-buy-against-tax-erosion|REIT buyers buy against tax erosion, not compliance]] · observed · 2026-06-16
+- [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
 - [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
 - [[lessons/capture-is-worthless-without-an-output-loop|Capture is worthless without an output loop]] · observed · 2026-06-10
-- [[lessons/agent-actions-bounded-by-platform-permissions-299377|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
+- [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
 - [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
 - [[lessons/git-as-substrate-for-shared-markdown-knowledge-base|Git, not cloud drives, is the right substrate for a shared markdown knowledge base]] · observed · 2026-05-18
 

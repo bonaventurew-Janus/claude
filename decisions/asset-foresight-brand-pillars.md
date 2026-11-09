@@ -3,18 +3,17 @@ type: decision
 title: "Brand is built on Asset Foresight, not asset intelligence"
 slug: asset-foresight-brand-pillars
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-06-03-training-certification-design-market-update]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Brand is built on Asset Foresight, not asset intelligence
 
 ## Decision

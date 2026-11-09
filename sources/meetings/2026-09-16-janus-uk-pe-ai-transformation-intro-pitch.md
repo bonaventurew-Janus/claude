@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:27Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers, grew up in Abu Dhabi, a childhood friend of the counterparty lead) pitched Janus to 'Max', who leads the AI and tech transformation team at a private equity firm Fireflies transcribed as 'Sinburn' and who evaluates AI s"
 topics: [uk-market-entry, fundraising, outcome-based-pricing, digital-twin, energy-savings-benchmarks, portfolio-company-introductions, client-references, investor-targeting]
 decisions: [janus-uk-pe-engagement-starts-with-portfolio-screening]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [speaker-2, unidentified-max]
 people_binding_sha: 6d664c581c6c732e
 related: [reuben-brothers, fireflies]
-digest_body_sha: 7d08030f4f02bc3d
+digest_body_sha: faed22ebfa6aaa36
 ---
 
 # Janus UK Intro Pitch to PE AI Transformation Lead — 16 Sep 2026
@@ -44,22 +44,45 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 
 - **Start the PE relationship with portfolio-company screening, not the cap table.** Both sides agreed the first step is Janus sending a short overview plus qualification criteria and the counterparty screening its portfolio companies for candidate sites, rather than pursuing an investment into the UK entity. Not fully settled. See [[janus-uk-pe-engagement-starts-with-portfolio-screening]].
 
-## This week
+## Action items
 
-- [ ] **Send Max a Janus UK overview doc with engagement steps and qualification criteria.** Max said he could only run a portfolio scan with clear written guidance on what qualifies, and explicitly noted the ten-building figure was mentioned but that there was 'something else around there' he did not capture. Without the doc the screening will not happen. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- [ ] **Screen counterparty portfolio companies for Janus building-optimisation fit.** The counterparty does not invest in real estate directly, so the only credible route to value is its operating companies with heavy facilities such as life sciences sites and the Burger King franchise portfolio. This scan is the gate on every downstream introduction. Owner: Max (counterparty AI and tech transformation lead).
-- [ ] **Line up a Keppel client reference call for qualified UK prospects.** Max said any CFO he introduces will have met several startups recently and will want to hear from a live client before engaging. Keppel is the strongest available proof point because Janus built their operating system jointly. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+### This week
+
+- [ ] **Send Max a Janus UK overview doc with engagement steps and qualification criteria.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Max asked for a short doc covering what Janus does and the steps to explore an opportunity, plus clear guidance on qualification, because the ten-building figure alone was not enough for him to screen portfolio companies.
+  - Definition of done: One-to-two page Janus UK overview with proposition, exploration steps and qualification criteria emailed to Max and acknowledged.
+  - Depends / related: Depends on Janus UK go-to-market collateral, the unnamed UK adviser who brokered the introduction, and an internal view on the published qualification threshold.
+  - Owner reasoning: The request was directed at the Janus side rather than at a named individual. Bonaventure led the pitch and owns the UK go-to-market materials, so he is the most likely owner, but the unnamed UK adviser who brokered the introduction could equally send it; the transcript does not resolve which.
+  - Parent task: Janus UK market entry and pipeline development
+  - Search terms: qualification criteria, portfolio screening, Janus UK overview, ten buildings, Max
+  - Evidence: Speaker 3: If there's some kind of like, doc you can send that says in a nutshell, that's what we do.
+- [ ] **Screen counterparty portfolio companies for Janus building-optimisation fit.** Owner: Max (counterparty AI and tech transformation lead).
+  - Why: The counterparty has no real estate portfolio, so its operating companies with heavy facilities are the only realistic entry point; Max committed to scanning for about five candidates and arranging meetings.
+  - Definition of done: Named shortlist of candidate portfolio companies returned, with introductions arranged or explicitly declined.
+  - Depends / related: Depends on Janus sending the overview and qualification criteria first; may also need a Keppel reference call before any CFO agrees to meet.
+  - Owner reasoning: First-person commitment by the counterparty lead in the closing exchange. The owner is external with no internal account, so assignee_slug is null and the item is tracked as an external dependency.
+  - Parent task: Janus UK market entry and pipeline development
+  - Search terms: portfolio company scan, candidate shortlist, life sciences facilities, Burger King portfolio, Max
+  - Evidence: Speaker 3: We can do a little scan on our side and go, you know, there's five companies that we think might be interesting.
+- [ ] **Line up a Keppel client reference call for qualified UK prospects.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Max warned that any CFO he introduces will demand a live client reference before engaging; Keppel is the strongest proof point since Janus jointly built their operating system.
+  - Definition of done: A named Keppel contact has agreed to act as a UK reference, with agreed scope, and is available on request.
+  - Depends / related: Depends on Keppel consent and on the scope limits Bonaventure flagged, since Keppel cannot speak to use cases such as equipment-level refrigeration that sit outside their deployment.
+  - Owner reasoning: Bonaventure named Keppel as the reference and accepted the request, subject to staying within Keppel's own scope. He owns the client relationship and no other owner was named.
+  - Parent task: Janus UK market entry and pipeline development
+  - Search terms: Keppel reference, client reference call, CFO proof point, UK prospects
+  - Evidence: Speaker 1: As long as it's within their own scope. They won't know about refrigerators.
 - Meet the operator of a 200-site UK KFC franchise portfolio the following evening, as an asset-light operator prospect that fits the go-to-market model. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Hold Friday availability in London rather than rebooking an earlier flight, in case the Reuben Brothers call a midday meeting. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - Roll Janus into ten countries next year, each with a domesticated model in a legally, financially and technologically decoupled local entity, with Dubai as the shared R&D tech hub, Singapore as the Asian lighthouse and the UK as the lighthouse for this market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Push the model below building level into individual equipment such as refrigeration units, which Bonaventure named as the end game for the product. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Recruit a senior UK leader combining a BCG or McKinsey digital-transformation and government-facing background with real-estate credibility and enough technical depth to hold a detailed architecture conversation; Bonaventure named the counterparty lead as the archetype. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Widen the UK raise beyond the original checklist of property and real-estate investors towards tech-friendly investors who know London and are actively seeking AI allocation. Horizon: quarter.
 
-## Context
+## Findings
 
 - Generalist investors and corporate buyers who do not own real estate cannot translate a blended percentage energy-savings claim into their own assets; Max asked three separate times for an order-of-magnitude benchmark for a specific facility type and then for a client reference before he would move.
 - The stated savings envelope is roughly 29% off energy bills and about the same off maintenance costs as a literature average, with around 10% still extractable from a best-in-class smart building and a much larger number from a badly run one; the team deliberately quotes the lower figure to stay credible.
@@ -68,8 +91,8 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 - **The UK entity has no revenue today.** Three POCs are in progress in the UK, more are planned in Singapore, Keppel had a joint operating system built with Janus, ADIA is named as another client, and the South Central building serves as the live lab where every new feature is deployed and tested before scaling across data centres, wind farms, commercial and residential assets. (Bonaventure Wong)
 - **The counterparty firm does not invest in real estate at all.** It holds a handful of operating businesses for which real estate is an input, notably life sciences facilities with large refrigeration loads and a Burger King franchise portfolio, which redirected the entire conversation from asset owners to operators.
 - The UK raise is GBP 5 million at GBP 50 million post-money, benchmarked in the pitch against the Chinese sister company's USD 40 million round led by Tencent and Sequoia at roughly USD 500 million post-money. (Bonaventure Wong)
-- **The adviser argued the existing target investor list is the wrong constituency.** The named property and real-estate names either do not invest in AI or will not move, whereas tech-friendly investors who know London are actively hunting AI allocation, and the underlying pitch is now defensible because the business is viable enough that an investor should not lose money.
-- The adviser reported an architect's reaction that the BIM-plus-digital-twin capability is like being able to see in the dark, because it lets an owner retro-test finished-building performance against design intent and catch a contractor who substituted plasterboard for concrete or installed oversized chiller units.
+- **The adviser argued the existing target investor list is the wrong constituency.** The named property and real-estate names either do not invest in AI or will not move, whereas tech-friendly investors who know London are actively hunting AI allocation, and the underlying pitch is now defensible because the business is viable enough that an investor should not lose money. (not certain)
+- The adviser reported an architect's reaction that the BIM-plus-digital-twin capability is like being able to see in the dark, because it lets an owner retro-test finished-building performance against design intent and catch a contractor who substituted plasterboard for concrete or installed oversized chiller units. (not certain)
 
 ## Open questions
 
@@ -81,6 +104,17 @@ Bonaventure Wong and an unnamed UK-based adviser (Speaker 2, ex-Reuben Brothers,
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2MYTAQ656RAKGJG1TPKK18T).
+
+## Topics
+
+- uk-market-entry
+- fundraising
+- outcome-based-pricing
+- digital-twin
+- energy-savings-benchmarks
+- portfolio-company-introductions
+- client-references
+- investor-targeting
 
 ## Related
 

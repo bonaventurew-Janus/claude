@@ -31,8 +31,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/digital-transformation-claims-usually-mean-automation|Prospects who say they are digitally transformed have usually only automated]] · observed · 2026-07-10
-- [[lessons/fireside-format-makes-an-event-series-recur-80ecb6|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
 - [[lessons/fireside-format-makes-an-event-series-recur|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
-- [[lessons/curate-the-room-before-the-invite-list-802108|Curate the table before you build the invite list]] · observed · 2026-07-10
+- [[lessons/fireside-format-makes-an-event-series-recur|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
+- [[lessons/curate-the-room-before-the-invite-list|Curate the table before you build the invite list]] · observed · 2026-07-10
 - [[lessons/curate-the-room-before-the-invite-list|Curate the table before you build the invite list]] · observed · 2026-07-10
 - [[lessons/fireside-chat-format-builds-returning-event-audience|A rotating-topic fireside chat turns a one-off event into a returning audience]] · observed · 2026-07-10

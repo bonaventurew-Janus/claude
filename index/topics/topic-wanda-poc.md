@@ -31,7 +31,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/asset-manager-data-sources-are-mostly-common|Asset-manager data sources are ~80 percent common, so POC learning is reusable inventory]] · observed · 2026-09-08
-- [[lessons/top-down-entry-via-asset-owner-not-operator-8dc545|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
 - [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
-- [[lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
+- [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
+- [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
 - [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13

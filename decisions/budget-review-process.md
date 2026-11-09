@@ -43,4 +43,3 @@ Current spending is fragmented across departments with no budget coordination. T
 ## Sources
 
 - [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
-- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

@@ -52,8 +52,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website|2026-07-27-ceo-day-prime-radiant-keppel-hr-website]] — `sources/meetings/2026-07-27-ceo-day-prime-radiant-keppel-hr-website.md`
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
 - [[sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync|2026-09-21-russia-market-pitch-ceo-ai-office-sync]] — `sources/meetings/2026-09-21-russia-market-pitch-ceo-ai-office-sync.md`
-- [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
 - [[sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin|2026-06-11-ai-native-stack-intro-jono-austin]] — `sources/meetings/2026-06-11-ai-native-stack-intro-jono-austin.md`
 - [[sources/meetings/2026-06-17-it-meeting|2026-06-17-it-meeting]] — `sources/meetings/2026-06-17-it-meeting.md`

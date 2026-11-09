@@ -35,5 +35,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/it-signoff-before-internal-software-builds-c12c1d|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
+- [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
 - [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17

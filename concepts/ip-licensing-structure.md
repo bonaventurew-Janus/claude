@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-01-01-persagy-partnership-janus-global-structure]
+sources: [2026-03-27-ey-uae-tax-structuring-intro-call, 2026-01-01-persagy-partnership-janus-global-structure, 2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
 related: []
 captured_by: bonaventure-wong
 ---
@@ -34,3 +34,7 @@ Because Janus's R&D sits in one entity while revenue is earned and capital is ra
 - `sources/meetings/2026-01-01-persagy-partnership-janus-global-structure.md`
 
 ## Related
+
+## Sources
+
+- [[sources/meetings/2026-10-08-keppel-mutual-nda-confidentiality-carve-out|2026-10-08-keppel-mutual-nda-confidentiality-carve-out]] — `sources/meetings/2026-10-08-keppel-mutual-nda-confidentiality-carve-out.md`

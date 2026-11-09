@@ -26,8 +26,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/prove-foundation-model-ownership-for-ai-valuation-c1c3af|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
 - [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
-- [[lessons/synthetic-data-proves-plumbing-not-insight-7b54c3|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
+- [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
+- [[lessons/synthetic-data-proves-plumbing-not-insight|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
 - [[lessons/synthetic-data-proves-plumbing-not-insight|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
 - [[lessons/resequence-payment-timing-before-changing-operations|Re-sequence payment timing before changing operations]] · observed · 2026-06-04

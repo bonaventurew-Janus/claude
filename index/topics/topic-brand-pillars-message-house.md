@@ -34,13 +34,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/sell-certification-schemes-at-tier-level|Sell certification schemes at tier level, not scheme level]] · observed · 2026-09-15
-- [[lessons/test-competitor-ai-claims-against-capability-7e36a0|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
+- [[lessons/test-competitor-ai-claims-against-capability|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
 - [[lessons/test-competitor-ai-claims-against-capability|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
 - [[lessons/compare-on-terms-competitors-cannot-co-opt|Compare on the word competitors cannot claim, not the word they have already co-opted]] · observed · 2026-09-11
 - [[lessons/comparison-format-concedes-the-category|A comparison table concedes the category before the content is read]] · observed · 2026-09-11
-- [[lessons/comparison-grid-levels-you-with-competitors-8f1943|A comparison grid levels you with the vendors you sit above]] · observed · 2026-09-11
 - [[lessons/comparison-grid-levels-you-with-competitors|A comparison grid levels you with the vendors you sit above]] · observed · 2026-09-11
-- [[lessons/own-the-knowledge-vocabulary-700236|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
+- [[lessons/comparison-grid-levels-you-with-competitors|A comparison grid levels you with the vendors you sit above]] · observed · 2026-09-11
+- [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
 - [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
 
 ## Briefs

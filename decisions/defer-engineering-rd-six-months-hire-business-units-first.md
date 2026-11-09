@@ -3,18 +3,17 @@ type: decision
 title: Defer engineering/R&D six months and hire business units plus infrastructure first
 slug: defer-engineering-rd-six-months-hire-business-units-first
 created: 2026-02-19
-updated: 2026-02-19
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-02-19-sweden-market-expansion-bjorn-niclas]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Defer engineering/R&D six months and hire business units plus infrastructure first
 
 ## Decision

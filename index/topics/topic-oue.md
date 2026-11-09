@@ -85,12 +85,12 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/carbon-commitments-stall-where-brand-and-capital-split-f664d1|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
 - [[lessons/carbon-commitments-stall-where-brand-and-capital-split|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
-- [[lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
+- [[lessons/carbon-commitments-stall-where-brand-and-capital-split|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
+- [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/sell-certification-schemes-at-tier-level|Sell certification schemes at tier level, not scheme level]] · observed · 2026-09-15
-- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
+- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
 - [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
 
 ## Pulse

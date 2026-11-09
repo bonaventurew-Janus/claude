@@ -9,7 +9,7 @@ captured_at: "2026-09-27T08:17:53.587164+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
-related: [choose-brand-systems-for-in-house-reproducibility, choose-brand-systems-for-in-house-reproducibility-4f4489]
+related: [choose-brand-systems-for-in-house-reproducibility]
 updated: 2026-09-27
 ---
 # Can Janus Digital reproduce the proposed brand imagery and gradient system in-house with its own AI tooling, or will every new asset require going back to Druul?

@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -45,6 +45,7 @@ As of 2026-04-09, active and early-stage. The programme is being run by a three-
 - [[sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam|2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam]] — `sources/meetings/2026-04-09-slack-community-manager-interview-mohammad-shahbaz-alam.md`
 - [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
+- [[sources/meetings/2026-10-19-townhall-prime-radiant-showcase|2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
 
 ---
 

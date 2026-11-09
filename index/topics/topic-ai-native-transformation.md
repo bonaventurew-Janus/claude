@@ -28,11 +28,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/gate-model-access-by-user-population-2f88ab|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
+- [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
 - [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
 - [[lessons/build-versus-buy-swung-to-build-for-internal-tools-0d0463|Build-versus-buy has swung to build for internal tools]] · observed · 2026-06-11
-- [[lessons/build-versus-buy-swung-to-build-for-internal-tools-ff0e4f|Build-versus-buy has swung to build for internal tools]] · observed · 2026-06-11
 - [[lessons/build-versus-buy-swung-to-build-for-internal-tools|Build-versus-buy has swung to build for internal tools]] · observed · 2026-06-11
-- [[lessons/agents-build-apps-well-provision-infrastructure-badly-478705|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
+- [[lessons/build-versus-buy-swung-to-build-for-internal-tools|Build-versus-buy has swung to build for internal tools]] · observed · 2026-06-11
+- [[lessons/agents-build-apps-well-provision-infrastructure-badly|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
 - [[lessons/agents-build-apps-well-provision-infrastructure-badly-71a166|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
 - [[lessons/agents-build-apps-well-provision-infrastructure-badly|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11

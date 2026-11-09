@@ -79,28 +79,28 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/price-client-value-at-destination-market-rates-0977f8|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
 - [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
-- [[lessons/share-upside-instead-of-adding-owner-cost-b17202|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
+- [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
 - [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
-- [[lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
+- [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
 - [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
-- [[lessons/entity-transition-requires-counterparty-reissued-request-92c82c|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
+- [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/entity-transition-requires-counterparty-reissued-request|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
-- [[lessons/fireside-format-makes-an-event-series-recur-80ecb6|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
+- [[lessons/entity-transition-requires-counterparty-reissued-request|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
 - [[lessons/fireside-format-makes-an-event-series-recur|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
-- [[lessons/curate-the-room-before-the-invite-list-802108|Curate the table before you build the invite list]] · observed · 2026-07-10
+- [[lessons/fireside-format-makes-an-event-series-recur|Event format, not the topic, is what brings guests back]] · observed · 2026-07-10
+- [[lessons/curate-the-room-before-the-invite-list|Curate the table before you build the invite list]] · observed · 2026-07-10
 - [[lessons/curate-the-room-before-the-invite-list|Curate the table before you build the invite list]] · observed · 2026-07-10
 - [[lessons/knowledge-access-gap-causes-off-strategy-selling|Teams without access to current positioning sell the wrong company]] · observed · 2026-06-17
-- [[lessons/corppass-gates-the-singapore-bank-account-13de77|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
 - [[lessons/corppass-gates-the-singapore-bank-account|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
-- [[lessons/continuity-plan-written-before-the-crisis-b5eadf|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
+- [[lessons/corppass-gates-the-singapore-bank-account|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
 - [[lessons/continuity-plan-written-before-the-crisis|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
-- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation-ec59f4|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
+- [[lessons/continuity-plan-written-before-the-crisis|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
 - [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
-- [[lessons/singapore-investor-decks-lead-with-story-not-terms-72d623|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
+- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
 - [[lessons/singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
-- [[lessons/engaging-a-hire-still-serving-notice-e6b1cc|Engaging a country head who is still serving notice]] · observed · 2026-01-05
+- [[lessons/singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
+- [[lessons/engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] · observed · 2026-01-05
 - [[lessons/engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] · observed · 2026-01-05
 
 ## Pulse

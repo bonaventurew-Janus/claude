@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:36Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Persagy/Beijing side, held the week after the Beijing Wanda plaza pilot passed its final project acceptance"
 topics: [wanda-pilot-acceptance, wanda-retrofit-economics, saas-business-model, adia-positioning, wanda-ipo, documentation-handover, oman-market-entry, ai-research-recruiting]
 decisions: [approach-wanda-chairman-after-internal-consensus, binder-handover-before-wanda-payment, keppel-transition-hire-incumbent-team-common-law-ip]
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 related: [wanda-pilot, adia, persagy, wanda]
-digest_body_sha: bc497fda10a6d268
+digest_body_sha: 5730aa9714a89de1
 ---
 
 # Wanda Pilot Acceptance and ADIA Positioning — 6 Feb 2026
@@ -53,24 +53,72 @@ Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Pe
 - **Push the Ahmed transition out by roughly six months.** The transition involving Ahmed will be pushed out by about six months, with Lee Dung briefing him on what Janus is building and how it is being approached in the meantime. Not fully settled: the phrasing is self-contradictory ('not delay, but push it down to six months'), no date was fixed, and the transcript does not make clear which Ahmed is meant.
 - **Hold the platform IP in common law and hire the incumbent Keppel team.** For the Singapore transition, the platform IP will be held in a common-law jurisdiction and the team already delivering the Keppel work will be hired into Janus so the client sees no change of face. Not fully settled: stated as a direction by one side with no jurisdiction named and no counterparty or legal adviser in the room to confirm it. See [[keppel-transition-hire-incumbent-team-common-law-ip]].
 
-## By Mon 9 Feb
+## Action items
 
-- [ ] **Meet Alpen over lunch to reverse his last-minute withdrawal.** Alpen withdrew on confidence rather than fit, and the speaker believes someone may have influenced him against resigning, so the decision is reversible if addressed immediately. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain). Due Fri 6 Feb.
+### By Mon 9 Feb
 
-## This week
+- [ ] **Meet Alpen over lunch to reverse his last-minute withdrawal.** Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain). Due Fri 6 Feb.
+  - Why: Alpen withdrew citing confidence rather than fit, and may have been influenced against resigning, so the offer is recoverable if handled the same day.
+  - Definition of done: Clear yes or no from Alpen after the lunch, with the reason recorded.
+  - Depends / related: Depends on Alpen's own decision and on the influence of his current GM. Speaker label is merged, so a human must confirm the owner.
+  - Owner reasoning: First-person commitment with a lunch already in the diary for the same day. Slug left null because the jdg-cr02 DXB Office label covers two voices.
+  - Search terms: alpen, candidate withdrawal, project management hire, counter-offer
+  - Evidence: jdg-cr02 DXB Office: But I have lunch with him today so I will convince him to come back.
 
-- [ ] **Assemble Wanda documentation binder and hand-deliver with a one-hour walkthrough.** The binder is the formal transfer of the Wanda project record to the counterparty and is the milestone after which the counterparty decides when to release the 400k payment. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
-- [ ] **Secure an ADIA chairman meeting on his monthly Abu Dhabi visit.** The Wanda acceptance result is the credibility proof point for a portfolio-scale conversation with ADIA, which reaches assets through direct investment, funds and REIT/property-management holdings worldwide. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
-- [ ] **Map PAG and ADIA China property portfolios and their consolidation intent.** Wanda is one of many assets these investors hold; whether they plan to consolidate and IPO decides whether the platform is sold as one retrofit or as a portfolio-wide valuation play. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
-- [ ] **Send the AI-generated core technology explainer to the Beijing side for accuracy review.** The explainer was machine-generated from source papers and is aimed at a technically demanding reader, so an inaccuracy would cost credibility with exactly the audience it is meant to impress. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
-- [ ] **Sanity-check the core technology explainer for technical accuracy.** The Beijing side authored the underlying HTFT, DTX, X Platform and FEMA material and is the only party able to confirm the generated summary is faithful to it. Owner: Stanley Wang label (unconfirmed Beijing-side voice) (not certain).
+### This week
+
+- [ ] **Assemble Wanda documentation binder and hand-deliver with a one-hour walkthrough.** Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
+  - Why: The binder is the formal transfer of the Wanda project record to the counterparty, and the counterparty decides when to release the 400k payment only after the handover.
+  - Definition of done: Binder plus digitally signed copies handed over in person; walkthrough of every document completed; handover acknowledged by the counterparty.
+  - Depends / related: Depends on the Wanda chairman meeting date being locked, the counterparty's Dubai visit from 19 February, and the documents being digitally signed. Owner is the Janus Dubai speaker; Fireflies merges two voices onto that label, so a human must confirm the owner.
+  - Owner reasoning: First-person commitment by the Janus Dubai speaker, who says he is assembling the paperwork himself and will hand-deliver it rather than routing it through Stanley. The slug is left null because Fireflies maps two separate voices onto the jdg-cr02 DXB Office label, so the commitment cannot be bound to a named person.
+  - Parent task: Wanda pilot commercial closeout
+  - Related existing tasks: Wanda pilot documentation handover, Wanda pilot closeout
+  - Search terms: wanda, documentation binder, handover, digital signature, 400k
+  - Evidence: jdg-cr02 DXB Office: I will have all the binder, everything and I will spend at least one hour.
+- [ ] **Secure an ADIA chairman meeting on his monthly Abu Dhabi visit.** Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
+  - Why: The Wanda pilot acceptance is the credibility proof point for a portfolio-scale ADIA conversation covering direct investments, fund holdings and REIT/property-management assets worldwide.
+  - Definition of done: Confirmed meeting slot with the ADIA chairman, venue agreed (Hong Kong or the Gulf), attendee lists agreed on both sides.
+  - Depends / related: Depends on the chairman's monthly Abu Dhabi visit and on the Wanda acceptance evidence pack. Related to the ADIA Wanda pitch. Owner is the Janus Dubai speaker; speaker label is merged, so a human must confirm the owner.
+  - Owner reasoning: First-person commitment; the speaker owns the ADIA relationship and says he will try to catch the chairman on his monthly visit. Slug left null because the jdg-cr02 DXB Office label covers two voices.
+  - Parent task: adia-wanda-pitch
+  - Related existing tasks: ADIA Wanda pitch
+  - Search terms: adia, chairman meeting, abu dhabi, wanda proof of concept
+  - Evidence: jdg-cr02 DXB Office: so let me work on Adiya and we'll meet the meet, have the meeting set up either in Hong Kong or here.
+- [ ] **Map PAG and ADIA China property portfolios and their consolidation intent.** Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
+  - Why: Wanda is one of many assets these investors hold; a consolidation-to-IPO plan would turn a single-asset retrofit pitch into a portfolio mandate.
+  - Definition of done: Written view of PAG and ADIA China real-estate holdings plus a read on consolidation and IPO intent, usable as pre-read for the chairman meeting.
+  - Depends / related: Depends on ADIA and PAG relationship intelligence and clarity on the plaza ownership structure. Feeds the ADIA Wanda pitch. Speaker label is merged, so a human must confirm the owner.
+  - Owner reasoning: Explicit first-person statement of need, with nobody else named and the speaker holding the investor relationships. Slug left null because the jdg-cr02 DXB Office label covers two voices.
+  - Parent task: adia-wanda-pitch
+  - Related existing tasks: ADIA Wanda pitch, Wanda portfolio strategy
+  - Search terms: pag, adia, china portfolio, consolidation, ipo vehicle
+  - Evidence: jdg-cr02 DXB Office: I need to find out more about what PAG and ADIA portfolio looks like in China.
+- [ ] **Send the AI-generated core technology explainer to the Beijing side for accuracy review.** Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker) (not certain).
+  - Why: The explainer is machine-generated from source papers and aimed at a technically demanding reader; an inaccuracy would cost credibility with the exact audience it targets.
+  - Definition of done: Explainer sent to the Beijing side, accuracy comments received and corrections applied before external sharing.
+  - Depends / related: Depends on the Beijing side's review and on the HTFT paper, DTX, X Platform and FEMA source material. Generated with Gemini. Speaker label is merged, so a human must confirm the owner.
+  - Owner reasoning: First-person commitment to send the document and to seek feedback before sharing it onward. Slug left null because the jdg-cr02 DXB Office label covers two voices.
+  - Parent task: Core technology explainer for technical audiences
+  - Related existing tasks: Core technology explainer / technical narrative
+  - Search terms: htft paper, x platform, dtx, fema, technical explainer, nigam
+  - Evidence: jdg-cr02 DXB Office: Before I share it with him, I'd love to get your feedback to make sure it's accurate.
+- [ ] **Sanity-check the core technology explainer for technical accuracy.** Owner: Stanley Wang label (unconfirmed Beijing-side voice) (not certain).
+  - Why: The Beijing side authored the HTFT, DTX, X Platform and FEMA material and is the only party able to confirm the generated explainer is faithful.
+  - Definition of done: Written confirmation or corrections from the Beijing side that the explainer is technically accurate.
+  - Depends / related: Depends on the Janus Dubai side sending the explainer first. External owner on the Persagy side; the Fireflies label covers two voices, so the exact reviewer is unconfirmed.
+  - Owner reasoning: The Beijing-side voice accepted the request directly, but that voice is external to Janus, has no Janus task-system account, and Fireflies maps two voices onto the Stanley Wang label, so ownership is carried narratively only.
+  - Parent task: Core technology explainer for technical audiences
+  - Related existing tasks: Core technology explainer / technical narrative
+  - Search terms: technical review, htft paper, explainer accuracy, x platform
+  - Evidence: Stanley Wang: Yeah, just send it over.
 - Meet the Omani royal family member leading Oman's AI transformation, together with Hamid and his team, at 4pm today at Reuben Brothers, to discuss his intention to invest and to take the platform into Oman. Owner: jdg-cr02 DXB Office (unconfirmed Janus Dubai speaker).
 - Joyce Woo is closing out the equity percentage with the Singapore investor, with the Janus side hoping for agreement at 10 percent and news expected the same evening. Owner: [[joyce-woo|Joyce Woo]].
 - Rosa Wu and further team members arrive in Dubai at the end of this week, adding on-the-ground capacity. Owner: [[rosa-wu|Rosa Wu]].
 - Wanda's head of engineering is expected to take the whole AI upgrade programme plan to the new group CEO before Chinese New Year, which is the gate on approaching the chairman. Owner: Wanda engineering leadership.
 - **The Beijing side arrives in Dubai on 19 February.** A meeting room and a dinner need arranging, and that visit is the natural window for the binder walkthrough. Owner: Beijing side / Janus Dubai.
 
-## Longer horizon
+### Longer horizon
 
 - Use the accepted Wanda pilot as the proof of concept that opens ADIA's three access routes to its assets worldwide (direct investment, fund holdings, and REIT/property-management holdings), reaching the managers who operate those assets rather than selling one operator at a time, and capturing the revenue gap that sits between the investor and the operator. Horizon: quarter.
 - Position the platform to ADIA, Mubadala and PAG as an NOI and valuation lever ahead of Wanda's IPO, on the argument that minority investors may fund the retrofit themselves because the ROI improves their exit. Horizon: quarter.
@@ -83,6 +131,31 @@ Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Pe
 - Stand up an internal training and certification function under the newly hired former head of AWS training for Middle East, Africa and Europe, modelled on the partner-enablement system she built there from scratch. Horizon: quarter.
 - Enter Oman via the royal-family-backed AI transformation programme, framing autonomous operations as the way Omani nationals replace expatriate operators and move into higher-value roles. Horizon: quarter.
 
+## Blockers
+
+- The retrofit of Wanda's roughly 500 existing plazas is stalled because the group says it cannot fund the implied one-off cost of around 1 billion RMB. Blocks [[wanda-portfolio]].
+- Persagy has still not presented the SaaS model to Wanda, so the client has no alternative to the one-off pricing it has already rejected while it forms its internal position. Blocks [[wanda-portfolio]].
+- The Wanda chairman meeting cannot be scheduled until Wanda's internal reporting to the new group CEO is complete and the group has agreed internally what business model it can afford. Blocks [[adia-wanda-pitch]].
+
+## Findings
+
+- The Beijing Wanda plaza pilot passed its final project acceptance on Friday 30 January 2026. The test team was led by the general manager of engineering operations for the whole group, who gave a very high appraisal and confirmed the system will be installed in every new Wanda plaza.
+- **Wanda cannot fund a retrofit of its existing estate at the price it assumes.** Roughly 500 existing plazas at the 2 million RMB per plaza one-off the engineering GM has in mind computes to about 1 billion RMB in a single payment, which he said the group does not have, and he asked for a different business model.
+- Wanda's buying rationale has moved from energy and headcount savings to the platform being the base operating system for the whole group: the acceptance meeting's slogan was one digital twin per mall, the group wants to put tenant services and rental into the same system, and it wants to use this to show the market how advanced it is and price higher ahead of a possible IPO next year.
+- Immediately after the pilot acceptance, Wanda's head of engineering was moved to report directly to the new group CEO, and the full AI upgrade programme plan is expected to be discussed with her before Chinese New Year. (not certain)
+- The Persagy side has still not presented the SaaS model to Wanda, so the group is forming its internal business-model consensus against the only number it has seen, a one-off price it has already said it cannot afford.
+- The sovereign investor consortium in the Wanda plaza assets, named as ADIA, Mubadala and a third investor transcribed as Phe, holds only a small minority of the assets; PAG was named separately as another minority holder. (not certain)
+- **The retrofit business case lands with the asset's investors rather than with its operator.** The operating group says it cannot fund roughly 1 billion RMB, while the minority investors want valuation and NOI uplift ahead of an IPO and may therefore be willing to fund the upgrade themselves.
+- **Lee Dung's read on AI research talent.** Tsinghua is still his number one source, many of the Chinese researchers he met in Singapore had travelled from China to see him, a Beijing graduate academy founded in 2024 and staffed by professors out of Google and Microsoft Research is now producing strong researchers, European researchers are very good, and US candidates have slipped because they are motivated by money rather than hunger to solve problems. (not certain)
+- Janus has hired the former head of AWS training for Middle East, Africa and Europe, who built that partner-enablement and certification system from scratch; she is Lebanese-French, relocating to Dubai, and chose Janus over staying at AWS because AWS was too slow. (not certain)
+- Oman is moving to reduce and replace its expatriate workforce, which makes autonomous AI operations a policy-aligned entry angle: Omani citizens manage the systems and move into higher-value roles rather than being replaced headcount for headcount, and the royal family member leading the AI transformation is looking to invest to bring the platform in. (not certain)
+
+## Open questions
+
+- What commercial model can Wanda actually afford for its roughly 500 existing plazas, given the group has rejected a 2 million RMB per plaza one-off?
+- How should the relationship between Persagy and Janus be presented to Keppel and other Singapore clients during the transition?
+- Which common-law jurisdiction should hold the platform IP, and is that structure sufficient for enterprise clients in Singapore and the UK to contract comfortably?
+
 ## Context
 
 - **Wanda chairman meeting.** Settled on early March, after Chinese New Year and after Wanda's internal reporting to the new group CEO and an internal consensus on an affordable business model. This replaces the Dubai side's opening suggestion of end of February.
@@ -91,33 +164,25 @@ Partner video call between the Janus Dubai room (jdg-cr02 DXB Office) and the Pe
 - **Documentation handover.** A physical binder plus digitally signed copies, hand-delivered in a one-hour walkthrough rather than routed through Stanley; the 400k payment follows at the counterparty's own timing, with no pressure applied.
 - **Core technology explainer.** The AI-generated synthesis of the HTFT paper, DTX, X Platform and FEMA goes to the Beijing side for an accuracy check before it is shared with Nigam.
 - **AI research recruiting.** Lee Dung opens his network for research and model hires, the Ahmed transition is pushed out by roughly six months with Lee Dung briefing him in the meantime, and a Beijing graduate academy neither side knew well was added to the sourcing list.
-- The Beijing Wanda plaza pilot passed its final project acceptance on Friday 30 January 2026. The test team was led by the general manager of engineering operations for the whole group, who gave a very high appraisal and confirmed the system will be installed in every new Wanda plaza.
-- **Wanda cannot fund a retrofit of its existing estate at the price it assumes.** Roughly 500 existing plazas at the 2 million RMB per plaza one-off the engineering GM has in mind computes to about 1 billion RMB in a single payment, which he said the group does not have, and he asked for a different business model.
-- Wanda's buying rationale has moved from energy and headcount savings to the platform being the base operating system for the whole group: the acceptance meeting's slogan was one digital twin per mall, the group wants to put tenant services and rental into the same system, and it wants to use this to show the market how advanced it is and price higher ahead of a possible IPO next year.
-- Immediately after the pilot acceptance, Wanda's head of engineering was moved to report directly to the new group CEO, and the full AI upgrade programme plan is expected to be discussed with her before Chinese New Year.
-- The Persagy side has still not presented the SaaS model to Wanda, so the group is forming its internal business-model consensus against the only number it has seen, a one-off price it has already said it cannot afford.
-- The sovereign investor consortium in the Wanda plaza assets, named as ADIA, Mubadala and a third investor transcribed as Phe, holds only a small minority of the assets; PAG was named separately as another minority holder.
-- **The retrofit business case lands with the asset's investors rather than with its operator.** The operating group says it cannot fund roughly 1 billion RMB, while the minority investors want valuation and NOI uplift ahead of an IPO and may therefore be willing to fund the upgrade themselves.
-- **Lee Dung's read on AI research talent.** Tsinghua is still his number one source, many of the Chinese researchers he met in Singapore had travelled from China to see him, a Beijing graduate academy founded in 2024 and staffed by professors out of Google and Microsoft Research is now producing strong researchers, European researchers are very good, and US candidates have slipped because they are motivated by money rather than hunger to solve problems.
-- Janus has hired the former head of AWS training for Middle East, Africa and Europe, who built that partner-enablement and certification system from scratch; she is Lebanese-French, relocating to Dubai, and chose Janus over staying at AWS because AWS was too slow.
-- Oman is moving to reduce and replace its expatriate workforce, which makes autonomous AI operations a policy-aligned entry angle: Omani citizens manage the systems and move into higher-value roles rather than being replaced headcount for headcount, and the royal family member leading the AI transformation is looking to invest to bring the platform in.
 - **Does the sovereign investors' small minority stake in the Wanda plaza assets make them a weak or a strong route into the retrofit decision?**
   - Stanley Wang (speaker unconfirmed): Reported that the investor consortium around ADIA, Mubadala and a third investor holds only a small portion of the plaza assets, raising it as a limit on how much that route can deliver. (16:45, 16:57)
   - jdg-cr02 DXB Office (speaker unconfirmed): Argued the stake size does not matter: a minority holder still wants its investment to grow and still wants the exit multiple, so the NOI and valuation argument lands the same way at 5 percent as at 100 percent, and these investors may be willing to fund the retrofit themselves ahead of the IPO. (17:02, 17:08, 15:34)
   - Not settled: Ended on the Dubai side's position that stake size is irrelevant because any holder wants the multiple on exit, and that the investors might fund the retrofit if the ROI improves the IPO story. The Beijing side did not push back, but nobody tested whether a minority holder can actually move Wanda's capex decision, so this is unresolved rather than agreed.
-- **Blocked.** The retrofit of Wanda's roughly 500 existing plazas is stalled because the group says it cannot fund the implied one-off cost of around 1 billion RMB. Blocks [[wanda-portfolio]].
-- **Blocked.** Persagy has still not presented the SaaS model to Wanda, so the client has no alternative to the one-off pricing it has already rejected while it forms its internal position. Blocks [[wanda-portfolio]].
-- **Blocked.** The Wanda chairman meeting cannot be scheduled until Wanda's internal reporting to the new group CEO is complete and the group has agreed internally what business model it can afford. Blocks [[adia-wanda-pitch]].
-
-## Open questions
-
-- What commercial model can Wanda actually afford for its roughly 500 existing plazas, given the group has rejected a 2 million RMB per plaza one-off?
-- How should the relationship between Persagy and Janus be presented to Keppel and other Singapore clients during the transition?
-- Which common-law jurisdiction should hold the platform IP, and is that structure sufficient for enterprise clients in Singapore and the UK to contract comfortably?
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KGMATGT5PWVPVFZ669KSYJ65).
+
+## Topics
+
+- wanda-pilot-acceptance
+- wanda-retrofit-economics
+- saas-business-model
+- adia-positioning
+- wanda-ipo
+- documentation-handover
+- oman-market-entry
+- ai-research-recruiting
 
 ## Related
 
@@ -164,16 +229,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. Email matches the person page; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.85
-- Rationale: The v7 reparse is transcript-faithful and more disciplined than the v5 digest it replaces: it correctly withdraws any named-person binding for both Fireflies labels because the merge is demonstrably real (the 'Stanley Wang' label refers to Stanley in the third person at 00:28/01:03, and the Dubai side thanks 'Dr. Jiang' at 10:54 for the Wanda-acceptance update that the same label just delivered), and the per-plaza vs per-month unit ambiguity is resolved correctly in favour of per-plaza (the transcript's own 'one time... 1 billion' and '500 means 1 billion' arithmetic at 08:22-08:29 only works if the unit is per-plaza, so the 'per month' reading at 13:45 is the mis-hearing). Revise is warranted because that withdrawal exposes a gap between this careful reparse and four already-published vault pages from the earlier, less careful parse: four decision pages and one question page still carry owner/decided_by/raised_by bindings to bonaventure-wong or stanley-wang that this reparse would no longer support on its own evidence. There is also a still-open duplicate-question cluster and a wanda-portfolio project page that is still an unfilled stub despite being sourced by three meetings including this one.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - enrich_existing: projects/wanda-portfolio (0.78)
-- Review required:
-  - person_merge: decisions/approach-wanda-chairman-after-internal-consensus.md - This page's owner and decided_by are both set to stanley-wang, but this reparse found hard evidence that the 'Stanley Wang' Fireflies label covers at least two voices and that the substantive Wanda-acceptance briefing under that label (which this decision's sequencing logic rests on) was given by someone the Dubai side thanks by name as 'Dr. Jiang' at 10:54, not by Stanley Wang. The decision content itself is sound, but attributing it to Stanley Wang specifically may be the wrong named person under a merged label - exactly the Andrew Hawkyard/Andrew Soane failure mode this check exists to catch. Recommend a curator confirm whether 'decided_by' should be stanley-wang, dr-jiang, or left unbound.
-  - person_merge: decisions/binder-handover-before-wanda-payment.md and decisions/keppel-transition-hire-incumbent-team-common-law-ip.md - Both pages set owner and decided_by to bonaventure-wong on the strength of the jdg-cr02 DXB Office room label. This reparse declines to make that binding at all (unlike the v5 parse these pages were created from), because Fireflies merges multiple voices under that label and the sign-off 'Bye, Michael' at 38:29 is unexplained and not on the attendee list. The binding is plausible (host/organiser email is bonaventurew@janusd.com and the content is first-person CEO-level), but it now rests on inference the current parser itself will no longer make. Recommend a curator confirm the binding before further pages treat it as settled.
-  - person_merge: decisions/defer-ahmed-transition-six-months.md related field (ahmed-tawazi) vs people/ahmed.md - Still unresolved: this decision page's related field points at ahmed-tawazi.md, but this meeting's own AI-research-recruiting context (Ahmed being briefed by Lee Dung ahead of a six-month-delayed transition) matches people/ahmed.md, whose sources include this meeting, not ahmed-tawazi.md, whose sources are all later and unrelated (catch-ups, a Morgan Stanley IPO valuation discussion). This was already flagged inside people/ahmed-tawazi.md itself by a prior phase ('Open identity question ... not acted on here') and remains open; it should be resolved rather than carried forward again.
-  - ambiguous_source: questions/what-commercial-model-can-wanda-actually-afford-for-the-roughly-500-exis.md - raised_by is set to stanley-wang, which carries the same merged-label risk as the decision pages above: the question was raised during the substantive Wanda-acceptance briefing that the Dubai side credits to 'Dr. Jiang' under the Stanley Wang label. Low stakes since raised_by does not drive ownership the way decided_by does, but should be corrected or unbound for consistency with this reparse's own findings.

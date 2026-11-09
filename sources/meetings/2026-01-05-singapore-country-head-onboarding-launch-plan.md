@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:40Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Joyce Woo will join as Singapore country head on a contract whose terms can be negotiated now but whose official start date must fall after 30 April 2026, because her lawyer will not let anything be papered while she serves out her notice at L Wells"
 topics: [singapore-entity, country-head-onboarding, keppel, fundraising, pricing-model, esop, ai-native-operations, engineer-secondment]
 decisions: [contract-joyce-now-start-after-30-april, no-local-cfos-outsourced-market-accounting, market-ceo-is-local-liaison-and-co-signatory, keppel-connection-fee-pricing-features-free, key-account-revenue-books-where-it-sits, singapore-esop-fifteen-percent-one-year-cliff, delay-keppel-partnership-workshop-until-operations-land, drop-executive-centre-from-singapore-shortlist, internal-communication-moves-to-decks]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: 055191978bcc4a5f
 reparse_requested: people-labels
-digest_body_sha: 2b5181ad417e1253
+digest_body_sha: 65bb3317a3dd72b2
 ---
 
 # Singapore Country Head Onboarding and Launch Plan — 5 Jan 2026
@@ -55,25 +55,115 @@ The operating picture behind the hire: the source code transition from the PJ of
 - **Drop The Executive Centre from the Singapore office shortlist.** The Executive Centre is removed from consideration for the Singapore office because it never came back to Bonaventure, leaving the two corporate services providers Joyce supplied as the live options. Not fully settled: joyce had just rated their IOI premises well and her two alternatives are unassessed, so the shortlist could reopen. See [[drop-executive-centre-from-singapore-shortlist]].
 - **Move internal communication to decks instead of written documents.** Internal presentations become the standard format for internal communication, replacing written documents, with AI extracting the agenda, actions and tasks and correlating them back to project milestones. See [[internal-communication-moves-to-decks]].
 
-## This week
+## Action items
 
-- [ ] **Chase the IOI Executive Centre contact for facilities and pricing details.** Bonaventure needs a comparable view of the Singapore office options, and The Executive Centre's own contact has gone silent, so the IOI premises information is the only direct data point on the newest offering. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Choose a Singapore corporate services provider from Joyce's two options.** The Singapore company cannot be incorporated and run on a contractual basis until a corporate services provider is appointed, and Joyce cannot start negotiating price until he picks one. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan.
-- [ ] **Negotiate pricing with the selected Singapore corporate services provider.** The office and corporate services cost does not sit on the Singapore P&L, so Joyce took it on specifically to protect group cost; she judges the published price negotiable. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Review the existing deck and send Bonaventure additions for the investor version.** Joyce needs a deck she can put in front of Guan and Bijun, and the circulated version is operational rather than investor-facing. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Add key accounts and technology-partner slides to the Singapore investor deck.** Joyce's read is that Singapore investors need the company story, its strategic partners and strategic clients to commit interest; Accor is a usable example alongside Keppel. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Set up the investor meeting with Guan and Bijun on the Singapore raise.** Bonaventure named investor conversations for the Singapore entity as the top priority, and Joyce judges the initial US$5M raise straightforward through contacts who also bring their own networks. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Re-open the Hong Leong investor connection for the Singapore raise.** It broadens the Singapore investor pool beyond Guan and Bijun while the raise is still at the interest-gathering stage. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Confirm with Rosa how Joyce attends the 26 January Keppel operational workshop.** Joyce wants to meet the Keppel people in person and put a face to the Singapore entity before she formally starts, but she can only attend informally and on a personal email address. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan.
-- [ ] **Send Joyce dates and expense guidelines for the Dubai training visit.** Joyce must pay for the trip herself first because the company cannot pay her before her start date, so she needs a budget she can keep within and an expectation that the claim lands later. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan.
-- [ ] **Start the global CMO hire.** He reached for a CMO mid-conversation when Joyce pointed out the positioning line the deck is missing, which is exactly the gap a marketing lead would close. Owner: [[bonaventure-wong|Bonaventure Wong]].
+### This week
+
+- [ ] **Chase the IOI Executive Centre contact for facilities and pricing details.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: Bonaventure needs comparable Singapore office options; the operator's own contact never came back with the information Joyce requested before year end.
+  - Definition of done: Facilities and indicative pricing for the IOI Executive Centre premises sent to Bonaventure.
+  - Depends / related: Depends on the IOI Executive Centre sales contact responding. Related to the Singapore entity and office setup.
+  - Owner reasoning: First-person commitment: Joyce visited the premises, left her contact details and said she would follow up with him again.
+  - Parent task: Singapore office and entity setup
+  - Related existing tasks: Singapore Entity Setup, Janus Digital Singapore
+  - Search terms: IOI Executive Centre, Singapore office, facilities pricing, Joyce Woo
+  - Evidence: joyce: So I actually asked the gentleman there to send me information, but he hasn't.
+- [ ] **Choose a Singapore corporate services provider from Joyce's two options.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan. Raised by [[joyce-woo|Joyce Woo]].
+  - Why: Incorporation, contracts and onboarding in Singapore are all gated on appointing a corporate services provider.
+  - Definition of done: Provider chosen from Joyce's two options and the decision passed back to her.
+  - Depends / related: Depends on Joyce's two recommendations. Blocks the Singapore company incorporation and her price negotiation.
+  - Owner reasoning: Direct delegation accepted: Joyce supplied the two providers and asked him to decide; he committed to look and to use this week to figure everything out.
+  - Parent task: Singapore office and entity setup
+  - Related existing tasks: Singapore Entity Setup, Janus Digital Singapore
+  - Search terms: corporate services provider, Singapore entity, provider selection, Bonaventure Wong
+  - Evidence: joyce: Once you decide on which one, you let me know.
+- [ ] **Negotiate pricing with the selected Singapore corporate services provider.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: The cost sits on the group rather than Singapore, and Joyce judges the provider's price negotiable.
+  - Definition of done: Negotiated fee agreed with the chosen provider and confirmed to Bonaventure.
+  - Depends / related: Blocked until Bonaventure selects a provider.
+  - Owner reasoning: First-person commitment: Joyce volunteered to handle the negotiation herself because pricing is always open to negotiation locally.
+  - Parent task: Singapore office and entity setup
+  - Related existing tasks: Singapore Entity Setup
+  - Search terms: corporate services provider, price negotiation, Singapore entity, Joyce Woo
+  - Evidence: joyce: what I'll do is I'll try and see whether I can do anything with the pricing
+- [ ] **Review the existing deck and send Bonaventure additions for the investor version.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The circulated deck is operational; Joyce needs an investor-facing version before meeting Guan and Bijun.
+  - Definition of done: Suggested additions for the investor deck sent to Bonaventure.
+  - Depends / related: Depends on access to the existing deck. Bonaventure asked that the input come to him rather than to Michael.
+  - Owner reasoning: First-person commitment, redirected by Bonaventure: Joyce offered to take her deck thoughts to Michael, and Bonaventure asked her to bring them to him instead.
+  - Parent task: Singapore investor deck
+  - Related existing tasks: Capital Raising, Investment One Pager, Singapore Investment Memo
+  - Search terms: investor deck, Singapore raise, Guan, Bijun, Joyce Woo
+  - Evidence: joyce: the one that has been sent out is very operational
+- [ ] **Add key accounts and technology-partner slides to the Singapore investor deck.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Singapore investors commit on story, strategic partners and strategic clients rather than on terms.
+  - Definition of done: Key-accounts page and technology-partnership slide added to the investor deck.
+  - Depends / related: Depends on Joyce's deck suggestions and the current key-account list.
+  - Owner reasoning: First-person commitment: Bonaventure said he would do the key-accounts page and proposed the partnership slide himself, with Joyce endorsing both.
+  - Parent task: Singapore investor deck
+  - Related existing tasks: Capital Raising, Investment One Pager
+  - Search terms: investor deck, key accounts slide, technology partner, Accor
+  - Evidence: joyce: So strategic partners and you know, strategic clients as a, as a starter.
+- [ ] **Set up the investor meeting with Guan and Bijun on the Singapore raise.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: Investor conversations for the Singapore entity are the stated top priority, and both contacts bring networks beyond their own capital.
+  - Definition of done: Meeting with Guan confirmed, Bijun included, deck ready.
+  - Depends / related: Depends on the revised investor deck being ready.
+  - Owner reasoning: First-person commitment: Joyce has already reached out and said she would circle back with both named contacts.
+  - Parent task: Singapore entity capital raise
+  - Related existing tasks: Capital Raising, Janus Fundraising, Singapore Investment Memo
+  - Search terms: Guan, Bijun, Amplify Capital, Singapore raise
+  - Evidence: Bonaventure Wong: So I think the top priorities is really looking at the investor side.
+- [ ] **Re-open the Hong Leong investor connection for the Singapore raise.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: Widens the Singapore investor pool while the raise is still gathering interest.
+  - Definition of done: Hong Leong contact approached and interest reported to Bonaventure.
+  - Depends / related: Depends on the revised investor deck.
+  - Owner reasoning: First-person commitment: Joyce raised the connection unprompted and said she would follow up on it as well.
+  - Parent task: Singapore entity capital raise
+  - Related existing tasks: Capital Raising, Janus Fundraising
+  - Search terms: Hong Leong, Singapore raise, investor contact, Joyce Woo
+  - Evidence: joyce: So I'll follow up on that as well.
+- [ ] **Confirm with Rosa how Joyce attends the 26 January Keppel operational workshop.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan. Raised by [[joyce-woo|Joyce Woo]].
+  - Why: Joyce needs to meet the Keppel team before she formally starts, but cannot appear on a company email address.
+  - Definition of done: Workshop details sent to Joyce with an agreed informal attendance route.
+  - Depends / related: Depends on Rosa, who comes on board the following week, and on Joyce's notice-period constraints.
+  - Owner reasoning: Direct delegation accepted: Joyce offered to contact Rosa herself and Bonaventure took it back, saying he would sit down with Rosa first.
+  - Parent task: Keppel operational workshop, 26 January
+  - Related existing tasks: Keppel Poc, Keppel Key Account
+  - Search terms: Keppel workshop, 26 January, Rosa, personal email
+  - Evidence: joyce: Shall I reach out to Rosa for the details?
+- [ ] **Send Joyce dates and expense guidelines for the Dubai training visit.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 9 Jan. Raised by [[joyce-woo|Joyce Woo]].
+  - Why: Joyce funds the trip personally until her start date and needs a budget ceiling plus firm dates.
+  - Definition of done: Dates and spend guidelines sent; trip booked.
+  - Depends / related: Depends on the Dubai training schedule and on her notice-period payment restriction.
+  - Owner reasoning: Direct delegation accepted: Joyce asked twice for dates and spend guidelines, and Bonaventure said to give him the week to figure everything out.
+  - Parent task: Singapore country head onboarding
+  - Related existing tasks: Janus Digital Singapore, Training Program
+  - Search terms: Dubai visit, travel guidelines, Joyce Woo, country head training
+  - Evidence: joyce: If you want me in Dubai, just let me have the dates.
+- [ ] **Start the global CMO hire.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The investor and client messaging gap surfaced directly in this meeting; no marketing lead exists to close it.
+  - Definition of done: Global CMO search live with candidates in process.
+  - Depends / related: Sits alongside the global CFO onboarding already in train.
+  - Owner reasoning: First-person commitment: Bonaventure named the gap as his own and said he has not started.
+  - Parent task: Global leadership hiring
+  - Related existing tasks: Head Of Marketing Hire, Janus Digital Hiring Plan
+  - Search terms: CMO hire, global marketing lead, leadership hiring
+  - Evidence: Bonaventure Wong: I need my CMO right now.
 - **Clear Joyce's three open asks.** The corporate services provider choice, the 26 January workshop route via Rosa, and the Dubai visit dates, all promised inside this week. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Singapore company incorporation.** Needed before contracts can be issued and engineers onboarded, with the owner still unsettled between Bonaventure and Joyce. Owner: the team.
+- **Singapore company incorporation.** Needed before contracts can be issued and engineers onboarded, with the owner still unsettled between Bonaventure and Joyce. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - **Singapore setup oversight.** Joyce offers to run the company incorporation end to end, having done it more than once herself. Owner: [[joyce-woo|Joyce Woo]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Bring the first cohort of seconded engineers to Dubai for training.** The cohort has to absorb the transferred source code in Dubai before going back to Singapore to support the Keppel delivery, and Chinese New Year narrows the window. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 19 Jan.
+- [ ] **Bring the first cohort of seconded engineers to Dubai for training.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 19 Jan.
+  - Why: The cohort must absorb the transferred source code in Dubai before supporting Keppel delivery from Singapore.
+  - Definition of done: First three to five seconded engineers in Dubai and training.
+  - Depends / related: Depends on the PJ office transition group, the Chinese New Year travel window, and on the Singapore company being able to contract.
+  - Owner reasoning: First-person commitment: Bonaventure said he is finalising the cohort and stated the timing he wants.
+  - Parent task: Engineer secondment and Dubai training
+  - Related existing tasks: P To J Transition, Singapore Engineering Hire, Keppel Poc
+  - Search terms: engineer cohort, secondment, Dubai training, PJ office, source code transition
+  - Evidence: Bonaventure Wong: we are just finalising the first cohort of engineers that will be seconded to us
 - **Ten countries by year end.** The stated delivery commitment for 2026, with fifty countries as the eventual shape. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - **Engineers on demand.** A certified, KYC-verified engineer marketplace matching talent to workload for asset-light operators. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Bank as a service.** Paying platform engineers directly through cards and transfers, effectively outsourced payroll. Owner: [[bonaventure-wong|Bonaventure Wong]].
@@ -82,14 +172,14 @@ The operating picture behind the hire: the source code transition from the PJ of
 - **Real-time demo delivery.** Designing UI and features in front of the client and shipping them in minutes. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Keppel-led market expansion.** Vietnam, India, Thailand, Malaysia and Indonesia pulled by the client rather than pushed by Janus Digital. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
-## Context
+## Blockers
 
-- **Joyce's engagement.** Contract terms can be agreed now, but the official start date must be after 30 April and nothing may be papered, so she works informally from her personal email until then.
-- **Singapore office and entity.** The Executive Centre is dropped after no reply; Bonaventure takes this week to choose between Joyce's two corporate services providers, and she will negotiate the price once he does.
-- **Investor raise.** Joyce opens Guan, Bijun and the Hong Leong contact, and the initial deck leads with the company story, strategic partners and key accounts, mentioning the raise amount without terms. This supersedes Bonaventure's earlier intent to put the upside and percentage in the deck.
-- **Keppel.** The 26 January operational workshop goes ahead with Joyce attending informally; the strategic-partnership workshop stays deliberately undated until Keppel is operationally satisfied.
-- **Dubai training visit.** Joyce travels once Bonaventure sends dates and spend guidelines, paying up front herself and claiming the expense after her start date.
-- **Indonesia.** Worth sounding out contacts for information, but no commitment until the market's readiness and talent pool are understood.
+- Joyce cannot hold a Janus Digital email, use the company platform or be paid until after 30 April, so she can only work informally and from a personal address. Blocks [[janus-digital-singapore]].
+- The Singapore company is not yet incorporated, so contracts cannot be issued and the seconded engineers cannot be onboarded through it. Blocks [[singapore-entity-setup]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Chinese New Year compresses the window for getting the first engineer cohort into Dubai within two weeks. Blocks [[p-to-j-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
 - **Joyce cannot be papered until 30 April.** No Janus email, no platform access, no remuneration while she serves notice. (Joyce Woo)
 - **Singapore investors commit on story first.** Detail and terms come only after interest is secured. (Joyce Woo)
 - **Keppel has no agreed price.** The $6M figure is an internal estimate built from a per-building assumption. (Bonaventure Wong)
@@ -101,6 +191,23 @@ The operating picture behind the hire: the source code transition from the PJ of
 - **Board restructuring.** Stu moves out of operations to board level to manage the 71 Capital position. (Bonaventure Wong, not certain)
 - **Joyce funds her own Dubai travel.** She cannot take company money before her start date. (Joyce Woo)
 - **Pricing is framed around the client's own margins, not feature gating.** (Bonaventure Wong)
+
+## Open questions
+
+- What should the Keppel pricing model become after the POC: a monthly feature subscription or a share of Keppel's performance fees? (Bonaventure Wong)
+- How much technical support will Janus Digital commit to giving Keppel as it asks for coverage in Vietnam, India, Thailand, Malaysia and Indonesia? (Bonaventure Wong)
+- Is Indonesia a market Janus Digital should enter, and does it have the talent pool to support one? (Bonaventure Wong)
+- What equity percentage should Janus Digital give up in the Singapore entity for the initial US$5M raise? (Bonaventure Wong)
+- How will Janus Digital find trusted country CEOs once it exhausts the people Bonaventure already knows? (Bonaventure Wong)
+
+## Context
+
+- **Joyce's engagement.** Contract terms can be agreed now, but the official start date must be after 30 April and nothing may be papered, so she works informally from her personal email until then.
+- **Singapore office and entity.** The Executive Centre is dropped after no reply; Bonaventure takes this week to choose between Joyce's two corporate services providers, and she will negotiate the price once he does.
+- **Investor raise.** Joyce opens Guan, Bijun and the Hong Leong contact, and the initial deck leads with the company story, strategic partners and key accounts, mentioning the raise amount without terms. This supersedes Bonaventure's earlier intent to put the upside and percentage in the deck.
+- **Keppel.** The 26 January operational workshop goes ahead with Joyce attending informally; the strategic-partnership workshop stays deliberately undated until Keppel is operationally satisfied.
+- **Dubai training visit.** Joyce travels once Bonaventure sends dates and spend guidelines, paying up front herself and claiming the expense after her start date.
+- **Indonesia.** Worth sounding out contacts for information, but no commitment until the market's readiness and talent pool are understood.
 - **Can anything about Joyce joining be formalised before her notice period ends?**
   - Joyce Woo: Her lawyer, who is handling her exit from L Wells, is adamant she cannot activate the Janus email, be on the company platform or accept any remuneration. A contract is fine provided the official start date is after 30 April and nothing records that she is already joining. (04:18, 04:46, 05:11, 06:03)
   - Bonaventure Wong: He wanted the email active because it makes communication more streamlined and makes her part of the team sooner, but accepted the constraint immediately and offered to accommodate it. (04:37, 05:01, 05:26)
@@ -113,21 +220,21 @@ The operating picture behind the hire: the source code transition from the PJ of
   - Joyce Woo: Her ex-Merrill Lynch colleague deploys money for long-standing Indonesian family clients now into a third generation, and the contact is worth making even without any commitment. (48:50, 52:05)
   - Bonaventure Wong: Cautious. Singapore works because the regulators are primed and Keppel already generates near-term revenue; Indonesia has neither a proven talent pool nor evident readiness, and he does not want investors funding a market that just burns capital without engagement. Worth taking the meeting purely for information. (49:52, 51:02, 51:44, 52:14)
   - Not settled: Agreed to sound the contacts out for information with no commitment; a real move depends on whether Indonesia has the talent pool and regulatory pull that makes Singapore work.
-- **Blocked.** Joyce cannot hold a Janus Digital email, use the company platform or be paid until after 30 April, so she can only work informally and from a personal address. Blocks [[janus-digital-singapore]].
-- **Blocked.** The Singapore company is not yet incorporated, so contracts cannot be issued and the seconded engineers cannot be onboarded through it. Blocks [[singapore-entity-setup]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Chinese New Year compresses the window for getting the first engineer cohort into Dubai within two weeks. Blocks [[p-to-j-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-
-## Open questions
-
-- What should the Keppel pricing model become after the POC: a monthly feature subscription or a share of Keppel's performance fees? (Bonaventure Wong)
-- How much technical support will Janus Digital commit to giving Keppel as it asks for coverage in Vietnam, India, Thailand, Malaysia and Indonesia? (Bonaventure Wong)
-- Is Indonesia a market Janus Digital should enter, and does it have the talent pool to support one? (Bonaventure Wong)
-- What equity percentage should Janus Digital give up in the Singapore entity for the initial US$5M raise? (Bonaventure Wong)
-- How will Janus Digital find trusted country CEOs once it exhausts the people Bonaventure already knows? (Bonaventure Wong)
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE6406J7MQ62DYB0KHDQJC53).
+
+## Topics
+
+- singapore-entity
+- country-head-onboarding
+- keppel
+- fundraising
+- pricing-model
+- esop
+- ai-native-operations
+- engineer-secondment
 
 ## Related
 

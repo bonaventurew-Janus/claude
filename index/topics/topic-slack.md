@@ -141,12 +141,12 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/ai-office-tool-requests-require-it-in-the-loop-429c51|Internal tool requests must route through IT, not straight to the AI office]] · observed · 2026-06-17
 - [[lessons/ai-office-tool-requests-require-it-in-the-loop|Internal tool requests must route through IT, not straight to the AI office]] · observed · 2026-06-17
-- [[lessons/individual-oauth-grants-become-shadow-apps-db9810|A developer's request for your ID is a production authorisation]] · observed · 2026-05-25
+- [[lessons/ai-office-tool-requests-require-it-in-the-loop|Internal tool requests must route through IT, not straight to the AI office]] · observed · 2026-06-17
+- [[lessons/individual-oauth-grants-become-shadow-apps|A developer's request for your ID is a production authorisation]] · observed · 2026-05-25
 - [[lessons/individual-oauth-grants-become-shadow-apps|A developer's request for your ID is a production authorisation]] · observed · 2026-05-25
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips-22c2b4|Re-open the vendor choice when a promised integration slips]] · observed · 2026-05-19
-- [[lessons/reopen-vendor-choice-when-promised-integration-slips-e055f3|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
-- [[lessons/choose-tools-for-data-exportability-38b71f|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
+- [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
+- [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
 - [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09

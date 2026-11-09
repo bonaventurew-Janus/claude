@@ -40,4 +40,3 @@ Keppel is not one counterparty but an ecosystem of entities, funds and REITs wit
 
 - [[sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities|2026-07-14-cto-checkin-keppel-poc-market-priorities]] — `sources/meetings/2026-07-14-cto-checkin-keppel-poc-market-priorities.md`
 - [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`

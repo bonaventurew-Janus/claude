@@ -38,5 +38,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/sell-to-client-transformation-not-facilities-layer-4952e0|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27
+- [[lessons/sell-to-client-transformation-not-facilities-layer|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27
 - [[lessons/sell-to-client-transformation-not-facilities-layer|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27

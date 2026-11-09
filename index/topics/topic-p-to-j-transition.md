@@ -55,22 +55,22 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/take-the-source-not-the-binary|Take the source, not the binary, when you inherit a platform]] · observed · 2026-11-04
-- [[lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
+- [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/lead-transition-meetings-with-why-we-exist|Lead client transition meetings with why we exist, not with capability]] · observed · 2026-06-22
-- [[lessons/sell-ai-to-asset-owners-as-capital-growth-9c1b9b|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16
 - [[lessons/sell-ai-to-asset-owners-as-capital-growth|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16
-- [[lessons/do-not-band-aid-entity-structure-for-key-accounts-73ff97|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
+- [[lessons/sell-ai-to-asset-owners-as-capital-growth|Sell AI to asset owners as capital growth, not as energy savings]] · observed · 2026-06-16
 - [[lessons/do-not-band-aid-entity-structure-for-key-accounts|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
-- [[lessons/hiring-lead-time-starts-with-agency-contracting-0f614b|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
+- [[lessons/do-not-band-aid-entity-structure-for-key-accounts|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
 - [[lessons/hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
-- [[lessons/hiring-lead-time-paces-org-buildout-7f3040|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
+- [[lessons/hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
 - [[lessons/hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
-- [[lessons/recruitment-agency-onboarding-lead-time-4f4635|Agency contracting, not candidate search, sets the floor on hiring speed]] · observed · 2026-02-17
+- [[lessons/hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
 - [[lessons/recruitment-agency-onboarding-lead-time|Agency contracting, not candidate search, sets the floor on hiring speed]] · observed · 2026-02-17
-- [[lessons/technical-translation-needs-a-domain-reviewer-a2fb2e|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
+- [[lessons/recruitment-agency-onboarding-lead-time|Agency contracting, not candidate search, sets the floor on hiring speed]] · observed · 2026-02-17
 - [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
-- [[lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
+- [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
+- [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/chunk-and-proofread-ai-document-translation|Chunk and human-proofread AI translation of long technical documents]] · observed · 2025-12-08
 

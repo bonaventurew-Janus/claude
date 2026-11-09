@@ -32,6 +32,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/shared-business-ownership-for-ai-pilots|Business Units, Not IT, Must Own AI Pilots]] · observed · 2026-08-27
-- [[lessons/publish-derived-knowledge-withhold-source-code-6fe034|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
+- [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
 - [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
 - [[lessons/knowledge-access-gap-causes-off-strategy-selling|Teams without access to current positioning sell the wrong company]] · observed · 2026-06-17

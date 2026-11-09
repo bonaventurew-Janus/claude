@@ -115,7 +115,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[lessons/cloud-inherits-most-data-residency-assurance|Inherit most data residency from the cloud, own the operational last mile]] · observed · 2026-08-04
 - [[lessons/meter-managed-cloud-services-before-adopting-357519|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
-- [[lessons/meter-managed-cloud-services-before-adopting-e34cd9|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
+- [[lessons/meter-managed-cloud-services-before-adopting|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
 - [[lessons/meter-managed-cloud-services-before-adopting|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
 - [[lessons/rushed-migrations-leave-a-security-debt-tail|Rushed cloud migrations leave a security debt tail that nobody comes back for]] · observed · 2026-07-21
 - [[lessons/audit-inherited-cloud-accounts-before-accepting-the-bill|Audit an inherited cloud account on day one, and dispute the bill]] · observed · 2026-07-20

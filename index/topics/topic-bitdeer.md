@@ -49,5 +49,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/contract-for-output-not-input-with-fleet-scale-operators|Contract for the output, not the input, when the operator has fleet-scale redundancy]] · observed · 2026-10-17
-- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
+- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
 - [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16

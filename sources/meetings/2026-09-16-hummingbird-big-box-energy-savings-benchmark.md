@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:28Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introduced by William Aitken of ACRS Capital, on putting Janus's optimisation layer on top of Hummingbird's energy-savings hardware at large retail and high-consumption sites"
 topics: [energy-savings-validation, big-box-retail, ipmvp-measurement, partner-software-layer, uk-pilot, hvac-refrigeration, channel-partnership, nda]
 decisions: [benchmark-against-incumbent-energy-software-first, nda-before-partner-technical-disclosure, route-partner-dtu-telemetry-to-janus]
@@ -29,7 +29,7 @@ speaker_resolution: inferred
 people_binding_sha: d2cefb0caf4bf3eb
 related: [hummingbird-capital, acrs-capital]
 reparse_requested: people-labels
-digest_body_sha: 4ed0c1fe64d96e58
+digest_body_sha: 53166fbc43a1e837
 ---
 
 # Hummingbird Big-Box Energy Savings Benchmark — 16 Sep 2026
@@ -46,18 +46,56 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 - **Execute an NDA before the technical and product-line exchange.** Janus will have its legal team issue an NDA to Hummingbird Capital, and the team-to-team technical session and product-line disclosure happen after it is in place. Not fully settled. See [[nda-before-partner-technical-disclosure]].
 - **Point Hummingbird's DTU telemetry at Janus, not the supplier's software.** Hummingbird will direct the data from the DTU it installs at each site to Janus's system rather than to the equipment supplier's software layer, replacing that layer. Not fully settled. See [[route-partner-dtu-telemetry-to-janus]].
 
-## This week
+## Action items
 
-- [ ] **Send Wingstop Hounslow kWh reports and validation data to Janus.** Everything else in the agreed sequence is gated on this data: the benchmark, the Janus technical assessment and the discovery questionnaire all need a real completed site with before/after consumption. Owner: Joe Ibbotson.
-- [ ] **Have Janus legal issue an NDA to Hummingbird Capital.** Hummingbird's methodology, customer base and supplier relationship are commercially sensitive; Bonaventure set the NDA as the gate before the team-to-team technical session. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Task Janus technical team with benchmarking Hummingbird site data.** The benchmark is the agreed first step and the only evidence that will show whether Janus is materially more accurate than the layer Hummingbird already relies on. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Prepare discovery questionnaire on Hummingbird's product line and pain points.** Bonaventure wants the working session to go line by line through Hummingbird's products and pains rather than being an open conversation, so the value gap is identified explicitly. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- [ ] **Identify the Ennismore contact for the Shoreditch hotel candidate site.** Joe called the property a possible starting point and William described the building as a nightmare for its operator, which makes it a high-motivation candidate site for a first installation. Owner: William Aitken.
-- Stand up a joint Janus-Hummingbird technical working session that walks the product line and the problems to solve line by line, once the data pack and NDA are in place. Owner: Janus and Hummingbird technical teams.
+### This week
+
+- [ ] **Send Wingstop Hounslow kWh reports and validation data to Janus.** Owner: Joe Ibbotson. Raised by [[joe-ibbotson|joe@hummingbirdcapital.co.uk]].
+  - Why: The benchmark against Hummingbird's incumbent software cannot start without a completed site's before/after consumption data. Joe committed to sending the UK pack (Wingstop Hounslow) on the 2026-09-16 call.
+  - Definition of done: Janus holds the Wingstop Hounslow reports plus half-hourly kWh data, with baseline, post-install consumption and normalisation inputs identifiable.
+  - Depends / related: Depends on Hummingbird Capital (Joe Ibbotson, external), the NDA from Janus legal, and half-hourly data from the site's energy provider. Feeds the Janus technical assessment and the benchmark.
+  - Owner reasoning: First-person commitment by Joe Ibbotson, who holds the data. He is external (Hummingbird Capital) with no Janus account, so assignee_slug is null and ownership stays narrative.
+  - Parent task: Hummingbird Capital energy-savings partnership evaluation
+  - Search terms: wingstop hounslow, kilowatt hour data, hummingbird capital, joe ibbotson, main incomer
+  - Evidence: Joe ibbotson: I'll send you the reports, the kilowatt hour data that we use and then we can bring our technical guys in
+- [ ] **Have Janus legal issue an NDA to Hummingbird Capital.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure set an executed NDA as the gate before Hummingbird shares its full product line and site data, and before the joint technical session.
+  - Definition of done: NDA sent to Joe Ibbotson and countersigned by both parties.
+  - Depends / related: Depends on Janus legal/compliance drafting and on Joe Ibbotson countersigning. Blocks the joint technical working session and the full product-line disclosure.
+  - Owner reasoning: First-person commitment by Bonaventure Wong, who controls the request to Janus legal; he raised the NDA himself rather than waiting for Hummingbird's compliance team. ('illegal' in the transcript is an ASR error for 'legal'.)
+  - Parent task: Hummingbird Capital energy-savings partnership evaluation
+  - Search terms: nda, hummingbird capital, joe ibbotson, janus legal
+  - Evidence: Bonaventure Wong: But I'll get my illegal to send the NDA out as well
+- [ ] **Task Janus technical team with benchmarking Hummingbird site data.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure made the benchmark against Hummingbird's current software the first step of the collaboration; Janus needs its own technical read on data granularity and accuracy before scoping anything bespoke.
+  - Definition of done: Written technical read on Hummingbird's data plus a like-for-like accuracy comparison against the incumbent software on the same site.
+  - Depends / related: Depends on Joe Ibbotson's Wingstop Hounslow data pack and the executed NDA. Informs the UK pilot decision and the DTU data-routing decision.
+  - Owner reasoning: First-person commitment by Bonaventure Wong to mobilise his own technical team; he also said he would push resources and time from his level.
+  - Parent task: Hummingbird Capital energy-savings partnership evaluation
+  - Search terms: benchmark, hummingbird capital, incumbent software layer, half-hourly kwh, main incomer
+  - Evidence: Bonaventure Wong: I'll get my technical team sit down and look at that.
+- [ ] **Prepare discovery questionnaire on Hummingbird's product line and pain points.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Bonaventure asked for a line-by-line walk of Hummingbird's product line and pain points in the joint technical session; a questionnaire is how Janus structures that.
+  - Definition of done: Questionnaire covering product line, incumbent platform, site types and pain points written and sent to Joe Ibbotson before the joint session.
+  - Depends / related: Depends on the NDA and on Hummingbird's product information. Likely reuses the existing Janus POC/discovery questionnaire rather than a new template.
+  - Owner reasoning: Bonaventure committed on behalf of Janus ('we'll give you a questionnaire') rather than naming an author; he is the accountable Janus principal on the call, but drafting may land with his technical team.
+  - Parent task: Hummingbird Capital energy-savings partnership evaluation
+  - Related existing tasks: POC journey costing and questionnaire work
+  - Search terms: questionnaire, hummingbird capital, product line, pain points, working session
+  - Evidence: Bonaventure Wong: then from there we'll give you a questionnaire when we go through those together and then find out where we can add value
+- [ ] **Identify the Ennismore contact for the Shoreditch hotel candidate site.** Owner: William Aitken. Raised by [[joe-ibbotson|joe@hummingbirdcapital.co.uk]].
+  - Why: Joe flagged the Shoreditch hotel as a possible starting point; William knows the building intimately and said he would find the right contact at the management company.
+  - Definition of done: Named decision-maker at the hotel's management company identified and an approach route agreed with Joe Ibbotson.
+  - Depends / related: Depends on William Aitken (ACRS Capital, external) and his Ennismore/Reuben Brothers network. Feeds the UK site shortlist alongside Wingstop Hounslow and the Aberdeen fish factory.
+  - Owner reasoning: First-person commitment by William Aitken after Joe raised the Shoreditch property; William knows the building because he held shares in a business that operated inside it. He is external (ACRS Capital) with no Janus account, so assignee_slug is null.
+  - Parent task: Hummingbird Capital energy-savings partnership evaluation
+  - Search terms: shoreditch hotel, ennismore, mondrian, reuben brothers, william aitken
+  - Evidence: William Aitken: So I can find out who the right person to speak to is.
+- Stand up a joint Janus-Hummingbird technical working session that walks the product line and the problems to solve line by line, once the data pack and NDA are in place. Owner: Janus and Hummingbird technical teams. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Bonaventure will push the opportunity from his own level, allocating Janus resources and time to progress the partnership discussion. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Janus waits on Joe's email with the UK data before its team starts coordinating the assessment.** Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - Run the first joint pilot in the UK, London preferred, rather than Singapore where Hummingbird has no presence, and treat it as the proof point before any wider rollout. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - If the pilot works, scale by training and certifying Hummingbird's own engineers to deploy the Janus layer, adding channel reach without adding Janus delivery headcount. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
@@ -66,7 +104,11 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 - Layer cheap sensors and additional metering on top of the main-incomer feed to unlock premium data yields and continuous, traffic-aware micro-optimisation beyond static before/after reporting. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Build a reciprocal cross-selling relationship in which Janus and ACRS/Hummingbird each open their ecosystems, pairing equipment provision with the Janus overlay.
 
-## Context
+## Blockers
+
+- Janus's technical assessment and the benchmark cannot start until Joe Ibbotson emails the existing UK data pack - the Wingstop Hounslow reports and half-hourly kWh data; Bonaventure said his team is waiting on that email before coordinating. Owner: [[joe-ibbotson|joe@hummingbirdcapital.co.uk]].
+
+## Findings
 
 - **Hummingbird's hardware conditions electrons at the main incomer and is metered only there.** Whole-site consumption before and after, normalised for temperature and occupancy, using annualised half-hourly kWh data supplied by the energy provider under IPMVP Option C. No ongoing equipment-level telemetry is collected, so there is validation-grade data but no control-grade granularity. (joe@hummingbirdcapital.co.uk)
 - The software layer Hummingbird uses today was built by the technology company that supplies its equipment, and Hummingbird is not contractually obliged to use it. Joe wants to replace it, and a major motive is commercial: routing the DTU feed elsewhere means the supplier only sees equipment purchases and loses sight of where units are installed, keeping the customer base under Hummingbird's control. (joe@hummingbirdcapital.co.uk)
@@ -77,7 +119,6 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 - Hummingbird's US channel is Curtis Stout, its national installer, which Joe describes as roughly a $4 billion-a-year business, well connected and respected, holding many service contracts across the States and having run large LED rollouts. (joe@hummingbirdcapital.co.uk, not certain)
 - **Three candidate sites were named.** A fish factory in Aberdeen, Scotland using roughly 6 million kWh a year; the Wingstop in Hounslow where data already exists; and a hotel in Shoreditch, formerly the Mondrian, which William Aitken knows intimately - he held shares in the Blue Marlin members club that operated inside it - and which he believes Ennismore still manages after the Reuben Brothers sale. (joe@hummingbirdcapital.co.uk)
 - **Bonaventure reads Trane as the closest market comparable.** It absorbed BrainBox AI and is now fully integrated, but in his view is constrained by its own-brand orientation, whereas Hummingbird's kit can be positioned across HVAC and refrigeration regardless of equipment brand. He named HVAC and refrigeration as big-box retail's biggest utility consumption and therefore the biggest leak to attack. (Bonaventure Wong, not certain)
-- **Blocked.** Janus's technical assessment and the benchmark cannot start until Joe Ibbotson emails the existing UK data pack - the Wingstop Hounslow reports and half-hourly kWh data; Bonaventure said his team is waiting on that email before coordinating. Owner: [[joe-ibbotson|joe@hummingbirdcapital.co.uk]].
 
 ## Open questions
 
@@ -88,6 +129,17 @@ Follow-up to a written proposal from Joe Ibbotson (Hummingbird Capital), introdu
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JGRS53SR20BHCMKTZE1DX1).
+
+## Topics
+
+- energy-savings-validation
+- big-box-retail
+- ipmvp-measurement
+- partner-software-layer
+- uk-pilot
+- hvac-refrigeration
+- channel-partnership
+- nda
 
 ## Related
 

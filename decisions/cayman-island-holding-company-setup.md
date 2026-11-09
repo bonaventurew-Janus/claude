@@ -44,4 +44,3 @@ IPO structure simplification; investor clarity; consolidation point for group en
 - [[sources/meetings/2026-08-04-finance-entity-structure-funding-review|2026-08-04-finance-entity-structure-funding-review]] — `sources/meetings/2026-08-04-finance-entity-structure-funding-review.md`
 - [[sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity|2026-08-06-hr-recruitment-alignment-ir-comp-equity]] — `sources/meetings/2026-08-06-hr-recruitment-alignment-ir-comp-equity.md`
 - [[sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion|2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
-- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`

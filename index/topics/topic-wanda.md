@@ -77,13 +77,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 - [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
-- [[lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
+- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 - [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
-- [[lessons/feasibility-constrained-recommendations-9a7811|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
+- [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
 - [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
-- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings-482324|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
+- [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
+- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
 - [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
 - [[lessons/unsigned-terms-die-with-a-change-of-control|Ownership changes void unsigned agreements — and can be an opening rather than a loss]] · observed · 2025-12-11
 - [[lessons/sell-management-layer-not-technology-licence|Sell the management layer, not a technology licence]] · observed · 2025-12-02

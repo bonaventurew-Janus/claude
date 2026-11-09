@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:47Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong signed off the first concrete shape of the Persagy-to-Janus transition: four Persagy delivery staff move to Dubai on the Janus payroll after passing Janus HR interviews, and roughly ten Persagy developers stay in Chengdu on an 18-month joint R&D programme that Janus funds at about U"
 topics: [persagy transition, technical team transfer, joint r&d funding, code handover, translation and documentation, singapore entity, ai-native operating model, commercial model]
 decisions: [persagy-delivery-staff-go-through-janus-hr-interviews, rotate-senior-digital-twin-engineers-monthly, pair-persagy-engineers-with-a-singapore-hired-double, janus-takes-delivery-documentation-in-english-only, recruit-mandarin-proficient-technical-writer-in-singapore, rosa-office-does-qa-not-documentation-production, persagy-staff-get-no-janus-infrastructure-access, no-code-handover-before-an-agreed-feature-freeze, transfer-source-code-offline-from-tencent-cloud-to-aws, standardise-on-one-git-platform-for-everyone, deliver-current-key-accounts-the-legacy-way, set-up-the-singapore-entity-as-the-contracting-hub, slack-is-the-company-wide-communication-platform, janus-covers-living-costs-for-inbound-persagy-staff]
@@ -27,8 +27,8 @@ original_title: P to J Transition CEO weekly meeting
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 78b12ce3df2bb949
-digest_body_sha: c7f64f233d8f4aef
 related: [p-to-j-transition, persagy]
+digest_body_sha: 42b2404a12d429f0
 ---
 
 # P to J Transition: Technical Team and Code Handover — 6 Jan 2026
@@ -58,20 +58,54 @@ The code handover route is settled: the building digital twin platform freezes o
 - **Slack is the company's go-to platform for everything.** Slack becomes the default channel for all Janus communication, with channels used to scale onboarding, and Janus will bring in someone with Slack expertise to set it up properly. Not fully settled: the companion project-management tool is explicitly unresolved, and no owner was named for the Slack expertise hire. See [[slack-is-the-company-wide-communication-platform]].
 - **Janus covers housing, meals, per diems and flights for the inbound Persagy staff.** Janus will put the incoming Persagy staff in hotel accommodation, arrange catered breakfast, lunch and dinner, pay per diems, cover return air tickets including extra Chinese New Year travel, and cover housing; this is agreed with Dr. Jiang. See [[janus-covers-living-costs-for-inbound-persagy-staff]].
 
-## This week
+## Action items
 
-- [ ] **Negotiate joint R&D payment terms and a six-month deferral with Dr. Jiang.** The first cash call has to be manageable from a cash flow perspective, and deferring six months buys time to reassess how much Janus can afford once the C-suite and revenue are in place. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Incorporate the Singapore entity for onboarding, contracts and hiring.** Two investors sourced through Joyce are interested and Bonaventure plans to close them at the end of January, which needs an entity to contract through; Singapore is also the hiring base for the technical writer and the local doubles. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Define the technical spec and JD for the local digital twin delivery double.** The Persagy seniors will only come on a short rotation, so Janus needs a permanent local counterpart in place to absorb the knowledge before they leave. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- **Open the Singapore technical writer search.** Find a candidate with mandatory Mandarin proficiency and screen them with a written test before any offer; no recruiting owner was named in the meeting. Owner: the team.
-- **Hong Kong Airport Authority meeting.** Rosa covers the online session for now, pending a decision on whether Janus wants the Hong Kong market at all. Owner: [[rosa-wu|Rosa Wu]].
+### This week
+
+- [ ] **Negotiate joint R&D payment terms and a six-month deferral with Dr. Jiang.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The first cash call must be manageable; a six-month deferral buys time to reassess once the CFO is in place and revenue is landing.
+  - Definition of done: Formalised payment arrangement with Dr. Jiang covering term, monthly schedule, deferral and funding source.
+  - Depends / related: Depends on Dr. Jiang, the cost breakdown, the cash flow position and the incoming CFO. Related to the P to J Transition.
+  - Owner reasoning: First-person commitment by Bonaventure, who holds the CEO-to-Dr. Jiang relationship and the cash flow decision.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition, Company Budget Forecast
+  - Search terms: Dr. Jiang, payment terms, joint R&D, deferral, Persagy
+  - Evidence: Bonaventure Wong: For six months and then we can reassess how much we can help.
+- [ ] **Incorporate the Singapore entity for onboarding, contracts and hiring.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Two interested investors need an entity to invest into, and Singapore is the hiring base for the technical writer and local delivery doubles.
+  - Definition of done: Singapore entity incorporated and able to sign contracts, employ staff and receive investment.
+  - Depends / related: Depends on a corporate services provider and the end-of-January Singapore trip. Related to Singapore market entry.
+  - Owner reasoning: First-person commitment by the CEO, who is personally carrying the corporate functions until the C-suite arrives.
+  - Parent task: Singapore Entity Setup
+  - Related existing tasks: Singapore Entity Setup, Singapore Market Entry
+  - Search terms: Singapore entity, incorporation, contracting, hiring base, investors
+  - Evidence: Bonaventure Wong: I'm going to set up the company now so that we can onboard and sign contracts and hire people from there.
+- [ ] **Define the technical spec and JD for the local digital twin delivery double.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: The Persagy seniors only come on a short rotation, so a permanent local counterpart must be in place to absorb the knowledge before they leave.
+  - Definition of done: Written job description stating the required domain expertise and the labelling and platform-connection skills, with recruiting started.
+  - Depends / related: Depends on Rosa Wu for the technical spec, Dr. Jiang releasing the engineers, and Janus HR. Related to the Singapore hiring plan.
+  - Owner reasoning: First-person commitment by Bonaventure, but the technical content has to come from Rosa and the Persagy engineers, so execution is shared.
+  - Parent task: P to J Transition
+  - Related existing tasks: Singapore Hiring, Janus Digital Hiring Plan
+  - Search terms: digital twin delivery engineer, job description, technical spec, Singapore hire, labelling
+  - Evidence: Bonaventure Wong: These are the job discussion we will create to find the double.
+- **Open the Singapore technical writer search.** Find a candidate with mandatory Mandarin proficiency and screen them with a written test before any offer; no recruiting owner was named in the meeting. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Hong Kong Airport Authority meeting.** Rosa covers the online session for now, pending a decision on whether Janus wants the Hong Kong market at all. Owner: [[rosa-wu|Rosa Wu]]. Raised by [[euclid-wong|Euclid Wong]].
 - **Device and endpoint security for the inbound team.** Decide what hardware and security setup the seconded staff use, given there is no permanent office. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Bring in Slack expertise.** Find someone who can set up the channel structure so onboarding and communication scale as headcount grows. Owner: the team.
-- Chase Persagy's own transition timeline, since the Janus milestone baseline cannot be built until it arrives. Owner: [[rosa-wu|Rosa Wu]].
+- **Bring in Slack expertise.** Find someone who can set up the channel structure so onboarding and communication scale as headcount grows. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- Chase Persagy's own transition timeline, since the Janus milestone baseline cannot be built until it arrives. Owner: [[rosa-wu|Rosa Wu]]. Raised by [[euclid-wong|Euclid Wong]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Travel to Singapore end of January to close the two interested investors.** The investors are already interested and are waiting on a number; closing them funds the Singapore entity, the joint R&D commitment and the Dubai build-out. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Sat 31 Jan.
+- [ ] **Travel to Singapore end of January to close the two interested investors.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Sat 31 Jan.
+  - Why: Two investors are interested and waiting on a number; closing them funds the Singapore entity, the joint R&D commitment and the Dubai build-out.
+  - Definition of done: Both investors met in Singapore and a committed amount or a clear no received.
+  - Depends / related: Depends on Joyce Woo's introductions, the Singapore entity setup and an agreed raise size.
+  - Owner reasoning: First-person commitment by the CEO, who is handling fundraising personally until the CFO joins.
+  - Parent task: Capital Raising
+  - Related existing tasks: Capital Raising, Singapore Market Entry
+  - Search terms: Singapore investors, January trip, capital raise, Joyce, close
+  - Evidence: Bonaventure Wong: So I spoke to Joyce, the two investors already interested to come in.
 - **Three-phase Persagy handover.** Joint R&D to a stable version, then technical handover, then fully independent Janus operation, over eighteen months funded at roughly USD 1m. Owner: [[rosa-wu|Rosa Wu]]. Horizon: year.
 - **Phased platform handover by product line.** The building digital twin platform freezes 30 June for a 1 July transition, the traditional software reaches a stable version at year end, and the AI-native products transition only after the CTO is on site. Owner: [[rosa-wu|Rosa Wu]]. Horizon: year.
 - **AI-native operating model.** A benchmark of USD 10m of revenue per person, with AI deployed wherever headcount would otherwise grow. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -84,14 +118,17 @@ The code handover route is settled: the building digital twin platform freezes o
 - **C-suite build-out.** The CFO is the earliest arrival, in February or March, with Bonaventure personally covering every function until then. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Field-first engineering tooling.** Engineers in the field should capture data through the phone, camera and GPS on devices they already carry, rather than through bespoke hardware.
 
-## Context
+## Blockers
 
-- **Technical team transfer.** The four Persagy delivery staff go through Janus HR interviews and sit on the Janus budget; the two senior digital-twin engineers are still unresolved, with a one-month rotation proposed to Dr. Jiang.
-- **Joint R&D funding.** Bonaventure accepted the roughly USD 1m, 18-month structure in principle and will negotiate a cost breakdown, monthly payments and a possible six-month deferral directly with Dr. Jiang.
-- **Documentation and translation.** Persagy and AI produce the first draft, Rosa's office only does QA, and a Mandarin-proficient technical writer will be recruited in Singapore and screened with a written test.
-- **Code handover.** The digital twin platform freezes 30 June for a 1 July transition; the code moves offline from Tencent Cloud to AWS on a drive Rosa carries, after AI cleans the Chinese comments.
-- **AI-native terminology.** Bonaventure rejected 'AI-native product' as a product category, recast it as internal infrastructure plus productivity, and deferred the split rather than resolving it.
-- **Markets.** Singapore is the priority and the entity is being set up now; Hong Kong stays undecided, with Dnata and Dubai preferred over the Hong Kong Airport Authority approach.
+- Dr. Jiang has not decided which two senior digital twin delivery engineers Janus gets, and the candidates are still undecided about moving to Dubai permanently. Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
+- **Janus cannot build its own transition timeline until Persagy confirms theirs.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
+- **The code upload to AWS and Git is waiting on the maintenance engineer's start date being confirmed.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
+- **The patent and software copyright filings cannot proceed until a lawyer is engaged.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
+- The feature freeze agreement and the AI-native product transition cannot start until the Janus CTO is on site. Blocks [[p-to-j-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Pricing model work is deferred until the CFO arrives in February or March, and Bonaventure is personally covering every C-suite function until then. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
 - **Keppel data lost in the AWS upload.** Because AWS and Tencent Cloud settings differ, the engineer configured the AWS side wrongly and a period of Keppel data was lost. (Rosa Wu)
 - **Mainland Chinese terminology defeats plain translation.** Euclid found platform text that even a Chinese reader from outside the mainland could not understand. (Euclid Wong)
 - **Chinese content in the code base is only metadata.** Comments, descriptions and owner fields are in Chinese while filenames and code are English. (Rosa Wu)
@@ -104,6 +141,25 @@ The code handover route is settled: the building digital twin platform freezes o
 - **Dr. Jiang will not name the Chengdu ten.** He has committed the headcount from this month but cannot provide a name list. (Rosa Wu)
 - **Connection fee as the revenue floor.** USD 10,000 to 15,000 per month gives a client access to all Janus models and features and is treated as cost recovery. (Bonaventure Wong, not certain)
 - **Persagy's commercial model is outcome-based.** Less profit share on IoT installation, more on measured efficiency and margin improvement for the client. (Bonaventure Wong, not certain)
+
+## Open questions
+
+- Does Janus want to enter the Hong Kong market, and if not, who takes over the Hong Kong Airport Authority relationship? (Rosa Wu)
+- Should Janus charge clients per feature used, or take a share of the client's management fees based on measured efficiency and margin gains? (Bonaventure Wong)
+- Where does the AI model layer sit in the three-way platform handover split between the digital twin platform, the traditional software and the AI-native products? (Bonaventure Wong)
+- What device and endpoint security setup should the seconded Persagy team use in Dubai, given there is no permanent office? (Bonaventure Wong)
+- Should the Persagy patent and software copyright be filed in the UAE or in the United States? (Rosa Wu)
+- Which project management tool will Janus standardise on alongside Slack? (Bonaventure Wong)
+- Can the eighteen-month joint R&D term with Persagy be shortened, and would that reduce the roughly USD 1m cost? (Bonaventure Wong)
+
+## Context
+
+- **Technical team transfer.** The four Persagy delivery staff go through Janus HR interviews and sit on the Janus budget; the two senior digital-twin engineers are still unresolved, with a one-month rotation proposed to Dr. Jiang.
+- **Joint R&D funding.** Bonaventure accepted the roughly USD 1m, 18-month structure in principle and will negotiate a cost breakdown, monthly payments and a possible six-month deferral directly with Dr. Jiang.
+- **Documentation and translation.** Persagy and AI produce the first draft, Rosa's office only does QA, and a Mandarin-proficient technical writer will be recruited in Singapore and screened with a written test.
+- **Code handover.** The digital twin platform freezes 30 June for a 1 July transition; the code moves offline from Tencent Cloud to AWS on a drive Rosa carries, after AI cleans the Chinese comments.
+- **AI-native terminology.** Bonaventure rejected 'AI-native product' as a product category, recast it as internal infrastructure plus productivity, and deferred the split rather than resolving it.
+- **Markets.** Singapore is the priority and the entity is being set up now; Hong Kong stays undecided, with Dnata and Dubai preferred over the Hong Kong Airport Authority approach.
 - **Is 'AI-native product' a real product category, or a property of how the company operates?**
   - Rosa Wu: Presented Dr. Jiang's three-way split in which AI-native products are a distinct product line alongside the digital twin platform and the traditional software, built by a group that creates in a different way but also uses AI. (23:42, 27:01)
   - Bonaventure Wong: Argued there is no such thing as an AI-native product: Janus is an AI-native company, the so-called AI-native product is really internal infrastructure extended outward, and the foundational non-AI skills still have to be there. Analogy: a car is not an AI product but will be AI-fied; you still need an engine. (24:31, 25:48, 27:28)
@@ -123,37 +179,96 @@ The code handover route is settled: the building digital twin platform freezes o
   - Rosa Wu: Can support the meeting now, but wants a decision on whether Janus wants the Hong Kong market, because otherwise it has to be handed to someone else. (55:31)
   - Bonaventure Wong: Sees Hong Kong mainly as a market where an investor could be brought on board, questions what key accounts it offers, and prefers Dnata and Dubai because that covers 143 airports against Hong Kong's one. (55:48, 56:26)
   - Not settled: Rosa will cover the online meeting for now; Bonaventure wants to know what key accounts Hong Kong would bring and prefers focusing on Dnata and Dubai. Depends on whether an investor or key account can be attached to Hong Kong.
-- **Blocked.** Dr. Jiang has not decided which two senior digital twin delivery engineers Janus gets, and the candidates are still undecided about moving to Dubai permanently. Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
-- **Blocked: Janus cannot build its own transition timeline until Persagy confirms theirs.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
-- **Blocked: The code upload to AWS and Git is waiting on the maintenance engineer's start date being confirmed.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
-- **Blocked: The patent and software copyright filings cannot proceed until a lawyer is engaged.** Blocks [[p-to-j-transition]]. Owner: [[rosa-wu|Rosa Wu]].
-- **Blocked.** The feature freeze agreement and the AI-native product transition cannot start until the Janus CTO is on site. Blocks [[p-to-j-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Pricing model work is deferred until the CFO arrives in February or March, and Bonaventure is personally covering every C-suite function until then. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-
-## Open questions
-
-- Does Janus want to enter the Hong Kong market, and if not, who takes over the Hong Kong Airport Authority relationship? (Rosa Wu)
-- Should Janus charge clients per feature used, or take a share of the client's management fees based on measured efficiency and margin gains? (Bonaventure Wong)
-- Where does the AI model layer sit in the three-way platform handover split between the digital twin platform, the traditional software and the AI-native products? (Bonaventure Wong)
-- What device and endpoint security setup should the seconded Persagy team use in Dubai, given there is no permanent office? (Bonaventure Wong)
-- Should the Persagy patent and software copyright be filed in the UAE or in the United States? (Rosa Wu)
-- Which project management tool will Janus standardise on alongside Slack? (Bonaventure Wong)
-- Can the eighteen-month joint R&D term with Persagy be shortened, and would that reduce the roughly USD 1m cost? (Bonaventure Wong)
 
 ## External / other-department follow-ups
 
-- [ ] **Send the four Persagy delivery candidates' CVs to Janus HR.** These four are full-time Janus hires on Janus visas and budget, not secondees, so the CEO wants the normal hiring control applied before he approves the cost. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Put the one-month senior engineer rotation proposal to Dr. Jiang.** Dr. Jiang has not decided which engineers Janus gets and the candidates are reluctant to move to Dubai permanently; a short rotation lowers the commitment enough for him to release the strongest people. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Get a cost breakdown of the USD 1m joint R&D budget from Dr. Jiang.** Bonaventure cannot budget a large multi-year commitment from a single headline figure, and the opex versus capex split changes how it is funded and accounted for. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Confirm the Dubai-bound Persagy headcount and arrival dates.** Bonaventure is booking office space, hotel accommodation, catering and flights against this number, and the working assumption of eight in Dubai, at least four, plus a mirror team of eight is not yet confirmed. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Build the Janus transition timeline to audit Persagy milestones.** Janus is committing roughly USD 1m against Persagy's delivery and is making schedule promises to its own customers, so it needs its own milestone baseline rather than accepting Persagy's. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Confirm the AWS maintenance engineer's start date and create the code repository.** The whole offline code transfer route stalls at the upload step until someone with AWS experience is in place to create the repository and receive the drive. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Clean Chinese-language content from the Persagy code base and verify code integrity.** Janus has to be able to verify there is no hacked or unlicensed code and no unexplained Chinese software in the base it is taking over, and an English-readable base is a precondition for the handover being usable. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Engage a lawyer to file the patent and software copyright in the UAE or the US.** The IP sits behind the platform Janus is taking over and behind the ISO work; Rosa flagged it as urgent alongside the infrastructure issue. Owner: [[rosa-wu|Rosa Wu]] (not certain).
+- [ ] **Send the four Persagy delivery candidates' CVs to Janus HR.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The four Persagy delivery staff are being taken on full time on Janus visas and Janus budget, so the CEO requires the standard HR interview before approving.
+  - Definition of done: Four CVs delivered to Janus HR, interviews scheduled or completed, recommendation returned to the CEO.
+  - Depends / related: Depends on Dr. Jiang releasing the named staff and on HR interview scheduling. Related to the P to J Transition technical team transfer.
+  - Owner reasoning: Direct delegation from Bonaventure to Rosa, who is running the Persagy-side negotiation and holds the candidate information.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition technical team transfer
+  - Search terms: Persagy, delivery team, CV, HR interview, Dubai relocation
+  - Evidence: Bonaventure Wong: So those, those four, you must give HR their CV and they have to go through our interview process first.
+- [ ] **Put the one-month senior engineer rotation proposal to Dr. Jiang.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Janus does not want a B team. A one-month rotation of the two strongest engineers, then the next two, is the negotiating position agreed with the CEO.
+  - Definition of done: Dr. Jiang has the proposal and has responded with names or a counter-proposal.
+  - Depends / related: Depends on Dr. Jiang and on the candidates' willingness to travel. Related to the P to J Transition technical team transfer.
+  - Owner reasoning: Direct delegation: Rosa is the channel to Dr. Jiang and had the prior conversation with him.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition technical team transfer
+  - Search terms: Dr. Jiang, digital twin delivery engineer, rotation, Persagy, secondment
+  - Evidence: Bonaventure Wong: So maybe this is the way to do this is say give us the top two.
+- [ ] **Get a cost breakdown of the USD 1m joint R&D budget from Dr. Jiang.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: A USD 1m 18-month commitment cannot be budgeted from a headline figure; the opex and capex split changes how it is funded.
+  - Definition of done: Written line-by-line breakdown with opex and capex separated and headcount assumptions stated, delivered to the CEO.
+  - Depends / related: Depends on Dr. Jiang and Persagy finance. Related to the company budget forecast and the P to J Transition.
+  - Owner reasoning: Bonaventure asked Rosa directly for the breakdown during her presentation of the number.
+  - Parent task: P to J Transition
+  - Related existing tasks: Company Budget Forecast, P to J Transition
+  - Search terms: joint R&D, Persagy, budget breakdown, opex capex, 18 months
+  - Evidence: Bonaventure Wong: what is, did he give you a breakdown on what this $1 million is?
+- [ ] **Confirm the Dubai-bound Persagy headcount and arrival dates.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Office space, hotel accommodation, catering and flights are being booked against this headcount; the working assumption of eight plus a mirror team of eight is unconfirmed.
+  - Definition of done: Confirmed name list with arrival and departure dates and CVs delivered to the CEO.
+  - Depends / related: Depends on Dr. Jiang, visa and travel arrangements and the Dubai office space decision.
+  - Owner reasoning: First-person commitment by Rosa in direct response to Bonaventure's question about how many people he has to accommodate.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition technical team transfer
+  - Search terms: Dubai headcount, Persagy, arrival dates, accommodation, office space
+  - Evidence: Bonaventure Wong: I just want to coincide with the number of people coming to Dubai because I need to arrange accommodation, food, everything
+- [ ] **Build the Janus transition timeline to audit Persagy milestones.** Owner: [[rosa-wu|Rosa Wu]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Janus is committing roughly USD 1m against Persagy delivery and making schedule promises to customers, so it needs its own milestone baseline.
+  - Definition of done: Milestone bar chart of the full transition shared with the CEO and IT-Ops, with audit checkpoints at a stated cadence.
+  - Depends / related: Depends on Persagy's confirmed timeline and the feature freeze dates. Blocked until Persagy's timeline is received.
+  - Owner reasoning: Rosa stated the need in first person and Bonaventure confirmed what he wants to see; she owns the transition roadmap she was presenting.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition
+  - Search terms: transition timeline, Gantt, milestones, Persagy, audit
+  - Evidence: Bonaventure Wong: And then we, we use that to audit them to deliver on time.
+- [ ] **Confirm the AWS maintenance engineer's start date and create the code repository.** Owner: [[rosa-wu|Rosa Wu]] (not certain).
+  - Why: The offline code transfer stalls at the upload step until an AWS-experienced engineer is in place to create the repository and receive the drive.
+  - Definition of done: Start date confirmed in writing and the empty Git repository created, ready to receive the Persagy code.
+  - Depends / related: Depends on IT-Ops, the Git platform choice and AWS account setup. Related to the AWS migration.
+  - Owner reasoning: First-person commitment by Rosa, though the hiring and IT-Ops side of the engineer's onboarding is likely Euclid's to execute.
+  - Parent task: P to J Transition
+  - Related existing tasks: AWS Migration, P to J Transition code handover
+  - Search terms: maintenance engineer, start date, git repository, AWS, code upload
+  - Evidence: Rosa Wu: I need to confirm his start date because he need to create a git bank and upload everything.
+- [ ] **Clean Chinese-language content from the Persagy code base and verify code integrity.** Owner: [[rosa-wu|Rosa Wu]] (not certain).
+  - Why: Janus must verify there is no hacked or unlicensed code and no unexplained Chinese software in the base it is taking over, and the base has to be English-readable to be usable.
+  - Definition of done: No Chinese-language comments or metadata remain, AI-generated READMEs are in place, and a documented integrity check is recorded.
+  - Depends / related: Depends on the Tencent Cloud download, the AWS and Git upload, the incoming CTO and the maintenance engineer.
+  - Owner reasoning: Rosa raised and scoped the work and owns the code transfer, but the verification step will need the incoming CTO or the maintenance engineer; no single technical owner was named.
+  - Parent task: P to J Transition
+  - Related existing tasks: P to J Transition code handover
+  - Search terms: code base, Chinese comments, integrity verification, README, Persagy
+  - Evidence: Rosa Wu: the Chinese words are just for the comments and descriptions and owners.
+- [ ] **Engage a lawyer to file the patent and software copyright in the UAE or the US.** Owner: [[rosa-wu|Rosa Wu]] (not certain).
+  - Why: The IP sits behind the platform Janus is taking over and behind the ISO work, and was flagged as urgent.
+  - Definition of done: Counsel engaged, jurisdiction chosen, patent and software copyright filings submitted.
+  - Depends / related: Depends on external counsel, the UAE versus US jurisdiction choice and translation of the Chinese filing documents. Related to the ISO certification work.
+  - Owner reasoning: Rosa holds the documents and raised the need in first person, but she explicitly needs external legal help and no counsel was named.
+  - Parent task: P to J Transition
+  - Related existing tasks: ISO Certification, P to J Transition
+  - Search terms: patent, software copyright, lawyer, UAE, United States filing
+  - Evidence: Rosa Wu: We need to apply for this in UAE or in America.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE64WMK83MJZK8GMTDAYVDBQ).
+
+## Topics
+
+- persagy transition
+- technical team transfer
+- joint r&d funding
+- code handover
+- translation and documentation
+- singapore entity
+- ai-native operating model
+- commercial model
 
 ## Related
 

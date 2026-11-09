@@ -6,7 +6,7 @@ created: 2026-04-27
 updated: 2026-04-27
 status: active
 confidence: low
-sources: [2026-04-27-ceo-ai-native-iso-strategy]
+sources: [2026-04-27-ceo-ai-native-iso-strategy, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -31,3 +31,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 ## Sources
 
 - [[sources/meetings/2026-04-27-ceo-ai-native-iso-strategy|2026-04-27-ceo-ai-native-iso-strategy]] — `sources/meetings/2026-04-27-ceo-ai-native-iso-strategy.md`
+- [[sources/meetings/2026-10-19-townhall-prime-radiant-showcase|2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`

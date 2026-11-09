@@ -18,7 +18,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T01:23:05Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "An 84-minute internal working session between the Dubai office and the Singapore team on how Janus should approach the OUE proof-of-concept at the Changi airport hotel complex, where OUE is the newly-installed asset owner and IHG (heard variously as ISG/IHD/IHC) is the operating brand"
 topics: [oue-poc, ihg-operator-relationship, airport-hotel, green-financing, carbon-targets, stakeholder-mapping, ai-research-workflow, commercial-model]
 decisions: [oue-kickoff-introductions-only, oue-poc-read-only-integration-first, poc-scope-stops-at-district-cooling-interface, poc-economics-deprioritised-for-benchmark, janus-positions-as-neutral-consultancy, defer-outcome-based-commercial-model]
@@ -40,7 +40,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.85
-digest_body_sha: c8784ee587a92b89
+digest_body_sha: 3a93a5c276fd9387
 ---
 
 # OUE Airport Hotel POC Strategy — 3 Nov 2026
@@ -60,18 +60,48 @@ An 84-minute internal working session between the Dubai office and the Singapore
 - **Position Janus as a neutral consultancy between asset owner and operator.** In this engagement Janus presents as a neutral consultancy advising on what is possible and leaving judgement to the client, rather than as a vendor selling bots or a platform. Not fully settled: A directional positioning statement from one unverified voice; the same speaker left open whether serving both sides needs a separate division, so the structure behind the posture is undecided. See [[janus-positions-as-neutral-consultancy]].
 - **Defer the outcome-based commercial model until the POC proves value.** Discussion of outcome-based or share-of-savings revenue is parked until Janus has proved the value; for now the financial data is used only to win the contract. Not fully settled: answered in the moment to a question from another attendee; the same speaker admitted 'we haven't got that one', so no model exists to defer to. See [[defer-outcome-based-commercial-model]].
 
-## This week
+## Action items
 
-- [ ] **Remove the departed approver from the OUE engagement canvas.** The canvas is now the live approval reference for this engagement and it currently instructs the team to get sign-off from someone who no longer exists in the company, which will either stall outbound material or route it to nobody. Owner: unconfirmed speaker (jdg-cr02 DXB Office room account) (not certain).
-- [ ] **Confirm whether the existing NDA covers both the operator and the asset owner.** The engagement deliberately sits between two counterparties with conflicting commercial interests, and material about one will be shared in meetings with the other. Getting NDA coverage wrong exposes both the engagement and the operator relationship. Owner: legal (not certain).
-- [ ] **Retrieve and verify the 26-degree-plus-fans cooling-energy study before pitch use.** The thermal-comfort angle is the lead idea for this pitch and the client's own interest appears to trace back to the same academic source, but the room already challenged whether the study ran for a weekend or two years. Using an unverified 32 percent figure in front of an engineering audience would be costly. Owner: unassigned (raised by unconfirmed speaker) (not certain).
-- [ ] **Check whether the Holiday Inn Express owner is the same RB Capital as our existing contact.** A confirmed overlap would give Janus a second, warmer owner-side route into the operator's portfolio rather than depending entirely on the OUE relationship, and the same speaker noted he could not recall the connection without help. Owner: unconfirmed speaker (jdg-cr02 DXB Office room account) (not certain).
+### This week
+
+- [ ] **Remove the departed approver from the OUE engagement canvas.** Owner: unconfirmed speaker (jdg-cr02 DXB Office room account) (not certain).
+  - Why: The AI-maintained engagement canvas still names a sign-off approver who has left the company. Outbound material on the OUE engagement will either stall or route to nobody until it is corrected.
+  - Definition of done: Canvas updated: departed approver removed, current approver named for OUE outbound material.
+  - Depends / related: Depends on the Plaud canvas and Prime Radiant record for this engagement, and on confirming who now owns sign-off for outbound client material.
+  - Owner reasoning: A first-person commitment ('I have to update that'), but the voice sits under a shared conference-room account that cannot be bound to a named attendee, so the owner is a real person we cannot identify.
+  - Parent task: OUE POC engagement setup
+  - Search terms: engagement canvas, sign-off approver, OUE, Plaud
+  - Evidence: jdg-cr02 DXB Office: It mentioned Andrew has to sign off and everything else because he doesn't exist anymore.
+- [ ] **Confirm whether the existing NDA covers both the operator and the asset owner.** Owner: legal (not certain).
+  - Why: The POC puts Janus between an asset owner and a hotel operator with conflicting interests. The team is unsure whether the current NDA covers both and expects two may be needed.
+  - Definition of done: Written confirmation of NDA coverage across both counterparties; a second NDA drafted if the first does not extend.
+  - Depends / related: Depends on legal review of the existing NDA and on confirming which legal entity signs on each counterparty side.
+  - Owner reasoning: No person was named. The speaker parked the item and separately noted that legal would be brought into the engagement group, so ownership is inferred to sit with legal rather than with any attendee.
+  - Parent task: OUE POC engagement setup
+  - Search terms: NDA, OUE, operator, counterparty coverage
+  - Evidence: jdg-cr02 DXB Office: We'll probably have to have two if anything but we'll find a way that it's going to be less of a frame.
+- [ ] **Retrieve and verify the 26-degree-plus-fans cooling-energy study before pitch use.** Owner: unassigned (raised by unconfirmed speaker) (not certain).
+  - Why: Idea three of the POC pitch rests on a 2023 Berkeley Singapore study claiming 26 degrees with fans cuts cooling energy 32 percent with no comfort loss. The study period was questioned in the meeting and the figure is unverified.
+  - Definition of done: Source paper located, study period and sample documented, decision recorded on whether the figure can be used externally.
+  - Depends / related: Depends on access to the published study and on the owner of the client pitch material.
+  - Owner reasoning: Raised as a general instruction to the group ('So find out.') with no owner named, and no attendee can be bound to a voice.
+  - Parent task: OUE POC pitch and ideas pack
+  - Search terms: Berkeley thermal comfort study, 26 degrees, cooling energy 32 percent, Singapore field study
+  - Evidence: jdg-cr02 DXB Office: I mean, I mean how long was this study?
+- [ ] **Check whether the Holiday Inn Express owner is the same RB Capital as our existing contact.** Owner: unconfirmed speaker (jdg-cr02 DXB Office room account) (not certain).
+  - Why: The AI research pack flagged RB Capital as the owner of a nearby Holiday Inn Express and as a potential second owner route into the operator relationship. The team suspects it may already be a known contact.
+  - Definition of done: Confirmed whether the two RB Capital entities are the same; contact's current role recorded if so.
+  - Depends / related: Depends on contact records and on reaching the existing contact.
+  - Owner reasoning: The speaker read the recommendation aloud from the AI research pack and then wondered aloud whether it was his own contact, implying he would check, but the voice sits under a shared room account and cannot be bound to a person.
+  - Parent task: Operator owner-route mapping
+  - Search terms: RB Capital, Holiday Inn Express, owner route, operator portfolio
+  - Evidence: jdg-cr02 DXB Office: If so it's the second ISG owner route.
 - Secure a replacement date for the counterparty meeting after the proposed Tuesday 15:00-17:00 slot was declined because of a clash at Resorts World Sentosa. Owner: unconfirmed speaker (Joyce Woo label).
 - Post the research footnotes and source links from the AI context pack into the team channel so the team can check them, do their own reading and feed findings back. Owner: unconfirmed speaker (jdg-cr02 DXB Office room account).
 - **Agree the stakeholder map before kickoff.** Which counterparty roles Janus contacts, who should be on the email thread, and what Janus presents itself as to each side. Owner: the team.
 - **Prepare for the engagement rather than relying on the Dubai office.** The research and tooling support is provided, but the groundwork on the pitch and positioning sits with the team closest to the asset. Owner: Singapore team.
 
-## Longer horizon
+### Longer horizon
 
 - Position Janus so that it helps the incumbent operator retain its management contract past its 2028 expiry, by making owner-operator reporting transparent and outcome-based. This is described as the vision for the relationship rather than a POC deliverable. Horizon: year.
 - **Use the Singapore airport-hotel engagement as a lighthouse reference.** It is one of four Singapore POCs, and a single credible Singapore reference is expected to move the whole market and drive both owner AUM growth and operator-side deployment. Horizon: quarter.
@@ -79,6 +109,36 @@ An 84-minute internal working session between the Dubai office and the Singapore
 - Develop an adjacent business line training and certifying hotel operator employees, delivered in a gamified format, and covering brand-standard violations and brand degradation.
 - Open an adjacent conversation with the airport group itself once the hotel engagement is underway, using the hotel as the bridge into the airport ecosystem. Horizon: quarter.
 - Convert the manual client-research and engagement-preparation workflow into an agent, so research, stakeholder identification and document updates happen automatically from an email, call or calendar invite rather than consuming a department's time. Horizon: quarter.
+
+## Blockers
+
+- Decisions on the facilities-management side must pass through country, regional and global layers, with the regional and global decision-makers in London wanting to see the capability themselves, so Singapore-level enthusiasm cannot close anything on its own. Blocks [[jll]].
+- Cyber approval on the operator side can block the engagement on guest-experience or security grounds, and the operator has already said autonomous control is out of the question.
+
+## Findings
+
+- The asset owner completed its acquisition of the property on 30 October, less than a week before this meeting, and retrofit or updating appears to be part of the deal rationale. That window is the opening Janus is targeting. (not certain)
+- The operator's management contract on the property expires in 2028, and the team reads this as the lever that makes the operator receptive: Janus can offer to help the operator hold the contract. (not certain)
+- **The core gap in asset management is not detecting waste but evidencing it.** Owners can pinpoint where energy is being lost but have no historical data to back it up, no way to test a strategy, and nobody watching whether the strategy worked once the person holding the P and L delegates it to the operator's manager. (not certain)
+- Green Mark Platinum is certified on a five-year cycle, so a building can be certified on one day and perform badly for the remaining five years without that showing up anywhere. The team sees this as the structural argument for continuous monitoring over periodic certification. (not certain)
+- The structural deadlock in hotel sustainability is that the brand operator has publicly committed to carbon neutrality but is handcuffed by asset owners who will not release capital, because an owner comparing returns will put money into an older building with better yield rather than into a retrofit. The winning pitch is therefore carbon and efficiency gains delivered without retrofit capex.
+- **Green certification converts into hard financial outcomes on three routes.** Refinancing at a lower interest rate, long-lease multinational tenants providing income stability, and a stated 15 to 20 percent sale premium in some markets, smaller across Asia but present in Singapore. (not certain)
+- The AI research pass produced the entire client context and stakeholder pack, including who approves what and who can block, in under fifteen minutes, replacing work the team would normally skip for lack of time. But the same pack carried a stale instruction to get sign-off from a person who has left the company.
+- A global AI strategist at the facilities-management firm reacted exceptionally strongly to the Janus capability, but decisions on that side still route through country, regional and global layers, with the regional and global decision-makers sitting in London and wanting to see it themselves. (not certain)
+- The facilities-management counterparty has already stated that autonomous control is out of the question on security grounds, and the stakeholder map flags that cyber approval can block on guest experience or security. The team treats moving the client past that objection as a journey rather than an argument. (not certain)
+- The team's positioning argument is that even a flagship building with the most efficient HVAC available still yields roughly another 10 percent, because the differentiator is correlating silent data points that never talk to each other, not the equipment itself. (not certain)
+- On a previous engagement the general manager refused outright to provide any resource or support, never visited during the whole project, and gave only a security card for access, because he was defending territory. The team names the GM as the predictable failure point on this engagement too.
+- A scenario question the client's team takes three days to a week to answer, such as whether to move to a fixed or floating power contract or what a one-degree setpoint change does to NOI, is answered in minutes on the Janus platform by simulating and back-testing against data from other Singapore buildings rather than touching the asset. (not certain)
+- The answer to guest-data and government-access concerns is that the delivering entity is incorporated in Singapore and follows Singapore compliance and governance only, which the team contrasts with US-style disclosure forms it describes as something they are mitigating. (not certain)
+- **The asset owner's group structure is read as a value-transfer engine.** The non-REIT entity transforms assets and passes them to the REIT, crystallising the upside. The team sees this as a route to being introduced to further deals at the point of transformation. (not certain)
+- The asset owner has not yet decided whether to upgrade the property's own cooling plant or switch to district cooling, which was not available when the plant was originally installed. The team sees the open decision as the natural reason to run an audit now. (not certain)
+
+## Open questions
+
+- Where does Janus sit commercially and structurally when it serves both the asset owner and the brand operator on the same asset, and does that require a separate division?
+- How much should Janus guide a client through an AI transformation versus leaving the judgement to them?
+- How should Janus capture outcome-based revenue from the financial and energy data it streams for clients?
+- Will the property upgrade its own cooling plant or switch to district cooling, and how does that change the POC scope?
 
 ## Context
 
@@ -88,21 +148,6 @@ An 84-minute internal working session between the Dubai office and the Singapore
 - **Positioning.** Janus ends the meeting positioned as a neutral consultancy sitting between asset owner and operator rather than a product seller, with the question of whether that needs a separate division left open.
 - **Evidence quality.** The 26-degree-plus-fans study claiming a 32 percent cooling-energy cut was not accepted as usable. The meeting finished wanting the paper pulled and its study period checked before it goes anywhere near a client deck.
 - **Logistics.** The kickoff date remains unset. The counterparty's proposed Tuesday 15:00-17:00 slot was declined because of a clash and an alternative date is still awaited.
-- The asset owner completed its acquisition of the property on 30 October, less than a week before this meeting, and retrofit or updating appears to be part of the deal rationale. That window is the opening Janus is targeting.
-- The operator's management contract on the property expires in 2028, and the team reads this as the lever that makes the operator receptive: Janus can offer to help the operator hold the contract.
-- **The core gap in asset management is not detecting waste but evidencing it.** Owners can pinpoint where energy is being lost but have no historical data to back it up, no way to test a strategy, and nobody watching whether the strategy worked once the person holding the P and L delegates it to the operator's manager.
-- Green Mark Platinum is certified on a five-year cycle, so a building can be certified on one day and perform badly for the remaining five years without that showing up anywhere. The team sees this as the structural argument for continuous monitoring over periodic certification.
-- The structural deadlock in hotel sustainability is that the brand operator has publicly committed to carbon neutrality but is handcuffed by asset owners who will not release capital, because an owner comparing returns will put money into an older building with better yield rather than into a retrofit. The winning pitch is therefore carbon and efficiency gains delivered without retrofit capex.
-- **Green certification converts into hard financial outcomes on three routes.** Refinancing at a lower interest rate, long-lease multinational tenants providing income stability, and a stated 15 to 20 percent sale premium in some markets, smaller across Asia but present in Singapore.
-- The AI research pass produced the entire client context and stakeholder pack, including who approves what and who can block, in under fifteen minutes, replacing work the team would normally skip for lack of time. But the same pack carried a stale instruction to get sign-off from a person who has left the company.
-- A global AI strategist at the facilities-management firm reacted exceptionally strongly to the Janus capability, but decisions on that side still route through country, regional and global layers, with the regional and global decision-makers sitting in London and wanting to see it themselves.
-- The facilities-management counterparty has already stated that autonomous control is out of the question on security grounds, and the stakeholder map flags that cyber approval can block on guest experience or security. The team treats moving the client past that objection as a journey rather than an argument.
-- The team's positioning argument is that even a flagship building with the most efficient HVAC available still yields roughly another 10 percent, because the differentiator is correlating silent data points that never talk to each other, not the equipment itself.
-- On a previous engagement the general manager refused outright to provide any resource or support, never visited during the whole project, and gave only a security card for access, because he was defending territory. The team names the GM as the predictable failure point on this engagement too.
-- A scenario question the client's team takes three days to a week to answer, such as whether to move to a fixed or floating power contract or what a one-degree setpoint change does to NOI, is answered in minutes on the Janus platform by simulating and back-testing against data from other Singapore buildings rather than touching the asset.
-- The answer to guest-data and government-access concerns is that the delivering entity is incorporated in Singapore and follows Singapore compliance and governance only, which the team contrasts with US-style disclosure forms it describes as something they are mitigating.
-- **The asset owner's group structure is read as a value-transfer engine.** The non-REIT entity transforms assets and passes them to the REIT, crystallising the upside. The team sees this as a route to being introduced to further deals at the point of transformation.
-- The asset owner has not yet decided whether to upgrade the property's own cooling plant or switch to district cooling, which was not available when the plant was originally installed. The team sees the open decision as the natural reason to run an audit now.
 - **Does the property already hold Green Mark Platinum, or only a lower Green Mark tier?**
   - Joyce Woo (speaker unconfirmed): Believed the property had already obtained the certification in question. (40:26)
   - jdg-cr02 DXB Office (speaker unconfirmed): Corrected this: the property has a Green Mark rating but not the Platinum tier, and Platinum cannot be awarded until the rest of the criteria are met. (40:29, 40:36)
@@ -114,15 +159,6 @@ An 84-minute internal working session between the Dubai office and the Singapore
 - **Should an eco-rated room or floor be priced at a premium or at a discount?**
   - jdg-cr02 DXB Office (speaker unconfirmed): Argued first that eco should carry a premium, by analogy with VIP and executive room tiers, then argued the opposite: that guests should be encouraged rather than taxed for choosing eco, so it should not be a premium. Settled on testing it rather than deciding it, and observed that sustainability sensitivity varies sharply by market, being far stronger in the Nordics than in some other regions. (69:04, 69:19, 69:22, 69:35, 69:41)
   - Not settled: Both sides were voiced within the room-account audio and the position taken was that it has to be tested in-market rather than reasoned out; it also depends on how much the local market values sustainability.
-- **Blocked.** Decisions on the facilities-management side must pass through country, regional and global layers, with the regional and global decision-makers in London wanting to see the capability themselves, so Singapore-level enthusiasm cannot close anything on its own. Blocks [[jll]].
-- **Blocked.** Cyber approval on the operator side can block the engagement on guest-experience or security grounds, and the operator has already said autonomous control is out of the question.
-
-## Open questions
-
-- Where does Janus sit commercially and structurally when it serves both the asset owner and the brand operator on the same asset, and does that require a separate division?
-- How much should Janus guide a client through an AI transformation versus leaving the judgement to them?
-- How should Janus capture outcome-based revenue from the financial and energy data it streams for clients?
-- Will the property upgrade its own cooling plant or switch to district cooling, and how does that change the POC scope?
 
 ## Fact-check
 
@@ -149,6 +185,17 @@ _1 further claim stayed on this machine, unchecked._
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FP4YRS10400Q6T33F0NCD3).
+
+## Topics
+
+- oue-poc
+- ihg-operator-relationship
+- airport-hotel
+- green-financing
+- carbon-targets
+- stakeholder-mapping
+- ai-research-workflow
+- commercial-model
 
 ## Related
 
@@ -184,17 +231,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.85
-- Rationale: The digest is thorough and matches the full 1794-line transcript closely; its refusal to bind any statement to a named person is correct given Fireflies collapsed five attendees onto two labels (one a shared Dubai room account carrying a senior, self-described 'global officer' voice, the other a 'Joyce Woo' label that itself carries a third-person reference to Joyce). All six decisions are genuine durable choices, not disguised actions; the two blockers were correctly kept as blockers rather than manufactured into questions; lessons and the new vendor/concept links already created from this meeting (carbon-commitments-stall-where-brand-and-capital-split, real-time-noi-reporting, reit-poc-lighthouse) are well evidenced. The remaining work is vault-linking hygiene: confirm the existing 'Jon Austin' person stub covers this meeting's jona@ attendee, flag an Andrew-Soane confusion risk on the departed-approver action item (echoing the exact issue #87 failure mode), and attach the recurring first-name-only OUE contacts (Jordan, Isaac, Austin) to the existing open question about OUE people rather than letting them re-appear as a fresh mystery each meeting. Checked the newly delivered known-names.txt against every misheard term the parser flagged (ISG/ASG/IHD for IHG, 'Shanghai Airport Group', 'Plaudit'); none has an exact match or a curator-confirmed alternate spelling in that file, so all three are correctly left as heard and the parser's context-based inferences should not be treated as confirmed.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - enrich_existing: people/jon-a (0.7)
-  - link_only: vendors/oue (0.75)
-  - enrich_existing: questions/ingest-2026-09-06-1700-oue-kuo-people-and-pipeline-claims (0.6)
-- Review required:
-  - person_merge: people/andrew-soane.md - The AI-maintained engagement canvas names a departed approver referred to only as 'Andrew' on the OUE/operator side ('It mentioned Andrew has to sign off and everything else because he doesn't exist anymore', 23:39-23:47; reiterated at 81:56). No surname is spoken and no page_action in this manifest binds him to any page, but the vault's roster includes multiple Andrews, including Janus's own active CMO Andrew Soane. This is exactly the issue #87 failure pattern (a guest/counterparty-side Andrew mistaken for an internal Andrew): a curator correcting the engagement canvas must not substitute Andrew Soane for this departed external contact — the context (departed from the counterparty org, sign-off role on an external deal) makes clear they are not the same person.
-  - ambiguous_source: people/joyce-woo.md - Confirming the meeting's own disclosure: the Fireflies 'Joyce Woo' voice label carries more than one speaker (at 22:37 the line under that label is 'And Joyce said we are going to have a meeting', referring to Joyce in the third person). No statement under this label should be attributed to joyce-woo until Fireflies speaker labels are corrected or a curator hand-reconciles the transcript.
-  - ambiguous_source: jdg-cr02 DXB Office room account - This shared Dubai conference-room label carries the large majority of the meeting's audio, including at least one senior voice who self-describes as 'a global officer' (30:28), and plainly covers multiple attendees. No decision, action item, or finding carried under this label should be bound to a specific named attendee (including bonaventure-wong) without a curator confirming who was actually speaking.

@@ -33,5 +33,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/enter-institutional-portfolios-at-the-capital-layer-62136c|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10
+- [[lessons/enter-institutional-portfolios-at-the-capital-layer|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10
 - [[lessons/enter-institutional-portfolios-at-the-capital-layer|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10

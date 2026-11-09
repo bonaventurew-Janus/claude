@@ -78,8 +78,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/ai-knowledge-base-needs-human-navigation-layer-963507|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
 - [[lessons/ai-knowledge-base-needs-human-navigation-layer|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
-- [[lessons/source-of-truth-versus-derivative-wiki-layer-847920|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
+- [[lessons/ai-knowledge-base-needs-human-navigation-layer|An AI-first knowledge base needs a separate human navigation layer]] · observed · 2026-07-13
+- [[lessons/source-of-truth-versus-derivative-wiki-layer|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
 - [[lessons/source-of-truth-versus-derivative-wiki-layer|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
 - [[lessons/git-as-substrate-for-shared-markdown-knowledge-base|Git, not cloud drives, is the right substrate for a shared markdown knowledge base]] · observed · 2026-05-18

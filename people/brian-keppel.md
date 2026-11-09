@@ -3,7 +3,7 @@ type: person
 title: Brian Keppel
 slug: brian-keppel
 created: 2026-08-24
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-09-21-uk-singapore-pipeline-and-fund-manager-pivot, 2026-07-20-to
 related: [2026-10-26-singapore-update]
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 33b518e479da9bcc
 ---
 

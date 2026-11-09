@@ -49,10 +49,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/collapsed-delivery-cost-becomes-sales-channel-318b09|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
 - [[lessons/collapsed-delivery-cost-becomes-sales-channel|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
-- [[lessons/scoped-subset-pilot-over-full-transformation-pitch-a7f828|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
+- [[lessons/collapsed-delivery-cost-becomes-sales-channel|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
+- [[lessons/scoped-subset-pilot-over-full-transformation-pitch|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
 - [[lessons/scoped-subset-pilot-over-full-transformation-pitch|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
 - [[lessons/qualify-existing-epc-contracts-before-savings-share-pricing|Qualify for existing energy performance contracts before pitching outcome-based savings pricing]] · observed · 2026-06-30
-- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
+- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
 - [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16

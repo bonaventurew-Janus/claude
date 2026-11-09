@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:19Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Bonaventure and Emma ran their CEO-to-training sync on the certification programme
 topics: [certification programme, learning modules, lms platform, keppel, prime radiant, knowledge map, resource prioritisation, endora joint venture]
 decisions: [learning-delivered-through-single-janus-portal, prioritise-certification-training-over-hr-workstream, endora-joint-venture, run-module-design-and-platform-selection-in-parallel]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: inferred
 people_binding_sha: c22fcf5f700416a6
 reparse_requested: people-labels
-digest_body_sha: 5cedd6e04f7d8d8c
+digest_body_sha: 19b948e768243164
 ---
 
 # Certification Programme CEO Sync — 27 Aug 2026
@@ -48,13 +48,23 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 - **Joint Venture Agreed with Endora.** Janus will enter a joint venture with Endora, the private-equity team that has just spun out of Morgan Stanley, as a route to introduce and commercialise the knowledge side of the business. See [[endora-joint-venture]].
 - **Module Design and Delivery Platform Progress in Parallel.** Certification and module design will proceed in parallel with selecting and building the delivery platform, rather than waiting for the platform to exist first. Not fully settled. See [[run-module-design-and-platform-selection-in-parallel]].
 
-## This week
+## Action items
 
-- [ ] **Review AI Office resource load with Michael Bruck and confirm certification priority.** Emma cannot forecast module delivery until Jehad's bandwidth is known, and the AI Office is currently splitting effort between the HR workstream and the certification programme. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- The next session in the now-continuing SME knowledge-map series with the AI Office is scheduled for the following week, building on the first hour-and-a-half introduction held on 26 August. Owner: certification programme working group.
-- **Steve brings the BIM model side online on Monday and moves into fine-tuning it.** Owner: Steve.
+### This week
 
-## Longer horizon
+- [ ] **Review AI Office resource load with Michael Bruck and confirm certification priority.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Emma cannot forecast certification module delivery until Jehad's bandwidth is known, and the AI Office is currently splitting effort between HR work and the certification programme.
+  - Definition of done: An agreed priority order for AI Office deliverables that puts certification and training ahead of the HR workstream, with Jehad's available bandwidth quantified.
+  - Depends / related: Depends on Michael Bruck, Jehad Altoutou's current load, the in-flight HR workstream, and the sequencing of Steve's BIM track.
+  - Owner reasoning: First-person commitment, stated twice by Bonaventure ('I will tell Michael to look at what their current resources are and prioritise' and again at the close of the call). Michael had already requested the conversation, so there is no delegation ambiguity.
+  - Parent task: Certification programme
+  - Related existing tasks: Certification programme, AI Office resource planning
+  - Search terms: certification prioritisation, AI Office resources, Michael Bruck, Jehad workload
+  - Evidence: Bonaventure Wong: I will talk to Michael just to see what's on the table and just to help him prioritise
+- The next session in the now-continuing SME knowledge-map series with the AI Office is scheduled for the following week, building on the first hour-and-a-half introduction held on 26 August. Owner: certification programme working group. Raised by [[emma-mccall|Emma McCall]].
+- **Steve brings the BIM model side online on Monday and moves into fine-tuning it.** Owner: Steve. Raised by [[bonaventure-wong|Bonaventure Wong]].
+
+### Longer horizon
 
 - Decouple the PJ team from the Prime Radiant knowledge base and hand ownership to Emma and the team she is growing, freeing PJ resources to support Steve's BIM work and act as backup for Singapore, targeting early next year. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Extend the same knowledge-capture and certification method to every other internal department, collecting the material as it goes so it can be commercialised, and fold it into the Kites programme. Owner: [[emma-mccall|Emma McCall]]. Horizon: quarter.
@@ -64,7 +74,13 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 - Take Keppel formally to contract by the end of the year, once their building hits 60% occupancy and earns its Green Mark, delivered through the Singapore entity and inside Keppel's own technology ecosystem. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Use the Endora joint venture to introduce and commercialise the knowledge side of the business, converting what Emma's certification work has produced into that private-equity domain. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 
-## Context
+## Blockers
+
+- Janus has no learning management system, so there is no platform for Keppel's team, other partners or client teams to access the modules and certifications once designed. Blocks [[certification-programme]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **The PJ team holds the domain knowledge and is the current bottleneck.** Scale-up is limited until the code and libraries are decoupled and ownership moves to Emma's team and Steve's track. Blocks [[certification-programme]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Jehad Altoutou's existing workload caps the pace at which the role-based certification modules can be created; the programme can only move as fast as the AI Office's available bandwidth. Blocks [[certification-programme]]. Owner: [[michael-bruck|Michael Bruck]].
+
+## Findings
 
 - The Keppel contract is gated on Keppel's own building reaching 60% occupancy so it can obtain its Green Mark certification; that Green Mark rating then becomes the performance benchmark baseline Janus must perform against before going to contract. The delay is entirely client-side. (Bonaventure Wong)
 - The Keppel engagement is structured as a service partnership with roughly a 30/70 revenue split in Keppel's favour rather than a vendor contract, because the asset owner will not accept added CapEx or OpEx but is willing to share upside from increased value. (Bonaventure Wong)
@@ -75,9 +91,6 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 - In the early stage of building certification modules most work will be manual, but each manual iteration produces the template the AI reuses. The missing piece is a closed loop that measures whether certified people actually perform and feeds that back into the knowledge base, which is currently static and one-way. (Bonaventure Wong)
 - Bonaventure treats external engagement quality as the working indicator that Prime Radiant output is right: faster replies to emails, one-pagers and decks, and recipients circulating the material more easily. (Bonaventure Wong, not certain)
 - Bonaventure reframes the investor objection that Janus is 'just at POC' by pointing out the POC belongs to the client, not to Janus, which repositions Janus as the domain expert shaping what the category looks like - including ahead of buyers like Keppel. (Bonaventure Wong)
-- **Blocked.** Janus has no learning management system, so there is no platform for Keppel's team, other partners or client teams to access the modules and certifications once designed. Blocks [[certification-programme]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked: The PJ team holds the domain knowledge and is the current bottleneck.** Scale-up is limited until the code and libraries are decoupled and ownership moves to Emma's team and Steve's track. Blocks [[certification-programme]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Jehad Altoutou's existing workload caps the pace at which the role-based certification modules can be created; the programme can only move as fast as the AI Office's available bandwidth. Blocks [[certification-programme]]. Owner: [[michael-bruck|Michael Bruck]].
 
 ## Open questions
 
@@ -88,13 +101,48 @@ Bonaventure and Emma ran their CEO-to-training sync on the certification program
 
 ## External / other-department follow-ups
 
-- [ ] **Hand learning and training parameters pack to Michael and Jehad.** Without the parameters the AI Office will generate modules from raw SME data alone, producing inconsistent learning frameworks, translation quality and visual treatment across the three role tracks. Owner: [[emma-mccall|Emma McCall]].
-- [ ] **Create storyboards and wireframes for team-essentials module level.** The team-essentials level is the one tier that can be built now without the AI Office, so it proves the module format and keeps the programme moving while the hard role-based certifications wait on AI Office capacity. Owner: [[emma-mccall|Emma McCall]].
-- [ ] **Repurpose marketing assets into company and platform introduction content.** The top tier of the knowledge map has to work for any audience from project manager to CFO, and marketing already owns the brand and platform assets, so rebuilding them inside the certification programme would duplicate work and drift out of date. Owner: [[andrew-soane|Andrew Soane]].
+- [ ] **Hand learning and training parameters pack to Michael and Jehad.** Owner: [[emma-mccall|Emma McCall]].
+  - Why: Without documented learning parameters the AI Office will generate modules from raw SME data alone, producing inconsistent frameworks, translation quality and visuals across the three role tracks.
+  - Definition of done: Michael and Jehad have the parameters pack and it is uploaded to Prime Radiant alongside the SME raw data.
+  - Depends / related: Depends on Michael Bruck and Jehad Altoutou, the Prime Radiant upload of SME raw data, and the learning-framework conversations Emma has already had with Michael.
+  - Owner reasoning: First-person commitment by Emma, who owns the learning and training criteria and had already begun the learning-framework conversations with Michael.
+  - Parent task: Certification programme
+  - Related existing tasks: Certification programme, Learning tracks certification programme, Training modules
+  - Search terms: learning frameworks, training parameters, translatability, module visual standards
+  - Evidence: Emma McCall: I have a whole section as well to give to Michael to show him and Jihad as well, for the parameters
+- [ ] **Create storyboards and wireframes for team-essentials module level.** Owner: [[emma-mccall|Emma McCall]].
+  - Why: The team-essentials tier is the one level buildable without AI Office capacity, so it proves the module format while the role-based certifications wait on Michael and Jehad.
+  - Definition of done: Complete, reviewable storyboards and wireframes for the team-essentials modules with an agreed visual direction.
+  - Depends / related: Depends on anonymised existing-customer case studies, platform architecture material, and Andrew Soane's brand and platform assets.
+  - Owner reasoning: First-person commitment already in progress; Emma explicitly took this level herself because it is straightforward enough not to need Michael and Jehad, whom she does not want to derail.
+  - Parent task: Certification programme
+  - Related existing tasks: Certification programme, Training modules, Learning tracks certification programme
+  - Search terms: team essentials modules, storyboards, wireframes, platform architecture module
+  - Evidence: Emma McCall: I'm Working on that level and creating storyboards for those and getting the wireframes in place
+- [ ] **Repurpose marketing assets into company and platform introduction content.** Owner: [[andrew-soane|Andrew Soane]]. Raised by [[emma-mccall|Emma McCall]].
+  - Why: The top tier of the knowledge map must work for any audience from project manager to CFO; marketing already owns the brand and platform assets, so rebuilding them inside the certification programme would duplicate work and drift out of date.
+  - Definition of done: A reusable, updatable company, brand and platform introduction asset set usable with any audience from PM to CFO.
+  - Depends / related: Depends on the existing marketing asset library, Emma's knowledge-map requirements, and current brand and platform messaging.
+  - Owner reasoning: Direct delegation from Emma that Andrew has already accepted - she met him this week and confirms 'he knows what we need, so he's got that in his list of things to do'.
+  - Parent task: Certification programme
+  - Related existing tasks: Marketing asset library, Brand pillars message house, Certification programme
+  - Search terms: company introduction module, brand asset repurposing, Andrew Soane, knowledge map company level
+  - Evidence: Emma McCall: I met with Andrew this week and he's going to be working on something for that.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10CA4AVA5TEWW2FK6NYM7E8).
+
+## Topics
+
+- certification programme
+- learning modules
+- lms platform
+- keppel
+- prime radiant
+- knowledge map
+- resource prioritisation
+- endora joint venture
 
 ## Related
 

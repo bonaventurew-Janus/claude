@@ -33,7 +33,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/price-the-data-provenance-work-566105|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
+- [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
 - [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
 - [[lessons/audit-building-data-provenance-before-the-model|Audit the building's data provenance before the model, then sell the audit]] · observed · 2026-06-15
 

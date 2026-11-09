@@ -115,16 +115,16 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/gulf-lp-capital-gated-on-ai-strategy|Gulf LP capital is now gated on a demonstrable AI strategy]] · observed · 2026-07-22
-- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck-7d39d2|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
 - [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
-- [[lessons/counterparty-verified-data-as-financial-asset-fc15db|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
+- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
+- [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/outcome-based-pricing-makes-clients-verify-your-data|Outcome-based pricing turns client audit into third-party data verification]] · observed · 2026-05-18
-- [[lessons/sell-data-at-the-altitude-where-it-is-worth-most-95c6a6|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
 - [[lessons/sell-data-at-the-altitude-where-it-is-worth-most|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
-- [[lessons/sell-retrofit-economics-to-the-investors-exit-4362b9|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
+- [[lessons/sell-data-at-the-altitude-where-it-is-worth-most|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
 - [[lessons/sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
-- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings-482324|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
+- [[lessons/sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
+- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
 - [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
 - [[lessons/sell-management-layer-not-technology-licence|Sell the management layer, not a technology licence]] · observed · 2025-12-02
 

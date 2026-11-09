@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:57Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel-industry executive, about an ISO and compliance advisory role after an earlier conversation stalled"
 topics: [iso-compliance, data-sovereignty, ai-agent-as-a-service, singapore-pivot, hybrid-engagement, tech-hiring, data-rating, regulatory-engagement]
 decisions: [move-all-poc-work-from-uae-to-singapore, engage-external-iso-advisor-on-hybrid-basis]
@@ -34,7 +34,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
 related: [iso-compliance]
-digest_body_sha: b27912fc032c62c3
+digest_body_sha: cc74ebf670400999
 ---
 
 # Christophe Lai Wai ISO Compliance Engagement — 9 Jun 2026
@@ -50,13 +50,36 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 - **Move all proof-of-concept work from the UAE to Singapore.** All proof-of-concept deployments have been moved out of the UAE into Singapore accounts - Shangri-La, CapitaLand, Ascott and Frasers, plus theme parks and casinos - because the return on every dollar invested in the UAE is currently unpredictable. See [[move-all-poc-work-from-uae-to-singapore]].
 - **Structure the ISO advisory engagement as a phased hybrid, not a relocation.** Both parties agreed the ISO and compliance advisory engagement will be a phased hybrid arrangement - a block of onsite time plus remote delivery - rather than requiring relocation to Dubai. Not fully settled. See [[engage-external-iso-advisor-on-hybrid-basis]].
 
-## This week
+## Action items
 
-- [ ] **Send ISO advisory engagement brief to Christophe Lai Wai.** Christophe made every further step conditional on receiving the brief - he will not call Michael Bruck or produce a scope document until it arrives - so the entire engagement is gated on this one document. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Connect Michael Bruck with Christophe Lai Wai on ISO scope.** Phase one of the engagement is helping the AI office convert existing documentation into ISO format, so the AI office lead has to define the work before a scope document can be signed; Christophe also named Michael as the person he expects to call. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Return a signable scope document after reviewing the brief.** Christophe was explicit that an agreed written scope is what makes the hybrid arrangement low-risk: it fixes deliverables and cost so underperformance surfaces within about 30 days rather than after a long commitment. Owner: Christophe Lai Wai.
+### This week
 
-## Longer horizon
+- [ ] **Send ISO advisory engagement brief to Christophe Lai Wai.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Christophe Lai Wai made every further step conditional on receiving this brief; the engagement cannot progress to a scope document without it.
+  - Definition of done: Brief covering role, phases, deliverables and onsite commitment has been sent to Christophe Lai Wai.
+  - Depends / related: Depends on AI office input from Michael Bruck and on settling phase 1 ISO documentation scope and onsite duration.
+  - Owner reasoning: First-person commitment by Bonaventure Wong, repeated at the close of the call ('I will send you and let's hopefully we can come to a mutual agreement'). No delegation was mentioned.
+  - Parent task: Christophe Lai Wai ISO compliance engagement
+  - Search terms: christophe lai wai, iso brief, hybrid engagement, advisory scope
+  - Evidence: Bonaventure Wong: And I, I'll put a brief together, I can send it to you.
+- [ ] **Connect Michael Bruck with Christophe Lai Wai on ISO scope.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Phase one is converting existing documentation into ISO format inside the AI office, so its lead must define the work before any scope can be signed.
+  - Definition of done: Michael Bruck and Christophe Lai Wai have spoken about the ISO documentation scope.
+  - Depends / related: Depends on the brief being sent first and on Michael Bruck's availability.
+  - Owner reasoning: First-person commitment by Bonaventure Wong to make the introduction. Michael Bruck was not on the call and did not accept the task himself, so the arranging sits with Bonaventure.
+  - Parent task: Christophe Lai Wai ISO compliance engagement
+  - Search terms: michael bruck, christophe lai wai, ai office, iso documentation
+  - Evidence: Bonaventure Wong: I'll get Michael also talk to you, who's our head of our AI office.
+- [ ] **Return a signable scope document after reviewing the brief.** Owner: Christophe Lai Wai. Raised by [[christophe-lai-wai|Christophe Lai Wai]].
+  - Why: An agreed written scope is what makes the hybrid arrangement low-risk: it fixes deliverables and cost so misfit surfaces within roughly 30 days.
+  - Definition of done: Scope document naming deliverables, expectations and cost circulated and ready for signature.
+  - Depends / related: External owner (Christophe Lai Wai, Mauritius). Depends on Bonaventure Wong's brief and a call with Michael Bruck.
+  - Owner reasoning: Explicit first-person commitment by Christophe Lai Wai. assignee_slug is left null because he is an external party with no internal task-tracker account; ownership is carried narratively in assignee_raw.
+  - Parent task: Christophe Lai Wai ISO compliance engagement
+  - Search terms: scope document, christophe lai wai, iso advisory, deliverables and cost
+  - Evidence: Christophe Lai Wai: Within some kind of a scope document.
+
+### Longer horizon
 
 - **Launch AI agent as a service within roughly 12 months.** Instead of going in and transforming a client's legacy systems, Janus takes their data, returns it in the format they need, and sells the capability as a cloud service - with the first client pool being buildings already connected to the platform. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Bring the knowledge base and process documentation into ISO conformance next year, driving the conversion systematically with AI skills and agents, and building the ISO policy layer into the agents as the guardrail for how all future agents are constructed. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -65,7 +88,13 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 - Work directly with ISO committees and sustainability regulators to move standards and sustainability reporting from annual audit cycles to continuous real-time evidence drawn from live data, and to translate regulators' standards into the formats Janus consumes. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Establish 'data rating' as a market category.** The data equivalent of a credit rating - so asset owners, REITs and sovereign funds can judge whether the data behind a financial decision is trustworthy, shifting the business from a batch economy to a streaming economy. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Blockers
+
+- Process documentation exists but is not in ISO format, so Janus cannot benchmark against the standard or claim conformance - which is what gates the larger clients. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Technical hiring into Dubai has stalled because of Middle East conflict coverage, holding up the build-out of the technical team. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The UK launch is funded and operationally ready but has nobody to deploy there, and still needs local regulatory and security requirements mapped into the company's governance standard. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - **The blocker on the knowledge base is format, not content.** The processes are documented but not in ISO format, so Janus cannot benchmark against the standard or claim conformance. Phase one of any advisory engagement is therefore a conversion and conformance-mapping exercise driven by AI skills, not documentation from scratch. (Bonaventure Wong)
 - Janus deploys a separate model per market sitting on a local domain rather than an international one, does not ingest client data directly (the operator decides what is sent), and declines personally identifying and payment data in almost all cases - keeping only the user IDs needed for just-in-time services such as turning on a room's air conditioning as the guest enters the lobby. (Bonaventure Wong)
@@ -76,9 +105,6 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 - **Janus's stated AI positioning is capacity expansion rather than headcount reduction.** With 500 shopping malls run autonomously and faults traced to the exact component, the same ten engineers should cover more properties instead of being laid off. (Bonaventure Wong, not certain)
 - **Conventional ISO implementation takes six months or more.** Bonaventure's target with agent-driven documentation is within a month, and he frames that speed as the basis for Janus's credibility with standards bodies and the market. (Bonaventure Wong, not certain)
 - Middle East disruption is redirecting luxury hospitality demand to Asia and the Indian Ocean: Christophe reports his Mauritius hotels are booming on guests cancelling Dubai bookings, while Bonaventure expects the UAE convention and exhibition calendar to stay weak through Q4 with 2027 also at risk because families have already pre-booked elsewhere. (Christophe Lai Wai, not certain)
-- **Blocked.** Process documentation exists but is not in ISO format, so Janus cannot benchmark against the standard or claim conformance - which is what gates the larger clients. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Technical hiring into Dubai has stalled because of Middle East conflict coverage, holding up the build-out of the technical team. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The UK launch is funded and operationally ready but has nobody to deploy there, and still needs local regulatory and security requirements mapped into the company's governance standard. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -89,6 +115,17 @@ Bonaventure Wong re-engaged Christophe Lai Wai, a Mauritius-based external hotel
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTNJZXG7C4FBEAK67K31YWEK).
+
+## Topics
+
+- iso-compliance
+- data-sovereignty
+- ai-agent-as-a-service
+- singapore-pivot
+- hybrid-engagement
+- tech-hiring
+- data-rating
+- regulatory-engagement
 
 ## Related
 
@@ -107,13 +144,3 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Tool mentions
 
 - [[slack]] — cited as a richer input channel for agent workflows because its metadata carries time, date and user ID alongside the content
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.93
-- Rationale: The v5 re-parse and its already-applied vault state (decisions, action items, lesson, questions, concepts, vendor stubs) check out against the raw transcript line by line: the Speakers line is only Bonaventure Wong and Christophe Lai Wai, Michael Bruck is referred to only in the third person ('I'll get Michael also talk to you, who's our head of our AI office') and was correctly dropped from attendees to related[], Theresa Wong is correctly excluded despite being a calendar invitee, audience=department is correct (routine external BD call, no board/investor/legal/personnel content), and all three surviving action items are explicit first-person commitments with owner+object+outcome. The only gap is a stale, generic person stub that should be enriched now that the transcript gives a clear role.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - enrich_existing: people/christophe-lai-wai (0.9)
-- Review required:
-  - ambiguous_source: sources/meetings/2026-06-09-call-with-christophe-wai-bonaventure-wong.md - Three transcript fragments remain unresolved and should stay unresolved rather than be guessed at in a later pass: (1) 'well, John Lucas coming back' at 35:23 with no surrounding context - could be a name, a mis-transcription, or a reference to the earlier unnamed mutual friend; (2) the 'common friend' returning from Saudi to Dubai is never named; (3) the firm he is rejoining is transcribed as 'Kirsner', which does not match any known vault entity. No person or vendor page should be created from any of these without a curator confirming a referent.

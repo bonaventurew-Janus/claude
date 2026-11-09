@@ -67,6 +67,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[lessons/ai-tool-fluency-is-the-real-constraint|In an AI-native team the constraint is tool fluency, not seniority]] · observed · 2026-08-14
 - [[lessons/new-platforms-mimic-before-they-become-native|New platforms mimic the old medium before they become native]] · observed · 2026-07-20
-- [[lessons/legacy-services-unit-caps-ai-native-margins-f0e837|A legacy services unit caps the margin ceiling of an AI-native spin-out]] · observed · 2026-03-05
+- [[lessons/legacy-services-unit-caps-ai-native-margins|A legacy services unit caps the margin ceiling of an AI-native spin-out]] · observed · 2026-03-05
 - [[lessons/legacy-services-unit-caps-ai-native-margins|A legacy services unit caps the margin ceiling of an AI-native spin-out]] · observed · 2026-03-05
 - [[lessons/legacy-services-unit-caps-ai-native-margins-487de2|A legacy services unit caps AI-native margins as you scale]] · observed · 2026-03-05

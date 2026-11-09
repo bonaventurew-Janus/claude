@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:33:35Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Jon Austin has a rough architecture for a cloud-hosted Prime Radiant but is holding it until Naz has spent a week inside the product and can check his work, and Bonaventure Wong confirmed that infrastructure and deployment decisions sit with Jon's team while the AI Office group on janusd.io stays re"
 topics: [prime-radiant, cloud architecture, data sovereignty, pj decoupling, certification, budget, it spend, meeting-room hardware]
 decisions: [infrastructure-decisions-sit-with-the-cto-team, phase-the-prime-radiant-cloud-rollout, close-the-prime-radiant-wiki-to-output-only, no-annual-subscriptions-month-to-month-only, stop-deploying-huawei-meeting-room-screens, cover-mobile-plans-for-on-call-it-staff-only, keep-country-level-domains-for-ip-protection]
@@ -29,7 +29,7 @@ child_meetings: [2026-10-21-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 9a99eb6bca7b714c
-digest_body_sha: a5ca224d193b4135
+digest_body_sha: c5ba4bdb218f8f07
 ---
 
 # CEO-CTO Update: Prime Radiant Cloud and IT Spend — 28 Oct 2026
@@ -52,22 +52,98 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 - **Cover mobile plans for the on-call IT staff only.** The base mobile plan is reimbursed for the two IT engineers who are expected to be on call, and for nobody else. See [[cover-mobile-plans-for-on-call-it-staff-only]].
 - **Keep the country-level domains for IP protection and operate only on .com and .io.** Country-code domains such as the Netherlands one are renewed as brand and IP protection, while day-to-day operations stay on the .com and .io domains. See [[keep-country-level-domains-for-ip-protection]].
 
-## By Thu 29 Oct
+## Action items
 
-- [ ] **Explain the domain-portfolio policy to Ann on tomorrow's call.** Finance queried the GoDaddy renewal invoice without the context for why the portfolio exists, which stalled the payment and cost Jon and the IT team time re-arguing it. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 29 Oct.
+### By Thu 29 Oct
 
-## This week
+- [ ] **Explain the domain-portfolio policy to Ann on tomorrow's call.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 29 Oct.
+  - Why: Finance challenged the domain renewal invoice without context; the portfolio exists for brand and IP protection.
+  - Definition of done: Ann briefed on the policy and renewals proceeding without further challenge.
+  - Depends / related: Depends on Jon's written explanation going out first; relates to the GoDaddy renewal invoice.
+  - Owner reasoning: First-person commitment by Bonaventure, who already has a call with Ann scheduled for the next day.
+  - Search terms: domain renewals, GoDaddy, country-code domains, IP protection
+  - Evidence: Bonaventure Wong: I'll talk to her about the domain stuff that shouldn't even come up.
 
-- [ ] **Draft the technical and security pack for customer conversations.** Customer-facing meetings are already booked, including JLL on Monday, and Bonaventure wants the pack ahead of them rather than scrambling. Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
-- [ ] **Present the PJ source-code and IP decoupling plan to Euclid, Rosa and Henry.** Decoupling from PJ is the gate on bringing software changes in-house, and the people who have to execute it need to agree the plan before the first step is taken. Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
-- [ ] **Finalise next year's technology budget with Ann and review it with Michael.** Bonaventure wants each department's wish list costed independently so finance can consolidate them, and Jon wants to present a realistic proposition rather than a finger-in-the-air estimate. Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
-- [ ] **Cancel the 5G backup router in the Dubai office.** The router costs about AED 300 a month to cover a WeWork building outage that WeWork would fix quickly, and every member of staff can hotspot from a 5G phone in the meantime. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Unblock the on-call IT mobile plans and move them to monthly billing.** The cover was agreed previously but got lost between IT and finance, and the engineers are about to prepay twelve months, which breaks the month-to-month policy Bonaventure restated. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Swap the Huawei meeting-room screen for the WeWork screen and retest the Logitech device.** Every test of the Logitech device has run against the company's own Huawei screen, which will not be deployed in any other market, so the pilot has been in an environment the company will not reproduce. The purchase decision depends on whether the device works against a standard building screen. Owner: Andre (IT/Ops, Dubai) (not certain).
-- [ ] **Source a spare iPhone on the latest iOS for mobile app testing.** The team needs an iOS device to test the mobile app and currently only has Android; shipping a device internationally was ruled out as impractical. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Send finance the written rationale for the domain renewals.** A written rationale means the domain portfolio does not have to be re-explained verbally every renewal cycle, and it gives Bonaventure something to reinforce rather than restate. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Check with Rosa on the status of the Keppel POC change requests.** Jon is worried that customer-driven changes take two to four weeks through PJ, while Bonaventure believes most of the Keppel asks are UI/UX and can be batched. Splitting the list settles which view is right and sizes the real turnaround problem. Owner: [[jon-austin|Jon Austin]] (not certain).
-- [ ] **Release the AED 2,000 laptop upgrade for Steve.** The request had been held pending a staffing decision that has since changed, and the engineer needs the machine for his work on how BIM becomes a digital twin. Owner: [[jon-austin|Jon Austin]] (not certain).
+### This week
+
+- [ ] **Draft the technical and security pack for customer conversations.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Customer meetings including JLL on Monday need a technical and security pack; Bonaventure asked to be ahead of this rather than producing it under pressure.
+  - Definition of done: First draft of the technical and security pack shared with Bonaventure Wong.
+  - Depends / related: Depends on platform architecture detail and Bonaventure's review; related to the JLL meeting on Monday.
+  - Owner reasoning: First-person commitment by Jon against an item Bonaventure had put on the list.
+  - Search terms: security pack, technical pack, customer conversations, platform
+  - Evidence: Jon Austin: So I'll have a first draft of that ready Friday.
+- [ ] **Present the PJ source-code and IP decoupling plan to Euclid, Rosa and Henry.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
+  - Why: Moving source-code management and IP under Janus Digital is the first step in decoupling from PJ; the people executing it need to sign off the plan first.
+  - Definition of done: Plan presented to Euclid, Rosa and Henry with the first execution step agreed for the following week.
+  - Depends / related: Depends on Euclid, Rosa and Henry; part of the P to J transition.
+  - Owner reasoning: Jon has been building the plan himself and committed in the first person to presenting it.
+  - Parent task: P To J Transition
+  - Related existing tasks: P To J Transition
+  - Search terms: source code management, IP transfer, PJ decoupling, Janus Digital
+  - Evidence: Jon Austin: So I'm going to present that with EU slid Rosa and Henry on Friday
+- [ ] **Finalise next year's technology budget with Ann and review it with Michael.** Owner: [[jon-austin|Jon Austin]]. Due Fri 30 Oct.
+  - Why: Bonaventure wants costed departmental wish lists consolidated by finance; Jon wants a realistic proposition, not a guess.
+  - Definition of done: Costed next-year technology budget agreed with Ann and reviewed with Michael.
+  - Depends / related: Depends on Ann in finance and on Michael's review; part of the company budget forecast.
+  - Owner reasoning: First-person commitment by Jon; Ann holds the budget workbook and Michael is the second reviewer.
+  - Parent task: Company Budget Forecast
+  - Related existing tasks: Company Budget Forecast
+  - Search terms: budget, next year, technology spend, finance
+  - Evidence: Jon Austin: she's still working on it, so I'll catch up with her either tomorrow or Friday.
+- [ ] **Cancel the 5G backup router in the Dubai office.** Owner: [[jon-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: About AED 300 a month for a backup that duplicates what staff phones already provide; WeWork resolves building outages quickly.
+  - Definition of done: Service cancelled, monthly charge stopped, SIM returned to Bonaventure.
+  - Depends / related: Depends on Andre in IT/Ops and on the SIM contract held by Bonaventure.
+  - Owner reasoning: Jon proposed cancelling it and said he would take it back and cancel it; Bonaventure, who pays for it, agreed.
+  - Search terms: 5G router, backup internet, Dubai office, WeWork
+  - Evidence: Jon Austin: But my view is just get rid of it.
+- [ ] **Unblock the on-call IT mobile plans and move them to monthly billing.** Owner: [[jon-austin|Jon Austin]].
+  - Why: Cover for on-call IT staff was agreed earlier but stalled in finance; a 12-month prepaid plan would breach the month-to-month policy.
+  - Definition of done: Both engineers on monthly plans at about AED 167 per month, approved and reimbursed by finance.
+  - Depends / related: Depends on Ann in finance and the two IT engineers; related to the no-annual-subscriptions decision.
+  - Owner reasoning: Jon said in the first person that he would sort it after Bonaventure confirmed the plans are covered.
+  - Search terms: mobile plan, on call, IT engineers, reimbursement
+  - Evidence: Jon Austin: But I'll sort it. I think it's sitting with Anne at the moment, so.
+- [ ] **Swap the Huawei meeting-room screen for the WeWork screen and retest the Logitech device.** Owner: Andre (IT/Ops, Dubai) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Logitech device has only been tested against the company's own Huawei screen, which will not be deployed elsewhere; the purchase decision needs a test on a standard WeWork screen.
+  - Definition of done: WeWork screen reinstated and connected, Logitech retested against it, result reported.
+  - Depends / related: Depends on the WeWork screen-share setup; blocks the AUD 13,500 Logitech purchase decision.
+  - Owner reasoning: Bonaventure delegated it through Jon to the IT engineer he called 'Andre'; only a first name was spoken, so no roster binding was made, and Jon is the relay rather than the owner.
+  - Search terms: Huawei screen, WeWork screen, Logitech, meeting room, Dubai
+  - Evidence: Bonaventure Wong: You've got to tell Andre, remove our Huawei screen and put back WeWork screen and connect it through WeWork.
+- [ ] **Source a spare iPhone on the latest iOS for mobile app testing.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by [[jon-austin|Jon Austin]].
+  - Why: Mobile app testing needs an iOS device; the team only has Android and shipping a device internationally was ruled out.
+  - Definition of done: An iPhone running the latest iOS handed to the mobile testing team.
+  - Depends / related: Depends on finding a spare device locally; related to the mobile iOS app work.
+  - Owner reasoning: Jon asked whether Bonaventure had a spare iPhone and Bonaventure committed in the first person to finding one locally rather than shipping Jon's cracked device.
+  - Parent task: Janus Mobile Ios App
+  - Related existing tasks: Janus Mobile Ios App
+  - Search terms: iPhone, iOS device, mobile testing, test device
+  - Evidence: Jon Austin: No, they need an iOS device to test the mobile.
+- [ ] **Send finance the written rationale for the domain renewals.** Owner: [[jon-austin|Jon Austin]].
+  - Why: Finance queried the renewal invoice; a written rationale stops the question recurring each cycle.
+  - Definition of done: Email with the domain-portfolio rationale sent to finance, copying Bonaventure.
+  - Depends / related: Depends on the current domain list and the GoDaddy invoice; precedes Bonaventure's call with Ann.
+  - Owner reasoning: First-person commitment by Jon, who proposed sending the email before Bonaventure joins the conversation.
+  - Search terms: domain rationale, GoDaddy invoice, domain portfolio, finance
+  - Evidence: Jon Austin: Let me send the email and then you can jump in if you need to.
+- [ ] **Check with Rosa on the status of the Keppel POC change requests.** Owner: [[jon-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Change turnaround through PJ runs two to four weeks; knowing how many Keppel asks are UI/UX versus core changes sizes the actual risk.
+  - Definition of done: Keppel change-request list split into UI/UX and core changes with turnaround estimates.
+  - Depends / related: Depends on Rosa and the PJ change-request process; part of the Keppel POC.
+  - Owner reasoning: Bonaventure directed Jon to check with Rosa, then said 'I'll check' before correcting himself back to 'check with Rosa', so the speaker wavered on who makes the call.
+  - Parent task: Keppel Poc
+  - Related existing tasks: Keppel Poc, Keppel Singapore Poc
+  - Search terms: Keppel, change requests, UI UX, POC, turnaround
+  - Evidence: Bonaventure Wong: But do check with Rosa to see what's happened on that particular arrangement.
+- [ ] **Release the AED 2,000 laptop upgrade for Steve.** Owner: [[jon-austin|Jon Austin]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Held request now approved by Bonaventure; the engineer needs the machine for his BIM and digital twin work.
+  - Definition of done: Laptop upgrade ordered and the spend recorded against the IT budget.
+  - Depends / related: Depends on IT/Ops to execute and finance to record; approved verbally by Bonaventure.
+  - Owner reasoning: Bonaventure approved it in the meeting and Jon said he would summarise and follow up on all the administrative items with the IT team; the purchase itself will be executed by IT.
+  - Search terms: laptop upgrade, Steve, AED 2000, hardware request
+  - Evidence: Jon Austin: So there was still the pending request for an upgrade on Steve's laptop.
 - **Execute the first PJ decoupling step.** Move source-code management and the IP under Janus Digital once Friday's plan is agreed. Owner: [[jon-austin|Jon Austin]].
 - **Dig into certification with Emma.** Work out how the programme becomes a customer-facing tool and how its data reaches the digital platform. Owner: [[jon-austin|Jon Austin]].
 - **Country-level deployment automation.** Keep building it solo so a market like the UK does not take six weeks to stand up. Owner: [[jon-austin|Jon Austin]].
@@ -75,7 +151,7 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 - Decide on the Logitech purchase next week, after the device has been retested against a WeWork screen. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Send Bonaventure the IT year in review so it can go into Prime Radiant.** Owner: [[jon-austin|Jon Austin]].
 
-## Longer horizon
+### Longer horizon
 
 - **Bring software changes in-house.** Keep PJ for about three more releases, then transition the capability internally. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
 - **Data sovereignty as the product.** Per-jurisdiction Prime Radiant mirrors, synced over a private network, become something the company sells. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -85,6 +161,28 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 - **Two-week change turnaround.** Any change raised in a customer conversation should be resolvable within two weeks. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
 - **Budget on a live dashboard.** Tooling and departmental spend visible to everyone rather than exchanged over email. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
+## Blockers
+
+- Jon will not finalise the Prime Radiant cloud architecture until someone with low-level product knowledge can check it; he is waiting for Naz to spend a week inside Prime Radiant. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
+- The reimbursement for the on-call IT engineers' mobile plans is stuck in finance and the prepaid renewal is only a couple of weeks away. Owner: [[jon-austin|Jon Austin]].
+- Customer-driven changes during the Singapore POC have to go through PJ, which Jon names as an actual problem for turnaround time. Blocks [[keppel-poc]]. Owner: [[jon-austin|Jon Austin]].
+
+## Findings
+
+- **Change turnaround through PJ runs two to four weeks.** A request goes out, comes back, and still needs testing on our side. (Jon Austin)
+- **Keppel wants a proactive digital twin.** The building should surface what matters rather than make the user search or read a dashboard. (Bonaventure Wong)
+- **The meeting-room pilot ran in the wrong environment.** The Logitech device has only ever been tested against our own Huawei screen. (Bonaventure Wong)
+- **Beta users split on tolerance.** Some early Prime Radiant users accept rough edges, others read them as a broken product. (Bonaventure Wong, not certain)
+- **Janus Digital is the easy first customer.** Most things hub in one jurisdiction, so the internal deployment avoids the hard sovereignty questions. (Jon Austin)
+- **The AI Office group sits outside janusd.com by design.** Its own domain, its own Slack, treated as research and development. (Bonaventure Wong)
+- **Only two domains are operational.** .com and .io are in use, everything else in the portfolio is defensive. (Jon Austin)
+
+## Open questions
+
+- Where should the Prime Radiant cloud instance be domiciled, and what are the tax implications when C-level decisions are made against a server in another jurisdiction? (Bonaventure Wong)
+- How should Prime Radiant federate across jurisdictions so that knowledge compounds globally without creating silos or breaching data-sovereignty rules? (Bonaventure Wong)
+- Does a user in London get acceptable latency and output quality from a Singapore-hosted Prime Radiant, especially when the answer has to be assembled from several federated instances? (Bonaventure Wong)
+
 ## Context
 
 - **Prime Radiant cloud architecture.** Jon has a draft but holds it until Naz has a week inside the product; Jon's team owns infrastructure and deployment, the AI Office stays R&D.
@@ -93,13 +191,6 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
 - **Certification.** Jon picks it up with Emma next week; he judges it the least complex area, with certification data flowing into the digital platform like BIM.
 - **Meeting-room hardware.** The AUD 13,500 Logitech purchase is deferred. Bonaventure's late position replaced the general cost debate - swap the Huawei screen for the WeWork screen and retest there first.
 - **Admin spend.** Steve's laptop upgrade and the on-call IT mobile plans approved month-to-month, the 5G backup router cancelled, country-level domains kept for IP protection.
-- **Change turnaround through PJ runs two to four weeks.** A request goes out, comes back, and still needs testing on our side. (Jon Austin)
-- **Keppel wants a proactive digital twin.** The building should surface what matters rather than make the user search or read a dashboard. (Bonaventure Wong)
-- **The meeting-room pilot ran in the wrong environment.** The Logitech device has only ever been tested against our own Huawei screen. (Bonaventure Wong)
-- **Beta users split on tolerance.** Some early Prime Radiant users accept rough edges, others read them as a broken product. (Bonaventure Wong, not certain)
-- **Janus Digital is the easy first customer.** Most things hub in one jurisdiction, so the internal deployment avoids the hard sovereignty questions. (Jon Austin)
-- **The AI Office group sits outside janusd.com by design.** Its own domain, its own Slack, treated as research and development. (Bonaventure Wong)
-- **Only two domains are operational.** .com and .io are in use, everything else in the portfolio is defensive. (Jon Austin)
 - **Where should a cloud-hosted Prime Radiant live, and how should it be federated across jurisdictions?**
   - Bonaventure Wong: Wants country-by-country mirrors whose decisions are routed and synced over a private rather than public network, so decision-making can be placed outside the user's jurisdiction and the tax and sovereignty exposure is managed. He sees that design as the sellable product, and argues that one brain across jurisdictions is the whole point of Prime Radiant. (32:01, 37:03, 41:03)
   - Jon Austin: Calls it a difficult design with no good answer yet; part of it is conventional role-based access control. He argues a browser-based client-server model already weakens the local-data problem, and that implementing internally for janusd.com as the first customer is straightforward because most things hub in one jurisdiction. More solutioning is needed before committing. (34:21, 36:51, 41:57, 42:38)
@@ -112,19 +203,21 @@ On delivery, Jon presents the plan to move source-code management and IP off PJ 
   - Jon Austin: Sees a real risk: a change request to PJ takes two to four weeks plus testing on our side, which is too slow for a live POC. He wants any change raised in a customer conversation resolved inside a two-week window and is flagging the gap now. (55:23, 55:52, 58:46)
   - Bonaventure Wong: Thinks the risk is overstated for this POC: changes should be batched and made when agreed, and the Keppel asks are mostly front-end UI/UX rather than hard changes. The Keppel experience so far has been controlled without major changes. (56:19, 58:30, 59:16)
   - Not settled: Jon will check with Rosa and split the Keppel requests into UI/UX versus core changes; batching is the agreed mitigation but the two-week target is not yet achievable.
-- **Blocked.** Jon will not finalise the Prime Radiant cloud architecture until someone with low-level product knowledge can check it; he is waiting for Naz to spend a week inside Prime Radiant. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
-- **Blocked.** The reimbursement for the on-call IT engineers' mobile plans is stuck in finance and the prepaid renewal is only a couple of weeks away. Owner: [[jon-austin|Jon Austin]].
-- **Blocked.** Customer-driven changes during the Singapore POC have to go through PJ, which Jon names as an actual problem for turnaround time. Blocks [[keppel-poc]]. Owner: [[jon-austin|Jon Austin]].
-
-## Open questions
-
-- Where should the Prime Radiant cloud instance be domiciled, and what are the tax implications when C-level decisions are made against a server in another jurisdiction? (Bonaventure Wong)
-- How should Prime Radiant federate across jurisdictions so that knowledge compounds globally without creating silos or breaching data-sovereignty rules? (Bonaventure Wong)
-- Does a user in London get acceptable latency and output quality from a Singapore-hosted Prime Radiant, especially when the answer has to be assembled from several federated instances? (Bonaventure Wong)
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5CKJHFAM4SRCVQSMXA3P52G).
+
+## Topics
+
+- prime-radiant
+- cloud architecture
+- data sovereignty
+- pj decoupling
+- certification
+- budget
+- it spend
+- meeting-room hardware
 
 ## Related
 
@@ -154,7 +247,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 ## Related meetings
 
 - follow-up: [[2026-10-21-cto-update]] — Jon refers to the spend request having been pushed off for a week at the previous CTO update
-- related: [[client-roundtable]] — Jon refers to the roundtable call the day before, where he nearly raised short-term execution versus long-term vision
+- related: 2026-10-27-client-roundtable — Jon refers to the roundtable call the day before, where he nearly raised short-term execution versus long-term vision
 
 ## Tool mentions
 

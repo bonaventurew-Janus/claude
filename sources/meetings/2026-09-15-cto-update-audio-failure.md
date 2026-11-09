@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:26Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "The scheduled CTO update between Bonaventure Wong and Jona never took place: the entire recording is repeated 'can you hear me' / 'I can't hear you' exchanges, one attempt to reopen the call on a new Google Meet link, and a closing suggestion to switch to WhatsApp"
 topics: [cto-update, audio-failure, no-content]
 decisions: []
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-jona]
 people_binding_sha: 6bfa4618d57b5fd7
 related: [whatsapp]
-digest_body_sha: 60956f74d6a8f13f
+digest_body_sha: f4725992027917d5
 ---
 
 # CTO Update (Call Failed on Audio) — 15 Sep 2026
@@ -48,10 +48,16 @@ The scheduled CTO update between Bonaventure Wong and Jona never took place: the
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M208PFEV0993FX0VDDZAKDMJ).
 
+## Topics
+
+- cto-update
+- audio-failure
+- no-content
+
 ## People review
 
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
-- Jona: could be more than one person; candidates: `jon-a`, `jon-austin`. Inferred from context; 2 people are called Jona.
+- Jona: could be more than one person; candidates: `john-austin`, `jon-austin`. Inferred from context; 2 people are called Jona.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

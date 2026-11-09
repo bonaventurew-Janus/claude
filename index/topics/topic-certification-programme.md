@@ -107,24 +107,24 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/review-capacity-caps-learning-content-production-510391|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
 - [[lessons/review-capacity-caps-learning-content-production|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
-- [[lessons/prototype-elapsed-time-is-not-a-production-baseline-1e0d71|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
+- [[lessons/review-capacity-caps-learning-content-production|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
 - [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
-- [[lessons/client-technical-teams-are-a-due-diligence-gate-d6b4a6|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
+- [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
 - [[lessons/client-technical-teams-are-a-due-diligence-gate|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
-- [[lessons/expert-knowledge-to-learning-module-pipeline-12c48d|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
+- [[lessons/client-technical-teams-are-a-due-diligence-gate|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
+- [[lessons/expert-knowledge-to-learning-module-pipeline|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
 - [[lessons/expert-knowledge-to-learning-module-pipeline|Turning expert knowledge into learning modules: a five-step pipeline with a human at every step]] · observed · 2026-10-19
 - [[lessons/certify-the-students-and-the-employers-follow|Certify the students and the employers follow]] · observed · 2026-10-16
 - [[lessons/universities-are-a-lab-and-a-talent-channel|A university is a lab and a talent channel, not an account]] · observed · 2026-10-16
-- [[lessons/bms-data-integrity-precedes-optimisation-d4653d|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
+- [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
 - [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
 - [[lessons/ai-programmes-gated-by-data-readiness|AI programmes are gated by data readiness, not model capability]] · observed · 2026-09-14
-- [[lessons/bottleneck-is-model-creation-not-analytics-88a2d2|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
 - [[lessons/bottleneck-is-model-creation-not-analytics|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
-- [[lessons/manual-first-iterations-are-template-production-83247c|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
+- [[lessons/bottleneck-is-model-creation-not-analytics|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
 - [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
-- [[lessons/audit-knowledge-base-ingestion-not-just-versioning-2eacf1|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
+- [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
 - [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
-- [[lessons/validate-inherited-training-material-before-reuse-e0f9c6|Inherited training material must be validated against outcomes before it is reused]] · observed · 2026-07-15
+- [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
+- [[lessons/validate-inherited-training-material-before-reuse|Inherited training material must be validated against outcomes before it is reused]] · observed · 2026-07-15
 - [[lessons/validate-inherited-training-material-before-reuse|Inherited training material must be validated against outcomes before it is reused]] · observed · 2026-07-15

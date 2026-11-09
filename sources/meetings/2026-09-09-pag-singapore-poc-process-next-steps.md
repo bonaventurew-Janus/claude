@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:24Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Internal Janus debrief of the previous day's PAG intro call, run between the Dubai conference room (Bonaventure Wong plus colleagues sharing one room account) and Joyce Woo in Singapore"
 topics: [pag, poc process, discovery stage, singapore real assets, sales collateral, nda sequencing, client onboarding, deal qualification]
 decisions: [send-pag-the-nine-step-poc-process, request-multiple-poc-candidate-buildings, share-poc-process-material-before-nda, stop-marketing-the-poc-as-free, one-page-limit-for-client-collateral]
@@ -29,7 +29,7 @@ parent_meeting: 2026-09-08-pag-real-assets-ai-platform-intro
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: e3c9d9916ff05689
-digest_body_sha: ba5667bfd026bc29
+digest_body_sha: 4d78227c3bed13bb
 ---
 
 # PAG Singapore POC Process Next Steps — 9 Sep 2026
@@ -48,20 +48,42 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 - **Stop describing the POC as free.** Client-facing language will stop calling the proof of concept free and will instead frame it as a significant investment Janus is making in the client's building. Not fully settled. See [[stop-marketing-the-poc-as-free]].
 - **Client-facing POC collateral must fit one page.** The POC process leave-behind will be rewritten to fit a single page in plain language, with detail pushed to separate follow-on pages only once the client is engaged. Not fully settled. See [[one-page-limit-for-client-collateral]].
 
-## This week
+## Action items
 
-- [ ] **Send PAG the POC process document and request two or three candidate scenarios.** PAG's stated frustration is that no vendor could explain the implementation steps, so the process document is the specific artefact that unblocks the relationship, and the ask for multiple scenarios protects the discovery output from single-property benchmark skew. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Rewrite the POC steps into concrete named stages on one page.** The current step descriptions were judged too general and too wordy for a non-technical buyer who says he does not read long material, and concrete stage names make the process feel practical rather than like a marketing abstraction. Owner: [[joyce-woo|Joyce Woo]].
-- Settle the POC step wording offline with the Dubai team, potentially producing two variants of the one-pager, before anything goes to PAG. Owner: [[joyce-woo|Joyce Woo]].
-- Hold off on sending PAG any further platform or marketing deck material and let the team regroup before re-engaging; there is no urgency on PAG's side. Owner: the team.
+### This week
 
-## Longer horizon
+- [ ] **Send PAG the POC process document and request two or three candidate scenarios.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: PAG told Joyce their blocker is that no vendor could explain how the data would be gathered. Sending the step-by-step POC and discovery process answers that directly, and asking for two or three scenarios avoids benchmarking the work off one unrepresentative building.
+  - Definition of done: Email sent to Andy Nicholson and Elton containing the updated one-page POC process plus an explicit request for two or three candidate use cases or buildings.
+  - Depends / related: Depends on Joyce's rewrite of the POC step wording and the Dubai team's latest process draft. Follows the 2026-09-08 PAG intro call.
+  - Owner reasoning: Joyce is the Singapore lead who sat in the room with PAG and asked in the first person whether she should wait before sending the email; the chairing voice confirmed she should send it and explicitly framed his own draft as direction rather than dictation.
+  - Parent task: PAG Singapore POC engagement
+  - Related existing tasks: PAG Singapore POC engagement, POC one-page collateral
+  - Search terms: PAG, POC process, candidate scenarios, Andy Nicholson, Joyce Woo, discovery
+  - Evidence: Joyce Woo [28:30]: Do I wait for the, the, the updates before I send out the email?
+- [ ] **Rewrite the POC steps into concrete named stages on one page.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The POC step section is too general and too wordy for a non-technical buyer. Concrete stage names make the process read as practical delivery rather than marketing.
+  - Definition of done: One-page POC process with named concrete stages, agreed offline with the Dubai team, ready to attach to the PAG email.
+  - Depends / related: Blocks the PAG process email. Relates to the existing one-page collateral standard.
+  - Owner reasoning: Joyce volunteered in the first person to list the concrete stages, and the chairing voice accepted and asked to take the wording offline.
+  - Parent task: POC collateral rework
+  - Related existing tasks: POC one-page collateral, POC journey document
+  - Search terms: POC steps, one page, data integration, digitalisation, modelling, configuration
+  - Evidence: Joyce Woo [22:43]: I think I can list something like data integration, digitalization, modeling or this server.
+- Settle the POC step wording offline with the Dubai team, potentially producing two variants of the one-pager, before anything goes to PAG. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- Hold off on sending PAG any further platform or marketing deck material and let the team regroup before re-engaging; there is no urgency on PAG's side. Owner: the team. Raised by [[joyce-woo|Joyce Woo]].
+
+### Longer horizon
 
 - Position Janus as the outsourced digitisation and asset-assessment partner for real-estate funds and private equity, with the commercial endpoint being a retainer for that service rather than one-off project work. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Use the PAG engagement to test and harden the templated POC and discovery process end to end, then replicate the same process in the other regions rather than tailoring it per client. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - A successful Singapore engagement is the route into PAG's wider regional estate of roughly 140 properties, starting with their two largest Singapore assets. Owner: [[joyce-woo|Joyce Woo]]. Horizon: year.
 
-## Context
+## Blockers
+
+- **No NDA is in place with PAG, which caps how much technical detail Janus can share.** The team judged the POC process steps safe to send without one, but deeper material stays gated until PAG decides whether to sign. Blocks [[pag]].
+
+## Findings
 
 - PAG's blocker is implementation clarity, not belief in the platform. Andy Nicholson told Joyce after the intro call that he has seen the platform and thinks Janus has it, and that his frustration is that nobody can explain how the data feeding it would be gathered. (Joyce Woo)
 - **PAG is already inside Janus's POC journey at the discovery stage without knowing it.** The apparent stall came from Janus sequencing an NDA and a pitch ahead of a process the client had already started. (Bonaventure Wong)
@@ -69,7 +91,6 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 - Elton told Joyce that PAG has around 5,000 people doing facility management, which the team believes spans all regional properties and probably counts outsourced staff alongside direct employees. (Joyce Woo, not certain)
 - **PAG has two live commercial situations Janus could attach to.** An imminent acquisition where they want to optimise returns and shorten the timeline, and a property they intend to exit where they want an execution plan that raises its value to the next buyer. (Joyce Woo)
 - **There is an unreconciled gap in how the team values PAG's Singapore exposure.** The room estimated the two Singapore buildings at roughly 2 billion, while Joyce recalled Andrew putting PAG's Singapore properties north of 20 billion dollars, with shophouse holdings the team has not yet seen. (Joyce Woo, not certain)
-- **Blocked: No NDA is in place with PAG, which caps how much technical detail Janus can share.** The team judged the POC process steps safe to send without one, but deeper material stays gated until PAG decides whether to sign. Blocks [[pag]].
 
 ## Open questions
 
@@ -80,6 +101,17 @@ Internal Janus debrief of the previous day's PAG intro call, run between the Dub
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M22CZS5CGV9S52HKS3VA0R5V).
+
+## Topics
+
+- pag
+- poc process
+- discovery stage
+- singapore real assets
+- sales collateral
+- nda sequencing
+- client onboarding
+- deal qualification
 
 ## Related
 

@@ -48,10 +48,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/carbon-commitments-stall-where-brand-and-capital-split-f664d1|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
 - [[lessons/carbon-commitments-stall-where-brand-and-capital-split|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
-- [[lessons/local-anchor-investor-market-entry-template-c2bd76|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
+- [[lessons/carbon-commitments-stall-where-brand-and-capital-split|Sell carbon gains that need no capex, because the brand's commitment and the owner's wallet sit in different pockets]] · observed · 2026-11-03
+- [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
 - [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
 - [[lessons/sell-certification-schemes-at-tier-level|Sell certification schemes at tier level, not scheme level]] · observed · 2026-09-15
-- [[lessons/client-certification-framework-as-poc-acceptance-criterion-909a50|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
+- [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
 - [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13

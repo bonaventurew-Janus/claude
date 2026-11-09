@@ -3,7 +3,7 @@ type: person
 title: matthewl@janusd.com
 slug: matthew-lai
 created: 2026-08-24
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -14,7 +14,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 person_status: internal
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: dba0deafeaf2539f
 merged_from: [matthew-l]
 ---

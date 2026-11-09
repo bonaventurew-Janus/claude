@@ -63,7 +63,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/sell-through-the-operator-not-the-asset-owner-53b434|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
+- [[lessons/sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
 - [[lessons/sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
 
 ## Related subjects

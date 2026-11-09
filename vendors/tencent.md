@@ -49,7 +49,6 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-06-10-two-pillar-organisational-strategy|2026-06-10-two-pillar-organisational-strategy]] — `sources/meetings/2026-06-10-two-pillar-organisational-strategy.md`
 - [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
 - [[sources/meetings/2026-03-05-patrimium-family-office-partner-pitch|2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
-- [[sources/meetings/2026-02-09-greece-market-entry-christos-vlachos|2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
 - [[sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z|2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z]] — `sources/meetings/2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z.md`
 - [[sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy|2026-06-25-steve-gray-cpo-role-and-data-platform-strategy]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-and-data-platform-strategy.md`
 - [[sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch|2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch]] — `sources/meetings/2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch.md`

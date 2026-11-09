@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:46Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "A three-minute solo dictation sets out one marketing strategy for the chief marketing officer: build a programme that showcases Janus as a technology partner that builds bespoke platforms, rather than a vendor of generic off-the-shelf features"
 topics: [marketing-strategy, technology-partner-positioning, b2b2b, bespoke-platform, operating-profit-sharing, saas-connection-fee, property-hotel-mall-operators, cmo-programme]
 decisions: []
@@ -34,7 +34,7 @@ meeting_qa_score: 0.95
 meeting_qa_version: 1
 meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_status: pass
-digest_body_sha: 9e5c2c2472f45362
+digest_body_sha: cbfdfc43b5709cb7
 ---
 
 # CMO Strategy: Technology Partner Positioning — 5 Jan 2026
@@ -47,11 +47,19 @@ A three-minute solo dictation sets out one marketing strategy for the chief mark
 
 Nothing was agreed with anyone here; this is one person thinking aloud, so the digest records direction and framing rather than decisions, owners or dates. The recording also has an unresolved speaker label: Fireflies lists only "Speaker 1" and the sole participant email bonaventurew@janusd.com, the voice is never named in the transcript, and nothing in this digest is attributed to a named person. What stays open: who owns the programme (the chief marketing officer is referred to only as a role, never by name), what the partner-facing programme actually consists of, and how a profit share on a partner's client economics would be contracted.
 
-## Longer horizon
+## Action items
+
+### Longer horizon
 
 - **Technology-partner programme.** Build a marketing programme that showcases Janus's ability to act as a technology partner to operators, as the strategy handed to the chief marketing officer.
 - **Bespoke B2B2B platform.** Move from generic off-the-shelf features to customised platforms built on the Janus AI model for property, hotel and mall operators.
 - **Profit share over subscription.** Make operating profit sharing the revenue model and keep the SaaS fee as the connection layer.
+
+## Findings
+
+- **Own product called generic.** The current features and the digital twin are described as off-the-shelf and undifferentiated. (not certain)
+- **SaaS fee is the doorway.** The subscription is framed as a connection fee for real-time access, not the business model. (not certain)
+- **Value capture inside partner economics.** Janus takes a piece of the margin it creates in the operator's existing client relationships. (not certain)
 
 ## Context
 
@@ -59,9 +67,6 @@ Nothing was agreed with anyone here; this is one person thinking aloud, so the d
 - **Bespoke over off-the-shelf.** The existing features and the digital twin are called generic off-the-shelf product; the differentiated offer is a customised platform built on the Janus AI model and AI-native processes for property, hotel and mall operators.
 - **Commercial model.** The SaaS layer is the connection fee for real-time access to the model, and the intended value capture is operating profit sharing on the margin Janus creates in the partner's existing client economics.
 - **Partner, not stack.** The closing position is that Janus sells a partnership that aligns the operator's objectives to their stakeholders, not only a technology platform stack.
-- **Own product called generic.** The current features and the digital twin are described as off-the-shelf and undifferentiated.
-- **SaaS fee is the doorway.** The subscription is framed as a connection fee for real-time access, not the business model.
-- **Value capture inside partner economics.** Janus takes a piece of the margin it creates in the operator's existing client relationships.
 
 ## Fact-check
 
@@ -81,6 +86,17 @@ Claims from the meeting and the open questions it raised, checked against primar
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KE7EYZRW3GDN08KK2ANNNEJD).
 
+## Topics
+
+- marketing-strategy
+- technology-partner-positioning
+- b2b2b
+- bespoke-platform
+- operating-profit-sharing
+- saas-connection-fee
+- property-hotel-mall-operators
+- cmo-programme
+
 ## Related
 
 - Concept: [[b2b2b]] — the offering is named explicitly as the B2B2B partner model
@@ -96,13 +112,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Speaker 1: not identified. No name in the speaker label.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: pass
-- Quality score: 0.95
-- Rationale: Read the full raw transcript: seven utterances, three minutes twenty-three seconds, one unnamed 'Speaker 1', no counterpart. Every utterance is reflected in the note's summary, longer-horizon list and context section, and the digest's checkable_claims/findings are traceable to specific lines (e.g. 00:20 'off the shelf product that is generic', 02:07-02:15 on the SaaS connection fee versus operating-profit-sharing). The parser's restraint is correct, not a gap: zero decisions, zero action items, and zero open questions is the right call because nobody closed an option, no owner besides an unnamed 'chief marketing officer' role exists, and no date was set. The digest_quality.noise_rejected block already shows the parser considered and correctly declined to manufacture a decision ('Position Janus as a bespoke technology partner...'), an action ('Develop the technology-partner showcase programme...'), and a question ('How would a margin share...be contracted?') - each for the right reason (no closed option, no named owner, never actually voiced as a question). The sole speaker label is honestly left unresolved (Speaker 1, confidence low, no name ever spoken) with no attribution invented. The five concepts/projects referenced in Related (b2b2b, delta-profit-model, digital-twin, white-label-programme, ai-native-saas-product) are all pre-existing vault pages and all five already list this meeting as a source, so the enrichment that should happen already has. No vault changes are needed.
-- Transcript coverage: full
-- Rejected noise:
-  - decision: Correctly rejected by the parser: a single unidentified voice stating a direction to themself in a solo dictation, with no counterparty and no option closed. Captured as long-horizon direction and findings instead, which is the right placement.
-  - action: No named owner (the CMO is referenced only as a role) and no date. Correctly held as a long-horizon item rather than an action item.
-  - question: Never voiced as a question in the recording; it is an implication a reader would draw. Correctly kept out of open_questions and folded into a finding's watch_for instead.

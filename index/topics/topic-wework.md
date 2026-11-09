@@ -84,5 +84,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/fixed-leases-in-unproven-markets-trap-capital-7b845b|Fixed office leases in unproven markets trap capital - prefer serviced flexible space]] · observed · 2026-08-11
+- [[lessons/fixed-leases-in-unproven-markets-trap-capital|Fixed office leases in unproven markets trap capital - prefer serviced flexible space]] · observed · 2026-08-11
 - [[lessons/fixed-leases-in-unproven-markets-trap-capital|Fixed office leases in unproven markets trap capital - prefer serviced flexible space]] · observed · 2026-08-11

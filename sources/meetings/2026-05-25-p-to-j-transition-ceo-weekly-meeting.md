@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:53Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Janus transition call
 topics: [keppel-poc, persagy transition, ai-native ontology, iso certification, ic pitch deck, wanda pilot, certification programme, cap rate research]
 decisions: [run-keppel-workshop-regardless-of-sponsor-support, sequence-ai-native-rollout-certification-then-marketing, scope-bim-programme-as-certification-not-training, fix-naming-conventions-before-iso-application, china-operating-layer-persagy-ic-layer-janus, present-operating-data-as-audited-not-self-reported, drop-named-institutions-and-first-mover-claim-from-ic-deck]
@@ -30,7 +30,7 @@ people_review: pending
 speaker_resolution: labelled
 merged_speaker_ids: [jdg-cr02@janusd.com]
 people_binding_sha: 8e77dcc79d748aae
-digest_body_sha: e7fa2729f1d87d08
+digest_body_sha: d80eb399f46543bc
 ---
 
 # P to J CEO Weekly: Keppel POC and IC Deck — 25 May 2026
@@ -51,21 +51,70 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - **Frame pilot data as jointly verified and audited, not Janus-verified.** The IC deck will describe operating data as verified by Janus together with the operator and confirmed by an external accounting firm, and will use 'audited' rather than 'verified' in the acquirer-facing bullets. See [[present-operating-data-as-audited-not-self-reported]].
 - **Remove named institutions and the first-mover claim from the IC deck.** The IC deck will stop naming specific institutions as actively building AI-enabled real estate intelligence and will drop the first-mover-advantage framing. See [[drop-named-institutions-and-first-mover-claim-from-ic-deck]].
 
-## This week
+## Action items
 
-- [ ] **List the tools Persagy uses for the AI-native rebuild and map them against Janus's stack.** The Dubai room's position is that the architecture idea is transferable but adoption has to clear licensing and tooling reality first - the phrase used was making sure Janus matches up with the laws of licenses and the tools, and possibly does better because Janus has better choices available. Rosa's own read is that Persagy's tools are not especially powerful and the real asset is the data structure, which itself needs confirming. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Send Sammy the Keppel workshop proposal and lock an end-June or early-July date.** Sammy has asked what Janus will present because she has to report it to a higher level inside Keppel to determine who attends. Without a concrete agenda the workshop defaults to a ground-team audience, which is exactly the risk Rosa raised, and the workshop is Janus's one scheduled moment to convert the POC before Keppel decides whether to continue. Owner: [[rosa-wu|Rosa Wu]].
-- [ ] **Collect the BIM first-phase client-onboarding content as certification source material.** The Dubai room ordered this ahead of everything else in the AI-native programme because the BIM onboarding content is both the first certification module and the teaching material Emma McCall needs in order to understand how client delivery works before she can own the programme. The wider 60-day push depends on this package existing. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Apply the agreed slide edits to the Janus-Persagy IC pitch deck.** This pack is the institutional-investor-facing artefact for the Persagy-to-Janus transition and is already circulating as a PDF on the Slack channel. Every edit agreed here is a credibility fix - removing self-reporting language, removing institution names that misstate their posture, and correcting a mislabelled bucket - so an unrevised pack in circulation carries a live reputational risk. Owner: jdg-cr02 DXB Office (unidentified Dubai room speaker, the deck author) (not certain).
-- [ ] **Re-research the China retail cap rate and recut the deck's valuation figures.** Every savings and valuation output in the deck is calculated off the cap-rate assumption, and the room established that 5% is materially too low for Chinese retail while also refusing to look either aggressive or ignorant in front of an investment committee that already knows the numbers. Until the figure is sourced, the headline valuation claims cannot be defended. Owner: jdg-cr02 DXB Office (unidentified Dubai room speaker, the deck author) (not certain).
+### This week
+
+- [ ] **List the tools Persagy uses for the AI-native rebuild and map them against Janus's stack.** Owner: [[rosa-wu|Rosa Wu]] (not certain).
+  - Why: The Dubai room said repeatedly that the only thing it needs from the Persagy AI-native work is the tool list, so Janus can confirm licence parity and decide whether it can build the same thing better with the tools it already has.
+  - Definition of done: A tool-by-tool comparison table with licence status and a match-or-better verdict for each item.
+  - Depends / related: Depends on Dr. Jiang's team disclosing the toolchain and on the translated ontology brief. Related to the group AI tooling policy and the senior technical hire.
+  - Owner reasoning: Direct delegation to Rosa, repeated three times across the conversation and acknowledged by her, but the person delegating sits behind the shared Dubai room account so the assigner cannot be named. Rosa is the right owner because she is the only channel to Dr. Jiang's team; the assessment of Janus's own stack will need Michael Bruck.
+  - Parent task: Persagy AI-native platform evaluation
+  - Related existing tasks: ai-native-transition, group-ai-tooling-policy, persagy-janus-transition
+  - Search terms: toolchain, licences, Dr. Jiang, Persagy, AI-native platform, stack comparison
+  - Evidence: jdg-cr02 DXB Office: And make sure we match it up that they use.
+- [ ] **Send Sammy the Keppel workshop proposal and lock an end-June or early-July date.** Owner: [[rosa-wu|Rosa Wu]].
+  - Why: Sammy needs the workshop content in writing to report upward and determine attendee seniority. The decision on this call was to run the workshop regardless of Wong Liang Kit's support, so the date has to be fixed to mobilise the team.
+  - Definition of done: Proposal sent to Sammy, date confirmed in the end-June or early-July window, attendee list and seniority known.
+  - Depends / related: Depends on Sammy's internal reporting line, the 30 June POC close and the POC report. Wong Liang Kit's attendance is still unconfirmed.
+  - Owner reasoning: First-person commitment. Rosa already runs the Keppel weekly and is in direct contact with Sammy about scheduling; the Dubai room's only input was to stop waiting on Wong Liang Kit and set the date.
+  - Parent task: keppel-poc
+  - Related existing tasks: keppel-poc, keppel-key-account, keppel-singapore-poc
+  - Search terms: Keppel workshop, Sammy, workshop proposal, POC closure, Keppel
+  - Evidence: Rosa Wu: She's asking for what we are going to present on the workshop
+- [ ] **Collect the BIM first-phase client-onboarding content as certification source material.** Owner: [[rosa-wu|Rosa Wu]] (not certain).
+  - Why: Certification was named the first AI-native workstream and the BIM client-onboarding phase is its first module. Emma McCall has to be educated on how onboarding works, and this content is the vehicle for that.
+  - Definition of done: BIM first-phase onboarding and data-verification content assembled in one package and walked through with Emma McCall.
+  - Depends / related: Depends on Emma McCall, Michael Bruck and the AI Office, a third colleague transcribed only as 'Lisanna' (probably Lysander Liu, unverified), and the separate training environment being built because Keppel's live system cannot be configured.
+  - Owner reasoning: Delegated to 'you guys' in the Dubai room, which in context is Rosa's group; Rosa then named the working set herself as a colleague she calls 'Lisanna', Michael and her. Rosa is the closest identifiable owner but the surname of the third person is never spoken, so the working group is not fully bound.
+  - Parent task: certification-programme
+  - Related existing tasks: certification-programme, keppel-bim-certification, training-environment, engineer-certification-programme
+  - Search terms: BIM onboarding, certification content, Emma McCall, data verification, first phase onboarding
+  - Evidence: jdg-cr02 DXB Office: So you spend the time just to put that making sure that is done before anything else.
+- [ ] **Apply the agreed slide edits to the Janus-Persagy IC pitch deck.** Owner: jdg-cr02 DXB Office (unidentified Dubai room speaker, the deck author) (not certain).
+  - Why: The pack is the institutional-investor artefact for the Persagy-to-Janus transition and the current PDF on Slack still contains self-reporting language, named institutions and a mislabelled ESG bucket.
+  - Definition of done: Revised pack produced with all agreed edits and the new PDF posted to the Slack channel replacing the current version.
+  - Depends / related: Depends on the cap-rate research resetting the 5-7% assumption and on Rosa Wu's review of the China slides. Owner is an unidentified speaker inside the shared Dubai room account and needs human confirmation.
+  - Owner reasoning: The deck author is clearly present and taking the edits live - sharing the screen, narrating the changes and dictating them into the recording - but speaks through the shared Dubai room device account, so no name can be bound. This task needs a human to confirm the owner before it goes into a tracker with an assignee.
+  - Related existing tasks: adia-wanda-pitch, persagy-janus-transition, investor-white-paper
+  - Search terms: IC deck, pitch deck revision, self-reporting, ESG bucket, first mover, Wanda pilot slide
+  - Evidence: jdg-cr02 DXB Office: So just for clarity, lose that sentence altogether.
+- [ ] **Re-research the China retail cap rate and recut the deck's valuation figures.** Owner: jdg-cr02 DXB Office (unidentified Dubai room speaker, the deck author) (not certain).
+  - Why: The deck's valuation and savings maths runs off a 5-7% cap-rate assumption the room judged too low for Chinese retail; the working number is about 7% but it has to be sourced before an investment committee sees it.
+  - Definition of done: Sourced cap-rate figure in the deck and all dependent valuation and savings calculations, including the US$88,000 pilot figure, recut against it.
+  - Depends / related: Depends on published China retail cap-rate research and the Tongzhou Wanda Plaza pilot baseline. Blocks the wider IC deck revision.
+  - Owner reasoning: Committed in the first person at the close of the call ('So I will sort off and do that now') by a voice inside the shared Dubai room account, immediately after the room named it as the biggest outstanding item. The owner cannot be named from the transcript and needs human confirmation.
+  - Parent task: Apply the agreed slide edits to the Janus-Persagy IC pitch deck
+  - Related existing tasks: adia-wanda-pitch, wanda-pilot, china-reits-benchmarking
+  - Search terms: cap rate, China retail, valuation recut, 88000 savings, Tongzhou Wanda Plaza
+  - Evidence: jdg-cr02 DXB Office: We'll do another research and then double check with that.
 - **Run Friday's Beijing client visit.** Start at the Persagy office in the morning and finish at Tongzhou Wanda Plaza, where Wanda's project building manager hosts an 11:00-13:00 window for a roughly 40-minute tour, with the project manager and project consultant introducing the platform, lunch flexed before or after, and a prepared backup route if a government inspection lands on the day. Owner: [[rosa-wu|Rosa Wu]].
 - Meet at 08:30 on Friday at the Renaissance hotel and travel to the site together rather than separately, because the venue is hard to find on foot; Stanley is expected to drive and Joyce Woo is staying at the same hotel. Owner: Dubai and Beijing group.
 - Hold the ISO alignment meeting with Simon within the hour after this call to confirm both sides are on the same track on naming conventions and documentation fundamentals before any certification application. Owner: jdg-cr02 DXB Office (unidentified Dubai room speaker).
 - Take the workflow-automation conversation directly to Jehad Altoutou and Michael Bruck rather than routing it through Simon, while the Obsidian knowledge base is being built out. Owner: [[rosa-wu|Rosa Wu]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Translate and package Dr. Jiang's AI-native ontology materials for Michael Bruck.** Dr. Jiang is replatforming Persagy onto an ontology-first AI-native architecture for a July release, and Janus cannot judge whether to adopt the same approach until the structure is legible in English to the AI Office. Rosa also flagged that Dr. Jiang wants Janus's incoming CTO and technical team to learn the structure from him. Owner: [[rosa-wu|Rosa Wu]]. Due Mon 1 Jun.
+- [ ] **Translate and package Dr. Jiang's AI-native ontology materials for Michael Bruck.** Owner: [[rosa-wu|Rosa Wu]]. Due Mon 1 Jun.
+  - Why: Persagy is shipping a fully AI-native rebuild in July built on an ontology of three definition layers plus a fourth entity and real-world-data layer. Janus wants to reuse the architecture but the source material is in Chinese and only Rosa has been briefed on it directly.
+  - Definition of done: Michael Bruck holds an English brief covering the ontology layers, the data-connection feature model and the agent-training approach, and confirms it is usable.
+  - Depends / related: Depends on Dr. Jiang releasing the documents and on Michael Bruck's availability. Feeds the tooling comparison task and the senior technical hire.
+  - Owner reasoning: First-person commitment. Rosa holds the documents, spent nearly three hours with Dr. Jiang, is the only Mandarin-English bridge on the call, and volunteered both the translation and the handover to Michael; the Dubai room simply endorsed it.
+  - Parent task: Persagy AI-native platform evaluation
+  - Related existing tasks: persagy-janus-transition, ai-native-transition, ai-native-saas-product
+  - Search terms: ontology, Dr. Jiang, AI-native platform, Persagy, Michael Bruck, translation
+  - Evidence: Rosa Wu: Yeah, I will share with Michael next week.
 - An intensive 60-day push in which the AI Office, Rosa's group and Emma McCall work closely to stand up the certification programme - theory first, then the practical component, then a trip to Singapore for the group. Owner: [[emma-mccall|Emma McCall]]. Horizon: weeks.
 - Replatform the Janus product on an ontology-first AI-native architecture modelled on Dr. Jiang's July release, using AI coding tools rather than a large developer headcount, on the basis that once the ontology exists feature delivery follows product definition directly. Horizon: quarter.
 - Hire a very senior technical person to lead the AI-native and infrastructure side alongside the incoming CTO, with the required skill set defined by what the ontology-first architecture actually demands; the Dubai room's view is that the CTO should be less directly involved and that Michael Bruck's team plays the infrastructure role with them.
@@ -73,7 +122,14 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - **If Keppel does not proceed after the POC, route into CapitaLand instead.** Specifically CapitaLand Trust, whose 70-plus mainland China malls are controlled from Singapore through a trustee and whose agenda is driven by sustainability and ESG; an inroad already exists. Horizon: quarter.
 - Scale the Wanda deployment from the Tongzhou pilot, currently in a three-month test run, out to the remaining estate of roughly 500 malls. Horizon: quarter.
 
-## Context
+## Blockers
+
+- The ISO certification application is being held until naming conventions and other documentation fundamentals are sorted out, even though the existing documentation has been judged sufficient. Blocks [[iso-certification]].
+- The Keppel workshop risks being attended only by the ground team because Wong Liang Kit's sponsorship is no longer assured, and no alternative high-level Keppel contact has been secured. Blocks [[keppel-poc]].
+- Configuration work cannot be carried out on Keppel's live system, so a separate training environment has to be built before certification content can be practised on it. Blocks [[training-environment]]. Owner: [[rosa-wu|Rosa Wu]].
+- The deck's valuation and savings calculations cannot be finalised until the China retail cap-rate research is redone, because every dependent figure is built on the current 5-7% assumption. Blocks [[adia-wanda-pitch]].
+
+## Findings
 
 - **Persagy's July release is not a feature update but a full AI-native rebuild.** An ontology covering everything, with three layers of definition plus a fourth layer holding real-world entities and data; features are then generated from the data connections, making new features and dashboards quick to build, and a new AI agent is trained on that structure. The database itself is unchanged - what changes is how the data is found, plus a chat-style AI-native UI. (Rosa Wu, not certain)
 - After the ontology was built, Persagy's whole new system was produced by roughly four product managers and two developers with AI assistance, and features now follow directly from what the product managers specify. Rosa's conclusion is that once the structure exists, product ideas matter more than developers. (Rosa Wu, not certain)
@@ -81,15 +137,11 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 - Describing the pilot's operating data as 'verified by Janus' reads to an investment committee as Janus self-reporting its own numbers. The credible construction is joint verification by Janus and the operator, confirmed by an external accounting firm, with Janus's labelling, onboarding and MRI work described as the method that makes the data auditable rather than as the warranty itself.
 - The Keppel POC ends on 30 June 2026, the last day of the half-year term set by the contract, and the workshop is being scheduled for after that date because Keppel decides whether to continue only once the POC closes. (Rosa Wu)
 - Wong Liang Kit introduced Janus and Persagy to Keppel Global and ran the Persagy POC on the expectation that Persagy would invest in the Singapore entity. That investment is not happening and no investment from Keppel is expected either, so his position may have changed and his sponsorship of the workshop is no longer assured. (Rosa Wu, not certain)
-- Temasek sits behind Mapletree, Keppel Land and CapitaLand, and a conversation has taken place with the Monetary Authority of Singapore indicating that if Janus drives financial data up to REIT level, MAS would sponsor that work - which would in turn pull the REITs' underlying buildings onto the platform.
+- Temasek sits behind Mapletree, Keppel Land and CapitaLand, and a conversation has taken place with the Monetary Authority of Singapore indicating that if Janus drives financial data up to REIT level, MAS would sponsor that work - which would in turn pull the REITs' underlying buildings onto the platform. (not certain)
 - Simon has reviewed the whole workflow, the structure and all the supporting documents in Google Drive and confirmed they are more than sufficient for ISO certification, yet the application is deliberately not being started. (Rosa Wu, not certain)
-- The Tongzhou Wanda Plaza deployment is live and in a three-month test run, described in the deck review as a completed POC that is ready for rollout across the remaining estate of roughly 500 malls; the deck wording was judged too tentative and is being made affirmative.
-- **The deck's cap-rate assumption of 5-7% is too low for Chinese retail.** The working figure from earlier research was around 7%, and the call was to stick near 7% to avoid looking either too aggressive or too conservative in front of an audience that already knows the numbers, pending fresh research.
-- Janus's research into what investment committees actually evaluate resolved into four decision-driver buckets - capital preservation, income durability, valuation integrity and ESG - and these were written into a new deck slide as the frame for what Janus's data supports.
-- **Blocked.** The ISO certification application is being held until naming conventions and other documentation fundamentals are sorted out, even though the existing documentation has been judged sufficient. Blocks [[iso-certification]].
-- **Blocked.** The Keppel workshop risks being attended only by the ground team because Wong Liang Kit's sponsorship is no longer assured, and no alternative high-level Keppel contact has been secured. Blocks [[keppel-poc]].
-- **Blocked.** Configuration work cannot be carried out on Keppel's live system, so a separate training environment has to be built before certification content can be practised on it. Blocks [[training-environment]]. Owner: [[rosa-wu|Rosa Wu]].
-- **Blocked.** The deck's valuation and savings calculations cannot be finalised until the China retail cap-rate research is redone, because every dependent figure is built on the current 5-7% assumption. Blocks [[adia-wanda-pitch]].
+- The Tongzhou Wanda Plaza deployment is live and in a three-month test run, described in the deck review as a completed POC that is ready for rollout across the remaining estate of roughly 500 malls; the deck wording was judged too tentative and is being made affirmative. (not certain)
+- **The deck's cap-rate assumption of 5-7% is too low for Chinese retail.** The working figure from earlier research was around 7%, and the call was to stick near 7% to avoid looking either too aggressive or too conservative in front of an audience that already knows the numbers, pending fresh research. (not certain)
+- Janus's research into what investment committees actually evaluate resolved into four decision-driver buckets - capital preservation, income durability, valuation integrity and ESG - and these were written into a new deck slide as the frame for what Janus's data supports. (not certain)
 
 ## Open questions
 
@@ -100,6 +152,17 @@ Rosa Wu ran four agenda items with the Dubai room on the recurring Persagy-to-Ja
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KSFG2FDZZB4DE9SQM43V1T9K).
+
+## Topics
+
+- keppel-poc
+- persagy transition
+- ai-native ontology
+- iso certification
+- ic pitch deck
+- wanda pilot
+- certification programme
+- cap rate research
 
 ## Related
 

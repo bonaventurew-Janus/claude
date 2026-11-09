@@ -41,13 +41,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/hr-platform-payroll-priced-per-country-not-per-seat-572bde|HR platform payroll is priced per country, not per seat]] · observed · 2026-05-19
-- [[lessons/hr-platform-payroll-priced-per-country-not-per-seat-e3d30c|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19
 - [[lessons/hr-platform-payroll-priced-per-country-not-per-seat|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19
-- [[lessons/corppass-gates-the-singapore-bank-account-13de77|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
+- [[lessons/hr-platform-payroll-priced-per-country-not-per-seat|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19
 - [[lessons/corppass-gates-the-singapore-bank-account|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
-- [[lessons/continuity-plan-written-before-the-crisis-b5eadf|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
+- [[lessons/corppass-gates-the-singapore-bank-account|CorpPass, not SingPass, gates the Singapore corporate bank account]] · observed · 2026-03-05
 - [[lessons/continuity-plan-written-before-the-crisis|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
-- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation-ec59f4|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
+- [[lessons/continuity-plan-written-before-the-crisis|A single-hub company needs its continuity plan written before the crisis, not during it]] · observed · 2026-03-05
 - [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
-- [[lessons/engaging-a-hire-still-serving-notice-e6b1cc|Engaging a country head who is still serving notice]] · observed · 2026-01-05
+- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
+- [[lessons/engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] · observed · 2026-01-05
 - [[lessons/engaging-a-hire-still-serving-notice|Engaging a country head who is still serving notice]] · observed · 2026-01-05

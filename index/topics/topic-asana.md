@@ -45,5 +45,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/choose-tools-for-data-exportability-38b71f|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
+- [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
 - [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09

@@ -32,8 +32,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/top-down-entry-via-asset-owner-not-operator-8dc545|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
 - [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
-- [[lessons/live-generated-client-demos-66d215|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
+- [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
+- [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
 - [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
 - [[lessons/price-poc-extensions-or-they-become-a-free-option|Price POC extensions or they become a free option for the client]] · observed · 2026-06-09

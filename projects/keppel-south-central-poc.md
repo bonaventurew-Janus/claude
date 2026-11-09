@@ -48,6 +48,5 @@ Project stub. Replace this notice with real content as the project develops.
 - [[sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty|2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[sources/meetings/2026-07-29-country-head-commercial-sg-second-interview|2026-07-29-country-head-commercial-sg-second-interview]] — `sources/meetings/2026-07-29-country-head-commercial-sg-second-interview.md`
 - [[sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia|2026-08-25-asset-owner-bd-call-singapore-indonesia]] — `sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md`
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
 - [[sources/meetings/2026-11-06-bms-ai-for-60-anson|2026-11-06-bms-ai-for-60-anson]] — `sources/meetings/2026-11-06-bms-ai-for-60-anson.md`
 - [[sources/meetings/2026-10-16-cbre-building-operations-platform-pitch|2026-10-16-cbre-building-operations-platform-pitch]] — `sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md`

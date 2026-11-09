@@ -67,9 +67,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines-4d18b5|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
 - [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
-- [[lessons/raw-transcript-over-vendor-summary-81e382|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
+- [[lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines|Over-restrictive default confidentiality silently breaks knowledge pipelines]] · observed · 2026-07-27
+- [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
 - [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
 - [[lessons/fix-ai-output-by-reprompting-not-hand-editing|Fix AI output by re-prompting, never by hand-editing]] · observed · 2026-07-21
 - [[lessons/cross-meeting-corroboration-promotes-knowledge-to-tasks|Cross-meeting corroboration, not single-transcript confidence, should promote knowledge into tasks]] · observed · 2026-07-20

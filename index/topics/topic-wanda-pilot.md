@@ -33,11 +33,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/investor-data-must-be-audited-not-self-reported-d8bf2a|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
-- [[lessons/trace-headline-figures-to-their-derivation-fb72aa|Trace every headline figure to its derivation before it reaches an investor audience]] · observed · 2026-05-20
+- [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/trace-headline-figures-to-their-derivation|Trace every headline figure to its derivation before it reaches an investor audience]] · observed · 2026-05-20
-- [[lessons/sell-retrofit-economics-to-the-investors-exit-4362b9|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
+- [[lessons/trace-headline-figures-to-their-derivation|Trace every headline figure to its derivation before it reaches an investor audience]] · observed · 2026-05-20
+- [[lessons/sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
 - [[lessons/sell-retrofit-economics-to-the-investors-exit|Sell retrofit economics to the investor's exit, not the operator's budget]] · observed · 2026-02-06
 
 ## Related subjects

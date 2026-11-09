@@ -51,9 +51,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/domain-expertise-leads-ai-accelerated-product-builds-d49de9|Domain expertise leads AI-accelerated product builds, engineering follows]] · observed · 2026-10-20
 - [[lessons/domain-expertise-leads-ai-accelerated-product-builds|Domain expertise leads AI-accelerated product builds, engineering follows]] · observed · 2026-10-20
-- [[lessons/bottleneck-is-model-creation-not-analytics-88a2d2|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
+- [[lessons/domain-expertise-leads-ai-accelerated-product-builds|Domain expertise leads AI-accelerated product builds, engineering follows]] · observed · 2026-10-20
 - [[lessons/bottleneck-is-model-creation-not-analytics|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
-- [[lessons/architects-are-the-first-channel-into-buildings-5db4c0|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
+- [[lessons/bottleneck-is-model-creation-not-analytics|The scarce asset is the model, not the analytics on top of it]] · observed · 2026-09-08
+- [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
 - [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30

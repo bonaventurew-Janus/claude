@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:18Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
 topics: [investor-pitch, capital-raising, keppel-poc, green-mark-benchmark, singapore-market-entry, referral-pipeline, malaysia-expansion, verified-building-data]
 decisions: [lead-referrals-with-service-engagement-then-equity]
@@ -28,7 +28,7 @@ people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-alex]
 people_binding_sha: 228e8f88b132898f
-digest_body_sha: df871c5e1fbc7e50
+digest_body_sha: 487286f159330672
 ---
 
 # Singapore Investor Pitch and Referral Intro — 27 Aug 2026
@@ -43,17 +43,42 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 - **Lead investor referrals with a service engagement, then invite equity.** For the adviser's Singapore referrals, Janus will lead with a service/POC engagement and only then invite the client to consider an equity stake, rather than opening with an equity ask. Not fully settled. See [[lead-referrals-with-service-engagement-then-equity]].
 
-## This week
+## Action items
 
-- [ ] **Ask family contact to connect Janus to Malaysian developer and DoubleTree Johor Bahru.** Janus already has a plan to enter Malaysia and has begun looking at company setup there; a hotel asset owned by a family contact is a warm first portfolio in a market with no existing account. Owner: Alex (external adviser).
-- [ ] **Send Joyce Woo a shortlist of Singapore contacts to approach for the round.** Joyce Woo asked for potential investors to meet during the Singapore visit and Bonaventure said he has a few in mind, including the Phoenix Asset Management team next door; without the names the remaining meeting slots before 5 September go unused. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+### This week
+
+- [ ] **Ask family contact to connect Janus to Malaysian developer and DoubleTree Johor Bahru.** Owner: Alex (external adviser). Raised by [[joyce-woo|Joyce Woo]].
+  - Why: Joyce Woo asked Alex to help open Malaysia; his family's developer owns a DoubleTree by Hilton in JB, giving Janus a warm first hotel asset while the Malaysian entity is still being set up.
+  - Definition of done: Introduction to the Malaysian developer passed to Joyce Woo, or an explicit decline.
+  - Depends / related: Depends on Alex, his mother's developer company, and Janus's in-progress Malaysia entity setup.
+  - Owner reasoning: First-person commitment by the external adviser after Joyce Woo asked him, as a Malaysian, to help Janus enter Malaysia. The owner is external, so no roster slug applies.
+  - Parent task: Malaysia market entry
+  - Related existing tasks: Malaysia market entry / company setup
+  - Search terms: Malaysia developer introduction, DoubleTree by Hilton Johor Bahru, Malaysia market entry, hotel portfolio Malaysia
+  - Evidence: **Speaker 2** [33:20]: I'm asking my mom to see whether they can connect you all together.
+- [ ] **Send Joyce Woo a shortlist of Singapore contacts to approach for the round.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Joyce asked who Janus should meet during the Singapore window; Bonaventure said he has a few names in mind, including Phoenix Asset Management next door. The names gate the remaining meeting slots before 5 September.
+  - Definition of done: Named contact list delivered to Joyce Woo.
+  - Depends / related: Depends on Bonaventure Wong's contacts; Phoenix Asset Management named as one candidate.
+  - Owner reasoning: First-person commitment by Speaker 1 (inferred Bonaventure Wong) after Joyce Woo asked to be told, and her reply 'I'll just text' confirms the channel. Speaker identity is inferred from role context rather than a labelled name, hence medium.
+  - Parent task: Capital raising - Singapore round
+  - Related existing tasks: Singapore $5m round investor outreach
+  - Search terms: investor shortlist Singapore, Phoenix Asset Management, 5 million round outreach, Joyce Woo investor contacts
+  - Evidence: **Speaker 1** [39:23]: Let me think of who are the right person who you should talk to, please.
 - Bonaventure Wong is in Singapore until 5 September with his last meetings on 2-3 September and is available to meet any investor or prospect the adviser can line up in that window. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Explore putting the prospective investor in front of the Phoenix Asset Management team, which Bonaventure judged a better-fit audience and which is located next door. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Alex's client is reviewing the Janus term sheet, which he has already forwarded, with feedback expected back to Joyce Woo. Owner: Alex (external adviser).
+- Alex's client is reviewing the Janus term sheet, which he has already forwarded, with feedback expected back to Joyce Woo. Owner: Alex (external adviser). Raised by [[joyce-woo|Joyce Woo]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Confirm whether adviser's client and Coliwoo contact will meet Janus before 5 September.** Bonaventure Wong is in Singapore only until 5 September with last meetings on 2-3 September, so an introduction has to be confirmed inside that window or it slips past the visit. Both targets are asset-heavy operators already focused on cutting electricity cost. Owner: Alex (external adviser). Due Thu 3 Sep.
+- [ ] **Confirm whether adviser's client and Coliwoo contact will meet Janus before 5 September.** Owner: Alex (external adviser). Due Thu 3 Sep. Raised by [[joyce-woo|Joyce Woo]].
+  - Why: Bonaventure is in Singapore only until 5 September (last meetings 2-3 September). Alex's client operates factories and buildings and his Coliwoo contact runs space-resource assets with a standing electricity-cost focus, so both are live fits for a demo.
+  - Definition of done: Yes/no received from both prospects and any accepted meeting scheduled before 3 September 2026.
+  - Depends / related: Depends on Alex (external adviser), his end client, the LHN Group / Coliwoo contact, and Bonaventure's Singapore travel window.
+  - Owner reasoning: First-person commitment by the external adviser in direct response to Joyce Woo asking 'Do you think you can, you know, introduce us next week?'. The owner is external, so no roster slug applies.
+  - Parent task: Singapore investor and prospect pipeline
+  - Search terms: Coliwoo, LHN Group, Singapore prospect introduction, factories buildings client, Alex adviser referral
+  - Evidence: **Speaker 2** [30:37]: Yes, let me ask them and see.
 - Janus aims to be present in 10 to 15 countries by next year to give the group substance and local presence, with expansion driven by client pull rather than a fixed plan. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Over five years the intent is to roll every country jurisdiction up into the holding company and exit via a dual listing / IPO at AI-sector multiples. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Janus intends to reposition away from PropTech toward a knowledge, data and verified-financial-data company over the next five years. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -64,7 +89,12 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - **Janus is recruiting ecosystem partners.** Hardware and modem integrators, property managers, architects - whose products can be AI-powered through the Janus connection, extending reach beyond individually won buildings. Owner: [[joyce-woo|Joyce Woo]]. Horizon: quarter.
 - The long-term Singapore aspiration is a shift from monthly settlement to daily payout of salaries, mortgages and utilities, which Bonaventure frames as a 20-30% societal saving without any salary increase. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
-## Context
+## Blockers
+
+- Green Mark certification for the Keppel POC building is held up by occupancy sitting at 50% against a 65% requirement, and Janus cannot influence occupancy. Blocks [[keppel-poc]].
+- Janus cannot win the last mile directly in Singapore because incumbent facilities-management contracts run ten years or more, so entry must go through partners who already hold those contracts. Blocks [[janus-digital-singapore]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - **The Keppel POC now scores 35 of 37 Green Mark points.** The only outstanding item is building occupancy, which Janus cannot influence. (Bonaventure Wong)
 - **Green Mark requires 65% building occupancy and the Keppel building was at 50%.** Keppel was expected to report that the last two anchor tenants had signed, taking it past 60% and setting the benchmark, above which value is shared 30/70 and Janus becomes a service across Keppel's assets globally. (Bonaventure Wong)
@@ -80,8 +110,6 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 - **The current raise is a single $5m round earmarked for operating spend.** Building the Singapore team and executing POCs - with two participation buckets, one carrying roughly a 20% return and an exit inside one year, and larger tickets able to stay in longer. (Bonaventure Wong, not certain)
 - The JLL Global CEO has agreed in principle to a proof of concept but wants it in London rather than Singapore, and Bonaventure is still trying to move it. (Bonaventure Wong, not certain)
 - **Janus runs global finance.** Cash flow, payroll, cash management, treasury - with a single person by integrating the third-party portals, offered as evidence of the AI-native operating model. (Bonaventure Wong, not certain)
-- **Blocked.** Green Mark certification for the Keppel POC building is held up by occupancy sitting at 50% against a 65% requirement, and Janus cannot influence occupancy. Blocks [[keppel-poc]].
-- **Blocked.** Janus cannot win the last mile directly in Singapore because incumbent facilities-management contracts run ten years or more, so entry must go through partners who already hold those contracts. Blocks [[janus-digital-singapore]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -91,6 +119,17 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M10G0R7FFXPX68AK3SMY1B1B).
+
+## Topics
+
+- investor-pitch
+- capital-raising
+- keppel-poc
+- green-mark-benchmark
+- singapore-market-entry
+- referral-pipeline
+- malaysia-expansion
+- verified-building-data
 
 ## Related
 

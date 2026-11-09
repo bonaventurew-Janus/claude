@@ -29,5 +29,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/choose-brand-systems-for-in-house-reproducibility-4f4489|Choose brand systems for in-house reproducibility, not just for how the concepts look]] · observed · 2026-06-12
+- [[lessons/choose-brand-systems-for-in-house-reproducibility|Choose brand systems for in-house reproducibility, not just for how the concepts look]] · observed · 2026-06-12
 - [[lessons/choose-brand-systems-for-in-house-reproducibility|Choose brand systems for in-house reproducibility, not just for how the concepts look]] · observed · 2026-06-12

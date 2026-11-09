@@ -34,5 +34,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
+- [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06

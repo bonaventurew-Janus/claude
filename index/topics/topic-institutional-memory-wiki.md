@@ -30,13 +30,13 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features-2a40f1|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
 - [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
-- [[lessons/audit-knowledge-base-ingestion-not-just-versioning-2eacf1|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
+- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
 - [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
-- [[lessons/publish-derived-knowledge-withhold-source-code-6fe034|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
+- [[lessons/audit-knowledge-base-ingestion-not-just-versioning|Version overwrite is not a substitute for auditing what enters the knowledge base]] · observed · 2026-07-15
 - [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
-- [[lessons/compile-knowledge-so-retrieval-runs-on-cpu-e8ad2b|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
+- [[lessons/publish-derived-knowledge-withhold-source-code|Publish derived knowledge, withhold the source code]] · observed · 2026-07-06
 - [[lessons/compile-knowledge-so-retrieval-runs-on-cpu|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
-- [[lessons/progressive-discovery-beats-rag-for-institutional-memory-666df4|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
+- [[lessons/compile-knowledge-so-retrieval-runs-on-cpu|Compile knowledge once so retrieval runs on CPU, not on tokens]] · observed · 2026-07-06
+- [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
 - [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11

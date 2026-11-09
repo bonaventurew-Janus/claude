@@ -3,18 +3,17 @@ type: decision
 title: Contest the disputed 12-month lease liability in court
 slug: contest-disputed-office-lease-term
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-09-22-ceo-finance-runway-poc-fundraising-review]
-related: []
+related: [bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Contest the disputed 12-month lease liability in court
 
 ## Decision

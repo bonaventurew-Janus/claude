@@ -34,7 +34,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-08-31-ai-native-ceo|2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
-- [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting|2026-06-09-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting.md`
-- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp|2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp]] — `sources/meetings/2026-06-09-p-to-j-transition-ceo-weekly-meeting-ayf150dp.md`
-- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`

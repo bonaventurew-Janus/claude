@@ -83,8 +83,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/sell-to-client-transformation-not-facilities-layer-4952e0|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27
+- [[lessons/sell-to-client-transformation-not-facilities-layer|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27
 - [[lessons/sell-to-client-transformation-not-facilities-layer|Sell to the client transformation function, not the facilities layer]] · observed · 2026-10-27
 - [[lessons/qualify-the-counterparty-remit-before-the-demo|A warm introduction is not a qualified buyer]] · observed · 2026-10-16
-- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in-b5f637|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
+- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
 - [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21

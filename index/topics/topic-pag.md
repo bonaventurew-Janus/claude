@@ -71,16 +71,16 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[lessons/deployment-mechanics-before-outcome-vision|Sceptical asset owners buy deployment mechanics, not outcome vision]] · observed · 2026-09-08
 - [[lessons/reopen-stalled-accounts-via-senior-geography|Re-enter a stalled account through a more senior office in another geography]] · observed · 2026-09-01
-- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 - [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
-- [[lessons/top-down-entry-via-asset-owner-not-operator-8dc545|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
+- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
+- [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
 - [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
 - [[lessons/digital-transformation-claims-usually-mean-automation|Prospects who say they are digitally transformed have usually only automated]] · observed · 2026-07-10
-- [[lessons/feasibility-constrained-recommendations-9a7811|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
 - [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
-- [[lessons/operator-versus-investor-value-framing-9fb1e1|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
+- [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
 - [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
-- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck-7d39d2|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
+- [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
+- [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
 - [[lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck|Run investor channels in parallel so no single counterparty can gate the raise]] · observed · 2026-06-16
 
 ## Related subjects

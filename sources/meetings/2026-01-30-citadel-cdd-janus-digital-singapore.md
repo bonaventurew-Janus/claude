@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:57Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Citadel Corporate Services could not run the client due diligence identity check for Janus Digital Singapore: Bonaventure Wong did not have his passport to hand, so Germaine Goh moved the whole session to the following Monday at 12:00 in his local time and undertook to send a confirming email with a"
 topics: [client-due-diligence, citadel-corporate-services, janus-digital-singapore, passport-verification, ai-notetaker-on-external-calls, microsoft-teams, session-rescheduled]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: missing_transcript
 fact_checked_at: 2026-11-06
 fact_checked_claims: 2
 related: [citadel, janus-digital-singapore, citadel-corporate-services]
-digest_body_sha: 7173d09198ece7d1
+digest_body_sha: cdf115666e1adb77
 ---
 
 # Citadel CDD Session - Janus Digital Singapore — 30 Jan 2026
@@ -48,14 +48,42 @@ Citadel Corporate Services could not run the client due diligence identity check
 
 The thirteen minutes went almost entirely on logistics. Roughly the first five were spent working out who the unexplained participant in the Teams call was: Gwendolin Lee doubted it was the person she had invited, Germaine Goh first read it as that attendee and then as a bot, and Bonaventure Wong identified it as a Fireflies AI note-taker, which Citadel then left in the call. Bonaventure Wong lost most of the remainder to a microphone he could not enable and a computer crash that dropped him off between 08:10 and 11:13, and Germaine Goh reached the passport question seconds after saying she was about to start recording. Citadel's Daniel Huang and a second invitee (myjwoo@gmail.com) were on the invitation but never spoke.
 
-## By Mon 2 Feb
+## Action items
 
-- [ ] **Bring passport to the rescheduled Citadel CDD session.** The 30 January session was abandoned at minute twelve because the passport was not to hand, so the identity check could not start at all and no CDD question was reached. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 2 Feb.
-- [ ] **Email the rescheduled CDD slot and passport reminder.** The new slot and the passport requirement were agreed verbally in the closing seconds of the call, and the 12:00 time was given as local to Bonaventure Wong without the zone being named, so the email is the only written record of either. Owner: Germaine Goh (Citadel Corporate Services). Due Mon 2 Feb.
+### By Mon 2 Feb
 
-## This week
+- [ ] **Bring passport to the rescheduled Citadel CDD session.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 2 Feb. Raised by [[germaine-goh|Germaine Goh]].
+  - Why: The 30 January CDD session was abandoned after thirteen minutes because Bonaventure Wong did not have his passport with him; Citadel cannot complete client due diligence without sighting it.
+  - Definition of done: Citadel completes the passport identity verification on the rescheduled Monday 2 February call.
+  - Depends / related: Depends on Germaine Goh (Citadel Corporate Services) sending the rescheduled invitation and reminder email. Related to the Janus Digital Singapore entity setup.
+  - Owner reasoning: Bonaventure Wong is the individual being verified and asked, in the first person, to be reminded; Germaine Goh stated the requirement on the call.
+  - Parent task: Singapore Entity Setup
+  - Related existing tasks: Janus Digital Singapore, Singapore Entity Setup
+  - Search terms: passport, CDD, Citadel, Janus Digital Singapore, identity verification
+  - Evidence: bonaventure: Remind me for my passport.
+- [ ] **Email the rescheduled CDD slot and passport reminder.** Owner: Germaine Goh (Citadel Corporate Services). Due Mon 2 Feb. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure Wong asked Citadel to remind him about the passport after the 30 January session was abandoned for the lack of it, and the rescheduled time was only ever agreed out loud.
+  - Definition of done: Citadel's email confirming the Monday 2 February 12:00 slot and the passport requirement is in Bonaventure Wong's inbox.
+  - Depends / related: Owner is external: Germaine Goh at Citadel Corporate Services. Related to the Janus Digital Singapore entity setup.
+  - Owner reasoning: Germaine Goh committed to it in the first person immediately after Bonaventure Wong asked to be reminded; she is external to Janus, so no roster slug applies.
+  - Parent task: Singapore Entity Setup
+  - Related existing tasks: Janus Digital Singapore
+  - Search terms: passport reminder, CDD, Citadel, reschedule, Germaine Goh
+  - Evidence: Germaine Goh: Yeah, I'll drop an email.
+
+### This week
 
 - **Citadel CDD session runs again on Monday.** The Janus Digital Singapore identity verification carries over unchanged to 2026-02-02 at 12:00 in Bonaventure Wong's local time, with Germaine Goh and Gwendolin Lee on the Citadel side. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Blockers
+
+- The Citadel client due diligence check for Janus Digital Singapore cannot complete until Bonaventure Wong produces his passport on the verification call; the 30 January session was abandoned for want of it. Blocks [[janus-digital-singapore]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
+- **Passport must be physically present on the CDD call.** Citadel asked for it as the first step after announcing the recording, confirmed it was mandatory, and abandoned the session on the spot when Bonaventure Wong did not have it. (Germaine Goh)
+- **Our note-taker auto-joined an externally hosted Teams call.** Citadel could not tell the Fireflies bot from the participant it was waiting for, and about five of the thirteen minutes went on deciding what it was. (Gwendolin Lee)
+- **Nobody on the call could say whose note-taker it was.** Bonaventure Wong suggested it was Citadel's own Fireflies, while the recording metadata shows the Janus Fireflies account captured the session. (Bonaventure Wong, not certain)
 
 ## Context
 
@@ -63,15 +91,11 @@ The thirteen minutes went almost entirely on logistics. Roughly the first five w
 - **Unexplained participant settled as the note-taker.** The group agreed it was the Fireflies AI note-taker and left it in the call, which replaced Germaine Goh's earlier reading that it was the attendee Citadel had invited.
 - **Whose note-taker it was stayed open.** Bonaventure Wong suggested on the call that it was Citadel's own Fireflies, while the recording metadata shows the Janus Fireflies account captured the session.
 - **Call logistics ate the rest.** Bonaventure Wong could not enable his microphone, then his computer crashed and dropped him off from 08:10 to 11:13; recording had still not started when the session was called off.
-- **Passport must be physically present on the CDD call.** Citadel asked for it as the first step after announcing the recording, confirmed it was mandatory, and abandoned the session on the spot when Bonaventure Wong did not have it. (Germaine Goh)
-- **Our note-taker auto-joined an externally hosted Teams call.** Citadel could not tell the Fireflies bot from the participant it was waiting for, and about five of the thirteen minutes went on deciding what it was. (Gwendolin Lee)
-- **Nobody on the call could say whose note-taker it was.** Bonaventure Wong suggested it was Citadel's own Fireflies, while the recording metadata shows the Janus Fireflies account captured the session. (Bonaventure Wong, not certain)
 - **Was the unexplained participant in the Teams call the person Citadel had invited, or an AI note-taker?**
   - Germaine Goh: Read the unknown participant as the attendee they were waiting for, then shifted to suspecting a bot and asked whether she should check it. She said afterwards that she had thought it was him. (02:07, 03:53, 05:34)
   - Gwendolin Lee: Doubted from the start that it was the person she had invited, wanted to ask Daniel and to check whether he had answered Germaine Goh's email, and circulated a screenshot. She put the behaviour down to Microsoft Teams, which she does not normally use because she works in Zoom. (01:00, 02:15, 04:06, 04:46, 05:02)
   - Bonaventure Wong: Identified it as an AI note-taker and confirmed twice that it was neither the invited person nor the client. He suggested it was Citadel's own Fireflies rather than one attached to his side. (04:49, 04:55, 05:08, 05:24)
   - Agreed: As the Fireflies AI note-taker. Bonaventure Wong confirmed it was neither the person Gwendolin Lee had invited nor the client, and Citadel chose to leave it in the call rather than remove it. Resolving it cost roughly the first five minutes of a thirteen-minute session.
-- **Blocked.** The Citadel client due diligence check for Janus Digital Singapore cannot complete until Bonaventure Wong produces his passport on the verification call; the 30 January session was abandoned for want of it. Blocks [[janus-digital-singapore]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Fact-check
 
@@ -85,6 +109,16 @@ Claims from the meeting, checked against primary sources on 6 Nov 2026. Legal an
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KG6Y1PTBZ1AVFXBA6VZR9DWR).
+
+## Topics
+
+- client-due-diligence
+- citadel-corporate-services
+- janus-digital-singapore
+- passport-verification
+- ai-notetaker-on-external-calls
+- microsoft-teams
+- session-rescheduled
 
 ## Related
 
@@ -100,11 +134,3 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[fireflies]] — the auto-joining note-taker Citadel mistook for its invited participant, then agreed to leave in the call
 - [[microsoft-teams]] — platform the CDD session was hosted on, and the one Citadel blamed for the unexplained participant
 - [[zoom]] — Gwendolin Lee's usual conferencing tool, which is why the Teams behaviour was unfamiliar to her
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.9
-- Rationale: Second QA pass, on the v7 reparse (KNOWN_NAMES was available this run). Read the raw transcript (.state/fireflies-raw) end to end and every evidence quote checks out verbatim: this is genuinely a 13-minute call that never got past Fireflies-bot confusion, a computer crash, and a missing passport - no CDD substance was discussed, so the empty decisions/long_horizon/open_questions are correct, not an under-parse. The reparse also correctly withdrew the prior v5 digest's 'dedicated-follow-up'/child_meeting assertion about 2026-02-02-janus-digital-singapore-cdd (meeting_relationships is now empty) - that was the right repair. The matching decision and lesson already in the vault (decisions/reschedule-cdd-to-monday.md, lessons/announce-the-ai-notetaker-on-external-calls.md) are both sourced to this exact meeting with content identical to the current digest, so no new page creation is needed; the parser's noise_rejected treatment of the Monday reschedule as an action rather than a decision is consistent with the existing page. Remaining defect, carried over and now worse: the 2026-02-02 follow-up CDD session still does not exist anywhere in the vault as of 2026-11-04 (over nine months later), and a stale 'Meeting QA Enrichment' section left in the meeting note body (dated 2026-10-05) still describes that forward reference as live, even though the current digest itself no longer asserts it.
-- Transcript coverage: full
-- Review required:
-  - missing_transcript: sources/meetings/2026-02-02-janus-digital-singapore-cdd.md - Carried over from the prior QA pass (2026-10-05) and still unresolved nine months later: no meeting file, meeting-digest entry, or any other vault reference exists for the Monday 2026-02-02 rescheduled CDD session, even though it is the only reason this 2026-01-30 call was booked at all. The current v7 digest already stopped asserting it as a meeting_relationship (correct), but the stale 'Meeting QA Enrichment' section still embedded in this meeting note's body (dated 2026-10-05) still reads as if that follow-up is an established, citable source. Either fetch and parse the 2026-02-02 session from Fireflies if it occurred, or make sure the refreshed QA section replacing that stale one does not re-assert the forward link as live.

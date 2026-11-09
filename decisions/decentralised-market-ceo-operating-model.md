@@ -3,13 +3,13 @@ type: decision
 title: "Decentralised Market-CEO Operating Model"
 slug: decentralised-market-ceo-operating-model
 created: 2025-12-11
-updated: 2025-12-11
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
-related: []
+related: [bonaventure-wong]
 audience: ceo-only
 sensitivity: dept
 captured_by: bonaventure-wong

@@ -98,32 +98,32 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/market-entry-is-gated-by-a-reference-asset-889064|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
 - [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
-- [[lessons/asset-manager-buys-decision-latency-not-technology-a11d30|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
+- [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
 - [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
-- [[lessons/sell-building-ai-to-asset-managers-caab50|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
+- [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
 - [[lessons/sell-building-ai-to-asset-managers|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
-- [[lessons/prototype-elapsed-time-is-not-a-production-baseline-1e0d71|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
+- [[lessons/sell-building-ai-to-asset-managers|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
 - [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
-- [[lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
+- [[lessons/prototype-elapsed-time-is-not-a-production-baseline|Never plan a programme off the prototype's elapsed time]] · observed · 2026-10-28
+- [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
 - [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
 - [[lessons/start-discovery-with-a-yes-no-checklist|Start client discovery with a yes-or-no checklist, not a workbook]] · observed · 2026-10-19
 - [[lessons/separate-evidence-from-assumptions-in-client-material|Separate evidence from assumptions in client material]] · observed · 2026-09-28
-- [[lessons/outcome-based-pricing-removes-capex-objection-476983|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
 - [[lessons/outcome-based-pricing-removes-capex-objection|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
-- [[lessons/bms-data-provenance-gate-before-ai-value-317a4c|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
+- [[lessons/outcome-based-pricing-removes-capex-objection|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
+- [[lessons/bms-data-provenance-gate-before-ai-value|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
 - [[lessons/bms-data-provenance-gate-before-ai-value|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
 - [[lessons/deterministic-last-mile-for-regulated-buyers|Deterministic last mile: let AI generate the idea, let deterministic code produce the answer]] · observed · 2026-09-08
 - [[lessons/asset-manager-data-sources-are-mostly-common|Asset-manager data sources are ~80 percent common, so POC learning is reusable inventory]] · observed · 2026-09-08
-- [[lessons/price-the-data-provenance-work-566105|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
 - [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
-- [[lessons/utility-contracts-leak-without-submetered-verification-8ac43d|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
+- [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
 - [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
-- [[lessons/vendor-specified-building-plant-is-systematically-oversized-945712|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25
+- [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
+- [[lessons/vendor-specified-building-plant-is-systematically-oversized|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25
 - [[lessons/vendor-specified-building-plant-is-systematically-oversized|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25
 - [[lessons/price-poc-extensions-or-they-become-a-free-option|Price POC extensions or they become a free option for the client]] · observed · 2026-06-09
-- [[lessons/investor-data-must-be-audited-not-self-reported-d8bf2a|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
-- [[lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
+- [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
+- [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06

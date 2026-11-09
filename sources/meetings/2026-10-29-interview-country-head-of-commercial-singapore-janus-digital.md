@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:35Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital
 topics: [recruiting, singapore commercial hire, reit asset management, platform demo, go-to-market, noi and valuation, esg and scope 3, pilots and partnerships]
 decisions: []
@@ -35,7 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.86
 meeting_qa_blocked_on: "ambiguous_source, person_merge"
 reparse_requested: people-labels
-digest_body_sha: 04aceecd6b994755
+digest_body_sha: 7e25ae7564f038ac
 ---
 
 # Singapore Country Head of Commercial Interview — 29 Oct 2026
@@ -46,11 +46,21 @@ digest_body_sha: 04aceecd6b994755
 
 Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of Commercial role at Janus Digital. The candidate (Fireflies label 'cArL', self-introduced as Calvin, surname never spoken) is head of asset management at ESR REIT, the Singapore-listed trust inside the ESR group, running 62 industrial and logistics assets across Singapore, Australia and Japan after roughly 15-17 years at Mapletree, CapitaLand and other REITs; he was sourced by Matthew. Most of the 58 minutes was a live platform demonstration: the BIM model engine, the operating BIM over a Keppel building in Singapore, data provenance and auditing, predictive maintenance, the sandbox and forecasting layer, the NOI and cap-rate linkage, the outcome-based 70/30 value share, and the Singapore-hosted model. The candidate responded as much as a buyer as a candidate, mapping the platform onto asset-manager workflows (year-end valuation, DCF sensitivities, opex-driven IRR, energy-contract simulation, Scope 3 reporting, green premium versus brown discount) and disclosing that he had just approved a few hundred thousand of technology capex across his portfolio; no role scope, terms, process or timeline were discussed before he had to drop off.
 
-## This week
+## Action items
 
-- [ ] **Run second call with Singapore Country Head candidate on Janus Digital growth strategy.** The candidate asked explicitly to hear the country, regional and global strategy and the firm's growth phase before going further, and the call ended early because he had to drop off with that question unanswered. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+### This week
 
-## Longer horizon
+- [ ] **Run second call with Singapore Country Head candidate on Janus Digital growth strategy.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: The candidate asked to hear Janus Digital's country, regional and global strategy and its growth phase before taking the conversation further; the first call ran out of time with that question open.
+  - Definition of done: Second call held with the candidate, covering the country-by-country and global expansion plan and the scope of the Singapore Country Head of Commercial role.
+  - Depends / related: Depends on Matthew (candidate sourcing), candidate availability, and a presentable global expansion plan. Sits under the Singapore commercial hiring effort.
+  - Owner reasoning: Bonaventure proposed the second call himself in the first person and ran the interview, so he owns it; confidence is medium because he phrased it as 'maybe we'll do another call' and no date was agreed.
+  - Parent task: Singapore Hiring - Country Head of Commercial
+  - Related existing tasks: Singapore Hiring, Janus Digital Hiring Plan
+  - Search terms: country head of commercial, singapore candidate interview, ESR REIT, global expansion strategy, second call
+  - Evidence: Bonaventure Wong: "maybe we'll do another call and think about"
+
+### Longer horizon
 
 - Janus Digital plans to expand from its Singapore and London lighthouse markets into roughly ten countries next year, with Taiwan, Thailand, Malaysia, Japan and Vietnam named; Korea is treated as a hard sell because Keppel does not manage assets there. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Janus Digital is building a country-by-country ownership and investor structure so that each market's model and data stay sovereign to that market, with clients contracting the local entity while execution runs across offices. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -59,15 +69,10 @@ Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of
 - **Pilot pipeline beyond Keppel.** Two JLL pilot tests being discussed (one Singapore, one London) and a POC pilot just starting with Blackstone's asset managers. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Agent-to-agent building operations is the stated product direction.** Buildings running tens of thousands of concurrent AI agents, where authorising agents and protecting the owner's data and IP against vendor agents becomes the commercial problem Janus Digital intends to own. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Findings
 
-- **Next step.** A second call, after the candidate has had time to digest the demo, covering Janus Digital's country, regional and global growth strategy — the candidate asked for exactly that before dropping off five minutes early.
-- **Go-to-market.** Both sides ended on the same position — the platform should be sold to asset managers, who own the P&L and the IRR lens, with facility and property managers engaged only for technical due diligence.
-- **Product proof.** The candidate named BIM generation in a week and the sandbox/forecasting link into NOI and valuation as the things that differentiate Janus Digital from the 'analogue' systems he has seen over 10-15 years.
-- **Candidate fit.** Bonaventure framed the role as relationship-building and transformation rather than sales and said the candidate's REIT asset-management experience would be a good match; no role scope, compensation, process or timeline was discussed.
-- **Commercial posture restated at the end.** Janus Digital funds the POCs in Singapore and London, runs an outcome-based share (operator keeps 70%, Janus Digital keeps 30%), and holds its investor base and model country by country for data sovereignty.
 - Proptech vendors almost always pitch property managers, but the asset manager is the owner's representative who holds the purse strings and carries the IRR and NOI lens; property managers are backward-looking while asset managers budget and forecast (three-plus-nine, six-plus-six). Angling the pitch at the asset manager is what makes the difference.
-- Opex is the overlooked lever in acquisition underwriting. On a roughly 70% NOI margin, rents can only be pushed so far, but efficient operations can cut opex 10-20%, improving IRR by about 40-50 basis points — in a market where deals are won on 20-30 basis points. Due diligence normally skips this because the analysis takes too long, so underwriters fall back on historical numbers and rents.
+- Opex is the overlooked lever in acquisition underwriting. On a roughly 70% NOI margin, rents can only be pushed so far, but efficient operations can cut opex 10-20%, improving IRR by about 40-50 basis points — in a market where deals are won on 20-30 basis points. Due diligence normally skips this because the analysis takes too long, so underwriters fall back on historical numbers and rents. (not certain)
 - The asset manager's killer feature is simulation, not reporting. The candidate gave two live examples: asking whether raising temperature by one degree improves NOI, and asking to simulate switching an energy contract from floating to a fixed rate at 32 or 36 cents. Both take his team three to five days today.
 - **Latency, not absence, is the real failure in asset management reporting.** The candidate was running year-end valuations and could not get an answer on why opex had risen, because his team needs three days to come back.
 - **The market is moving from headcount-based FM contracts to performance-based contracts.** The candidate has already done this across the larger assets in his portfolio, on the basis that a dedicated warm body per building no longer works on cost.
@@ -82,9 +87,28 @@ Bonaventure Wong interviewed a Singapore-based candidate for the Country Head of
 - What is Janus Digital's country, regional and global growth strategy for this phase, and how does the Singapore Country Head of Commercial role fit into it?
 - Which asset-class-specific use cases should Janus Digital lead with for each portfolio type, given that the same MEP systems deliver different value in logistics versus hospitality?
 
+## Context
+
+- **Next step.** A second call, after the candidate has had time to digest the demo, covering Janus Digital's country, regional and global growth strategy — the candidate asked for exactly that before dropping off five minutes early.
+- **Go-to-market.** Both sides ended on the same position — the platform should be sold to asset managers, who own the P&L and the IRR lens, with facility and property managers engaged only for technical due diligence.
+- **Product proof.** The candidate named BIM generation in a week and the sandbox/forecasting link into NOI and valuation as the things that differentiate Janus Digital from the 'analogue' systems he has seen over 10-15 years.
+- **Candidate fit.** Bonaventure framed the role as relationship-building and transformation rather than sales and said the candidate's REIT asset-management experience would be a good match; no role scope, compensation, process or timeline was discussed.
+- **Commercial posture restated at the end.** Janus Digital funds the POCs in Singapore and London, runs an outcome-based share (operator keeps 70%, Janus Digital keeps 30%), and holds its investor base and model country by country for data sovereignty.
+
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M62MA5D6N2GW9G4JE4S8AHVT).
+
+## Topics
+
+- recruiting
+- singapore commercial hire
+- reit asset management
+- platform demo
+- go-to-market
+- noi and valuation
+- esg and scope 3
+- pilots and partnerships
 
 ## Related
 
@@ -124,21 +148,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Carl: not identified. First name only (Carl); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.86
-- Rationale: Read the full 58-minute transcript end to end against the parser digest and the applied meeting note. The parse is strong: speaker attribution for the unverified external speaker ('cArL'/Calvin, surname never spoken) is correctly withheld from any person binding, and nearly every entity/project/lesson/question the digest proposed already exists in the vault, correctly sourced to this meeting (esr.md, the 'sell-building-ai-to-asset-managers' lesson, the country-strategy open question, reit-commercialisation, bim-model-engine, keppel-poc, singapore-hiring). Remaining gaps are all safe enrichment/linking, not re-parsing: (1) the new lesson from this meeting duplicates two pre-existing resolved decisions about the same GTM call and should be cross-linked to them; (2) this meeting linked to two empty stub projects (certification-programme, global-expansion-2026) that are near-duplicates of better-developed pages (engineer-certification-programme, janus-global-expansion) which should receive this meeting's new detail instead; (3) the transcript's detail that Keppel wants an operating-layer platform across its data-centre, infrastructure and residential portfolios (using the KSC building only as the benchmarking lab) was not captured anywhere, including in the still-stub vendors/keppel.md; (4) George Taylor's role arranging the Beijing meeting with ESR's Stuart Gibson is new corroborating evidence missing from the existing george-taylor.md stub; (5) a Stuart Gibson person stub is justified (name and role mutually confirmed by both speakers) but does not yet exist; (6) 'Matthew', the recruiter who sourced the candidate, cannot be safely auto-bound because the vault holds two different Matthew stubs.
-- Transcript coverage: full
-- Applied:
-  - linked lessons/sell-building-ai-to-asset-managers.md to sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md
-- Recommended knowledge updates:
-  - enrich_existing: lessons/sell-building-ai-to-asset-managers (0.85)
-  - enrich_existing: people/george-taylor (0.75)
-  - create_candidate: people/stuart-gibson (0.6)
-  - enrich_existing: vendors/keppel (0.65)
-  - enrich_existing: projects/engineer-certification-programme (0.6)
-  - enrich_existing: projects/janus-global-expansion (0.6)
-- Review required:
-  - person_merge: people/matthew-s.md - The transcript names the recruiter who sourced the candidate only as 'Matthew' (cArL: "Matthew, Matthew reached out to me"), with no surname. The vault holds two distinct Matthew stubs — people/matthew.md (generic, finance/platform-delivery context) and people/matthew-s.md (matthews@janusd.com, the recruiting coordinator who sourced Jan Lau for this same Singapore Country Head of Commercial role, and who also has an 8-minute '2026-10-29-chat' with Bonaventure on the same calendar day as this interview). The same-day chat and the parallel candidate-sourcing pattern make matthew-s.md the more likely match, but per the people-binding rule a bare first name with two same-named candidates in the vault is not an identification on its own; do not auto-bind.
-  - ambiguous_source: sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md (speaker 'cArL') - The external interviewee is labelled 'cArL' by Fireflies and self-introduces only as 'Calvin'; no surname is ever spoken. The digest and meeting note correctly withheld any person binding or stub. Flagging so a later pass does not create or merge a person page for 'Calvin' using only this first name — vendors/esr.md already correctly describes him as 'an asset manager at ESR' without naming a person page, and that pattern should hold until a surname is confirmed.

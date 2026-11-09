@@ -48,10 +48,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/token-spend-is-not-an-adoption-metric-18faae|Token spend is not an adoption metric]] · observed · 2026-09-21
+- [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/zero-retention-covers-api-not-consumer-frontends|Zero-Retention Guarantees Cover the Contract Surface, Not the Model]] · observed · 2026-08-27
-- [[lessons/ai-token-budgets-rebaselined-on-actuals-755934|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
+- [[lessons/ai-token-budgets-rebaselined-on-actuals|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
 - [[lessons/ai-token-budgets-rebaselined-on-actuals|AI token budgets must be re-baselined on actuals, not defended as first estimates]] · observed · 2026-07-30
 - [[lessons/localized-models-as-commercial-moat|Localized models and per-market data sovereignty are a commercial moat, not just compliance]] · observed · 2026-06-29
 

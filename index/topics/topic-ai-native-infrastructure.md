@@ -31,17 +31,17 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/prompt-cache-stability-in-agent-harnesses-54a8e9|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
 - [[lessons/prompt-cache-stability-in-agent-harnesses|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
-- [[lessons/durable-workflows-for-long-running-agents-543b67|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
+- [[lessons/prompt-cache-stability-in-agent-harnesses|Treat prompt-cache stability as a first-class harness constraint]] · observed · 2026-10-28
+- [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
 - [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
 - [[lessons/cloud-inherits-most-data-residency-assurance|Inherit most data residency from the cloud, own the operational last mile]] · observed · 2026-08-04
 - [[lessons/meter-managed-cloud-services-before-adopting-357519|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
-- [[lessons/meter-managed-cloud-services-before-adopting-e34cd9|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
 - [[lessons/meter-managed-cloud-services-before-adopting|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
-- [[lessons/onboarding-time-measures-infrastructure-fragility-aeac83|Onboarding time is the first honest measure of infrastructure fragility]] · observed · 2026-06-01
+- [[lessons/meter-managed-cloud-services-before-adopting|Meter managed cloud services on a short trial before adopting them]] · observed · 2026-08-03
 - [[lessons/onboarding-time-measures-infrastructure-fragility|Onboarding time is the first honest measure of infrastructure fragility]] · observed · 2026-06-01
-- [[lessons/market-count-as-infrastructure-redundancy-f8d2ac|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
+- [[lessons/onboarding-time-measures-infrastructure-fragility|Onboarding time is the first honest measure of infrastructure fragility]] · observed · 2026-06-01
 - [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
-- [[lessons/build-outside-legacy-infrastructure-layer-by-layer-1cc371|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01
+- [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
+- [[lessons/build-outside-legacy-infrastructure-layer-by-layer|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01
 - [[lessons/build-outside-legacy-infrastructure-layer-by-layer|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01

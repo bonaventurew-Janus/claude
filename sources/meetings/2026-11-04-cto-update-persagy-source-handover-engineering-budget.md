@@ -18,7 +18,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-05T08:20:51Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Jon Austin has a pathway agreed with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov to move code ownership into the janusd.com entity and, more importantly, to rebuild the Persagy platform from source rather than deploy the compiled Docker images Persagy has always supplied"
 topics: [persagy transition, build pipeline, engineering insourcing, budget and headcount, oue ihg, poc payments, uk rollout, europe fundraising]
 decisions: [rebuild-persagy-platform-from-source-under-janusd, joyce-woo-owns-the-oue-client-relationship, charge-recurring-poc-fees-to-a-client-credit-card, fold-engineering-headcount-into-the-finance-budget, raise-for-europe-in-stages-not-london-alone]
@@ -31,7 +31,7 @@ child_meetings: [2026-11-02-cto-update]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: eb189a0598b1613a
-digest_body_sha: a1fb33386089cdb4
+digest_body_sha: 1f78c166ca809fc6
 ---
 
 # CTO Update: Persagy Source Handover and Engineering Budget — 4 Nov 2026
@@ -52,19 +52,58 @@ What stays open is where the insourced engineering team sits and what it costs. 
 - **Put the engineering insourcing headcount inside the finance budget rather than raise it separately.** Jon Austin will walk the engineering headcount through with Ann Greed so it is incorporated into the budget she is firming up for next year, instead of landing on Bonaventure as a separate ask afterwards. Not fully settled: the underlying headcount and location are themselves undecided, so what goes into the budget depends on the Thailand question being settled first. See [[fold-engineering-headcount-into-the-finance-budget]].
 - **Reframe the London raise as a staged Europe-wide round.** After Richard Livingston proposed investing fifty million pounds for the whole of Europe, the raise has been changed from a London round to a regional one, to be taken in stages rather than in one tranche. Not fully settled: bonaventure has not yet reviewed the numbers and the staging is still his own intention rather than an agreed structure. See [[raise-for-europe-in-stages-not-london-alone]].
 
-## This week
+## Action items
 
-- [ ] **Brief Andrey Timokhov on moving GitHub organisation management under janusd.com.** Moving GitHub management under the company entity is the gating first step before source can be compiled in-house and pushed to the environment. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Walk the engineering insourcing headcount through with Ann Greed for next year's budget.** Ann is already firming up money and planning for next year, and a separate seven-figure engineering ask landing after her budget would undercut both submissions. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Email Bonaventure the IT personal mobile billing case for a decision.** The item has pinged back and forth since the last CTO update because finance pushed back on the company covering a personal mobile account, and it needs a decision from the CEO to close. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Follow up the AMD and Google Cloud leads from the Sydney AWS alumni lunch.** The AMD contact said a number of programmes might be applicable, and both contacts are well connected in Australia, so there may be partner benefits and introductions available at no cost. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Review the numbers for a staged Europe raise after the fifty million pound proposal.** The proposal changes the raise from a London round into a regional one, and the staging has to match the pace at which Janus can enter each European market. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+### This week
+
+- [ ] **Brief Andrey Timokhov on moving GitHub organisation management under janusd.com.** Owner: [[jon-austin|Jon Austin]].
+  - Why: The GitHub organisation has to sit under janusd.com before the team can compile Persagy source in-house and deploy it. Jon identified this as one of the first steps in the handover.
+  - Definition of done: Andrey Timokhov has received the brief and confirmed the scope of the GitHub organisation move and access tightening.
+  - Depends / related: Depends on Andrey Timokhov (IT Ops) and on the Persagy code-ownership transfer; part of the source-to-deploy pipeline work agreed with Rosa Wu, Euclid Wong and Henry.
+  - Owner reasoning: First-person commitment by Jon in the same breath as describing the first step of the pipeline work.
+  - Parent task: Persagy source-to-deploy pipeline under janusd.com
+  - Related existing tasks: Persagy to Janus platform transition, GitHub access management
+  - Search terms: github organisation, andrey, code ownership, janusd.com entity
+  - Evidence: Jon Austin: Yeah, I'll brief Andre on what needs to be done.
+- [ ] **Walk the engineering insourcing headcount through with Ann Greed for next year's budget.** Owner: [[jon-austin|Jon Austin]].
+  - Why: Ann Greed is firming up money and planning for next year. Jon does not want to follow her budget with a separate million-dollar engineering ask, so the headcount has to be inside her submission.
+  - Definition of done: Engineering headcount and cost lines incorporated into the next-year finance budget before it reaches the CEO.
+  - Depends / related: Depends on Ann Greed (Finance) and Michael Bruck, and on where the engineering base will sit. Bonaventure reviews the budget line by line on a milestone basis.
+  - Owner reasoning: First-person commitment by Jon; he states he is waiting to go through it with Ann before anything reaches Bonaventure.
+  - Parent task: Move platform development in-house
+  - Related existing tasks: Company budget forecast, Janus Digital hiring plan
+  - Search terms: engineering headcount, ann greed, next year budget, insourcing
+  - Evidence: Jon Austin: And then I come in with like an additional, you know, million dollar ask or whatever it is.
+- [ ] **Email Bonaventure the IT personal mobile billing case for a decision.** Owner: [[jon-austin|Jon Austin]]. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Finance pushed back on Janus covering a monthly personal mobile bill because the account is not in the company's name. The item has been unresolved across two CTO updates.
+  - Definition of done: Email sent to Bonaventure and a yes or no returned.
+  - Depends / related: Depends on Ann Greed's cost position and jdg-cr02@janusd.com's decision.
+  - Owner reasoning: Jon proposes dropping Bonaventure an email and accepts the task in the same exchange; Bonaventure confirms he had already agreed to it previously.
+  - Related existing tasks: IT Ops expense policy
+  - Search terms: mobile billing, personal phone account, expense approval, IT ops
+  - Evidence: Jon Austin: Janice was going to cover the IT Personal mobile billing
+- [ ] **Follow up the AMD and Google Cloud leads from the Sydney AWS alumni lunch.** Owner: [[jon-austin|Jon Austin]].
+  - Why: Two leads from the Sydney AWS alumni lunch: the APAC head of cloud sales at AMD, who flagged applicable programmes, and a senior Google Cloud account manager who is well connected in Australia.
+  - Definition of done: Both contacted and the applicable partner programmes or introductions identified.
+  - Depends / related: Relates to cloud cost and partner benefits for the platform; no internal dependency.
+  - Owner reasoning: First-person commitment by Jon; both contacts are his own relationships from the alumni lunch.
+  - Search terms: amd cloud sales, google cloud account manager, partner programme, sydney alumni lunch
+  - Evidence: Jon Austin: But he said look, there's a whole bunch of programmes that might be applicable for you.
+- [ ] **Review the numbers for a staged Europe raise after the fifty million pound proposal.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+  - Why: Richard Livingston proposed investing fifty million pounds for the whole of Europe, which turns a London raise into a regional one. Timing into each market, not the pipeline, is the constraint.
+  - Definition of done: Staged round structure and sizing agreed and matched to the regional entry plan.
+  - Depends / related: Depends on Richard Livingston's proposal, European pipeline timing, and parallel conversations in Korea, Japan and with a Bangkok Bank family contact.
+  - Owner reasoning: First-person commitment from the CEO, but the speaker binding rests on the room account rather than a named Fireflies label.
+  - Parent task: Janus fundraising
+  - Related existing tasks: Janus fundraising, Capital raising, UK market entry
+  - Search terms: europe raise, richard livingston, staged rounds, fifty million
+  - Evidence: jdg-cr02 DXB Office: So now the reason why is that Richard actually proposed to invest £50 million for the whole of Europe.
 - **Finish the code-ownership and build-pipeline move.** Jon expects the source-to-deploy route under janusd.com working within a week or two, with Rosa Wu, Euclid Wong, Henry and Andrey Timokhov on the pathway agreed today. Owner: [[jon-austin|Jon Austin]].
 - **Close the three Singapore POCs on the table.** Bonaventure will take stock next week of the three POCs in play and push to convert them. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- **Open technical-to-technical channels on the OUE side.** Set up direct counterpart contacts so delivery is not bottlenecked through the client's single contact, with Joyce Woo still owning the relationship. Owner: not confirmed.
-- **Qualify the prospective advisory board member.** Bonaventure has invited a US-based contact onto his advisory board and wants Michael Bruck and Jon to assess the fit. Owner: Michael Bruck and Jon Austin.
+- **Open technical-to-technical channels on the OUE side.** Set up direct counterpart contacts so delivery is not bottlenecked through the client's single contact, with Joyce Woo still owning the relationship. Owner: not confirmed. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+- **Qualify the prospective advisory board member.** Bonaventure has invited a US-based contact onto his advisory board and wants Michael Bruck and Jon to assess the fit. Owner: Michael Bruck and Jon Austin. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
 
-## Longer horizon
+### Longer horizon
 
 - **Move platform development in-house.** Build an internal engineering capability to replace Persagy delivery, starting from roughly two more vendor releases in November, December and possibly January. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
 - **Stand up an offshore engineering base, Thailand first.** A small group of top-percentile engineers rather than volume hiring, with tax substance checked before scaling. Owner: [[jon-austin|Jon Austin]]. Horizon: quarter.
@@ -73,14 +112,13 @@ What stays open is where the insourced engineering team sits and what it costs. 
 - **IHG as the platform-level prize.** Winning IHG would give Janus a global brand's platform to roll out, which is why the OUE engagement is being handled without taking sides. Owner: [[joyce-woo|Joyce Woo]]. Horizon: year.
 - **Prime Radiant becomes the product.** Bonaventure frames it as the vision that Janus has now built a product around, with the next stage still to be defined. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
 
-## Context
+## Blockers
 
-- **Persagy code handover.** The agreed shape is a source-to-deploy pipeline owned by janusd.com rather than vendor binaries, with Jon expecting it working in a week or two and the same pipeline later pushing to the UK.
-- **Engineering insourcing budget.** Not decided. Thailand leads as the first location, and the headcount goes into Ann Greed's next-year budget before it reaches Bonaventure as a milestone-based line-by-line review.
-- **OUE and IHG roundtable.** The 12 November session is introductions, not a working discussion, led by ESG and the green-refinancing angle, with Joyce Woo as client owner and technical-to-technical channels underneath.
-- **POC payments.** Recurring fees go on a client credit card charged monthly; the gateway is still open, with Airwallex preferred short term despite not holding a bank licence.
-- **Europe raise.** Richard Livingston's £50 million proposal moved the London raise into a staged regional round; Bonaventure will check the numbers, with Korea, Japan and a Bangkok Bank family contact in parallel.
-- **Singapore team trip.** Shelved to next year because December is dead in Singapore; three POCs are on the table next week and Jon now has his passport back.
+- The move of development in-house cannot progress past the pipeline work until Ann Greed, Jon Austin and Michael Bruck bring Bonaventure a costed budget for it. Blocks [[persagy-janus-transition]]. Owner: [[jon-austin|Jon Austin]].
+- Singapore POC ownership still sits with Bonaventure rather than with Joyce Woo, which he names as the reason the work needs chasing. Blocks [[singapore-poc-programme]]. Owner: [[joyce-woo|Joyce Woo]].
+
+## Findings
+
 - **Persagy only ever shipped compiled images.** The vendor supplied Docker binaries, never a reproducible build, so nothing Janus runs today can be traced back to source. (Jon Austin)
 - **Henry built the Persagy-side DevOps.** The pipeline knowledge Janus needs to debug the handover is already inside the team, which Jon only discovered today. (Jon Austin)
 - **The hotel asset is co-owned and ESG-driven.** It is not only OUE, and the investment driver was ESG rather than operational savings. (jdg-cr02 DXB Office, not certain)
@@ -91,6 +129,21 @@ What stays open is where the insourced engineering team sits and what it costs. 
 - **Airwallex is not a licensed bank.** It is a payment or e-money issuer with no insurance protecting balances, so funds should not be concentrated there. (jdg-cr02 DXB Office, not certain)
 - **Ten paid POCs cover the cost base.** Bonaventure's arithmetic is that ten of them break the company even, unless certification underperforms and headcount has to grow. (jdg-cr02 DXB Office, not certain)
 - **The Singapore commercial candidate is an operator, not a salesperson.** He ran the P&L across 62 properties at Mapletree and diagnosed the FM pain himself. (jdg-cr02 DXB Office, not certain)
+
+## Open questions
+
+- Which payment provider should Janus use to take recurring client card payments, given that Airwallex is a payment or e-money issuer rather than a licensed bank? (jdg-cr02 DXB Office)
+- Where should Janus base its insourced engineering team, and what headcount and budget does it need? (jdg-cr02 DXB Office)
+- Does moving development to an offshore engineering base conflict with the group's tax substance requirements? (jdg-cr02 DXB Office)
+
+## Context
+
+- **Persagy code handover.** The agreed shape is a source-to-deploy pipeline owned by janusd.com rather than vendor binaries, with Jon expecting it working in a week or two and the same pipeline later pushing to the UK.
+- **Engineering insourcing budget.** Not decided. Thailand leads as the first location, and the headcount goes into Ann Greed's next-year budget before it reaches Bonaventure as a milestone-based line-by-line review.
+- **OUE and IHG roundtable.** The 12 November session is introductions, not a working discussion, led by ESG and the green-refinancing angle, with Joyce Woo as client owner and technical-to-technical channels underneath.
+- **POC payments.** Recurring fees go on a client credit card charged monthly; the gateway is still open, with Airwallex preferred short term despite not holding a bank licence.
+- **Europe raise.** Richard Livingston's £50 million proposal moved the London raise into a staged regional round; Bonaventure will check the numbers, with Korea, Japan and a Bangkok Bank family contact in parallel.
+- **Singapore team trip.** Shelved to next year because December is dead in Singapore; three POCs are on the table next week and Jon now has his passport back.
 - **Should Janus keep deploying Persagy's compiled binaries, or take the source and rebuild it itself?**
   - Jon Austin: Taking compiled images from a trusted third party is workable but not auditable, because nobody ever sees the source that became the executable. The right move, and the right moment for it, is to take the source, compile it in-house, hold it in GitHub and push it to the environment, so a janusd.com engineer can eventually ship a fix through the same pipeline. (28:15, 29:36, 30:16, 31:27)
   - jdg-cr02 DXB Office: First questioned why Janus did not simply take the source code, then accepted that some of what Persagy supplied has to be taken as given because of its size. His concern settled on positioning: the story is that Janus did the work to clean everything out, decoupled, made it compliant and market-ready, and that anyone walking in can assess it. (29:13, 30:33, 30:59, 31:10)
@@ -103,22 +156,33 @@ What stays open is where the insourced engineering team sits and what it costs. 
   - jdg-cr02 DXB Office: Large owners will not pay in real time, quarterly at best, so the monthly fee must sit on a credit card and be deducted automatically; that is the one commercial requirement. He likes Airwallex but notes it is an e-money issuer without a bank licence and carries no insurance if it fails, so funds should not all sit in one place. (49:25, 49:35, 50:27, 50:39)
   - Jon Austin: Agrees card is the way: with SaaS and cloud now normal, enterprises have an internal solution for it and will accept it as long as they are given a spend ceiling. Stripe is the default alternative but brings a lot of onboarding, so short term Airwallex is probably the route. He has seen invoice terms of 90 days stretch to six months and a previous firm left carrying over 650k USD of receivables. (49:15, 49:40, 49:52, 50:50, 51:15, 52:00)
   - Not settled: Monthly credit-card billing is agreed as the requirement; the gateway is not decided. Airwallex is preferred short term but is not a licensed bank, Stripe is the fallback with heavy onboarding, and Bonaventure wants exposure spread rather than concentrated.
-- **Blocked.** The move of development in-house cannot progress past the pipeline work until Ann Greed, Jon Austin and Michael Bruck bring Bonaventure a costed budget for it. Blocks [[persagy-janus-transition]]. Owner: [[jon-austin|Jon Austin]].
-- **Blocked.** Singapore POC ownership still sits with Bonaventure rather than with Joyce Woo, which he names as the reason the work needs chasing. Blocks [[singapore-poc-programme]]. Owner: [[joyce-woo|Joyce Woo]].
-
-## Open questions
-
-- Which payment provider should Janus use to take recurring client card payments, given that Airwallex is a payment or e-money issuer rather than a licensed bank? (jdg-cr02 DXB Office)
-- Where should Janus base its insourced engineering team, and what headcount and budget does it need? (jdg-cr02 DXB Office)
-- Does moving development to an offshore engineering base conflict with the group's tax substance requirements? (jdg-cr02 DXB Office)
 
 ## External / other-department follow-ups
 
-- [ ] **Set company-level GitHub defaults and tighten access management.** GitHub's permissive defaults would otherwise leave the newly insourced source code and build pipeline loosely controlled at the point the company takes ownership of it. Owner: [[andrey-timokhov|Andrey Timokhov]] (not certain).
+- [ ] **Set company-level GitHub defaults and tighten access management.** Owner: [[andrey-timokhov|Andrey Timokhov]] (not certain). Raised by [[jon-austin|Jon Austin]].
+  - Why: GitHub is open and permissive by default. With source code and the build pipeline moving in-house, organisation defaults and access have to be tightened before the pipeline carries production artefacts.
+  - Definition of done: Company-level GitHub defaults applied and access management restricted to named roles, reviewed by Jon Austin.
+  - Depends / related: Depends on Jon Austin's brief and on the GitHub organisation sitting under janusd.com.
+  - Owner reasoning: Jon says he will brief Andrey on what needs to be done and that the work is moving GitHub management and tightening access; the execution sits with IT Ops rather than with Jon, but Andrey was not in the room to accept it.
+  - Parent task: Persagy source-to-deploy pipeline under janusd.com
+  - Related existing tasks: GitHub access management, Persagy to Janus platform transition
+  - Search terms: github defaults, access management, organisation permissions, andrey
+  - Evidence: Jon Austin: GitHub is actually quite open and permissive by default.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6FSD5BSHZHBMZZXDR9SN8TV).
+
+## Topics
+
+- persagy transition
+- build pipeline
+- engineering insourcing
+- budget and headcount
+- oue ihg
+- poc payments
+- uk rollout
+- europe fundraising
 
 ## Related
 

@@ -33,5 +33,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/regulator-programmes-gate-on-a-named-production-client-824048|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03
+- [[lessons/regulator-programmes-gate-on-a-named-production-client|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03
 - [[lessons/regulator-programmes-gate-on-a-named-production-client|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03

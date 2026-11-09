@@ -54,9 +54,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in-b5f637|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
 - [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
-- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
+- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
+- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 - [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 
 ## Briefs

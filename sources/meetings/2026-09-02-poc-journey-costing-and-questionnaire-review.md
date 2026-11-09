@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:22Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, costing model and client questionnaire that Andrew had to turn into a one-page POC brochure and a 'POC Journey' document within hours, ahead of Bonaventure Wong's next-day meetings with OUE and Kuo International (the Foo fa"
 topics: [poc-journey, south-point-poc, poc-costing, client-questionnaire, bim-modelling, deployment-timeline, singapore-mcst, free-poc]
 decisions: [retrofit-delivery-outside-poc-scope, janus-input-on-poc-asset-selection, poc-success-criteria-quantified-in-proposal, poc-duration-capped-three-to-six-months, allocate-aws-cost-across-five-singapore-pocs, poc-deployment-timeline-language]
@@ -29,7 +29,7 @@ parent_meeting: 2026-09-01-south-point-poc-collateral-review
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 6140f8dd1bd84f7f
-digest_body_sha: 454fa879e2ec18d3
+digest_body_sha: cd4eed4b8b9500c8
 ---
 
 # POC Journey, Costing and Questionnaire Review — 2 Sep 2026
@@ -49,23 +49,54 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
 - **Allocate AWS cost across an assumed five Singapore POCs.** For POC costing, the flat ~US$10,000 per month AWS bill is divided across an assumed five concurrent Singapore POCs at roughly US$2,000 each rather than charged in full to any single POC. Not fully settled. See [[allocate-aws-cost-across-five-singapore-pocs]].
 - **Collateral says as little as 14 days, typically a month.** Client-facing collateral will describe deployment as 'as little as 14 days, but typically a month for a modern building', with an explicit caveat that a legacy building with no existing BIM model takes longer. Not fully settled. See [[poc-deployment-timeline-language]].
 
-## By Thu 3 Sep
+## Action items
 
-- [ ] **Share POC roadmap illustration file with Andrew Soane.** Andrew needs the actual roadmap file, not a verbal description, because the POC one-pager and POC Journey document must reflect the real stage sequence before Bonaventure's next-day client meetings. Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep.
-- [ ] **Send four-tab client POC questionnaire to Andrew Soane.** The questionnaire is the discovery-stage deliverable in the POC journey and Andrew must convert it into client-facing form with worked examples before it goes to South Point or OUE. Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep.
-- [ ] **Add intended-POC-scope question to client questionnaire.** Nobody at Janus knows whether the South Point POC covers only the Foo family's floors or the whole MCST-governed building, and Bonaventure deferred the question to Rosa; asking the client without pre-suggesting an answer avoids anchoring them to a scope Janus cannot deliver. Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep.
+### By Thu 3 Sep
 
-## This week
+- [ ] **Share POC roadmap illustration file with Andrew Soane.** Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep. Raised by [[andrew-soane|Andrew Soane]].
+  - Why: Andrew needs the roadmap file rather than a description so the POC one-pager and POC Journey document reflect the real stage sequence before the OUE and Kuo International meetings.
+  - Definition of done: Andrew has the roadmap illustration file or screenshot covering all POC stages.
+  - Depends / related: Depends on jdg-cr01@janusd.com's existing POC roadmap document; related to the POC Journey document and POC one-pager.
+  - Owner reasoning: Rosa owns the roadmap artefact and offered to supply the screenshot directly; Bonaventure had already asked her to map it for handover to Andrew.
+  - Parent task: POC Journey document
+  - Related existing tasks: POC Journey document, POC one-pager
+  - Search terms: POC roadmap, roadmap illustration, POC Journey, jdg-cr01@janusd.com
+  - Evidence: jdg-cr01@janusd.com [07:02]: If you can share that illustration.
+- [ ] **Send four-tab client POC questionnaire to Andrew Soane.** Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep. Raised by [[andrew-soane|Andrew Soane]].
+  - Why: The questionnaire is the discovery-stage deliverable of the POC journey and Andrew must turn it into a short client-facing document with examples.
+  - Definition of done: Andrew holds the questionnaire workbook with all four tabs.
+  - Depends / related: Depends on jdg-cr01@janusd.com's questionnaire draft; related to the POC one-pager and the South Point POC.
+  - Owner reasoning: Rosa authored the questionnaire and confirmed she would send it; Andrew explicitly asked for it twice.
+  - Parent task: client POC questionnaire
+  - Related existing tasks: client POC questionnaire, POC one-pager
+  - Search terms: POC questionnaire, discovery questions, operating cost breakdown, jdg-cr01@janusd.com
+  - Evidence: jdg-cr01@janusd.com [34:43]: Yeah, send me the questionnaire.
+- [ ] **Add intended-POC-scope question to client questionnaire.** Owner: [[jdg-cr01|jdg-cr01@janusd.com]]. Due Wed 2 Sep.
+  - Why: Janus does not know whether the South Point POC covers the Foo family's floors or the whole MCST building; asking the client directly avoids anchoring them and defines the scope of work.
+  - Definition of done: Questionnaire contains an explicit intended-scope question (floors / whole building / systems) with no Janus default.
+  - Depends / related: Depends on the questionnaire draft and the open South Point ownership/scope question.
+  - Owner reasoning: Rosa proposed the approach for her own questionnaire and Andrew endorsed it as the right way to do it.
+  - Parent task: client POC questionnaire
+  - Related existing tasks: client POC questionnaire
+  - Search terms: intended scope question, POC questionnaire, South Point floors, MCST
+  - Evidence: jdg-cr01@janusd.com [32:17]: Just put a new question here and let them choose their scope and not from our.
+
+### This week
 
 - Andrew will run this meeting's recording through Claude to validate the already-drafted POC Journey document and rebuild it on the basis of what was agreed. Owner: [[andrew-soane|Andrew Soane]].
 - Rosa will finish the roadmap map and the costing spreadsheet, which are still working drafts, before either is shared beyond Andrew. Owner: [[jdg-cr01|jdg-cr01@janusd.com]].
 
-## Longer horizon
+### Longer horizon
 
 - POCs must be deliberately time-boxed so Janus can move from pilots into scaled, paid deployments and start generating revenue rather than sitting in open-ended trials. Owner: [[andrew-soane|Andrew Soane]]. Horizon: quarter.
 - Free POCs should only be accepted on assets Janus can realistically optimise, so the demonstrated result can be scaled out across the owner's wider portfolio. Owner: [[andrew-soane|Andrew Soane]].
 
-## Context
+## Blockers
+
+- The POC cost model cannot be completed because there is no salary or employment-cost basis for the PM and SDC labour days, which are the largest line in the sheet. Blocks [[south-point-poc]]. Owner: [[andrew-soane|Andrew Soane]].
+- Solution design and scoping for the South Point POC cannot proceed until the intended scope (Foo-family floors versus the whole MCST-governed building) is known. Blocks [[south-point-poc]].
+
+## Findings
 
 - Realistic POC delivery is two to three months, and one month only for a small building of around 10,000 square metres; the roadmap is 30-32 working days even with parallelised work, and compressing BIM model creation to 10 days already requires paying the modelling team to drop other work. (jdg-cr01@janusd.com)
 - South Point was built in 1985 and almost certainly has no existing BIM model and possibly no CAD, only paper drawings, so the model must be built from that material; it also has out-of-date or absent sensors that Janus would need to add. (jdg-cr01@janusd.com)
@@ -75,8 +106,6 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
 - The POC cost model prices labour days as the largest line and assumes three people (PM plus SDC roles, merged for small projects), with non-labour items of BIM modelling at 1 CNY per square metre (about 100,000 CNY on this building) plus a physical, not cloud, server. (jdg-cr01@janusd.com, not certain)
 - **Janus has never delivered a POC for free before.** Funding POCs is Bonaventure's new approach to accelerate the Singapore pipeline, and he indicated he would reconsider if the delivered cost turns out to be large. (Andrew Soane, not certain)
 - Fireflies mis-transcribes participant names, which fragmented jdg-cr01@janusd.com into 14 candidate identities in the Prime Radiant; in this recording every utterance from both speakers was also labelled with a single name, so speaker attribution had to be reconstructed from content. (Andrew Soane)
-- **Blocked.** The POC cost model cannot be completed because there is no salary or employment-cost basis for the PM and SDC labour days, which are the largest line in the sheet. Blocks [[south-point-poc]]. Owner: [[andrew-soane|Andrew Soane]].
-- **Blocked.** Solution design and scoping for the South Point POC cannot proceed until the intended scope (Foo-family floors versus the whole MCST-governed building) is known. Blocks [[south-point-poc]].
 
 ## Open questions
 
@@ -86,13 +115,47 @@ Andrew Soane and jdg-cr01@janusd.com worked through the POC gating sequence, cos
 
 ## External / other-department follow-ups
 
-- [ ] **Draft POC one-pager and POC Journey document.** Bonaventure has meetings the next day with OUE and Kuo International and needs at-a-glance POC collateral showing the gates, deliverables and client resources required at each stage. Owner: [[andrew-soane|Andrew Soane]]. Due Wed 2 Sep.
-- [ ] **Add legacy-building timeline caveat to POC collateral.** South Point dates from 1985 and almost certainly has no BIM model, so the headline deployment timeline cannot apply; stating the exception in writing protects Janus from an expectation gap on old assets. Owner: [[andrew-soane|Andrew Soane]]. Due Wed 2 Sep.
-- [ ] **Get salary basis applied to POC labour-day costing.** Labour days are the largest line in the POC cost model but carry no salary rate, so the total cost of a free POC cannot be quantified for Bonaventure, who indicated he would reconsider the free-POC approach if the number turned out to be large. Owner: [[andrew-soane|Andrew Soane]].
+- [ ] **Draft POC one-pager and POC Journey document.** Owner: [[andrew-soane|Andrew Soane]]. Due Wed 2 Sep. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure meets OUE and Kuo International the next day and needs at-a-glance POC collateral showing gates, deliverables and client resources per stage.
+  - Definition of done: One-pager and POC Journey document drafted against the agreed gate sequence and shared with Bonaventure and Rosa.
+  - Depends / related: Depends on jdg-cr01@janusd.com's roadmap illustration and questionnaire; parent of the legacy-building caveat item.
+  - Owner reasoning: First-person commitment by Andrew, who said he had to turn the document around within hours; the request originated from Bonaventure, who asked him for the one-pager and the POC Journey document.
+  - Related existing tasks: POC one-pager, POC Journey document, South Point POC collateral
+  - Search terms: POC one-pager, POC Journey document, gate sequence, South Point
+  - Evidence: jdg-cr01@janusd.com [04:52]: I need to turn it around in the next couple of hours.
+- [ ] **Add legacy-building timeline caveat to POC collateral.** Owner: [[andrew-soane|Andrew Soane]]. Due Wed 2 Sep. Raised by [[jdg-cr01|jdg-cr01@janusd.com]].
+  - Why: South Point was built in 1985 and probably has no BIM model, so the headline deployment timeline does not apply; the written caveat prevents an expectation gap on old assets.
+  - Definition of done: POC collateral carries an explicit legacy-building caveat covering absent BIM, absent CAD and legacy or missing sensors.
+  - Depends / related: Sub-item of the POC one-pager and POC Journey drafting; depends on jdg-cr01@janusd.com's BIM modelling estimates.
+  - Owner reasoning: Rosa raised the 1985 build date and the likely absence of a BIM model; Andrew called it a good call-out and committed to putting it in the collateral as bullet points.
+  - Parent task: Draft POC one-pager and POC Journey document
+  - Related existing tasks: POC one-pager, POC Journey document
+  - Search terms: legacy building caveat, no BIM model, deployment timeline, South Point
+  - Evidence: jdg-cr01@janusd.com [27:25]: If it's a legacy building where there's no existing BIM model at all, it's going to take longer.
+- [ ] **Get salary basis applied to POC labour-day costing.** Owner: [[andrew-soane|Andrew Soane]].
+  - Why: Labour days dominate the POC cost model but have no salary rate attached, so the fully loaded cost of a free POC cannot be quantified for the CEO, who said he would reconsider free POCs if the number is large.
+  - Definition of done: Costing spreadsheet carries salary/employment rates against PM and SDC labour days, producing a total delivered cost per POC.
+  - Depends / related: Depends on Michael for the salary basis and on jdg-cr01@janusd.com's costing spreadsheet. Note: which Michael on the roster was meant is not resolvable from the transcript.
+  - Owner reasoning: First-person commitment by Andrew, who said he would ask Mike and later confirmed he was going to speak to Michael to apply costs to the spreadsheet; Rosa said she was not familiar with salary figures.
+  - Parent task: POC cost model
+  - Related existing tasks: POC cost model, free POC cost itemisation
+  - Search terms: salary basis, labour days, POC cost model, employment cost
+  - Evidence: jdg-cr01@janusd.com [20:14]: Yeah, no, no, I'll ask Mike to do that.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M1GS7RXKH296EZQ57SA2BE43).
+
+## Topics
+
+- poc-journey
+- south-point-poc
+- poc-costing
+- client-questionnaire
+- bim-modelling
+- deployment-timeline
+- singapore-mcst
+- free-poc
 
 ## Related
 

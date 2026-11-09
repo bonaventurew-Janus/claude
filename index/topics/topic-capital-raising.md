@@ -68,19 +68,19 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/market-entry-is-gated-by-a-reference-asset-889064|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
 - [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
-- [[lessons/local-anchor-investor-market-entry-template-c2bd76|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
+- [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
 - [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
-- [[lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
+- [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
+- [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/reasoning-rich-email-wins-external-engagement|Reasoning-rich AI-drafted email wins external engagement]] · observed · 2026-08-24
-- [[lessons/prove-foundation-model-ownership-for-ai-valuation-c1c3af|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
+- [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
 - [[lessons/prove-foundation-model-ownership-for-ai-valuation|Being read as an AI-enabled service provider caps valuation - prove foundation-model ownership first]] · observed · 2026-08-12
 - [[lessons/explain-equity-in-cash-value-not-share-mechanics|Explain equity in cash value, not share mechanics]] · observed · 2026-08-06
-- [[lessons/local-investor-eligibility-varies-by-jurisdiction-e27e92|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08
 - [[lessons/local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08
-- [[lessons/singapore-investor-decks-lead-with-story-not-terms-72d623|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
+- [[lessons/local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08
+- [[lessons/singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
 - [[lessons/singapore-investor-decks-lead-with-story-not-terms|Lead a Singapore investor deck with story and partners, not terms]] · observed · 2026-01-05
 
 ## Related subjects

@@ -360,3 +360,371 @@ Answer is required:
 - review/orphans/vendors-trafalgar-corporate.md
 - sources/meetings/2026-10-28-certification-production-ceo-check-in.md
 - people/jon-a.md
+- lessons/agent-actions-bounded-by-platform-permissions-299377.md
+- lessons/agent-actions-bounded-by-platform-permissions-299377.md -> lessons/agent-actions-bounded-by-platform-permissions.md
+- lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation-0d1ef7.md
+- lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation-0d1ef7.md -> lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation.md
+- lessons/agents-build-apps-well-provision-infrastructure-badly-478705.md
+- lessons/agents-build-apps-well-provision-infrastructure-badly-478705.md -> lessons/agents-build-apps-well-provision-infrastructure-badly.md
+- lessons/ai-collapses-discovery-research-value-moves-to-craft-b7088c.md
+- lessons/ai-collapses-discovery-research-value-moves-to-craft-b7088c.md -> lessons/ai-collapses-discovery-research-value-moves-to-craft.md
+- lessons/ai-context-packs-carry-stale-org-facts-9b57b0.md
+- lessons/ai-context-packs-carry-stale-org-facts-9b57b0.md -> lessons/ai-context-packs-carry-stale-org-facts.md
+- lessons/ai-drafting-moves-the-bottleneck-to-review-cd5c85.md
+- lessons/ai-drafting-moves-the-bottleneck-to-review-cd5c85.md -> lessons/ai-drafting-moves-the-bottleneck-to-review.md
+- lessons/ai-knowledge-base-needs-human-navigation-layer-963507.md
+- lessons/ai-knowledge-base-needs-human-navigation-layer-963507.md -> lessons/ai-knowledge-base-needs-human-navigation-layer.md
+- lessons/ai-office-tool-requests-require-it-in-the-loop-429c51.md
+- lessons/ai-office-tool-requests-require-it-in-the-loop-429c51.md -> lessons/ai-office-tool-requests-require-it-in-the-loop.md
+- lessons/ai-retrieval-needs-a-relational-accelerator-at-scale-957333.md
+- lessons/ai-retrieval-needs-a-relational-accelerator-at-scale-957333.md -> lessons/ai-retrieval-needs-a-relational-accelerator-at-scale.md
+- lessons/ai-savings-are-a-new-lever-not-a-compounding-stream-2cc241.md
+- lessons/ai-savings-are-a-new-lever-not-a-compounding-stream-2cc241.md -> lessons/ai-savings-are-a-new-lever-not-a-compounding-stream.md
+- lessons/ai-token-budgets-rebaselined-on-actuals-755934.md
+- lessons/ai-token-budgets-rebaselined-on-actuals-755934.md -> lessons/ai-token-budgets-rebaselined-on-actuals.md
+- lessons/ai-tool-fluency-beats-seniority-in-production-roles-8bc6cd.md
+- lessons/ai-tool-fluency-beats-seniority-in-production-roles-8bc6cd.md -> lessons/ai-tool-fluency-beats-seniority-in-production-roles.md
+- lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60.md
+- lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60.md -> lessons/anonymised-case-studies-leak-through-distinctive-numbers.md
+- lessons/answer-the-operating-model-question-first-119515.md
+- lessons/answer-the-operating-model-question-first-119515.md -> lessons/answer-the-operating-model-question-first.md
+- lessons/architects-are-the-first-channel-into-buildings-5db4c0.md
+- lessons/architects-are-the-first-channel-into-buildings-5db4c0.md -> lessons/architects-are-the-first-channel-into-buildings.md
+- lessons/assess-ai-proficiency-by-live-tool-use-b48f4e.md
+- lessons/assess-ai-proficiency-by-live-tool-use-b48f4e.md -> lessons/assess-ai-proficiency-by-live-tool-use.md
+- lessons/asset-manager-buys-decision-latency-not-technology-a11d30.md
+- lessons/asset-manager-buys-decision-latency-not-technology-a11d30.md -> lessons/asset-manager-buys-decision-latency-not-technology.md
+- lessons/asset-manager-versus-facility-manager-value-pitch-85b2ad.md
+- lessons/asset-manager-versus-facility-manager-value-pitch-85b2ad.md -> lessons/asset-manager-versus-facility-manager-value-pitch.md
+- lessons/asset-value-over-savings-narrative-695b22.md
+- lessons/asset-value-over-savings-narrative-695b22.md -> lessons/asset-value-over-savings-narrative.md
+- lessons/audit-existing-licence-entitlements-before-buying-tools-4d21cb.md
+- lessons/audit-existing-licence-entitlements-before-buying-tools-4d21cb.md -> lessons/audit-existing-licence-entitlements-before-buying-tools.md
+- lessons/audit-knowledge-base-ingestion-not-just-versioning-2eacf1.md
+- lessons/audit-knowledge-base-ingestion-not-just-versioning-2eacf1.md -> lessons/audit-knowledge-base-ingestion-not-just-versioning.md
+- lessons/back-office-assembles-market-entry-country-lead-receives-4805f7.md
+- lessons/back-office-assembles-market-entry-country-lead-receives-4805f7.md -> lessons/back-office-assembles-market-entry-country-lead-receives.md
+- lessons/bank-ledger-is-canonical-for-reconciliation-09b180.md
+- lessons/bank-ledger-is-canonical-for-reconciliation-09b180.md -> lessons/bank-ledger-is-canonical-for-reconciliation.md
+- lessons/bms-data-integrity-precedes-optimisation-d4653d.md
+- lessons/bms-data-integrity-precedes-optimisation-d4653d.md -> lessons/bms-data-integrity-precedes-optimisation.md
+- lessons/bms-data-provenance-gate-before-ai-value-317a4c.md
+- lessons/bms-data-provenance-gate-before-ai-value-317a4c.md -> lessons/bms-data-provenance-gate-before-ai-value.md
+- lessons/board-sponsorship-wins-contracts-not-partnerships-cc307d.md
+- lessons/board-sponsorship-wins-contracts-not-partnerships-cc307d.md -> lessons/board-sponsorship-wins-contracts-not-partnerships.md
+- lessons/bottleneck-is-model-creation-not-analytics-88a2d2.md
+- lessons/bottleneck-is-model-creation-not-analytics-88a2d2.md -> lessons/bottleneck-is-model-creation-not-analytics.md
+- lessons/budget-review-is-about-spend-timing-not-totals-aba490.md
+- lessons/budget-review-is-about-spend-timing-not-totals-aba490.md -> lessons/budget-review-is-about-spend-timing-not-totals.md
+- lessons/build-outside-legacy-infrastructure-layer-by-layer-1cc371.md
+- lessons/build-outside-legacy-infrastructure-layer-by-layer-1cc371.md -> lessons/build-outside-legacy-infrastructure-layer-by-layer.md
+- lessons/build-the-ledger-buy-the-licensed-rails-03ce2e.md
+- lessons/build-the-ledger-buy-the-licensed-rails-03ce2e.md -> lessons/build-the-ledger-buy-the-licensed-rails.md
+- lessons/build-versus-buy-swung-to-build-for-internal-tools-ff0e4f.md
+- lessons/build-versus-buy-swung-to-build-for-internal-tools-ff0e4f.md -> lessons/build-versus-buy-swung-to-build-for-internal-tools.md
+- lessons/buyer-comprehension-beats-category-buzzwords-564aa1.md
+- lessons/buyer-comprehension-beats-category-buzzwords-564aa1.md -> lessons/buyer-comprehension-beats-category-buzzwords.md
+- lessons/buyer-comprehension-is-the-real-bottleneck-73f158.md
+- lessons/buyer-comprehension-is-the-real-bottleneck-73f158.md -> lessons/buyer-comprehension-is-the-real-bottleneck.md
+- lessons/calendar-agents-cannot-move-meetings-you-do-not-own-488813.md
+- lessons/calendar-agents-cannot-move-meetings-you-do-not-own-488813.md -> lessons/calendar-agents-cannot-move-meetings-you-do-not-own.md
+- lessons/carbon-commitments-stall-where-brand-and-capital-split-f664d1.md
+- lessons/carbon-commitments-stall-where-brand-and-capital-split-f664d1.md -> lessons/carbon-commitments-stall-where-brand-and-capital-split.md
+- lessons/channel-protection-opens-the-partner-software-layer-a53e0b.md
+- lessons/channel-protection-opens-the-partner-software-layer-a53e0b.md -> lessons/channel-protection-opens-the-partner-software-layer.md
+- lessons/china-cap-table-exposure-as-market-entry-tax-8fee0e.md
+- lessons/china-cap-table-exposure-as-market-entry-tax-8fee0e.md -> lessons/china-cap-table-exposure-as-market-entry-tax.md
+- lessons/choose-brand-systems-for-in-house-reproducibility-4f4489.md
+- lessons/choose-brand-systems-for-in-house-reproducibility-4f4489.md -> lessons/choose-brand-systems-for-in-house-reproducibility.md
+- lessons/choose-tools-for-data-exportability-38b71f.md
+- lessons/choose-tools-for-data-exportability-38b71f.md -> lessons/choose-tools-for-data-exportability.md
+- lessons/client-certification-framework-as-poc-acceptance-criterion-909a50.md
+- lessons/client-certification-framework-as-poc-acceptance-criterion-909a50.md -> lessons/client-certification-framework-as-poc-acceptance-criterion.md
+- lessons/client-technical-teams-are-a-due-diligence-gate-d6b4a6.md
+- lessons/client-technical-teams-are-a-due-diligence-gate-d6b4a6.md -> lessons/client-technical-teams-are-a-due-diligence-gate.md
+- lessons/codify-expert-recommendation-as-a-decision-tree-a8284b.md
+- lessons/codify-expert-recommendation-as-a-decision-tree-a8284b.md -> lessons/codify-expert-recommendation-as-a-decision-tree.md
+- lessons/collapsed-delivery-cost-becomes-sales-channel-318b09.md
+- lessons/collapsed-delivery-cost-becomes-sales-channel-318b09.md -> lessons/collapsed-delivery-cost-becomes-sales-channel.md
+- lessons/combine-iso-standards-at-the-shared-clause-layer-dbf1c0.md
+- lessons/combine-iso-standards-at-the-shared-clause-layer-dbf1c0.md -> lessons/combine-iso-standards-at-the-shared-clause-layer.md
+- lessons/comparison-grid-levels-you-with-competitors-8f1943.md
+- lessons/comparison-grid-levels-you-with-competitors-8f1943.md -> lessons/comparison-grid-levels-you-with-competitors.md
+- lessons/compile-knowledge-so-retrieval-runs-on-cpu-e8ad2b.md
+- lessons/compile-knowledge-so-retrieval-runs-on-cpu-e8ad2b.md -> lessons/compile-knowledge-so-retrieval-runs-on-cpu.md
+- lessons/context-layer-not-model-is-the-enterprise-ai-gap-64566a.md
+- lessons/context-layer-not-model-is-the-enterprise-ai-gap-64566a.md -> lessons/context-layer-not-model-is-the-enterprise-ai-gap.md
+- lessons/continuity-plan-written-before-the-crisis-b5eadf.md
+- lessons/continuity-plan-written-before-the-crisis-b5eadf.md -> lessons/continuity-plan-written-before-the-crisis.md
+- lessons/corppass-gates-the-singapore-bank-account-13de77.md
+- lessons/corppass-gates-the-singapore-bank-account-13de77.md -> lessons/corppass-gates-the-singapore-bank-account.md
+- lessons/counterparty-verified-data-as-financial-asset-fc15db.md
+- lessons/counterparty-verified-data-as-financial-asset-fc15db.md -> lessons/counterparty-verified-data-as-financial-asset.md
+- lessons/cross-border-purchasing-needs-benchmark-evidence-baef15.md
+- lessons/cross-border-purchasing-needs-benchmark-evidence-baef15.md -> lessons/cross-border-purchasing-needs-benchmark-evidence.md
+- lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887.md
+- lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887.md -> lessons/cross-cloud-migrations-need-settings-parity-checks.md
+- lessons/curate-the-room-before-the-invite-list-802108.md
+- lessons/curate-the-room-before-the-invite-list-802108.md -> lessons/curate-the-room-before-the-invite-list.md
+- lessons/department-budgets-are-per-seat-cost-times-headcount-30f67e.md
+- lessons/department-budgets-are-per-seat-cost-times-headcount-30f67e.md -> lessons/department-budgets-are-per-seat-cost-times-headcount.md
+- lessons/do-not-band-aid-entity-structure-for-key-accounts-73ff97.md
+- lessons/do-not-band-aid-entity-structure-for-key-accounts-73ff97.md -> lessons/do-not-band-aid-entity-structure-for-key-accounts.md
+- lessons/domain-expertise-leads-ai-accelerated-product-builds-d49de9.md
+- lessons/domain-expertise-leads-ai-accelerated-product-builds-d49de9.md -> lessons/domain-expertise-leads-ai-accelerated-product-builds.md
+- lessons/domain-translator-between-engineering-and-capital-f571a6.md
+- lessons/domain-translator-between-engineering-and-capital-f571a6.md -> lessons/domain-translator-between-engineering-and-capital.md
+- lessons/durable-workflows-for-long-running-agents-543b67.md
+- lessons/durable-workflows-for-long-running-agents-543b67.md -> lessons/durable-workflows-for-long-running-agents.md
+- lessons/engaging-a-hire-still-serving-notice-e6b1cc.md
+- lessons/engaging-a-hire-still-serving-notice-e6b1cc.md -> lessons/engaging-a-hire-still-serving-notice.md
+- lessons/enter-institutional-portfolios-at-the-capital-layer-62136c.md
+- lessons/enter-institutional-portfolios-at-the-capital-layer-62136c.md -> lessons/enter-institutional-portfolios-at-the-capital-layer.md
+- lessons/entity-transition-requires-counterparty-reissued-request-92c82c.md
+- lessons/entity-transition-requires-counterparty-reissued-request-92c82c.md -> lessons/entity-transition-requires-counterparty-reissued-request.md
+- lessons/expert-knowledge-to-learning-module-pipeline-12c48d.md
+- lessons/expert-knowledge-to-learning-module-pipeline-12c48d.md -> lessons/expert-knowledge-to-learning-module-pipeline.md
+- lessons/facility-type-benchmarks-beat-blended-savings-claims-10253a.md
+- lessons/facility-type-benchmarks-beat-blended-savings-claims-10253a.md -> lessons/facility-type-benchmarks-beat-blended-savings-claims.md
+- lessons/feasibility-constrained-recommendations-9a7811.md
+- lessons/feasibility-constrained-recommendations-9a7811.md -> lessons/feasibility-constrained-recommendations.md
+- lessons/federated-departmental-agents-cross-check-95f067.md
+- lessons/federated-departmental-agents-cross-check-95f067.md -> lessons/federated-departmental-agents-cross-check.md
+- lessons/fireside-format-makes-an-event-series-recur-80ecb6.md
+- lessons/fireside-format-makes-an-event-series-recur-80ecb6.md -> lessons/fireside-format-makes-an-event-series-recur.md
+- lessons/first-poc-is-always-on-our-balance-sheet-7a1e1b.md
+- lessons/first-poc-is-always-on-our-balance-sheet-7a1e1b.md -> lessons/first-poc-is-always-on-our-balance-sheet.md
+- lessons/fixed-leases-in-unproven-markets-trap-capital-7b845b.md
+- lessons/fixed-leases-in-unproven-markets-trap-capital-7b845b.md -> lessons/fixed-leases-in-unproven-markets-trap-capital.md
+- lessons/gate-model-access-by-user-population-2f88ab.md
+- lessons/gate-model-access-by-user-population-2f88ab.md -> lessons/gate-model-access-by-user-population.md
+- lessons/gate-timeline-claims-against-delivery-reality-1f11ca.md
+- lessons/gate-timeline-claims-against-delivery-reality-1f11ca.md -> lessons/gate-timeline-claims-against-delivery-reality.md
+- lessons/gm-territorial-resistance-design-for-zero-cooperation-fb0805.md
+- lessons/gm-territorial-resistance-design-for-zero-cooperation-fb0805.md -> lessons/gm-territorial-resistance-design-for-zero-cooperation.md
+- lessons/hire-for-candidate-optionality-over-location-cdd0c8.md
+- lessons/hire-for-candidate-optionality-over-location-cdd0c8.md -> lessons/hire-for-candidate-optionality-over-location.md
+- lessons/hire-for-open-minds-not-competitor-experience-29dee6.md
+- lessons/hire-for-open-minds-not-competitor-experience-29dee6.md -> lessons/hire-for-open-minds-not-competitor-experience.md
+- lessons/hiring-lead-time-paces-org-buildout-7f3040.md
+- lessons/hiring-lead-time-paces-org-buildout-7f3040.md -> lessons/hiring-lead-time-paces-org-buildout.md
+- lessons/hiring-lead-time-starts-with-agency-contracting-0f614b.md
+- lessons/hiring-lead-time-starts-with-agency-contracting-0f614b.md -> lessons/hiring-lead-time-starts-with-agency-contracting.md
+- lessons/hr-platform-payroll-priced-per-country-not-per-seat-e3d30c.md
+- lessons/hr-platform-payroll-priced-per-country-not-per-seat-e3d30c.md -> lessons/hr-platform-payroll-priced-per-country-not-per-seat.md
+- lessons/implementation-path-beats-platform-demo-in-real-assets-ai-sales-19fdd0.md
+- lessons/implementation-path-beats-platform-demo-in-real-assets-ai-sales-19fdd0.md -> lessons/implementation-path-beats-platform-demo-in-real-assets-ai-sales.md
+- lessons/individual-oauth-grants-become-shadow-apps-db9810.md
+- lessons/individual-oauth-grants-become-shadow-apps-db9810.md -> lessons/individual-oauth-grants-become-shadow-apps.md
+- lessons/internal-tools-need-onboarding-trigger-5e15a1.md
+- lessons/internal-tools-need-onboarding-trigger-5e15a1.md -> lessons/internal-tools-need-onboarding-trigger.md
+- lessons/investor-data-must-be-audited-not-self-reported-d8bf2a.md
+- lessons/investor-data-must-be-audited-not-self-reported-d8bf2a.md -> lessons/investor-data-must-be-audited-not-self-reported.md
+- lessons/ip-tax-nexus-follows-engineers-not-registration-fbe464.md
+- lessons/ip-tax-nexus-follows-engineers-not-registration-fbe464.md -> lessons/ip-tax-nexus-follows-engineers-not-registration.md
+- lessons/it-signoff-before-internal-software-builds-c12c1d.md
+- lessons/it-signoff-before-internal-software-builds-c12c1d.md -> lessons/it-signoff-before-internal-software-builds.md
+- lessons/itemise-and-price-waived-services-4f3db2.md
+- lessons/itemise-and-price-waived-services-4f3db2.md -> lessons/itemise-and-price-waived-services.md
+- lessons/legacy-services-unit-caps-ai-native-margins-f0e837.md
+- lessons/legacy-services-unit-caps-ai-native-margins-f0e837.md -> lessons/legacy-services-unit-caps-ai-native-margins.md
+- lessons/live-generated-client-demos-66d215.md
+- lessons/live-generated-client-demos-66d215.md -> lessons/live-generated-client-demos.md
+- lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646.md
+- lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646.md -> lessons/live-in-meeting-demo-replaces-developer-round-trip.md
+- lessons/llm-document-workflows-avoid-pdf-source-597418.md
+- lessons/llm-document-workflows-avoid-pdf-source-597418.md -> lessons/llm-document-workflows-avoid-pdf-source.md
+- lessons/local-anchor-investor-market-entry-template-c2bd76.md
+- lessons/local-anchor-investor-market-entry-template-c2bd76.md -> lessons/local-anchor-investor-market-entry-template.md
+- lessons/local-investor-eligibility-varies-by-jurisdiction-e27e92.md
+- lessons/local-investor-eligibility-varies-by-jurisdiction-e27e92.md -> lessons/local-investor-eligibility-varies-by-jurisdiction.md
+- lessons/localise-hiring-to-citizens-per-market-46d682.md
+- lessons/localise-hiring-to-citizens-per-market-46d682.md -> lessons/localise-hiring-to-citizens-per-market.md
+- lessons/manual-first-iterations-are-template-production-83247c.md
+- lessons/manual-first-iterations-are-template-production-83247c.md -> lessons/manual-first-iterations-are-template-production.md
+- lessons/market-count-as-infrastructure-redundancy-f8d2ac.md
+- lessons/market-count-as-infrastructure-redundancy-f8d2ac.md -> lessons/market-count-as-infrastructure-redundancy.md
+- lessons/market-entry-is-gated-by-a-reference-asset-889064.md
+- lessons/market-entry-is-gated-by-a-reference-asset-889064.md -> lessons/market-entry-is-gated-by-a-reference-asset.md
+- lessons/market-entry-prioritised-by-regulatory-penalty-severity-6a7637.md
+- lessons/market-entry-prioritised-by-regulatory-penalty-severity-6a7637.md -> lessons/market-entry-prioritised-by-regulatory-penalty-severity.md
+- lessons/market-entry-runs-on-decade-old-relationships-fdc00e.md
+- lessons/market-entry-runs-on-decade-old-relationships-fdc00e.md -> lessons/market-entry-runs-on-decade-old-relationships.md
+- lessons/meter-managed-cloud-services-before-adopting-e34cd9.md
+- lessons/meter-managed-cloud-services-before-adopting-e34cd9.md -> lessons/meter-managed-cloud-services-before-adopting.md
+- lessons/model-availability-is-market-specific-92824f.md
+- lessons/model-availability-is-market-specific-92824f.md -> lessons/model-availability-is-market-specific.md
+- lessons/model-parity-continuous-learning-is-the-moat-79574d.md
+- lessons/model-parity-continuous-learning-is-the-moat-79574d.md -> lessons/model-parity-continuous-learning-is-the-moat.md
+- lessons/no-pushback-signals-comprehension-gap-not-buy-in-b5f637.md
+- lessons/no-pushback-signals-comprehension-gap-not-buy-in-b5f637.md -> lessons/no-pushback-signals-comprehension-gap-not-buy-in.md
+- lessons/onboarding-time-measures-infrastructure-fragility-aeac83.md
+- lessons/onboarding-time-measures-infrastructure-fragility-aeac83.md -> lessons/onboarding-time-measures-infrastructure-fragility.md
+- lessons/one-management-system-for-group-iso-certification-1c8638.md
+- lessons/one-management-system-for-group-iso-certification-1c8638.md -> lessons/one-management-system-for-group-iso-certification.md
+- lessons/operator-versus-investor-value-framing-9fb1e1.md
+- lessons/operator-versus-investor-value-framing-9fb1e1.md -> lessons/operator-versus-investor-value-framing.md
+- lessons/outcome-based-pilots-unlock-capex-frozen-accounts-30538b.md
+- lessons/outcome-based-pilots-unlock-capex-frozen-accounts-30538b.md -> lessons/outcome-based-pilots-unlock-capex-frozen-accounts.md
+- lessons/outcome-based-pricing-removes-capex-objection-476983.md
+- lessons/outcome-based-pricing-removes-capex-objection-476983.md -> lessons/outcome-based-pricing-removes-capex-objection.md
+- lessons/outcome-pricing-beats-free-access-a3a621.md
+- lessons/outcome-pricing-beats-free-access-a3a621.md -> lessons/outcome-pricing-beats-free-access.md
+- lessons/outsourcing-fails-on-missing-internal-standards-c86f73.md
+- lessons/outsourcing-fails-on-missing-internal-standards-c86f73.md -> lessons/outsourcing-fails-on-missing-internal-standards.md
+- lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines-4d18b5.md
+- lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines-4d18b5.md -> lessons/over-restrictive-confidentiality-breaks-knowledge-pipelines.md
+- lessons/own-the-knowledge-vocabulary-700236.md
+- lessons/own-the-knowledge-vocabulary-700236.md -> lessons/own-the-knowledge-vocabulary.md
+- lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck-7d39d2.md
+- lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck-7d39d2.md -> lessons/parallel-investor-channels-avoid-single-counterparty-bottleneck.md
+- lessons/partner-fronts-the-platform-to-cross-internal-silos-fbfa59.md
+- lessons/partner-fronts-the-platform-to-cross-internal-silos-fbfa59.md -> lessons/partner-fronts-the-platform-to-cross-internal-silos.md
+- lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a.md
+- lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a.md -> lessons/partner-led-entry-beats-direct-entry-long-contracts.md
+- lessons/partner-role-specs-are-capability-sets-42a0ea.md
+- lessons/partner-role-specs-are-capability-sets-42a0ea.md -> lessons/partner-role-specs-are-capability-sets.md
+- lessons/per-market-model-sovereignty-as-commercial-moat-3241e3.md
+- lessons/per-market-model-sovereignty-as-commercial-moat-3241e3.md -> lessons/per-market-model-sovereignty-as-commercial-moat.md
+- lessons/pitch-claims-that-depend-on-client-platforms-are-conditions-7455e1.md
+- lessons/pitch-claims-that-depend-on-client-platforms-are-conditions-7455e1.md -> lessons/pitch-claims-that-depend-on-client-platforms-are-conditions.md
+- lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation-ec59f4.md
+- lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation-ec59f4.md -> lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation.md
+- lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings-482324.md
+- lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings-482324.md -> lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings.md
+- lessons/price-client-value-at-destination-market-rates-0977f8.md
+- lessons/price-client-value-at-destination-market-rates-0977f8.md -> lessons/price-client-value-at-destination-market-rates.md
+- lessons/price-the-data-provenance-work-566105.md
+- lessons/price-the-data-provenance-work-566105.md -> lessons/price-the-data-provenance-work.md
+- lessons/prime-radiant-instances-diverge-by-owner-cc4039.md
+- lessons/prime-radiant-instances-diverge-by-owner-cc4039.md -> lessons/prime-radiant-instances-diverge-by-owner.md
+- lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features-2a40f1.md
+- lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features-2a40f1.md -> lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features.md
+- lessons/process-owners-drive-automation-not-compliance-consultants-d30c9a.md
+- lessons/process-owners-drive-automation-not-compliance-consultants-d30c9a.md -> lessons/process-owners-drive-automation-not-compliance-consultants.md
+- lessons/product-marketing-over-brand-comms-at-go-to-market-stage-962412.md
+- lessons/product-marketing-over-brand-comms-at-go-to-market-stage-962412.md -> lessons/product-marketing-over-brand-comms-at-go-to-market-stage.md
+- lessons/progressive-discovery-beats-rag-for-institutional-memory-666df4.md
+- lessons/progressive-discovery-beats-rag-for-institutional-memory-666df4.md -> lessons/progressive-discovery-beats-rag-for-institutional-memory.md
+- lessons/prompt-cache-stability-in-agent-harnesses-54a8e9.md
+- lessons/prompt-cache-stability-in-agent-harnesses-54a8e9.md -> lessons/prompt-cache-stability-in-agent-harnesses.md
+- lessons/prototype-elapsed-time-is-not-a-production-baseline-1e0d71.md
+- lessons/prototype-elapsed-time-is-not-a-production-baseline-1e0d71.md -> lessons/prototype-elapsed-time-is-not-a-production-baseline.md
+- lessons/prove-foundation-model-ownership-for-ai-valuation-c1c3af.md
+- lessons/prove-foundation-model-ownership-for-ai-valuation-c1c3af.md -> lessons/prove-foundation-model-ownership-for-ai-valuation.md
+- lessons/public-footprint-must-support-third-party-diligence-6e7fb2.md
+- lessons/public-footprint-must-support-third-party-diligence-6e7fb2.md -> lessons/public-footprint-must-support-third-party-diligence.md
+- lessons/publish-derived-knowledge-withhold-source-code-6fe034.md
+- lessons/publish-derived-knowledge-withhold-source-code-6fe034.md -> lessons/publish-derived-knowledge-withhold-source-code.md
+- lessons/qualify-write-back-path-before-building-ai-pilot-3104e4.md
+- lessons/qualify-write-back-path-before-building-ai-pilot-3104e4.md -> lessons/qualify-write-back-path-before-building-ai-pilot.md
+- lessons/raw-transcript-over-vendor-summary-81e382.md
+- lessons/raw-transcript-over-vendor-summary-81e382.md -> lessons/raw-transcript-over-vendor-summary.md
+- lessons/raw-transcripts-over-vendor-meeting-summaries-74eb11.md
+- lessons/raw-transcripts-over-vendor-meeting-summaries-74eb11.md -> lessons/raw-transcripts-over-vendor-meeting-summaries.md
+- lessons/real-estate-technology-officer-is-sponsor-not-buyer-e8f914.md
+- lessons/real-estate-technology-officer-is-sponsor-not-buyer-e8f914.md -> lessons/real-estate-technology-officer-is-sponsor-not-buyer.md
+- lessons/real-operating-data-not-synthetic-yields-sellable-correlations-bf8851.md
+- lessons/real-operating-data-not-synthetic-yields-sellable-correlations-bf8851.md -> lessons/real-operating-data-not-synthetic-yields-sellable-correlations.md
+- lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae.md
+- lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae.md -> lessons/rebuild-vendor-platform-from-source-at-handover.md
+- lessons/recruitment-agency-onboarding-lead-time-4f4635.md
+- lessons/recruitment-agency-onboarding-lead-time-4f4635.md -> lessons/recruitment-agency-onboarding-lead-time.md
+- lessons/regulator-programmes-gate-on-a-named-production-client-824048.md
+- lessons/regulator-programmes-gate-on-a-named-production-client-824048.md -> lessons/regulator-programmes-gate-on-a-named-production-client.md
+- lessons/reit-buyers-buy-against-tax-erosion-cebfd4.md
+- lessons/reit-buyers-buy-against-tax-erosion-cebfd4.md -> lessons/reit-buyers-buy-against-tax-erosion.md
+- lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8.md
+- lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8.md -> lessons/reit-buyers-buy-margin-growth-not-energy-savings.md
+- lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2.md
+- lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2.md -> lessons/relationship-pipelines-run-on-the-counterparty-clock.md
+- lessons/relocation-requirement-throttles-hiring-quality-8d0139.md
+- lessons/relocation-requirement-throttles-hiring-quality-8d0139.md -> lessons/relocation-requirement-throttles-hiring-quality.md
+- lessons/reopen-vendor-choice-when-promised-integration-slips-e055f3.md
+- lessons/reopen-vendor-choice-when-promised-integration-slips-e055f3.md -> lessons/reopen-vendor-choice-when-promised-integration-slips.md
+- lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744.md
+- lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744.md -> lessons/replacement-framed-poc-measures-against-the-incumbent.md
+- lessons/retrofit-delivery-is-the-scaling-constraint-12355d.md
+- lessons/retrofit-delivery-is-the-scaling-constraint-12355d.md -> lessons/retrofit-delivery-is-the-scaling-constraint.md
+- lessons/review-capacity-caps-learning-content-production-510391.md
+- lessons/review-capacity-caps-learning-content-production-510391.md -> lessons/review-capacity-caps-learning-content-production.md
+- lessons/room-account-recordings-collapse-speaker-identity-8196b8.md
+- lessons/room-account-recordings-collapse-speaker-identity-8196b8.md -> lessons/room-account-recordings-collapse-speaker-identity.md
+- lessons/sales-narrative-must-match-the-public-website-50634c.md
+- lessons/sales-narrative-must-match-the-public-website-50634c.md -> lessons/sales-narrative-must-match-the-public-website.md
+- lessons/scope-bounded-hybrid-trials-for-senior-external-engagements-031c70.md
+- lessons/scope-bounded-hybrid-trials-for-senior-external-engagements-031c70.md -> lessons/scope-bounded-hybrid-trials-for-senior-external-engagements.md
+- lessons/scope-meeting-recordings-to-the-meeting-not-the-day-87bcde.md
+- lessons/scope-meeting-recordings-to-the-meeting-not-the-day-87bcde.md -> lessons/scope-meeting-recordings-to-the-meeting-not-the-day.md
+- lessons/scoped-subset-pilot-over-full-transformation-pitch-a7f828.md
+- lessons/scoped-subset-pilot-over-full-transformation-pitch-a7f828.md -> lessons/scoped-subset-pilot-over-full-transformation-pitch.md
+- lessons/sell-ai-to-asset-owners-as-capital-growth-9c1b9b.md
+- lessons/sell-ai-to-asset-owners-as-capital-growth-9c1b9b.md -> lessons/sell-ai-to-asset-owners-as-capital-growth.md
+- lessons/sell-building-ai-to-asset-managers-caab50.md
+- lessons/sell-building-ai-to-asset-managers-caab50.md -> lessons/sell-building-ai-to-asset-managers.md
+- lessons/sell-data-at-the-altitude-where-it-is-worth-most-95c6a6.md
+- lessons/sell-data-at-the-altitude-where-it-is-worth-most-95c6a6.md -> lessons/sell-data-at-the-altitude-where-it-is-worth-most.md
+- lessons/sell-on-asset-value-uplift-not-cost-savings-5bf783.md
+- lessons/sell-on-asset-value-uplift-not-cost-savings-5bf783.md -> lessons/sell-on-asset-value-uplift-not-cost-savings.md
+- lessons/sell-reit-buyers-on-dpu-not-cost-savings-13e7a8.md
+- lessons/sell-reit-buyers-on-dpu-not-cost-savings-13e7a8.md -> lessons/sell-reit-buyers-on-dpu-not-cost-savings.md
+- lessons/sell-retrofit-economics-to-the-investors-exit-4362b9.md
+- lessons/sell-retrofit-economics-to-the-investors-exit-4362b9.md -> lessons/sell-retrofit-economics-to-the-investors-exit.md
+- lessons/sell-through-incumbents-in-long-tenure-contract-markets-fd136b.md
+- lessons/sell-through-incumbents-in-long-tenure-contract-markets-fd136b.md -> lessons/sell-through-incumbents-in-long-tenure-contract-markets.md
+- lessons/sell-through-the-operator-not-the-asset-owner-53b434.md
+- lessons/sell-through-the-operator-not-the-asset-owner-53b434.md -> lessons/sell-through-the-operator-not-the-asset-owner.md
+- lessons/sell-to-capital-layer-not-operator-layer-c8ec0a.md
+- lessons/sell-to-capital-layer-not-operator-layer-c8ec0a.md -> lessons/sell-to-capital-layer-not-operator-layer.md
+- lessons/sell-to-client-transformation-not-facilities-layer-4952e0.md
+- lessons/sell-to-client-transformation-not-facilities-layer-4952e0.md -> lessons/sell-to-client-transformation-not-facilities-layer.md
+- lessons/service-not-vendor-positioning-for-complex-asset-owners-424b11.md
+- lessons/service-not-vendor-positioning-for-complex-asset-owners-424b11.md -> lessons/service-not-vendor-positioning-for-complex-asset-owners.md
+- lessons/share-upside-instead-of-adding-owner-cost-b17202.md
+- lessons/share-upside-instead-of-adding-owner-cost-b17202.md -> lessons/share-upside-instead-of-adding-owner-cost.md
+- lessons/singapore-investor-decks-lead-with-story-not-terms-72d623.md
+- lessons/singapore-investor-decks-lead-with-story-not-terms-72d623.md -> lessons/singapore-investor-decks-lead-with-story-not-terms.md
+- lessons/single-standard-recruitment-terms-cost-lead-time-d4998c.md
+- lessons/single-standard-recruitment-terms-cost-lead-time-d4998c.md -> lessons/single-standard-recruitment-terms-cost-lead-time.md
+- lessons/soft-skills-and-network-over-domain-expertise-1842fc.md
+- lessons/soft-skills-and-network-over-domain-expertise-1842fc.md -> lessons/soft-skills-and-network-over-domain-expertise.md
+- lessons/source-of-truth-versus-derivative-wiki-layer-847920.md
+- lessons/source-of-truth-versus-derivative-wiki-layer-847920.md -> lessons/source-of-truth-versus-derivative-wiki-layer.md
+- lessons/sovereignty-and-opex-win-the-contract-4c4f9c.md
+- lessons/sovereignty-and-opex-win-the-contract-4c4f9c.md -> lessons/sovereignty-and-opex-win-the-contract.md
+- lessons/start-ai-work-inside-the-company-account-8646a7.md
+- lessons/start-ai-work-inside-the-company-account-8646a7.md -> lessons/start-ai-work-inside-the-company-account.md
+- lessons/structural-transparency-with-listed-company-procurement-44919b.md
+- lessons/structural-transparency-with-listed-company-procurement-44919b.md -> lessons/structural-transparency-with-listed-company-procurement.md
+- lessons/synthetic-data-proves-plumbing-not-insight-7b54c3.md
+- lessons/synthetic-data-proves-plumbing-not-insight-7b54c3.md -> lessons/synthetic-data-proves-plumbing-not-insight.md
+- lessons/technical-translation-needs-a-domain-reviewer-a2fb2e.md
+- lessons/technical-translation-needs-a-domain-reviewer-a2fb2e.md -> lessons/technical-translation-needs-a-domain-reviewer.md
+- lessons/test-competitor-ai-claims-against-capability-7e36a0.md
+- lessons/test-competitor-ai-claims-against-capability-7e36a0.md -> lessons/test-competitor-ai-claims-against-capability.md
+- lessons/token-spend-is-not-an-adoption-metric-18faae.md
+- lessons/token-spend-is-not-an-adoption-metric-18faae.md -> lessons/token-spend-is-not-an-adoption-metric.md
+- lessons/tool-evaluation-is-the-human-bottleneck-870549.md
+- lessons/tool-evaluation-is-the-human-bottleneck-870549.md -> lessons/tool-evaluation-is-the-human-bottleneck.md
+- lessons/top-down-entry-via-asset-owner-not-operator-8dc545.md
+- lessons/top-down-entry-via-asset-owner-not-operator-8dc545.md -> lessons/top-down-entry-via-asset-owner-not-operator.md
+- lessons/trace-headline-figures-to-their-derivation-fb72aa.md
+- lessons/trace-headline-figures-to-their-derivation-fb72aa.md -> lessons/trace-headline-figures-to-their-derivation.md
+- lessons/trade-platform-fees-for-portfolio-wide-data-access-d29d0e.md
+- lessons/trade-platform-fees-for-portfolio-wide-data-access-d29d0e.md -> lessons/trade-platform-fees-for-portfolio-wide-data-access.md
+- lessons/tree-index-beats-flat-index-at-scale-59c633.md
+- lessons/tree-index-beats-flat-index-at-scale-59c633.md -> lessons/tree-index-beats-flat-index-at-scale.md
+- lessons/utility-contracts-leak-without-submetered-verification-8ac43d.md
+- lessons/utility-contracts-leak-without-submetered-verification-8ac43d.md -> lessons/utility-contracts-leak-without-submetered-verification.md
+- lessons/validate-inherited-training-material-before-reuse-e0f9c6.md
+- lessons/validate-inherited-training-material-before-reuse-e0f9c6.md -> lessons/validate-inherited-training-material-before-reuse.md
+- lessons/vendor-specified-building-plant-is-systematically-oversized-945712.md
+- lessons/vendor-specified-building-plant-is-systematically-oversized-945712.md -> lessons/vendor-specified-building-plant-is-systematically-oversized.md
+- lessons/verify-provider-market-coverage-before-entity-architecture-2fa36a.md
+- lessons/verify-provider-market-coverage-before-entity-architecture-2fa36a.md -> lessons/verify-provider-market-coverage-before-entity-architecture.md
+- lessons/verify-residency-status-before-positioning-a-market-hire-149dcb.md
+- lessons/verify-residency-status-before-positioning-a-market-hire-149dcb.md -> lessons/verify-residency-status-before-positioning-a-market-hire.md
+- lessons/volume-hiring-needs-one-benchmarked-screen-2f77d8.md
+- lessons/volume-hiring-needs-one-benchmarked-screen-2f77d8.md -> lessons/volume-hiring-needs-one-benchmarked-screen.md
+- lessons/whole-site-metering-validates-but-cannot-optimise-75e6d3.md
+- lessons/whole-site-metering-validates-but-cannot-optimise-75e6d3.md -> lessons/whole-site-metering-validates-but-cannot-optimise.md

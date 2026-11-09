@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:38Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong pushed the Dubai AI office to settle how Prime Radiant will handle data sovereignty before it moves off laptops into the cloud, and the meeting ended with no architecture chosen: mirroring the vault in every market, and tagging a federated vault with geographic and role-based rules,"
 topics: [prime-radiant, data-sovereignty, aws-cloud-migration, training-handover, ai-video-pipeline, research-vs-product, latency, access-control]
 decisions: [ai-office-stays-in-research-and-development, build-and-transfer-operating-model, prime-radiant-moves-to-the-cloud, hide-prime-radiant-internals-from-users, staged-handover-of-video-production-to-training, render-training-videos-on-google-cloud]
@@ -38,7 +38,7 @@ fact_checked_at: 2026-11-06
 fact_checked_claims: 12
 related: [ai-native, prime-radiant, data-sovereignty]
 reparse_requested: people-labels
-digest_body_sha: 0ab60eeaf4518f1f
+digest_body_sha: 744b946d23908cd2
 ---
 
 # CEO AI-Native Review: Prime Radiant Cloud and Sovereignty — 27 Oct 2026
@@ -60,24 +60,70 @@ The near-term work is the training handover. Emma gets the video pipeline in sta
 - **Hand training-video production to Emma in three stages, script first.** Emma takes over video production in stages: first she supplies only the script and the AI renders the video, then she reviews pre-renders in the editing view, and last she receives the tools, skills and accounts to run it herself. Not fully settled: it had not yet been put to Emma - the call with her was scheduled for the same afternoon - and it was stated by the unresolved Dubai room account. See [[staged-handover-of-video-production-to-training]].
 - **Render training videos on Google Cloud, not on Emma's laptop.** Video rendering for training moves to Google Cloud because Emma has a standard-issue Windows machine that is not powerful enough. Not fully settled: it depends on a Google Cloud project, a billing account and card approval that are not in place, and it was stated by the unresolved Dubai room account. See [[render-training-videos-on-google-cloud]].
 
-## By Wed 28 Oct
+## Action items
 
-- [ ] **Send Bonaventure the highlights of the Emma handover call.** Bonaventure's test of the handover is whether training becomes self-serving without drawing on the AI office, and the call with Emma is where that gets scoped. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain). Due Tue 27 Oct.
+### By Wed 28 Oct
 
-## This week
+- [ ] **Send Bonaventure the highlights of the Emma handover call.** Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain). Due Tue 27 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CEO's test of the handover is whether training becomes self-serving; the Emma call is where that is scoped.
+  - Definition of done: Written summary of the Emma call sent to the CEO, covering handover steps and where her time goes.
+  - Depends / related: Follows the 3pm call with Emma on the day of the meeting.
+  - Owner reasoning: A first-person commitment made by a voice on the shared Dubai room account, so it cannot be bound to a roster person.
+  - Parent task: Training video production handover to Emma
+  - Related existing tasks: training video production handover
+  - Search terms: Emma, handover call highlights, training video
+  - Evidence: jdg-cr02 DXB Office: We're meeting with her at 3 o' clock this afternoon so we'll get more detailed.
 
-- [ ] **Approve the pending card payment request for the AI office tool trial.** The team cannot trial the tool until the payment is approved, and the same approval route is about to carry the ElevenLabs and Google Cloud subscriptions the training handover depends on. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Ask legal whether UAE staff data may sit in AWS Singapore.** The whole cloud build is waiting on this: the room said repeatedly that it is a legal rather than a technical question and that it needs the rules before it can design the sharing model. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain).
-- [ ] **Check cross-region latency with Jono before fixing the hosting region.** Bonaventure's main technical objection to a single region was latency across markets, and nobody has tested it; Jono owns the infrastructure call. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain).
-- [ ] **Build a high-level explainer of how Prime Radiant indexes and searches.** Bonaventure said he is lost on how Prime Radiant retrieves information, and that gap sat underneath most of the meeting's disagreements about sovereignty, tagging and latency. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain).
-- [ ] **Set up janusd.com ElevenLabs subscription and Google Cloud billing for training renders.** Emma cannot be handed the video pipeline until she has her own ElevenLabs access and a cloud render target, and the current accounts sit on the janusd.io sandbox. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice), with Andre (not certain).
+### This week
+
+- [ ] **Approve the pending card payment request for the AI office tool trial.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Dubai team asked to trial a tool and is blocked on the card approval; the same route is about to carry the ElevenLabs and Google Cloud subscriptions for the training handover.
+  - Definition of done: Payment request approved on the company card and the requester confirms access.
+  - Depends / related: Requester must confirm which tool is meant; the transcript records it only as 'the drop one'.
+  - Owner reasoning: Bonaventure holds the card approvals and committed in the first person - 'Let me see. I'll check it.' The tool name is garbled in the transcript as 'the drop one', so the object needs confirming with the requester.
+  - Search terms: card approval, payment request, subscription, AI office tooling
+  - Evidence: jdg-cr02 DXB Office: Speaking of which, you haven't approved the drop one yet.
+- [ ] **Ask legal whether UAE staff data may sit in AWS Singapore.** Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The cloud architecture cannot be settled until legal says which data may leave its market; the room stated the blocker is regulatory, not technical.
+  - Definition of done: Written legal answer on hosting UAE-created data in AWS Singapore, plus the list of what must stay in-market.
+  - Depends / related: Peter (legal counsel); DWTC free-zone terms; UK and Singapore entity structure; feeds the mirrored-versus-federated architecture choice.
+  - Owner reasoning: The commitment came from a voice on the shared Dubai room account, which merges at least two people, so no roster slug can be bound. Bonaventure pressed the question and the room answered that it would go to legal.
+  - Parent task: Prime Radiant cloud migration
+  - Related existing tasks: Prime Radiant cloud migration
+  - Search terms: data sovereignty, legal opinion, AWS Singapore, UAE data residency, Peter
+  - Evidence: jdg-cr02 DXB Office: Are we allowed to run an AWS service in Singapore for our UAE employees?
+- [ ] **Check cross-region latency with Jono before fixing the hosting region.** Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Latency across markets was the CEO's main technical objection to a single hosting region and has never been tested.
+  - Definition of done: Jono's latency answer for UAE and UK users against AWS Singapore, recorded against the hosting decision.
+  - Depends / related: Jono owns infrastructure; feeds the mirrored-versus-federated architecture choice.
+  - Owner reasoning: A first-person commitment, but made by a voice on the shared Dubai room account, so it cannot be bound to a roster person.
+  - Parent task: Prime Radiant cloud migration
+  - Related existing tasks: Prime Radiant cloud migration
+  - Search terms: latency, AWS region, Jono, Singapore hosting
+  - Evidence: jdg-cr02 DXB Office: Anyway, let me ask John about that.
+- [ ] **Build a high-level explainer of how Prime Radiant indexes and searches.** Owner: jdg-cr02 DXB Office (unresolved Dubai room voice) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CEO said he is lost on how retrieval works, and that gap sat under the sovereignty, tagging and latency arguments.
+  - Definition of done: Presentation delivered covering indexing, tree search, tag effects and where latency comes from.
+  - Depends / related: Builds on the tree-search index restructure; pairs with the latency check with Jono.
+  - Owner reasoning: Offered in the first person by a voice on the shared Dubai room account after Bonaventure asked to see how the search works, so it cannot be bound to a roster person.
+  - Search terms: Prime Radiant explainer, search, indexing, presentation for CEO
+  - Evidence: Bonaventure Wong: So I wanna, I, I want to see how the search are done.
+- [ ] **Set up janusd.com ElevenLabs subscription and Google Cloud billing for training renders.** Owner: jdg-cr02 DXB Office (unresolved Dubai room voice), with Andre (not certain).
+  - Why: Emma cannot take the video pipeline until ElevenLabs and a cloud render target exist on the company tenancy rather than the sandbox.
+  - Definition of done: ElevenLabs subscription live on janusd.com and a Google Cloud project with billing attached renders a test video.
+  - Depends / related: Needs the CEO's card approval; 'Andre' named for the subscription side, likely IT ops, unconfirmed.
+  - Owner reasoning: Raised in the first person plural by a voice on the shared Dubai room account, naming 'Andre' for the card and subscription side; the name is close to Andrey Timokhov in IT ops but was not confirmed, so no slug is bound.
+  - Parent task: Training video production handover to Emma
+  - Related existing tasks: training video production handover
+  - Search terms: ElevenLabs subscription, Google Cloud billing, janusd.io sandbox, render
+  - Evidence: jdg-cr02 DXB Office: Right now the 11 labs that Jad and I are using is registered on IO sandbox account.
 - **Scope the video handover with Emma.** A 3pm call to agree the staged plan and find out where her time is actually going. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice).
 - **Confirm Nas's start and finish his laptop.** He is due next week and the machine setup has thrown up issues. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice).
-- **Research the sovereignty rules before committing infrastructure.** What is required, and how flexible Prime Radiant has to be across the UK, Singapore and the UAE. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice).
-- Test the geographic tagging rather than assume it, given how much tagging the proposed design implies. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice).
+- **Research the sovereignty rules before committing infrastructure.** What is required, and how flexible Prime Radiant has to be across the UK, Singapore and the UAE. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice). Raised by [[bonaventure-wong|Bonaventure Wong]].
+- Test the geographic tagging rather than assume it, given how much tagging the proposed design implies. Owner: jdg-cr02 DXB Office (unresolved Dubai room voice). Raised by [[bonaventure-wong|Bonaventure Wong]].
 - **Clear the way for Nas.** Bonaventure wants a few things settled this week before bringing him over. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - **Sovereignty as a product feature.** Mirrored or federated Prime Radiant per market, with a master index deciding what crosses borders. Horizon: quarter.
 - **Build the connectivity fabric between vaults.** The cross-indexing layer that knows where knowledge lives and what may be shared. Horizon: quarter.
@@ -87,6 +133,34 @@ The near-term work is the training handover. Emma gets the video pipeline in sta
 - **From content to decisions.** Agents that approve business trips, leave requests and invoices once the content layer is deployed.
 - **Buildings as the first external market.** An adjacent product reusing the knowledge core on different data types and raw signals. Horizon: year.
 
+## Blockers
+
+- AWS cannot be used for hosting in the UAE, so the Dubai team's Prime Radiant cannot sit in its own market. Blocks [[prime-radiant]].
+- The cloud sharing design cannot be settled until legal supplies the residency and privacy rules it has to implement. Blocks [[prime-radiant]].
+- Emma cannot be handed video rendering until the ElevenLabs subscription and Google Cloud billing account exist, which needs Bonaventure's card approval. Blocks [[emma-mccall]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- No team has been identified to take product, provisioning and administration, so the handover the CEO decided on has nowhere to go. Blocks [[prime-radiant]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
+- **Index file outgrew the search.** Jehad rebuilt it as a tree search, and it is faster, more accurate and takes much bigger indexes.
+- **Users edit the wiki directly.** Files get changed and directories moved.
+- **Latency lives in retrieval, not the pipe.** The cloud agent's search dominates, not the network. (not certain)
+- **Laptops cannot carry the connectivity layer.** Slack was tried and only half worked.
+- **Prime Radiant is per person, not per department.** Departments are the roll-up.
+- **Claude orchestrates the video stack.** Hyperframes, ElevenLabs and FFmpeg driven as components.
+- **Outcomes folders already produce the HQ report.** Monthly and weekly, with decisions and meeting hours.
+- **AWS is unusable in the UAE.** Singapore has to serve the Dubai team. (not certain)
+- **Training splits into video and text.** Two learner types, documentation kept for depth. (not certain)
+
+## Open questions
+
+- May the company host UAE employees' Prime Radiant data on AWS in Singapore?
+- Which Prime Radiant knowledge must stay in the market where it was created, and which may be replicated?
+- Should Prime Radiant be mirrored in every market, or federated per market with a master index controlling what is shared? (Bonaventure Wong)
+- Should certification training content be global across all markets, or held per market?
+- Who takes over product definition, deployment and administration of Prime Radiant from the AI office?
+- Is there a revenue stream in running the Prime Radiant setup and configuration service for clients? (Bonaventure Wong)
+
 ## Context
 
 - **Data sovereignty.** No architecture chosen, legal sets the rules. Mirroring Prime Radiant in every market and tagging a federated vault with geographic plus role-based rules both remain open; the room will ask Peter in legal and take the hosting question to Jono. This supersedes the mid-meeting push to mirror everything everywhere.
@@ -95,15 +169,6 @@ The near-term work is the training handover. Emma gets the video pipeline in sta
 - **Product story.** Sell the outcome, hide the wiki. Both sides agreed end users should never see the file structure or the departmental breakdown, because people have already been editing the wiki and moving directories.
 - **Prime Radiant structure.** Per person, rolled up into departments. The explanation that each person has their own Prime Radiant, with provenance per document and a master index deciding what is shareable, resolved the CEO's confusion about departmental silos.
 - **Training handover.** Staged, starting with Emma writing scripts. A call with her was set for 3pm the same day; rendering moves to Google Cloud, and the ElevenLabs and Google Cloud accounts plus card approval are still outstanding.
-- **Index file outgrew the search.** Jehad rebuilt it as a tree search, and it is faster, more accurate and takes much bigger indexes.
-- **Users edit the wiki directly.** Files get changed and directories moved.
-- **Latency lives in retrieval, not the pipe.** The cloud agent's search dominates, not the network.
-- **Laptops cannot carry the connectivity layer.** Slack was tried and only half worked.
-- **Prime Radiant is per person, not per department.** Departments are the roll-up.
-- **Claude orchestrates the video stack.** Hyperframes, ElevenLabs and FFmpeg driven as components.
-- **Outcomes folders already produce the HQ report.** Monthly and weekly, with decisions and meeting hours.
-- **AWS is unusable in the UAE.** Singapore has to serve the Dubai team.
-- **Training splits into video and text.** Two learner types, documentation kept for depth.
 - **Should Prime Radiant be mirrored in every market, or federated with geographic tagging and a master index?**
   - Bonaventure Wong: Data sovereignty is about where a user creates and accesses data, not only where it is stored, so a decision made in the UK cannot simply be written back to a Singapore vault. Because the IP is only valuable as a compounding whole, he leans to mirroring everything in every market, like duplicating a ledger, and treating that as a product feature rather than a cost. (41:23, 46:28, 48:37, 56:03)
   - jdg-cr02 DXB Office (speaker unconfirmed): Replicating every market into every other market would itself break sovereignty. The right order is to identify what must stay local, then tag each document with role-based access control plus a geographic attribute such as 'UK only, do not replicate', with a master index deciding what is shared. This is a legal and regulatory question, not a technical one; the technology can implement whatever rule it is given. (41:47, 48:53, 62:08, 59:04)
@@ -121,19 +186,6 @@ The near-term work is the training handover. Emma gets the video pipeline in sta
   - jdg-cr02 DXB Office (speaker unconfirmed): Endura was supposed to be pushed further out until Michael opens Korea; they will not fund it for a while and only need a story. Brain power should go to getting the internal system into the cloud, not to product definition for Endura and Keppel, which will differ from each other. (24:45, 69:41, 70:52)
   - Bonaventure Wong: Delivery can wait but the architecture cannot: a cross-border client with different models and regulations per market is exactly the validation case, so the flexibility has to be designed now rather than assumed. (25:02, 23:25, 24:29)
   - Agreed: Ended with architecture work starting now and client delivery deferred: the room's point that Endura needs a story rather than a system was accepted, while Bonaventure's requirement that the flexible architecture be designed today was not dropped.
-- **Blocked.** AWS cannot be used for hosting in the UAE, so the Dubai team's Prime Radiant cannot sit in its own market. Blocks [[prime-radiant]].
-- **Blocked.** The cloud sharing design cannot be settled until legal supplies the residency and privacy rules it has to implement. Blocks [[prime-radiant]].
-- **Blocked.** Emma cannot be handed video rendering until the ElevenLabs subscription and Google Cloud billing account exist, which needs Bonaventure's card approval. Blocks [[emma-mccall]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** No team has been identified to take product, provisioning and administration, so the handover the CEO decided on has nowhere to go. Blocks [[prime-radiant]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-
-## Open questions
-
-- May the company host UAE employees' Prime Radiant data on AWS in Singapore?
-- Which Prime Radiant knowledge must stay in the market where it was created, and which may be replicated?
-- Should Prime Radiant be mirrored in every market, or federated per market with a master index controlling what is shared? (Bonaventure Wong)
-- Should certification training content be global across all markets, or held per market?
-- Who takes over product definition, deployment and administration of Prime Radiant from the AI office?
-- Is there a revenue stream in running the Prime Radiant setup and configuration service for clients? (Bonaventure Wong)
 
 ## Fact-check
 
@@ -162,6 +214,17 @@ Claims from the meeting and the open questions it raised, checked against primar
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5AGA2TQZBAS3RQ04AJ1NMDV).
+
+## Topics
+
+- prime-radiant
+- data-sovereignty
+- aws-cloud-migration
+- training-handover
+- ai-video-pipeline
+- research-vs-product
+- latency
+- access-control
 
 ## Related
 
@@ -203,17 +266,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Michael Bruck: inferred from context; currently `michael-bruck`. Email michaelb@janusd.com is on no person page; michael-bruck is the parser's choice.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.74
-- Rationale: The digest is thorough (full transcript read, confirmed by spot-checking every garbled-name quote against the raw transcript) and the people binding is correctly conservative: no owner, decider, or position was ever bound to the shared jdg-cr02 DXB Office room account despite it carrying at least two voices (one speaks of Michael in the third person, Bonaventure addresses one voice directly as Michael and separately as Mike, one voice says 'Jad and I'); 5 of 6 action items and 3 of 6 decisions are correctly left owner-unbound or decided_by-empty. The meeting date (2026-10-27, a Tuesday) is correct and consistent in frontmatter, and I found no case where 'Nas', 'Andre', the 'Jono/John/Jonas' infrastructure owner, 'the drop one', 'SSify'/'SSFI', or 'Mocks' were quietly promoted to a person/vendor slug. Revise is needed for three reasons: (1) this meeting was captured by two simultaneous Fireflies recordings of the same 102-minute conversation (the room system, and a parallel phone recording filed separately as 2026-10-27-ceo-prime-radiant-hosting-ip-review, recorded_at 15 minutes later and fully nested inside this meeting's window), and the two independent parser/applier passes already created duplicate decision and question pages for the same statements; (2) a residual date-bucket defect survives from the orchestrator's original wrong meeting date (2026-10-26): the lone item under '## By Wed 28 Oct' is inline-dated 'Due Tue 27 Oct', i.e. the meeting day itself, not the section's bucket day; (3) this meeting's 'Jono' and 'Peter' references correctly link only to the generic stub pages, but both names remain fragmented across many unmerged candidate pages vault-wide, a known issue already flagged (and still unresolved) by the prior QA pass on the sibling meeting.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - enrich_existing: lessons/source-of-truth-versus-derivative-wiki-layer (0.5)
-- Review required:
-  - ambiguous_source: people/jono.md - This meeting's infrastructure owner is heard only as 'Jono' (25:43, 27:21, 67:52), 'John' (32:57, 33:46, 55:00, 60:48, 61:41, 65:55), and 'Jonas' (22:37, 33:39) — never a surname. The meeting correctly links only the generic people/jono.md stub, not a named candidate, which is the right call. But the vault already holds at least four unmerged candidate pages for what looks like one person — people/jono.md (empty stub), people/jono-austin.md (filled, person_status external, CTO, updated today with sources including the sibling 2026-10-27 meeting), people/jon-austin.md (title 'Jona', person_status internal), and people/jon-a.md (title 'jona@janusd.com', person_status internal) — plus people/john-austin.md referenced by the prior QA pass. This is the same unresolved fragmentation the 2026-10-27-ceo-prime-radiant-hosting-ip-review QA pass already flagged as person_merge/ambiguous_source; it is still unmerged and this meeting's action items (latency check, cross-region hosting) depend on the same unresolved identity. Do not bind this meeting's Jono/John/Jonas references to any one of them.
-  - ambiguous_source: people/peter.md - This meeting's action item 'Ask legal whether UAE staff data may sit in AWS Singapore' depends on 'Peter' by first name only (evidence_quote: 'jdg-cr02 DXB Office: I guess I'll have to ask legal' / 'Peter and.' at 29:46). The meeting correctly links only the generic people/peter.md stub. The vault already holds at least five other candidate pages describing an external, Malaysia-based legal counsel named Peter under different guessed surnames (peter-legal-counsel.md, peter-lawyer.md, peter-sawat.md, peter-swire.md) plus a distinct Mubadala-affiliated peter-sawaqed.md — the same fragmentation already flagged, unresolved, by the sibling meeting's QA pass. Do not bind this meeting's 'Peter' to any single one of them.
-  - topic_merge: decisions/build-and-transfer-not-maintain.md and decisions/build-and-transfer-operating-model.md - Duplicate decision pages from the two overlapping Fireflies recordings of this same 2026-10-27 meeting (see duplicate_checks). A curator should pick one canonical page, merge sources, and redirect or archive the other.
-  - topic_merge: questions/should-prime-radiant-be-mirrored-and-synchronised-across-every-market-or.md and questions/should-prime-radiant-be-mirrored-in-every-market-or-federated-per-market.md - Duplicate open-question pages from the two overlapping Fireflies recordings of this same 2026-10-27 meeting (see duplicate_checks). Both are raised_by bonaventure-wong and unresolved; merging avoids the answer being recorded on only one of the two pages later.
-  - other: sources/meetings/2026-10-27-ai-native-ceo.md#By Wed 28 Oct - The only item filed under the '## By Wed 28 Oct' heading ('Send Bonaventure the highlights of the Emma handover call') is inline-dated 'Due Tue 27 Oct' — the meeting day itself, which also matches the digest JSON's own due field (2026-10-27) and the substance (highlights sent same day after the 3pm Emma call). This looks like a leftover artifact from the orchestrator's originally wrong meeting date (2026-10-26): the 'next day' bucket math was recalculated to Wed 28 Oct after the date fix, but the item's own inline due date was not recalculated to match. A curator should either move this item under a 'By Tue 27 Oct' / same-day heading or confirm the due date should actually be the 28th.

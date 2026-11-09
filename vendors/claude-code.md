@@ -40,7 +40,5 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time|2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time]] — `sources/meetings/2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time.md`
 - [[sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast|2026-07-30-ai-office-budget-token-cost-forecast]] — `sources/meetings/2026-07-30-ai-office-budget-token-cost-forecast.md`
 - [[sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review|2026-06-16-asia-reit-pipeline-keppel-key-account-review]] — `sources/meetings/2026-06-16-asia-reit-pipeline-keppel-key-account-review.md`
-- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[sources/meetings/2026-04-27-it-ops-status-review|2026-04-27-it-ops-status-review]] — `sources/meetings/2026-04-27-it-ops-status-review.md`
-- [[sources/meetings/2026-06-08-ai-native-ceo|2026-06-08-ai-native-ceo]] — `sources/meetings/2026-06-08-ai-native-ceo.md`
 - [[sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting|2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`

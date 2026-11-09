@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T01:23:02Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid Wong, Michael Bruck, Joyce Woo, the JANUS Legal Team account and two unidentified voices on the Dubai room line"
 topics: [singapore-market-entry, keppel-poc, regional-holdco-fundraising, uk-delivery-hiring, prime-radiant, private-equity-knowledge-bank, ip-ownership, certification-and-training]
 decisions: [regional-holding-company-for-fundraising, concentrate-pocs-in-singapore-and-london, hire-for-domain-depth-in-uk-delivery-roles, endura-closed-knowledge-bank-mvp-scope, drop-oman-bitcoin-mining-opportunity]
@@ -29,7 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steveg, unidentified-jona]
 people_binding_sha: 746fc8d6eaa9ffe2
 reparse_requested: people-labels
-digest_body_sha: 93a7add00895d3f6
+digest_body_sha: 1c21fe42b4291833
 ---
 
 # CEO RoundTable - Singapore/London POC Focus and Holdco Raise — 2 Nov 2026
@@ -48,22 +48,48 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
 - **Scope the Endura build as a closed knowledge bank on one deal, not a product line.** Janus Digital will give the Endura team a segregated slice of its own AWS environment running a closed knowledge bank, scoped to carrying a single live deal through to investment committee, rather than building them a product line. Not fully settled: michael Bruck still has to confirm with Naz and John what capability can actually be brought up, and the two agreed to continue the resourcing discussion the following day. See [[endura-closed-knowledge-bank-mvp-scope]].
 - **Drop the Oman bitcoin-mining opportunity on power cost.** The bitcoin-mining opportunity in Oman is off the table because electricity there is too expensive, and the team will instead look at data centres in Johor, Malaysia. Not fully settled: reported as already settled rather than discussed, and the location was heard as Omar - read as Oman from the surrounding context - so the geography should be confirmed before this is relied on. See [[drop-oman-bitcoin-mining-opportunity]].
 
-## By Tue 3 Nov
+## Action items
 
-- [ ] **Email Isaac at OUE to request coffee in Singapore this week.** Isaac has stopped replying and the OUE relationship has no champion inside the account. Going to his reports risks being read as stepping over him, so his blessing is the unlock. Owner: [[joyce-woo|Joyce Woo]]. Due Mon 2 Nov.
+### By Tue 3 Nov
 
-## This week
+- [ ] **Email Isaac at OUE to request coffee in Singapore this week.** Owner: [[joyce-woo|Joyce Woo]]. Due Mon 2 Nov. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Isaac has stopped replying and there is no champion for Janus Digital inside the OUE account. His reports all sit under him, so approaching them directly risks damaging the relationship; the agreed route is to get his blessing first.
+  - Definition of done: Email sent to Isaac, copying Jordan and Bonaventure Wong, and a coffee meeting booked or declined.
+  - Depends / related: Depends on Bonaventure Wong's earlier email to Isaac. Related to the Singapore pipeline and the planned approach to OUE's new AI-strategy lead.
+  - Owner reasoning: First-person commitment - Joyce proposed the approach herself and said she would do it straight after the call. Bonaventure endorsed it over the two alternatives on the table.
+  - Parent task: Singapore market entry - OUE account
+  - Related existing tasks: OUE engagement, Singapore market entry
+  - Search terms: Isaac, OUE, coffee, Singapore, Joyce Woo
+  - Evidence: **Joyce Woo** [48:14]: I can send Isaac an email and copy Jordan and yourself just to say I'm following up
 
-- [ ] **Chase Brian at Keppel for POC status once Liang Kit is back.** Communication with Keppel has stopped, the last POC phase delivered no quantifiable result, and the next phase is waiting on their Green Mark certification. Without a status read the team cannot plan the control-system test or the certification conversation. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 6 Nov.
-- [ ] **Establish whether the Keppel site buys electricity on a variable or fixed tariff.** The ESR asset manager described exactly this problem - wanting to move from variable to fixed electricity purchasing without knowing which settings to fix - and it is the lowest-hanging utility angle available, because no utility write-back has been attempted in the POC so far. Owner: Keppel POC delivery team (not certain).
+### This week
+
+- [ ] **Chase Brian at Keppel for POC status once Liang Kit is back.** Owner: [[joyce-woo|Joyce Woo]]. Due Fri 6 Nov. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Communication with Keppel has stopped. The last POC phase produced no quantifiable achievement for the client, no utility write-back has been attempted, and the next phase is gated on their Green Mark certification.
+  - Definition of done: Brian confirms the current POC status and expected Green Mark certification timing, and the update is reported back to the CEO RoundTable.
+  - Depends / related: Depends on Brian at Keppel and on Liang Kit being back at work. Related to the Keppel POC and to the planned certification pitch.
+  - Owner reasoning: First-person commitment in answer to Bonaventure's direct question about the latest with Keppel; Joyce stated she expects to hear something back within the same week.
+  - Parent task: Keppel POC
+  - Related existing tasks: Keppel POC, Keppel South Central POC, Keppel key account
+  - Search terms: Keppel, Brian, Liang Kit, POC status, Green Mark
+  - Evidence: **Joyce Woo** [13:19]: Liang Kit is supposed to be back only this week, so I intend to reach out to Brian
+- [ ] **Establish whether the Keppel site buys electricity on a variable or fixed tariff.** Owner: Keppel POC delivery team (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: No utility write-back has been attempted in the POC, and the variable-versus-fixed electricity question is the clearest near-term value angle. A prospective buyer described the same problem unprompted in a separate conversation.
+  - Definition of done: Contract type confirmed in writing, and if variable, a target and upside-share position drafted for the POC.
+  - Depends / related: Depends on the client's facility or property manager releasing the electricity bills. Owner is unresolved - the instruction was given to a room account carrying two unidentified voices.
+  - Owner reasoning: Directed at the Dubai room during the Keppel POC review, but the room account carries two unidentified voices, so no individual can be bound. Needs a named owner on the POC delivery side before it goes to a tracker.
+  - Parent task: Keppel POC
+  - Related existing tasks: Keppel POC, Keppel South Central POC
+  - Search terms: electricity tariff, variable, fixed, Keppel, utility write-back
+  - Evidence: **Bonaventure Wong** [19:00]: So just find, just find out with a variable part or fixed chart.
 - Run the demo this week, and sit down with Bonaventure when he is back in Dubai to set up his AI tooling and the skills that teach the model the house format. Owner: [[michael-bruck|Michael Bruck]].
 - Continue the Endura resourcing discussion with Bonaventure the next day, including whether anyone needs to be added to support the engagement. Owner: [[michael-bruck|Michael Bruck]].
 - Return to Dubai tomorrow, then travel to London from the 8th for roughly two weeks of meetings - Grosvenor, Blackstone, CBRE, Long Harbour (three buildings to walk through) and Park Tower in Knightsbridge, which is selecting its operator. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Get back to Tom, the contact introduced by Michael Bigwood, about the UK site.** Janus wants Manchester rather than a more expensive location. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Expect a Keppel read this week once Brian has had a chance to sit down with Liang Kit.** Owner: the team.
+- **Expect a Keppel read this week once Brian has had a chance to sit down with Liang Kit.** Owner: the team. Raised by [[joyce-woo|Joyce Woo]].
 - Hold next week's meeting with Resorts World Sentosa, with Chen Hao joining, and keep pushing Andy and Elton who have not replied to this morning's emails. Owner: [[joyce-woo|Joyce Woo]].
 
-## Longer horizon
+### Longer horizon
 
 - Lock down Singapore and London as the two delivery markets. They are two very different markets with different learning curves and different definitions of a good return, but between them they let Janus Digital nail down the certification offering and launch the BIM business. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Raise roughly USD 200 million across the two priority markets at the regional holding company, over three rounds, starting with strategic investors who bring their own portfolios of assets. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -71,6 +97,32 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
 - Become Endura's technology partner for every acquisition and exit they do, in exchange for introductions to their top LPs and potentially an upside on the GP side. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Add governance and board-level decision support as a chargeable layer on top of the knowledge product, which also prepares the platform for large multinationals. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Pave the Asian markets next year through family and relationship routes rather than direct market entry - a Hong Kong family introduction opening Singapore and Taiwan, Bangkok Bank in Thailand, a slower approach in Japan, and a Korean family married into the LG and Samsung families. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
+
+## Blockers
+
+- Salary payments are delayed because the revenue authority temporarily blocked a company account pending further information about a large transfer out of Dubai. The bank, not Janus, is dealing with the authority; everything was submitted weeks ago and an answer is expected within days. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The Keppel POC cannot progress to testing the control system until the client's Green Mark certification is complete, so no utility write-back can be attempted in the meantime. Blocks [[keppel-poc]].
+- The OUE engagement is stalled because Isaac is not replying and there is no champion for Janus inside the account, while his reports cannot be approached without risking the relationship. Owner: [[joyce-woo|Joyce Woo]].
+- **Several prospective deals are held up at the NDA stage.**
+
+## Findings
+
+- **A prospective buyer.** An asset manager at ESR who carries 68 percent of the buildings' P and L - validated the platform on decision latency rather than technology. He said getting a number punched and validated through the property or facility manager takes weeks, and that with the platform he would not need to talk to them at all; and that to test moving from variable to fixed electricity purchasing he would otherwise have to build a sandbox, whereas the platform simulates it on a live building with the property manager out of the loop. (Bonaventure Wong)
+- Michael Bruck observed that Prime Radiant came up quickly for Bonaventure because there were months and months of documents and meeting transcripts to ingest, and that the Endura team has no such backlog - they are not bringing documents over from their prior firms and are currently relying on memory. The sequence of what to ingest therefore has to be decided deliberately, starting with transcripts and with identifying where their information currently lives. (Michael Bruck)
+- The last phase of the Keppel POC delivered no quantifiable achievement to the client. One assessment report was submitted about six weeks ago and the client is now working on Green Mark; communication between the two sides has stopped. (Euclid Wong)
+- No utility write-back has been attempted in the Keppel POC. Only one assessment report exists, and testing the control system is sequenced behind the client's Green Mark certification. (not certain)
+- UK building engineers and consultants interviewed for the solution-delivery roles are trained to execute a scope, not to reverse-engineer a configuration from the customer's business objectives. Two Solution Delivery Consulting candidates were technically and operationally strong but had never been asked to think that way, and a senior project manager candidate had never been allowed into pre-sales planning or trained on the platform he was delivering - when he asked, he was told he did not need to know. (not certain)
+- The barrier to producing marketing video in-house has collapsed. Bonaventure produced a derivative of the team's video himself using Claude, including script and voice selection via ElevenLabs, and judged the result surprisingly good even though the voiceover was wrong; Michael Bruck noted Claude has new motion-animation capabilities in a new kind of artifact, and that between that, hyperframes and ElevenLabs the cost of creating video has fallen sharply. The missing piece is installed skills that tell the model how to form the house format. (Michael Bruck, not certain)
+- The board pushed back on the one-market-at-a-time fundraising model on the grounds of individual market size and of paying full price for a discounted return, and that pushback is what drove the shift to a regional holding company. (Bonaventure Wong)
+- Singapore talent is hard to find at this stage of the company's growth, so Janus cannot drive up headcount and then let people go, and has to hold onto the people it already has. Bonaventure proposed a trainer and certifier track as the retention hook - more pay, deeper domain knowledge, and a path into the certification business. (Bonaventure Wong, not certain)
+- **The Endura relationship is progressing.** The team is cleared to go, will visit three times across November and December ahead of their capital raise next year, and the main counterparts are Andrew Hockyard, Michael Yao and Michael Chong - with Michael Yao responsible for efficiency inside acquired companies, which is a second possible entry point for Janus. (Bonaventure Wong, not certain)
+
+## Open questions
+
+- Where does IP ownership sit between Janus Digital and a POC client such as Keppel for optimisations and opportunities that Janus's own model generates on the client's building? (Bonaventure Wong)
+- Should face-to-face training be part of the Janus certification model, or is the role limited to hand-holding and assuring the quality of certification?
+- Can the storyboard step be removed from the content and delivery workflow now that the full AI tool set is available? (Bonaventure Wong)
+- How should Janus measure whether a Prime Radiant instance has ingested enough knowledge to be useful to its owner? (Bonaventure Wong)
 
 ## Context
 
@@ -80,15 +132,6 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
 - **OUE access.** Ended with Joyce Woo emailing Isaac directly to ask for coffee this week, copying Jordan and Bonaventure. This supersedes both the earlier idea of going straight to the newly hired AI-strategy lead and Euclid Wong's suggestion of introducing the delivery team as consultants.
 - **Endura / Prime Radiant.** Ended on a narrow, segregated AWS-hosted closed knowledge bank scoped to taking one live deal through investment committee, not a product line. This revises the earlier internal-version-first position; Michael Bruck still has to confirm what capability can be stood up and the two continue tomorrow.
 - **Keppel.** Ended unresolved. The last POC phase produced no quantifiable result for the client, no utility write-back has been attempted, control-system testing is gated on the client's Green Mark certification, and Joyce Woo will chase Brian this week once Liang Kit is back.
-- **A prospective buyer.** An asset manager at ESR who carries 68 percent of the buildings' P and L - validated the platform on decision latency rather than technology. He said getting a number punched and validated through the property or facility manager takes weeks, and that with the platform he would not need to talk to them at all; and that to test moving from variable to fixed electricity purchasing he would otherwise have to build a sandbox, whereas the platform simulates it on a live building with the property manager out of the loop. (Bonaventure Wong)
-- Michael Bruck observed that Prime Radiant came up quickly for Bonaventure because there were months and months of documents and meeting transcripts to ingest, and that the Endura team has no such backlog - they are not bringing documents over from their prior firms and are currently relying on memory. The sequence of what to ingest therefore has to be decided deliberately, starting with transcripts and with identifying where their information currently lives. (Michael Bruck)
-- The last phase of the Keppel POC delivered no quantifiable achievement to the client. One assessment report was submitted about six weeks ago and the client is now working on Green Mark; communication between the two sides has stopped. (Euclid Wong)
-- No utility write-back has been attempted in the Keppel POC. Only one assessment report exists, and testing the control system is sequenced behind the client's Green Mark certification.
-- UK building engineers and consultants interviewed for the solution-delivery roles are trained to execute a scope, not to reverse-engineer a configuration from the customer's business objectives. Two Solution Delivery Consulting candidates were technically and operationally strong but had never been asked to think that way, and a senior project manager candidate had never been allowed into pre-sales planning or trained on the platform he was delivering - when he asked, he was told he did not need to know.
-- The barrier to producing marketing video in-house has collapsed. Bonaventure produced a derivative of the team's video himself using Claude, including script and voice selection via ElevenLabs, and judged the result surprisingly good even though the voiceover was wrong; Michael Bruck noted Claude has new motion-animation capabilities in a new kind of artifact, and that between that, hyperframes and ElevenLabs the cost of creating video has fallen sharply. The missing piece is installed skills that tell the model how to form the house format. (Michael Bruck, not certain)
-- The board pushed back on the one-market-at-a-time fundraising model on the grounds of individual market size and of paying full price for a discounted return, and that pushback is what drove the shift to a regional holding company. (Bonaventure Wong)
-- Singapore talent is hard to find at this stage of the company's growth, so Janus cannot drive up headcount and then let people go, and has to hold onto the people it already has. Bonaventure proposed a trainer and certifier track as the retention hook - more pay, deeper domain knowledge, and a path into the certification business. (Bonaventure Wong, not certain)
-- **The Endura relationship is progressing.** The team is cleared to go, will visit three times across November and December ahead of their capital raise next year, and the main counterparts are Andrew Hockyard, Michael Yao and Michael Chong - with Michael Yao responsible for efficiency inside acquired companies, which is a second possible entry point for Janus. (Bonaventure Wong, not certain)
 - **Should Janus Digital run a POC in each new market, or concentrate delivery in Singapore and London and sell results into the other markets?**
   - JANUS Legal Team (speaker unconfirmed): Proposed concentrating POCs in the UK and Singapore, then anonymising the data and results and taking those into other jurisdictions, so that later POCs elsewhere can be charged for because they come with tangible evidence and without exposing the original POC clients. (32:21, 34:51, 34:57)
   - Bonaventure Wong: Agreed with the direction but pushed back that a POC is the client's own journey and cannot simply be transplanted, and that spinning up a new country costs Janus money. Set a threshold of roughly ten POC clients, or a committed local investor, before funding a market, and said a one-building POC abroad is a tough sell and a liability because the team would be working there without a business visa. (33:00, 33:18, 34:16, 34:30)
@@ -106,26 +149,42 @@ Weekly CEO RoundTable, run by Bonaventure Wong from a car in Dubai with Euclid W
   - Joyce Woo: Flagged the corporate-dynamics risk: the AI-strategy people, including the more senior Sharon, all report into Isaac, and going around him could be read as stepping on his toes. Proposed instead emailing Isaac herself, copying Jordan and Bonaventure, framed as following up on Bonaventure's email while she is in town. (45:54, 46:04, 46:44, 48:11)
   - Euclid Wong: Suggested the reverse approach - introduce Rosa and the delivery side as consultants who would work the situation with the client's team and give them more information, engaging at a different management level. (46:31, 46:55)
   - Agreed: Joyce Woo goes to Isaac directly on a friendly basis to get his blessing, rather than approaching his reports or sending the delivery team in as consultants. Joyce will email him, copying Jordan and Bonaventure, and ask for coffee while she is in town.
-- **Blocked.** Salary payments are delayed because the revenue authority temporarily blocked a company account pending further information about a large transfer out of Dubai. The bank, not Janus, is dealing with the authority; everything was submitted weeks ago and an answer is expected within days. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The Keppel POC cannot progress to testing the control system until the client's Green Mark certification is complete, so no utility write-back can be attempted in the meantime. Blocks [[keppel-poc]].
-- **Blocked.** The OUE engagement is stalled because Isaac is not replying and there is no champion for Janus inside the account, while his reports cannot be approached without risking the relationship. Owner: [[joyce-woo|Joyce Woo]].
-- **Blocked: Several prospective deals are held up at the NDA stage.**
-
-## Open questions
-
-- Where does IP ownership sit between Janus Digital and a POC client such as Keppel for optimisations and opportunities that Janus's own model generates on the client's building? (Bonaventure Wong)
-- Should face-to-face training be part of the Janus certification model, or is the role limited to hand-holding and assuring the quality of certification?
-- Can the storyboard step be removed from the content and delivery workflow now that the full AI tool set is available? (Bonaventure Wong)
-- How should Janus measure whether a Prime Radiant instance has ingested enough knowledge to be useful to its owner? (Bonaventure Wong)
 
 ## External / other-department follow-ups
 
-- [ ] **Scope with Naz and John what Prime Radiant capability can be stood up for Endura.** Bonaventure wants the client on a segregated AWS slice soon, which reverses the earlier internal-version-first sequencing. Michael would rather hold off than hand over something weak, so the capability question has to be answered before anything is promised. Owner: [[michael-bruck|Michael Bruck]].
-- [ ] **Cover MEOS and financials on the 6pm JLL call.** Bonaventure is travelling back to Dubai and his connection dropped repeatedly during this very meeting. Everything else has already been sent to JLL, so the call is a question-and-answer session whose goal is an in-person meeting and ideally a POC in London or Singapore. Owner: [[michael-bruck|Michael Bruck]]. Due Mon 2 Nov.
+- [ ] **Scope with Naz and John what Prime Radiant capability can be stood up for Endura.** Owner: [[michael-bruck|Michael Bruck]].
+  - Why: The CEO wants the Endura team brought up on a segregated AWS slice sooner than the earlier internal-first plan assumed. Michael Bruck would rather hold off than ship something the client finds disappointing, so the real capability has to be established first.
+  - Definition of done: An agreed view with Naz and John on deliverable capability, required data ingestion and quality risk, ready to put to the CEO.
+  - Depends / related: Depends on Naz and John and on segregating a slice of the Janus AWS environment. Related to the Prime Radiant internal build and to the Endura capital-raising timeline.
+  - Owner reasoning: First-person commitment from Michael Bruck, immediately after he raised the concern that bringing the client up early risks disappointing them.
+  - Parent task: Prime Radiant - Endura closed knowledge bank MVP
+  - Related existing tasks: Prime Radiant, Endura engagement
+  - Search terms: Prime Radiant, Endura, AWS, knowledge bank, Naz
+  - Evidence: **Michael Bruck** [70:49]: I'll talk to Naz and John.
+- [ ] **Cover MEOS and financials on the 6pm JLL call.** Owner: [[michael-bruck|Michael Bruck]]. Due Mon 2 Nov. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CEO is travelling and his connection has been unreliable. The JLL materials have already been sent, so this call is Q and A aimed at securing an in-person meeting and a POC in London or Singapore.
+  - Definition of done: Michael Bruck joins the 6pm call able to present MEOS and the financials, and a next step is agreed with JLL.
+  - Depends / related: Depends on MEOS access and the financial pack already sent. Related to the JLL technology partnership and to the Singapore and London POC plan.
+  - Owner reasoning: Direct delegation from Bonaventure, accepted by Michael Bruck in the same exchange with a first-person confirmation that he would be on the call.
+  - Parent task: JLL technology partnership
+  - Related existing tasks: JLL technology partnership
+  - Search terms: JLL, MEOS, financials, AI strategy, call
+  - Evidence: **Bonaventure Wong** [83:06]: Can you just take over the, you know, the meos and all those things.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5TR7FJ5MNM4YBT2ZV4HBQ5Z).
+
+## Topics
+
+- singapore-market-entry
+- keppel-poc
+- regional-holdco-fundraising
+- uk-delivery-hiring
+- prime-radiant
+- private-equity-knowledge-bank
+- ip-ownership
+- certification-and-training
 
 ## Related
 

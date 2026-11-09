@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/feasibility-constrained-recommendations-9a7811|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
 - [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
-- [[lessons/operator-versus-investor-value-framing-9fb1e1|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
+- [[lessons/feasibility-constrained-recommendations|Recommendations must be feasibility-constrained or operators discard them]] · observed · 2026-07-07
+- [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
 - [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07

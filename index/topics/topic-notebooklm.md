@@ -30,5 +30,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/start-ai-work-inside-the-company-account-8646a7|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09
+- [[lessons/start-ai-work-inside-the-company-account|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09
 - [[lessons/start-ai-work-inside-the-company-account|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09

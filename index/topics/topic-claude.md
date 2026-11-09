@@ -131,28 +131,28 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/token-spend-is-not-an-adoption-metric-18faae|Token spend is not an adoption metric]] · observed · 2026-09-21
+- [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/token-spend-is-not-an-adoption-metric|Token spend is not an adoption metric]] · observed · 2026-09-21
 - [[lessons/run-agents-where-you-can-observe-them|Unobserved local agents drift; run them where you can watch them]] · observed · 2026-08-31
-- [[lessons/model-parity-continuous-learning-is-the-moat-79574d|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
 - [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
-- [[lessons/it-signoff-before-internal-software-builds-c12c1d|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
+- [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
 - [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
-- [[lessons/gate-model-access-by-user-population-2f88ab|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
+- [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
 - [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
-- [[lessons/progressive-discovery-beats-rag-for-institutional-memory-666df4|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
+- [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
 - [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
-- [[lessons/agents-build-apps-well-provision-infrastructure-badly-478705|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
+- [[lessons/progressive-discovery-beats-rag-for-institutional-memory|Progressive discovery over plain markdown beats RAG for institutional memory]] · observed · 2026-06-11
+- [[lessons/agents-build-apps-well-provision-infrastructure-badly|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
 - [[lessons/agents-build-apps-well-provision-infrastructure-badly-71a166|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
 - [[lessons/agents-build-apps-well-provision-infrastructure-badly|Agents build applications well and provision cloud infrastructure badly]] · observed · 2026-06-11
-- [[lessons/agent-actions-bounded-by-platform-permissions-299377|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
+- [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
 - [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
 - [[lessons/windows-enrollment-postmortem|Janus-brain enrollment on Windows — full post-mortem & fixes (Office of CEO, first Windows run)]] · 2026-06-04
-- [[lessons/raw-transcripts-over-vendor-meeting-summaries-74eb11|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
+- [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
 - [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
 - [[lessons/domain-experts-build-their-own-dashboards|Domain experts building their own dashboards removes the programmer handoff]] · observed · 2026-04-27
 - [[lessons/ai-written-tests-need-live-walkthrough|AI-generated written tests need a recorded walkthrough to become a real hiring signal]] · observed · 2026-04-27
-- [[lessons/start-ai-work-inside-the-company-account-8646a7|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09
+- [[lessons/start-ai-work-inside-the-company-account|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09
 - [[lessons/start-ai-work-inside-the-company-account|Start AI work inside the company account, because AI project workspaces do not transfer]] · observed · 2026-04-09
 - [[lessons/ai-function-owns-grounding-not-model-training|The AI function owns grounding and swappability, not model training]] · observed · 2026-04-07
 

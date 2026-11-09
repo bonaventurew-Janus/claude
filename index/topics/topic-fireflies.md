@@ -159,16 +159,16 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/silent-sync-failure-erodes-tool-adoption|Silent sync failures make a system look worthless before anyone checks whether it is broken]] · observed · 2026-08-24
-- [[lessons/raw-transcript-over-vendor-summary-81e382|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
 - [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
-- [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day-87bcde|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
+- [[lessons/raw-transcript-over-vendor-summary|Meeting intelligence must be built from raw transcripts, not vendor summaries]] · observed · 2026-07-27
 - [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
-- [[lessons/room-account-recordings-collapse-speaker-identity-8196b8|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
+- [[lessons/scope-meeting-recordings-to-the-meeting-not-the-day|Scope meeting recordings to the meeting, not to the calendar day]] · observed · 2026-07-20
+- [[lessons/room-account-recordings-collapse-speaker-identity|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
 - [[lessons/room-account-recordings-collapse-speaker-identity|Room-account recordings collapse speaker identity, so corroborate before you attribute]] · observed · 2026-07-20
 - [[lessons/cross-meeting-corroboration-promotes-knowledge-to-tasks|Cross-meeting corroboration, not single-transcript confidence, should promote knowledge into tasks]] · observed · 2026-07-20
-- [[lessons/raw-transcripts-over-vendor-meeting-summaries-74eb11|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
 - [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
-- [[lessons/choose-tools-for-data-exportability-38b71f|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
+- [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
+- [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
 - [[lessons/choose-tools-for-data-exportability|Choose tools for data exportability, not features - the vendor will change before the data does]] · observed · 2026-04-09
 - [[lessons/announce-the-ai-notetaker-on-external-calls|Announce the AI note-taker on externally hosted calls, or the counterparty takes it for an uninvited guest]] · observed · 2026-01-30
 - [[lessons/shared-capture-account-for-company-meeting-memory|Meeting capture defaults to personal drives, so company memory needs a shared capture account]] · observed · 2026-01-05

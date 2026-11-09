@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:30Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Joyce Woo opened with the Keppel NDA, which has now been in legal review for roughly two months even though Bonaventure agreed to sign on Keppel's own paper with only two comments outstanding; she messaged Brian at Keppel that morning, he agreed to chase his lawyers, and she is trying to land both t"
 topics: [uk-pipeline, keppel-nda, fund-manager-gtm, poc-economics, bim-digital-twin, prime-radiant, certification-programme, reit-and-pe-opportunities]
 decisions: [sell-to-fund-managers-not-facility-managers, no-cost-discovery-with-kpi-gated-pocs, round-hill-pilot-on-london-asset-not-manchester, architect-application-as-b2b-professional-product]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-michael, unidentified-steve, unidentified-jona]
 people_binding_sha: cd19e49484c8a33f
 reparse_requested: people-labels
-digest_body_sha: 824295ff53c6d88c
+digest_body_sha: 6001c3b1bf4aae9e
 ---
 
 # CEO RoundTable - UK/Singapore Pipeline and Fund-Manager Pivot — 21 Sep 2026
@@ -49,23 +49,73 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 - **Push Round Hill toward a London asset, not the Manchester property.** Janus will not pursue Round Hill's partly-occupied Manchester property as the pilot site and has asked instead for an existing London asset. Not fully settled. See [[round-hill-pilot-on-london-asset-not-manchester]].
 - **Ship the architect application as a paid B2B professional product.** The architect-facing application will be sold as a paid professional B2B seat product, indicatively around USD 1,000 per seat, rather than as a consumer-facing frontier-LLM interface. Not fully settled. See [[architect-application-as-b2b-professional-product]].
 
-## This week
+## Action items
 
-- [ ] **Introduce architect application to NUS architect contact for student testing.** Bonaventure wants architecture students as early champions for the architect application - his thesis is that architects with AI will replace architects without it, and students are both the cheapest test population and the future buyers. Owner: [[joyce-woo|Joyce Woo]] (not certain).
-- [ ] **Meet PAG on the Asia trip to move the engagement to a full contract.** PAG went quiet after a difficult moment and the relationship is only now back in dialogue; Bonaventure believes an in-person meeting on the existing trip is what converts it rather than another call. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Keppel's marked-up NDA is expected back this week with only two comments outstanding.** Owner: [[joyce-woo|Joyce Woo]].
+### This week
+
+- [ ] **Introduce architect application to NUS architect contact for student testing.** Owner: [[joyce-woo|Joyce Woo]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Students are the cheapest test population and the future buyers of the architect application; Bonaventure's thesis is that architects with AI replace architects without it.
+  - Definition of done: The NUS contact has been briefed and has given a yes or no on a student test or curriculum module.
+  - Depends / related: Depends on Joyce's NUS architect contact (also on the Genting board) and on a demonstrable build of the architect application. Related to the Westminster option in the UK.
+  - Owner reasoning: Bonaventure reported the plan on Joyce's behalf and said he had asked her to raise it; Joyce owns the relationship. She did not audibly confirm in this session, so ownership is reported rather than self-committed.
+  - Parent task: University and apprenticeship channel for the architect application
+  - Related existing tasks: architect application, university and apprenticeship channel
+  - Search terms: nus, architect application, students, curriculum, genting
+  - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): let's test it on the students, the architects, the one the ones who want
+- [ ] **Meet PAG on the Asia trip to move the engagement to a full contract.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: PAG went quiet and is only now back in dialogue. Bonaventure's read is that an in-person meeting on the existing trip converts it where another call would not.
+  - Definition of done: PAG has been met in person and either a full contract is under negotiation or the blocker is recorded.
+  - Depends / related: Depends on PAG contacts and Bonaventure's Asia trip itinerary. Related to the Singapore pipeline and the OUE meeting on 30 September on the same trip.
+  - Owner reasoning: First-person commitment with an explicitly stated outcome (full contract), made by the person who owns the PAG relationship.
+  - Parent task: Singapore pipeline
+  - Related existing tasks: PAG opportunity, Singapore pipeline
+  - Search terms: pag, pacific alliance, full contract, asia trip
+  - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): But we're getting dialogue so hopefully we get them.
+- **Keppel's marked-up NDA is expected back this week with only two comments outstanding.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Hold the deferred call with CBRE's head of AI and technology strategy, who owns the UK rollout and has twice postponed for annual leave. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Blackstone's head of UK markets has offered to introduce Janus internally to their AI strategy team; Janus is waiting on that introduction. Owner: Blackstone UK head of UK markets.
-- **Two UK introductions are converting and want to move forward.** One contact is available on the 7th and the other next week. Owner: the team.
+- Blackstone's head of UK markets has offered to introduce Janus internally to their AI strategy team; Janus is waiting on that introduction. Owner: Blackstone UK head of UK markets. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Two UK introductions are converting and want to move forward.** One contact is available on the 7th and the other next week. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Assemble the drawings and supporting data set the certification programme needs for its written and practical test scenarios; the team said this work is happening this week. Owner: certification team.
 - Finish the first certification trial on a single task to see what the vault actually produces, before moving to the pilot. Owner: certification team.
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Land Keppel countersigned NDA during Bonaventure's Singapore visit.** The NDA has been in legal review for roughly two months and gates every substantive Keppel conversation; it is scoped to the whole real estate department and countersigned by Keppel's CEO, so it is unusually valuable paper. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 2 Oct.
-- [ ] **Arrange Keppel lunch or dinner during Bonaventure's Singapore visit.** Bonaventure's view is that once the NDA is out of the way the relationship moves out of the lawyers' hands, and a face-to-face meal is how the joint OS platform conversation actually starts. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 2 Oct.
-- [ ] **Run the OUE follow-up meeting on 30 September to progress the REIT opportunity.** OUE is a SGD 6bn REIT whose stated aspiration is to grow by acquisition, which is exactly the use case where Janus data can inform whether an acquisition is good - landing it would put Janus inside a REIT's acquisition loop rather than a single building. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Wed 30 Sep.
-- [ ] **Set up the Equinox technical-team call with Hugh.** Equinox is one of the UK opportunities Bonaventure is counting toward the five POCs that would open roughly 250,000 properties, and it has already cleared the capital-side conversation - technical due diligence is the gate. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Due Fri 2 Oct.
+- [ ] **Land Keppel countersigned NDA during Bonaventure's Singapore visit.** Owner: [[joyce-woo|Joyce Woo]]. Due Fri 2 Oct.
+  - Why: The Keppel NDA has sat in legal review for roughly two months and gates every substantive Keppel conversation. It covers Keppel's entire real estate department, not just Urban Solutions, and is countersigned by the Keppel CEO.
+  - Definition of done: Keppel has countersigned and returned the NDA with the two outstanding comments resolved.
+  - Depends / related: Depends on Brian at Keppel, Keppel legal counsel, the Keppel CEO countersignature, and Bonaventure's Singapore visit the week of 28 September.
+  - Owner reasoning: First-person commitment - Joyce owns the Brian relationship, made the approach herself that morning, and reported Brian's undertaking to chase his own lawyers. Bonaventure separately relayed that Joyce expects the NDA back this week, so the internal date expectation is not fully consistent; the later of the two dates is used here.
+  - Parent task: Keppel joint OS platform engagement
+  - Related existing tasks: Keppel joint OS platform engagement, Keppel NDA
+  - Search terms: keppel, nda, brian, countersign, real estate department
+  - Evidence: Joyce Woo: So Brian's reply was he's going to chase his legal to get that done.
+- [ ] **Arrange Keppel lunch or dinner during Bonaventure's Singapore visit.** Owner: [[joyce-woo|Joyce Woo]]. Due Fri 2 Oct.
+  - Why: Bonaventure wants the Keppel relationship out of legal hands and into a direct conversation as soon as the NDA lands; a meal during his Singapore visit is the vehicle.
+  - Definition of done: A confirmed lunch or dinner with Brian and the Keppel side sits in Bonaventure's Singapore calendar.
+  - Depends / related: Depends on Brian at Keppel, the NDA signature, and Bonaventure's Singapore itinerary.
+  - Owner reasoning: First-person commitment by Joyce; Bonaventure independently endorsed the same plan, saying that once the NDA lands they will invite Keppel to lunch or dinner.
+  - Parent task: Keppel joint OS platform engagement
+  - Related existing tasks: Keppel joint OS platform engagement
+  - Search terms: keppel, brian, lunch, singapore visit, bonaventure
+  - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): we'll invite them for lunch or dinner and then it's out of its hand.
+- [ ] **Run the OUE follow-up meeting on 30 September to progress the REIT opportunity.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Wed 30 Sep.
+  - Why: OUE is a SGD 6bn REIT aiming to grow by acquisition. Getting Janus data into that acquisition loop is worth more than a single-building deal, and OUE has already asked Janus to come back.
+  - Definition of done: The 30 September meeting has happened and a specific next step (discovery scope, data access, or POC site) is agreed in writing.
+  - Depends / related: Depends on Michael Riady (Lippo family) and the OUE chairman's office team. Related to the no-cost discovery offer.
+  - Owner reasoning: First-person commitment; Bonaventure owns the Michael Riady relationship and reported that OUE asked Janus to come back after the first meeting went well.
+  - Parent task: OUE REIT opportunity
+  - Related existing tasks: OUE REIT opportunity
+  - Search terms: oue, reit, michael riady, lippo, 30 september
+  - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): Now we've been asked to go back with him in the meeting.
+- [ ] **Set up the Equinox technical-team call with Hugh.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Due Fri 2 Oct.
+  - Why: Equinox has cleared the capital-side conversation; the technical due-diligence call is the next gate in the two-phase engagement model, and Equinox is one of the five POCs Bonaventure is counting on.
+  - Definition of done: The call with Hugh's technical team is held and their due-diligence questions and data requirements are captured.
+  - Depends / related: Depends on Hugh at Equinox and on naming a Janus technical presenter. Related to the UK pipeline and the two-phase engagement model.
+  - Owner reasoning: Bonaventure holds the Hugh relationship and said the conversation is happening next week, but he did not say who on the Janus side would front the technical session, so scheduling ownership is his while delivery ownership is unstated.
+  - Parent task: UK pipeline
+  - Related existing tasks: UK pipeline, Equinox opportunity
+  - Search terms: equinox, hugh, technical due diligence, uk pipeline
+  - Evidence: Bonaventure Wong (transcript label: jdg-cr03 DXB Office): We're going to have a conversation next week.
 - Position Janus as the orchestration and middleware layer that ingests BMS, camera, POS and other building data, runs the analysis, and relays results back onto the operator's own platform. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Build the architect application and BIM-lite digital twin as the front door to the market, with vendors, delivery services, an Uber-for-engineers marketplace and eventually robots connecting to the live BIM. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Land five UK POCs, which Bonaventure estimates would open access to roughly 250,000 properties and over USD 100m of profit in that market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -73,7 +123,13 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 - **Open a university and apprenticeship channel.** Workshops and curriculum modules at NUS in Singapore and potentially Westminster in the UK - to create early champions for the platform. Horizon: quarter.
 - Treat the next 10 to 20 years as an acquisition cycle in which AI-equipped REITs, private equity and real-estate funds absorb those without AI, and position Janus as the capability that decides which acquisitions are good. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
-## Context
+## Blockers
+
+- The Keppel NDA has been in legal review for roughly two months and is blocking substantive engagement, even though Bonaventure agreed to use Keppel's own template and only two comments remain outstanding. The speaker who raised the two-month duration is in the Dubai room and was not individually labelled; Joyce Woo owns the remedy. Blocks [[keppel]]. Owner: [[joyce-woo|Joyce Woo]].
+- Round Hill's only offered pilot site, a partly-occupied Manchester property, cannot evidence savings, which blocks the Round Hill POC until a London asset is substituted. Blocks [[round-hill]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The certification pilot cannot run its practical scenarios until the team supplies the source drawings and supporting data set for the DTX platform exercises. Blocks [[certification-programme]].
+
+## Findings
 
 - **Keppel's NDA is broader than expected.** It is scoped to the whole real estate department rather than just Urban Solutions, is countersigned by Keppel's CEO, and its recitals explicitly state that the purpose is creating a joint OS platform for Keppel - which Bonaventure read as hard validation that Keppel is committed to the concept. (Bonaventure Wong)
 - Blackstone UK holds over 20,000 properties and, on Bonaventure's second-hand figure, around 300 billion of UK assets; their head of UK markets said 'let's do it' and offered an internal introduction to their AI strategy team. (Bonaventure Wong, not certain)
@@ -90,9 +146,6 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 - **The Singapore oil-terminal opportunity is about just-in-time tanker scheduling.** Coordinating tankers, pilots and tugboats so ships are in and out in under two hours instead of idling engines, with Janus proposing to take around 30% of the savings. It requires connecting to the Port of Singapore Authority, and the sector is still so analogue that tanker sign-offs require physical wet ink rather than DocuSign. (Bonaventure Wong, not certain)
 - University apprenticeship programmes are returning and degree structures are being compressed as government funding is pulled back, which opens a route for Janus to place modules inside existing curricula rather than selling a standalone course. (Bonaventure Wong, not certain)
 - Joyce Woo has now met three of Euclid's shortlisted engineering candidates and her read matches the feedback Euclid and Rosa gave the recruiter: both finalists would fit the team, but Kelvin has broader relevant experience while the other finalist's background is concentrated in lighting at Philips rather than hands-on BMS and HVAC. That candidate did, however, offer useful insight into how the Singapore facility-management business actually operates. (Joyce Woo, not certain)
-- **Blocked.** The Keppel NDA has been in legal review for roughly two months and is blocking substantive engagement, even though Bonaventure agreed to use Keppel's own template and only two comments remain outstanding. The speaker who raised the two-month duration is in the Dubai room and was not individually labelled; Joyce Woo owns the remedy. Blocks [[keppel]]. Owner: [[joyce-woo|Joyce Woo]].
-- **Blocked.** Round Hill's only offered pilot site, a partly-occupied Manchester property, cannot evidence savings, which blocks the Round Hill POC until a London asset is substituted. Blocks [[round-hill]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The certification pilot cannot run its practical scenarios until the team supplies the source drawings and supporting data set for the DTX platform exercises. Blocks [[certification-programme]].
 
 ## Open questions
 
@@ -105,6 +158,17 @@ Joyce Woo opened with the Keppel NDA, which has now been in legal review for rou
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2EKRAG6F7RTR0G0AQPWMYN8).
+
+## Topics
+
+- uk-pipeline
+- keppel-nda
+- fund-manager-gtm
+- poc-economics
+- bim-digital-twin
+- prime-radiant
+- certification-programme
+- reit-and-pe-opportunities
 
 ## Related
 
@@ -153,6 +217,6 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Michael: could be more than one person; candidates: `michael-bickford`, `michael-bidford`, `michael-bigfoot`, `michael-bruck`, `michael-chung`, `michael-dxb-office`, `michael-long`, `michael-ray-gray`, `michael-redrey`, `michael-riadi`, `michael-riady`, `michael-riyadi`, `michael-yadi`. Inferred surname 'bruck' is never said in the transcript.
 - Steve: could be more than one person; candidates: `steve`, `steve-g`, `steve-gray`, `steve-grey`, `steve-kramer`, `steve-monaghan`, `steve-monahan`. Inferred surname 'gray' is never said in the transcript.
 - Emmam: inferred from context; currently `emma-m`. Inferred name verified in transcript.
-- Jona: could be more than one person; candidates: `jon-a`, `jon-austin`. Inferred from context; 2 people are called Jona.
+- Jona: could be more than one person; candidates: `john-austin`, `jon-austin`. Inferred from context; 2 people are called Jona.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

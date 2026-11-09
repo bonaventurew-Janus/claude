@@ -3,7 +3,7 @@ type: project
 title: White Label Product
 slug: white-label-product
 created: 2025-12-11
-updated: 2026-11-07
+updated: 2026-11-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,7 +11,7 @@ sources: [2025-12-11-singapore-offsite-entity-investors-ai-policy]
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: a35fb7b616d529b5
 ---
 

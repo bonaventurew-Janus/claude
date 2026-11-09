@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:40Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong convened an emergency 15-minute call after missile and drone strikes and interceptions hit Dubai (a missile at Jebel Ali port, plus incidents near the Fairmont, the Palm, City Walk and Burj Al Arab), following an Israeli strike that killed Iran's supreme leader and his entire senior"
 topics: [business-continuity, regional-crisis, singapore-fallback, overseas-hiring, remote-work-security, client-prioritisation, onshore-offshore-compliance, cash-runway]
 decisions: [singapore-as-crisis-continuity-base, prioritise-wonder-and-keppel-over-single-hotel-deal, keep-uae-client-engagement-offshore-until-local-ceo-hired]
@@ -34,12 +34,12 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, other, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: a0710b275d331d8b
+digest_body_sha: 236891332f6efdad
 ---
 
 # Regional Crisis Business Continuity Call — 1 Mar 2026
 
-**Source:** Fireflies recording, 15 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[michael-bruck|Michael Bruck]], [[theresa-wong|Theresa Wong]], [[euclid-wong|Euclid Wong]] and [[rosa-wu|rosa-wong]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 15 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[michael-bruck|Michael Bruck]], [[theresa-wong|Theresa Wong]], [[euclid-wong|Euclid Wong]] and [[rosa-wu|Rosa Wu]]. Some speakers were identified from the transcript, not from Fireflies labels. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -51,18 +51,36 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 - **Wonder first, Keppel second; drop time spent on the single-hotel deal.** Wonder is the top-priority client and Keppel second, and the team will stop spending time on the single-hotel opportunity worth at most $150-200K. See [[prioritise-wonder-and-keppel-over-single-hotel-deal]].
 - **Hold the UAE client at consultancy-only until a local CEO is in place.** Janus will keep the UAE engagement contracted to the UAE company and stay consultancy-only, deliberately delaying direct service until a UAE-based CEO is hired. Not fully settled. See [[keep-uae-client-engagement-offshore-until-local-ceo-hired]].
 
-## By Mon 2 Mar
+## Action items
 
-- [ ] **Brief overseas candidates on the Singapore Plan B in this week's interviews.** One candidate has already delayed by about two weeks and overseas hires are not expected to relocate to Dubai right now. Candidates will ask what happened, so a prepared Singapore answer is what keeps the C-suite pipeline from stalling entirely. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 2 Mar.
+### By Mon 2 Mar
 
-## This week
+- [ ] **Brief overseas candidates on the Singapore Plan B in this week's interviews.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Mon 2 Mar.
+  - Why: One C-suite candidate has already slipped about two weeks and overseas hires are not expected to relocate to Dubai now. Candidates will ask about the situation, so a prepared Singapore answer keeps the pipeline alive.
+  - Definition of done: All overseas interviews from 2026-03-02 are held or explicitly rescheduled, each candidate has received the Singapore temporary-base Plan B answer, and reactions or further delays are recorded.
+  - Depends / related: Depends on the Singapore continuity decision and Singapore office/bank readiness; at risk if interviews are cancelled because of the security situation.
+  - Owner reasoning: First-person commitment — Bonaventure runs the overseas interviews himself and said this is the top topic candidates will raise and that the answer must show a Plan B.
+  - Parent task: C-suite overseas hiring pipeline
+  - Related existing tasks: C-suite / overseas hiring pipeline
+  - Search terms: overseas candidates, Singapore plan B, C-suite interviews, candidate messaging, relocation
+  - Evidence: jdg-cr02 DXB Office (Bonaventure Wong): Just to re show we have a plan B and temporarily it might be Singapore at this time
 
-- [ ] **Rework the overseas and technical hiring model for a remote-first contingency.** Overseas recruitment is stalling because candidates will not relocate during the crisis, and one C-suite candidate has already delayed by about two weeks. If hiring stays relocation-dependent, the six-month plan slips regardless of what happens militarily. Owner: not confirmed.
+### This week
+
+- [ ] **Rework the overseas and technical hiring model for a remote-first contingency.** Owner: not confirmed. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Overseas recruitment is stalling because candidates will not relocate during the crisis and one C-suite candidate has already delayed about two weeks. Relocation-dependent hiring puts the six-month plan at risk.
+  - Definition of done: An agreed revised hiring approach for overseas and technical roles: which roles can be remote or Singapore-based, the candidate messaging on the UAE situation, and the resulting changes to offers and onboarding.
+  - Depends / related: Owner to confirm — the CEO said 'the top of HR' without naming a person; Theresa Wong is the likely owner. Depends on CEO sign-off, the IT remote-security work, and the Singapore continuity decision.
+  - Owner reasoning: The CEO addressed 'the top of HR' rather than naming a person. Theresa Wong is the HR lead on the roster and was on the call, so she is the most likely owner, but ownership was never explicitly accepted or assigned by name — confirm before treating this as assigned.
+  - Parent task: janus-digital-hiring-plan
+  - Related existing tasks: janus-digital-hiring-plan
+  - Search terms: overseas hiring, remote hiring, technical hiring, candidate messaging, relocation
+  - Evidence: jdg-cr02 DXB Office (Bonaventure Wong): We need to rethink about that at the top of HR and how we're hiring overseas.
 - Confirm at 3pm whether Dubai flights and airspace stay on schedule before making any movement decisions; changes are expected from 3pm onwards. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Watch whether tomorrow's overseas interviews are cancelled and treat this week as the test of whether the hiring pipeline holds. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina. Owner: not confirmed.
+- Continue crisis check-ins with staff across Dubai, including people living near affected areas such as the airport and the marina. Owner: not confirmed. Raised by an unconfirmed speaker.
 
-## Longer horizon
+### Longer horizon
 
 - **Stand up Singapore as the operating base if the contingency is triggered.** Get the C-suite on the ground, hire locally, run delivery from there, and close the Singapore client. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Bring the C-suite back to the UAE once the situation stabilises, expected in roughly 60 to 90 days, with the UAE entities and HR team kept operating throughout. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
@@ -70,7 +88,12 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 - Hold the six-month plan despite the crisis, managing monthly burn and cash flow while investors come in — the crisis is explicitly not allowed to move the target. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Fall back to a distributed remote operating model.** The Covid playbook — if people disperse and the UAE drops out of the footprint entirely. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Blockers
+
+- Overseas recruitment is stalling because candidates will not relocate to the UAE during the crisis, delaying the C-suite build-out — one candidate has already slipped about two weeks. Blocks [[janus-digital-hiring-plan]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- UAE onshore/offshore regulations block Janus from serving the UAE client directly until a UAE-based CEO is hired; the contract and staffing must remain with the UAE company. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - A missile struck Jebel Ali port, with further strikes or interceptions near the Fairmont, the Palm, City Walk (where one landed) and behind Burj Al Arab; corroborated by Wall Street Journal and Bloomberg coverage and by staff living in Marina, the Springs and near the airport. (Michael Bruck)
 - Iran's supreme leader and his entire senior leadership were killed in an Israeli strike on a compound the previous day; Iran confirmed it, installed a leadership council rather than a single successor, and the IRGC is threatening retaliation. (Michael Bruck)
@@ -79,8 +102,6 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 - The single-hotel opportunity is worth at most $150-200K and has not reached the next stage, making it the lowest-value item in the pipeline relative to the senior resource it consumes; Wonder by contrast needs only a meeting and a proposal, and Keppel delivers good ARR. (Bonaventure Wong, not certain)
 - **Singapore is already operationally ready as a fallback rather than a plan on paper.** An office is available, a bank account is being opened, an investor is putting in $5M, and there is a client to serve there — which is precisely why it is the only destination considered. (Bonaventure Wong)
 - UAE onshore/offshore rules mean the UAE client contract must sit with the UAE company and be staffed by UAE-company people; if Janus steps in directly it would be deemed to have served onshore illegally, so the engagement stays consultancy-only until a local CEO is hired, with roughly 30 days of room left. (Bonaventure Wong)
-- **Blocked.** Overseas recruitment is stalling because candidates will not relocate to the UAE during the crisis, delaying the C-suite build-out — one candidate has already slipped about two weeks. Blocks [[janus-digital-hiring-plan]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** UAE onshore/offshore regulations block Janus from serving the UAE client directly until a UAE-based CEO is hired; the contract and staffing must remain with the UAE company. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -89,11 +110,29 @@ Bonaventure Wong convened an emergency 15-minute call after missile and drone st
 
 ## External / other-department follow-ups
 
-- [ ] **Secure code and business-system access for remote working during the crisis.** The contingency plan assumes technical staff may work remotely or from Singapore rather than relocating to Dubai. Bonaventure explicitly flagged that the situation must not cost Janus its security posture or its access to code and business systems. Owner: [[euclid-wong|Euclid Wong]] (not certain).
+- [ ] **Secure code and business-system access for remote working during the crisis.** Owner: [[euclid-wong|Euclid Wong]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The crisis contingency assumes technical staff work remotely or from Singapore instead of relocating to Dubai. The CEO flagged that Janus must not lose security or access to its code and business systems as a result.
+  - Definition of done: Documented, confirmed secure remote access to code repositories and core business systems for staff working outside the Dubai office, with no loss of access and no weakening of controls.
+  - Depends / related: Depends on Euclid Wong / IT-Ops; tied to the Singapore continuity decision and to the HR remote-hiring model for technical staff.
+  - Owner reasoning: Direct delegation by name from the CEO, but spoken in the third person ('from Euclid and the IT') rather than addressed to him, and Euclid never speaks in the call, so acceptance was not confirmed on the record.
+  - Parent task: Regional crisis business continuity plan (Singapore fallback)
+  - Search terms: code access, remote access security, Euclid, business systems, business continuity
+  - Evidence: jdg-cr02 DXB Office (Bonaventure Wong): Which means from Euclid and the IT to make sure we're secure
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJM2HE8M9TM2NYMD8R2TR4VE).
+
+## Topics
+
+- business-continuity
+- regional-crisis
+- singapore-fallback
+- overseas-hiring
+- remote-work-security
+- client-prioritisation
+- onshore-offshore-compliance
+- cash-runway
 
 ## Related
 
@@ -117,13 +156,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 1 in action items, 1 in open questions, 2 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.9
-- Rationale: The parser_version 5 reparse is thorough and well-evidenced: all three decisions, both open questions, the promoted lesson, and the linked projects/vendors already exist correctly in the vault, sourced from this meeting. The three verification targets (ASR garble resolution, CEO speech attribution, lesson promotion) all check out against the transcript. Revise only for small housekeeping: a stale duplicate attendee slug, a mismatched decision backlink, an overlapping lesson pair, and two open questions that are ~7 months stale and likely overtaken by a later decision.
-- Transcript coverage: full
-- Review required:
-  - person_merge: sources/meetings/2026-03-01-regional-crisis-business-continuity-singapore-base.md (frontmatter attendees) - Frontmatter attendees list includes both 'rosa-wong' and 'rosa-wu' as separate people. 'rosa-wong' was already merged into rosa-wu (see _archive/merged-people/rosa-wong.md, and 'rosa-wong' is listed as an alias on people/rosa-wu.md). The attendee list should read just rosa-wu; this is stale duplication left over from before the merge, not a new identity to resolve.
-  - ambiguous_source: decisions/retain-uae-entity-and-revisit-in-a-year.md - The meeting note's Related section links this decision as 'UAE legal entities explicitly kept operating under the continuity plan', but the decision page itself is sourced only from a much later meeting (2026-09-01-cto-update-singapore-poc-bim-strategy, audience ceo-only) about a distinct strategic choice ('revisit UAE entity in a year' made 6 months later). The decision page's own sources field does not include this 2026-03-01 meeting, so the backlink is one-directional and the topical match may be a parser mismatch rather than a real relation. A human should confirm whether this wikilink belongs or should be removed.
-  - other: questions/will-iran-retaliate-against-the-united-states-and-does-the-conflict-esca.md and questions/can-a-uae-based-ceo-be-hired-within-the-remaining-30-days-so-that-janus.md - Both questions are still marked status: open but are now ~7 months stale (raised 2026-03-01; today is 2026-09-25). A later decision, decisions/pause-uae-market.md (created 2026-04-08, 'Pause the UAE market and shift capital allocation to Singapore'), likely overtakes both — the Iran-escalation trigger and the 30-day UAE-CEO hiring window this crisis meeting hinged on. No source in the vault explicitly answers either question, so they should not be auto-closed, but they are good candidates for a status check or closure in a later high-confidence pass.

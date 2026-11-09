@@ -105,8 +105,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/take-the-source-not-the-binary|Take the source, not the binary, when you inherit a platform]] · observed · 2026-11-04
-- [[lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
-- [[lessons/operator-versus-investor-value-framing-9fb1e1|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
+- [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
+- [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
 - [[lessons/operator-versus-investor-value-framing|Real-time financial dashboards sell to investors, not to operators]] · observed · 2026-07-07
 - [[lessons/contract-position-decides-room-access|The partner's paper, not the working relationship, decides who may be in the client's room]] · observed · 2026-01-05

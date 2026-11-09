@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:33:31Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong pressed the Dubai office to settle how Prime Radiant will be hosted once it leaves people's laptops, and the meeting ended without an answer"
 topics: [prime-radiant, data-sovereignty, aws-hosting, ip-ownership, go-to-market, build-and-transfer, training-content, onboarding]
 decisions: [build-and-transfer-not-maintain, multi-market-architecture-starts-now, ip-value-is-the-moat-not-integrations, internal-prime-radiant-on-aws-singapore-first]
@@ -37,7 +37,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.78
-digest_body_sha: b4753507a17255db
+digest_body_sha: 6685bc74f3d63743
 ---
 
 # CEO Prime Radiant Hosting and IP Review — 27 Oct 2026
@@ -57,22 +57,66 @@ Around that, Bonaventure set three directions: Janus builds and hands over rathe
 - **The moat is the IP in the knowledge bank, not the integrations around it.** The go-to-market is to build and protect the value of the knowledge as an IP asset class, treating integrations into whatever tools a client already runs as easy, necessary, and not a differentiator. Not fully settled: stated as settled CEO strategy but not tested or confirmed by anyone else in the meeting, and no mechanism for protecting or valuing the IP was agreed. See [[ip-value-is-the-moat-not-integrations]].
 - **Stand the internal Prime Radiant up on AWS, Singapore first, UK next.** The internal cloud deployment of Prime Radiant goes on AWS starting with the Singapore region, with the UK following and other regions added where Janus has a presence. Not fully settled: the region choice stands, but whether UAE staff may lawfully be served from Singapore is going to legal and the wider mirror-versus-single-instance model was still being argued when the call ended. See [[internal-prime-radiant-on-aws-singapore-first]].
 
-## This week
+## Action items
 
-- [ ] **Get legal opinion on hosting UAE staff data on AWS Singapore.** Bonaventure refused to let the hosting design proceed on the assumption that serving UAE staff from Singapore is permitted, and the room agreed the constraint is legal rather than technical. Nothing about region choice can be settled until legal answers. Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain).
-- [ ] **Confirm Naz's arrival date with Mike before onboarding starts.** Naz's ramp-up was planned for the week of 2026-11-02 but was not confirmed, and Bonaventure separately said he has to clear some items before Naz comes over. Without confirmation the ramp-up plan and laptop provisioning have no date to work to. Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain).
-- [ ] **Send Bonaventure the highlights of the training content call with Emma.** Bonaventure only got a verbal summary of where the training content stands. The written highlights give him the detail on the video-versus-text balance without another call. Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain).
+### This week
+
+- [ ] **Get legal opinion on hosting UAE staff data on AWS Singapore.** Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The hosting region for the internal Prime Radiant cannot be fixed until legal confirms whether UAE-based staff may be served from AWS Singapore. The room agreed the blocker is legal, not technical.
+  - Definition of done: Written legal position from Peter on hosting UAE employee data in AWS Singapore, including any conditions, shared with the CEO.
+  - Depends / related: Depends on Peter in legal and on Mike; feeds the AWS Singapore-first hosting decision and Jono's infrastructure design.
+  - Owner reasoning: A first-person commitment, but the speaker sits behind the shared jdg-cr02 DXB Office room account and only a first name, Michael, is spoken in the room, so the commitment cannot be bound to a roster person.
+  - Parent task: Prime Radiant cloud hosting and AWS migration
+  - Related existing tasks: AWS Migration, Infrastructure Migration
+  - Search terms: data sovereignty, AWS Singapore, UAE, legal opinion, Prime Radiant hosting, Peter
+  - Evidence: jdg-cr02 DXB Office [13:41]: I guess I'll have to ask legal.
+- [ ] **Confirm Naz's arrival date with Mike before onboarding starts.** Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain).
+  - Why: Naz was expected to arrive the week of 2 November to start ramping up, but the date was never confirmed and the CEO has items to clear first.
+  - Definition of done: Arrival date confirmed with Mike and onboarding scheduled around it.
+  - Depends / related: Depends on Mike and on Bonaventure clearing outstanding items; related to the laptop provisioning work already underway.
+  - Owner reasoning: First-person commitment from the shared Dubai room account; no surname is spoken, so the owner cannot be bound to a roster person. Bonaventure accepted it without reassigning it.
+  - Parent task: Naz onboarding
+  - Search terms: Naz, onboarding, arrival date, Mike, ramp up
+  - Evidence: jdg-cr02 DXB Office [03:51]: And I need to confirm with Mike with NASA's supposed to show up next week
+- [ ] **Send Bonaventure the highlights of the training content call with Emma.** Owner: jdg-cr02 DXB Office (addressed as Michael) (not certain).
+  - Why: The CEO received only a verbal update on training content; written highlights give him the detail on the video-versus-text split without another call.
+  - Definition of done: Written highlights of the Emma McCall training call sent to Bonaventure.
+  - Depends / related: Depends on Emma McCall's work on the learner screens and storyboards; relates to the training modules and certification programme.
+  - Owner reasoning: Offered in the first person from the shared Dubai room account; the offer was conditional on Bonaventure wanting the detail and no surname identifies the speaker.
+  - Parent task: Training content production
+  - Related existing tasks: Training Modules, Certification Programme
+  - Search terms: training highlights, Emma McCall, storyboards, learner screens, video documentation balance
+  - Evidence: jdg-cr02 DXB Office [01:30]: The highlights of our call after we do this.
 - **Internal Prime Radiant first.** Get it running in the cloud for Janus's own use before any client deployment, with Janus treated as the first client. Owner: the team.
 - **Naz laptop provisioning.** Finish it and clear the issues it has surfaced before he arrives to start ramping up. Owner: the team.
 - **Learner screens.** Emma McCall settles the screens and the video-versus-documentation balance, after which the rest of the training build follows the existing structure. Owner: Emma McCall.
 
-## Longer horizon
+### Longer horizon
 
 - **Knowledge bank monetisation.** Decouple the knowledge and datasets from the buildings they came from, benchmark how much better a model performs with the primary source than without it, and sell that value. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Certification service for ingestion.** Turn the work of ingesting a client's business into Prime Radiant into a certifiable service that trained people deliver in their own markets. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Market-by-market rollout.** Singapore first, the UK next, then any market where Janus has a presence. Horizon: quarter.
 - **Endura as the friendly first cross-border case.** A multi-market private-equity client expected to teach Janus a lot before the harder, larger firms.
 - **Integrate into whatever clients already run.** Collaboration tools, code editors, even FileMaker or COBOL, so legacy estates never become the bottleneck.
+
+## Blockers
+
+- **Naz cannot be brought over to start ramping up until Bonaventure clears outstanding items.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The hosting and residency design cannot be settled until legal answers whether UAE staff may be served from AWS Singapore; the Dubai side holds that technically nothing stands in the way. Blocks [[prime-radiant]].
+
+## Findings
+
+- **AWS UAE is unusable.** The Gulf team has to be served from Singapore, which is what forces the legal question. (not certain)
+- **Prime Radiant still runs on laptops.** There is no cloud instance yet, so hosting is a greenfield choice.
+- **Master index not built yet.** Sharing between Prime Radiants is manual today.
+- **Two learner types drive the training build.** Video and written documentation are both required. (not certain)
+- **Infrastructure sits with Jono.** Hosting decisions follow his advice and mandate. (not certain)
+
+## Open questions
+
+- Who ultimately owns the knowledge each country's Prime Radiant produces: Janus Digital globally, or the local entity in that market?
+- Should Prime Radiant be mirrored and synchronised across every market, or should each country hold only its own knowledge with selective sharing through a master index? (Bonaventure Wong)
+- Is Janus allowed to host UAE-based employees' Prime Radiant data on an AWS region in Singapore? (Bonaventure Wong)
 
 ## Context
 
@@ -82,11 +126,6 @@ Around that, Bonaventure set three directions: Janus builds and hands over rathe
 - **IP ownership.** Bonaventure said ownership of the knowledge does not matter and could sit in a separate entity, then added that serving a market may still force a local entity. Left open.
 - **Endura timing.** Delivery stays further out, but the architecture that would support a cross-border client has to start now. This revised the Dubai assumption that the whole thing waited for Korea.
 - **Build and transfer.** Agreed as the operating model, with the open part being which pool of people, likely the development team, handles updates after handover.
-- **AWS UAE is unusable.** The Gulf team has to be served from Singapore, which is what forces the legal question.
-- **Prime Radiant still runs on laptops.** There is no cloud instance yet, so hosting is a greenfield choice.
-- **Master index not built yet.** Sharing between Prime Radiants is manual today.
-- **Two learner types drive the training build.** Video and written documentation are both required.
-- **Infrastructure sits with Jono.** Hosting decisions follow his advice and mandate.
 - **Should Prime Radiant be a synchronised mirror of everything in every market, or one instance per country holding only that country's knowledge?**
   - Bonaventure Wong: Every market should hold a mirror of everything, with a mechanism to keep the copies updated. Segregating knowledge by market or department makes Prime Radiant only as good as what that one market feeds it, which does not build the global core deliverable a company with hundreds of offices needs. (24:34, 25:20, 25:45)
   - jdg-cr02 DXB Office (speaker unconfirmed): Each country, and within it each department, should keep its own Prime Radiant hosted in that country, with a master index that knows what knowledge sits where and permits selective sharing, much like sending an email. Mirroring everything everywhere would break data sovereignty by putting Singapore data in the UK, Spain or Brazil. (21:18, 23:06, 25:47)
@@ -99,14 +138,6 @@ Around that, Bonaventure set three directions: Janus builds and hands over rathe
   - jdg-cr02 DXB Office (speaker unconfirmed): Understood the Endura work to have been pushed out in time, waiting until Korea opens up, and assumed the architecture would inherently be able to connect to any number of third-party systems when the time came. (08:43, 09:09)
   - Bonaventure Wong: The architecture must start today even though nothing is being delivered to Endura yet. Nothing is a given while the hosting, sovereignty and ownership questions are still being argued, and that validation is the point of the exercise. (08:59, 09:22)
   - Agreed: No. Delivery to Endura stays further out, but the architecture that would support a multi-market client starts now, because the design questions have to be validated before anything is built.
-- **Blocked: Naz cannot be brought over to start ramping up until Bonaventure clears outstanding items.** Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The hosting and residency design cannot be settled until legal answers whether UAE staff may be served from AWS Singapore; the Dubai side holds that technically nothing stands in the way. Blocks [[prime-radiant]].
-
-## Open questions
-
-- Who ultimately owns the knowledge each country's Prime Radiant produces: Janus Digital globally, or the local entity in that market?
-- Should Prime Radiant be mirrored and synchronised across every market, or should each country hold only its own knowledge with selective sharing through a master index? (Bonaventure Wong)
-- Is Janus allowed to host UAE-based employees' Prime Radiant data on an AWS region in Singapore? (Bonaventure Wong)
 
 ## Fact-check
 
@@ -133,6 +164,17 @@ Claims from the meeting and the open questions it raised, checked against primar
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M5Y8K94XCVC99YQVRSDBMXYR).
+
+## Topics
+
+- prime-radiant
+- data-sovereignty
+- aws-hosting
+- ip-ownership
+- go-to-market
+- build-and-transfer
+- training-content
+- onboarding
 
 ## Related
 
@@ -161,18 +203,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - jdg-cr02@janusd.com: Fireflies gives this name to more than one voice; currently `jdg-cr02`. 'jdg cr02 dxb office' is jdg-cr02, not jdg-cr02-dxb-office; Fireflies gives this name to more than one speaker id, so statements on those voices are unattributed.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.78
-- Rationale: The digest is thorough and well-evidenced: all four decisions and three open questions already exist as correctly-sourced vault pages, the summary and context sections are rich, and the parser's own caution about the shared jdg-cr02 DXB Office label is appropriate. Revise is needed because the meeting note's own Related section already links [[jono-austin]] on an unconfirmed first-name-only hearing ('Jono'/'John'/'Jonah', never 'Austin'), which is exactly the issue #87 mis-binding pattern, and because the vault carries severe pre-existing name fragmentation for both 'Peter' (six candidate pages) and 'Michael' (ten-plus candidate pages) that this meeting's unresolved action items touch. The existing prime-radiant.md project page also has a stale open question this meeting directly advances and should be enriched.
-- Transcript coverage: full
-- Applied:
-  - linked projects/prime-radiant.md to sources/meetings/2026-10-27-ceo-prime-radiant-hosting-ip-review.md
-- Recommended knowledge updates:
-  - enrich_existing: projects/prime-radiant (0.85)
-  - link_only: projects/aws-migration (0.5)
-- Review required:
-  - ambiguous_source: people/jono-austin.md - The published meeting note's Related section already links [[jono-austin]] as 'named as responsible for infrastructure and the person the hosting choice follows.' In this transcript the name is only ever heard as 'Jonah' (Bonaventure, 06:34: 'which is Jonah's kind of mandate'), 'Jono' (jdg-cr02, 09:42 and 11:18), and 'John' (jdg-cr02, 16:55 and 17:43: 'John will understand...', 'that's what John is going to be'). The surname 'Austin' is never spoken. The vault carries four candidate pages for this first name — people/jono-austin.md (status stub, person_status: external, filled, CTO), people/john-austin.md (status stub, no person_status given, also described as CTO, filled), people/jon-austin.md (status stub, person_status: internal, alias 'Jona', unfilled), and people/jono.md (empty stub) — with conflicting internal/external tags and no cross-linking between them. This is the issue #87 pattern: a name inferred from context and linked to one specific page without a surname ever being confirmed in this meeting. Withdraw the [[jono-austin]] link from this meeting until a curator confirms identity and merges the four Austin/Jono/John/Jon pages.
-  - person_merge: people/peter.md - This meeting's action item 'Get legal opinion on hosting UAE staff data on AWS Singapore' depends on 'Peter (legal counsel)' by first name only — no surname is spoken anywhere in the transcript. The vault already holds six stub pages that each independently describe an external legal counsel named Peter under a different guessed surname: people/peter.md, people/peter-lawyer.md, people/peter-legal-counsel.md, people/peter-sawaqed.md, people/peter-sawat.md, and people/peter-swire.md. These are very likely the same real person, fragmented by repeated Fireflies mishearings across meetings. Do not bind this meeting's 'Peter' reference to any single one of them (none was linked, which is correct); a curator needs to consolidate the six pages before any future pass auto-resolves 'Peter' to a specific page.
-  - ambiguous_source: people/michael-dxb-office.md - Two of this meeting's three action items are owned by the shared jdg-cr02 DXB Office voice addressed as 'Michael,' and a third item's dependency is a distinct 'Mike' ('Peter and, and Mike come back to me' at 13:43, followed by Bonaventure asking 'What's Mike got to do?' at 13:47, implying Mike is not the Michael being addressed). The digest correctly left all three owners unbound (owner_confidence: low, assignee_slug empty), which is the right call: the vault holds at least ten similarly-named stub pages (people/michael-long.md, michael-bickford.md, michael-bidford.md, michael-bigfoot.md, michael-redrey.md, michael-riadi.md, michael-riady.md, michael-riyadi.md, michael-yadi.md, michael-chung.md) that look like phonetic-mishearing fragments of one or two real people, plus the existing generic placeholder people/michael-dxb-office.md. Keep both 'Michael' and 'Mike' unbound in any future pass; do not default to michael-long.md (the only one of the set that is a plausible 'Mike L.' match) without further corroboration.

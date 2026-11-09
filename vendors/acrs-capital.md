@@ -6,7 +6,7 @@ created: 2026-03-25
 updated: 2026-03-25
 status: active
 confidence: low
-sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md]
+sources: [2026-07-22-uk-expansion-endura-ai-partnership, 2026-09-16-hummingbird-big-box-energy-savings-benchmark, 2026-07-30-uk-property-pipeline-london-trip, 2026-08-18-al-tajir-park-tower-platform-discussion, 2026-08-10-permira-acrs-janus-platform-intro-call, 2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, 2026-04-01-uk-second-market-plan-singapore-funding-close, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-17-bitdeer-oman-bitcoin-mining-introduction, 2026-10-16-cbre-building-operations-platform-pitch, sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md, 2026-10-07-cbre-intro-call-postponed-to-16-october]
 related: [2026-10-16-cbre-building-operations-platform-pitch]
 audience: department
 captured_by: bonaventure-wong
@@ -43,3 +43,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 - [[sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction|2026-10-17-bitdeer-oman-bitcoin-mining-introduction]] — `sources/meetings/2026-10-17-bitdeer-oman-bitcoin-mining-introduction.md`
 - [[sources/meetings/2026-10-16-cbre-building-operations-platform-pitch|2026-10-16-cbre-building-operations-platform-pitch]] — `sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md`
+- [[sources/meetings/2026-10-07-cbre-intro-call-postponed-to-16-october|2026-10-07-cbre-intro-call-postponed-to-16-october]] — `sources/meetings/2026-10-07-cbre-intro-call-postponed-to-16-october.md`

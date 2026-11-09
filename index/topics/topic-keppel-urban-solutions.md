@@ -39,7 +39,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/local-model-hosting-as-contractual-risk-hedge|Local model hosting is a contractual risk hedge, not just a compliance checkbox]] · observed · 2026-07-21
-- [[lessons/partner-fronts-the-platform-to-cross-internal-silos-fbfa59|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
 - [[lessons/partner-fronts-the-platform-to-cross-internal-silos|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
-- [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations-bf8851|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25
+- [[lessons/partner-fronts-the-platform-to-cross-internal-silos|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
+- [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25
 - [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25

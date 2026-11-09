@@ -3,19 +3,18 @@ type: decision
 title: "The CBRE opportunity belongs to the smart-buildings function, not building operations"
 slug: cbre-opportunity-sits-with-the-smart-buildings-function
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: []
 sources: [2026-10-16-cbre-building-operations-platform-pitch]
-related: []
+related: [bonaventure-wong, cbre]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 attribution: not-recorded
 ---
-
 # The CBRE opportunity belongs to the smart-buildings function, not building operations
 
 ## Decision

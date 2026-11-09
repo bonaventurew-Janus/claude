@@ -68,8 +68,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
-- [[lessons/it-signoff-before-internal-software-builds-c12c1d|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
+- [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
+- [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
 - [[lessons/it-signoff-before-internal-software-builds|Internal builds without IT sign-off become unsupportable patchwork]] · observed · 2026-06-17
 - [[lessons/git-as-substrate-for-shared-markdown-knowledge-base|Git, not cloud drives, is the right substrate for a shared markdown knowledge base]] · observed · 2026-05-18

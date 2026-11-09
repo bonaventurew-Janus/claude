@@ -30,10 +30,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/price-client-value-at-destination-market-rates-0977f8|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
 - [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
-- [[lessons/hiring-lead-time-paces-org-buildout-7f3040|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
+- [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
 - [[lessons/hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
-- [[lessons/single-standard-recruitment-terms-cost-lead-time-d4998c|A single non-negotiable agency term sheet buys consistency and costs a month of lead time]] · observed · 2026-02-17
+- [[lessons/hiring-lead-time-paces-org-buildout|Hiring Lead Time Is the Real Pacing Constraint on an Org Buildout]] · observed · 2026-02-17
+- [[lessons/single-standard-recruitment-terms-cost-lead-time|A single non-negotiable agency term sheet buys consistency and costs a month of lead time]] · observed · 2026-02-17
 - [[lessons/single-standard-recruitment-terms-cost-lead-time|A single non-negotiable agency term sheet buys consistency and costs a month of lead time]] · observed · 2026-02-17
 - [[lessons/chunk-and-proofread-ai-document-translation|Chunk and human-proofread AI translation of long technical documents]] · observed · 2025-12-08

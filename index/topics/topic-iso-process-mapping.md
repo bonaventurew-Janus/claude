@@ -28,5 +28,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/process-owners-drive-automation-not-compliance-consultants-d30c9a|Process owners, not compliance consultants, should drive process automation]] · observed · 2026-05-25
+- [[lessons/process-owners-drive-automation-not-compliance-consultants|Process owners, not compliance consultants, should drive process automation]] · observed · 2026-05-25
 - [[lessons/process-owners-drive-automation-not-compliance-consultants|Process owners, not compliance consultants, should drive process automation]] · observed · 2026-05-25

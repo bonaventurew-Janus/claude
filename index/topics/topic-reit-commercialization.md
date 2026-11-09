@@ -29,9 +29,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/price-client-value-at-destination-market-rates-0977f8|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
 - [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
-- [[lessons/sell-reit-buyers-on-dpu-not-cost-savings-13e7a8|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
+- [[lessons/price-client-value-at-destination-market-rates|Quote client-facing value at destination-market rates, not internal offshore cost]] · observed · 2026-09-01
+- [[lessons/sell-reit-buyers-on-dpu-not-cost-savings|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
 - [[lessons/sell-reit-buyers-on-dpu-not-cost-savings|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
 - [[lessons/sell-margin-not-sustainability-to-asset-owners|Sell margin, not sustainability, to REIT and asset-owner buyers]] · observed · 2026-06-17
 

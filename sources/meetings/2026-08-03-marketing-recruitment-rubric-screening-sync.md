@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:15Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have Claude/Cowork available to help screen the marketing-role CV pile, and found tooling gaps on all three sides: Michael has no Claude seat, Bonaventure's own access is broken, and the Cowork desktop app needs an IT-assist"
 topics: [recruitment, candidate-screening, scoring-rubric, workable, marketing-hire, ai-tooling, claude-cowork, google-drive]
 decisions: [workable-rubric-as-interim-candidate-screening, benchmark-in-house-rubric-engine-against-workable-top-five]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 8d76b13400eaea06
 related: [claude]
-digest_body_sha: a9aaf758efa5959b
+digest_body_sha: a3f0a1035590407b
 ---
 
 # Marketing Recruitment Rubric Screening Sync — 3 Aug 2026
@@ -44,33 +44,65 @@ Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have
 - **Score all marketing candidates against Andrew's rubric inside Workable as the interim screen.** Until the in-house rubric engine is ready, every marketing candidate is assessed in Workable against Andrew Soane's rubric so each applicant gets the same review basis and a percentage match ratio. See [[workable-rubric-as-interim-candidate-screening]].
 - **Validate the in-house rubric engine by parallel-scoring the top five Workable candidates.** Michael and Matthews will hand over the job description and their top five Workable-rated candidates so Bonaventure can score the same five with his own engine and compare weightings before the team builds anything further around it. See [[benchmark-in-house-rubric-engine-against-workable-top-five]].
 
-## By Tue 4 Aug
+## Action items
 
-- [ ] **Share marketing candidate CVs in a Google Drive folder with Bonaventure.** Bonaventure cannot run his own rubric engine against the applicant pool unless the raw CVs are accessible outside Workable. Owner: Michael Long (not certain). Due Tue 4 Aug.
-- [ ] **Resolve Claude/Cowork access for the recruitment screeners with IT.** Michael Long has no Claude seat and the Cowork desktop build on the recruiting machine is out of date, which is why Bonaventure cannot hand over the screening engine he already built. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Due Tue 4 Aug.
+### By Tue 4 Aug
 
-## This week
+- [ ] **Share marketing candidate CVs in a Google Drive folder with Bonaventure.** Owner: Michael Long (not certain). Due Tue 4 Aug. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure's rubric engine lives outside Workable, so it can only score candidates whose CVs are available as files in a shared folder.
+  - Definition of done: Shared Google Drive folder with the marketing CVs created and shared with Bonaventure Wong.
+  - Depends / related: Depends on Michael Long and Matthews collecting the CVs; the ~55 Workable-sourced applicants are excluded because Workable blocks mass download.
+  - Owner reasoning: Direct delegation from Bonaventure to the recruiting pair on the call; Michael Long is the one who holds the CV pile and later confirms 'we'll put it in a share file'. He is not on the departments.yaml roster, so assignee_slug is null. Bonaventure asked for it 'before you leave', so the due date is the day after the call at the latest.
+  - Parent task: Marketing role candidate screening
+  - Search terms: marketing CVs, Google Drive folder, Workable, Bonaventure, candidate pack
+  - Evidence: Bonaventure Wong: Just put all those CVs in a shared folder, share drive on Google and invite me.
+- [ ] **Resolve Claude/Cowork access for the recruitment screeners with IT.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Due Tue 4 Aug.
+  - Why: The rubric engine Bonaventure built cannot be shared with the recruiters while Claude access is broken and the Cowork desktop app is out of date.
+  - Definition of done: Claude access restored/provisioned and the latest Cowork desktop app installed for the recruitment screeners.
+  - Depends / related: Depends on IT; blocks handover of the in-house rubric engine to Michael Long and Matthews.
+  - Owner reasoning: First-person commitment by Bonaventure ('I'll check with the guys tomorrow'). A second, adjacent utterance about speaking to the IT guys to get the newer desktop app installed is labelled Bonaventure but reads as the other party answering his question, so the split of IT follow-up between Bonaventure and Michael Long is not fully reliable.
+  - Search terms: Claude access, Cowork desktop, IT licensing, recruitment screening tooling
+  - Evidence: Bonaventure Wong: Yeah, I'm included just because it's not working. I'll check with the guys tomorrow to see if that can be okay.
 
-- [ ] **Send job description plus top five rated marketing candidates for engine benchmark.** The benchmark comparing Workable's scores with Bonaventure's engine cannot start without the JD (the rubric input) and a fixed set of five candidates to score both ways. Owner: Michael Long.
-- [ ] **Update Workable rubric with Andrew's revised version and re-run the assessment.** The existing scores were produced against the pre-revision rubric, so the shortlist is not yet aligned with what Andrew actually asked for. Owner: Matthews (not certain).
+### This week
+
+- [ ] **Send job description plus top five rated marketing candidates for engine benchmark.** Owner: Michael Long. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure wants to compare his engine's ranking against Workable's percentage match on the same five candidates before the team builds further on either.
+  - Definition of done: JD plus the five top-rated candidates delivered to Bonaventure in the shared folder.
+  - Depends / related: Depends on the shared Google Drive folder task and on the updated rubric assessment being re-run in Workable; joint work with Matthews.
+  - Owner reasoning: First-person commitment by Michael Long immediately after Bonaventure asked for the best five; Michael names Matthews as joint executor. Neither is on the roster, so assignee_slug is null.
+  - Parent task: Rubric engine benchmark vs Workable AI scoring
+  - Search terms: job description, top five candidates, rubric benchmark, Workable scoring, marketing hire
+  - Evidence: Michael Long: Yeah, I'll get you the JD and the top five. Or I'll do it with Matthews.
+- [ ] **Update Workable rubric with Andrew's revised version and re-run the assessment.** Owner: Matthews (not certain). Raised by [[andrew-soane|Andrew Soane]].
+  - Why: Andrew revised the marketing rubric late Friday; scores generated from the old rubric do not reflect the criteria he now wants applied.
+  - Definition of done: Revised rubric entered in Workable and the assessment re-run across the candidate pool.
+  - Depends / related: Depends on Andrew Soane's updated rubric; owner is either Matthews or Michael Long - the transcript names both.
+  - Owner reasoning: Michael Long states 'Matt's going to go through and update it', but later says 'what he wants is me to update the rubrics with the new rubrics from late Friday and then run this assessment again' - so the update sits with the Michael/Matthews pair and the exact owner is ambiguous. Neither is on the roster, so assignee_slug is null.
+  - Parent task: Marketing role candidate screening
+  - Search terms: rubric update, Workable scorecard, Andrew Soane rubric, re-run assessment, marketing hire
+  - Evidence: Michael Long: He's updated it so Matt's going to go through and update it and it's got a measuring measurement on the scorecard.
 - Run the rubric-engine comparison with the recruiting pair this week and get the screening setup complete. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Continue the current Workable screening run, filter down to the strongest marketing candidates and move the shortlist forward. Owner: Michael Long.
-- Explore distributing the in-house rubric engine's logic as a markdown document the recruiters can use while tool access is blocked. Owner: Bonaventure Wong.
+- Explore distributing the in-house rubric engine's logic as a markdown document the recruiters can use while tool access is blocked. Owner: Bonaventure Wong. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - Build an in-house rubric-based candidate screening engine that supersedes Workable's AI scoring as the company's assessment system. Horizon: weeks.
 - Converge the recruiting workflow on a single scoring standard so every candidate is reviewed on identical criteria with a comparable match percentage. Owner: [[andrew-soane|Andrew Soane]]. Horizon: quarter.
 
-## Context
+## Blockers
+
+- Bonaventure cannot share the rubric engine he has already built because his Claude access is not working and the Cowork desktop application on the recruiting side needs an IT-assisted update. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Michael Long has no Claude seat, so the AI-assisted screening approach cannot be used on the recruiting side at all yet. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The in-house rubric engine is not finished, which forces the team onto Workable's weaker AI scoring for this hiring round.
+
+## Findings
 
 - Roughly 55 candidates applied through Workable and their records cannot be mass-downloaded, so that cohort cannot be exported to any external scoring engine.
-- The Workable shortlist was seeded with hand-picked 'best' candidates from the other sourcing platform rather than the whole pool, which partially undercuts the stated goal of reviewing everyone on identical criteria.
+- The Workable shortlist was seeded with hand-picked 'best' candidates from the other sourcing platform rather than the whole pool, which partially undercuts the stated goal of reviewing everyone on identical criteria. (not certain)
 - The Workable rubric build is already live and producing fit descriptors with match percentages - a worked example in the meeting returned an 80% fit for one of the candidates Andrew had flagged.
 - **Speaker diarization on this recording collapsed.** 'Matthews' never appears as a speaker label despite attending, and several utterances that are clearly the recruiters answering Bonaventure's questions are attributed to Bonaventure.
-- **Blocked.** Bonaventure cannot share the rubric engine he has already built because his Claude access is not working and the Cowork desktop application on the recruiting side needs an IT-assisted update. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Michael Long has no Claude seat, so the AI-assisted screening approach cannot be used on the recruiting side at all yet. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The in-house rubric engine is not finished, which forces the team onto Workable's weaker AI scoring for this hiring round.
 
 ## Open questions
 
@@ -80,6 +112,17 @@ Bonaventure checked whether the recruiting pair (Michael Long and Matthews) have
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZ3ZB038B9QY57P10BF7E2W5).
+
+## Topics
+
+- recruitment
+- candidate-screening
+- scoring-rubric
+- workable
+- marketing-hire
+- ai-tooling
+- claude-cowork
+- google-drive
 
 ## Related
 

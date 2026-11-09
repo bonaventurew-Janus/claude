@@ -42,7 +42,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/share-upside-instead-of-adding-owner-cost-b17202|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
+- [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
 - [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
 
 ## Related subjects

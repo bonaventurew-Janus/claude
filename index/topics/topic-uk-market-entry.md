@@ -69,22 +69,22 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/outcome-based-pricing-dissolves-budget-objection|Outcome-based pricing dissolves the budget objection]] · observed · 2026-10-05
-- [[lessons/outcome-based-pricing-removes-capex-objection-476983|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
 - [[lessons/outcome-based-pricing-removes-capex-objection|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
-- [[lessons/buyer-comprehension-is-the-real-bottleneck-73f158|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25
+- [[lessons/outcome-based-pricing-removes-capex-objection|Outcome-based pricing removes the capex objection in the built environment]] · observed · 2026-09-25
 - [[lessons/buyer-comprehension-is-the-real-bottleneck|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25
-- [[lessons/bms-data-provenance-gate-before-ai-value-317a4c|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
+- [[lessons/buyer-comprehension-is-the-real-bottleneck|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25
+- [[lessons/bms-data-provenance-gate-before-ai-value|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
 - [[lessons/bms-data-provenance-gate-before-ai-value|A fifth of building instrumentation is broken before any AI value can be claimed]] · observed · 2026-09-25
 - [[lessons/weight-market-entry-by-decision-velocity|Weight market entry by decision velocity, not just market size]] · observed · 2026-09-18
-- [[lessons/architects-are-the-first-channel-into-buildings-5db4c0|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
 - [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
-- [[lessons/market-count-as-infrastructure-redundancy-f8d2ac|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
+- [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
 - [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
-- [[lessons/build-outside-legacy-infrastructure-layer-by-layer-1cc371|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01
+- [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
 - [[lessons/build-outside-legacy-infrastructure-layer-by-layer|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01
-- [[lessons/public-footprint-must-support-third-party-diligence-6e7fb2|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05
+- [[lessons/build-outside-legacy-infrastructure-layer-by-layer|Build outside legacy infrastructure and take the client layer by layer]] · observed · 2026-04-01
 - [[lessons/public-footprint-must-support-third-party-diligence|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05
-- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation-ec59f4|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
+- [[lessons/public-footprint-must-support-third-party-diligence|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05
+- [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
 - [[lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation|A pre-built second jurisdiction turns a regional shock into a relocation, not a shutdown]] · observed · 2026-03-01
 
 ## Related subjects

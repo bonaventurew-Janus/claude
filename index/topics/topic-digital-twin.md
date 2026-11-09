@@ -49,5 +49,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/audit-building-data-provenance-before-the-model|Audit the building's data provenance before the model, then sell the audit]] · observed · 2026-06-15
-- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings-482324|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
+- [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06
 - [[lessons/pre-ipo-asset-owners-buy-valuation-narrative-not-operating-savings|Pre-IPO asset owners buy valuation narrative, not operating savings]] · observed · 2026-02-06

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T13:22:41Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure is setting a Q1 deadline: the POCs convert to contracts by end of January, and the certification programme has to be ready before they do"
 topics: [certification-programme, bim-delivery, poc-to-contract, platform-instrumentation, prime-radiant, singapore-uk-rollout, model-agnostic-ai, revenue-unbundling]
 decisions: [bim-near-term-scope-is-blueprint-conversion, build-platform-usage-instrumentation-in-house, in-person-module-support-before-singapore-move, free-certification-for-poc-partner-engineers, decouple-context-layer-in-the-architecture-now]
@@ -39,7 +39,7 @@ fact_checked_at: 2026-11-06
 fact_checked_claims: 12
 related: [certification-programme]
 reparse_requested: people-labels
-digest_body_sha: 059e5832d7f58bb5
+digest_body_sha: 8c65086dfecf1133
 ---
 
 # CEO Roundtable: POC Scale-Up and Certification — 27 Oct 2026
@@ -60,15 +60,25 @@ The unresolved thread is instrumentation and context. The platform captures buil
 - **Certification is free for POC partner engineers during the POC phase.** Engineers from POC clients and partners go through the certification tracks at no charge for now, so the programme earns data points and feedback before it is ever priced. Not fully settled: said in passing and hedged with 'for now'; no end date, no pricing model and no agreement on what happens when the POC converts to a contract. See [[free-certification-for-poc-partner-engineers]].
 - **Design the context layer as a separable product while the architecture is still a blank sheet.** The knowledge and context layer - every decision, strategy and outcome a connected building generates - is to be architecturally decoupled from the platform now, quietly and without being named to clients, rather than retrofitted after the POCs scale. Not fully settled: direction was set but nothing was costed or scheduled - Bonaventure asked Michael, Rosa and John to work out what it would take and come back, and said explicitly it does not have to be built now. See [[decouple-context-layer-in-the-architecture-now]].
 
-## This week
+## Action items
 
-- [ ] **Manage the JLL and Procter and Gamble engagement into two POCs.** JLL approached Janus Digital because the China Procter and Gamble POC sat outside their coverage; serving JLL's mandate opens access to Procter and Gamble's global operation and two further POCs. Owner: [[joyce-woo|Joyce Woo]] (not certain).
+### This week
+
+- [ ] **Manage the JLL and Procter and Gamble engagement into two POCs.** Owner: [[joyce-woo|Joyce Woo]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: JLL's mandate for Procter and Gamble is the route into a global facilities account and two new POCs, one of which sits in the UK market the company wants to prove.
+  - Definition of done: Both POCs scoped with named counterparts and start dates.
+  - Depends / related: Depends on the JLL AI strategy lead in London and on Singapore delivery capacity; connects to the Resorts World Sentosa CEO meeting on 10 November.
+  - Owner reasoning: Direct assignment by Bonaventure, naming Joyce; joycew@janusd.com is on the invite. She did not speak, so there is no first-person confirmation, and the sentence sits next to the Resorts World Sentosa mention so the exact boundary of her remit is inferred.
+  - Parent task: Singapore POC programme
+  - Related existing tasks: Singapore Poc Programme, Janus Uk Market Entry
+  - Search terms: JLL, Procter and Gamble, London POC, Singapore innovation building
+  - Evidence: Bonaventure Wong [89:38]: So Joyce is going to manage that with the JL, you know, because we've done a POC in China with Proclin Gamble.
 - **Infrastructure roadmap goes round.** The drafted country-by-country deployment plan, which front-loads investment so each new market deploys automatically rather than through manual build and deployment steps, is to be shared this week. Owner: John.
-- **Instrumentation tooling moves offline.** Michael, Rosa and John settle the capture approach away from the roundtable and bring a single answer back. Owner: the team.
-- **Pick three POC individuals for the certification track.** They follow it end to end and become the trainers inside their own organisation. Owner: the team.
-- **Resorts World Sentosa CEO meeting on the 10th.** The next validation conversation after last Friday's JLL session. Owner: [[joyce-woo|Joyce Woo]].
+- **Instrumentation tooling moves offline.** Michael, Rosa and John settle the capture approach away from the roundtable and bring a single answer back. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Pick three POC individuals for the certification track.** They follow it end to end and become the trainers inside their own organisation. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Resorts World Sentosa CEO meeting on the 10th.** The next validation conversation after last Friday's JLL session. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - **POCs become contracts by end of January.** The certification programme, the delivery team and the BIM path all have to be ready before that gate. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **BIM production at a thousand models a month.** The real test of certification and delivery scalability, roughly three to six months out. Horizon: quarter.
@@ -78,6 +88,30 @@ The unresolved thread is instrumentation and context. The platform captures buil
 - **Singapore hires as the first module test bed.** The incoming SDC and project manager do user acceptance testing as onboarding, then train their UK equivalents. Horizon: weeks.
 - **An architect-facing model ahead of construction.** Professionals use the model for pitches, tenders and a first BIM iteration, two to three years out, feeding a construction funnel. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
+## Blockers
+
+- There is no instrumentation in the platform, so no usage data exists to collect or ingest, and nobody has been named to install it. Blocks [[prime-radiant]]. Owner: [[michael-bruck|Michael Bruck]].
+- No completion date can be given for the three certification tracks until module production is split so that review is not a single person's queue. Blocks [[learning-tracks-certification-programme]].
+
+## Findings
+
+- **Certification scope is 72 tasks.** The full platform implementation line across all three roles, with one learning module mapped to each task. (not certain)
+- **AI drafts the module, humans review it.** Review is where the effort now sits, and ChatGPT review and human review produce different but complementary feedback.
+- **Which model you may use depends on the market.** Endura's validation was that geopolitics decides model access, and clients want the same knowledge without choosing a model. (Bonaventure Wong)
+- **The platform has no usage instrumentation.** Building signals are captured, human behaviour is not, so there is nothing to ingest.
+- **Usage data is too thin to analyse.** One POC, and the heaviest users are the internal testers rather than clients. (not certain)
+- **Clients' BIMs are built then abandoned.** A Genting development board member said many owners no longer know where their model is, while Dubai now signs off inspections against it. (Bonaventure Wong, not certain)
+- **Prime Radiant drafted a forwardable follow-up.** The JLL contact passed the AI-written message straight on to the firm's global AI strategy lead. (Bonaventure Wong, not certain)
+- **A new BIM architecture is emerging.** An LLM trained to be the building, rather than a database managed by LLM agents, is reportedly working better. (not certain)
+- **Knowledge is the vehicle, not the product.** Endura's question - what is your product - forced the distinction with the platform's look, feel and features. (Bonaventure Wong, not certain)
+
+## Open questions
+
+- How should the certification system be architected so an engineer's certification and learner record travels with them between markets - for example Singapore to Vietnam - given data-privacy constraints and single- versus multi-tenancy requirements? (Bonaventure Wong)
+- How will the certification tracks be delivered in languages other than English as Janus Digital enters non-English markets? (Bonaventure Wong)
+- Who carries responsibility for project outcomes when a certified client team delivers the implementation after the POC?
+- Will client learners take the certification tracks as solo self-paced learning or in a classroom setting? (Bonaventure Wong)
+
 ## Context
 
 - **BIM scope.** The near-term task is converting blueprints into the model the team already builds manually, only faster. Bonaventure closed this twice, at 16:53 and again at 102:06, which supersedes the queryable-BIM and discrepancy-finding direction argued earlier in the hour.
@@ -86,15 +120,6 @@ The unresolved thread is instrumentation and context. The platform captures buil
 - **Context decoupling.** Architect it now, quietly. Michael, Rosa and John are to work out what it would take in tools and capital before the first POCs land, and come back with it rather than build anything yet.
 - **Dubai support team.** Moves to Singapore mid-November, driven by client POC timing, and in-person module support comes before anything that can be done remotely.
 - **Near-term focus.** POCs, and only POCs. Bonaventure ended on converting the Singapore and UK POCs into contracts within two quarters, with everything long-horizon explicitly set aside as distraction.
-- **Certification scope is 72 tasks.** The full platform implementation line across all three roles, with one learning module mapped to each task.
-- **AI drafts the module, humans review it.** Review is where the effort now sits, and ChatGPT review and human review produce different but complementary feedback.
-- **Which model you may use depends on the market.** Endura's validation was that geopolitics decides model access, and clients want the same knowledge without choosing a model. (Bonaventure Wong)
-- **The platform has no usage instrumentation.** Building signals are captured, human behaviour is not, so there is nothing to ingest.
-- **Usage data is too thin to analyse.** One POC, and the heaviest users are the internal testers rather than clients.
-- **Clients' BIMs are built then abandoned.** A Genting development board member said many owners no longer know where their model is, while Dubai now signs off inspections against it. (Bonaventure Wong, not certain)
-- **Prime Radiant drafted a forwardable follow-up.** The JLL contact passed the AI-written message straight on to the firm's global AI strategy lead. (Bonaventure Wong, not certain)
-- **A new BIM architecture is emerging.** An LLM trained to be the building, rather than a database managed by LLM agents, is reportedly working better.
-- **Knowledge is the vehicle, not the product.** Endura's question - what is your product - forced the distinction with the platform's look, feel and features. (Bonaventure Wong, not certain)
 - **Should near-term BIM work pursue a queryable, conversational BIM or replicate the manual conversion faster?**
   - jdg-cr02 DXB Office [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Argued the interesting frontier is algorithmically generating a 3D BIM you can query and talk to, and later that the right architecture is an LLM trained to be the building rather than a database managed by LLM agents. (16:25, 93:32, 94:21)
   - Bonaventure Wong: Said the deliverable is the digital twin as sold today, not a queryable model; querying is a roadmap feature. At the end he restated it: the task is not to find discrepancies but to reproduce the manual conversion much faster, and new capability should be pulled by client demand, not invented. (16:53, 17:04, 102:06, 103:54)
@@ -122,15 +147,6 @@ The unresolved thread is instrumentation and context. The platform captures buil
   - jdg-cr02 DXB Office [voice 1 of 2, shared name, unverified] (speaker unconfirmed): Pushed back on the long frame — four months is an eternity in this field and the worry should be the next two months. (88:23, 88:28)
   - Bonaventure Wong: Held that the architecture has to be laid now while it is a blank sheet, because the investment increments are nominal, but agreed the deliverables are all short-term and ended the meeting on POC conversion within two quarters. (87:09, 102:26, 112:22)
   - Agreed: Both, in sequence: Bonaventure kept the 18-24 month architecture and reinvestment framing but closed the meeting on POCs only, explicitly naming shiny long-horizon work as a distraction that delays rollout.
-- **Blocked.** There is no instrumentation in the platform, so no usage data exists to collect or ingest, and nobody has been named to install it. Blocks [[prime-radiant]]. Owner: [[michael-bruck|Michael Bruck]].
-- **Blocked.** No completion date can be given for the three certification tracks until module production is split so that review is not a single person's queue. Blocks [[learning-tracks-certification-programme]].
-
-## Open questions
-
-- How should the certification system be architected so an engineer's certification and learner record travels with them between markets - for example Singapore to Vietnam - given data-privacy constraints and single- versus multi-tenancy requirements? (Bonaventure Wong)
-- How will the certification tracks be delivered in languages other than English as Janus Digital enters non-English markets? (Bonaventure Wong)
-- Who carries responsibility for project outcomes when a certified client team delivers the implementation after the POC?
-- Will client learners take the certification tracks as solo self-paced learning or in a classroom setting? (Bonaventure Wong)
 
 ## Fact-check
 
@@ -158,15 +174,66 @@ Claims from the meeting and the open questions it raised, checked against primar
 
 ## External / other-department follow-ups
 
-- [ ] **Scope the tooling and rebuild needed to instrument platform usage and decouple the context layer.** Nothing about human use of the platform is captured today, so there is no usage data to ingest into Prime Radiant and no evidence base for the context layer Bonaventure wants to decouple and sell. Owner: [[michael-bruck|Michael Bruck]] (not certain).
-- [ ] **Give Michael platform and systems access for the instrumentation work, with John.** The scoping work cannot start without access to the running platform and to what is already deployed, and the China-based development team is no longer the route being taken. Owner: [[rosa-wu|Rosa Wu]] (not certain).
-- [ ] **Agree the certification module production split with Michael and Jihad.** Bonaventure asked for a finite date for all three certification tracks and could not get one; the answer is blocked on who does what in module production and on not having a single reviewer as the bottleneck. Owner: [[emma-mccall|Emma McCall]] (not certain). Due Tue 27 Oct.
-- [ ] **Release the DS004 trial module to the internal trial-user group.** Internal trial users are the first real test of the module design principles, and getting the trial out frees the module owner to start the pilot task set while feedback comes back. Owner: [[emma-mccall|Emma McCall]] (not certain). Due Fri 6 Nov.
-- [ ] **Take handover of module creation from the AI office for the pilot DE task set.** Bonaventure's main question in this meeting was when the AI office resource can be released; the handover is the step between the AI office building modules on training's behalf and training building them alone with support. Owner: [[emma-mccall|Emma McCall]] (not certain).
+- [ ] **Scope the tooling and rebuild needed to instrument platform usage and decouple the context layer.** Owner: [[michael-bruck|Michael Bruck]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The platform captures building signals but nothing about human use, so there is no behavioural data to feed the context loop Bonaventure wants to turn into a separable product.
+  - Definition of done: A written proposal with instrumentation approach, rebuild scope, cost and short-term return, delivered to Bonaventure for the development roadmap.
+  - Depends / related: Depends on Rosa for platform and systems access and John for infrastructure; feeds the Prime Radiant context-decoupling direction set in this meeting.
+  - Owner reasoning: Direct delegation: Bonaventure names Michael twice while stopping the tooling argument and asks him for the tools and a proposal. Ownership is taken from Bonaventure's own verified words, not from the transcript's speaker labels, which merge two voices under the Dubai room account.
+  - Parent task: Prime Radiant context decoupling / platform development roadmap
+  - Related existing tasks: Prime Radiant, AI Native Infrastructure
+  - Search terms: instrumentation, usage telemetry, context decoupling, platform UI rebuild, Prime Radiant
+  - Evidence: Bonaventure Wong [72:34]: Michael, what are the tools we need to make this happen?
+- [ ] **Give Michael platform and systems access for the instrumentation work, with John.** Owner: [[rosa-wu|Rosa Wu]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Michael cannot scope instrumentation or the context decoupling without access to the running platform and knowledge of what is already deployed.
+  - Definition of done: Michael has platform and systems access and an infrastructure picture from John.
+  - Depends / related: Pairs with the instrumentation scoping task; John covers the infrastructure side.
+  - Owner reasoning: Direct delegation: Bonaventure names Rosa's role in the same breath as Michael's task. Ownership comes from Bonaventure's verified words; Rosa's own voice is merged under the room label and nothing is attributed to it.
+  - Parent task: Prime Radiant context decoupling / platform development roadmap
+  - Related existing tasks: Prime Radiant, AI Native Infrastructure
+  - Search terms: platform access, instrumentation, Rosa, infrastructure
+  - Evidence: Bonaventure Wong [72:38]: Rosa's role is to help you support that access.
+- [ ] **Agree the certification module production split with Michael and Jihad.** Owner: [[emma-mccall|Emma McCall]] (not certain). Due Tue 27 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CEO asked for a completion date across all three learning tracks and it cannot be given until module production is divided and parallelised.
+  - Definition of done: A named production, review and automation split agreed across training and the AI office, including where the PJ team is needed.
+  - Depends / related: Blocks the three-track timeline; depends on Michael and Jihad and on PJ team platform expertise.
+  - Owner reasoning: First-person commitment made on the merged room label, so the speaker is not confirmed by Fireflies. It is assigned to Emma because Bonaventure asks her by name for the three-track timeline immediately before (18:23) and addresses her by name immediately after (29:27), and because emmam@janusd.com is on the invite. Treat as provisional until speaker labels are fixed.
+  - Parent task: Learning Tracks Certification Programme
+  - Related existing tasks: Learning Tracks Certification Programme, Training Modules
+  - Search terms: module production, certification tracks, review bottleneck, learning modules
+  - Evidence: jdg-cr02 DXB Office [voice 2 of 2] [18:46]: I have a meeting planned this afternoon with them just to talk about the production side of the modules, who does what
+- [ ] **Release the DS004 trial module to the internal trial-user group.** Owner: [[emma-mccall|Emma McCall]] (not certain). Due Fri 6 Nov. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The trial module is the first test of the repeatable module design principles and unblocks the move to the pilot task set.
+  - Definition of done: Trial module delivered to the internal trial-user group with feedback being gathered.
+  - Depends / related: Depends on the second build review and the AI office content pipeline; precedes the pilot DE task set.
+  - Owner reasoning: Offered as a proposal on the merged room label and accepted by Bonaventure ('the proposal is definitely a good one to start with', 36:53). Assigned to Emma on the same naming evidence as the production-split task; the speaker is not confirmed by Fireflies. Due date is 'next week' from a 27 October meeting, taken as the end of that week.
+  - Parent task: Learning Tracks Certification Programme
+  - Related existing tasks: Learning Tracks Certification Programme, Training Modules, Training Environment
+  - Search terms: DS004, trial module, internal trial users, certification
+  - Evidence: jdg-cr02 DXB Office [voice 2 of 2] [31:32]: the DS004 should be ready for our group of internal trial users to have a go and a play with it next week
+- [ ] **Take handover of module creation from the AI office for the pilot DE task set.** Owner: [[emma-mccall|Emma McCall]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: This is the step that releases AI office resource back to POC work and makes the training side self-serving on module production.
+  - Definition of done: Pilot DE task modules created by training with the AI office in a support role only.
+  - Depends / related: Depends on Michael and Jihad for the handover and on the trial module completing first.
+  - Owner reasoning: First-person commitment on the merged room label, assigned to Emma on Bonaventure's naming evidence and the invite list. Bonaventure pressed repeatedly for the date at which the training side becomes self-serving, which is what this handover delivers.
+  - Parent task: Learning Tracks Certification Programme
+  - Related existing tasks: Learning Tracks Certification Programme, Training Modules
+  - Search terms: pilot module, handover, delivery engineer track, self-service content pipeline
+  - Evidence: jdg-cr02 DXB Office [voice 2 of 2] [31:47]: that might be then a good place for me to start working with Michael and Jihad, for them to do the handover
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M58QF0Y3QRKXXJHXNVDSR0EZ).
+
+## Topics
+
+- certification-programme
+- bim-delivery
+- poc-to-contract
+- platform-instrumentation
+- prime-radiant
+- singapore-uk-rollout
+- model-agnostic-ai
+- revenue-unbundling
 
 ## Related
 
@@ -213,27 +280,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email legal@janusd.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.78
-- Rationale: The digest is strong on substance: it read all 2,539 transcript lines, correctly closed the BIM-scope and in-house-instrumentation positions with accurate timestamps, correctly withheld attribution on the genuinely broken 'jdg-cr02 DXB Office' room-account label (Fireflies itself flags this one), and the two promoted lessons (ai-drafting-moves-the-bottleneck-to-review, model-availability-is-market-specific) are already well-formed on disk, correctly sourced, and durable rather than meeting-local. Owner attributions on the six action items were checked against the raw transcript line by line and hold up: Michael and Rosa are named directly by Bonaventure at 72:34/72:38, Joyce is named directly at 89:38, and the three Emma-owned tasks rest on a sound inference (the merged-label speaker explicitly says 'I need to speak with Michael and Jihad' right after Bonaventure addresses 'Michael, Emma' by name at 18:23, which rules out Michael as that speaker and corroborates Emma). Three things need fixing. First, and most consequential: I verified the unflagged 'Bonaventure Wong' label merge against the raw transcript myself and it is real - see transcript_coverage. Second, all five decision pages this meeting created have empty related: [] fields despite the meeting note's own Related section correctly naming the projects they belong to. Third, free-certification-for-poc-partner-engineers duplicates an existing 2026-01-08 decision (free-partner-certification-for-now) on the same recurring 'free for now' certification pricing call; see duplicate_checks.
-- Transcript coverage: full
-- Applied:
-  - linked decisions/bim-near-term-scope-is-blueprint-conversion.md to sources/meetings/2026-10-27-ceo-roundtable.md
-  - linked decisions/build-platform-usage-instrumentation-in-house.md to sources/meetings/2026-10-27-ceo-roundtable.md
-  - linked decisions/in-person-module-support-before-singapore-move.md to sources/meetings/2026-10-27-ceo-roundtable.md
-  - linked decisions/decouple-context-layer-in-the-architecture-now.md to sources/meetings/2026-10-27-ceo-roundtable.md
-  - linked projects/learning-tracks-certification-programme.md to sources/meetings/2026-10-27-ceo-roundtable.md
-- Recommended knowledge updates:
-  - enrich_existing: decisions/bim-near-term-scope-is-blueprint-conversion (0.9)
-  - enrich_existing: decisions/build-platform-usage-instrumentation-in-house (0.9)
-  - enrich_existing: decisions/in-person-module-support-before-singapore-move (0.85)
-  - enrich_existing: decisions/decouple-context-layer-in-the-architecture-now (0.9)
-  - enrich_existing: projects/learning-tracks-certification-programme (0.8)
-  - enrich_existing: people/winston (0.55)
-- Review required:
-  - ambiguous_source: people/jon-austin.md, people/jono-austin.md, people/john-austin.md, people/john-cto.md, people/john.md - This meeting's 'John' (infrastructure, AWS partitioning, country-by-country deployment roadmap - 39:37-43:49, 77:11-77:17) is never given a surname, and the attendee email jona@janusd.com matches no supplied roster entry, so the parser correctly left him unbound. But the vault already holds five separate low-confidence, never-reconciled stub pages for a John/Jon/Jono Austin, one of which (jon-austin.md, title 'Jona', aliases [Jona, jona]) already carries sources from the sibling 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing meeting and plausibly is this same jona@janusd.com. Binding 'John' here to any one of the five without a curator decision risks the exact issue #87 pattern (Andrew Hawkyard filed as Andrew Soane) - do not auto-link or auto-merge.
-  - ambiguous_source: people/diego-shieldbase.md - This meeting names a JLL contact, first name only, 'Diego' (89:xx-91:23, forwarded Bonaventure's email to 'James' in London). The only existing 'Diego' page in the vault, diego-shieldbase.md, is a different person (the Shieldbase AI vendor's CEO). Flagging so a future pass does not merge the JLL contact into the Shieldbase stub on first-name match alone; no page for the JLL Diego should be created from a bare first name.
-  - person_merge: people/jehad-altoutou.md - The name heard in the certification module-production-split discussion (18:39-19:54, and again at 29:xx/31:47) is 'Jihad', never spelled out or surnamed on tape. jehad-altoutou.md is topically plausible - active status, many certification-programme sources, including the sibling 2026-10-05 and 2026-08-27 certification-sync meetings - but the digest itself notes the spelling is unconfirmed. Do not auto-link this meeting's 'Jihad' mentions to jehad-altoutou.md until a curator confirms the name against another source.
-  - ambiguous_source: sources/meetings/2026-10-27-ceo-roundtable.md (Bonaventure Wong label, 40:39-43:49 and 77:11-77:17) - Confirmed by my own line-by-line read of the raw transcript (see transcript_coverage): the 'Bonaventure Wong' label carries a second voice, almost certainly John, in these two spans. Fireflies did not flag this merge (duplicate_speaker_names only lists 'jdg-cr02 DXB Office'), so nothing currently prevents a future automated pass from treating 'I don't have a really solid design together yet' or 'Nothing in particular... road maps... to be shared this week' as Bonaventure's own words or position. No content from these spans has been promoted to a first-class page in this digest, so no repair is needed now, but the span should stay excluded from any future Bonaventure-attributed claim extraction until Fireflies speakers are corrected and the meeting is re-parsed.

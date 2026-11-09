@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:12Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million SAFE raise: Alex and Veron of Finexis (a KKR-backed advisory group serving high- and ultra-high-net-worth clients) have engaged, Alex himself is considering a USD 500k ticket, and the pair immediately identified three mu"
 topics: [safe-fundraising, finexis, keppel-poc, entity-transition, malaysia-expansion, dubai-investor-event, singapore-climate-adaptation, hiring-and-migration]
 decisions: [keppel-poc-extension-must-originate-from-keppel-singapore, keppel-fee-waiver-only-after-poc-scope-defined, close-three-million-safe-before-other-workstreams, defer-finexis-referral-fees-until-investor-interest-gauged, joyce-front-runs-investor-meetings-before-bonaventure-closes]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 1c1a31f1e0851217
 related: [funding-round, keppel-poc, finexis]
-digest_body_sha: 1519023a19b4cc57
+digest_body_sha: f19f776ababe2815
 ---
 
 # Singapore Funding Round and Keppel POC Transition — 31 Jul 2026
@@ -47,29 +47,103 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 - **Defer Finexis referral-fee terms until investor interest is gauged.** Referral fees for Finexis introductions are deliberately parked until the investor meetings have happened and the level of real interest is known. Not fully settled. See [[defer-finexis-referral-fees-until-investor-interest-gauged]].
 - **Joyce front-runs investor meetings, Bonaventure joins for the close.** Joyce will meet the prospective investors first to qualify genuine interest, and Bonaventure will come in afterwards, during his Singapore week from 17 August, to close. See [[joyce-front-runs-investor-meetings-before-bonaventure-closes]].
 
-## By Mon 3 Aug
+## Action items
 
-- [ ] **Email Brian at Keppel to re-route the POC extension to Janus Digital Singapore.** The original POC lapses on 31 July and the extension request arrived from the legacy Shanghai contact, so without a re-issued request from Keppel Singapore the relationship would continue on the wrong entity and the transition would be undocumented. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 31 Jul.
-- [ ] **Post the Singapore climate-adaptation consultation link to the Singapore marketing channel.** The Ministry of Sustainability is taking public feedback on Singapore's climate adaptation approach, which is directly on-topic for the September Singapore event and gives Janus a credible, current hook into the Singapore Inc. sustainability conversation. Owner: [[joyce-woo|Joyce Woo]]. Due Fri 31 Jul.
+### By Mon 3 Aug
 
-## This week
+- [ ] **Email Brian at Keppel to re-route the POC extension to Janus Digital Singapore.** Owner: [[joyce-woo|Joyce Woo]]. Due Fri 31 Jul.
+  - Why: The original Keppel POC ends 31 July and the extension request came from the legacy Shanghai contact. The request must be re-issued by Keppel Singapore to Janus Digital Singapore so the entity transition is documented and countersigned by the right party.
+  - Definition of done: Email to Brian sent with the suggested draft extension letter attached, wider group copied, and a call proposed for the following week.
+  - Depends / related: Depends on Brian at Keppel Singapore, the existing Sammy email thread, Rosa Wu as the contacted party, and the draft letter from jdg-cr02@janusd.com.
+  - Owner reasoning: First-person commitment: Joyce stated she would send the email straight after the call, and Bonaventure endorsed the approach.
+  - Parent task: Keppel POC transition to Janus Digital Singapore
+  - Related existing tasks: Keppel POC extension, Janus Digital Singapore entity transition
+  - Search terms: keppel, brian, poc extension, janus digital singapore, draft letter
+  - Evidence: Joyce Woo: I will send Brian an email and copy the whole wide world to say, Brian, I'm reaching out to you
+- [ ] **Post the Singapore climate-adaptation consultation link to the Singapore marketing channel.** Owner: [[joyce-woo|Joyce Woo]]. Due Fri 31 Jul. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Singapore has opened public feedback on its climate adaptation plan. It is topical for the September event and a route into the Singapore Inc. sustainability conversation.
+  - Definition of done: Link posted into the Singapore marketing channel with framing for the team.
+  - Depends / related: Depends on the Singapore marketing channel and the published consultation page; feeds the September Singapore event agenda.
+  - Owner reasoning: Direct delegation: Bonaventure asked Joyce to send the link over, and Joyce confirmed she would drop it in.
+  - Parent task: September Singapore event planning
+  - Related existing tasks: September Singapore event planning
+  - Search terms: ministry of sustainability, climate adaptation, public consultation, singapore marketing
+  - Evidence: jdg-cr02 DXB Office: If you can send that link over into the, the Singapore marketing
 
-- [ ] **Itemise and price the Keppel services being waived during the POC extension.** Keppel has asked for a waiver of service costs on an extension of roughly ten months with no defined aim; without a priced line-item list Janus gives away unquantified value and has nothing to point to in a later commercial conversation. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- [ ] **Confirm the Artemis Grill booking for the Q4 Singapore event.** Wisam had been told verbally that Artemis Grill was green-lit but had nothing official, so the booking was stalled while the Q4 event calendar needs to start moving. Owner: [[joyce-woo|Joyce Woo]] (not certain).
-- [ ] **Check Malaysian entity setup requirements with Peter.** Malaysia is the next target market after the raise and Veron's account that incorporation there is straightforward and cheaper than Singapore is second-hand; a locally based contact gives an independent read before any commitment. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- [ ] **Work with Veron to scope the Malaysian entity setup steps and cost.** Veron is Malaysian, is setting up her own entity there, and holds the Johor Bahru client contact that makes Malaysia the next market, so she is the fastest route to a concrete setup plan and cost comparison. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Introduce Finexis to Charles for a Dubai GCC Club luncheon.** Finexis asked for help hosting a Dubai lunch event and is drawn by the wave of financial advisors moving to Dubai; Charles knows the new arrivals and new family offices and has run this format well before, which converts a vague request into a credible event. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- [ ] **Re-contact Dr. Fu to schedule the funding conversation.** Dr. Fu is one of the named prospects for the USD 3 million round and silence this close to the mid-August target risks losing a ticket that would otherwise need replacing from the Finexis pipeline. Owner: [[joyce-woo|Joyce Woo]].
+### This week
+
+- [ ] **Itemise and price the Keppel services being waived during the POC extension.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Keppel requested a waiver of service costs for the POC extension. Without an itemised, priced list the waived value is invisible and cannot be recovered or referenced commercially later.
+  - Definition of done: Itemised list of waived services with per-line values, ready to share with Keppel.
+  - Depends / related: Depends on the extended POC scope being defined in a working session, and on Joyce Woo's call with Brian at Keppel Singapore.
+  - Owner reasoning: First-person commitment: Bonaventure said he needs to go through the list himself.
+  - Parent task: Keppel POC transition to Janus Digital Singapore
+  - Related existing tasks: Keppel POC extension
+  - Search terms: keppel, waiver, itemise services, poc cost, service value
+  - Evidence: jdg-cr02 DXB Office: I need to go through that list so that we itemize that they know what that value is
+- [ ] **Confirm the Artemis Grill booking for the Q4 Singapore event.** Owner: [[joyce-woo|Joyce Woo]] (not certain). Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Wisam had a verbal green light for Artemis Grill but no official confirmation, holding up the booking for the Q4 Singapore event.
+  - Definition of done: Written confirmation given to Wisam and the venue booked.
+  - Depends / related: Depends on Wisam to execute the booking and on the Q4 event date; part of September Singapore event planning.
+  - Owner reasoning: Joyce raised the question on Wisam's behalf and received the green light, so she carries the confirmation back; the physical booking is likely executed by Wisam, who is not on the roster.
+  - Parent task: September Singapore event planning
+  - Related existing tasks: September Singapore event planning, Artemis Grill event
+  - Search terms: artemis grill, venue booking, wisam, q4 event
+  - Evidence: jdg-cr02 DXB Office: Yeah, go ahead and book that.
+- [ ] **Check Malaysian entity setup requirements with Peter.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Malaysia is the next market after the raise; the only current read on incorporation is second-hand from Veron. Peter is based in Malaysia and can validate route, cost and timeline.
+  - Definition of done: Peter's view on incorporation route, timeline and cost captured and shared with Joyce.
+  - Depends / related: Depends on Peter; runs alongside Joyce Woo's work with Veron on the same question.
+  - Owner reasoning: First-person commitment: Bonaventure said he would talk to Peter after asking how the Malaysian entity is set up.
+  - Parent task: Malaysia market entry
+  - Related existing tasks: Malaysia market entry
+  - Search terms: malaysia entity, peter, incorporation, market entry
+  - Evidence: jdg-cr02 DXB Office: I'll talk to Peter because he's based out of Malaysia
+- [ ] **Work with Veron to scope the Malaysian entity setup steps and cost.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: Veron is Malaysian, is incorporating her own consultancy there, and holds the Johor Bahru client contact driving the Malaysia push.
+  - Definition of done: Written steps, documents and indicative cost for Malaysian incorporation, cross-checked with Peter's input.
+  - Depends / related: Depends on Veron and on jdg-cr02@janusd.com's conversation with Peter; sequenced after the USD 3 million raise closes.
+  - Owner reasoning: First-person commitment: Joyce said she would reach out to Veron and work with her on what needs to be done.
+  - Parent task: Malaysia market entry
+  - Related existing tasks: Malaysia market entry
+  - Search terms: malaysia entity, veron, incorporation cost, johor bahru
+  - Evidence: Joyce Woo: I will Just reach out to her and work with her to see what needs to be done.
+- [ ] **Introduce Finexis to Charles for a Dubai GCC Club luncheon.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Finexis wants to host a Dubai lunch for high- and ultra-high-net-worth contacts. Charles knows the new arrivals and new family offices in town and has run the format successfully before.
+  - Definition of done: Charles introduced to Alex and Veron with a September or October luncheon date under discussion.
+  - Depends / related: Depends on Charles, the Finexis pair, and GCC Club scheduling; August is a dead month so target September or October.
+  - Owner reasoning: First-person commitment: Bonaventure offered the connection and Joyce accepted, saying she would let Finexis know.
+  - Parent task: Dubai investor event
+  - Related existing tasks: Dubai investor event, Finexis relationship
+  - Search terms: gcc club, charles, finexis, dubai luncheon, family offices
+  - Evidence: jdg-cr02 DXB Office: I'm happy to help and kind of get them in front of GCC Club with Charles
+- [ ] **Re-contact Dr. Fu to schedule the funding conversation.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
+  - Why: Dr. Fu is a named prospect for the USD 3 million round and has not replied to the first approach, with a mid-August close target.
+  - Definition of done: Dr. Fu responds and a conversation is scheduled, or she is marked out of the round.
+  - Depends / related: Depends on Dr. Fu's travel schedule; part of the USD 3 million SAFE raise pipeline.
+  - Owner reasoning: Bonaventure asked whether Guang and Dr. Fu were still being approached; Joyce committed in the first person to reaching out again.
+  - Parent task: USD 3 million SAFE raise
+  - Related existing tasks: USD 3 million SAFE raise
+  - Search terms: dr fu, safe raise, investor outreach
+  - Evidence: Joyce Woo: I'm gonna reach out to her again because she hasn't responded.
 - Start meeting the prospective investors introduced by Finexis, qualifying real interest before Bonaventure is brought in. Owner: [[joyce-woo|Joyce Woo]].
-- **Veron will follow up next week to arrange the investor meetings with the three identified prospects.** Owner: Veron (Finexis).
+- **Veron will follow up next week to arrange the investor meetings with the three identified prospects.** Owner: Veron (Finexis). Raised by [[joyce-woo|Joyce Woo]].
 - Hold the meeting with Ivan that Matthew is arranging, with Tuesday or Wednesday offered and roughly an hour allotted. Owner: [[joyce-woo|Joyce Woo]].
-- Schedule the call with Guang, who has messaged that he is likely back next week, at a workable hour rather than the middle of the night. Owner: [[joyce-woo|Joyce Woo]].
+- Schedule the call with Guang, who has messaged that he is likely back next week, at a workable hour rather than the middle of the night. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
 - Run the London meetings with Richard Livingston, Damian Rubin, the Paul Smith chairman and Round Hill's CIO, including the conversation about Richard's Europe proposal. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- Keep an ad hoc call slot open between Dubai and Singapore, working around the time gap with early Dubai mornings landing mid-afternoon Singapore time. Owner: not confirmed.
+- Keep an ad hoc call slot open between Dubai and Singapore, working around the time gap with early Dubai mornings landing mid-afternoon Singapore time. Owner: not confirmed. Raised by [[jdg-cr02|jdg-cr02 DXB Office]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Lock Michael's Singapore dates and set the OUE meeting for the week of 17 August.** Michael is LA-based and rarely available, and Bonaventure only returns from the UK on 14 August, so the OUE introduction and the investor meetings have to be consolidated into the week of 17 August or they slip past the mid-August target. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Due Mon 17 Aug.
+- [ ] **Lock Michael's Singapore dates and set the OUE meeting for the week of 17 August.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Due Mon 17 Aug.
+  - Why: Michael is LA-based and rarely schedulable; Bonaventure returns from the UK on 14 August and is available from the 17th. Consolidating OUE and the investor meetings into that week protects the mid-August close target.
+  - Definition of done: Michael confirmed and an OUE meeting booked in the week of 17 August.
+  - Depends / related: Depends on Michael's availability, Bonaventure's UK return on 14 August, and OUE scheduling.
+  - Owner reasoning: First-person commitment: Bonaventure said he needs to nail this down with Michael and anticipates travelling to Singapore that week.
+  - Parent task: Singapore August trip
+  - Related existing tasks: Singapore August trip, OUE relationship
+  - Search terms: oue, michael, singapore trip, august 17
+  - Evidence: jdg-cr02 DXB Office: put him in front of oue. Get that going.
 - Close the USD 3 million SAFE at six tickets of USD 500k and have the account funded by 1 September, with everyone on board from that date. Owner: [[joyce-woo|Joyce Woo]]. Horizon: weeks.
 - Open Malaysia as the next market after the raise, using Veron's Johor Bahru client contact and a locally incorporated entity. Owner: [[joyce-woo|Joyce Woo]]. Horizon: quarter.
 - Host a Dubai investor and client event in September or October via Charles and the GCC Club, reaching newly arrived family offices and potentially ADQ, since August is dead in the region. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Horizon: quarter.
@@ -77,7 +151,7 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 - Build a Singapore port play around just-in-time ship arrivals and camera-based monitoring to cut the waiting and pollution caused by wide arrival windows. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Horizon: quarter.
 - After Steve Gray joins on 1 September and John Austin moves full time, deploy the tech team and migrate all infrastructure within three months. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Horizon: quarter.
 
-## Context
+## Findings
 
 - Alex of Finexis is personally considering a USD 500k ticket and, with Veron, immediately named three prospective investors who all know each other well, making warm sequential introductions possible rather than cold pitches. (Joyce Woo)
 - Finexis sits inside a KKR-backed group, is one of its top-performing companies and one of its largest advisor teams, and serves high-net-worth, ultra-high-net-worth and family-office clients rather than retail. (Joyce Woo)
@@ -100,6 +174,17 @@ Joyce Woo briefed jdg-cr02@janusd.com on material progress in the USD 3 million 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYVR0GTGMQ3WAWW8S1HMWYM0).
+
+## Topics
+
+- safe-fundraising
+- finexis
+- keppel-poc
+- entity-transition
+- malaysia-expansion
+- dubai-investor-event
+- singapore-climate-adaptation
+- hiring-and-migration
 
 ## Related
 

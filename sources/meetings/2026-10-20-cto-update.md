@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:00Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Jon Austin is putting application security at the top of the next sister-company delivery
 topics: [application-security, cloud-cost, sister-company-decoupling, poc-strategy, bim-productisation, hiring, uk-market-entry, singapore-market]
 decisions: [decoupling-work-is-the-only-sister-company-backlog-priority, application-security-fixes-top-the-delivery-backlog, hold-uk-environment-until-january-poc-migration, singapore-poc-ownership-moves-to-the-ceo, bim-product-led-by-domain-expert-with-project-engineer, redirect-bim-hire-away-from-development-background-candidate, singapore-and-london-as-regional-poc-hubs, thailand-as-engineering-hiring-hub]
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: "ambiguous_source, person_merge, privacy"
 meeting_qa_blocked_count: 3
 meeting_qa_score: 0.8
 meeting_qa_status: awaiting-curator
-digest_body_sha: fef34db20656bbbe
+digest_body_sha: 7efef137a3b30130
 ---
 
 # CTO Update: Security Backlog, POC Hubs and BIM Hire — 20 Oct 2026
@@ -59,23 +59,88 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 - **Run POCs only in Singapore and London, not in every market.** Singapore serves as the POC market for the whole Asian region and London for its region; group customers headquartered elsewhere do a POC on their Singapore or London asset and then roll out across jurisdictions without a local POC. Not fully settled: bonaventure framed it as what he is hoping for, adding that if it does not hold they have to think again; it has not yet been tested with a cross-border customer. See [[singapore-and-london-as-regional-poc-hubs]].
 - **Batch new engineering hires into Thailand.** New engineering hires will be batched into Thailand, hiring at local rather than expatriate or international rates, while legal and financial separation from the sister company stays strict and outsourcing remains acceptable. Not fully settled: the cost model behind it has not been built yet; Jon and Michael Long are producing a directional forecast before the next call. See [[thailand-as-engineering-hiring-hub]].
 
-## This week
+## Action items
 
-- [ ] **Convert application-security findings into PJ backlog work items.** Unresolved application-layer vulnerabilities are a commercial roadblock rather than an active exploit risk: once Keppel and similar prospects move faster, open findings could delay a POC. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Source a senior BIM modeller from Jon's network using the existing JD.** The absence of in-house BIM domain expertise is the stated bottleneck on certification and on turning the BIM work into a sellable product. Owner: [[jon-austin|Jon Austin]].
-- [ ] **Refine the BIM modeller job description.** The previous search produced a candidate with a development background and no BIM modelling expertise; the JD has to change before the search restarts. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Give feedback on the investor update draft.** The update is the narrative investor-facing document, closer to an annual report than a metrics pack, and it is waiting on the CEO's sign-off before it goes out. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 22 Oct.
-- [ ] **Connect the Cayman entity to the holding company to unlock the source handover.** Until the entities are connected and signed off, the sister company will not release the code, which gates the whole technical decoupling. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Visit the sister company in early December to sync the 2027 roadmap.** Supporting Janus is a cost to the sister company, so a shared roadmap and a decoupling deadline gives both sides a finite obligation instead of an open-ended dependency. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Reference-check the Singapore CEO candidate via Mission Plus contacts.** The candidate is being brought in below his current bank package, the offer is being finalised, and an independent reference from people who have worked with him de-risks the hire. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+### This week
+
+- [ ] **Convert application-security findings into PJ backlog work items.** Owner: [[jon-austin|Jon Austin]].
+  - Why: Open application-layer vulnerabilities are a commercial roadblock, not an active exploit risk. If Keppel or similar prospects accelerate, unresolved findings could delay a POC.
+  - Definition of done: Every finding from the April/May application-security assessment exists as a discrete, prioritised work item in the delivery backlog handed to the sister company.
+  - Depends / related: Depends on the April/May assessment shared by Euclid Wong, Jon's written priorities note, and the sister company's delivery capacity. Infrastructure findings are already closed out by Henry.
+  - Owner reasoning: Jon raised the assessment, wrote the priorities note himself, and described the conversion into work items as his own next step.
+  - Parent task: Persagy Janus transition
+  - Related existing tasks: Application security remediation, Persagy Janus transition delivery backlog
+  - Search terms: application security, vulnerability remediation, delivery backlog, Euclid assessment
+  - Evidence: **Jon Austin**: it's about kind of just turning those into individual work items and then they use whatever mechanism that they have to go and resolve it.
+- [ ] **Source a senior BIM modeller from Jon's network using the existing JD.** Owner: [[jon-austin|Jon Austin]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: No in-house BIM domain expertise is the stated bottleneck on certification and on productising the BIM work. The previous candidate had the development background but not the modelling experience.
+  - Definition of done: A shortlist of senior BIM modellers with AI-assisted modelling experience sourced against the refined JD, with at least one candidate in conversation.
+  - Depends / related: Depends on Michael Long for the existing JD and on Bonaventure Wong to refine it. The role is intended to be remote and consultant-based, supported by a project engineer rather than a full-time developer.
+  - Owner reasoning: Direct delegation: Bonaventure asked Jon to touch base with Mike for the JD and work his network, and Jon had already offered to find someone.
+  - Parent task: BIM productisation
+  - Related existing tasks: BIM productisation, BIM modelling automation, Janus Digital hiring plan
+  - Search terms: BIM modeller, domain expert hire, job description, Michael Long, BIM productisation
+  - Evidence: **Bonaventure Wong**: So if you can touch base with Mike, they've got a jd.
+- [ ] **Refine the BIM modeller job description.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The previous search produced a candidate with a development background and no BIM modelling expertise. The JD has to change before the search restarts.
+  - Definition of done: A refined JD naming manual BIM modelling experience and AI-assisted working as the primary requirement, shared with Jon Austin and Michael Long.
+  - Depends / related: Depends on the existing JD held by Michael Long and on the Friday decision about the current candidate.
+  - Owner reasoning: First-person commitment: Bonaventure said he would refine the JD himself.
+  - Parent task: BIM productisation
+  - Related existing tasks: BIM productisation, Janus Digital hiring plan
+  - Search terms: BIM modeller JD, job description refine, BIM productisation, domain expertise
+  - Evidence: **Bonaventure Wong**: Work with that jd I will refine it and if you're within your network, we'll find somewhere.
+- [ ] **Give feedback on the investor update draft.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 22 Oct. Raised by [[jon-austin|Jon Austin]].
+  - Why: The investor update is the narrative investor-facing document, closer to an annual report than a metrics pack, and is waiting on the CEO's review before it goes out.
+  - Definition of done: Written feedback sent to Jon Austin, or confirmation that the update is good to go.
+  - Depends / related: Depends on the draft Jon circulated on 19 October and on Bonaventure clearing his office meeting preparation first. He expected to get to it on Thursday.
+  - Owner reasoning: First-person commitment in response to Jon's direct request for feedback on the update he sent the day before.
+  - Related existing tasks: Investor white paper, Capital raising
+  - Search terms: investor update, narrative feedback, Jon Austin draft
+  - Evidence: **Jon Austin**: Any feedback or the investor update that I sent through yesterday
+- [ ] **Connect the Cayman entity to the holding company to unlock the source handover.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Until the entities are connected and signed off, the sister company will not release the code, which gates the whole technical decoupling and the handover of everything the engineering team needs.
+  - Definition of done: The Cayman entity is formally connected to the holding company and the sister company has granted full access, including source code.
+  - Depends / related: Depends on family shareholder sign-off, the new investors' requirements, and legal counsel. Originated from the change from the ADGM entity to the Cayman entity after a partner exit. Bonaventure expected it within one to two weeks.
+  - Owner reasoning: First-person commitment: Bonaventure is running the entity restructuring himself and described the remaining step as his to close.
+  - Parent task: Cayman holding company setup
+  - Related existing tasks: Cayman holding company setup, Persagy Janus transition, Group entity restructuring
+  - Search terms: Cayman entity, holding company, source code release, entity restructuring
+  - Evidence: **Bonaventure Wong**: until they're signed off, they won't sign off the code across.
+- [ ] **Visit the sister company in early December to sync the 2027 roadmap.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Supporting Janus is a cost to the sister company. A shared roadmap and a decoupling deadline turn an open-ended dependency into a finite obligation for both sides.
+  - Definition of done: The trip has taken place and both sides hold an agreed roadmap for next year and a target decoupling date.
+  - Depends / related: Depends on the entity connection and shareholder sign-off landing first. Bonaventure suggested Jon could travel with him.
+  - Owner reasoning: First-person commitment; Bonaventure also floated doing the trip together with Jon.
+  - Parent task: Persagy Janus transition
+  - Related existing tasks: Persagy Janus transition, P to J transition
+  - Search terms: sister company visit, roadmap sync, decoupling timeline, December trip
+  - Evidence: **Bonaventure Wong**: I'll go and see Persuke and maybe we do a trip together.
+- [ ] **Reference-check the Singapore CEO candidate via Mission Plus contacts.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Raised by [[jon-austin|Jon Austin]].
+  - Why: The candidate is being brought in below his current bank package and the offer is being finalised. An independent reference from people who have worked with him de-risks the hire.
+  - Definition of done: A reference conversation with the Mission Plus contacts has happened and the feedback is captured before the offer is confirmed.
+  - Depends / related: Depends on Jon Austin's Mission Plus contacts. The candidate has a three-month notice period and Janus cannot match his current bank package.
+  - Owner reasoning: Jon suggested it directly to Bonaventure, who owns the hire and is finalising the package; Bonaventure did not verbally accept the task, so the ownership is inferred from who holds the relationship.
+  - Parent task: Singapore hiring
+  - Related existing tasks: Singapore hiring, Janus Digital hiring plan
+  - Search terms: Singapore country CEO, reference check, Mission Plus, candidate package
+  - Evidence: **Jon Austin**: definitely have a chat to the Mission plus guys because they'll, they would have met him
 - **Sift the sister company's shared documents.** They sent a document pack instead of holding a meeting, and Jon is working through it to establish what he already has. Owner: [[jon-austin|Jon Austin]].
 - **Close out the current BIM candidate on Friday.** The decision lands at the end of the week and has been signalled so it will not be a surprise. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Meet the Endura team in Abu Dhabi.** Introductions that would open Thailand, Taiwan, Malaysia, Japan and Korea, treated this quarter as meet-and-greet to find a hook. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Travel to Hong Kong on Monday.** The next CTO call runs from Hong Kong, so the slot may move to a closer time zone before Beijing and then London. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Build the Thailand hiring cost forecast with Michael Long.** The Thailand hub decision rests on a local-rate cost argument that has not been quantified; without a model the investment cannot be argued either way. Owner: [[jon-austin|Jon Austin]]. Due Wed 28 Oct.
+- [ ] **Build the Thailand hiring cost forecast with Michael Long.** Owner: [[jon-austin|Jon Austin]]. Due Wed 28 Oct.
+  - Why: The Thailand hub decision rests on a local-rate cost argument that has not been quantified. Without a model the investment cannot be argued either way.
+  - Definition of done: A directional cost model for Thailand-based engineering hiring exists and has been walked through with Bonaventure on the following CTO call.
+  - Depends / related: Depends on Michael Long for headcount and HR data, and on Jon's research into local salary rates over the last five years. Feeds the next CTO update.
+  - Owner reasoning: First-person commitment: Jon said he would build the model with Michael straight after this call and bring it to the next one.
+  - Parent task: Thailand tech hub
+  - Related existing tasks: Thailand tech hub, Company budget forecast, Janus Digital hiring plan
+  - Search terms: Thailand hub, hiring cost model, headcount forecast, local rates, Michael Long
+  - Evidence: **Jon Austin**: this call next is we'll build out the model
 - **UK environment and POC.** From January the PJ team migrates from Singapore to the UK to stand up a local model and run the POC, taking Janus to two live markets. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Singapore as the local lighthouse market.** November and December go into building Singapore out as a templatable local team, with the UK following the year after. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **UK institutional pipeline.** Bonaventure is in the UK from 9 November to meet four PLCs, including an infrastructure group, Long Harbour, CBRE and Blackstone. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: weeks.
@@ -85,14 +150,15 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 - **Self-serve training and certification.** If certification is taught well enough, customers roll out their own buildings and Janus only stays involved for high-touch work.
 - **Self-funding markets.** Roughly ten buildings in a market makes that market fund itself, which is the threshold the POC push is aimed at. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
-## Context
+## Blockers
 
-- **Application security.** Jon will turn the vulnerabilities from Euclid's April/May assessment into individual work items for the PJ team, ahead of any functional backlog. Infrastructure is considered largely clean already.
-- **Cloud footprint.** Singapore stays the demo and POC environment and the UK environment waits until January, when the PJ team migrates to run the UK POC. Jon's earlier suggestion that Singapore could also carry UK commercial validation was left unsettled after Bonaventure said investors want to see a local model in their own city.
-- **BIM product hiring.** The plan ends on a senior BIM modeller with domain expertise, hired remotely on a consultant basis and supported by a project-based engineer, replacing the earlier approach built around a developer background.
-- **POC market strategy.** Singapore and London become the regional POC hubs, with no separate POC per country; group customers get rolled out from a single proven first building.
-- **Hiring hub.** New engineering hires batch into Thailand at local rather than expatriate rates, and Jon and Michael Long will build the cost forecast before the next call.
-- **Decoupling.** The source-code release still waits on connecting the Cayman entity to the holding company, and Bonaventure plans a trip to the sister company in early December to sync the 2027 roadmap and agree a decoupling timeline.
+- The sister company will not release the source code and full access until the Cayman entity is connected to the holding company and the shareholders sign off. Blocks [[persagy-janus-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Having no in-house BIM domain expertise is the bottleneck on certification and on turning the BIM work into a scalable product. Blocks [[bim-productisation]]. Owner: [[jon-austin|Jon Austin]].
+- The sister company refuses to convert the BIM library and is not AI-driven, which is holding up the PJ team's work. Blocks [[bim-modelling-automation]].
+- Engineering investment cannot be allocated until a crisp backlog is compiled from the product knowledge currently spread across Bonaventure, Rose and Euclid. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
+
+## Findings
+
 - **Security risk sits in the application, not the infrastructure.** The infrastructure items are cleaned up, but the digital platform still carries open application-layer vulnerabilities. (Jon Austin)
 - **Security assessment from April or May is unresolved.** Euclid shared an assessment identifying a set of vulnerabilities that generally still need resolving. (Jon Austin)
 - **Idle cloud resources drive the cost problem.** An environment that does not process data daily still costs about ten thousand a month, and scaling that per market could reach a hundred thousand. (Jon Austin)
@@ -105,18 +171,6 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 - **PJ team has UK visas.** The development team can travel to the UK to support and train the local team and work alongside them on the POC. (Bonaventure Wong)
 - **Singapore POC handover failed on relationship ownership.** All the live POC relationships are Bonaventure's and he does not sit in Singapore, so one opportunity fell away. (Bonaventure Wong, not certain)
 - **The backlog is undefined and spread across people.** Product knowledge sits with Bonaventure, Rose and Euclid rather than in a written list, so investment cannot be allocated against it. (Jon Austin)
-- **Should UK prospects be served from the existing Singapore environment, or does the UK need its own deployment now?**
-  - Jon Austin: For early UK deals and pipeline, run technical validation out of Singapore. The data will be a subset or anonymised anyway, and telling prospects that validation happens in Singapore while production will run in the UK is not a big barrier for them. (15:10, 15:34, 15:46)
-  - Bonaventure Wong: Partly agrees, but where a prospect is also an investor they want to see the local model running in their own city. The cost of a local environment is small relative to that, and the investors are funding it themselves — the real concern is burning money on idle environments before the POCs land. (15:57, 16:01, 16:22)
-  - Not settled: No UK environment will be spun up yet, with January pencilled in for the PJ team's migration; whether Singapore can carry UK commercial validation depends on whether a specific investor or prospect insists on seeing a local model in their own market.
-- **Does the BIM product need a hired software engineer, or only a domain expert?**
-  - Jon Austin: Asks for one mid-level engineering headcount. The product is standalone and not tied to the sister company, so a relatively cheap AI-accelerated engineer could get it launched, provided a domain expert feeds them well-defined features. Frames the domain side as product management, possibly only a day a week. (26:28, 27:56, 28:24, 32:08)
-  - Bonaventure Wong: Questions whether a software developer is needed at all. The scarce ingredient is someone who has done BIM modelling manually and can now drive it with AI; engineering support can come part-time from the existing team. The previous candidate had the development background but not the BIM expertise, and lost the thread. (27:26, 28:28, 29:21, 30:19)
-  - Agreed: Resolved: a senior BIM modeller with domain expertise leads and defines the feature set; an engineer supports on a project basis rather than full time, drawn from the existing internal team or hired cheaply for about three months.
-- **Blocked.** The sister company will not release the source code and full access until the Cayman entity is connected to the holding company and the shareholders sign off. Blocks [[persagy-janus-transition]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Having no in-house BIM domain expertise is the bottleneck on certification and on turning the BIM work into a scalable product. Blocks [[bim-productisation]]. Owner: [[jon-austin|Jon Austin]].
-- **Blocked.** The sister company refuses to convert the BIM library and is not AI-driven, which is holding up the PJ team's work. Blocks [[bim-modelling-automation]].
-- **Blocked.** Engineering investment cannot be allocated until a crisp backlog is compiled from the product knowledge currently spread across Bonaventure, Rose and Euclid. Blocks [[prime-radiant]]. Owner: [[jon-austin|Jon Austin]].
 
 ## Open questions
 
@@ -126,9 +180,37 @@ The second half reset how the BIM product gets built and staffed. Steve looks li
 - Which parts of the manual BIM modelling process can AI take over, and do the existing Revit files need converting into another format first? (Bonaventure Wong)
 - Which parts of the BIM tooling and library are proprietary to Janus and which are not? (Bonaventure Wong)
 
+## Context
+
+- **Application security.** Jon will turn the vulnerabilities from Euclid's April/May assessment into individual work items for the PJ team, ahead of any functional backlog. Infrastructure is considered largely clean already.
+- **Cloud footprint.** Singapore stays the demo and POC environment and the UK environment waits until January, when the PJ team migrates to run the UK POC. Jon's earlier suggestion that Singapore could also carry UK commercial validation was left unsettled after Bonaventure said investors want to see a local model in their own city.
+- **BIM product hiring.** The plan ends on a senior BIM modeller with domain expertise, hired remotely on a consultant basis and supported by a project-based engineer, replacing the earlier approach built around a developer background.
+- **POC market strategy.** Singapore and London become the regional POC hubs, with no separate POC per country; group customers get rolled out from a single proven first building.
+- **Hiring hub.** New engineering hires batch into Thailand at local rather than expatriate rates, and Jon and Michael Long will build the cost forecast before the next call.
+- **Decoupling.** The source-code release still waits on connecting the Cayman entity to the holding company, and Bonaventure plans a trip to the sister company in early December to sync the 2027 roadmap and agree a decoupling timeline.
+- **Should UK prospects be served from the existing Singapore environment, or does the UK need its own deployment now?**
+  - Jon Austin: For early UK deals and pipeline, run technical validation out of Singapore. The data will be a subset or anonymised anyway, and telling prospects that validation happens in Singapore while production will run in the UK is not a big barrier for them. (15:10, 15:34, 15:46)
+  - Bonaventure Wong: Partly agrees, but where a prospect is also an investor they want to see the local model running in their own city. The cost of a local environment is small relative to that, and the investors are funding it themselves — the real concern is burning money on idle environments before the POCs land. (15:57, 16:01, 16:22)
+  - Not settled: No UK environment will be spun up yet, with January pencilled in for the PJ team's migration; whether Singapore can carry UK commercial validation depends on whether a specific investor or prospect insists on seeing a local model in their own market.
+- **Does the BIM product need a hired software engineer, or only a domain expert?**
+  - Jon Austin: Asks for one mid-level engineering headcount. The product is standalone and not tied to the sister company, so a relatively cheap AI-accelerated engineer could get it launched, provided a domain expert feeds them well-defined features. Frames the domain side as product management, possibly only a day a week. (26:28, 27:56, 28:24, 32:08)
+  - Bonaventure Wong: Questions whether a software developer is needed at all. The scarce ingredient is someone who has done BIM modelling manually and can now drive it with AI; engineering support can come part-time from the existing team. The previous candidate had the development background but not the BIM expertise, and lost the thread. (27:26, 28:28, 29:21, 30:19)
+  - Agreed: Resolved: a senior BIM modeller with domain expertise leads and defines the feature set; an engineer supports on a project basis rather than full time, drawn from the existing internal team or hired cheaply for about three months.
+
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4TA7F4XF4CE0M2PR0AXRBDP).
+
+## Topics
+
+- application-security
+- cloud-cost
+- sister-company-decoupling
+- poc-strategy
+- bim-productisation
+- hiring
+- uk-market-entry
+- singapore-market
 
 ## Related
 
@@ -174,19 +256,3 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[prime-radiant]] — where deferred product ideas are parked until the POCs are won
 - [[mission-plus]] — suggested as a reference source on the Singapore country-CEO candidate
 - [[passive-logic]] — the company the incoming marketing hire is joining from, described as two generations behind on data and context
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.8
-- Rationale: The digest is thorough and transcript-accurate (self-audited coverage is full and holds up on spot-check), and all eight decisions are already correctly created as pages. The one real defect is the audience call: the parser set ceo-only citing a named candidate, an incoming country-CEO package, investor sign-off conditions and the CEO family's China business, but the raw source itself carries audience:[department], the rendered body already withholds the candidate's name and any compensation figure, and the China/family disclosure is already consistent with existing department-level vault content (sister-company-decoupling, cayman-holding-company-setup). Per the vault default, this should be department, not ceo-only; gating the whole note hides routine security-backlog, hiring and POC-strategy knowledge that has no privacy sensitivity. A dangling person link and two known person-duplicate issues also need attention.
-- Transcript coverage: full
-- Applied:
-  - linked people/henry-m.md to sources/meetings/2026-10-20-cto-update.md
-- Recommended knowledge updates:
-  - link_only: people/henry-m (0.88)
-- Rejected noise:
-  - other: Meeting-local chatter with no operational content; correctly excluded from the digest already.
-- Review required:
-  - person_merge: people/john-austin.md - Duplicate CTO stub pages exist under at least two and reportedly three spellings (jon-austin, john-austin, jono-austin) for the same person. jona@janusd.com is recorded as an alias on john-austin while this and other recent CTO-update meetings bind to jon-austin. Needs a curator merge; this meeting's own binding is unaffected and should not be changed pending that merge.
-  - ambiguous_source: people/steve-gray.md - This meeting discusses an unnamed-surname 'Steve' as the current BIM-hire candidate being judged unfit ('can code but has no BIM modelling experience'), with a decision pending Friday to redirect the search. The vault's only Steve is Steve Gray, profiled as Janus's Chief Platform Officer, an internal hire committed around July-August 2026 -- a different role and seniority than a BIM-modelling candidate. The digest deliberately left 'Steve' unlinked and unnamed in the promoted lesson, which was the right call. Flagging so a curator confirms whether this is a different Steve entirely or whether steve-gray.md needs correction; no future pass should auto-link 'Steve' here to steve-gray without that confirmation.
-  - privacy: sources/meetings/2026-10-20-cto-update.md - Recommending audience: department (see frontmatter_updates) since most content is routine CTO-office operating detail and the rendered body already avoids naming the Singapore country-CEO candidate (named only in the raw transcript as 'Calvin/Kelvin Tang') or stating any compensation figure. One light curator pass is still worth doing on two items that remain in the body at the new, wider visibility: the Summary names 'Steve' with a negative fit judgement, and the Context section states the sister company's shareholders are the CEO's family. Neither rises to ceo-only in isolation, but a curator should have final say.

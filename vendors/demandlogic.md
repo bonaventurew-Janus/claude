@@ -6,7 +6,7 @@ created: 2026-03-12
 updated: 2026-03-12
 status: active
 confidence: low
-sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-22-meet-great-janus-digital-uk, sources/meetings/2026-10-22-meet-great-janus-digital-uk.md]
+sources: [2026-09-11-bonaventure-andrew-competitor-comparison, 2026-09-11-marketing-competitive-analysis-criteria-format, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-22-meet-great-janus-digital-uk, sources/meetings/2026-10-22-meet-great-janus-digital-uk.md, 2026-10-15-interview-head-of-marketing-janus-digital]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, william-hulls, 2026-10-22-meet-great-janus-digital-uk]
 audience: department
 captured_by: bonaventure-wong
@@ -35,3 +35,4 @@ Vendor stub. Replace this notice with real content as you learn more.
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`
 - [[sources/meetings/2026-10-27-commercial-and-ceo-role-jd-update|2026-10-27-commercial-and-ceo-role-jd-update]] — `sources/meetings/2026-10-27-commercial-and-ceo-role-jd-update.md`
 - [[sources/meetings/2026-10-22-meet-great-janus-digital-uk|2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`
+- [[sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital|2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`

@@ -40,11 +40,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/take-the-source-not-the-binary|Take the source, not the binary, when you inherit a platform]] · observed · 2026-11-04
-- [[lessons/rebuild-vendor-platform-from-source-at-handover-bdc5ae|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
-- [[lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
+- [[lessons/rebuild-vendor-platform-from-source-at-handover|Rebuild a vendor platform from source before the handover closes]] · observed · 2026-11-04
 - [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
-- [[lessons/investor-data-must-be-audited-not-self-reported-d8bf2a|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
+- [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
+- [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/contract-position-decides-room-access|The partner's paper, not the working relationship, decides who may be in the client's room]] · observed · 2026-01-05
 

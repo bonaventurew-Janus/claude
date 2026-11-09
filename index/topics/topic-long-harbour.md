@@ -39,7 +39,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/outcome-based-pilots-unlock-capex-frozen-accounts-30538b|Outcome-based, vendor-funded pilots unlock capex-frozen real estate accounts]] · observed · 2026-10-02
 - [[lessons/outcome-based-pilots-unlock-capex-frozen-accounts|Outcome-based, vendor-funded pilots unlock capex-frozen real estate accounts]] · observed · 2026-10-02
-- [[lessons/real-estate-technology-officer-is-sponsor-not-buyer-e8f914|In real estate asset managers, the technology officer is a sponsor, not the buying centre]] · observed · 2026-10-02
+- [[lessons/outcome-based-pilots-unlock-capex-frozen-accounts|Outcome-based, vendor-funded pilots unlock capex-frozen real estate accounts]] · observed · 2026-10-02
+- [[lessons/real-estate-technology-officer-is-sponsor-not-buyer|In real estate asset managers, the technology officer is a sponsor, not the buying centre]] · observed · 2026-10-02
 - [[lessons/real-estate-technology-officer-is-sponsor-not-buyer|In real estate asset managers, the technology officer is a sponsor, not the buying centre]] · observed · 2026-10-02

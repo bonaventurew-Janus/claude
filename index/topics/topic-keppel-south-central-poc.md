@@ -37,7 +37,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/answer-the-operating-model-question-first-119515|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
 - [[lessons/answer-the-operating-model-question-first|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
-- [[lessons/client-certification-framework-as-poc-acceptance-criterion-909a50|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
+- [[lessons/answer-the-operating-model-question-first|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
+- [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
 - [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13

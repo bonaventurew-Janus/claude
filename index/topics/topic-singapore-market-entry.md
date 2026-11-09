@@ -62,11 +62,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/asset-manager-buys-decision-latency-not-technology-a11d30|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
 - [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
-- [[lessons/sell-building-ai-to-asset-managers-caab50|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
+- [[lessons/asset-manager-buys-decision-latency-not-technology|The buyer is the P and L owner, and the product they are buying is decision latency]] · observed · 2026-11-02
 - [[lessons/sell-building-ai-to-asset-managers|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
-- [[lessons/local-anchor-investor-market-entry-template-c2bd76|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
+- [[lessons/sell-building-ai-to-asset-managers|Sell building AI to the asset manager, not the property manager]] · observed · 2026-10-29
+- [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
 - [[lessons/local-anchor-investor-market-entry-template|Market entry runs on one local anchor investor, not on capital alone]] · observed · 2026-10-29
 - [[lessons/never-pause-outreach-while-the-pipeline-looks-full|Never pause outreach because the pipeline looks full]] · observed · 2026-10-19
 - [[lessons/universities-are-a-lab-and-a-talent-channel|A university is a lab and a talent channel, not an account]] · observed · 2026-10-16
@@ -76,14 +76,14 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[lessons/singapore-q4-hiring-is-structurally-gated|Singapore Q4 hiring is structurally gated by notice periods and the 13th month]] · observed · 2026-09-18
 - [[lessons/free-pocs-are-a-capital-programme|Free POCs are a capital programme, not a sales tactic]] · observed · 2026-09-18
 - [[lessons/sell-certification-schemes-at-tier-level|Sell certification schemes at tier level, not scheme level]] · observed · 2026-09-15
-- [[lessons/top-down-entry-via-asset-owner-not-operator-8dc545|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
 - [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
-- [[lessons/market-entry-prioritised-by-regulatory-penalty-severity-6a7637|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
+- [[lessons/top-down-entry-via-asset-owner-not-operator|Enter asset-heavy clients top-down through the owner, not through the operator]] · observed · 2026-07-13
+- [[lessons/market-entry-prioritised-by-regulatory-penalty-severity|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
 - [[lessons/market-entry-prioritised-by-regulatory-penalty-severity|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
 - [[lessons/knowledge-access-gap-causes-off-strategy-selling|Teams without access to current positioning sell the wrong company]] · observed · 2026-06-17
-- [[lessons/counterparty-verified-data-as-financial-asset-fc15db|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
-- [[lessons/market-count-as-infrastructure-redundancy-f8d2ac|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
+- [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
-- [[lessons/local-investor-eligibility-varies-by-jurisdiction-e27e92|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08
+- [[lessons/market-count-as-infrastructure-redundancy|Market count is infrastructure redundancy, not just revenue]] · observed · 2026-04-01
+- [[lessons/local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08
 - [[lessons/local-investor-eligibility-varies-by-jurisdiction|Test local investor eligibility before sizing a market round]] · observed · 2026-01-08

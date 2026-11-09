@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:45Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong used this short call to brief the Dubai office on an inbound opportunity he had forwarded by email: Round Hill Capital, a fund he sized at roughly USD 40-50 billion whose chairman and CEO is Michael Bickford, owns a brand-new apartment building in Manchester and wants Janus to look "
 topics: [round-hill-capital, manchester-apartment-asset, real-estate-operating-income, pre-poc-assessment, data-questionnaire, energy-and-operating-cost, uk-property-certification, client-pipeline]
 decisions: [round-hill-manchester-pre-poc-scope, round-hill-manchester-data-questionnaire]
@@ -36,7 +36,7 @@ meeting_qa_at: 2026-11-07T08:32:10Z
 meeting_qa_version: 1
 reparse_requested: people-labels
 related: [round-hill, manchester-asset, round-hill-capital]
-digest_body_sha: 5dbeaa97be2804fa
+digest_body_sha: ad478333f5518404
 ---
 
 # Round Hill Manchester Asset Brief — 8 Apr 2026
@@ -52,29 +52,58 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 - **Scope the Round Hill Manchester engagement as a pre-POC asset assessment, not a POC.** Janus will approach the Round Hill Manchester apartment as a pre-POC assessment of what can be done with the property, rather than running a proof of concept. See [[round-hill-manchester-pre-poc-scope]].
 - **Request Manchester asset data from Round Hill via a structured questionnaire.** The next step agreed on the call is to produce a questionnaire for Round Hill to complete so Janus can obtain the missing income, cost and energy data for the Manchester apartment. Not fully settled. See [[round-hill-manchester-data-questionnaire]].
 
-## By Thu 9 Apr
+## Action items
 
-- [ ] **Draft Round Hill Manchester asset data questionnaire.** The Dubai team has an assessment framework for apartment operating income but none of the underlying data, so the assessment Bonaventure needs before his London meeting cannot start until a defined data request goes to Round Hill. Owner: Dubai office team (recorded as 'jdg-cr01 DXB Office'; either Rosa Wu or Euclid W (not certain). Due Thu 9 Apr.
+### By Thu 9 Apr
 
-## This week
+- [ ] **Draft Round Hill Manchester asset data questionnaire.** Owner: Dubai office team (recorded as 'jdg-cr01 DXB Office'; either Rosa Wu or Euclid W (not certain). Due Thu 9 Apr. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Round Hill asked Janus what could be done with its new Manchester apartment building. The team can structure the analysis around revenue and operating cost but lacks energy usage, cost breakdown and certification detail, so a structured data request is the first deliverable.
+  - Definition of done: Questionnaire drafted covering income levers, operating cost, energy usage and UK certifications; reviewed by Bonaventure; ready to send to Round Hill.
+  - Depends / related: Depends on being added to the Round Hill email thread and on resolving which UK certifications are relevant. Owner unconfirmed: the speaker is recorded under the Dubai room account, so confirm whether this is Rosa Wu or Euclid Wong before assigning.
+  - Owner reasoning: Delegated by Bonaventure to the people in the Dubai room ('How do we prepare it and everything?'), and the second speaker had already volunteered to work out the missing inputs. The speaker is recorded under the room account 'jdg-cr01 DXB Office', so the individual owner cannot be confirmed from the transcript; Fireflies participants list Rosa Wu and Euclid Wong. Assign only after speaker labels are corrected.
+  - Parent task: Round Hill Capital - Manchester asset pre-POC
+  - Related existing tasks: Manchester asset assessment, Round Hill Capital opportunity
+  - Search terms: questionnaire, Round Hill Capital, Manchester asset, energy usage, operating cost
+  - Evidence: maybe spending today and tomorrow, we'll just think about what we need to get from them
 
-- [ ] **Copy Dubai team onto the Round Hill Capital email thread.** The Dubai team cannot send or chase the data questionnaire while the client relationship sits in Bonaventure's inbox alone; introducing them on the thread is the unblocking step for every downstream task. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Research UK residential certifications that raise apartment rental value.** Certification status is a revenue lever on the income side of the assessment and also determines what Janus must ask Round Hill for; without it the income half of the analysis is guesswork. Owner: Dubai office team (recorded as 'jdg-cr01 DXB Office'; either Rosa Wu or Euclid W (not certain).
-- Spend today and tomorrow working out exactly what information Janus needs to obtain from Round Hill about the Manchester asset. Owner: the team.
+### This week
+
+- [ ] **Copy Dubai team onto the Round Hill Capital email thread.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Dubai team was asked to prepare a data questionnaire for Round Hill but is not on the client email thread. Until they are copied in they cannot coordinate directly with the client.
+  - Definition of done: Dubai team members are visible on the Round Hill Capital email thread and able to reply to the client about the Manchester asset.
+  - Depends / related: Depends on Bonaventure Wong forwarding/copying the existing Round Hill Capital thread. Related to the Manchester asset pre-POC assessment and the end-of-April London meeting with Michael Bickford.
+  - Owner reasoning: First-person commitment by Bonaventure, who is the only person on the existing Round Hill email thread and the relationship holder with Michael Bickford.
+  - Parent task: Round Hill Capital - Manchester asset pre-POC
+  - Related existing tasks: Round Hill Capital opportunity, Manchester asset assessment
+  - Search terms: Round Hill Capital, Manchester asset, email thread, Michael Bickford
+  - Evidence: Then that way I'll circle you guys in into the email, and then that way you can actually coordinate
+- [ ] **Research UK residential certifications that raise apartment rental value.** Owner: Dubai office team (recorded as 'jdg-cr01 DXB Office'; either Rosa Wu or Euclid W (not certain).
+  - Why: The income side of the Manchester assessment depends on whether certification or accreditation marks can lift achievable rent. The team flagged this as an unknown on the call.
+  - Definition of done: Written note naming the relevant UK residential certification schemes and their effect on achievable rent, folded into the Round Hill questionnaire.
+  - Depends / related: Feeds the Round Hill questionnaire. Owner unconfirmed: speaker recorded under the Dubai room account. The transcript renders the scheme names imperfectly ('the lead', 'Grey Mark') - verify against the recording.
+  - Owner reasoning: First-person commitment ('So I need to figure this out') by the second speaker, but that speaker is recorded under the Dubai room account so the individual cannot be named from the transcript.
+  - Parent task: Round Hill Capital - Manchester asset pre-POC
+  - Related existing tasks: Manchester asset assessment
+  - Search terms: UK certification, Manchester apartment, tenant value, accreditation, Round Hill Capital
+  - Evidence: they need to get the lead or get something like Grey Mark to attract more valuable tenants
+- Spend today and tomorrow working out exactly what information Janus needs to obtain from Round Hill about the Manchester asset. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Reconvene with the Dubai team the following day to review the data request and next steps on the Manchester asset. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - Convert Round Hill Capital into a Janus client across its regional portfolio, using the Manchester apartment as the entry asset and the end-of-April London meeting with Michael Bickford as the conversion point. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Target owner-operators as the preferred customer profile.** Bonaventure characterised a party that is simultaneously investor and operator as the ideal fit for Janus technology. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Blockers
+
+- Janus cannot produce the Manchester operating-income and cost assessment until Round Hill supplies the missing property data - energy usage, operating cost breakdown, and certification status. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - Round Hill Capital is led by chairman and CEO Michael Bickford, was sized by Bonaventure at roughly USD 40-50 billion, specialises in high-rise dormitory and community residential facilities, and operates as well as invests. (Bonaventure Wong, not certain)
 - Round Hill's investment committee has already met Bonaventure, responded enthusiastically, and brought its own framework for what to do with the asset - so Janus is proposing into an existing client-side view, not a blank sheet. (Bonaventure Wong, not certain)
-- **The Dubai team frames an apartment asset assessment around net operating income.** Revenue levers (rent level, tenant mix, additional tenant services) and cost levers (operational cost, energy) - and already has per-room pricing for the Manchester building.
+- **The Dubai team frames an apartment asset assessment around net operating income.** Revenue levers (rent level, tenant mix, additional tenant services) and cost levers (operational cost, energy) - and already has per-room pricing for the Manchester building. (not certain)
 - **The only asset data Janus currently holds is a spreadsheet with room prices.** There is no energy usage, no operating cost breakdown, and no certification status, which is why a structured data request is needed before any assessment.
-- **Blocked.** Janus cannot produce the Manchester operating-income and cost assessment until Round Hill supplies the missing property data - energy usage, operating cost breakdown, and certification status. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -85,6 +114,17 @@ Bonaventure Wong used this short call to brief the Dubai office on an inbound op
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNFW1HFBZEFMKD284M8QE67).
+
+## Topics
+
+- round-hill-capital
+- manchester-apartment-asset
+- real-estate-operating-income
+- pre-poc-assessment
+- data-questionnaire
+- energy-and-operating-cost
+- uk-property-certification
+- client-pipeline
 
 ## Related
 
@@ -104,24 +144,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Jdg Cr01 Dxb Office: could be more than one person; candidates: `jdg-cr01`, `jdg-cr02`, `jdg-cr03-dxb-office`. 'jdg cr01 dxb office' is close to 3 people: jdg-cr01, jdg-cr02, jdg-cr03-dxb-office.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.85
-- Rationale: Digest is high quality and matches the transcript in full. The v5 repair of the two v3 errors is correct: no 'jdg-cr01-dxb-office' person page exists (room account correctly withheld from task ownership) and the roster person is genuinely rosa-wu, not rosa-wong (no rosa-wong.md exists; rosa-wu.md already carries 'rosa wong'/'rosa-wong' as aliases). Two clean-up items remain: the note's own frontmatter still lists both 'rosa-wong' and 'rosa-wu' as attendees, and an orphaned v3-era duplicate decision page sits alongside the canonical v5 decision page for the same questionnaire decision.
-- Transcript coverage: full
-- Applied:
-  - linked decisions/round-hill-manchester-pre-poc-scope.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
-  - linked decisions/round-hill-manchester-data-questionnaire.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
-  - linked people/rosa-wu.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
-  - linked people/euclid-wong.md to sources/meetings/2026-04-08-round-hill-manchester-asset-brief.md
-- Recommended knowledge updates:
-  - link_only: decisions/round-hill-manchester-pre-poc-scope (0.97)
-  - link_only: decisions/round-hill-manchester-data-questionnaire (0.95)
-  - archive_noise: decisions/manchester-asset-questionnaire (0.9)
-  - enrich_existing: projects/manchester-asset (0.75)
-  - link_only: people/rosa-wu (0.95)
-  - link_only: people/euclid-wong (0.9)
-- Review required:
-  - ambiguous_source: Speaker identity behind 'jdg-cr01 DXB Office' - Cannot be resolved from the transcript or Fireflies metadata; only Bonaventure Wong and the room account are labelled speakers, and participants list both Rosa Wu and Euclid Wong. Needs a human to relabel the Fireflies recording or confirm by asking directly before the two delegated action items (draft questionnaire, research UK certifications) can be assigned to a named owner.
-  - other: decisions/manchester-asset-questionnaire.md - Recommended for archive_noise as a duplicate of decisions/round-hill-manchester-data-questionnaire.md (see page_actions and duplicate_checks); flagging for human confirmation before removal from the live decisions/ folder since it is a full page archival, not a text patch.

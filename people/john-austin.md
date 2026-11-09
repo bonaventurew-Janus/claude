@@ -3,7 +3,7 @@ type: person
 title: John Austin
 slug: john-austin
 created: 2026-09-01
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant, 2026-08-31
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: fc57bc492a6b68b7
 merged_from: [jon-a]
 ---

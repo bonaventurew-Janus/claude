@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:41Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo, who is running Janus's Singapore setup from the ground, held their weekly Singapore market-entry call while the Middle East crisis had Dubai airspace only just reopening"
 topics: [singapore-market-entry, office-selection, investor-collateral, entity-setup, recruitment, capital-raising, geopolitical-risk, business-continuity]
 decisions: [singapore-as-temporary-remote-bridge, singapore-office-sized-for-ten-to-fifteen-with-hot-desks, singapore-office-must-include-training-facilities]
@@ -35,7 +35,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
-digest_body_sha: d1991505bf0288bf
+digest_body_sha: 8bb2eefa4a4aa255
 ---
 
 # Singapore Office Search, Entity Setup and Investor Deck — 5 Mar 2026
@@ -52,32 +52,102 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 - **Size the first Singapore office for 10-15 people with hot desks.** The Singapore office search is scoped to roughly 10-15 people, topped up with hot desks as needed, rather than a larger dedicated space. Not fully settled. See [[singapore-office-sized-for-ten-to-fifteen-with-hot-desks]].
 - **Make in-house training facilities a Singapore office selection criterion.** Any Singapore office Janus takes must include usable in-house training rooms rather than relying on external venues. Not fully settled. See [[singapore-office-must-include-training-facilities]].
 
-## By Fri 6 Mar
+## Action items
 
-- [ ] **Finalise Singapore investor one-pager and send to Joyce Woo.** The one-pager is the front door of the Singapore investor approach and Joyce wants a close look before it goes out; Bonaventure wanted a few days of iteration slack before circulation. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 5 Mar.
-- [ ] **Finalise Singapore investor pitch deck and share with Joyce Woo.** Joyce confirmed the more visual, less wordy version reads as professional, which is what Singapore investors expect, and asked to review it properly rather than over a screen share. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 5 Mar.
-- [ ] **Email WeWork and Executive Centre office decks with photos to Bonaventure.** Bonaventure cannot travel to Singapore during the crisis, so the decks and photos are how he assesses the shortlist against the 10-15 person brief and the training-room requirement. Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
-- [ ] **Visit WeWork 21 Collier Quay and capture photos and video.** The WeWork leasing contact confirmed 71 Robinson is their dated second Singapore property, while Collier Quay is the newest; Bonaventure had already flagged Collier Quay as the nicer option and WeWork allows video. Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
-- [ ] **Obtain audit firm proposal from Citadel's partner auditor.** Using Citadel's existing audit partner avoids coordination friction and, in Joyce's judgement, avoids the cost padding an unfamiliar firm would add; having the tax quote in hand means Janus is not starting from zero if local tax help turns out to be needed. Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
+### By Fri 6 Mar
 
-## This week
+- [ ] **Finalise Singapore investor one-pager and send to Joyce Woo.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 5 Mar.
+  - Why: The one-pager is the lead artefact for the Singapore investor approach; Joyce asked for a closer look and Bonaventure wanted iteration time before it circulates.
+  - Definition of done: Revised one-pager (bottom section cut, SG-crisis block in bullets) sent to Joyce Woo for comment.
+  - Depends / related: Depends on Joyce Woo's review; paired with the Singapore investor pitch deck.
+  - Owner reasoning: First-person commitment — Bonaventure is the author of the one-pager, screen-shared the draft, and said he would get it done today.
+  - Parent task: Singapore investor collateral
+  - Related existing tasks: Singapore investor collateral, Singapore market-entry investor plan
+  - Search terms: one-pager, investor collateral, Singapore, Joyce Woo
+  - Evidence: jdg-cr02 DXB Office: I just have to the bottom part cut out and take it out and then we're done
+- [ ] **Finalise Singapore investor pitch deck and share with Joyce Woo.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 5 Mar.
+  - Why: Joyce judged the revised, more visual deck right for Singapore investor taste and asked for a proper review copy.
+  - Definition of done: Final pitch deck shared with Joyce Woo for comment.
+  - Depends / related: Built on Joyce Woo's earlier draft; paired with the investor one-pager.
+  - Owner reasoning: First-person commitment; Bonaventure rebuilt the deck from Joyce's earlier draft and said he would send the final version.
+  - Parent task: Singapore investor collateral
+  - Related existing tasks: Singapore investor collateral, Singapore investment memo
+  - Search terms: pitch deck, central nervous system, Singapore investor, Joyce Woo
+  - Evidence: jdg-cr02 DXB Office: I'll make some final changes and then I'll share That with you
+- [ ] **Email WeWork and Executive Centre office decks with photos to Bonaventure.** Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
+  - Why: Bonaventure is grounded in Dubai and needs the decks and photos to compare the shortlist remotely.
+  - Definition of done: Both providers' decks plus photos emailed to Bonaventure.
+  - Depends / related: Depends on WeWork and The Executive Centre leasing contacts; feeds the office selection decision.
+  - Owner reasoning: First-person commitment — Joyce ran both site visits, requested the photos from the providers, and said she would send everything by tomorrow morning.
+  - Parent task: Singapore office search
+  - Related existing tasks: Singapore office search
+  - Search terms: WeWork, Executive Centre, office deck, 71 Robinson, Singapore office
+  - Evidence: J Woo: both of them have come back to me with decks which I will send over to you.
+- [ ] **Visit WeWork 21 Collier Quay and capture photos and video.** Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
+  - Why: 71 Robinson is WeWork's dated second Singapore site; Collier Quay is their newest and Bonaventure flagged it as the more appealing option.
+  - Definition of done: Photos and video of 21 Collier Quay shared with Bonaventure.
+  - Depends / related: Depends on WeWork leasing contact and filming permission; feeds the WeWork vs Executive Centre choice.
+  - Owner reasoning: First-person commitment made in response to Bonaventure saying Collier Quay looked appealing; Joyce is the only party on the ground in Singapore.
+  - Parent task: Singapore office search
+  - Related existing tasks: Singapore office search
+  - Search terms: 21 Collier Quay, WeWork, site visit, Singapore office
+  - Evidence: J Woo: So I'm gonna, I'm gonna take a look tomorrow and take some pictures for you and videos
+- [ ] **Obtain audit firm proposal from Citadel's partner auditor.** Owner: [[joyce-woo|J Woo]]. Due Fri 6 Mar.
+  - Why: Citadel's existing audit partner reduces coordination cost versus an unfamiliar firm; the tax quote is insurance against a later need for local tax help.
+  - Definition of done: Audit proposal and corporate tax quote received and sent to Bonaventure.
+  - Depends / related: Depends on Citadel Corporate Services and its partner audit firm; relates to the open question on whether corporate tax services are needed.
+  - Owner reasoning: First-person commitment; Joyce initiated the request through Citadel and is waiting on the response.
+  - Parent task: Singapore entity setup
+  - Related existing tasks: Singapore entity setup
+  - Search terms: audit firm proposal, corporate tax, Citadel, Singapore entity
+  - Evidence: J Woo: So I've asked for a proposal to be sent to us so they've said that latest by tomorrow they'll come back with a proposal
 
-- [ ] **Chase Gwendolin Lee at Citadel on CorpPass setup and outstanding quotations.** Bonaventure needs CorpPass to open the Singapore bank account, he had already paid Citadel for the service, and his own attempt to self-register via SingPass failed because only the corporate-services agent can do it. Owner: [[joyce-woo|J Woo]].
-- [ ] **Open recruitment conversation with Adnan at Cary Consulting.** Recruitment is the third workstream Joyce owes Bonaventure, Cary Consulting is active in the AI-driven segment Janus hires from, and Bonaventure said the Singapore team is needed. Owner: [[joyce-woo|J Woo]].
-- [ ] **Email Bonaventure the DRFG group information and fund deck.** DRFG is raising through a Singapore VCC and has a ~USD 1bn property portfolio; Bonaventure sees both a capital-raising angle via his Gulf family-office network and a potential client relationship in an underserved Central/Eastern European market. Owner: [[joyce-woo|J Woo]].
+### This week
+
+- [ ] **Chase Gwendolin Lee at Citadel on CorpPass setup and outstanding quotations.** Owner: [[joyce-woo|J Woo]].
+  - Why: CorpPass gates the Singapore bank account; Janus has already paid Citadel for it and self-service via SingPass is not possible.
+  - Definition of done: Citadel confirms CorpPass status in writing and the outstanding quotations reach Bonaventure.
+  - Depends / related: Depends on Gwendolin Lee at Citadel Corporate Services; blocks the Singapore bank account.
+  - Owner reasoning: First-person commitment; Joyce is the relationship owner with Citadel and realised mid-call she had not asked about CorpPass.
+  - Parent task: Singapore entity setup
+  - Related existing tasks: Singapore entity setup, Singapore bank account opening
+  - Search terms: CorpPass, Citadel, Gwendolin Lee, bank account, Singapore entity
+  - Evidence: J Woo: I'm going to follow up with her to say, have you done it yet?
+- [ ] **Open recruitment conversation with Adnan at Cary Consulting.** Owner: [[joyce-woo|J Woo]].
+  - Why: Cary Consulting is active in the AI-driven recruitment space and Joyce has a prior relationship with Adnan; the Singapore team needs sourcing started now.
+  - Definition of done: Intro call with Adnan completed and his coverage and terms reported to Bonaventure.
+  - Depends / related: Depends on Adnan at Cary Consulting and the 10-15 person Singapore headcount brief.
+  - Owner reasoning: First-person commitment; Joyce sourced the contact and has a pre-existing relationship with Adnan, and Bonaventure endorsed starting the hiring conversation.
+  - Parent task: Singapore hiring
+  - Related existing tasks: Singapore hiring
+  - Search terms: Cary Consulting, Adnan, recruiter, Singapore hiring
+  - Evidence: J Woo: So I'm going to reach out to him and ask because, Kerry, I checked up
+- [ ] **Email Bonaventure the DRFG group information and fund deck.** Owner: [[joyce-woo|J Woo]].
+  - Why: DRFG is raising ~EUR 200m via a Singapore VCC on a ~USD 1bn portfolio; it is both a capital-introduction opportunity and a potential Janus client in Central/Eastern Europe.
+  - Definition of done: DRFG information and deck emailed to Bonaventure with the introduction offer flagged.
+  - Depends / related: Depends on DRFG's chairman/co-founder; relates to Bonaventure's ex-ADIA family-office contact and the Romania connection.
+  - Owner reasoning: First-person commitment repeated twice; Joyce met DRFG's chairman and co-founder and holds the materials, which she confirmed were not shared under a restriction.
+  - Related existing tasks: Central/Eastern Europe market exploration, Singapore capital raising
+  - Search terms: DRFG, Central Eastern Europe, VCC, EUR 200 million, Tri Granite
+  - Evidence: J Woo: I've got, I, I'll send you some of their information.
 - Complete the platform rebuild on the newly live AWS Singapore region, expected to take about three days of building and five days at the outside now that the on-premises Keppel Central Park data has been synced. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Hold the call with the ex-ADIA contact to map which family offices Janus can reach for European, US and Middle East real-estate capital, and test whether he can also help with capital raising. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Close out the final assessment of the Financial Controller candidate, judged on the forward plan she proposes for her first 60-90 days rather than on her track record. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Help DRFG with their Singapore VCC setup by introducing them to local law firms and contacts, and offer them an introduction to Janus. Owner: [[joyce-woo|J Woo]].
 
-## Longer horizon
+### Longer horizon
 
 - Secure a Singapore office within the next 30-60 days, conditional on the crisis settling, so that local hiring can begin in what Bonaventure described as an increasingly busy market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: weeks.
 - Treat the current serviced-office search as an assessment exercise for an eventual permanent Singapore office specified around training facilities and security, not just desks. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Open up Central/Eastern Europe.** Poland, Romania, Hungary, Czech Republic, Croatia, Slovenia — as a Janus market for both capital and clients, using Bonaventure's Romanian real-estate family connection and the DRFG relationship as entry points. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Build the Singapore team through local hires rather than relocation once space is secured, with the open question of whether training happens in Dubai or in Singapore shaping the model. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 
-## Context
+## Blockers
+
+- The CorpPass registration that Citadel was paid to complete is still outstanding, and the Singapore bank account cannot be opened without it; Bonaventure's attempt to register himself through SingPass failed because only the corporate-services agent can do it. Blocks [[singapore-entity-setup]]. Owner: [[joyce-woo|J Woo]].
+- **Regional airspace disruption and candidate withdrawals are stalling Dubai-based hiring.** The airport had only just reopened, seats were scarce and priced at a premium, and Bonaventure judged travel logistically unfeasible. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - Janus had no contingency plan in place when the regional crisis hit, and Bonaventure was having to improvise one while deals he was about to close stalled. (Bonaventure Wong)
 - **In Singapore the company tax number is the UEN, already issued to Janus.** The corporate equivalent of SingPass is CorpPass, it can only be set up by the corporate-services agent, and the bank account cannot be opened without it. (J Woo)
@@ -92,8 +162,6 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 - Janus's Financial Controller finalist is Irish, ex-PwC, with real-estate and proptech experience across the Cayman Islands, the Philippines and Singapore, and the final assessment turns on the plan she proposes for her first 60-90 days rather than on past achievements. (Bonaventure Wong)
 - The Singapore certificate of incorporation is publicly available information and can be shared with counterparties; Joyce sent it to Rosa, who asked to pass it to Keppel, and Bonaventure redirected her to HR, which holds the full documentation set. (J Woo, not certain)
 - Bonaventure's view is that the Gulf is a less contested venue than Singapore for raising real-estate capital, with fewer managers competing for the same dollars. (Bonaventure Wong, not certain)
-- **Blocked.** The CorpPass registration that Citadel was paid to complete is still outstanding, and the Singapore bank account cannot be opened without it; Bonaventure's attempt to register himself through SingPass failed because only the corporate-services agent can do it. Blocks [[singapore-entity-setup]]. Owner: [[joyce-woo|J Woo]].
-- **Blocked: Regional airspace disruption and candidate withdrawals are stalling Dubai-based hiring.** The airport had only just reopened, seats were scarce and priced at a premium, and Bonaventure judged travel logistically unfeasible. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -104,6 +172,17 @@ Bonaventure Wong (dialling in from the Dubai office room account) and Joyce Woo,
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KJVZ586XGZ5BQT66M8W4NH5J).
+
+## Topics
+
+- singapore-market-entry
+- office-selection
+- investor-collateral
+- entity-setup
+- recruitment
+- capital-raising
+- geopolitical-risk
+- business-continuity
 
 ## Related
 
@@ -128,7 +207,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- parent: [[2026-03-01-regional-crisis-business-continuity-singapore-base]] — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
+- parent: 2026-03-01-emergency-meeting — continues the regional-crisis continuity discussion four days later — same Dubai attacks, flight closures and Singapore-as-base thread, here with the concrete remote-bridge framing for candidates
 - related: [[2026-01-30-citadel-cdd-janus-digital-singapore]] — the Citadel engagement opened in that CDD session is the source of the CorpPass, quotation and audit-firm items chased here; Gwendolyn is Gwendolin Lee from that meeting
 
 ## Tool mentions
@@ -140,23 +219,3 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[aws]] — Singapore region now live and hosting the platform rebuild with synced on-premises data
 - [[citadel-corporate-services]] — Corporate-services provider for the Singapore entity — CorpPass, audit-firm introduction, quotations
 - [[cary-consulting]] — Recruitment firm active in the AI-driven space, proposed for Singapore hiring
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.88
-- Rationale: Parser v5 digest is thorough and matches the full 747-line transcript with no missed high-value content; decisions, action items, findings, open questions, lessons and tool mentions the applier already created (singapore-as-temporary-remote-bridge, the two office-brief decisions, the two lesson pages, the three open questions, corppass/singapore-bank-account concepts) are all accurate and correctly evidenced. The remaining work is duplicate-prevention on the person graph this high-risk Singapore thread keeps re-triggering: a fresh 'Gwendolyn' stub was minted from this meeting instead of enriching the existing gwendolin-lee stub, the legacy 'j-woo' stub picked up this meeting as a second source instead of the real joyce-woo profile, and joyce-woo.md itself never got this meeting added despite her owning three of its workstreams. One open question this meeting raised (WeWork vs Executive Centre) is already answered by a later decision and should close.
-- Transcript coverage: full
-- Applied:
-  - closed answered question questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore.md
-  - linked people/gwendolin-lee.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
-  - linked people/joyce-woo.md to sources/meetings/2026-03-05-singapore-office-search-entity-setup-investor-deck.md
-- Recommended knowledge updates:
-  - close_question: questions/should-janus-take-wework-or-the-executive-centre-for-its-first-singapore (0.95)
-  - enrich_existing: people/gwendolin-lee (0.85)
-  - archive_noise: people/gwendolyn (0.85)
-  - archive_noise: people/j-woo (0.9)
-  - enrich_existing: people/joyce-woo (0.9)
-- Review required:
-  - person_merge: people/gwendolin-lee.md, people/gwendolyn.md, people/gwendolyn-citadel.md - Three separate low-confidence stubs for what appears to be the same Citadel corporate-services contact, created across three different meetings (2026-01-30, 2026-03-05, 2026-06-04). This meeting's QA pass only redirects the newest ('gwendolyn') back to gwendolin-lee; a human (or a later high-confidence evolution pass) should confirm all three are the same person and consolidate, ideally getting a real surname/role for the canonical page.
-  - person_merge: people/rosa-wu.md, people/rosa.md - A pre-existing low-confidence 'rosa' stub duplicates the well-developed rosa-wu.md profile and has picked up sources (including this meeting, via a bare 'Rosa' mention) that arguably belong on rosa-wu instead. This meeting's own person link correctly points to rosa-wu, but the stray 'rosa' stub should be reviewed for merge or archival.
-  - topic_merge: vendors/citadel.md, vendors/citadel-corporate-services.md - Two vendor stubs for what looks like the same Singapore corporate-services provider (one titled 'Citadel', created 2026-06-04; one titled 'Citadel Corporate Services', created 2026-01-30 and correctly reused by this meeting). Worth confirming they are the same entity and merging onto one canonical slug.

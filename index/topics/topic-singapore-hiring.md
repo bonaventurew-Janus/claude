@@ -43,7 +43,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[lessons/role-brief-before-recruiter-engagement|Write the role brief before engaging a recruiter]] · observed · 2026-10-05
 - [[lessons/singapore-q4-hiring-is-structurally-gated|Singapore Q4 hiring is structurally gated by notice periods and the 13th month]] · observed · 2026-09-18
-- [[lessons/hiring-lead-time-starts-with-agency-contracting-0f614b|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
+- [[lessons/hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
 - [[lessons/hiring-lead-time-starts-with-agency-contracting|Hiring lead time starts with agency contracting, not with candidates]] · observed · 2026-02-17
 
 ## Related subjects

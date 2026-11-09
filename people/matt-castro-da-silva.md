@@ -3,7 +3,7 @@ type: person
 title: Matt Castro Da Silva
 slug: matt-castro-da-silva
 created: 2026-09-01
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-09-01-cto-
 related: [2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-10-20-jd-build-process]
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: bf940d53ed4957c5
 ---
 

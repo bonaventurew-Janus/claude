@@ -47,18 +47,18 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/market-entry-is-gated-by-a-reference-asset-889064|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
 - [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
-- [[lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
+- [[lessons/market-entry-is-gated-by-a-reference-asset|Market entry is gated by a walkable reference asset, not by pipeline]] · observed · 2026-11-05
+- [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/start-discovery-with-a-yes-no-checklist|Start client discovery with a yes-or-no checklist, not a workbook]] · observed · 2026-10-19
 - [[lessons/outcome-based-pricing-dissolves-budget-objection|Outcome-based pricing dissolves the budget objection]] · observed · 2026-10-05
-- [[lessons/sovereignty-and-opex-win-the-contract-4c4f9c|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
 - [[lessons/sovereignty-and-opex-win-the-contract|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
-- [[lessons/bms-data-integrity-precedes-optimisation-d4653d|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
+- [[lessons/sovereignty-and-opex-win-the-contract|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
 - [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
-- [[lessons/gate-timeline-claims-against-delivery-reality-1f11ca|Gate External Timeline Claims Against Delivery Reality]] · observed · 2026-09-02
+- [[lessons/bms-data-integrity-precedes-optimisation|Assume the incumbent BMS is lying until the health check proves otherwise]] · observed · 2026-09-21
 - [[lessons/gate-timeline-claims-against-delivery-reality|Gate External Timeline Claims Against Delivery Reality]] · observed · 2026-09-02
-- [[lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
+- [[lessons/gate-timeline-claims-against-delivery-reality|Gate External Timeline Claims Against Delivery Reality]] · observed · 2026-09-02
+- [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/price-poc-extensions-or-they-become-a-free-option|Price POC extensions or they become a free option for the client]] · observed · 2026-06-09

@@ -441,93 +441,93 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/relationship-pipelines-run-on-the-counterparty-clock-9d9ff2|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
-- [[lessons/sovereignty-and-opex-win-the-contract-4c4f9c|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
+- [[lessons/relationship-pipelines-run-on-the-counterparty-clock|Relationship-led pipelines run on the counterparty's clock]] · observed · 2026-10-26
 - [[lessons/sovereignty-and-opex-win-the-contract|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
-- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in-b5f637|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
+- [[lessons/sovereignty-and-opex-win-the-contract|Sovereignty plus opex, not model quality, is what wins Janus contracts]] · observed · 2026-09-22
+- [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
 - [[lessons/no-pushback-signals-comprehension-gap-not-buy-in|No pushback is not buy-in: absent objections signal a comprehension gap, not agreement]] · observed · 2026-09-21
 - [[lessons/weight-market-entry-by-decision-velocity|Weight market entry by decision velocity, not just market size]] · observed · 2026-09-18
 - [[lessons/free-pocs-are-a-capital-programme|Free POCs are a capital programme, not a sales tactic]] · observed · 2026-09-18
-- [[lessons/facility-type-benchmarks-beat-blended-savings-claims-10253a|Blended savings percentages do not sell to non-real-estate buyers; lead with a facility-type benchmark and a live refere]] · observed · 2026-09-16
+- [[lessons/facility-type-benchmarks-beat-blended-savings-claims|Blended savings percentages do not sell to non-real-estate buyers; lead with a facility-type benchmark and a live refere]] · observed · 2026-09-16
 - [[lessons/facility-type-benchmarks-beat-blended-savings-claims|Blended savings percentages do not sell to non-real-estate buyers; lead with a facility-type benchmark and a live refere]] · observed · 2026-09-16
 - [[lessons/deployment-mechanics-before-outcome-vision|Sceptical asset owners buy deployment mechanics, not outcome vision]] · observed · 2026-09-08
 - [[lessons/reopen-stalled-accounts-via-senior-geography|Re-enter a stalled account through a more senior office in another geography]] · observed · 2026-09-01
-- [[lessons/share-upside-instead-of-adding-owner-cost-b17202|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
 - [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
-- [[lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
+- [[lessons/share-upside-instead-of-adding-owner-cost|Share the Upside Instead of Adding Owner Cost]] · observed · 2026-08-27
+- [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/client-context-is-the-moat-not-the-model|The model is commodity; the client's context is the moat]] · observed · 2026-08-24
-- [[lessons/service-not-vendor-positioning-for-complex-asset-owners-424b11|Sell as a plugged-in service, not a vendor, into complex asset owners]] · observed · 2026-08-24
+- [[lessons/service-not-vendor-positioning-for-complex-asset-owners|Sell as a plugged-in service, not a vendor, into complex asset owners]] · observed · 2026-08-24
 - [[lessons/service-not-vendor-positioning-for-complex-asset-owners|Sell as a plugged-in service, not a vendor, into complex asset owners]] · observed · 2026-08-24
 - [[lessons/sell-outcomes-not-vendor-boxes-to-asset-owners|Large multi-entity asset owners buy outcomes, not vendor boxes]] · observed · 2026-08-24
-- [[lessons/context-layer-not-model-is-the-enterprise-ai-gap-64566a|Enterprise AI value sits in the context layer, not the model]] · observed · 2026-08-24
 - [[lessons/context-layer-not-model-is-the-enterprise-ai-gap|Enterprise AI value sits in the context layer, not the model]] · observed · 2026-08-24
-- [[lessons/itemise-and-price-waived-services-4f3db2|Price the waiver: itemise free services so the client acknowledges the value given]] · observed · 2026-07-31
+- [[lessons/context-layer-not-model-is-the-enterprise-ai-gap|Enterprise AI value sits in the context layer, not the model]] · observed · 2026-08-24
 - [[lessons/itemise-and-price-waived-services|Price the waiver: itemise free services so the client acknowledges the value given]] · observed · 2026-07-31
-- [[lessons/entity-transition-requires-counterparty-reissued-request-92c82c|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
+- [[lessons/itemise-and-price-waived-services|Price the waiver: itemise free services so the client acknowledges the value given]] · observed · 2026-07-31
 - [[lessons/entity-transition-requires-counterparty-reissued-request|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
-- [[lessons/partner-role-specs-are-capability-sets-42a0ea|Partner role specs describe capability sets, not single hires]] · observed · 2026-07-30
+- [[lessons/entity-transition-requires-counterparty-reissued-request|Entity transitions need the counterparty to re-issue the request, not a reply on the old thread]] · observed · 2026-07-31
 - [[lessons/partner-role-specs-are-capability-sets|Partner role specs describe capability sets, not single hires]] · observed · 2026-07-30
-- [[lessons/per-market-model-sovereignty-as-commercial-moat-3241e3|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
+- [[lessons/partner-role-specs-are-capability-sets|Partner role specs describe capability sets, not single hires]] · observed · 2026-07-30
+- [[lessons/per-market-model-sovereignty-as-commercial-moat|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
 - [[lessons/per-market-model-sovereignty-as-commercial-moat|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
 - [[lessons/on-prem-demands-are-sovereignty-demands|Enterprise on-prem demands are usually data-sovereignty demands]] · observed · 2026-07-28
-- [[lessons/collapsed-delivery-cost-becomes-sales-channel-318b09|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
 - [[lessons/collapsed-delivery-cost-becomes-sales-channel|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
-- [[lessons/scoped-subset-pilot-over-full-transformation-pitch-a7f828|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
+- [[lessons/collapsed-delivery-cost-becomes-sales-channel|When AI collapses a delivery cost, the deliverable becomes a sales channel]] · observed · 2026-07-27
 - [[lessons/scoped-subset-pilot-over-full-transformation-pitch|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
-- [[lessons/board-sponsorship-wins-contracts-not-partnerships-cc307d|Board sponsorship wins contracts; partnerships are built with the operating team]] · observed · 2026-07-27
+- [[lessons/scoped-subset-pilot-over-full-transformation-pitch|Sell AI readiness as a scoped subset pilot, not a full transformation]] · observed · 2026-07-27
+- [[lessons/board-sponsorship-wins-contracts-not-partnerships|Board sponsorship wins contracts; partnerships are built with the operating team]] · observed · 2026-07-27
 - [[lessons/board-sponsorship-wins-contracts-not-partnerships|Board sponsorship wins contracts; partnerships are built with the operating team]] · observed · 2026-07-27
 - [[lessons/rushed-migrations-leave-a-security-debt-tail|Rushed cloud migrations leave a security debt tail that nobody comes back for]] · observed · 2026-07-21
 - [[lessons/local-model-hosting-as-contractual-risk-hedge|Local model hosting is a contractual risk hedge, not just a compliance checkbox]] · observed · 2026-07-21
-- [[lessons/sell-to-capital-layer-not-operator-layer-c8ec0a|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
 - [[lessons/sell-to-capital-layer-not-operator-layer|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
-- [[lessons/partner-fronts-the-platform-to-cross-internal-silos-fbfa59|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
+- [[lessons/sell-to-capital-layer-not-operator-layer|Sell AI infrastructure to the capital layer, not the operator layer]] · observed · 2026-07-16
 - [[lessons/partner-fronts-the-platform-to-cross-internal-silos|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
-- [[lessons/client-certification-framework-as-poc-acceptance-criterion-909a50|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
+- [[lessons/partner-fronts-the-platform-to-cross-internal-silos|Let the partner front the platform to cross their internal silos]] · observed · 2026-07-14
 - [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
-- [[lessons/live-generated-client-demos-66d215|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
+- [[lessons/client-certification-framework-as-poc-acceptance-criterion|Close a POC against the client's own accepted certification framework, not your own metrics]] · observed · 2026-07-13
 - [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
-- [[lessons/trade-platform-fees-for-portfolio-wide-data-access-d29d0e|Trade platform fees for portfolio-wide data access]] · observed · 2026-07-10
+- [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
 - [[lessons/trade-platform-fees-for-portfolio-wide-data-access|Trade platform fees for portfolio-wide data access]] · observed · 2026-07-10
-- [[lessons/market-entry-prioritised-by-regulatory-penalty-severity-6a7637|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
+- [[lessons/trade-platform-fees-for-portfolio-wide-data-access|Trade platform fees for portfolio-wide data access]] · observed · 2026-07-10
 - [[lessons/market-entry-prioritised-by-regulatory-penalty-severity|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
-- [[lessons/sell-reit-buyers-on-dpu-not-cost-savings-13e7a8|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
+- [[lessons/market-entry-prioritised-by-regulatory-penalty-severity|Prioritise markets by the severity of non-compliance, not by incentive size]] · observed · 2026-07-10
+- [[lessons/sell-reit-buyers-on-dpu-not-cost-savings|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
 - [[lessons/sell-reit-buyers-on-dpu-not-cost-savings|REIT buyers are judged on dividends per unit, so sell income uplift, not energy savings]] · observed · 2026-07-02
 - [[lessons/localized-models-as-commercial-moat|Localized models and per-market data sovereignty are a commercial moat, not just compliance]] · observed · 2026-06-29
-- [[lessons/synthetic-data-proves-plumbing-not-insight-7b54c3|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
 - [[lessons/synthetic-data-proves-plumbing-not-insight|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
-- [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations-bf8851|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25
+- [[lessons/synthetic-data-proves-plumbing-not-insight|Synthetic data proves the plumbing, never the insight]] · observed · 2026-06-25
+- [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25
 - [[lessons/real-operating-data-not-synthetic-yields-sellable-correlations|Synthetic data proves the mechanics; only real operating data yields sellable correlations]] · observed · 2026-06-25
 - [[lessons/lead-transition-meetings-with-why-we-exist|Lead client transition meetings with why we exist, not with capability]] · observed · 2026-06-22
 - [[lessons/sell-margin-not-sustainability-to-asset-owners|Sell margin, not sustainability, to REIT and asset-owner buyers]] · observed · 2026-06-17
-- [[lessons/asset-value-over-savings-narrative-695b22|Sell asset value and capital growth, not energy savings]] · observed · 2026-06-16
 - [[lessons/asset-value-over-savings-narrative|Sell asset value and capital growth, not energy savings]] · observed · 2026-06-16
-- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings-1aa3f8|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
+- [[lessons/asset-value-over-savings-narrative|Sell asset value and capital growth, not energy savings]] · observed · 2026-06-16
 - [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
-- [[lessons/do-not-band-aid-entity-structure-for-key-accounts-73ff97|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
+- [[lessons/reit-buyers-buy-margin-growth-not-energy-savings|Sell REITs margin growth and asset acquisition, not energy savings or compliance]] · observed · 2026-06-16
 - [[lessons/do-not-band-aid-entity-structure-for-key-accounts|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
-- [[lessons/structural-transparency-with-listed-company-procurement-44919b|Be structurally transparent with listed-company procurement]] · observed · 2026-06-16
+- [[lessons/do-not-band-aid-entity-structure-for-key-accounts|Do not band-aid entity structure to satisfy a client's key-account convenience]] · observed · 2026-06-16
 - [[lessons/structural-transparency-with-listed-company-procurement|Be structurally transparent with listed-company procurement]] · observed · 2026-06-16
-- [[lessons/enter-institutional-portfolios-at-the-capital-layer-62136c|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10
+- [[lessons/structural-transparency-with-listed-company-procurement|Be structurally transparent with listed-company procurement]] · observed · 2026-06-16
 - [[lessons/enter-institutional-portfolios-at-the-capital-layer|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10
-- [[lessons/codify-expert-recommendation-as-a-decision-tree-a8284b|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
+- [[lessons/enter-institutional-portfolios-at-the-capital-layer|Enter institutional portfolios at the capital layer, not the operator layer]] · observed · 2026-06-10
 - [[lessons/codify-expert-recommendation-as-a-decision-tree|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
-- [[lessons/regulator-programmes-gate-on-a-named-production-client-824048|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03
+- [[lessons/codify-expert-recommendation-as-a-decision-tree|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
 - [[lessons/regulator-programmes-gate-on-a-named-production-client|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03
-- [[lessons/counterparty-verified-data-as-financial-asset-fc15db|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
+- [[lessons/regulator-programmes-gate-on-a-named-production-client|Regulator programmes gate on a nameable client already in production]] · observed · 2026-06-03
+- [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/outcome-based-pricing-makes-clients-verify-your-data|Outcome-based pricing turns client audit into third-party data verification]] · observed · 2026-05-18
 - [[lessons/sequence-market-entry-by-ai-maturity|Sequence market entry by AI maturity and data-sharing posture, not by portfolio size]] · observed · 2026-04-27
-- [[lessons/sell-through-incumbents-in-long-tenure-contract-markets-fd136b|In long-tenure contract markets, sell through the incumbent rather than against it]] · observed · 2026-04-13
 - [[lessons/sell-through-incumbents-in-long-tenure-contract-markets|In long-tenure contract markets, sell through the incumbent rather than against it]] · observed · 2026-04-13
-- [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation-0d1ef7|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09
+- [[lessons/sell-through-incumbents-in-long-tenure-contract-markets|In long-tenure contract markets, sell through the incumbent rather than against it]] · observed · 2026-04-13
 - [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09
-- [[lessons/sell-data-at-the-altitude-where-it-is-worth-most-95c6a6|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
+- [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09
 - [[lessons/sell-data-at-the-altitude-where-it-is-worth-most|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
-- [[lessons/sell-through-the-operator-not-the-asset-owner-53b434|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
+- [[lessons/sell-data-at-the-altitude-where-it-is-worth-most|Sell data at the altitude where it is worth most, not where it is produced]] · observed · 2026-04-08
 - [[lessons/sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
-- [[lessons/cross-cloud-migrations-need-settings-parity-checks-bd0887|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
+- [[lessons/sell-through-the-operator-not-the-asset-owner|Sell through the operator, not around them, when the incumbent contract is 15-20 years long]] · observed · 2026-02-19
+- [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/cross-cloud-migrations-need-settings-parity-checks|Cross-cloud migrations lose data silently when settings parity is assumed]] · observed · 2026-01-06
 - [[lessons/contract-position-decides-room-access|The partner's paper, not the working relationship, decides who may be in the client's room]] · observed · 2026-01-05
 - [[lessons/sell-management-layer-not-technology-licence|Sell the management layer, not a technology licence]] · observed · 2025-12-02

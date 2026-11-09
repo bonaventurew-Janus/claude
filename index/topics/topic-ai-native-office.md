@@ -34,5 +34,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/tool-evaluation-is-the-human-bottleneck-870549|Hands-on tool evaluation is the human bottleneck of an AI-native office]] · observed · 2026-02-18
+- [[lessons/tool-evaluation-is-the-human-bottleneck|Hands-on tool evaluation is the human bottleneck of an AI-native office]] · observed · 2026-02-18
 - [[lessons/tool-evaluation-is-the-human-bottleneck|Hands-on tool evaluation is the human bottleneck of an AI-native office]] · observed · 2026-02-18

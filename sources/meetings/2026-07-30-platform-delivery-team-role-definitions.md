@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:11Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform delivery role ecosystem that Lysander Liu built the previous week, plus the three generic job descriptions (Project Manager, Digitalization Engineer, Solution Delivery Consultant) rewritten so they can be handed to partners a"
 topics: [platform delivery roles, job descriptions, solution architect, keppel poc, certification design, bim onboarding, partner enablement, training paths]
 decisions: [solution-architect-stays-in-house, solution-architect-sits-with-technical-sales, delivery-role-map-drops-sister-company-block, share-full-pm-job-description-with-keppel, keppel-poc-as-partner-staffing-test-bed, certification-depth-per-delivery-role, keep-financial-data-scope-out-of-solution-architect-jd, de-process-unchanged-until-bim-server-matures]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-emma]
 people_binding_sha: 5a9cf1092ca12335
 reparse_requested: people-labels
-digest_body_sha: 0835c0afd2cdb2fb
+digest_body_sha: bc434366c65a2685
 ---
 
 # Platform Delivery Team Role Definitions — 30 Jul 2026
@@ -53,22 +53,72 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 - **Financial-data scope stays out of the Solution Architect job description.** The expansion of platform scope from mechanical systems into financial data will not be written into the Solution Architect job description; it is covered by a separate commercial-financial role. Not fully settled. See [[keep-financial-data-scope-out-of-solution-architect-jd]].
 - **Digitalization Engineer process stays unchanged until the in-house BIM engine matures.** The Digitalization Engineer continues the current third-party-supported modelling process, and the role definition and training are not rewritten until the in-house BIM server is better understood. Not fully settled. See [[de-process-unchanged-until-bim-server-matures]].
 
-## By Fri 31 Jul
+## Action items
 
-- [ ] **Finalise Digitalization Engineer role pack with Spike.** The Digitalization Engineer is the last of the three core delivery roles still open, and all three are needed before the role data can be handed to Michael Bruck and Jehad Altoutou for Prime Radiant ingestion. Owner: not confirmed. Due Thu 30 Jul.
+### By Fri 31 Jul
 
-## This week
+- [ ] **Finalise Digitalization Engineer role pack with Spike.** Owner: not confirmed. Due Thu 30 Jul. Raised by an unconfirmed speaker.
+  - Why: The Digitalization Engineer is the last of the three core delivery roles still open. All three are needed before role data goes to Michael Bruck and Jehad Altoutou for Prime Radiant ingestion.
+  - Definition of done: Digitalization Engineer job description and its two certification levels are complete and formatted consistently with the SDC and PM packs.
+  - Depends / related: Depends on Spike, who currently performs the role, and on the existing SDC and PM job description format.
+  - Owner reasoning: First-person commitment: Emma reports the Tuesday review went well, that the material is nearly there, and that she has a session with Spike the same afternoon to finalise it.
+  - Parent task: Platform delivery role definitions and training map
+  - Related existing tasks: Digitalization Engineer job description
+  - Search terms: digitalization engineer, Spike, job description, certification levels, role pack
+  - Evidence: And so we have another meeting this afternoon to finalise that.
 
-- [ ] **Remove sister-company block from platform delivery role map.** The map is intended for partners and clients such as Keppel, and the sister-entity split is an internal transitional arrangement that merges within twelve months. Showing it externally would embed a structure that is about to disappear. Owner: not confirmed.
-- [ ] **Build Project Manager and Solution Delivery Consultant training paths.** The three job descriptions are complete, and the learning paths built on top of them are the groundwork required before role data can be turned into learning modules and certification levels. Owner: not confirmed.
-- [ ] **Hand delivery role data to Michael and Jehad for Prime Radiant ingestion.** Prime Radiant already holds the source code and technical specifications, so adding the role data is what lets it generate interactive learning content and certification levels instead of the bare-bones structure that exists today. Owner: not confirmed.
-- [ ] **Share the three delivery job descriptions with Keppel for role matching.** Keppel has been engaged for a while with many people taking many roles but no matching between people and roles. Now is the point to collect that data, before the delivery effort concentrates. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- [ ] **Run Matthew through the Solution Architect path as first pilot learner.** The training and certification design is untested. Running one internal person through it first shows how much is absorbed and how fast, before partners and clients are exposed to it. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- Check through the three job descriptions to settle which external certifications, such as Green Mark, are prerequisites versus preferred specialisations. Owner: not confirmed.
-- Complete the second-round review of the translated role material, going back to the original Chinese wherever the meaning is unclear. Owner: not confirmed.
-- Confirm that no delivery role is missing from the ecosystem map before effort concentrates on the Keppel engagement, since going back later is harder than collecting the information now. Owner: the team.
+### This week
 
-## Longer horizon
+- [ ] **Remove sister-company block from platform delivery role map.** Owner: not confirmed. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The role map goes to partners and clients such as Keppel. The sister-entity split is an internal transitional arrangement that merges within twelve months, so it should not appear in an external artefact.
+  - Definition of done: Role map shows R&D, hardware procurement and modelling under the Janus delivery support team with no sister-company label, reviewed by Bonaventure Wong.
+  - Depends / related: Depends on Lysander Liu's original map and Bonaventure Wong's sign-off.
+  - Owner reasoning: Emma owns the role map and job description artefacts and raised the question of whether the sister-company block should stay; Bonaventure directly instructed that it be taken out.
+  - Parent task: Platform delivery role definitions and training map
+  - Related existing tasks: Platform delivery role ecosystem map
+  - Search terms: delivery role map, sister company, hardware procurement, ecosystem map, Lysander Liu
+  - Evidence: So this part I would take out because it should be us, how we engage, that's between us.
+- [ ] **Build Project Manager and Solution Delivery Consultant training paths.** Owner: not confirmed. Raised by [[lysander-liu|Lysander Liu]].
+  - Why: The three job descriptions are done. The learning paths built on them are the groundwork needed before role data becomes learning modules and certification levels.
+  - Definition of done: Step-by-step training path exists for the Project Manager and Solution Delivery Consultant roles, with source data reviewed and translations checked.
+  - Depends / related: Depends on Lysander Liu (path owner, on vacation), the completed PM and SDC job descriptions, and the Chinese-source translation review.
+  - Owner reasoning: First-person commitment: Emma states Lysander handed these two paths to her for the duration of his vacation and that she is working through them step by step.
+  - Parent task: Platform delivery role definitions and training map
+  - Related existing tasks: Delivery role training map, Solution Delivery Consultant certification design
+  - Search terms: training path, project manager, solution delivery consultant, learning map, Lysander Liu
+  - Evidence: And Lysander's left with me whilst he's on vacation. The PMs and the solution delivery consultants.
+- [ ] **Hand delivery role data to Michael and Jehad for Prime Radiant ingestion.** Owner: not confirmed. Raised by an unconfirmed speaker.
+  - Why: Prime Radiant already holds the source code and technical specifications. Adding the role data is what lets it generate interactive learning content and certification levels instead of the bare-bones structure that exists today.
+  - Definition of done: Role definitions and training data for all three roles are in Prime Radiant, with a first breakdown into candidate learning modules per role.
+  - Depends / related: Depends on the completed PM, SDC and DE role packs, and on Michael Bruck and Jehad Altoutou.
+  - Owner reasoning: Emma states the plan in the first person as the next step after the three role packs close; Michael Bruck and Jehad Altoutou are named as the counterparties who receive the data rather than as owners of the handover.
+  - Parent task: Platform delivery role definitions and training map
+  - Related existing tasks: Prime Radiant training content, Delivery role training map
+  - Search terms: Prime Radiant, learning modules, role data ingestion, Michael Bruck, Jehad Altoutou
+  - Evidence: we can work with Michael and Jihad to say this is what we have in terms of data and put it into prime radio
+- [ ] **Share the three delivery job descriptions with Keppel for role matching.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain). Raised by an unconfirmed speaker.
+  - Why: Keppel has been engaged for a while with many people taking many roles but no matching between people and roles. Now is the point to collect that data, before the delivery effort concentrates.
+  - Definition of done: Keppel has received the three job descriptions and has begun nominating or matching internal candidates against them.
+  - Depends / related: Depends on the finalised Digitalization Engineer job description and the revised role ecosystem map.
+  - Owner reasoning: Emma addresses Bonaventure directly as the person who would share the documents with Keppel, and he owns the Keppel relationship and joint-venture discussion, but no explicit acceptance of the task appears in the transcript.
+  - Parent task: Keppel proof of concept
+  - Related existing tasks: Keppel proof of concept, Keppel partner enablement
+  - Search terms: Keppel, job descriptions, role matching, partner staffing, proof of concept
+  - Evidence: this is something you want to share with Keppel now because they want to try to match people to these qualifications and responsibilities
+- [ ] **Run Matthew through the Solution Architect path as first pilot learner.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: The training and certification design is untested. Running one internal person through it first shows how much is absorbed and how fast, before partners and clients are exposed to it.
+  - Definition of done: Matthew has worked through the Solution Architect material and feedback on pace, depth and gaps has been captured for the training design.
+  - Depends / related: Depends on the Solution Architect role definition and Matthew's availability between POCs.
+  - Owner reasoning: First-person commitment by Bonaventure to train Matthew personally; attribution to Bonaventure is inferred from context because every speaker carries the same shared DXB room-account label.
+  - Parent task: Platform delivery role definitions and training map
+  - Related existing tasks: Solution Architect enablement, Training pilot
+  - Search terms: Matthew, solution architect, training pilot, first learner, certification trial
+  - Evidence: Because now we don't have some POC for him. So I'm trying to train him personally with.
+- Check through the three job descriptions to settle which external certifications, such as Green Mark, are prerequisites versus preferred specialisations. Owner: not confirmed. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- Complete the second-round review of the translated role material, going back to the original Chinese wherever the meaning is unclear. Owner: not confirmed. Raised by [[euclid-wong|Euclid Wong]].
+- Confirm that no delivery role is missing from the ecosystem map before effort concentrates on the Keppel engagement, since going back later is harder than collecting the information now. Owner: the team. Raised by an unconfirmed speaker.
+
+### Longer horizon
 
 - Janus Digital becomes a joint-venture department with the partner, where the JV drives the solution architect into each market and neither side grows headcount. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - The C-side and D-side of the delivery organisation merge over the next twelve months, so the current sister-entity split is treated as transitional. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -77,7 +127,7 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 - Prime Radiant becomes the interactive learning and certification environment for the three delivery roles, built on the source code and specifications it already holds. Owner: not confirmed. Horizon: quarter.
 - Platform scope expands from mechanical systems into verified financial data for REIT and private-equity owners, requiring a dedicated commercial-financial role. Owner: [[rosa-wu|Rosa Wu]]. Horizon: quarter.
 
-## Context
+## Findings
 
 - The Solution Delivery Consultant is the only delivery role that remains after the platform is implemented, advising on day-to-day running and building local team and ecosystem-partner capability. (speaker not confirmed)
 - The division of labour is that the Janus Solution Architect designs the first solution for a client group during the POC, and the client's Solution Delivery Consultants then replicate it across the remaining buildings. (Rosa Wu)
@@ -102,6 +152,17 @@ Emma walked Bonaventure Wong, Rosa Wu and Euclid Wong through the platform deliv
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYRX2ASYSP7EQ8VV880ZACCV).
+
+## Topics
+
+- platform delivery roles
+- job descriptions
+- solution architect
+- keppel poc
+- certification design
+- bim onboarding
+- partner enablement
+- training paths
 
 ## Related
 

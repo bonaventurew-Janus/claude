@@ -49,6 +49,4 @@ KPMG is engaged by Janus as a tax and IP-structuring adviser, scoped primarily t
 - [[sources/meetings/2026-05-12-singapore-ceo|2026-05-12-singapore-ceo]] — `sources/meetings/2026-05-12-singapore-ceo.md`
 - [[sources/meetings/2026-05-12-finance|2026-05-12-finance]] — `sources/meetings/2026-05-12-finance.md`
 - [[sources/meetings/2026-06-03-nelsons-legal|2026-06-03-nelsons-legal]] — `sources/meetings/2026-06-03-nelsons-legal.md`
-- [[sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure|2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure]] — `sources/meetings/2026-07-13-p-to-j-ceo-weekly-keppel-poc-closure.md`
-- [[sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury|2026-06-09-finance-payroll-budget-control-cayman-treasury]] — `sources/meetings/2026-06-09-finance-payroll-budget-control-cayman-treasury.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

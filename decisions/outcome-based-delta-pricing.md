@@ -8,7 +8,7 @@ departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
-sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
+sources: [2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-04-08-cco-interview-brian-mort-first-round]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,3 +40,4 @@ Feature-based pricing has a ceiling and makes Janus look like another SaaS vendo
 ## Sources
 
 - [[sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas|2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
+- [[sources/meetings/2026-04-08-cco-interview-brian-mort-first-round|2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`

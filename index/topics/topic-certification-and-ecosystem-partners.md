@@ -27,5 +27,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/buyer-comprehension-is-the-real-bottleneck-73f158|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25
+- [[lessons/buyer-comprehension-is-the-real-bottleneck|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25
 - [[lessons/buyer-comprehension-is-the-real-bottleneck|Janus's bottleneck is buyer comprehension, not pipeline]] · observed · 2026-09-25

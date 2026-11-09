@@ -30,12 +30,12 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/review-capacity-caps-learning-content-production-510391|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
 - [[lessons/review-capacity-caps-learning-content-production|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
-- [[lessons/ai-drafting-moves-the-bottleneck-to-review-cd5c85|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
+- [[lessons/review-capacity-caps-learning-content-production|Review capacity, not authoring speed, sets the ceiling on learning-content production]] · observed · 2026-10-28
 - [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
-- [[lessons/manual-first-iterations-are-template-production-83247c|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
+- [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
+- [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
 - [[lessons/manual-first-iterations-are-template-production|Manual First Iterations Are Template Production, Not Waste]] · observed · 2026-08-27
 - [[lessons/human-gate-before-ai-generated-knowledge-lands|Put a human junk gate in front of AI-generated knowledge]] · observed · 2026-08-11
-- [[lessons/technical-translation-needs-a-domain-reviewer-a2fb2e|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
+- [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
 - [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06

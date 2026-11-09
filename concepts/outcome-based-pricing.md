@@ -8,7 +8,7 @@ status: active
 audience: department
 confidence: high
 created_by: concept-quality-review
-sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-09-30-oue-property-group-ai-platform-pitch, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]
+sources: [2026-03-25-round-hill-capital-platform-demo-fairfax-poc, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, sources/meetings/2026-08-25-asset-owner-bd-call-singapore-indonesia.md, 2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-06-25-steve-gray-cpo-role-outcome-based-platform-pitch, 2026-03-20-janus-uk-licence-pitch-tim-weston-lnr, sources/meetings/2026-04-21-associate-investment-banker-interview-wayne-ang.md, 2026-10-01-singapore-market-entry-advisory-meeting, 2026-09-30-oue-property-group-ai-platform-pitch, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-10-15-interview-head-of-marketing-janus-digital]
 related: [2026-08-25-asset-owner-bd-call-singapore-indonesia, 2026-04-21-associate-investment-banker-interview-wayne-ang]
 captured_by: claude
 ---
@@ -43,3 +43,4 @@ It is the single most repeated commercial claim across investor and prospect con
 - [[sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting|2026-10-01-singapore-market-entry-advisory-meeting]] — `sources/meetings/2026-10-01-singapore-market-entry-advisory-meeting.md`
 - [[sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch|2026-09-30-oue-property-group-ai-platform-pitch]] — `sources/meetings/2026-09-30-oue-property-group-ai-platform-pitch.md`
 - [[sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing|2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing]] — `sources/meetings/2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing.md`
+- [[sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital|2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`

@@ -7,7 +7,7 @@ updated: 2026-09-28
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp]
+sources: [2026-06-11-meeting-discussion-with-jon, 2026-06-11-meeting-discussion-with-jon-ngcvvp, 2026-10-15-interview-head-of-marketing-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -42,6 +42,7 @@ Select and adopt an open-source CRM for Janus marketing that can also serve as t
 (Auto-populated by `backlink-sources-to-entities.py`.)
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon|2026-06-11-meeting-discussion-with-jon]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon.md`
 - [[sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp|2026-06-11-meeting-discussion-with-jon-ngcvvp]] — `sources/meetings/2026-06-11-meeting-discussion-with-jon-ngcvvp.md`
+- [[sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital|2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`
 
 ---
 

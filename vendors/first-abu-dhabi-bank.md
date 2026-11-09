@@ -3,7 +3,7 @@ type: vendor
 title: First Abu Dhabi Bank
 slug: first-abu-dhabi-bank
 created: 2026-10-22
-updated: 2026-11-07
+updated: 2026-11-09
 status: active
 confidence: low
 sources: [2026-10-22-offboarding]
@@ -11,7 +11,7 @@ related: []
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 58bbb837124e916b
 ---
 

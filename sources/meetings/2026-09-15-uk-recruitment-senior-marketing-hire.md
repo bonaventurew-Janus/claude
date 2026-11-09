@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:27Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks
 topics: [recruitment, senior marketing hire, remote vs hybrid, uk team location, compensation grading, go-to-market strategy, revenue stream decoupling, dubai tech hub]
 decisions: [hire-senior-marketing-leader-not-analyst, marketing-search-remote-first-hybrid-reserve, marketing-hire-english-articulation-global-experience, uk-poc-team-based-in-london, stay-in-dubai-pursue-tech-hub-compromise]
@@ -27,7 +27,7 @@ original_title: Recruitment UK
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: b5630e808ae43fb5
-digest_body_sha: 46a5cdd3cc3b809d
+digest_body_sha: 42c58cfaa6bb5b3f
 ---
 
 # UK Recruitment and Senior Marketing Hire — 15 Sep 2026
@@ -46,19 +46,53 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 - **Base the UK POC team in London, not the regional cities.** The three UK POC roles will be based in London or within roughly a 40-60 minute commuter radius, rejecting the proposal to also source from Manchester and other major cities. See [[uk-poc-team-based-in-london]].
 - **Stay based in Dubai this year and pursue a tech hub as the fallback.** The company will not decouple from Dubai this year and will instead pursue a tech hub built around the Vacuum Labs engagement, giving both an offshore delivery base and a destination if the team ever has to relocate. Not fully settled. See [[stay-in-dubai-pursue-tech-hub-compromise]].
 
-## By Wed 16 Sep
+## Action items
 
-- [ ] **Approve or amend the proposed UK salary bands.** The head-hunting team cannot make offers or set candidate expectations for the three UK roles until the salary bands are signed off, and these numbers are also the first live test of the new comp grading model. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 15 Sep.
+### By Wed 16 Sep
 
-## This week
+- [ ] **Approve or amend the proposed UK salary bands.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 15 Sep.
+  - Why: Head-hunting for the three UK roles is gated on approved salary bands, and these figures are also the first live output of the new comp grading model.
+  - Definition of done: Bonaventure has confirmed or revised the indicative UK salary numbers back to the Dubai recruitment team.
+  - Depends / related: Depends on the recruiter's grading model and database; related to the comp and grading structure being automated into SSify, already shared with Theresa Wong.
+  - Owner reasoning: Direct request from the recruitment lead asking whether he is comfortable working around those numbers, answered with a first-person commitment to revert later today.
+  - Parent task: UK POC team recruitment
+  - Related existing tasks: UK POC team recruitment, Comp and grading structure
+  - Search terms: salary bands, UK roles, comp grading, SSify
+  - Evidence: **Bonaventure Wong** [29:45]: Let me have a look at it, and then I'll come back to you later today.
 
-- [ ] **Review the marketing candidate's POC brief and return a yes/no.** Andrew Soane is pressing to hire this candidate on resource grounds; a fast verdict either closes that thread or frees the team to run the wider senior search without an open internal argument. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Agree with Theresa Wong how HR will run the senior marketing recruitment.** The hire is contentious because Andrew Soane is expected to resist it, so process ownership has to be clear before candidates are approached rather than after. Owner: Dubai recruitment lead (jdg-cr02 DXB Office room account, most likely Mike L) (not certain).
-- [ ] **Source and present global senior marketing CVs to Bonaventure.** Bonaventure asked for the net to be re-cast remote and wants to see the quality of the global pool before deciding on hybrid terms or interview stages. Owner: Dubai recruitment lead (jdg-cr02 DXB Office room account), with Matt (not certain).
-- Re-open the senior marketing search advertised as fully remote and see what profiles come back before changing anything else. Owner: Dubai recruitment team.
+### This week
+
+- [ ] **Review the marketing candidate's POC brief and return a yes/no.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Andrew Soane is pushing this candidate on resource grounds. A quick verdict from the CEO either closes the thread or clears the way for the wider senior search.
+  - Definition of done: Bonaventure has read the POC brief and given an explicit yes or no to the recruitment team and Andrew.
+  - Depends / related: Depends on the brief being sent to Bonaventure; related to the decision to hire a senior marketing leader rather than an analyst.
+  - Owner reasoning: First-person commitment: Bonaventure asked for the brief to be sent to him and said he would give a fast verdict himself.
+  - Parent task: Senior marketing hire (Marketing)
+  - Related existing tasks: Senior marketing hire search
+  - Search terms: POC brief, marketing candidate, Andrew Soane, candidate review
+  - Evidence: **Bonaventure Wong** [02:27]: And I. I can say yes or no very quickly.
+- [ ] **Agree with Theresa Wong how HR will run the senior marketing recruitment.** Owner: Dubai recruitment lead (jdg-cr02 DXB Office room account, most likely Mike L) (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The senior marketing hire is contentious internally, so HR's role in running the process must be settled before candidates are approached.
+  - Definition of done: Theresa Wong has confirmed what HR manages in this recruitment and the process is agreed with the Dubai recruitment team.
+  - Depends / related: Depends on Theresa Wong; related to the unresolved question of how Andrew Soane participates in interviewing and onboarding.
+  - Owner reasoning: Direct delegation by Bonaventure to the Dubai line, but that line is a shared room account covering two attendees, so the individual owner is not established by the transcript.
+  - Parent task: Senior marketing hire (Marketing)
+  - Related existing tasks: Senior marketing hire search
+  - Search terms: Theresa Wong, recruitment process ownership, senior marketing hire, HR
+  - Evidence: **Bonaventure Wong** [06:52]: Just talk to Teresa and see what she wants to manage this.
+- [ ] **Source and present global senior marketing CVs to Bonaventure.** Owner: Dubai recruitment lead (jdg-cr02 DXB Office room account), with Matt (not certain).
+  - Why: The CEO wants to see what a remote-first global search actually produces before committing to hybrid terms or interview stages.
+  - Definition of done: A screened shortlist of global senior marketing CVs has been presented to Bonaventure.
+  - Depends / related: Depends on Matt and on the agreed search brief; related to the decision to re-cast the search fully remote with a European focus.
+  - Owner reasoning: First-person commitment from the Dubai recruitment line, but the room account covers two attendees so the named individual is inferred rather than confirmed.
+  - Parent task: Senior marketing hire (Marketing)
+  - Related existing tasks: Senior marketing hire search
+  - Search terms: CV shortlist, senior marketing, global remote pool, head hunting
+  - Evidence: **jdg-cr02 DXB Office** [20:43]: I'll speak to Matt about it and we'll get some CVs and we'll show you what they look like globally.
+- Re-open the senior marketing search advertised as fully remote and see what profiles come back before changing anything else. Owner: Dubai recruitment team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - Plan the candidate interview stages around Bonaventure being back in country so the later rounds can be run together on the ground. Owner: Dubai recruitment team.
 
-## Longer horizon
+### Longer horizon
 
 - **Decouple the offering into separately priced revenue streams.** A professional physics-AI subscription, the BIM product and the outcome-based operations model - so buyers can see the value of each instead of only the outcome-based share. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Launch a professional physics-based AI model as a roughly $1,000-per-seat subscription for architects, civil engineers and construction firms within about six months, as a low-touch product that needs no presence in each jurisdiction. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
@@ -67,15 +101,18 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 - Move brand positioning away from proptech and away from a single global Janus Digital brand toward localised country-level positioning under the asset intelligence line. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Stand up the UK delivery team by hiring three London-based roles and training them in Singapore, while onboarding the Vacuum Labs engineers as the basis for a tech hub. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 
-## Context
+## Blockers
+
+- Andrew Soane is expected to resist the senior marketing recruitment because he will see a strong go-to-market hire as duplicating and threatening his own role, which puts the search process at risk until his involvement is defined. Blocks [[andrew-soane]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Head-hunting on the three UK roles cannot proceed on agreed terms until Bonaventure reviews and signs off the indicative salary bands. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - The company's current marketing leadership is agency-side brand and comms by background, while the need at this stage is product marketing and sales or partnership enablement - which is why outputs keep returning as brand, colour and font work rather than go-to-market material.
 - Bonaventure's consistent experience is that the regional candidate pool produces mediocre senior marketing candidates, while opening a role to remote or hybrid working changes the class of candidate available entirely, including stronger people already interviewed at senior level. (Bonaventure Wong)
 - **UK client decision makers.** CTOs, CEOs and funds - are concentrated in London, with Manchester functioning as a satellite and back-office location, so POCs, certification sessions and client meetings will always run from London. (Bonaventure Wong)
 - The UK now has four POCs running and Singapore POCs are also in progress, while the three-person UK delivery team is not yet hired, leaving the CEO personally covering the gap. (Bonaventure Wong)
-- The recruitment team has a compensation grading model, already shown to Theresa Wong the previous week, being used as a test run on the UK roles and intended to be automated into SSify so every job produces comp and grading output without manual work.
-- **Blocked.** Andrew Soane is expected to resist the senior marketing recruitment because he will see a strong go-to-market hire as duplicating and threatening his own role, which puts the search process at risk until his involvement is defined. Blocks [[andrew-soane]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Head-hunting on the three UK roles cannot proceed on agreed terms until Bonaventure reviews and signs off the indicative salary bands. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The recruitment team has a compensation grading model, already shown to Theresa Wong the previous week, being used as a test run on the UK roles and intended to be automated into SSify so every job produces comp and grading output without manual work. (not certain)
 
 ## Open questions
 
@@ -87,6 +124,17 @@ Bonaventure Wong and the Dubai recruitment team reviewed two open hiring tracks.
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2JD52W75BMF5ST99BBXD2NP).
+
+## Topics
+
+- recruitment
+- senior marketing hire
+- remote vs hybrid
+- uk team location
+- compensation grading
+- go-to-market strategy
+- revenue stream decoupling
+- dubai tech hub
 
 ## Related
 

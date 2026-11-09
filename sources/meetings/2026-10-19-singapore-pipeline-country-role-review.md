@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:19:41Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong is pulling the Singapore market back under his own control and proposing that Joyce Woo move to Asia-Pac investor relations and corporate development, but he closed the topic by asking her to think about it rather than deciding it on the call"
 topics: [Keppel, Singapore pipeline, NDA, Airwallex, fundraising, role split, Malaysia, investor relations]
 decisions: [widen-the-singapore-pipeline-and-put-fundraising-first, pursue-resorts-world-for-relationship-not-poc, thailand-office-for-the-tech-team-only]
@@ -35,7 +35,7 @@ meeting_qa_blocked_on: "ambiguous_source, privacy"
 meeting_qa_score: 0.86
 meeting_qa_at: 2026-11-07T13:26:13Z
 meeting_qa_status: awaiting-curator
-digest_body_sha: 724c52635f7507ba
+digest_body_sha: 63fb839a3bf6f64d
 ---
 
 # Singapore Pipeline and Country Role Review — 19 Oct 2026
@@ -55,25 +55,82 @@ The constraint underneath all of it is cash and concentration. The bridge money 
 - **Pursue Resorts World for relationship and Malaysia access, not a POC.** Resorts World is pursued for the relationship and for market access into Malaysia rather than as a POC target. Not fully settled: stated clearly but it sits inside the wider role split that Bonaventure explicitly left open ('it's not something we need to decide now'), and Joyce is still waiting on the one-pager before she can act on it either way. See [[pursue-resorts-world-for-relationship-not-poc]].
 - **Thailand is the tech team's office and nobody relocates there.** Thailand becomes the new office for the tech team, nobody relocates there from the current office, and only the PJ team goes. Not fully settled: relayed by Bonaventure as the outcome of a prior CEO update call rather than taken in this meeting, and the detail of which roles move is thin. See [[thailand-office-for-the-tech-team-only]].
 
-## By Tue 20 Oct
+## Action items
 
-- [ ] **Call Brian at Keppel for a next step or a decision date.** Keppel has not replied for about a week and a half, Jordan says the team is occupied with other things, and Janus needs a go/no-go because Keppel is the lowest-hanging POC in Singapore. Owner: [[joyce-woo|Joyce Woo]]. Due Mon 19 Oct.
-- [ ] **Send Keppel the current NDA and confirm the version with Peter in legal.** The NDA is the slowest step in the Keppel process and Bonaventure wants it off the critical path regardless of whether Keppel's team responds on the commercial question. Owner: [[joyce-woo|Joyce Woo]]. Due Mon 19 Oct.
-- [ ] **Answer the Singapore investor's outstanding questions and push for a close.** Bonaventure named this investor as the biggest live item in the funnel, said the money is specifically to build POCs, and said he can turn any further questions round in under 24 hours. Owner: [[joyce-woo|Joyce Woo]] (not certain). Due Mon 19 Oct.
+### By Tue 20 Oct
 
-## This week
+- [ ] **Call Brian at Keppel for a next step or a decision date.** Owner: [[joyce-woo|Joyce Woo]]. Due Mon 19 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Keppel has been silent for about a week and a half and Bonaventure said Janus cannot keep losing days and weeks when a go/no-go on the Singapore POC is waiting on it.
+  - Definition of done: Brian at Keppel has been spoken to and has given either a next step for Janus or a date for the committee's answer.
+  - Depends / related: Brian at Keppel; the Keppel Real Estate CEO and the legal lead who both have a say; the Keppel NDA task; the Singapore POC decision.
+  - Owner reasoning: First-person commitment by Joyce, made twice ('I will call Brian later on', 'I'll do that'), after Bonaventure pushed for the outreach. She owns the Keppel relationship.
+  - Parent task: Keppel Singapore POC
+  - Related existing tasks: Keppel Singapore Poc, Keppel Poc
+  - Search terms: Keppel, Brian, committee consensus, Singapore POC, go/no-go
+  - Evidence: Joyce Woo: So I will call Brian later on because as I said, I messaged him last week.
+- [ ] **Send Keppel the current NDA and confirm the version with Peter in legal.** Owner: [[joyce-woo|Joyce Woo]]. Due Mon 19 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure said the NDA takes far too long and should be taken off the critical path now, with no harm in sending it while Keppel's team is occupied elsewhere.
+  - Definition of done: Keppel has the current NDA by email, Peter in legal has confirmed it is the latest version, and Keppel has been asked whether they will sign now.
+  - Depends / related: Peter in legal, reachable only by email; Jordan at Keppel; the Keppel Singapore POC.
+  - Owner reasoning: Joyce committed in the first person twice ('I'll do that', 'I'll go back to him') after Bonaventure asked whether they should just work on the NDA and told her to email Peter on legal.
+  - Parent task: Keppel Singapore POC
+  - Related existing tasks: Keppel Singapore Poc
+  - Search terms: Keppel, NDA, Peter, legal, IP ownership
+  - Evidence: Joyce Woo: I'll go back to him and ask him, you know, what about the NDA, you know, whether he wants us to.
+- [ ] **Answer the Singapore investor's outstanding questions and push for a close.** Owner: [[joyce-woo|Joyce Woo]] (not certain). Due Mon 19 Oct. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure said the money from this investor is what pays for the POCs, and that the POCs are what bring the larger investors in; Janus already has the answers to his questions.
+  - Definition of done: The investor has his questions answered and has stated what it would take to get him in; any financials or shareholder request is with Bonaventure.
+  - Depends / related: Bonaventure Wong for the answers and the financials; the investor's China trip; the Singapore one-pager.
+  - Owner reasoning: First-person commitment by Joyce. Confidence is medium only because Fireflies rendered the investor's name inconsistently (heard as Guang, Wong and Guam), so the counterparty on the task is not certain even though the owner is.
+  - Parent task: Capital raising
+  - Related existing tasks: Capital Raising, Janus Fundraising, Three Million Safe Raise
+  - Search terms: investor questions, shareholder, bridge round, financials, Singapore investor
+  - Evidence: Joyce Woo: So let me try and reach out to him today.
 
-- [ ] **Get authorisation from Ann and open a face-to-face with Airwallex Singapore.** Airwallex rejected the UK and Hong Kong accounts within seconds while Singapore passed with no problems, the process is entirely online with no human to appeal to, and Janus cannot route all of its banking through Singapore for tax reasons. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Draft the quarterly investor and market newsletter.** Bonaventure wants an engagement channel that opens discussions without chasing people, and he is already producing an investor update that Joyce can share quietly with regional contacts to seed next year. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 23 Oct.
-- [ ] **Open the Malaysian oil and gas group through its CEO.** Malaysia is one of the markets Janus is opening because Singapore has stalled, and Bonaventure said it may move faster than Singapore; this is the warmest route in that Joyce holds. Owner: [[joyce-woo|Joyce Woo]].
-- [ ] **Send Winston the Singapore one-pager and book the Resorts World introduction.** Resorts World is now being pursued for the relationship and for access to Malaysia rather than as a POC, and the one-pager is the opening piece Joyce has been waiting on. Owner: [[joyce-woo|Joyce Woo]].
-- **Open CapitaLand and Mapletree.** Joyce starts the outreach and Bonaventure works his own connection, both accepting that year-end may push the conversations to January. Owner: [[joyce-woo|Joyce Woo]].
-- **Joyce considers the proposed role change.** Bonaventure asked her to come back on moving to Asia-Pac investor relations and corporate development. Owner: [[joyce-woo|Joyce Woo]].
+### This week
+
+- [ ] **Get authorisation from Ann and open a face-to-face with Airwallex Singapore.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The UK and Hong Kong applications were declined within seconds by an automated filter, Janus cannot book everything through Singapore for tax reasons, and nothing can be resolved by email.
+  - Definition of done: A named Airwallex Singapore contact has met Janus face to face and the cause of the automated UK and Hong Kong rejections is established.
+  - Depends / related: Ann in finance holds the applications and must authorise Joyce; Airwallex Singapore sits in the same WeWork building; Michael's relationship with the Airwallex CTO is the fallback route.
+  - Owner reasoning: Direct delegation from Bonaventure ('talk to Anne and get the email from that person'), accepted by Joyce in the first person ('I'll reach out to Anne'). Joyce is the only person physically near Airwallex's Singapore office.
+  - Parent task: Global entity expansion
+  - Related existing tasks: Airwallex Xero Multi Entity Accounting, Global Entity Expansion, Uk Entity Setup
+  - Search terms: Airwallex, account rejection, UK entity, Hong Kong entity, cash management
+  - Evidence: jdg-cr02 DXB Office: So talk to Anne and get the email from that person and the address, whatever
+- [ ] **Draft the quarterly investor and market newsletter.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 23 Oct.
+  - Why: Bonaventure wants a way to stay in front of prospects and investors that is not a chase, and he is sending an investor update anyway.
+  - Definition of done: A quarterly newsletter draft covering certification, Prime Radiant and the UK and Singapore conversations is written and ready to send to investors and to share with prospects.
+  - Depends / related: Certification programme and Prime Radiant updates; Joyce Woo distributes it quietly to regional contacts.
+  - Owner reasoning: Unambiguous first-person commitment with a stated timeframe; Joyce agreed it was a good idea and will distribute rather than write it.
+  - Related existing tasks: Investor White Paper
+  - Search terms: quarterly newsletter, investor update, certification, Prime Radiant, market update
+  - Evidence: jdg-cr02 DXB Office: Let me put something together this week for newsletter.
+- [ ] **Open the Malaysian oil and gas group through its CEO.** Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bonaventure said Malaysia may move faster than Singapore and asked Joyce to start now because opening a market takes time.
+  - Definition of done: A meeting with the Malaysian oil and gas group's CEO has happened and an introduction to their board in Malaysia is agreed.
+  - Depends / related: The CEO's travel; the Singapore one-pager; the wider Malaysia market-entry effort.
+  - Owner reasoning: First-person commitment by Joyce off her own relationship ('I know her well'), explicitly endorsed by Bonaventure ('let's work on that then').
+  - Parent task: Malaysia market entry
+  - Related existing tasks: Malaysia Market Entry
+  - Search terms: Malaysia, oil and gas group, board introduction, market entry
+  - Evidence: Joyce Woo: I'll reach out to the lady who's the CEO.
+- [ ] **Send Winston the Singapore one-pager and book the Resorts World introduction.** Owner: [[joyce-woo|Joyce Woo]].
+  - Why: Bonaventure reclassified Resorts World as a relationship and market-access account rather than a POC target, and said it could help Janus into Malaysia.
+  - Definition of done: Winston has the one-pager and an introduction call or meeting with Resorts World is booked, framed as relationship and market access.
+  - Depends / related: The Singapore one-pager held up with Emma; Winston; Resorts World Sentosa; the Malaysia opening that Resorts World could help with.
+  - Owner reasoning: First-person commitment by Joyce, who raised it herself and holds the Winston relationship.
+  - Parent task: Singapore market entry
+  - Related existing tasks: Singapore Market Entry, Investment One Pager
+  - Search terms: Resorts World, Winston, Singapore one-pager, introduction call
+  - Evidence: Joyce Woo: I actually am waiting for the one pager to send to Winston and then I'm going to reach out to him
+- **Open CapitaLand and Mapletree.** Joyce starts the outreach and Bonaventure works his own connection, both accepting that year-end may push the conversations to January. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- **Joyce considers the proposed role change.** Bonaventure asked her to come back on moving to Asia-Pac investor relations and corporate development. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - **Endura senior partner meeting tomorrow at 5:30.** The other senior partner, formerly head of Morgan Stanley for Korea, is in town and meets Bonaventure outside the office. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Hong Kong trip replaces Beijing.** Bonaventure meets ESR and George Taylor there and will introduce Joyce for the regional conversation. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Keep the oil terminal and PHG warm.** David will flag any movement on the terminal and Elton is back in town this week. Owner: [[joyce-woo|Joyce Woo]].
+- **Keep the oil terminal and PHG warm.** David will flag any movement on the terminal and Elton is back in town this week. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - **Bonaventure takes Singapore directly.** He would run the market himself for a month or so and carry it on his own P&L, so the board sees one person accountable for landing a POC. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Joyce moves to Asia-Pac investor relations and corporate development.** Cross-border origination and regional investor management rather than on-the-ground Singapore delivery, with William as the European counterpart. Owner: [[joyce-woo|Joyce Woo]]. Horizon: quarter.
@@ -83,14 +140,15 @@ The constraint underneath all of it is cash and concentration. The bridge money 
 - **Build business continuity across regions.** With the Middle East dead and the UK shut until the new year, the company needs markets that can carry it if one stalls.
 - **Standing quarterly newsletter as the engagement channel.** Share certification and Prime Radiant progress with investors and prospects instead of chasing them. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 
-## Context
+## Blockers
 
-- **Keppel.** Joyce calls Brian today and pushes the current NDA through Peter in legal, after Bonaventure dropped his push for a face-to-face and accepted Joyce's committee-consensus reading.
-- **Pipeline widens past Keppel.** CapitaLand, Mapletree and a Malaysian oil and gas group get opened now, accepting that year-end may push them to January.
-- **Role split left open.** Bonaventure would take Singapore and its P&L and Joyce would take Asia-Pac investor relations and corporate development, but he asked her to think about it rather than decide.
-- **Fundraising named the top priority over the POC.** The bridge money exists to build POCs and the POCs are what bring the larger investors in.
-- **Airwallex.** Joyce gets authorisation from Ann and opens a face-to-face in Singapore about the UK and Hong Kong accounts that were auto-declined in seconds.
-- **Quarterly newsletter.** Bonaventure drafts it this week covering certification, Prime Radiant and the live UK and Singapore conversations.
+- **Keppel has gone quiet for about a week and a half.** Jordan says the team is occupied with other things, so neither the NDA nor the go/no-go on the POC can move. Blocks [[keppel-singapore-poc]]. Owner: [[joyce-woo|Joyce Woo]].
+- The Singapore one-pager is not ready, so Joyce cannot send it to Winston for the Resorts World introduction or use it with the investor prospects; she is waiting for Emma to come back. Blocks [[singapore-market-entry]].
+- Joyce cannot approach Airwallex about the rejected UK and Hong Kong accounts until Ann in finance authorises her, because Airwallex does not know who she is and the whole process has been done online. Owner: [[joyce-woo|Joyce Woo]].
+- Janus needs the bridge money to build the POCs, and the POCs are what bring the larger investors in, so cash is the binding constraint on the Singapore and UK pushes. Blocks [[capital-raising]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
 - **Keppel's silence is governance, not a no.** Brian is not the sole decision maker, the Keppel Real Estate CEO and the legal lead both have a say, and the committee is still trying to reach consensus. (Joyce Woo)
 - **The NDA is sticky because the commercial model changed, not the relationship.** Janus now builds features on its own IP and must own the methodology, which was not the case under the earlier arrangement. (Bonaventure Wong)
 - **Airwallex auto-declined the UK and Hong Kong entities in seconds.** Singapore passed with no problems, so this was a rule set firing, not a bank or KYC judgement. (Bonaventure Wong)
@@ -99,6 +157,22 @@ The constraint underneath all of it is cash and concentration. The bridge money 
 - **Three of four regions are shut at once.** The Middle East is dead for now, the UK is out until after Christmas, and Singapore is stuck, leaving no market able to carry the quarter. (Bonaventure Wong)
 - **Resorts World is a flagship, not a portfolio.** One operation with limited adaptability, valuable for Singapore credibility and as a route into Malaysia. (Bonaventure Wong, not certain)
 - **The oil terminal is pre-roadmap.** They are only now formulating their digital transformation plan, so nothing can be confirmed soon, but it is not a no. (Joyce Woo)
+
+## Open questions
+
+- Why did Airwallex reject the UK and Hong Kong account applications within seconds when the Singapore entity was approved without problems? (Bonaventure Wong)
+- Should the Singapore country role and the Asia-Pac investor relations and corporate development role be split, with the CEO taking Singapore directly? (Bonaventure Wong)
+- Would moving the delivery team to Singapore in November actually accelerate a POC, or should the team go to the UK instead? (Bonaventure Wong)
+- Is Malaysia a faster route to a first POC than Singapore, and should it take priority for the CEO's time and the delivery team? (Bonaventure Wong)
+
+## Context
+
+- **Keppel.** Joyce calls Brian today and pushes the current NDA through Peter in legal, after Bonaventure dropped his push for a face-to-face and accepted Joyce's committee-consensus reading.
+- **Pipeline widens past Keppel.** CapitaLand, Mapletree and a Malaysian oil and gas group get opened now, accepting that year-end may push them to January.
+- **Role split left open.** Bonaventure would take Singapore and its P&L and Joyce would take Asia-Pac investor relations and corporate development, but he asked her to think about it rather than decide.
+- **Fundraising named the top priority over the POC.** The bridge money exists to build POCs and the POCs are what bring the larger investors in.
+- **Airwallex.** Joyce gets authorisation from Ann and opens a face-to-face in Singapore about the UK and Hong Kong accounts that were auto-declined in seconds.
+- **Quarterly newsletter.** Bonaventure drafts it this week covering certification, Prime Radiant and the live UK and Singapore conversations.
 - **How hard should Janus push Keppel now: escalate to a face-to-face, or let Keppel's internal committee run its course?**
   - Bonaventure Wong: Keppel is deferring, Janus cannot keep losing days and weeks, and a face-to-face is needed to force a yes or a no. The sticking point is commercial and contractual, not relational, so somebody has to be made to decide. (01:37, 06:21, 06:24, 08:15)
   - Joyce Woo: It is not a deferral, it is how Keppel and Singapore corporates work. Brian is constrained, the Real Estate CEO and the legal lead both have a say, and the committee is trying to reach consensus. The options Janus gave them are clear, they have not said no, and a face-to-face is not necessary. (06:26, 06:32, 07:22, 08:23)
@@ -111,21 +185,21 @@ The constraint underneath all of it is cash and concentration. The bridge money 
   - Bonaventure Wong: It should not happen: Singapore and UK regulation are closely aligned and KYC and AML are straightforward. He wondered whether the group looks wrongly linked or unlinked, whether being an AI company or being based in Dubai triggers it, and whether the single nominee director is the problem because a minimum of two may be required. (38:47, 40:31, 41:10, 41:21, 41:45)
   - Joyce Woo: The jurisdictions are regulated differently and an automated rule set is auto-denying certain applications; it is not about being an AI company. She rejected the nominee director theory as something that should not matter, and was surprised the application failed within seconds. (39:01, 40:20, 40:36, 41:39)
   - Not settled: Both agreed the next step is a face-to-face with Airwallex in Singapore to find out, with Michael's relationship with their CTO as a second route; the cause is still unknown.
-- **Blocked: Keppel has gone quiet for about a week and a half.** Jordan says the team is occupied with other things, so neither the NDA nor the go/no-go on the POC can move. Blocks [[keppel-singapore-poc]]. Owner: [[joyce-woo|Joyce Woo]].
-- **Blocked.** The Singapore one-pager is not ready, so Joyce cannot send it to Winston for the Resorts World introduction or use it with the investor prospects; she is waiting for Emma to come back. Blocks [[singapore-market-entry]].
-- **Blocked.** Joyce cannot approach Airwallex about the rejected UK and Hong Kong accounts until Ann in finance authorises her, because Airwallex does not know who she is and the whole process has been done online. Owner: [[joyce-woo|Joyce Woo]].
-- **Blocked.** Janus needs the bridge money to build the POCs, and the POCs are what bring the larger investors in, so cash is the binding constraint on the Singapore and UK pushes. Blocks [[capital-raising]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-
-## Open questions
-
-- Why did Airwallex reject the UK and Hong Kong account applications within seconds when the Singapore entity was approved without problems? (Bonaventure Wong)
-- Should the Singapore country role and the Asia-Pac investor relations and corporate development role be split, with the CEO taking Singapore directly? (Bonaventure Wong)
-- Would moving the delivery team to Singapore in November actually accelerate a POC, or should the team go to the UK instead? (Bonaventure Wong)
-- Is Malaysia a faster route to a first POC than Singapore, and should it take priority for the CEO's time and the delivery team? (Bonaventure Wong)
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M598DBSNPWR2E1CEDDBTXT01).
+
+## Topics
+
+- Keppel
+- Singapore pipeline
+- NDA
+- Airwallex
+- fundraising
+- role split
+- Malaysia
+- investor relations
 
 ## Related
 
@@ -166,18 +240,3 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - [[citadel-corporate-services]] — provides the nominee director whose single-director status Bonaventure suspected in the Airwallex rejection
 - [[slack]] — external legal counsel has no Slack access, so NDA correspondence has to go by email
 - [[prime-radiant]] — the subject of the town hall Bonaventure went to straight after the call and content for the quarterly newsletter
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.86
-- Rationale: The digest and meeting note are thorough and accurate against the full 1,595-line transcript. People bindings are correct and appropriately cautious (jdg-cr02 attributed to Bonaventure with strong contextual evidence; 'Andrew' correctly left unbound given multiple same-name people pages). The role-split topic is correctly recorded as an unresolved position/long-horizon item rather than a manufactured decision, which the vault confirms: the matching decision page was only actually decided a week later (2026-10-26) and should be enriched with this meeting as its origin discussion. The audience classification deserves a human privacy-policy review rather than an automatic change.
-- Transcript coverage: full
-- Applied:
-  - linked decisions/bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev.md to sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md
-- Recommended knowledge updates:
-  - enrich_existing: decisions/bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev (0.9)
-- Rejected noise:
-  - decision: Correctly has no dedicated decision page. It duplicates the action item 'Send Keppel the current NDA and confirm the version with Peter in legal' (same owner, same content) and is an operational step, not a durable choice that closes an option. The meeting note already covers it as a bullet in Decisions and directions without a wikilinked page, which is the right call.
-- Review required:
-  - privacy: sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md - audience: ceo-only is justified by the parser citing capital raising, board reporting, a proposed reassignment of Joyce Woo, and a disparaging remark about 'Andrew.' On inspection: the disparaging remark ('spending money on Andrew, which pisses me off... I should have got rid of him right away') is correctly NOT reproduced anywhere in the published note body, so there is no standalone personal-sensitive content actually exposed in the note; the proposed Joyce role change is routine management discussion that the vault itself later published at audience: department in decisions/bonaventure-takes-singapore-joyce-moves-to-ir-and-corp-dev.md, which covers the same reassignment plus board pressure and capital-raising detail; and capital-raising/board mentions are treated as ordinary company strategy content elsewhere in the vault. Per the owner's directive that company work stays department-visible and only standalone personal-sensitive artifacts go private, ceo-only reads as broader than necessary for this note's actual content. However, ceo-only is also the vault's dominant pattern for this class of meeting (85 of 325 meeting notes are ceo-only, including plain CTO updates and CEO roundtables with no obvious personal sensitivity), so this may be a systemic classification habit rather than a one-off error specific to this meeting. Promoting audience from a restricted level to department is outside this QA pass's authority (no private-to-department promotion) — flagging for a curator or policy owner to decide whether ceo-only should be narrowed vault-wide or confirmed as intentional.
-  - ambiguous_source: people/andrew-endura.md - The unbound 'Andrew' in this meeting (opens investor/market doors, described as someone Janus pays and Bonaventure is frustrated about and 'can't repurpose,' linked to 'the partner of Indoor' i.e. likely Endura) most plausibly matches people/andrew-endura.md (external Endura partner already documented as opening markets and introducing LPs to Janus). No surname is spoken in this transcript and the vault holds at least five other Andrews (andrew-soane the internal CMO, andrew-hawkyard, andrew-pag, andrew-mtr, andrew-hockyard), so the parser correctly left this mention unbound rather than guessing. No merge is recommended from this meeting alone; noting the likely match for a future pass with corroborating evidence.

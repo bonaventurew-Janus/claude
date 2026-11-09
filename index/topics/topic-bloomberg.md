@@ -32,5 +32,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
+- [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
 - [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13

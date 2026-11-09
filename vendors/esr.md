@@ -6,7 +6,7 @@ created: 2026-11-02
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-02-ceo-roundtable, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-29-chat, 2026-10-19-singapore-pipeline-country-role-review]
+sources: [2026-11-02-ceo-roundtable, 2026-10-29-interview-country-head-of-commercial-singapore-janus-digital, 2026-10-29-chat, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-12-singapore-update-oman-deal-investor-pipeline]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -37,6 +37,7 @@ stub_fill_body_sha: 079cbcc1d75cf0e4
 - [[sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital|2026-10-29-interview-country-head-of-commercial-singapore-janus-digital]] — `sources/meetings/2026-10-29-interview-country-head-of-commercial-singapore-janus-digital.md`
 - [[sources/meetings/2026-10-29-chat|2026-10-29-chat]] — `sources/meetings/2026-10-29-chat.md`
 - [[sources/meetings/2026-10-19-singapore-pipeline-country-role-review|2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`
+- [[sources/meetings/2026-10-12-singapore-update-oman-deal-investor-pipeline|2026-10-12-singapore-update-oman-deal-investor-pipeline]] — `sources/meetings/2026-10-12-singapore-update-oman-deal-investor-pipeline.md`
 
 ---
 

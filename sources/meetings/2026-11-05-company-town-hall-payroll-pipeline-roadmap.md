@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T05:28:45Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Salaries are late because the company's funds are frozen behind a bank's internal review, and leadership is arranging bridge financing to cover people until it clears; the review has asked nothing for two weeks and the Hong Kong Inland Revenue has not replied"
 topics: [payroll, bridge financing, poc pipeline, product roadmap, uk market entry, singapore, hiring, business continuity]
 decisions: [decouple-janus-digital-stack-into-standalone-products, thailand-as-fallback-base-for-staff]
@@ -37,7 +37,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.74
 reparse_requested: people-labels
-digest_body_sha: 0c9765ba8501eb8b
+digest_body_sha: 7a7df75b6fa75c61
 ---
 
 # Company Town Hall on Payroll, Pipeline and Roadmap — 5 Nov 2026
@@ -55,18 +55,34 @@ The town hall also played an AI-made roadmap video setting out the decoupling of
 - **Decouple the Janus Digital stack so every part earns on its own.** Janus Digital is splitting its single building-technology stack into separately priced parts - design, construction and operations applications sitting on a shared platform with Prime Radiant underneath - instead of selling one bundled stack. Not fully settled: presented as a finished roadmap in a recorded video rather than argued in the room, and every voice in this recording sits under one unverified shared room label, so no owner can be bound. See [[decouple-janus-digital-stack-into-standalone-products]].
 - **Thailand is the fallback base for staff if the regional situation worsens.** If geopolitical conditions in the current region deteriorate, staff will be relocated to Thailand, which was already on the plan as a startup location. Not fully settled: stated as a contingency with no trigger, date, owner or legal check behind it, and the speaker could not be identified. See [[thailand-as-fallback-base-for-staff]].
 
-## This week
+## Action items
+
+### This week
 
 - **Bridge financing for salaries.** Leadership is chasing a bridge facility so people can be paid before the account review clears. Owner: the team.
 - **Private equity discussion tomorrow.** The conversation with the 60 billion private equity group runs the day after the town hall. Owner: the team.
 - **New faces across teams.** A new AI team member started this week, a Singapore joiner starts next week, a head of marketing arrives within a fortnight, another start lands in January, and a BIM modeller is being recruited. Owner: the team.
 
-## Longer horizon
+### Longer horizon
 
 - **UK as the European market.** Entry is targeted for the second quarter of next year, with estate and family-office meetings already lined up. Horizon: quarter.
 - **Singapore PoCs restart after the funding block.** The Singapore programme resumes as soon as account access returns. Horizon: weeks.
 - **Internal applications become products.** The staff application and the partner certification product are being taken to market under the platform. Horizon: year.
 - **Prime Radiant as the commercial base layer.** The knowledge bank is positioned as the foundation every product is grounded on. Horizon: year.
+
+## Blockers
+
+- The company's funds are frozen behind a bank's internal review, so salaries cannot be paid until the review completes.
+- The Hong Kong Inland Revenue has not replied, and the salary matter was expected to clear on that reply.
+- Steve has returned to the United States for personal reasons and will not come back, leaving the deal he was handling without a named owner.
+- All four voices in this recording share the single room account label jdg-cr03 DXB Office, so nothing said in this town hall can be attributed to a named person and the Fireflies speaker vocabulary needs cleanup before the next town hall.
+
+## Findings
+
+- **Payroll is blocked by account access, not cash.** The money is in the account but a bank's internal review has withheld access for about a month, and the reviewer has asked nothing for two weeks.
+- **No client walked away during the squeeze.** Every client stayed, and some offered buildings to work in. (not certain)
+- **Reaching the owner opens the portfolio.** The new PoC counterparty sits inside a hotel group whose ownership chain reaches an airline and a Japanese hotel portfolio. (not certain)
+- **Brand video is now an in-house AI job.** The roadmap film, voiceover included, was produced internally with AI tools rather than by an agency. (not certain)
 
 ## Context
 
@@ -76,14 +92,6 @@ The town hall also played an AI-made roadmap video setting out the decoupling of
 - **Market sequence.** Singapore PoCs restart as soon as account access returns, with the UK opening as the European market in the second quarter of next year.
 - **Product roadmap.** The stack is being decoupled into design, construction and operations products over a shared platform with Prime Radiant underneath, shown in an AI-made video.
 - **Team.** A head of marketing, two new joiners and a January start were announced, a BIM modeller is being recruited, and Steve has left and will not return.
-- **Payroll is blocked by account access, not cash.** The money is in the account but a bank's internal review has withheld access for about a month, and the reviewer has asked nothing for two weeks.
-- **No client walked away during the squeeze.** Every client stayed, and some offered buildings to work in.
-- **Reaching the owner opens the portfolio.** The new PoC counterparty sits inside a hotel group whose ownership chain reaches an airline and a Japanese hotel portfolio.
-- **Brand video is now an in-house AI job.** The roadmap film, voiceover included, was produced internally with AI tools rather than by an agency.
-- **Blocked.** The company's funds are frozen behind a bank's internal review, so salaries cannot be paid until the review completes.
-- **Blocked.** The Hong Kong Inland Revenue has not replied, and the salary matter was expected to clear on that reply.
-- **Blocked.** Steve has returned to the United States for personal reasons and will not come back, leaving the deal he was handling without a named owner.
-- **Blocked.** All four voices in this recording share the single room account label jdg-cr03 DXB Office, so nothing said in this town hall can be attributed to a named person and the Fireflies speaker vocabulary needs cleanup before the next town hall.
 
 ## Fact-check
 
@@ -106,6 +114,17 @@ Claims from the meeting and the open questions it raised, checked against primar
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6N33JGG5TK1Z07HWKT03G95).
+
+## Topics
+
+- payroll
+- bridge financing
+- poc pipeline
+- product roadmap
+- uk market entry
+- singapore
+- hiring
+- business continuity
 
 ## Related
 
@@ -142,25 +161,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email c_188b6tkvn9rfeg7hm71ojgmqkef5e@resource.calendar.google.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.74
-- Rationale: The digest and note are accurate and the people-binding discipline is correctly conservative: every voice in this 58-minute recording sits under the single unverified shared label 'jdg-cr03 DXB Office', and the parser/applier correctly left every decision, finding, blocker and action item unbound (owner_slug/decided_by_slug/stated_by_slug all null) rather than guessing. One high-stakes binding risk was left open rather than flagged: the blocker 'Steve has returned to the United States... and will not come back' names only a first name, and the vault tracks at least two distinct Steves (Steve Gray, Chief Platform Officer, and Steve Monaghan, a CFO candidate), so this departure must not be silently linked to either without confirmation. Separately, the new roadmap decision substantially restates an existing 2026-09-28 unbundling decision under new layer names, two existing architecture concepts (federation-of-models, physics-first-model) were never linked despite being directly restated in the video, and one strong lesson-worthy liquidity pattern was left unpromoted. These are safe, bounded enrichment/review items, not grounds for reject.
-- Transcript coverage: partial
-- Recommended knowledge updates:
-  - enrich_existing: decisions/decouple-janus-digital-stack-into-standalone-products (0.7)
-  - enrich_existing: decisions/unbundle-janus-digital-into-three-priced-layers (0.6)
-  - enrich_existing: concepts/federation-of-models (0.65)
-  - enrich_existing: concepts/physics-first-model (0.6)
-  - enrich_existing: vendors/ihg (0.5)
-  - create_candidate: lessons/treat-account-access-not-balance-as-the-binding-liquidity-constraint (0.65)
-  - enrich_existing: concepts/ai-native-methodology (0.5)
-  - create_candidate: questions/what-visa-routes-allow-relocating-staff-to-thailand-at-short-notice (0.5)
-  - link_only: decisions/thailand-as-fallback-base-for-staff (0.5)
-  - enrich_existing: lessons/pre-built-second-jurisdiction-turns-a-crisis-into-a-relocation (0.45)
-- Rejected noise:
-  - question: This is a detail of the live payroll blocker, not a durable unknown that outlives the incident. Keep it inside the blocker; do not create a questions/ page from it, consistent with the parser's own rejection of 'when will the bank release the funds' as a restated blocker rather than a question.
-- Review required:
-  - person_merge: people/steve-gray.md, people/steve-g.md, people/steve-grey.md, people/steve-monaghan.md - The meeting reports that 'Steve' has returned to the US for personal reasons and will not come back, leaving a deal without an owner, spoken by an unverified shared-label voice with only a first name given, no surname. The vault tracks at least two distinct Steves relevant to the company: Steve Gray (Chief Platform Officer, already an unresolved three-way identity cluster across steve-g.md/steve-gray.md/steve-grey.md per a prior QA pass) and Steve Monaghan (a CFO candidate, Tokyo-based, not yet a confirmed hire as of his own page). This is exactly the first-name-only, multi-candidate pattern the people-binding check exists to catch (per the Andrew Hawkyard/Andrew Soane precedent): do not link this departure to any of these pages, enrich any of their content, or treat 'the deal he was handling' as belonging to a specific named person until a human confirms which Steve (if either) this refers to.
-  - privacy: sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md - The meeting covers payroll disruption, bridge financing under negotiation, and a named individual's departure for stated personal reasons. The parser's own sensitivity_note flags this as already said to the whole company but worth confirming before any wider circulation (e.g. investor-facing or external pulse/lesson material derived from this meeting).

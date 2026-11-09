@@ -29,8 +29,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/buyer-comprehension-beats-category-buzzwords-564aa1|Pick the word the buyer understands, not the word the market is using]] · observed · 2026-09-01
+- [[lessons/buyer-comprehension-beats-category-buzzwords|Pick the word the buyer understands, not the word the market is using]] · observed · 2026-09-01
 - [[lessons/buyer-comprehension-beats-category-buzzwords|Pick the word the buyer understands, not the word the market is using]] · observed · 2026-09-01
 - [[lessons/positioning-vocabulary-from-buyer-comprehension|Pick positioning vocabulary from buyer comprehension, not industry trend]] · observed · 2026-09-01
-- [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation-0d1ef7|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09
+- [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09
 - [[lessons/agentic-ai-into-services-incumbents-is-an-economics-negotiation|Selling agentic AI into a services incumbent is an economics negotiation, not a technology one]] · observed · 2026-04-09

@@ -3,7 +3,7 @@ type: person
 title: Elton Pag
 slug: elton-pag
 created: 2026-09-08
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-09-09-pag-singapore-poc-process-next-steps, 2026-09-08-pag-real-a
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 23d0834b663c0a8c
 ---
 

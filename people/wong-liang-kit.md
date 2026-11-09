@@ -3,7 +3,7 @@ type: person
 title: Wong Liang Kit
 slug: wong-liang-kit
 created: 2026-06-29
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-trans
 related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 77b653985bb6e0a9
 ---
 

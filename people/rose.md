@@ -3,7 +3,7 @@ type: person
 title: Rose
 slug: rose
 created: 2026-04-27
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -11,7 +11,7 @@ sources: [2026-07-10-finance-budget-entity-structure-review, 2026-04-27-marketin
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 0244fa2019c3ccfb
 ---
 

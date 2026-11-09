@@ -38,6 +38,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/audit-existing-licence-entitlements-before-buying-tools-4d21cb|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
+- [[lessons/audit-existing-licence-entitlements-before-buying-tools|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
 - [[lessons/audit-existing-licence-entitlements-before-buying-tools|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
 - [[lessons/multi-hop-reseller-chains-break-escalation|Multi-hop reseller chains leave Janus with no escalation path]] · observed · 2026-04-27

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:25:45Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Janus Digital will approach the Singapore Institute of Technology with a purpose-written proposal rather than its standard introductory deck, and will work SIT first before opening the National University of Singapore through Winston, the contact who brought both leads in"
 topics: [Singapore Institute of Technology, NUS, university partnership, living lab, certification, talent pipeline, Prime Radiant, BDO]
 decisions: [approach-sit-alongside-nus-as-the-first-universities, write-the-sit-proposal-before-opening-nus, write-a-bespoke-sit-brief-not-the-standard-deck, lead-the-university-offer-with-a-living-lab, give-university-students-the-certification-free, keep-prime-radiant-internal-until-commercialised]
@@ -31,8 +31,8 @@ people_binding_sha: 4293f377537d17f0
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
-digest_body_sha: 5d16ae4137cee71f
 related: [singapore-institute-of-technology]
+digest_body_sha: 46d442693d988f6f
 ---
 
 # SIT and NUS University Partnership Strategy — 16 Oct 2026
@@ -54,20 +54,60 @@ The case for universities is not revenue. One campus is one operator and will ne
 - **Give university students the Janus certification free rather than charging.** Janus Digital will not charge SIT students for certification: it gives the certification and a real building to practise on, and takes the value back in branding, talent and product feedback. Not fully settled: stated by the CEO voice with no pushback, but the certification side had not agreed what is being certified, so the pricing has not been tested against a defined product. See [[give-university-students-the-certification-free]].
 - **Keep Prime Radiant internal and lead external conversations with the buildings work.** Prime Radiant stays internal with Endura as the only external exception, so the BDO conversation, and any other partner conversation, opens with the asset and buildings work and keeps Prime Radiant back until it is commercialised. See [[keep-prime-radiant-internal-until-commercialised]].
 
-## This week
+## Action items
 
-- [ ] **Draft the SIT collaboration proposal for Winston.** Winston cannot approach SIT without something written: he asked for an introductory deck, and the standard deck does not say what Janus wants out of the collaboration. Owner: not confirmed.
-- [ ] **Send the university proposition brief to the Singapore team.** Joyce is writing the SIT proposal and the structured proposition, including the research output Bonaventure read out live on the call, sits with him rather than with her. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- [ ] **Collect SIT's current curriculum and programme lengths.** Nothing in the certification can be designed until the team knows what SIT already teaches: what students are certified on, how deep to go on AI, and how long the track should run all depend on it. Owner: not confirmed.
-- [ ] **Arrange the first online call with the NUS professors through Winston.** The NUS professors are ready to talk now and Winston's relationship there is stronger than at SIT, so the risk of sequencing SIT first is losing the NUS opening while the proposal is being written. Owner: not confirmed.
-- [ ] **Send the Business Times write-up of the BDO AI-framework event.** Bonaventure asked what BDO is actually advising family offices on, and the write-up plus Joyce's notes are the only evidence Janus has on how far BDO's framework has got. Owner: not confirmed.
+### This week
+
+- [ ] **Draft the SIT collaboration proposal for Winston.** Owner: not confirmed.
+  - Why: Winston asked for an introductory deck before he approaches SIT, and the standard deck does not explain what Janus Digital wants out of the collaboration. The meeting agreed to write a bespoke brief instead.
+  - Definition of done: A written SIT proposal covering the living lab, certification, talent track and applied research is with Winston, and Winston has given his read on whether it works as the opening pitch.
+  - Depends / related: Bonaventure Wong's own brief feeds into it; Winston makes the introduction; the certification material Emma McCall and Michael present on Monday; it precedes the first NUS call.
+  - Owner reasoning: A first-person commitment from the Joyce Woo label - let's work on the proposal for SIT first, and I'll talk to Winston once we send him what we put together - and Joyce owns both the Winston relationship and, per the role split read out at 44:15, the Singapore relationship. The Fireflies label Joyce Woo carries more than one Janus voice, so the binding rests on the content rather than the label.
+  - Parent task: Singapore university partnerships (SIT and NUS)
+  - Related existing tasks: Certification Programme, Singapore Market Entry
+  - Search terms: SIT, Singapore Institute of Technology, Winston, university proposal, living lab
+  - Evidence: Joyce Woo: So maybe let's work on the proposal for SIT first and then once that's done
+- [ ] **Send the university proposition brief to the Singapore team.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: The structured university proposition, including the research output read out live in the meeting, sits with Bonaventure, while Joyce is the one writing the proposal Winston takes to SIT.
+  - Definition of done: Joyce has Bonaventure's written brief and its content is reflected in the SIT proposal that goes to Winston.
+  - Depends / related: Feeds Joyce Woo's SIT proposal; draws on the Prime Radiant research output read out between 38:40 and 47:14.
+  - Owner reasoning: A first-person commitment from the Dubai room account, on the voice that chaired the meeting, read out the Prime Radiant research and was referred to in the third person as Bonaventure by the other side at 18:45. The same room label also carried a second voice addressed as Mike, so the binding is on content, not on the label.
+  - Parent task: Singapore university partnerships (SIT and NUS)
+  - Related existing tasks: Prime Radiant
+  - Search terms: SIT brief, university proposition, living lab, Winston, IWSP
+  - Evidence: jdg-cr02 DXB Office: I'll send my, my brief across as well and then let them let her go and pitch
+- [ ] **Collect SIT's current curriculum and programme lengths.** Owner: not confirmed.
+  - Why: The meeting could not answer what students would be certified on or how long the track should run, and both answers depend on reading SIT's current curriculum first.
+  - Definition of done: SIT's curriculum and programme-length detail for the relevant disciplines, including whether AI in building technology is taught, is held by the Singapore team and shared with the certification track.
+  - Depends / related: Gated on SIT agreeing to talk via Winston; feeds Emma McCall's certification design and the open question on certification scope.
+  - Owner reasoning: Delegated by name - the speaker addresses Joyce directly - so the assignee is Joyce Woo even though the Fireflies label on the asking voice is also Joyce Woo, which is itself evidence that the label is shared. It is gated on SIT showing interest first.
+  - Parent task: Singapore university partnerships (SIT and NUS)
+  - Related existing tasks: Certification Programme, Learning Tracks Certification Programme
+  - Search terms: SIT curriculum, programme length, certification scope, Singapore Institute of Technology
+  - Evidence: Joyce Woo: It would be really helpful, Joyce, once we got, if we get the green light
+- [ ] **Arrange the first online call with the NUS professors through Winston.** Owner: not confirmed.
+  - Why: NUS is the readier of the two universities and Winston's relationship there is the stronger one, so the decision to do SIT first only works if the NUS call follows quickly.
+  - Definition of done: A first online call with the NUS professors is in the calendar with Joyce fronting it, after Winston has read the SIT material.
+  - Depends / related: Follows the SIT proposal and Winston's feedback; the meeting agreed first contact is online rather than held for Bonaventure's travel.
+  - Owner reasoning: Proposed in the first person by the voice that holds the Winston relationship and owns the Singapore relationship in the role split. The Fireflies label is shared, so the binding is on content rather than the label.
+  - Parent task: Singapore university partnerships (SIT and NUS)
+  - Related existing tasks: Singapore Market Entry
+  - Search terms: NUS, National University of Singapore, Winston, first call, professors
+  - Evidence: Joyce Woo: see whether we can arrange for at least a first call, you know, slash meeting with the NUS folks
+- [ ] **Send the Business Times write-up of the BDO AI-framework event.** Owner: not confirmed.
+  - Why: BDO is building an AI framework for the family offices it serves and may be a partner or a competitor; the write-up is the first hard evidence Janus would hold on it.
+  - Definition of done: Bonaventure has the Business Times write-up and Joyce's summary of what BDO's AI framework is and who it serves.
+  - Depends / related: Joyce's follow-up with Gerard at BDO; feeds the open question on whether BDO's framework is LLM-agnostic.
+  - Owner reasoning: A first-person commitment from the voice giving a first-hand account of attending the BDO event and following up with Gerard the next day, which is Joyce's own thread. The Fireflies label is shared, so the binding is on content.
+  - Search terms: BDO, Business Times, family offices, AI framework, Gerard
+  - Evidence: Joyce Woo: I'll send you the write up.
 - **Monday's certification and Prime Radiant showcase.** Emma and Michael present the last couple of months of work, which sets the tone for the university learning pitch. Owner: Emma McCall and Michael (named by first name only).
 - **Start the university meetings online.** The first SIT and NUS conversations go ahead without waiting for Bonaventure's next Singapore trip. Owner: not confirmed.
 - **Resorts World Sentosa is still unscheduled.** Winston's other introduction is waiting on Janus to set a meeting date. Owner: not confirmed.
 - **Pick the BDO thread back up after Monday.** Joyce goes deeper with Bonaventure once the Prime Radiant presentation has landed. Owner: not confirmed.
 - **Korean market meeting on Monday.** Andrew Hawkyard's partner, a former head of the Korea business, is interested enough to onboard Janus as a pilot test. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - **A repeatable university playbook.** If SIT and NUS work, the same living-lab-plus-certification model applies to any university in any market. Horizon: year.
 - **Register as an IWSP host.** Two or three defined placement roles on the eight-month programme, led by HR, converting the best students into graduate research. Horizon: quarter.
@@ -77,6 +117,32 @@ The case for universities is not revenue. One campus is one operator and will ne
 - **A Prime Radiant for each individual career.** Capture students early by persona and connect how careers grow across companies and countries.
 - **One brain across every function.** Prime Radiant has to serve HR, marketing, certification and BIM together rather than as separate brains.
 
+## Blockers
+
+- **Winston will not approach SIT without a written introduction.** He asked for an introductory deck explaining what the collaboration is for before he pitches. Owner: not confirmed.
+- **Certification scope is stuck until SIT's curriculum is in hand.** What students are certified on and how long the track runs both wait on it. Owner: not confirmed.
+- Janus has not been able to get an NDA past Keppel, which the CEO cited as what the partner relationship has taught the team so far.
+
+## Findings
+
+- **Universities buy nothing at scale.** One campus is one operator, so the return is branding, talent and a safe test lab, not rollout revenue.
+- **The student channel has a precedent.** A CAD/CAM vendor trained London College of Fashion students on installed equipment and they carried the certification into employers.
+- **SIT's campus is already optimised.** Punggol is super-low-energy and Green Mark Platinum, so the savings headroom is smaller than in a typical commercial asset. (not certain)
+- **Janus employs no building engineers.** The engineers belong to the client, so the talent play is to supply certified people and charge the client for them.
+- **Hiring is already hard in Singapore.** Janus struggles to hire and expects its clients to struggle too, which is the gap the university track fills.
+- **Prime Radiant produced the engagement plan live.** It returned living lab, talent pipeline, certification, applied research and thought leadership, with risks and a role split attached.
+- **SIT is engineering, NUS is business.** The same lab has to be framed as operations at one and as financial data at the other. (not certain)
+- **BDO is building its own AI framework.** LEGO-brick modules for family offices, demand-driven, with no finished platform and LLM-agnosticism unclear. (not certain)
+- **Family offices push back on building AI.** An unlevered, rented asset sees no premium, while GPs buy because their LPs ask for an AI strategy.
+
+## Open questions
+
+- What should Janus Digital certify university students on, given that its certification programme is role-based on the PM, the DE and the SDC for partners and customers?
+- How long should the SIT certification track run for part-time, working students?
+- Does SIT's curriculum already cover AI in building technology, and how deep should Janus Digital go?
+- What rights does an employee have over the career data that an individual Prime Radiant would hold about them?
+- Is BDO's AI framework for family offices LLM-agnostic, and how far has it actually been built?
+
 ## Context
 
 - **Sequencing settled.** The SIT proposal goes first, then Winston opens NUS, even though NUS is the readier of the two.
@@ -85,15 +151,6 @@ The case for universities is not revenue. One campus is one operator and will ne
 - **Certification scope left open.** What students are certified on, and how long the track runs, both wait on SIT's curriculum.
 - **Meetings start online.** The first conversation is no longer held for Bonaventure's travel; he joins in person on a later trip.
 - **Prime Radiant stays internal.** BDO gets a conversation about what BDO has, led by the buildings work, not a Prime Radiant pitch.
-- **Universities buy nothing at scale.** One campus is one operator, so the return is branding, talent and a safe test lab, not rollout revenue.
-- **The student channel has a precedent.** A CAD/CAM vendor trained London College of Fashion students on installed equipment and they carried the certification into employers.
-- **SIT's campus is already optimised.** Punggol is super-low-energy and Green Mark Platinum, so the savings headroom is smaller than in a typical commercial asset.
-- **Janus employs no building engineers.** The engineers belong to the client, so the talent play is to supply certified people and charge the client for them.
-- **Hiring is already hard in Singapore.** Janus struggles to hire and expects its clients to struggle too, which is the gap the university track fills.
-- **Prime Radiant produced the engagement plan live.** It returned living lab, talent pipeline, certification, applied research and thought leadership, with risks and a role split attached.
-- **SIT is engineering, NUS is business.** The same lab has to be framed as operations at one and as financial data at the other.
-- **BDO is building its own AI framework.** LEGO-brick modules for family offices, demand-driven, with no finished platform and LLM-agnosticism unclear.
-- **Family offices push back on building AI.** An unlevered, rented asset sees no premium, while GPs buy because their LPs ask for an AI strategy.
 - **Should Janus Digital approach SIT first or NUS first?**
   - Joyce Woo (Fireflies label; shared by more than one Janus voice) (speaker unconfirmed): NUS is the readier of the two: Winston has already spoken to the professors and they are ready to talk, and his relationship there is stronger because he used to lecture at NUS. She still proposed doing the SIT proposal first, so that there is something written to take to Winston before the stronger relationship is spent. (51:30, 51:33, 54:21, 54:49)
   - jdg-cr02 DXB Office (Dubai room account; the chairing CEO voice) (speaker unconfirmed): Both universities are just as important, and the point of running two is to learn from one and carry it to the other. Janus should pick the top two universities before someone else takes them, and SIT and NUS are the two. He endorsed working SIT first as the best strategy. (30:56, 52:51, 52:57, 54:55)
@@ -110,17 +167,6 @@ The case for universities is not revenue. One campus is one operator and will ne
   - Joyce Woo (Fireflies label; the voice reporting the BDO event) (speaker unconfirmed): BDO is building an AI framework for family offices, holds around half of Singapore's family offices as clients, and has no finished platform, so Janus should explore working with them the way it is trying to with Keppel. She wants to know how far Prime Radiant has got before she speaks to Gerard again. (56:27, 57:02, 57:13, 57:38, 60:39)
   - jdg-cr02 DXB Office (Dubai room account; the chairing CEO voice) (speaker unconfirmed): There is a long learning curve before Prime Radiant is ready for that. Trust comes from showing the asset and buildings work first; a partnership is relationship work, not a sales job. Prime Radiant is internal-only with Endura the single exception, and Janus should never try to compete at the LLM layer. (57:47, 57:55, 58:14, 60:58, 61:03, 61:44)
   - Agreed: Open the conversation to learn what BDO actually has, but lead with the buildings work. Prime Radiant stays internal with Endura the only exception, and would only appear once it is commercialised.
-- **Blocked: Winston will not approach SIT without a written introduction.** He asked for an introductory deck explaining what the collaboration is for before he pitches. Owner: not confirmed.
-- **Blocked: Certification scope is stuck until SIT's curriculum is in hand.** What students are certified on and how long the track runs both wait on it. Owner: not confirmed.
-- **Blocked.** Janus has not been able to get an NDA past Keppel, which the CEO cited as what the partner relationship has taught the team so far.
-
-## Open questions
-
-- What should Janus Digital certify university students on, given that its certification programme is role-based on the PM, the DE and the SDC for partners and customers?
-- How long should the SIT certification track run for part-time, working students?
-- Does SIT's curriculum already cover AI in building technology, and how deep should Janus Digital go?
-- What rights does an employee have over the career data that an individual Prime Radiant would hold about them?
-- Is BDO's AI framework for family offices LLM-agnostic, and how far has it actually been built?
 
 ## Fact-check
 
@@ -143,6 +189,17 @@ Claims from the meeting, checked against primary sources and the vault on 7 Nov 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M51VBSJ4FZS4SSW22PSW1J3R).
+
+## Topics
+
+- Singapore Institute of Technology
+- NUS
+- university partnership
+- living lab
+- certification
+- talent pipeline
+- Prime Radiant
+- BDO
 
 ## Related
 

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:01Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austin, an Australia-based technologist and ex-AWS principal architect, to open a standing advisory line on Janus's AI-native build-out; Bonaventure framed the commercial thesis as getting large institutions' data in order fr"
 topics: [institutional-memory, llm-wiki, agent-harnesses, build-vs-buy, crm-selection, cloud-infrastructure, ai-security, global-expansion]
 decisions: [markdown-llm-wiki-over-rag-for-institutional-memory, guard-non-technical-access-behind-containerized-agent, claude-generated-html-decks-replace-powerpoint, reject-salesforce-for-marketing-crm]
@@ -28,7 +28,7 @@ related: [2026-06-11-meeting-discussion-with-jon, ai-native]
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: da191995ff515269
-digest_body_sha: 6f8ecbe59fe16cf9
+digest_body_sha: 20fe32c09581d961
 ---
 
 # AI-Native Architecture Intro with Jono Austin — 11 Jun 2026
@@ -46,19 +46,68 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - **Presentations are generated as HTML by Claude and printed to PDF.** Janus presentations are produced by a Claude skill that writes styled HTML which is printed to PDF, instead of generating PowerPoint files. Not fully settled. See [[claude-generated-html-decks-replace-powerpoint]].
 - **Salesforce and HubSpot ruled out for the marketing CRM.** Salesforce and HubSpot are out of the marketing CRM selection, leaving open-source Twenty and Attio as the shortlist. See [[reject-salesforce-for-marketing-crm]].
 
-## This week
+## Action items
 
-- [ ] **Evaluate Hermes as the agent abstraction layer over the Claude Agent SDK.** Hermes abstracts above provider-specific APIs so one agent layer can sit over markdown, RAG and SQL sources, and it ships guardrails and handles user preferences and environmental constraints. Jono rates it a more enterprise-grade design than Open Claw, and it reduces harness lock-in at a point where Michael argues the models themselves are commoditising. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
-- [ ] **Stand up the Nanobot Slack front end for non-technical access to the memory system.** A non-technical user has already broken the system by working against it directly, and Open Claw was judged too dangerous as a front end. Nanobot runs in a container with limited access and can be pointed at different backend groups, so the memory system, finance systems and other backends stay separated. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
-- [ ] **Send Jono Austin the regional website requirements for architecture review.** Janus needs a global site plus genuine local presences (Singapore named) where the IP address resolves locally, not just localised content, and content has to be easy to change. Existing CMS options were dismissed as dinosaurs. Jono has had 100% success deploying Cloudflare Workers on free tier and got an agent-built multilingual site to number one in Google in six weeks. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
-- [ ] **Recruit a full-stack / platform engineer for the AI Office.** The AI Office is a team of two and the current engineer builds entirely by vibe-coding without infrastructure depth, which is exactly where Claude is weakest. Jono's view is that DevOps, SRE and platform engineering have collapsed into one role that stays human-dependent for the next decade, so productionising the memory system, Hermes and multi-cloud needs a hire rather than more model capacity. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
-- [ ] **Run the Attio demo and close out the Twenty vs Attio CRM choice.** Salesforce and HubSpot are out, so the choice is Twenty versus Attio. Both can run headless as well as with a GUI, which is what lets agents drive the CRM while humans keep an interface, and the CRM is a system of record the memory layer has to integrate with. Jehad has already reviewed Twenty's repository and rates the code good, and Janus has spoken to one of Twenty's co-founders. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
-- [ ] **Fix Git lock contention in the shared vault sync.** Every user holds a local copy synced by pushing and pulling GitHub, and the locking is the stated reason the system is not yet ready for global usage. Jono's suggested pattern is work trees plus automation that merges when appropriate, with a layer above that surfaces genuinely conflicting opinions for human arbitration. Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+### This week
+
+- [ ] **Evaluate Hermes as the agent abstraction layer over the Claude Agent SDK.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain). Raised by [[jono-austin|Jono Austin]].
+  - Why: Hermes abstracts above provider-specific APIs so one agent layer can serve markdown, RAG and SQL sources, and it ships guardrails. Jono Austin rates it a more enterprise-grade design than Open Claw and it reduces lock-in to a single vendor harness.
+  - Definition of done: Written go/no-go on the tracker: can Hermes front the Prime Radiant vault via the Claude Agent SDK, what guardrails does it give us, and how does it compare with the Nanobot prototype.
+  - Depends / related: Jono Austin (already experimenting with Hermes, offered to share findings); Claude Agent SDK; Prime Radiant markdown vault; Nanobot containerised prototype.
+  - Owner reasoning: Jono raised and recommended Hermes; Michael committed in the first person twice ('It's on my list', 'I'll definitely take a look at it') and said it is already on the team tracker. Confidence is medium only because the speaker is labelled with the Dubai room account rather than a person name.
+  - Parent task: Agent access layer for the institutional memory system
+  - Related existing tasks: Hermes evaluation (Michael says it is already on the AI Office tracker)
+  - Search terms: hermes, agent abstraction, claude agent sdk, guardrails, institutional memory
+  - Evidence: jdg-cr02 DXB Office [34:34]: I'll definitely take a look at it.
+- [ ] **Stand up the Nanobot Slack front end for non-technical access to the memory system.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+  - Why: A non-technical user has already broken the memory system by working directly against it; Open Claw was judged too dangerous as a front end. Nanobot runs containerised with limited access and routes per group, so each function only reaches its own backend.
+  - Definition of done: Nanobot reachable from Slack by at least one non-technical user outside the AI Office, routed to the memory-system group, with no write path that can corrupt the vault.
+  - Depends / related: Docker; Slack internal-app configuration (manual and multi-screen); vault sync stability (Git lock issue); outcome of the Hermes evaluation.
+  - Owner reasoning: First-person throughout: Michael is running the Docker prototype on his own machine ('recording type running on my machine. It's pretty good so far') and describes the group and backend routing design he intends to use. Medium because the speaker identity comes from a room-account label.
+  - Parent task: Agent access layer for the institutional memory system
+  - Related existing tasks: Nanobot prototype, Slack bot configuration for internal apps
+  - Search terms: nanobot, slack gateway, containerised agent, non-technical access, docker
+  - Evidence: jdg-cr02 DXB Office [31:45]: So Slack becomes a UI into that.
+- [ ] **Send Jono Austin the regional website requirements for architecture review.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain). Raised by [[jono-austin|Jono Austin]].
+  - Why: Janus needs a global site plus local presences with market-specific content and locally resolving IPs, and easy content updates. Existing CMS options were judged dinosaurs. Jono has had 100% success with Cloudflare Workers and ranked an agent-built multilingual site first in Google in six weeks.
+  - Definition of done: Jono has the requirements in writing and has returned a recommendation on hosting, per-market localisation and the content-update workflow.
+  - Depends / related: Jono Austin (external adviser, offered the review); the new marketing hire driving the website refresh; existing Singapore and global sites.
+  - Owner reasoning: Jono made the offer and Michael accepted it and took his email ('so I'll have your email now'), so the next move sits with Michael. No deliverable or deadline was named, hence medium.
+  - Parent task: Janus website rebuild and regional presence
+  - Related existing tasks: Janus website rebuild / regional presence
+  - Search terms: website architecture, cloudflare workers, static html, jono austin, singapore site
+  - Evidence: Jono Austin [45:19]: Look more than happy to, to have a look and you know, give a hand if I can.
+- [ ] **Recruit a full-stack / platform engineer for the AI Office.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+  - Why: The AI Office is a team of two and the current engineer is not versed in cloud infrastructure, which is where Claude is weakest. DevOps/SRE/platform has collapsed into one human-dependent role, so productionising the memory system, Hermes and multi-cloud needs a hire.
+  - Definition of done: Candidate with full-stack plus DevOps/platform depth identified, interviewed and offered the AI Office engineering seat.
+  - Depends / related: Vacuum Labs alumni contacts including the MOX DevOps engineers; AI Office headcount; the Prime Radiant productionisation roadmap.
+  - Owner reasoning: First-person: Michael states he is looking to hire another engineer and is already working his Vacuum Labs contact list. Medium only because of the room-account speaker label.
+  - Related existing tasks: AI Office engineering hire
+  - Search terms: full stack engineer, devops hire, platform engineering, vacuum labs, ai office headcount
+  - Evidence: jdg-cr02 DXB Office [50:12]: Although I'm looking through the Vacuum Labs contacts to see if there's anyone there who I can bring over
+- [ ] **Run the Attio demo and close out the Twenty vs Attio CRM choice.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+  - Why: Salesforce and HubSpot are out, so the choice is Twenty vs Attio. Both run headless as well as with a GUI, which is what lets agents drive the CRM while humans keep an interface. Jehad has reviewed Twenty's repo and rates the code good.
+  - Definition of done: Attio demo completed and a written recommendation issued naming the selected CRM with the headless/agent-integration rationale.
+  - Depends / related: Attio vendor demo; Jehad Altoutou (Twenty code review); marketing requirements; the Twenty co-founder Janus already spoke to.
+  - Owner reasoning: Michael is running the CRM exercise with marketing and reports the demo as already arranged, but the transcript never names who executes the demo or signs the choice off, so ownership is inferred from him driving the evaluation.
+  - Parent task: Marketing CRM selection
+  - Related existing tasks: Marketing CRM selection, Twenty CRM evaluation
+  - Search terms: attio, twenty crm, crm selection, headless crm, marketing crm
+  - Evidence: jdg-cr02 DXB Office [65:44]: And the other one is Atio, which we're getting a demo of it as well.
+- [ ] **Fix Git lock contention in the shared vault sync.** Owner: [[jdg-cr02|jdg-cr02 DXB Office]] (not certain).
+  - Why: Each user holds a local copy pushed and pulled via GitHub, and the locking is the stated reason the system is not yet ready for global usage. Jono's pattern: work trees plus automation that merges when appropriate, with a layer above for human arbitration of genuine conflicts.
+  - Definition of done: Two or more users push and pull the shared vault concurrently for a full week with no manual unlock and no lost edits.
+  - Depends / related: GitHub sync scripts (Python and cron jobs); Jono Austin's work-tree and merge-arbitration suggestion; the multi-user rollout plan.
+  - Owner reasoning: Michael owns the memory system, reported the lock problem himself and named it as the reason the system is not ready for wider use. Medium because of the room-account speaker label.
+  - Parent task: Productionise the institutional memory system
+  - Related existing tasks: Prime Radiant multi-user sync
+  - Search terms: git lock, vault sync, work trees, merge conflict, github push pull
+  - Evidence: jdg-cr02 DXB Office [29:29]: We're running a few issues with lock.
 - **Jono will do a deep dive into Fable and feed back what it changes for this class of tooling.** Owner: [[jono-austin|Jono Austin]].
 - **Keep testing alternative models and harnesses against the markdown vault.** GPT-5 in place of Claude, and Gemini via Antigravity using an AGENTS.md copy of CLAUDE.md - to keep the system genuinely model-agnostic. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
-- Keep the technical conversation running directly between Michael and Jono rather than routing through Bonaventure, since they will be working closely on deploying this. Owner: not confirmed.
+- Keep the technical conversation running directly between Michael and Jono rather than routing through Bonaventure, since they will be working closely on deploying this. Owner: not confirmed. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - Scale Janus to 10 country offices by the end of 2026 and roughly 20 thereafter, with the open problem being how thin satellite offices stay connected to the central knowledge base. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Sell AI agents as a service outward from the financial, IC and board data engagement into marketing, HR, certification, training and education, using Janus's own internal build-out as the proof story. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -68,7 +117,11 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - Architect for multi-cloud from the start because target markets may impose data-sovereignty rules and have no AWS presence, a trade-off Jono says needs a human architect rather than an LLM. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
 - Run a global website plus genuine local market presences with locally resolving IP addresses and market-specific content, updated by agents pushing static HTML rather than through a traditional CMS. Owner: [[jdg-cr02|jdg-cr02 DXB Office]]. Horizon: quarter.
 
-## Context
+## Blockers
+
+- The memory system cannot be rolled out beyond the current small group because it runs on each person's device and the shared Git sync locks under concurrent use, so support means going into people's laptops. Blocks [[institutional-memory-wiki]]. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
+
+## Findings
 
 - A top-four Australian bank has rolled Claude out across the whole organisation at roughly USD 250-280M of trailing twelve-month spend, gating non-technical staff through Microsoft Teams while anyone in tech gets unfettered access. (Jono Austin)
 - The same bank was given temporary Mythos access, ran it across its internal and external estate and surfaced about 9,000 vulnerabilities, which sent the organisation into a panic with no triage of how many are real. (Jono Austin, not certain)
@@ -80,7 +133,6 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 - An in-house Claude skill that writes styled HTML decks, prints them to PDF and embeds images as SVG has cut the CMO's deck production from a day or two to about an hour. (jdg-cr02 DXB Office, not certain)
 - Twenty CRM is fully open source, built by French founders who previously sold a company to Airbnb, and Jehad Altoutou has reviewed the repository and rates the code good; Janus has also spoken to one of the co-founders. (jdg-cr02 DXB Office)
 - Temporal, the durable workflow engine forked out of Uber's Cadence, has been valued at USD 5.5bn on the back of hosted customers - Jono's example of the commercial open-source model working. (Jono Austin, not certain)
-- **Blocked.** The memory system cannot be rolled out beyond the current small group because it runs on each person's device and the shared Git sync locks under concurrent use, so support means going into people's laptops. Blocks [[institutional-memory-wiki]]. Owner: [[jdg-cr02|jdg-cr02 DXB Office]].
 
 ## Open questions
 
@@ -93,6 +145,17 @@ Bonaventure Wong introduced jdg-cr02@janusd.com (AI Office, Dubai) to Jono Austi
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KTTQ3BMPBDZD60A1AZNGCVVP).
+
+## Topics
+
+- institutional-memory
+- llm-wiki
+- agent-harnesses
+- build-vs-buy
+- crm-selection
+- cloud-infrastructure
+- ai-security
+- global-expansion
 
 ## Related
 

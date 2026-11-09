@@ -34,8 +34,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/architects-are-the-first-channel-into-buildings-5db4c0|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
+- [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
 - [[lessons/architects-are-the-first-channel-into-buildings|Architects are the first channel into a building, not just an introduction]] · observed · 2026-07-30
 - [[lessons/certify-client-data-handover-before-delivery-clock|Certify the client's data handover before starting the delivery clock]] · observed · 2026-06-29
-- [[lessons/vendor-specified-building-plant-is-systematically-oversized-945712|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25
+- [[lessons/vendor-specified-building-plant-is-systematically-oversized|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25
 - [[lessons/vendor-specified-building-plant-is-systematically-oversized|Building plant is specified by the vendor who profits from oversizing it]] · observed · 2026-06-25

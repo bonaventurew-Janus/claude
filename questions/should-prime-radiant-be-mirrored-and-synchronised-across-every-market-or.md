@@ -9,9 +9,9 @@ captured_at: "2026-11-06T05:33:32.985791+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review]
-related: [prime-radiant]
+related: [prime-radiant, who-ultimately-owns-the-knowledge-each-country-s-prime-radiant-produces]
+updated: 2026-11-09
 ---
-
 # Should Prime Radiant be mirrored and synchronised across every market, or should each country hold only its own knowledge with selective sharing through a master index?
 
 ## Context

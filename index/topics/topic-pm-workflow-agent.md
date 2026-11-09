@@ -31,5 +31,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/durable-workflows-for-long-running-agents-543b67|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
+- [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28
 - [[lessons/durable-workflows-for-long-running-agents|Long-running agents need durable workflows, not job queues]] · observed · 2026-10-28

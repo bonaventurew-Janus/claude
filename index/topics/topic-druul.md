@@ -41,5 +41,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/ai-collapses-discovery-research-value-moves-to-craft-b7088c|AI collapses discovery research; the moat moves to craft and accumulated data]] · observed · 2026-06-10
+- [[lessons/ai-collapses-discovery-research-value-moves-to-craft|AI collapses discovery research; the moat moves to craft and accumulated data]] · observed · 2026-06-10
 - [[lessons/ai-collapses-discovery-research-value-moves-to-craft|AI collapses discovery research; the moat moves to craft and accumulated data]] · observed · 2026-06-10

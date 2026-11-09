@@ -34,5 +34,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/own-the-knowledge-vocabulary-700236|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
+- [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
 - [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07

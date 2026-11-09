@@ -7,7 +7,7 @@ updated: 2026-09-27
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-09-26-guan-ong-singapore-investment-catch-up, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-04-catch-up-am, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-22-meet-great-janus-digital-uk]
+sources: [2026-09-18-singapore-funding-poc-strategy, 2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-09-26-guan-ong-singapore-investment-catch-up, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-04-catch-up-am, 2026-10-28-p-to-j-transition-ceo-weekly-meeting, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-22-meet-great-janus-digital-uk, 2026-10-12-singapore-update-oman-deal-investor-pipeline]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation]
 audience: department
 captured_by: bonaventure-wong
@@ -70,3 +70,4 @@ As of 2026-09-26, the named Singapore prospective investor — recorded across s
 - [[sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting|2026-10-28-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-10-28-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 - [[sources/meetings/2026-10-22-meet-great-janus-digital-uk|2026-10-22-meet-great-janus-digital-uk]] — `sources/meetings/2026-10-22-meet-great-janus-digital-uk.md`
+- [[sources/meetings/2026-10-12-singapore-update-oman-deal-investor-pipeline|2026-10-12-singapore-update-oman-deal-investor-pipeline]] — `sources/meetings/2026-10-12-singapore-update-oman-deal-investor-pipeline.md`

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:28Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct working blocks separated by roughly seventy minutes of ambient travel and dinner audio
 topics: [russia-market-entry, platform-pitch, value-share-pricing, prime-radiant, certification-programme, ip-bank, ai-cost-discipline, engineering-hiring]
 decisions: [russia-entry-via-three-building-discovery, per-market-local-model-and-entity, role-based-certification-over-generic-training, cheapest-capable-model-for-scheduled-runs]
@@ -34,7 +34,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: person_merge
 meeting_qa_status: awaiting-curator
-digest_body_sha: f0001bd8861f99f7
+digest_body_sha: f87bdece04582535
 ---
 
 # Russia Market Pitch and CEO AI Office Sync — 21 Sep 2026
@@ -52,30 +52,103 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 - **Certify client engineers by role rather than run generic training.** The certification programme will certify client, partner and customer delivery teams role by role, with a specific learning path and multiple certification levels per role, instead of a single generic training course. Not fully settled. See [[role-based-certification-over-generic-training]].
 - **Run scheduled and simple AI jobs on the cheapest capable model.** Scheduled and low-complexity Claude jobs will be downgraded to the cheapest capable model, reserving the top model for work that genuinely needs it. Not fully settled. See [[cheapest-capable-model-for-scheduled-runs]].
 
-## This week
+## Action items
 
-- [ ] **Send Russian-language POC pack and nine-step roadmap to Nikolai.** The Russian side asked explicitly for something they can take back and act on, and the delegation is leaving Dubai imminently. Without a Russian-language pack the three-building nomination has no supporting material behind it. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Get board approval for Russia market engagement and brand use.** Bonaventure told the delegation directly that board sign-off is the gate, and separately that the board's concern is reputational contamination from the Janus name being attached to Russian business. Everything downstream - entity, brand, contracting - hangs on this answer. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Approve offer amount for the Singapore senior project manager.** The panel has already interviewed, including Joyce Woo, and Michael is blocked only on the number. The role is a senior project manager for the Singapore delivery pipeline. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Approve the outstanding payment to Matthew Pierce.** Michael flagged that the approval request had been sitting without a name attached, so Bonaventure could not identify which item it was among several pending. It is blocking payment to a named individual. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Clean up scheduled Claude jobs and downgrade them to a cheaper model.** Scheduled runs he started experimentally were consuming his weekly allowance 'like a time bomb', leaving him out of credits on a Sunday with a Tuesday reset and a meeting the next day. Michael's view is that wiki-style Prime Radiant queries do not need the top model at all. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Complete Jono's interviews and select the platform engineer hire.** Michael called bringing on this engineer the top priority right now. Three candidates are live: Matúš (Slovakia, backend), 'Ice' (Philippines, ex-Vacuum Labs, full stack) and an Indonesian payments engineer with twenty years of experience. Only Jono's technical read is missing before a choice can be made. Owner: not confirmed.
-- [ ] **Draft the bank-grade guarantee list for the IP bank product.** Bonaventure and Michael converged on positioning the knowledge platform as a bank for client IP but could not name a regulator that would license it. Michael's fallback is to self-regulate by publishing bank-equivalent guarantees, which he argued is itself a competitive advantage because incumbent vendors cannot match it. Owner: not confirmed.
-- [ ] **Check Bonaventure's laptop and resolve the GitHub branch divergence.** Bonaventure reported his repository view had 'gone weird' and was showing merges and a branch he did not expect, and asked whether he had touched something. Michael suspects the automatic jobs running on his machine. In-person access is limited to the visit window. Owner: not confirmed.
-- Interview the Indonesian payments engineer, the twenty-year-experience candidate put forward by Jono, on 22 September. Owner: not confirmed.
-- Attend the Cortex launch and AI summit at the Dusit Thani in Dubai on Friday to see how their automatic model-routing layer works. Owner: not confirmed.
-- **Start the trial of the certification programme built on the certification instance of Prime Radiant.** Owner: not confirmed.
+### This week
 
-## Longer horizon
+- [ ] **Send Russian-language POC pack and nine-step roadmap to Nikolai.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Russian delegation asked for a roadmap and supporting material before leaving Dubai; the three-building discovery has no backing collateral without it.
+  - Definition of done: Russian-language POC document, case studies and the nine-step roadmap sent to Nikolai over WhatsApp with receipt confirmed.
+  - Depends / related: Depends on translating the existing English POC and case-study pack. Related to the Russia market entry decision to start with a three-building discovery.
+  - Owner reasoning: First-person commitment by Bonaventure in direct response to Nikolai's request for support and a roadmap before the delegation leaves; the English source material already exists and only translation is outstanding.
+  - Parent task: Russia market entry
+  - Search terms: POC pack, Russian translation, nine-step roadmap, Nikolai
+  - Evidence: Speaker 2 (Bonaventure Wong) [63:41]: "The POC in Russian." [63:43]: "I'll give you those."
+- [ ] **Get board approval for Russia market engagement and brand use.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Board sign-off is the stated gate on any Russia business; the board's concern is reputational exposure from the Janus name being attached to it.
+  - Definition of done: Recorded board position: permitted or not, under which entity, and whether the Janus name can be used or a white-label vehicle is required.
+  - Depends / related: Depends on board availability, a legal view on sanctions and brand exposure, and the Cayman holding structure. Blocks all downstream Russia contracting.
+  - Owner reasoning: First-person commitment, stated twice - once to the delegation ('This is why I have to talk to the board') and once to Michael. Only the CEO can put this to the board.
+  - Parent task: Russia market entry
+  - Search terms: board approval, Russia, brand use, white-label
+  - Evidence: Speaker 2 (Bonaventure Wong) [233:46]: "So I need board approval for this."
+- [ ] **Approve offer amount for the Singapore senior project manager.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by an unconfirmed speaker.
+  - Why: The panel has interviewed and Michael is blocked only on the offer number before issuing the contract for the Singapore senior project manager.
+  - Definition of done: Offer amount confirmed to Michael, contract issued and the candidate onboarded.
+  - Depends / related: Depends on panel feedback including Joyce Woo, and sits in the same approval queue as two further items Bonaventure flagged.
+  - Owner reasoning: Direct delegation: Michael asked Bonaventure to put in an offer amount so he can proceed to contract. Bonaventure acknowledged and noted there are two further approvals in the same queue.
+  - Parent task: Singapore hiring pipeline
+  - Related existing tasks: Singapore hiring pipeline
+  - Search terms: senior project manager, Singapore, offer amount, contract
+  - Evidence: Speaker 3 (Michael) [192:13]: "And get the contract and get him on board."
+- [ ] **Approve the outstanding payment to Matthew Pierce.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Raised by an unconfirmed speaker.
+  - Why: Michael needs a single yes to release a payment to Matthew Pierce; the request sat unidentified because it carried no name.
+  - Definition of done: Payment to Matthew Pierce approved and released, pending approval queue cleared.
+  - Depends / related: Depends on the approval item being labelled with a name so Bonaventure can identify it among several pending requests.
+  - Owner reasoning: Direct delegation from Michael, who needs only a yes from the approver. Bonaventure closed the exchange with a first-person commitment to clear the queue.
+  - Search terms: Matthew Pierce, payment approval, approval queue
+  - Evidence: Speaker 2 (Bonaventure Wong) [193:46]: "I'll clear those things."
+- [ ] **Clean up scheduled Claude jobs and downgrade them to a cheaper model.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Experimental scheduled runs on the top model were exhausting the CEO's weekly Claude allowance, leaving him without credits before meetings.
+  - Definition of done: Scheduled jobs audited, unused ones removed, routine jobs moved to the cheapest capable model, weekly usage back under allowance.
+  - Depends / related: Depends on Michael's model-tier guidance and on admin-level per-user usage visibility. Related to the AI Office token budget work.
+  - Owner reasoning: First-person commitment about his own account and his own schedules; Michael only advised on the model-tier fix.
+  - Parent task: AI Office token budget and forecast
+  - Related existing tasks: AI Office token budget and forecast
+  - Search terms: Claude schedule, model tier, weekly allowance, token spend
+  - Evidence: Speaker 2 (Bonaventure Wong) [215:25]: "clean up my Claude schedule because it's eating up my weekly."
+- [ ] **Complete Jono's interviews and select the platform engineer hire.** Owner: not confirmed. Raised by an unconfirmed speaker.
+  - Why: Bringing on this engineer is the stated top priority; three live candidates need Jono's technical read before a choice can be made.
+  - Definition of done: Jono has interviewed Matus and Ice, one candidate selected from the three-way shortlist, offer prepared.
+  - Depends / related: Depends on Jono's availability, Matt's scheduling, and the 22 September interview with the Indonesian payments candidate.
+  - Owner reasoning: Michael owns the search, ran the first-round interviews himself, and has already instructed Matt to book Jono's sessions. He named it the top priority.
+  - Parent task: Remote engineering recruitment
+  - Related existing tasks: Remote engineering recruitment
+  - Search terms: Jono interview, Matus, Ice, platform engineer, Vacuum Labs
+  - Evidence: Speaker 3 (Michael) [235:54]: "So if Jono says yes, we'll have to decide between."
+- [ ] **Draft the bank-grade guarantee list for the IP bank product.** Owner: not confirmed. Raised by an unconfirmed speaker.
+  - Why: No regulator could be named for a knowledge-custody business, so the fallback is self-regulation by publishing bank-equivalent guarantees, which Michael argued is itself a competitive advantage.
+  - Definition of done: Written list covering cyber security, uptime, audit logging, role-based access control, backup, cross-border transfer and a no-training terms of service, reviewed with Bonaventure.
+  - Depends / related: Depends on Bonaventure for commercial positioning and on any prior MAS conversations. Related to Prime Radiant commercialisation.
+  - Owner reasoning: Stated as 'we' rather than a personal commitment, but Michael was the one framing the self-regulation model, listing the regulator's concerns (cyber, AML, uptime, RBAC) and proposing the strict terms of service, so he is the natural owner. Confirm ownership before treating it as assigned.
+  - Parent task: Prime Radiant commercialisation
+  - Search terms: IP bank, bank-grade, terms of service, role-based access control, audit logging
+  - Evidence: Speaker 3 (Michael) [233:10]: "we'll come up with a list of it and then we can play it back."
+- [ ] **Check Bonaventure's laptop and resolve the GitHub branch divergence.** Owner: not confirmed. Raised by an unconfirmed speaker.
+  - Why: Bonaventure's repository view showed unexpected merges and a branch he did not create; remote support cannot fully diagnose it and in-person access is limited to this visit.
+  - Definition of done: Laptop reviewed in person, branch and merge state explained, repository reconciled to a clean expected state.
+  - Depends / related: Depends on Bonaventure being physically present in Dubai and on the automated jobs running on his machine.
+  - Owner reasoning: Michael raised it, framed the visit as the 'pit stop' where machine work gets done, and noted the limits of remote support.
+  - Search terms: GitHub branch, laptop check, vault repository, merge
+  - Evidence: Speaker 3 (Michael) [214:52]: "We need to make sure we have a chance to look at your computer."
+- Interview the Indonesian payments engineer, the twenty-year-experience candidate put forward by Jono, on 22 September. Owner: not confirmed. Raised by an unconfirmed speaker.
+- Attend the Cortex launch and AI summit at the Dusit Thani in Dubai on Friday to see how their automatic model-routing layer works. Owner: not confirmed. Raised by an unconfirmed speaker.
+- **Start the trial of the certification programme built on the certification instance of Prime Radiant.** Owner: not confirmed. Raised by [[bonaventure-wong|Bonaventure Wong]].
 
-- [ ] **Nominate three Russian buildings and a site contact for the discovery.** The entire Russia engagement is sequenced behind this: no buildings means no discovery, no benchmark and no proposal. Bonaventure was explicit that he needs three, of different stages, and that building engineers must be in the room because they hold the operational knowledge. Owner: Nikolai (Nico) (not certain). Due Mon 28 Sep.
+### Longer horizon
+
+- [ ] **Nominate three Russian buildings and a site contact for the discovery.** Owner: Nikolai (Nico) (not certain). Due Mon 28 Sep. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Russia engagement is entirely sequenced behind the building nomination; Bonaventure asked for three assets of differing age plus a site engineering contact.
+  - Definition of done: Three named buildings with a named site engineering contact each, enough to start the remote discovery questionnaire.
+  - Depends / related: External owner (Nikolai) with no Monday account. Depends on the Russian-language POC pack being sent first. Related to the three-building discovery decision.
+  - Owner reasoning: External owner with no Janus or Monday account. Nikolai committed in the first person to show the buildings next week; Bonaventure also asked separately for a contact Janus can pull information from, so the same person owns both halves.
+  - Parent task: Russia market entry
+  - Search terms: three buildings, Russia discovery, Nikolai, site contact
+  - Evidence: Speaker 1 (Nikolai) [62:59]: "Next week we show you the build."
 - Position the company for an IPO on a valuation of at least USD 3 billion within five years, which requires repositioning away from prop-tech towards a data company. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Extend the platform beyond buildings into refineries, manufacturing and airlines, where the value-share model applies to throughput and equipment life rather than energy. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Productise Prime Radiant as an externally sold 'IP bank' that holds client knowledge under bank-equivalent guarantees, starting with a small number of close pilots such as Andrew Hawkyard's real-estate fund audience. Owner: not confirmed. Horizon: quarter.
 - Serve global demand with fewer than 500 people by certifying client engineers to deliver and operate the platform, instead of growing to the ten thousand headcount the opportunity would normally require. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Build out the Cayman holding structure and its board as new markets are added, with board composition following where the company operates. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Blockers
+
+- Any Russia engagement is blocked on board approval, and separately on whether the Janus name can be used at all. Blocks [[russia-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The engineering hire, named as the top priority, is blocked on Jono completing technical interviews with the two shortlisted candidates. Owner: not confirmed.
+- The Singapore senior project manager contract cannot be issued until Bonaventure confirms the offer amount. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Bonaventure's weekly Claude allowance runs out before he needs it, leaving him without credits ahead of meetings until the reset. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - At the Rixos hotel in Abu Dhabi, 52 of 100 data points coming from the incumbent building management system were wrong, after four years of live operation, and nobody knew. Tagging every asset into a live digital model lifted data accuracy to roughly 60%. (Bonaventure Wong)
 - **Uplift is inversely related to how modern the asset is.** A brand-new Singapore building with the latest HVAC yielded about 10%, while older stock yields around 40%. Alarm response on the new building still fell from one to three hours down to 60 seconds. (Bonaventure Wong, not certain)
@@ -89,10 +162,6 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 - Prime Radiant now holds roughly 12,000 documents as an interlinked graph and is wired into the project management system, so decisions, their rationale and task updates are captured from the conversation itself rather than entered by hand. (speaker not confirmed)
 - **Both leading engineering candidates are passive.** Michael found them on LinkedIn and Matt took over the process. One of them, who has seen a lot of comparable systems, told Michael that Janus is far ahead of anyone else. (speaker not confirmed, not certain)
 - Janus claims its physics-tokenised model is correct around 93% of the time on operational reasoning, against roughly 50% hallucination for language-based frontier models, because it tokenises thermodynamics, gas flow, temperature and materials rather than language. (Bonaventure Wong, not certain)
-- **Blocked.** Any Russia engagement is blocked on board approval, and separately on whether the Janus name can be used at all. Blocks [[russia-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The engineering hire, named as the top priority, is blocked on Jono completing technical interviews with the two shortlisted candidates. Owner: not confirmed.
-- **Blocked.** The Singapore senior project manager contract cannot be issued until Bonaventure confirms the offer amount. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Bonaventure's weekly Claude allowance runs out before he needs it, leaving him without credits ahead of meetings until the reset. Blocks [[bonaventure-wong]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -104,6 +173,17 @@ Bonaventure Wong recorded a four-hour day in Dubai that contains two distinct wo
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M31DVJ1Y3PE0MCSZT7X2KF98).
+
+## Topics
+
+- russia-market-entry
+- platform-pitch
+- value-share-pricing
+- prime-radiant
+- certification-programme
+- ip-bank
+- ai-cost-discipline
+- engineering-hiring
 
 ## Related
 
@@ -148,18 +228,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Unattributed until confirmed: 8 in action items, 1 in blockers, 3 in decisions, 3 in findings, 1 in long horizon, 1 in open questions, 5 in this week
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.9
-- Rationale: The parser digest is unusually thorough: it read all 4,039 transcript lines, correctly identified a 71-minute dead ambient region (109:00-180:00) with no extractable content, and the second working block (182:00-240:00) was independently re-checked against the raw transcript line by line and matches the digest's actions/findings/blockers closely with no missed decisions or action items. The main value-add here is duplicate-prevention: the applier already created two new open-question pages from this meeting (regulator licensing, multi/single tenancy) that closely duplicate pre-existing unresolved questions from earlier meetings, and two person stubs (jono, matt) referenced in this meeting by first name only were not enriched with this meeting's evidence, consistent with the parser's own noted identity-confidence caveat.
-- Transcript coverage: full
-- Recommended knowledge updates:
-  - link_only: questions/would-mas-or-an-equivalent-regulator-accept-a-regulated-knowledge-bank-f (0.75)
-  - link_only: questions/should-janus-deploy-single-tenant-or-multi-tenant-and-on-what-basis-does (0.7)
-- Rejected noise:
-  - other: Michael explicitly said he would not use it for anything; already correctly excluded by the parser.
-  - question: General-knowledge banking-analogy tangent with no bearing on a Janus decision; correctly excluded.
-- Review required:
-  - person_merge: people/jono.md - This meeting names 'Jono' as the technical interviewer gating the platform-engineer hire and the source of the Indonesian payments candidate, but the existing stub (created 2026-08-24, identity_confidence: low, first-name only) does not list this meeting as a source. Given the low identity confidence already flagged on the stub, a human or high-confidence evolution pass should confirm this is the same Jono before adding this meeting's evidence, rather than auto-merging on a bare first name.
-  - person_merge: people/matt.md - This meeting names 'Matt' as the recruiter who took over the candidate process after Michael Bruck's LinkedIn outreach, but the existing stub (created 2026-08-13, identity_confidence: low, first-name only, three unrelated prior sources) does not list this meeting. Same first-name-only ambiguity as Jono; route to review rather than auto-enrich.

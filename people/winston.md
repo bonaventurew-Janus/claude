@@ -3,7 +3,7 @@ type: person
 title: Winston
 slug: winston
 created: 2026-09-14
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-09-21-singapore-pipeline-hiring-bridge-loan, 2026-09-14-singapore
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: 522a68f03cf5d059
 ---
 

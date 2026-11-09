@@ -17,14 +17,14 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T13:19:37Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Janus Digital pitched its physics-based building-operations platform to CBRE, and the call ended with CBRE's Ricky Bartlett committing to introduce Janus to Sarah Shaw, CBRE's UK head of ESG and head of smart buildings, who curates the third-party technology ecosystem the business buys through"
 topics: [CBRE, UK market entry, smart buildings, digital twin, outcome-based pricing, facilities management, partner routing, Keppel South Central]
 decisions: [cbre-opportunity-sits-with-the-smart-buildings-function]
 action_items_count: 2
 confidence_overall: medium
 original_title: JANUS x CBRE
-related: [2026-10-07-janus-x-cbre, cbre]
+related: [2026-10-07-cbre-intro-call-postponed-to-16-october, cbre]
 child_meetings: [2026-10-07-janus-x-cbre]
 people_review: pending
 speaker_resolution: unresolved
@@ -37,7 +37,7 @@ meeting_qa_score: 0.84
 fact_checked_at: 2026-11-07
 fact_checked_claims: 11
 reparse_requested: people-labels
-digest_body_sha: 7ad40373e8c8c83e
+digest_body_sha: edcdb30ed71a6f96
 ---
 
 # CBRE Building Operations Platform Pitch — 16 Oct 2026
@@ -54,18 +54,56 @@ The meeting found the wrong sponsor. Ten minutes into the demo Ricky said smart 
 
 - **The CBRE opportunity belongs to the smart-buildings function, not building operations.** Janus and CBRE settled that the platform will be assessed by Sarah Shaw's ESG and smart-buildings function, not by the Building Operations and Experience division that took the meeting. See [[cbre-opportunity-sits-with-the-smart-buildings-function]].
 
-## This week
+## Action items
 
-- [ ] **Send CBRE the follow-up email and platform material for Sarah Shaw.** Sarah Shaw was not on the call and will assess Janus from the pack alone, and Ricky offered to forward whatever has been sent rather than re-explain it himself. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- [ ] **Introduce Janus Digital to CBRE's Sarah Shaw and forward the material.** Every further step on the CBRE account depends on this introduction: the division that took the meeting has no remit for smart buildings and left both the platform fit and the 70/30 commercial ask to Sarah Shaw's team. Owner: Ricky Bartlett (CBRE, Building Operations and Experience) (not certain).
+### This week
 
-## Longer horizon
+- [ ] **Send CBRE the follow-up email and platform material for Sarah Shaw.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Ricky Bartlett asked whether literature had already been sent and offered to forward it to Sarah Shaw, who did not attend the demo and will judge fit on the pack alone.
+  - Definition of done: Ricky Bartlett has the follow-up email and the Janus platform material, in a form he can forward to Sarah Shaw, and the send is logged against the CBRE opportunity.
+  - Depends / related: Rosa Wu and Euclid Wong hold the delivery material; William Aitken at ACRS Capital made the introduction; the downstream dependency is Ricky Bartlett forwarding it to Sarah Shaw.
+  - Owner reasoning: A first-person commitment from the Janus presenter at 27:13. Fireflies carried the whole Janus side on the Dubai conference-room account, so the owner is bound on content - the same voice introduces itself as global CEO at 05:55 and is addressed by William Aitken as bonaventurew at 23:58 - rather than on a clean speaker label.
+  - Parent task: CBRE partnership development
+  - Search terms: CBRE, Ricky Bartlett, Sarah Shaw, follow-up email, platform material
+  - Evidence: jdg-cr02 DXB Office: I'll send you an email, just follow up with the meeting.
+- [ ] **Introduce Janus Digital to CBRE's Sarah Shaw and forward the material.** Owner: Ricky Bartlett (CBRE, Building Operations and Experience) (not certain).
+  - Why: Ricky said three times that smart buildings and digital twins are outside his remit and that Sarah Shaw is best placed to judge whether Janus fits the business.
+  - Definition of done: A Janus Digital meeting with Sarah Shaw's smart-buildings team is scheduled and the Janus material has been forwarded to her.
+  - Depends / related: Owner is external: Ricky Bartlett at CBRE. Depends on the Janus follow-up email landing first; blocks every further step on the CBRE account.
+  - Owner reasoning: A clear first-person commitment, repeated at 20:51 and 27:07, but the owner is external to Janus and sits on one of two Fireflies voices sharing the name Ricky Bartlett, so nothing is bound to a roster slug. Janus holds no direct contact with Sarah Shaw and can only chase this through Ricky or William Aitken.
+  - Parent task: CBRE partnership development
+  - Search terms: CBRE, Sarah Shaw, smart buildings, ESG UK, introduction
+  - Evidence: Ricky Bartlett [voice 2 of 2, shared name, unverified]: I'll forward it over to Sarah.
+
+### Longer horizon
 
 - **A CBRE-branded platform powered by Janus.** Build it for CBRE's managed assets and share the value uplift rather than sell a licence. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **London launch for the UK and Europe.** Janus is entering the UAE and launching into London alongside Singapore. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Platform for operators, never the last mile.** Janus stays the technology layer and leaves delivery to the operators it partners with.
 - **Independent owners with big operations as the target.** The middle segment that the large managers do not themselves operate.
 - **A better KPI than NOI.** Turn verified building data into a financial measure that moves capital, not just an operating one. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Blockers
+
+- Janus cannot take the CBRE conversation any further until Ricky Bartlett makes the introduction to Sarah Shaw and her team. Blocks [[cbre]].
+- **Nothing can be decided at Ricky Bartlett's level.** Smart tech, smart buildings and digital twins sit outside his remit, so the platform fit and the 70/30 commercial ask were both deferred. Blocks [[cbre]].
+
+## Findings
+
+- **CBRE's smart-buildings gatekeeper is Sarah Shaw.** She holds a dual UK role as head of ESG and head of smart buildings, and curates the third-party technology ecosystem the business buys through.
+- **The sponsor had no remit for the pitch.** Ten minutes into a full platform walkthrough Ricky Bartlett said smart tech, smart buildings and digital twins are not his remit, and repeated it at the close.
+- **CBRE buys smart technology through third parties.** Ricky said the business leans heavily on third-party technology companies, inside an ecosystem Sarah Shaw curates.
+- **Transactions sit outside this division.** Building Operations and Experience, rebranded from Global Workplace Solutions, runs FM, security, cleaning, reception and maintenance, while disposal and acquisition belong to advisory.
+- **CBRE ranks energy saving ahead of FM optimisation.** Ricky put engineering-team optimisation as a phase-two second-order benefit, gated on integration infrastructure, with time to value possibly a year.
+- **Gain share is already a CBRE construct.** Ricky said there have been conversations about gain share both with clients and with service providers.
+- **Scale removed the proof-of-concept objection.** Ricky read 10,000 buildings as putting Janus well beyond proof of value and proof of concept.
+- **Keppel South Central carries about 55,000 live data points.** The Green Mark Platinum tower still gave up another 10% of cooling efficiency under the AI. (Bonaventure Wong)
+
+## Open questions
+
+- Will CBRE engage with an outcome-based platform deal that carries no upfront cost and splits the upside 70/30 in CBRE's favour? (Bonaventure Wong)
+- How long does a Janus deployment take to deliver value once integration starts, and is a year realistic for optimising a facilities-management team?
+- Should Janus pitch the live digital twin to CBRE's advisory business, which owns disposal and acquisition, as a transaction and valuation tool? (William Aitken)
 
 ## Context
 
@@ -75,14 +113,6 @@ The meeting found the wrong sponsor. Ten minutes into the demo Ricky said smart 
 - **Benefit order set by CBRE.** Energy saving is first-order, engineering-team optimisation a phase-two second-order benefit gated on integration, with time to value perhaps a year.
 - **Commercial ask left on the table.** The 70/30 no-upfront-cost upside share drew no answer beyond a note that gain share already exists in CBRE's contracts.
 - **Follow-up material is the whole handover.** Bonaventure will email the pack and Ricky will forward it, so Sarah Shaw's team judges Janus without having seen the demo.
-- **CBRE's smart-buildings gatekeeper is Sarah Shaw.** She holds a dual UK role as head of ESG and head of smart buildings, and curates the third-party technology ecosystem the business buys through.
-- **The sponsor had no remit for the pitch.** Ten minutes into a full platform walkthrough Ricky Bartlett said smart tech, smart buildings and digital twins are not his remit, and repeated it at the close.
-- **CBRE buys smart technology through third parties.** Ricky said the business leans heavily on third-party technology companies, inside an ecosystem Sarah Shaw curates.
-- **Transactions sit outside this division.** Building Operations and Experience, rebranded from Global Workplace Solutions, runs FM, security, cleaning, reception and maintenance, while disposal and acquisition belong to advisory.
-- **CBRE ranks energy saving ahead of FM optimisation.** Ricky put engineering-team optimisation as a phase-two second-order benefit, gated on integration infrastructure, with time to value possibly a year.
-- **Gain share is already a CBRE construct.** Ricky said there have been conversations about gain share both with clients and with service providers.
-- **Scale removed the proof-of-concept objection.** Ricky read 10,000 buildings as putting Janus well beyond proof of value and proof of concept.
-- **Keppel South Central carries about 55,000 live data points.** The Green Mark Platinum tower still gave up another 10% of cooling efficiency under the AI. (Bonaventure Wong)
 - **Where inside CBRE does an AI building-operations platform belong?**
   - Ricky Bartlett [voice 2 of 2, shared name, unverified] (speaker unconfirmed): His role is business optimisation of CBRE's own teams and service delivery; smart tech, smart buildings and digital twins are not his remit. Sarah Shaw, who is UK head of ESG and head of smart buildings, runs the third-party technology ecosystem and is best placed to understand the detail and determine fit. (14:55, 15:12, 16:09, 23:05)
   - William Aitken: The platform belongs squarely in Ricky's own area: predictive maintenance lets CBRE shrink maintenance teams while raising their efficacy, the AI hears faults a person cannot, and the installed base shows an average 30% gain on maintenance alone. He pressed that it sits well within Ricky's realm as an accretive efficiency tool. (23:39, 24:20, 25:53, 26:00)
@@ -97,14 +127,6 @@ The meeting found the wrong sponsor. Ten minutes into the demo Ricky said smart 
   - William Aitken: The live-stream digital twin is an interesting sales tool: an investor or seller can analyse the provenance of the data, see occupancy and rental income, and visualise portfolio economics, which is a different proposition from utility and building management software. (21:09, 21:13, 22:11)
   - Ricky Bartlett [voice 2 of 2, shared name, unverified] (speaker unconfirmed): His division is building operations - FM, security, cleaning, reception staff, maintenance engineers. Disposal and acquisition sit with the advisory part of the business, which decides whether any data helps a client select a building; operations comes in after the acquisition is made. (22:32, 22:48, 23:35)
   - Agreed: Not in this division. Disposal and acquisition belong to CBRE's advisory business, and Building Operations and Experience is engaged only after an acquisition completes.
-- **Blocked.** Janus cannot take the CBRE conversation any further until Ricky Bartlett makes the introduction to Sarah Shaw and her team. Blocks [[cbre]].
-- **Blocked: Nothing can be decided at Ricky Bartlett's level.** Smart tech, smart buildings and digital twins sit outside his remit, so the platform fit and the 70/30 commercial ask were both deferred. Blocks [[cbre]].
-
-## Open questions
-
-- Will CBRE engage with an outcome-based platform deal that carries no upfront cost and splits the upside 70/30 in CBRE's favour? (Bonaventure Wong)
-- How long does a Janus deployment take to deliver value once integration starts, and is a year realistic for optimising a facilities-management team?
-- Should Janus pitch the live digital twin to CBRE's advisory business, which owns disposal and acquisition, as a transaction and valuation tool? (William Aitken)
 
 ## Fact-check
 
@@ -128,6 +150,17 @@ Claims from the meeting, checked against primary sources and the vault on 7 Nov 
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M4B0E0PKCMZ1734X4RN8RJV3).
 
+## Topics
+
+- CBRE
+- UK market entry
+- smart buildings
+- digital twin
+- outcome-based pricing
+- facilities management
+- partner routing
+- Keppel South Central
+
 ## Related
 
 - Vendor: [[cbre]] — the counterparty; its Building Operations and Experience division took the pitch and routed it onward
@@ -140,7 +173,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- follow-up: [[2026-10-07-janus-x-cbre]] — the 7 October JANUS x CBRE call with the same invitee list did not go ahead with the CBRE guest and was moved to the same time on Friday 16 October; this is that rescheduled session
+- follow-up: [[2026-10-07-cbre-intro-call-postponed-to-16-october]] — the 7 October JANUS x CBRE call with the same invitee list did not go ahead with the CBRE guest and was moved to the same time on Friday 16 October; this is that rescheduled session
 
 ## Tool mentions
 
@@ -156,35 +189,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email ricky.bartlett@cbre.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.84
-- Rationale: The digest itself is high-fidelity: it correctly reconstructed a noisy, mumble-heavy transcript (Keppel/Green Mark/BIM/capex/ROI/BMS all correctly decoded), captured the real decision, three positions, three open questions and one lesson with solid evidence, and already had those applied to decisions/, lessons/ and questions/ in a prior pass. What is missing is link-layer follow-through: attendee and named vendor/project pages are not yet back-linked to this meeting, two people the meeting depends on (Sarah Shaw, Ricky Bartlett) still lack stub pages despite being flagged needs_stub, an existing matching stub (John, CTO) was never connected to this meeting's mention of him, and one of the three open questions in the note was not promoted to its own page. None of this is a person-identity error; it is safe, bounded enrichment.
-- Transcript coverage: full
-- Applied:
-  - linked people/bonaventure-wong.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked people/william-aitken.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked people/euclid-wong.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked people/rosa-wu.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked people/jdg-cr02.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked vendors/cbre.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked vendors/acrs-capital.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked vendors/keppel.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked vendors/green-mark.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked projects/keppel-south-central-poc.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked projects/janus-uk-market-entry.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-  - linked projects/bim-digital-twin.md to sources/meetings/2026-10-16-cbre-building-operations-platform-pitch.md
-- Recommended knowledge updates:
-  - enrich_existing: people/john-cto (0.75)
-  - link_only: people/bonaventure-wong (0.9)
-  - link_only: people/william-aitken (0.95)
-  - link_only: people/euclid-wong (0.85)
-  - link_only: people/rosa-wu (0.85)
-  - link_only: people/jdg-cr02 (0.9)
-  - link_only: vendors/cbre (0.9)
-  - link_only: vendors/acrs-capital (0.9)
-  - link_only: vendors/keppel (0.85)
-  - link_only: vendors/green-mark (0.85)
-  - link_only: projects/keppel-south-central-poc (0.9)
-  - link_only: projects/janus-uk-market-entry (0.85)

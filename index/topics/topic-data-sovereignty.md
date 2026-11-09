@@ -60,11 +60,11 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/qualify-write-back-path-before-building-ai-pilot-3104e4|Qualify the write-back path before scoping a building-AI pilot]] · observed · 2026-11-02
 - [[lessons/qualify-write-back-path-before-building-ai-pilot|Qualify the write-back path before scoping a building-AI pilot]] · observed · 2026-11-02
-- [[lessons/per-market-model-sovereignty-as-commercial-moat-3241e3|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
+- [[lessons/qualify-write-back-path-before-building-ai-pilot|Qualify the write-back path before scoping a building-AI pilot]] · observed · 2026-11-02
+- [[lessons/per-market-model-sovereignty-as-commercial-moat|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
 - [[lessons/per-market-model-sovereignty-as-commercial-moat|Per-market model sovereignty is the moat, not the model]] · observed · 2026-07-29
 - [[lessons/on-prem-demands-are-sovereignty-demands|Enterprise on-prem demands are usually data-sovereignty demands]] · observed · 2026-07-28
 - [[lessons/localized-models-as-commercial-moat|Localized models and per-market data sovereignty are a commercial moat, not just compliance]] · observed · 2026-06-29
-- [[lessons/localise-hiring-to-citizens-per-market-46d682|Localise hiring to citizens per market before nationalism and sovereignty rules force it]] · observed · 2026-06-01
+- [[lessons/localise-hiring-to-citizens-per-market|Localise hiring to citizens per market before nationalism and sovereignty rules force it]] · observed · 2026-06-01
 - [[lessons/localise-hiring-to-citizens-per-market|Localise hiring to citizens per market before nationalism and sovereignty rules force it]] · observed · 2026-06-01

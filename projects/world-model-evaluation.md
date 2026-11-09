@@ -3,7 +3,7 @@ type: project
 title: World Model Evaluation
 slug: world-model-evaluation
 created: 2026-06-05
-updated: 2026-11-07
+updated: 2026-11-09
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,8 +11,8 @@ sources: [2026-06-05-stanley, hgtft-neurips2025]
 related: [building-generative-operation-simulator, multiphysics-time-series-forecasting]
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
-stub_fill_body_sha: 2b552c8398c5761d
+stub_filled_at: 2026-11-09
+stub_fill_body_sha: 777248e2254ba44e
 ---
 
 # World Model Evaluation
@@ -27,7 +27,7 @@ Stand up an independent, globally-judged benchmark panel for world models, devel
 
 ## Status
 
-- planning — As of 2026-06-05, the evaluation programme exists as a proposal discussed with [[stanley-wang|Stanley Wang]] and [[rosa-wu|Rosa Wu]], modelled explicitly on [[imagenet]] (a benchmark that "creates a market").
+- planning — As of 2026-06-05, the evaluation programme exists as a proposal discussed with [[stanley-wang|Stanley Wang]] and [[rosa-wu|Rosa Wu]], modelled explicitly on imagenet (a benchmark that "creates a market").
 - A five-professor judging panel is planned, spanning China, Hong Kong, the UK, Singapore and the UAE; three of five seats were already secured as of 2026-06-05, with two still open.
 - Next steps agreed in that meeting: read Stanley Wang's world-model white paper and share it with [[lee-dung]] (and possibly [[li-feifei]], cited as the ideal panel member and ImageNet's creator) to gauge interest in joining the panel; translate Stanley Wang's HDTFT 4L and 21L test results versus general-purpose LLMs so the Janus side can evaluate the proposal; and have [[rosa-wu|Rosa Wu]] compare Janus's AI-native tooling against Stanley Wang's ontology-first data structure, which both sides judged structurally similar.
 - A tangential technical reference exists in the vault: the HGTFT NeurIPS 2025 paper (heterogeneous graph temporal fusion transformer for multiphysics time-series forecasting) is tagged as "related" reading material but does not itself discuss this evaluation programme — it is background research on physics-first world-model architecture, not a status update on the project.

@@ -30,6 +30,6 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/test-competitor-ai-claims-against-capability-7e36a0|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
+- [[lessons/test-competitor-ai-claims-against-capability|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
 - [[lessons/test-competitor-ai-claims-against-capability|Test competitor AI claims against capability, not vocabulary]] · observed · 2026-09-11
 - [[lessons/compare-on-terms-competitors-cannot-co-opt|Compare on the word competitors cannot claim, not the word they have already co-opted]] · observed · 2026-09-11

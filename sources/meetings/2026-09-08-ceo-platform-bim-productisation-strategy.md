@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:24Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong convened the platform team around Steve's prototype BIM tooling to set direction on productising BIM as a revenue stream ahead of the October POC wave"
 topics: [bim-productisation, live-bim, digital-twin, self-serve-pipeline, engineer-certification, data-dictionary, revenue-streams, poc-pipeline]
 decisions: [bim-accuracy-before-operating-dashboards, position-bim-as-live-bim-through-operations, position-janus-as-data-company-not-proptech, own-component-library-not-3d-modelling, functional-names-for-ai-agents]
@@ -31,7 +31,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-steve]
 people_binding_sha: e16ad93b03d918cc
 reparse_requested: people-labels
-digest_body_sha: 0b4f1cc7eb9e1e2f
+digest_body_sha: e8e7c2723d9953ba
 ---
 
 # CEO Platform Review: BIM Productisation Strategy — 8 Sep 2026
@@ -50,14 +50,24 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 - **Own the component library and data dictionary, not the 3D modelling.** Janus's sellable asset is ownership of the component library and data dictionary inside Prime Radiant - the knowledge of how equipment fits and behaves - not 3D modelling capability. Not fully settled. See [[own-component-library-not-3d-modelling]].
 - **Give AI agents functional names, not human names.** Janus's AI agents will be named functionally rather than given human first names. Not fully settled. See [[functional-names-for-ai-agents]].
 
-## This week
+## Action items
 
-- [ ] **Rebuild Brixos BIM from shared documents and report engine versus human effort.** The whole self-serve thesis rests on how much of a BIM the engine can produce from client documents alone. Comparing the engine's output against the human-built Brixos BIM turns the thesis into a measured number and sets the exterior/from-documents gate before interiors are attempted. Owner: Steve (not certain).
+### This week
+
+- [ ] **Rebuild Brixos BIM from shared documents and report engine versus human effort.** Owner: Steve (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The self-serve BIM thesis depends on how much of a model the engine can derive from client documents alone. Benchmarking the engine against the human-built Brixos BIM converts the thesis into a measured number and defines the exterior gate before interiors are attempted.
+  - Definition of done: A BIM derived from the Brixos documents exists with a written comparison of engine-generated versus human-in-the-loop content and elapsed time, and the team agrees whether gate one is passed.
+  - Depends / related: Depends on Rosa Wu sharing the Brixos document package, the platform data dictionary and component library, and the Emma library being ingested into Prime Radiant. Owner is external advisor Steve, so no Monday account exists for assignment.
+  - Owner reasoning: The CEO asked for the file to be handed to Steve to see what he does with it, and Steve responded in the first person that he should be able to derive the information from it. Steve is an external technical advisor with no roster slug, so assignee_slug is null.
+  - Parent task: BIM productisation - from-documents BIM benchmark
+  - Related existing tasks: BIM model engine, BIM productisation
+  - Search terms: Brixos, IFC, BIM engine, human-in-the-loop, benchmark
+  - Evidence: Just give him the file and see what he does.
 - Introduce the platform data dictionary and component library to Steve at the session scheduled for the following day. Owner: Janus platform side (speaker unidentified).
-- Ingest the existing Emma component library and data dictionary into Prime Radiant so the model can use it directly. Owner: the team.
+- Ingest the existing Emma component library and data dictionary into Prime Radiant so the model can use it directly. Owner: the team. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - **Capture the user stories and personas.** Building engineer, architect, security - that the persona-specific dashboards must serve. Owner: the team.
 
-## Longer horizon
+### Longer horizon
 
 - Build a human-out-of-the-loop BIM creation pipeline in which certified third-party architects and engineers submit source documents and the engine produces the BIM, with a staged portal and client sign-off gates to make the experience sticky. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - **Stack multiple revenue streams on technology Janus already has.** BIM creation, engineer certification, live project management, and subscription services - to hold cost of goods down and fund autonomous asset operation. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
@@ -65,17 +75,20 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 - **Build a vendor and tenant service layer on top of buildings already on the platform.** Autonomous valet parking, event egress management, tenant incentives such as timed food and drink offers - as top-line revenue.
 - **Work the October POC wave.** Several potential POCs are queued, one is already running and two more are being evaluated internally by counterparties. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: weeks.
 
-## Context
+## Blockers
+
+- Human-built BIM creation caps how many buildings Janus can take on at once, which is the stated bottleneck on both cost and time for the whole digital twin programme. Blocks [[bim-productisation]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - **BIM creation is the cost and time bottleneck, not analysis.** Steve's HVAC-cost, elevator-placement and portfolio-comparison modules run in real time as composable skills over an IFC file and were straightforward to build, while producing an accurate BIM at all is what limits how many buildings Janus can onboard.
-- Dubai now requires a BIM for building sign-off because regulators no longer want to inspect physically, which mandates BIM demand on the design and construction side but does nothing for the operating side.
-- The BIM industry charges heavily but its value stops at construction, so asset owners see no return afterwards and operators such as JLL and the large hospitality players do not use BIM at all - nobody has bridged it into operations.
-- The Janus platform already holds a data dictionary with a definition and serial number for each piece of equipment - chiller, lamp, switch - plus a component library carrying behavioural characteristics and Janus's own non-standard naming conventions, parameterised like a wiki; mapping BIM components onto that dictionary was named the hardest part of the work.
-- **File-format landscape.** Revit (AutoCAD) is the dominant 3D modelling format, IFC is the open-standard equivalent, and Steve found a San Francisco company that converts between the two; AutoCAD does not do the parametric layer. Inputs can therefore be heterogeneous as long as the output is one standard.
-- The Brixos BIM in Abu Dhabi (~500 keys) was built entirely remotely from client documents with nobody visiting the site; the rooftop photographs were only needed for texture mapping onto geometry that already existed, and drones are not permitted in the country so aerial capture has to be done by hand.
-- **Certification is being run as an audit of counterparty capability, not a rubber stamp.** Applicants are assessed through questionnaires for whether they actually have the skill and whether the team they field is right for the job.
+- Dubai now requires a BIM for building sign-off because regulators no longer want to inspect physically, which mandates BIM demand on the design and construction side but does nothing for the operating side. (not certain)
+- The BIM industry charges heavily but its value stops at construction, so asset owners see no return afterwards and operators such as JLL and the large hospitality players do not use BIM at all - nobody has bridged it into operations. (not certain)
+- The Janus platform already holds a data dictionary with a definition and serial number for each piece of equipment - chiller, lamp, switch - plus a component library carrying behavioural characteristics and Janus's own non-standard naming conventions, parameterised like a wiki; mapping BIM components onto that dictionary was named the hardest part of the work. (not certain)
+- **File-format landscape.** Revit (AutoCAD) is the dominant 3D modelling format, IFC is the open-standard equivalent, and Steve found a San Francisco company that converts between the two; AutoCAD does not do the parametric layer. Inputs can therefore be heterogeneous as long as the output is one standard. (not certain)
+- The Brixos BIM in Abu Dhabi (~500 keys) was built entirely remotely from client documents with nobody visiting the site; the rooftop photographs were only needed for texture mapping onto geometry that already existed, and drones are not permitted in the country so aerial capture has to be done by hand. (not certain)
+- **Certification is being run as an audit of counterparty capability, not a rubber stamp.** Applicants are assessed through questionnaires for whether they actually have the skill and whether the team they field is right for the job. (not certain)
 - **Self-serve dashboard building is already proven elsewhere.** At another company of the CEO's, traders now build their own dashboards without developer involvement, because static dashboards cannot keep up with changing signals and alerts. (Bonaventure Wong, not certain)
-- **Blocked.** Human-built BIM creation caps how many buildings Janus can take on at once, which is the stated bottleneck on both cost and time for the whole digital twin programme. Blocks [[bim-productisation]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -84,11 +97,30 @@ Bonaventure Wong convened the platform team around Steve's prototype BIM tooling
 
 ## External / other-department follow-ups
 
-- [ ] **Share Brixos Abu Dhabi BIM source documents with Steve.** Brixos is the only BIM Janus built entirely from remotely supplied documents, so it is the cleanest baseline for testing whether the engine can reproduce a BIM from the same inputs. Without the original package there is nothing to benchmark Steve's engine against. Owner: [[rosa-wu|Rosa Wu]] (not certain).
+- [ ] **Share Brixos Abu Dhabi BIM source documents with Steve.** Owner: [[rosa-wu|Rosa Wu]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Brixos is the only Janus BIM built entirely from remotely supplied documents, which makes it the cleanest baseline for testing whether the engine can reproduce a BIM from the same inputs. Nothing can be benchmarked until Steve holds the original package.
+  - Definition of done: Steve has the same digital blueprints and supporting documents Janus received for Brixos, with nothing added from the later site visit, and confirms he can work from them.
+  - Depends / related: Depends on the Brixos / Abu Dhabi client document set, Bonaventure Wong's clearance to share it, and Steve's availability. Sits under BIM productisation alongside the BIM model engine work.
+  - Owner reasoning: The CEO named 'rosaw' (Rosa Wu) as the person who would share the Brixos case study, then closed the loop with 'let's share that with him'. This is direct delegation by content, but every utterance in this recording is labelled with the room account, so the assignment is inferred from what was said rather than from a speaker label.
+  - Parent task: BIM productisation - from-documents BIM benchmark
+  - Related existing tasks: BIM productisation, BIM model engine
+  - Search terms: Brixos, Abu Dhabi, BIM source documents, case study, Steve
+  - Evidence: Okay, let's share that with him.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M2032S4ZK8VZXEHW0G45XFP9).
+
+## Topics
+
+- bim-productisation
+- live-bim
+- digital-twin
+- self-serve-pipeline
+- engineer-certification
+- data-dictionary
+- revenue-streams
+- poc-pipeline
 
 ## Related
 

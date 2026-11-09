@@ -40,8 +40,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/outcome-pricing-beats-free-access-a3a621|Free up front reads as worthless: price on shared outcome, not on access]] · observed · 2026-10-22
 - [[lessons/outcome-pricing-beats-free-access|Free up front reads as worthless: price on shared outcome, not on access]] · observed · 2026-10-22
-- [[lessons/client-technical-teams-are-a-due-diligence-gate-d6b4a6|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
+- [[lessons/outcome-pricing-beats-free-access|Free up front reads as worthless: price on shared outcome, not on access]] · observed · 2026-10-22
+- [[lessons/client-technical-teams-are-a-due-diligence-gate|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
 - [[lessons/client-technical-teams-are-a-due-diligence-gate|Treat client technical teams as a due-diligence gate, not a sales audience]] · observed · 2026-10-20
 - [[lessons/outcome-based-pricing-dissolves-budget-objection|Outcome-based pricing dissolves the budget objection]] · observed · 2026-10-05

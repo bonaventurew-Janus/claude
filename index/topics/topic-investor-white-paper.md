@@ -30,7 +30,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers-0e9f60|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
 - [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
-- [[lessons/investor-data-must-be-audited-not-self-reported-d8bf2a|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
+- [[lessons/anonymised-case-studies-leak-through-distinctive-numbers|Anonymised case studies still leak identity through distinctive numbers]] · observed · 2026-08-03
+- [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25
 - [[lessons/investor-data-must-be-audited-not-self-reported|Investor-facing operating data must be audited, not self-reported]] · observed · 2026-05-25

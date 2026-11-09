@@ -42,8 +42,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips-22c2b4|Re-open the vendor choice when a promised integration slips]] · observed · 2026-05-19
-- [[lessons/reopen-vendor-choice-when-promised-integration-slips-e055f3|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
+- [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
 - [[lessons/hr-platform-payroll-priced-per-country-not-per-seat-572bde|HR platform payroll is priced per country, not per seat]] · observed · 2026-05-19
-- [[lessons/hr-platform-payroll-priced-per-country-not-per-seat-e3d30c|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19
+- [[lessons/hr-platform-payroll-priced-per-country-not-per-seat|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19
 - [[lessons/hr-platform-payroll-priced-per-country-not-per-seat|Global HR platforms price payroll per country, not per seat]] · observed · 2026-05-19

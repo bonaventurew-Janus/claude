@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:33Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched the Janus Digital platform to Long Harbour's group technology officer at the firm's Piccadilly office, in a meeting brokered by Will Aitken of ACRS Capital"
 topics: [long-harbour, uk-real-estate, outcome-based-pricing, live-bim, predictive-maintenance, capex-constraints, asset-management-routing, pilot-building]
 decisions: [route-long-harbour-through-asset-management, offer-janus-funded-single-building-pilot]
@@ -37,12 +37,12 @@ meeting_qa_blocked_count: 4
 related: [long-harbour, acrs-capital]
 non_person_attendees: [meeting-room-1-piccadilly]
 reparse_requested: people-labels
-digest_body_sha: 1a814c4548f35dc2
+digest_body_sha: 9beb598ee5b01dc7
 ---
 
 # Long Harbour AI Platform Pitch — 2 Oct 2026
 
-**Source:** Fireflies recording, 16 minutes, with [[bonaventure-wong|Bonaventure]] and [[rosa-wu|Rosa Wu]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed: Euclid). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 16 minutes, with [[bonaventure-wong|Bonaventure]], [[rosa-wu|Rosa Wu]], Unidentified speaker (unconfirmed), Unidentified speaker (unconfirmed) and Unidentified speaker (unconfirmed: Euclid). Not yet confirmed: Unidentified speaker, Unidentified speaker, Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -53,21 +53,49 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 - **Route the Long Harbour opportunity through asset management, not the technology office.** Long Harbour's group technology officer closed the technology-office route and directed Janus Digital to pursue the opportunity through the asset management function, starting with an introduction to Joe Middleton, asset manager for multifamily. See [[route-long-harbour-through-asset-management]].
 - **Offer a Janus Digital-funded pilot on one Long Harbour building.** Bonaventure committed Janus Digital to fund a pilot deployment on one Long Harbour building at Janus Digital's own cost, positioned as an outcome-based service rather than a capex purchase. See [[offer-janus-funded-single-building-pilot]].
 
-## This week
+## Action items
 
-- [ ] **Secure the Joe Middleton introduction at Long Harbour multifamily.** Every other step in the Long Harbour account — commercial use case, building shortlist, funded pilot — is gated on reaching the asset management function. The technology officer explicitly identified himself as the wrong buying centre and named Joe Middleton as the right one. Owner: Long Harbour group technology officer (Fireflies label 'Meeting Room 1 Piccadill (not certain).
-- [ ] **Build the commercial use case pack for Long Harbour asset management.** The counterpart said the commercial aspect is 'quite important to get up front' and that the technical pitch was not what his construction, ESG and asset management colleagues need. Without a commercial case, the Joe Middleton introduction will not convert. Owner: [[bonaventure-wong|Bonaventure]].
-- [ ] **Brief Rosa Wu and Euclid on the Long Harbour account handover.** Bonaventure told the client his delivery team would pick up client engagement. Rosa was on the call but only ran the demo, and Euclid was present without speaking; neither has the commercial context from the pushback and the pivot to the outcome-based model. Owner: [[bonaventure-wong|Bonaventure]].
+### This week
+
+- [ ] **Secure the Joe Middleton introduction at Long Harbour multifamily.** Owner: Long Harbour group technology officer (Fireflies label 'Meeting Room 1 Piccadill (not certain).
+  - Why: Long Harbour's group technology officer stated he is not the buying centre and named Joe Middleton, asset manager for multifamily, as the stakeholder who can evaluate this commercially. The whole account is gated on that introduction.
+  - Definition of done: Introduction email or meeting to Joe Middleton has been sent and Janus Digital has a reply or a booked call.
+  - Depends / related: Depends on the Long Harbour group technology officer (identity unconfirmed - Fireflies labelled the voice as a Piccadilly meeting room) and on Joe Middleton's availability. This is an external, inbound dependency; it cannot be assigned to a Janus Digital owner.
+  - Owner reasoning: First-person commitment made twice on the recording ('What I'll do then as a follow up is definitely introduced. I think Joe Middleton.' and 'so I'll introduce you to Joe Middleton now'). Ownership of the act is unambiguous; confidence is held at medium only because Fireflies attributed the voice to a Long Harbour meeting-room account and the individual never says his own name, so the owner cannot be bound to a person record. Janus Digital must track this as an inbound dependency, not assign it internally.
+  - Parent task: Long Harbour account development
+  - Search terms: Long Harbour, Joe Middleton, multifamily, introduction, asset management
+  - Evidence: Okay, so I'll introduce you to Joe Middleton now.
+- [ ] **Build the commercial use case pack for Long Harbour asset management.** Owner: [[bonaventure-wong|Bonaventure]].
+  - Why: Long Harbour's technology officer asked explicitly for a commercial use case up front, saying the construction, ESG and asset management teams are the ones who need to look at this. The technical pitch alone did not move them.
+  - Definition of done: Written commercial use case sent to Long Harbour covering outcome-based pricing, opex impact, worked ROI/payback, funded pilot scope and Long Harbour's obligations, with receipt confirmed.
+  - Depends / related: Depends on the Joe Middleton introduction, on the building shortlist, and on delivery-team input from Rosa Wu and Euclid. Related to the decision to offer a Janus Digital-funded single-building pilot.
+  - Owner reasoning: Direct request from the Long Harbour counterpart to Bonaventure, who led the pitch and is the Janus Digital principal on the account. Bonaventure accepted the framing on the call by immediately rebutting the capex objection with the outcome-based model and the one-week AI-built BIM, which is the substance of the use case he was asked to produce.
+  - Parent task: Long Harbour account development
+  - Search terms: Long Harbour, commercial use case, outcome-based, ROI, asset management, multifamily
+  - Evidence: Come with me, come to me with the user case.
+- [ ] **Brief Rosa Wu and Euclid on the Long Harbour account handover.** Owner: [[bonaventure-wong|Bonaventure]].
+  - Why: Bonaventure told Long Harbour his delivery team would handle client engagement. Rosa and Euclid were on the call but do not hold the commercial context from the capex pushback and the outcome-based pivot.
+  - Definition of done: Rosa Wu and Euclid have a written brief on the capex constraint, asset-management routing, Joe Middleton introduction and funded-pilot offer, and the named client engagement owner for Long Harbour is agreed.
+  - Depends / related: Depends on Rosa Wu and Euclid (surname unconfirmed on the recording) and on the outcome of the Joe Middleton introduction. Related to the Long Harbour commercial use case task.
+  - Owner reasoning: First-person commitment by Bonaventure on the call ('I'll circle it with my team'), immediately followed by him naming Rosa and Euclid as the delivery and client engagement team. He is the only person who holds the full meeting context.
+  - Parent task: Long Harbour account development
+  - Search terms: Long Harbour, Rosa Wu, Euclid, delivery team, client engagement handover
+  - Evidence: Rosa and Euclid are on, on the call and they're our delivery team, so they're more at the client engagement side.
 - Shortlist the two or three Long Harbour buildings the counterpart flagged as plausible candidates and qualify them against the platform's data and complexity requirements. Owner: Janus Digital / Long Harbour jointly.
 - Keep the Long Harbour thread warm with Will Aitken at ACRS Capital, who brokered this meeting, so the referral chain stays active while the asset management introduction lands. Owner: [[bonaventure-wong|Bonaventure]].
 
-## Longer horizon
+### Longer horizon
 
 - Develop Long Harbour into a UK institutional real estate reference account by landing a funded pilot, proving opex and ROI impact with asset management, and converting the group technology officer's conditional support into sponsorship across the portfolio. Owner: [[bonaventure-wong|Bonaventure]]. Horizon: quarter.
 - Position Janus Digital as the entry point to an asset owner's wider AI strategy, moving building intelligence spend from capex budgets toward outcome-based operating expenditure. Owner: [[bonaventure-wong|Bonaventure]].
 - Build the product story around converting live operating data into financial data for asset owners, including data provenance, audit and verification, so real-time building telemetry can replace contingency budgeting. Owner: [[bonaventure-wong|Bonaventure]].
 
-## Context
+## Blockers
+
+- Long Harbour has no capex or investment budget across most of its portfolio and is in cost-reduction mode with assets on the market, which blocks any capital-funded Janus Digital deployment at the account. Blocks [[long-harbour]]. Owner: [[bonaventure-wong|Bonaventure]].
+- **Progress at Long Harbour is gated on the asset management team backing the initiative.** The group technology officer will only lend his support once a stakeholder such as asset management gets behind it. Blocks [[long-harbour]].
+
+## Findings
 
 - Long Harbour's group technology officer identified himself as a technical validator rather than a buyer, and named construction, ESG and asset management as the functions that must evaluate the platform — asking Janus Digital to come back with a commercial use case rather than a technology demo.
 - Reframing the engagement from a capex purchase to an outcome-based, Janus Digital-funded pilot reversed a rejection inside three minutes: the counterpart went from 'we can't justify the spend' to saying the model could gain traction quickly and offering an introduction plus two or three candidate buildings.
@@ -75,8 +103,6 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 - Long Harbour judged its own buildings 'not complex enough' to warrant this class of platform, which is a qualification signal for UK multifamily and residential stock versus the complex commercial assets the Janus Digital demo was built around.
 - Long Harbour pushed a BIM agenda internally for years and came close in 2019-20 on a new build where BIM was bundled into construction cost — the most cost-effective entry point available — and it was still rejected.
 - The external positioning claims Janus Digital made on this call are now on record with a prospect: a physics-based model tokenising thermodynamics, airflow and humidity at 94% realism; the first live BIM, demonstrated down to floor 32 on the firm's own Singapore property; agnostic integration with any BMS, IoT and sensor estate; roughly 60,000 data points per building flowing to the model; around 30% asset-life extension on HVAC, sensors and lifts; and BIM build time reduced to one week using AI. (Bonaventure, not certain)
-- **Blocked.** Long Harbour has no capex or investment budget across most of its portfolio and is in cost-reduction mode with assets on the market, which blocks any capital-funded Janus Digital deployment at the account. Blocks [[long-harbour]]. Owner: [[bonaventure-wong|Bonaventure]].
-- **Blocked: Progress at Long Harbour is gated on the asset management team backing the initiative.** The group technology officer will only lend his support once a stakeholder such as asset management gets behind it. Blocks [[long-harbour]].
 
 ## Open questions
 
@@ -87,6 +113,17 @@ Bonaventure Wong (joining from Singapore, with Rosa Wu screen-sharing) pitched t
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M3C7FDNGRE7SZEARFHQDKCER).
+
+## Topics
+
+- long-harbour
+- uk-real-estate
+- outcome-based-pricing
+- live-bim
+- predictive-maintenance
+- capex-constraints
+- asset-management-routing
+- pilot-building
 
 ## Related
 
@@ -113,27 +150,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - Euclid: could be more than one person; candidates: `euclid`, `euclid-wong`. Inferred from context; 2 people are called Euclid.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.82
-- Rationale: The digest itself is strong (rich summary, two durable decisions, well-sourced actions/findings/lessons, appropriate noise rejection, and correctly conservative person binding for the unidentified Long Harbour speaker and for Euclid). The revisions here are vault-hygiene and enrichment: two exact-duplicate lesson pages from this meeting's own source need archiving, the Long Harbour and ACRS Capital vendor stubs should be enriched since this is the first direct engagement, a new person (Joe Middleton) should get a stub, and the ACRS Capital attendee can be linked to an existing person page via email-domain evidence the parser did not use.
-- Transcript coverage: full
-- Applied:
-  - linked vendors/long-harbour.md to sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md
-  - linked people/rosa-wu.md to sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md
-- Recommended knowledge updates:
-  - enrich_existing: vendors/long-harbour (0.92)
-  - link_only: vendors/acrs-capital (0.78)
-  - link_only: people/william-aitken (0.78)
-  - link_only: people/rosa-wu (0.95)
-  - create_candidate: people/joe-middleton (0.82)
-  - link_only: projects/bim-digital-twin (0.68)
-  - link_only: concepts/physics-first-model (0.65)
-  - archive_noise: lessons/outcome-based-pilots-unlock-capex-frozen-accounts-30538b (0.9)
-  - archive_noise: lessons/real-estate-technology-officer-is-sponsor-not-buyer-e8f914 (0.9)
-- Review required:
-  - ambiguous_source: people/meeting-room-1-piccadilly.md (or rgc@longharbour.co.uk) - Every Long Harbour utterance is attributed by Fireflies to a meeting-room account; the speaker, who self-describes as group technology officer and personally commits to the Joe Middleton introduction and conditional sponsorship, never says his own name. Do not bind any decision, action or finding on the Long Harbour side to a named person record until a curator confirms identity (likely rgc@longharbour.co.uk, unconfirmed).
-  - person_merge: people/euclid.md vs people/euclid-wong.md - Two existing person pages share the first name 'Euclid': a generic low-confidence stub (euclid.md) and a detailed active page (euclid-wong.md, Dubai-based, closest counterpart Rosa Wu, works on Persagy-to-Janus transition). This meeting says only 'Euclid' with no surname, naming him alongside Rosa Wu as delivery/client-engagement — a pattern that matches euclid-wong.md's documented profile, but a bare first name is not an identification per the people-binding rule. A curator should confirm before either page is enriched from this meeting.
-  - person_merge: people/william-aikens.md vs people/william-aitken.md - william-aikens.md itself already flags an unresolved possible duplicate with william-aitken.md (similar name, overlapping Europe geography, no company stated for Aikens). This meeting's evidence (waitken@acrscapital.com, i.e. an ACRS Capital email domain) is clean corroboration that THIS attendee is the existing William Aitken / ACRS Capital profile (handled via link_only in page_actions), but it does not resolve whether william-aikens.md is a duplicate of the same person under a transcription variant. Surfacing this new domain evidence for the curator doing that separate reconciliation.
-  - other: lessons/ (pipeline hygiene) - Two lesson slugs from this single meeting each exist twice, as byte-identical pages differing only by a hash-style slug suffix (…-30538b, …-e8f914). This looks like a dedup/naming bug in the lesson-creation step rather than meeting-specific content; worth checking whether other recent meetings produced the same hash-suffixed duplicates.

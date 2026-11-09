@@ -29,5 +29,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 ## Lessons
 
 - [[lessons/ai-tool-fluency-is-the-real-constraint|In an AI-native team the constraint is tool fluency, not seniority]] · observed · 2026-08-14
-- [[lessons/ai-tool-fluency-beats-seniority-in-production-roles-8bc6cd|AI tool fluency, not seniority, is what unblocks production-heavy functions]] · observed · 2026-08-14
+- [[lessons/ai-tool-fluency-beats-seniority-in-production-roles|AI tool fluency, not seniority, is what unblocks production-heavy functions]] · observed · 2026-08-14
 - [[lessons/ai-tool-fluency-beats-seniority-in-production-roles|AI tool fluency, not seniority, is what unblocks production-heavy functions]] · observed · 2026-08-14

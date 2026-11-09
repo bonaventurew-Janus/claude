@@ -3,18 +3,17 @@ type: decision
 title: Cover mobile plans for the on-call IT staff only
 slug: cover-mobile-plans-for-on-call-it-staff-only
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: jon-austin
 decided_by: bonaventure-wong
 sources: [2026-10-28-cto-update-prime-radiant-cloud-it-spend]
-related: []
+related: [jon-austin, bonaventure-wong]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Cover mobile plans for the on-call IT staff only
 
 ## Decision

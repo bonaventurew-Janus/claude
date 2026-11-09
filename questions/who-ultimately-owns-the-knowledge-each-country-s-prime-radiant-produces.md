@@ -9,9 +9,9 @@ captured_at: "2026-11-06T05:33:32.978669+00:00"
 captured_by: bonaventure-wong
 raised_by: meeting
 sources: [2026-10-27-ceo-prime-radiant-hosting-ip-review]
-related: [prime-radiant]
+related: [prime-radiant, should-prime-radiant-be-mirrored-and-synchronised-across-every-market-or]
+updated: 2026-11-09
 ---
-
 # Who ultimately owns the knowledge each country's Prime Radiant produces: Janus Digital globally, or the local entity in that market?
 
 ## Context

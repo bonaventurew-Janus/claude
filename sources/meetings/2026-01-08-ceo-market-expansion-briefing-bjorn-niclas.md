@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-06T08:25:53Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global entity in late February or early March, after two to four weeks of training in Dubai"
 topics: [global expansion, singapore market entry, market equity model, outcome-based pricing, esop and compensation, executive hiring, company-in-a-box, ai-native operations]
 decisions: [rotation-hires-contract-to-global-entity, outcome-based-delta-pricing, local-market-equity-funding-model, localised-domains-and-data-per-market, wework-as-default-office-footprint, north-america-entered-last, partner-with-bms-incumbents, per-market-esop-structure, decks-as-internal-communication-standard, assess-staff-on-ai-usage, aws-replatform-of-acquired-technology, free-partner-certification-for-now]
@@ -27,7 +27,7 @@ original_title: Bjorn-Ceo
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 04e4a902b7952431
-digest_body_sha: 1b5b7ee3875b71a1
+digest_body_sha: 9ff243a5f7036139
 ---
 
 # CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026
@@ -55,26 +55,99 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
 - **Re-platform the acquired technology onto AWS over eighteen months.** The technology bought from the Chinese sister company is being re-platformed onto AWS as the first step of an eighteen-month transition programme, after which Janus forks and becomes independent. Not fully settled: bonaventure said he hopes to finish before the eighteen-month mark, so the schedule is an intention rather than a plan with checkpoints. See [[aws-replatform-of-acquired-technology]].
 - **Certify partner engineers for free for now.** Partners such as Keppel are certified on Janus processes, digital twin and integration at no cost for the time being, even though the certification programme is intended to be a P&L-backed business. Not fully settled: explicitly framed as 'for now' against a stated intention to make certification P&L-backed, with no date for the switch. See [[free-partner-certification-for-now]].
 
-## By Fri 9 Jan
+## Action items
 
-- [ ] **Send Singapore market investment deck to Bjorn Niclas.** Bjorn asked to study the market analysis in detail before answering on terms, start date and the Scandinavian path, so the deck gates his follow-up questions. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 8 Jan.
+### By Fri 9 Jan
 
-## This week
+- [ ] **Send Singapore market investment deck to Bjorn Niclas.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 8 Jan.
+  - Why: Bjorn Niclas asked to see the Singapore market study in detail before coming back on salary, expenses and start date.
+  - Definition of done: Revised Singapore market investment deck sent to Bjorn Niclas and receipt confirmed.
+  - Depends / related: Depends on Bonaventure's outstanding edits. Related to the Singapore market entry workstream and the investor one-pager.
+  - Owner reasoning: First-person commitment, repeated twice in the meeting - Bonaventure owns the deck and offered to send it.
+  - Parent task: Singapore Market Entry
+  - Related existing tasks: Singapore Investment Memo, Investment One Pager
+  - Search terms: singapore investment deck, bjorn niclas, market investment deck, singapore market entry
+  - Evidence: Bonaventure Wong: I'll send you that later today, if that's possible. I need some changes there.
 
-- [ ] **Issue Bjorn Niclas an employment offer through HR under the global entity.** Bjorn is exiting the US in February and needs the offer to budget his relocation and confirm a start date; he is one of the rotation people Bonaventure needs for market spin-ups. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Confirm UAE start date after wrapping up the US relocation.** The start date sets when the Dubai training block runs and when Bjorn can be rotated into Singapore or the UAE projects alongside Joyce Woo and Alpen. Owner: Bjorn Niclas.
-- [ ] **Travel to Singapore to close the investment round.** Closing the Singapore round is what makes Singapore operational and unlocks the Keppel expansion and the regional pull into Indonesia, Malaysia, Thailand, Vietnam and India. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- [ ] **Close the CTO hire with the Apple AI/ML lead.** Bonaventure wants the CTO for external credibility rather than hands-on engineering - the hire is part of what Janus is selling to accounts like Keppel, and he brings a talent pool. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Singapore investor conversation.** Joyce Woo speaks to the investor group next week to move towards a term sheet on the $5 million local round. Owner: [[joyce-woo|Joyce Woo]].
+### This week
+
+- [ ] **Issue Bjorn Niclas an employment offer through HR under the global entity.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Bjorn Niclas is one of the rotation team Bonaventure needs for market spin-ups and is exiting the US in February; the offer gates his planning.
+  - Definition of done: Signed offer under the global entity covering salary, ESOP and the UAE training period.
+  - Depends / related: Depends on HR, on resolving Bjorn's compensation question, and on his confirmed start date. Related to the hiring plan and the global expansion rotation team.
+  - Owner reasoning: First-person commitment: Bonaventure said he would talk to HR and that an offer would be sent.
+  - Parent task: Janus Digital Hiring Plan
+  - Related existing tasks: Janus Digital Hiring Plan
+  - Search terms: bjorn niclas offer, global entity contract, rotation hire, employment offer
+  - Evidence: Bonaventure Wong: So yeah, I'll talk to HR because we just finished off all our housekeeping stuff and we'll send an offer to you
+- [ ] **Confirm UAE start date after wrapping up the US relocation.** Owner: Bjorn Niclas. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The start date determines when the two-to-four-week Dubai training runs and when Bjorn can be rotated into market spin-ups.
+  - Definition of done: Start date agreed in writing; Bjorn indicated end of February or first week of March.
+  - Depends / related: Depends on Bjorn's US wind-up, on the offer being issued, and on CFO and CMO onboarding timing.
+  - Owner reasoning: Direct request from Bonaventure to Bjorn, which Bjorn answered with his own timeline; external owner so no slug.
+  - Parent task: Janus Digital Hiring Plan
+  - Related existing tasks: Janus Digital Hiring Plan
+  - Search terms: bjorn niclas start date, dubai training block, relocation sweden los angeles
+  - Evidence: Bonaventure Wong: So one. Just let me know when you can start.
+- [ ] **Travel to Singapore to close the investment round.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: Closing the round makes Singapore operational and unlocks the Keppel expansion and the regional pull into Southeast Asia.
+  - Definition of done: Singapore investment closed and funds committed.
+  - Depends / related: Depends on the term sheet from Joyce Woo and on Bonaventure's mid-February travel window.
+  - Owner reasoning: First-person commitment; closing the round is explicitly his step after Joyce's negotiation.
+  - Parent task: Singapore Market Entry
+  - Related existing tasks: Capital Raising, Singapore Entity Setup
+  - Search terms: singapore close, singapore investment round, capital raising singapore
+  - Evidence: Bonaventure Wong: if we come to a term sheet then I will go to to Singapore to close that. And then, then Singapore's up and running
+- [ ] **Close the CTO hire with the Apple AI/ML lead.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The CTO is wanted for external credibility with enterprise buyers and for the talent pool he brings, not primarily for hands-on engineering.
+  - Definition of done: Signed CTO offer with the cash-versus-equity split agreed.
+  - Depends / related: Depends on C-suite ESOP allocation and the candidate accepting equity in lieu of cash. Candidate not named in the transcript.
+  - Owner reasoning: First-person commitment; Bonaventure is personally running the C-suite hiring process.
+  - Parent task: Janus Digital Hiring Plan
+  - Related existing tasks: Janus Digital Hiring Plan
+  - Search terms: cto hire, apple ai ml, c-suite recruitment, incoming cto
+  - Evidence: Bonaventure Wong: I'm trying to get this Apple guy on board. We're on the last track, hopefully we can get him on board.
+- **Singapore investor conversation.** Joyce Woo speaks to the investor group next week to move towards a term sheet on the $5 million local round. Owner: [[joyce-woo|Joyce Woo]]. Raised by [[bonaventure-wong|Bonaventure Wong]].
 - **Cost-neutral role bucket for Bjorn.** Bonaventure wants him placed somewhere that does not hit the direct cost line before HR issues the offer. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **CFO psych test result.** The CFO offer is out and his start depends on the assessment coming back clean. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Send Bonaventure written questions on salary, UAE costs and growth path.** Bjorn cannot budget his relocation or accept without these numbers, and the answers determine whether the late-February start holds. Owner: Bjorn Niclas. Due Mon 12 Jan.
-- [ ] **Negotiate the Singapore investor term sheet with the local investor group.** The term sheet is the trigger for Bonaventure flying out to close, and the Singapore round funds the first market outside the UAE. Owner: [[joyce-woo|Joyce Woo]] (not certain). Due Fri 16 Jan.
-- [ ] **Spin up the Singapore entity before the end of January.** The entity has to exist before Janus can onboard Keppel business or employ anyone locally, and the Keppel POC is already moving into expansion. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Sat 31 Jan.
-- [ ] **Hold the 16 January advisory call with the former Microsoft AI head.** Janus is selling the credibility of its research team to enterprise buyers like Keppel, so board-level AI names are a commercial asset, not just governance. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 16 Jan.
+- [ ] **Send Bonaventure written questions on salary, UAE costs and growth path.** Owner: Bjorn Niclas. Due Mon 12 Jan.
+  - Why: Bjorn needs salary, UAE expense exposure and the post-six-month growth path before he can commit to a start date.
+  - Definition of done: Written questions received by Bonaventure and answered as part of the offer.
+  - Depends / related: External owner with no Monday account. Depends on the Singapore deck being sent first.
+  - Owner reasoning: First-person commitment by Bjorn; he is external, so there is no roster slug or Monday account to assign.
+  - Parent task: Janus Digital Hiring Plan
+  - Related existing tasks: Janus Digital Hiring Plan
+  - Search terms: bjorn niclas questions, salary uae expenses, rotation hire terms
+  - Evidence: Bjorn Niclas: I could shoot you some follow up questions over emails in a couple of days after I take some time to digest.
+- [ ] **Negotiate the Singapore investor term sheet with the local investor group.** Owner: [[joyce-woo|Joyce Woo]] (not certain). Due Fri 16 Jan. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The term sheet triggers the close and funds the first market outside the UAE.
+  - Definition of done: Signed term sheet covering the 5 million and the agreed equity percentage of the Singapore entity.
+  - Depends / related: Depends on Joyce's gardening leave restrictions, the single-investor condition agreed with the family office, and resolving 10% versus 20%.
+  - Owner reasoning: Delegated by Bonaventure, but the transcript names her only as 'Joyce'; the Singapore CEO and investor-introducer context matches Joyce Woo on the roster.
+  - Parent task: Singapore Market Entry
+  - Related existing tasks: Singapore Entity Setup, Capital Raising, Singapore Market Entry
+  - Search terms: singapore term sheet, singapore investor, local entity equity, joyce woo
+  - Evidence: Bonaventure Wong: Joyce is going to be talking to them next week and if we come to a term sheet then I will go to to Singapore to close that.
+- [ ] **Spin up the Singapore entity before the end of January.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Sat 31 Jan.
+  - Why: The entity must exist before Janus can onboard Keppel business or employ locally, and the Keppel POC is already expanding.
+  - Definition of done: Singapore entity registered, bank account open, able to contract and onboard business.
+  - Depends / related: Depends on the incomplete company-in-a-box, the investor close, and Joyce Woo's gardening leave until May.
+  - Owner reasoning: First-person statement of intent with a date; Bonaventure owns entity setup at group level.
+  - Parent task: Singapore Market Entry
+  - Related existing tasks: Singapore Entity Setup, Singapore Entity Spin Up, Company In A Box
+  - Search terms: singapore entity, spin up singapore, entity incorporation, bank account singapore
+  - Evidence: Bonaventure Wong: Which means I want to spin up Singapore before end of January.
+- [ ] **Hold the 16 January advisory call with the former Microsoft AI head.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Fri 16 Jan.
+  - Why: Janus sells the credibility of its research bench to enterprise buyers, so senior AI advisors are a commercial asset.
+  - Definition of done: Call held on 16 January and the advisory or board role confirmed.
+  - Depends / related: Name heard as 'Li Dung' / 'Li Tang' in the transcript and is not confirmed - verify before creating a person record.
+  - Owner reasoning: First-person commitment with a date; the relationship is Bonaventure's from his New York days.
+  - Parent task: Janus Digital Hiring Plan
+  - Search terms: advisory board ai researcher, 16 january call, board appointment
+  - Evidence: Bonaventure Wong: I'm having a call on, on the 16th, which I'm actually going to have him be on advisory for us.
 - **Ten countries this year, thirty the next.** Each market funded by a $5 million local round, giving roughly $50 million of expansion capital in 2026. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - **Ten million ARR per market inside eighteen months.** Ten markets then put group revenue near $100 million. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - **IPO within five years.** Bonaventure values Janus at $2 billion today and wants a $50 billion exit, after which he steps back. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -87,14 +160,18 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
 - **Daily payment experiment in the UAE.** Mortgages, car payments, insurance, utilities and mobile bills paid daily as a cash-flow and basic-income style test. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Second 'operational box' after company-in-a-box.** Engagement playbook covering who to talk to and who the first client is in a new market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 
-## Context
+## Blockers
 
-- **Bjorn's start date.** He joins the global entity contractually, arriving in Dubai end of February or first week of March for two to four weeks of training, then rotating.
-- **Singapore.** Joyce Woo talks to the investor group next week; if a term sheet lands Bonaventure flies out to close, and he wants the entity spun up before end of January.
-- **Commercial model.** Per-building cost recovery plus 20-30% of the savings delta, with a 75% gross-margin target; Bonaventure revised the earlier 85% figure down himself.
-- **Compensation.** 15% ESOP pool per market, one-year cliff, monthly vesting over three years, acceleration on IPO; Bjorn's own number is still unanswered and he will ask by email.
-- **Expansion pace.** Ten countries this year at $5 million each, thirty the following year, with the incomplete company-in-a-box named as the real constraint.
-- **Deck.** Bonaventure sends the Singapore market investment deck to Bjorn today, eyes only, after making pending edits.
+- **The company-in-a-box is incomplete.** Onboarding, HR and finance are not done - which caps how fast Janus can take on new markets. Blocks [[global-expansion-2026]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Indonesia has an investor ready but Janus is not operationally able to enter, so the market stays unopened. Blocks [[global-expansion-2026]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Joyce Woo's gardening leave runs until May and is already causing her to decline work on the Singapore setup. Blocks [[singapore-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- Chinese-national secondees cannot be deployed to the UK, so the UK and European rotation needs a team Janus has not built yet. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **The CFO start is contingent on his psychometric assessment result.** Owner: [[bonaventure-wong|Bonaventure Wong]].
+- The UK investor discussion is waiting on Simon's approval and an engineering review, and the principals were away over Christmas. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Janus has no CMO, so the partner-led marketing and positioning work has no owner.** Blocks [[head-of-marketing-hire]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
+
 - **Singapore smart-building market size.** About $15 billion by 2030, the fastest-growing in Asia Pacific, with building management systems at 70.2% of it. (Bonaventure Wong, not certain)
 - **Green compliance is mandatory, not discretionary.** Singapore targets 80% green buildings by 2030 and non-compliant buildings pay about ten times the utility cost. (Bonaventure Wong, not certain)
 - **Keppel POC beat the Japanese BMS incumbent.** The first proof of concept is complete, expansion is under way, and 34 Singapore properties are indicated after six months. (Bonaventure Wong)
@@ -111,6 +188,24 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
 - **Cost of market entry is flat.** $5 million buys roughly 40 buildings in any market regardless of market size. (Bonaventure Wong)
 - **Revenue-per-head benchmark.** $5-10 million per person, so a $100 million market should run on ten to twenty people. (Bonaventure Wong)
 - **Interim inter-company accounting.** Global pays market setup costs and is reimbursed once the local entity is funded. (Bonaventure Wong, not certain)
+
+## Open questions
+
+- What salary, ESOP allocation and UAE expense coverage will Janus offer a global-entity rotation hire during the pre-funding startup phase?
+- Should the cost-recovery-plus-delta commercial model be one global standard, or adapted market by market?
+- Which two markets after Singapore should Janus fund in 2026? (Bonaventure Wong)
+- How much equity should the Singapore investor group receive for the $5 million - 10% or 20%? (Bonaventure Wong)
+- How should Janus split its markets regionally once the entity count passes ten? (Bonaventure Wong)
+- Will Janus build the certified-engineer marketplace, and who would own it? (Bonaventure Wong)
+
+## Context
+
+- **Bjorn's start date.** He joins the global entity contractually, arriving in Dubai end of February or first week of March for two to four weeks of training, then rotating.
+- **Singapore.** Joyce Woo talks to the investor group next week; if a term sheet lands Bonaventure flies out to close, and he wants the entity spun up before end of January.
+- **Commercial model.** Per-building cost recovery plus 20-30% of the savings delta, with a 75% gross-margin target; Bonaventure revised the earlier 85% figure down himself.
+- **Compensation.** 15% ESOP pool per market, one-year cliff, monthly vesting over three years, acceleration on IPO; Bjorn's own number is still unanswered and he will ask by email.
+- **Expansion pace.** Ten countries this year at $5 million each, thirty the following year, with the incomplete company-in-a-box named as the real constraint.
+- **Deck.** Bonaventure sends the Singapore market investment deck to Bjorn today, eyes only, after making pending edits.
 - **Should the commercial model be one standard across every market, or adapted market by market?**
   - Bjorn Niclas: A single standardised model across global markets would be far easier to manage, and he suggested Scandinavia would skew to ESG compliance rather than cost reduction because its building technology is already advanced. (15:07, 16:32)
   - Bonaventure Wong: The deltas will differ by market, so Janus must first understand what each customer is buying it for; the shared structure is the delta split itself, not a fixed metric, and Janus holds many matrices rather than taking a flat percentage of everything saved. (17:10, 17:51)
@@ -123,26 +218,21 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
   - Bjorn Niclas: Denmark, Sweden and Norway share a mindset and need no cultural separation, so one person could cover all three regions. (49:00)
   - Bonaventure Wong: A local national must take the lead and own the market, because credibility and policymaker access cannot be replicated from outside - but he also noticed that key accounts are already opening doors in every market, which weakens the case for boots on the ground. (47:20, 58:32)
   - Not settled: Bonaventure is still weighing a local-national CEO per country against letting key accounts pull Janus in; it depends on how much door-opening Keppel and similar accounts deliver without a local hire.
-- **Blocked: The company-in-a-box is incomplete.** Onboarding, HR and finance are not done - which caps how fast Janus can take on new markets. Blocks [[global-expansion-2026]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Indonesia has an investor ready but Janus is not operationally able to enter, so the market stays unopened. Blocks [[global-expansion-2026]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Joyce Woo's gardening leave runs until May and is already causing her to decline work on the Singapore setup. Blocks [[singapore-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** Chinese-national secondees cannot be deployed to the UK, so the UK and European rotation needs a team Janus has not built yet. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked: The CFO start is contingent on his psychometric assessment result.** Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked.** The UK investor discussion is waiting on Simon's approval and an engineering review, and the principals were away over Christmas. Blocks [[uk-market-entry]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked: Janus has no CMO, so the partner-led marketing and positioning work has no owner.** Blocks [[head-of-marketing-hire]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-
-## Open questions
-
-- What salary, ESOP allocation and UAE expense coverage will Janus offer a global-entity rotation hire during the pre-funding startup phase?
-- Should the cost-recovery-plus-delta commercial model be one global standard, or adapted market by market?
-- Which two markets after Singapore should Janus fund in 2026? (Bonaventure Wong)
-- How much equity should the Singapore investor group receive for the $5 million - 10% or 20%? (Bonaventure Wong)
-- How should Janus split its markets regionally once the entity count passes ten? (Bonaventure Wong)
-- Will Janus build the certified-engineer marketplace, and who would own it? (Bonaventure Wong)
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KECJZM5T4G586ZHVJETR8KYM).
+
+## Topics
+
+- global expansion
+- singapore market entry
+- market equity model
+- outcome-based pricing
+- esop and compensation
+- executive hiring
+- company-in-a-box
+- ai-native operations
 
 ## Related
 

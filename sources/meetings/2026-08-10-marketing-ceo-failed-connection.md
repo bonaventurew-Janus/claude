@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:16Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "This was a 1-minute recording of a call between Bonaventure Wong, Andrew Soane, and a third participant (jdg-cr02@janusd.com) that did not connect"
 topics: [connection-failure]
 decisions: []
@@ -27,7 +27,7 @@ original_title: Meet – Marketing -CEO
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: aed2b03b7be7e64a
-digest_body_sha: d6601b3660f35d37
+digest_body_sha: 106c799936ff3421
 ---
 
 # Marketing-CEO Call (Failed Connection) — 10 Aug 2026
@@ -41,3 +41,7 @@ This was a 1-minute recording of a call between Bonaventure Wong, Andrew Soane, 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZNCX8HCP8EGG4E7MVW37DPQ).
+
+## Topics
+
+- connection-failure

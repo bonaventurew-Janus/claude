@@ -9,8 +9,8 @@ captured_at: "2026-09-16T10:03:48.521791+00:00"
 captured_by: bonaventure-wong
 raised_by: bonaventure-wong
 sources: [2026-09-15-bim-data-architecture-database-vs-prime-radiant]
-related: [prime-radiant, federated-departmental-prime-radiant-instances]
-updated: 2026-11-06
+related: [prime-radiant, federated-departmental-prime-radiant-instances, should-the-bim-data-layer-be-a-purpose-built-relational-store-postgresql]
+updated: 2026-11-09
 ---
 # Where will the BIM data layer live once it outgrows a laptop - locally, hosted, or federated - and what data-sovereignty and access-hierarchy constraints apply?
 

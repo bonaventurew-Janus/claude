@@ -33,17 +33,17 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/answer-the-operating-model-question-first-119515|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
 - [[lessons/answer-the-operating-model-question-first|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
-- [[lessons/asset-manager-versus-facility-manager-value-pitch-85b2ad|Asset managers buy forecasting; facility managers buy fewer breakdowns]] · observed · 2026-10-29
+- [[lessons/answer-the-operating-model-question-first|Answer the operator's question before re-pitching the platform]] · observed · 2026-11-06
 - [[lessons/asset-manager-versus-facility-manager-value-pitch|Asset managers buy forecasting; facility managers buy fewer breakdowns]] · observed · 2026-10-29
-- [[lessons/own-the-knowledge-vocabulary-700236|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
+- [[lessons/asset-manager-versus-facility-manager-value-pitch|Asset managers buy forecasting; facility managers buy fewer breakdowns]] · observed · 2026-10-29
 - [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
-- [[lessons/price-the-data-provenance-work-566105|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
+- [[lessons/own-the-knowledge-vocabulary|Own the knowledge vocabulary, because the data-warehouse framing puts you in someone else's bake-off]] · observed · 2026-09-07
 - [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
-- [[lessons/utility-contracts-leak-without-submetered-verification-8ac43d|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
+- [[lessons/price-the-data-provenance-work|Data provenance work is the differentiator, so price it instead of bundling it]] · observed · 2026-09-07
 - [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
-- [[lessons/live-in-meeting-demo-replaces-developer-round-trip-cd0646|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
+- [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
+- [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
 - [[lessons/live-in-meeting-demo-replaces-developer-round-trip|Build the client demo live in the meeting instead of returning weeks later]] · observed · 2026-07-13
 - [[lessons/lead-transition-meetings-with-why-we-exist|Lead client transition meetings with why we exist, not with capability]] · observed · 2026-06-22
 

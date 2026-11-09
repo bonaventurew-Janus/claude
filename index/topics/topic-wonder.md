@@ -44,7 +44,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/live-generated-client-demos-66d215|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
 - [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
-- [[lessons/sell-on-asset-value-uplift-not-cost-savings-5bf783|Sell efficiency technology on asset-value uplift, not on cost savings]] · observed · 2026-02-09
+- [[lessons/live-generated-client-demos|Build the client demo live instead of taking it back to the developers]] · observed · 2026-07-13
+- [[lessons/sell-on-asset-value-uplift-not-cost-savings|Sell efficiency technology on asset-value uplift, not on cost savings]] · observed · 2026-02-09
 - [[lessons/sell-on-asset-value-uplift-not-cost-savings|Sell efficiency technology on asset-value uplift, not on cost savings]] · observed · 2026-02-09

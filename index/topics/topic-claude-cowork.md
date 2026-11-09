@@ -46,7 +46,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/calendar-agents-cannot-move-meetings-you-do-not-own-488813|Calendar agents cannot move meetings you do not organise]] · observed · 2026-06-08
 - [[lessons/calendar-agents-cannot-move-meetings-you-do-not-own|Calendar agents cannot move meetings you do not organise]] · observed · 2026-06-08
-- [[lessons/agent-actions-bounded-by-platform-permissions-299377|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
+- [[lessons/calendar-agents-cannot-move-meetings-you-do-not-own|Calendar agents cannot move meetings you do not organise]] · observed · 2026-06-08
+- [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08
 - [[lessons/agent-actions-bounded-by-platform-permissions|Agent actions on SaaS tools are bounded by the platform's permission model, not the agent's capability]] · observed · 2026-06-08

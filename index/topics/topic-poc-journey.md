@@ -35,9 +35,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/partner-led-entry-beats-direct-entry-long-contracts-34b86a|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
 - [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
-- [[lessons/utility-contracts-leak-without-submetered-verification-8ac43d|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
+- [[lessons/partner-led-entry-beats-direct-entry-long-contracts|Partner-led entry beats direct entry where incumbent contracts run ten years]] · observed · 2026-08-27
+- [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
 - [[lessons/utility-contracts-leak-without-submetered-verification|Long-dated utility contracts leak value invisibly without sub-metered verification]] · observed · 2026-08-27
 
 ## Pulse

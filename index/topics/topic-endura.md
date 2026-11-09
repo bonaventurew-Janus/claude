@@ -50,8 +50,8 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features-2a40f1|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
 - [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
-- [[lessons/model-availability-is-market-specific-92824f|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
+- [[lessons/prime-radiant-tenant-needs-ingestion-sequence-not-features|A new Prime Radiant tenant without a document backlog needs an ingestion sequence, not features]] · observed · 2026-11-02
+- [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
 - [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
 - [[lessons/gulf-lp-capital-gated-on-ai-strategy|Gulf LP capital is now gated on a demonstrable AI strategy]] · observed · 2026-07-22

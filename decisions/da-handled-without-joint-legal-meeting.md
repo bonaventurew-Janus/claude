@@ -3,13 +3,13 @@ type: decision
 title: No two-legal-team meeting on the DA
 slug: da-handled-without-joint-legal-meeting
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: resolved
 owner: joyce-woo
 decided_by: joyce-woo
 sources: [2026-07-27-p-to-j-transition-ceo-weekly]
-related: []
+related: [joyce-woo]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium

@@ -27,10 +27,10 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/codify-expert-recommendation-as-a-decision-tree-a8284b|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
+- [[lessons/codify-expert-recommendation-as-a-decision-tree|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
 - [[lessons/codify-expert-recommendation-as-a-decision-tree|Codify expert recommendation as a decision tree before reaching for AI]] · observed · 2026-06-10
 - [[lessons/capture-is-worthless-without-an-output-loop|Capture is worthless without an output loop]] · observed · 2026-06-10
-- [[lessons/source-of-truth-versus-derivative-wiki-layer-847920|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
 - [[lessons/source-of-truth-versus-derivative-wiki-layer|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
-- [[lessons/raw-transcripts-over-vendor-meeting-summaries-74eb11|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
+- [[lessons/source-of-truth-versus-derivative-wiki-layer|Separate the source of truth from the wiki that explains it]] · observed · 2026-06-03
+- [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03
 - [[lessons/raw-transcripts-over-vendor-meeting-summaries|Raw transcripts, not vendor summaries, are the canonical record of a meeting]] · observed · 2026-06-03

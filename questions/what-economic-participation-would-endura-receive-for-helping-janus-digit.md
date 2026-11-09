@@ -9,9 +9,9 @@ captured_at: "2026-11-04T13:18:36.768122+00:00"
 captured_by: bonaventure-wong
 raised_by: michael-chung
 sources: [2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp]
-related: [endura, capital-raising]
+related: [endura, capital-raising, endura-korea-partner-economics-deferred-until-intros-convert]
+updated: 2026-11-09
 ---
-
 # What economic participation would Endura receive for helping Janus Digital land multi-asset clients in Korea?
 
 ## Context

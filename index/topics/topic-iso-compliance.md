@@ -34,9 +34,9 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/combine-iso-standards-at-the-shared-clause-layer-dbf1c0|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15
 - [[lessons/combine-iso-standards-at-the-shared-clause-layer|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15
-- [[lessons/one-management-system-for-group-iso-certification-1c8638|One group management system is the precondition for a single ISO certificate]] · observed · 2026-03-27
+- [[lessons/combine-iso-standards-at-the-shared-clause-layer|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15
 - [[lessons/one-management-system-for-group-iso-certification|One group management system is the precondition for a single ISO certificate]] · observed · 2026-03-27
-- [[lessons/technical-translation-needs-a-domain-reviewer-a2fb2e|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
+- [[lessons/one-management-system-for-group-iso-certification|One group management system is the precondition for a single ISO certificate]] · observed · 2026-03-27
+- [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06
 - [[lessons/technical-translation-needs-a-domain-reviewer|Technical translation needs a domain reviewer, not just a language pass]] · observed · 2026-01-06

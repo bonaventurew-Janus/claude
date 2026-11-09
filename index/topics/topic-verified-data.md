@@ -28,5 +28,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/counterparty-verified-data-as-financial-asset-fc15db|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
+- [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25
 - [[lessons/counterparty-verified-data-as-financial-asset|Counterparty-verified data turns operational telemetry into a financial-grade asset]] · observed · 2026-05-25

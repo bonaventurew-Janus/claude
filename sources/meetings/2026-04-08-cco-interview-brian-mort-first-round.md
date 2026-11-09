@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:17:44Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "First-round Chief Commercial Officer interview, run by Bonaventure Wong from Singapore (where he was attending a local board meeting) with external candidate Brian Mort, who is Dubai-based at the DIFC AI campus"
 topics: [cco-hiring, candidate-assessment, outcome-based-pricing, market-by-market-spv, digital-twin-bim, capital-structure, partner-strategy, ai-native-operating-model]
 decisions: [no-revenue-share-with-large-technology-partners, fund-market-expansion-through-local-spvs-not-vc-rounds, citizen-only-staffing-in-every-market, retire-per-project-delivery-team-and-poc-model, outcome-based-thirty-percent-delta-pricing]
@@ -30,12 +30,12 @@ unresolved_speakers: [unidentified-emmanuel]
 people_binding_sha: 4906648643ece88d
 reparse_requested: people-labels
 related: [difc]
-digest_body_sha: 95d86191b4f14a3b
+digest_body_sha: fd89a49d7d8d02ac
 ---
 
 # CCO Candidate Interview - Brian Mort (First Round) — 8 Apr 2026
 
-**Source:** Fireflies recording, 94 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[brian-mort|Brian Mort]], [[mariam-mahmood|Mariam Mahmood]], Unidentified speaker (unconfirmed: Emmanuel), [[sunshine-v|sunshine-janusd]] and [[jdg-cr02|jdg-cr02-janusd]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 94 minutes, with [[bonaventure-wong|Bonaventure Wong]], [[brian-mort|Brian Mort]], [[mariam-mahmood|Mariam Mahmood]], Unidentified speaker (unconfirmed: Emmanuel), [[sunshine-v|Sunshine Vundisa]] and [[jdg-cr02|jdg-cr02@janusd.com]]. Not yet confirmed: Unidentified speaker. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -49,13 +49,23 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - **Stop running per-project delivery teams and full proof-of-concept engagements.** Janus will no longer staff each engagement with a dedicated post-sales delivery team and project manager per PLC, and will not run full proofs of concept; it moves to a pre-built digital twin with client-uploaded documentation and a lighter consultancy-style engagement. Not fully settled. See [[retire-per-project-delivery-team-and-poc-model]].
 - **Price on 30% of the savings Delta with a no-profit recovery cost fee.** Janus's commercial model is to take 30% of the measured savings Delta - if the client does not save, the client does not pay - underpinned by a no-profit recovery cost fee that covers the cloud cost of serving the building. See [[outcome-based-thirty-percent-delta-pricing]].
 
-## This week
+## Action items
 
-- [ ] **Issue CCO written test to Brian Mort and schedule the second-round discussion.** Bonaventure told Brian the remaining stages are a written test and then a final discussion of that written work, and Brian asked for more time to explore the CCO role scope. Without the test being issued the candidacy stalls, and Janus has an explicit people shortage that is already delaying contracts and market entry. Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
-- Brian Mort digests the company material from this session and comes back with further questions for the second round. Owner: Brian Mort.
-- Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. Owner: Bonaventure Wong / Brian Mort.
+### This week
 
-## Longer horizon
+- [ ] **Issue CCO written test to Brian Mort and schedule the second-round discussion.** Owner: [[bonaventure-wong|Bonaventure Wong]] (not certain).
+  - Why: Bonaventure closed the first-round interview by setting out the remaining process: a written test that makes the candidate think through the questions raised in this conversation, followed by a final discussion walking through what was written. Brian also asked for further time specifically to understand how the CCO role would lay down the global support fabric for the regional operating companies. Janus is short of people and is delaying contracts as a result, so the executive pipeline is time-sensitive.
+  - Definition of done: Written test issued to Brian Mort, answers received, and the final-round discussion of those answers scheduled.
+  - Depends / related: Depends on Mariam Mahmood (HR) for scheduling, Emmanuel at Ignite Selection as the recruiter channel, Brian Mort's availability, and a clearer internal definition of the CCO role and global support model. Related to the wider CCO search and Janus executive hiring pipeline.
+  - Owner reasoning: Bonaventure described the process in the first person as the interviewer and process owner ('the process that we go through', 'when we do a second round'), and he is the hiring principal for a direct report. He did not explicitly name who physically sends the test - Mariam Mahmood (HR) and Emmanuel at Ignite Selection were both on the invite and may execute - so ownership is at the decision level rather than confirmed administrative ownership.
+  - Parent task: CCO hiring pipeline - Brian Mort
+  - Related existing tasks: CCO search via Ignite Selection, Janus executive hiring pipeline
+  - Search terms: Brian Mort, CCO written test, Ignite Selection, second round interview, Chief Commercial Officer
+  - Evidence: Bonaventure Wong: There is a written test involved to kind of think through some of the, the questions that we've kind of answered
+- Brian Mort digests the company material from this session and comes back with further questions for the second round. Owner: Brian Mort. Raised by [[bonaventure-wong|Bonaventure Wong]].
+- Arrange an in-person meeting in Dubai on Bonaventure's next visit, as an addition to the formal interview stages. Owner: Bonaventure Wong / Brian Mort. Raised by [[brian-mort|Brian Mort]].
+
+### Longer horizon
 
 - **Scale to roughly 30 countries within about two years.** 10 markets first, then another 20 the following year - using Singapore as the template market and a reusable knowledge repository to accelerate each entry. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 - Reach an IPO within about five years, with listing venue deliberately left open until the geopolitical and valuation picture is clearer, which is why only patient private capital is being taken per market. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
@@ -64,7 +74,11 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - Move Janus's positioning beyond proptech into a broader data and agentic-AI platform, where proptech is only the first vertical and the thesis is that all data is correlated to capital. Owner: [[bonaventure-wong|Bonaventure Wong]].
 - **Governance load grows with the model.** Bonaventure projected roughly 60 countries, 60 boards and 60 different investors by the third year, and is counting on AI to streamline multi-board and tax coordination. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: year.
 
-## Context
+## Blockers
+
+- Janus is holding back from signing contracts and pushing into market because it does not have enough people, while simultaneously raising capital for every market. Owner: [[bonaventure-wong|Bonaventure Wong]].
+
+## Findings
 
 - Data has a different value depending on which stakeholder in the real-estate value chain receives it, so Janus deliberately sells the same data upward - to sovereign funds, REITs, pension funds and PE owners as asset-value uplift - rather than to the engineers and operators who generate it. Bonaventure illustrated it with a bottle of water costing one dirham in a supermarket and ten at Dubai Airport: the product is unchanged, only the context of value. (Bonaventure Wong)
 - A Rixos Saadiyat property is running fully autonomously and saving around 1.5M dirham a year on utilities alone, before any labour saving. At the roughly 7% cap rate for that market this equates to about 20M dirham of asset-value uplift, which in turn improves the owner's borrowing capacity. (Bonaventure Wong)
@@ -79,7 +93,6 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 - **Candidate context and potential conflict.** Brian is currently serving at Red Sand, a small self-funded company building a sovereign on-prem agentic appliance - four Nvidia GPUs in a carry-on-suitcase form factor scaling to a sea container, assembled in Holland with its own operating layer, sold 100% through resellers and technology partners, claiming up to 40% cost reduction versus cloud. He proposed it unprompted as a possible partner for Janus and said what it needs most is access to senior government, banking and infrastructure relationships of the kind Bonaventure has. Bonaventure responded with general partnership openness but made no commitment. (Brian Mort, not certain)
 - **Candidate motivation.** Brian said he could not work in a 'super tanker' business such as IBM or SAP and has always had the most impact in speedboat-style organisations that can turn quickly. He described himself as an organisational design expert as well as a commercial leader, with particular attention to behavioural science and motivation, and he has been building Middle East businesses for 15+ years, having moved to Dubai a month before the regional conflict to bring a company into the DIFC AI campus. (Brian Mort, not certain)
 - Named UK investor conversations for the market-by-market model are with Reuben Brothers, Richard Livingston and Roundhill Capital, deliberately limited to private money because it is patient enough to wait roughly five years, given that Janus cannot yet commit to a listing venue. (Bonaventure Wong)
-- **Blocked.** Janus is holding back from signing contracts and pushing into market because it does not have enough people, while simultaneously raising capital for every market. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
 ## Open questions
 
@@ -92,6 +105,17 @@ First-round Chief Commercial Officer interview, run by Bonaventure Wong from Sin
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KNNQ7JZP2H40S5MQ6SJNHAT7).
+
+## Topics
+
+- cco-hiring
+- candidate-assessment
+- outcome-based-pricing
+- market-by-market-spv
+- digital-twin-bim
+- capital-structure
+- partner-strategy
+- ai-native-operating-model
 
 ## Related
 
@@ -109,7 +133,7 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[roundhill-capital]] — prospective UK market investor under discussion
 - Vendor: [[honeywell]] — named with Siemens as a legacy building-systems incumbent facing customer churn to agentic approaches
 - Vendor: [[universal-studios]] — existing Janus theme-park client cited as proof the stack generalises beyond offices
-- Concept candidate: Outcome Based Delta Pricing — Janus takes 30% of measured savings Delta with a no-profit recovery cost fee; defined in detail in this conversation
+- Concept: [[outcome-based-delta-pricing]] — Janus takes 30% of measured savings Delta with a no-profit recovery cost fee; defined in detail in this conversation
 - Concept candidate: Market By Market Spv Model — each country is a local company funded by roughly USD 5M of investor working capital against a contributed tech stack, with local data sovereignty and citizen-only staffing
 
 ## Tool mentions

@@ -106,14 +106,14 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 - [[lessons/automated-onboarding-rejection-needs-a-named-human|An automated onboarding rejection needs a human, not a better application]] · observed · 2026-10-19
 - [[lessons/document-handover-before-transferring-approval-rights|Document the role handover before transferring approval rights]] · observed · 2026-09-01
 - [[lessons/verify-agent-sources-render-for-humans|Agent-fetched sources must render for humans, not just for the crawler]] · observed · 2026-08-31
-- [[lessons/build-the-ledger-buy-the-licensed-rails-03ce2e|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
 - [[lessons/build-the-ledger-buy-the-licensed-rails|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
-- [[lessons/verify-provider-market-coverage-before-entity-architecture-2fa36a|Verify your payments provider serves your home jurisdiction before building an entity architecture on it]] · observed · 2026-07-28
+- [[lessons/build-the-ledger-buy-the-licensed-rails|Build the ledger, buy the licensed rails]] · observed · 2026-07-30
+- [[lessons/verify-provider-market-coverage-before-entity-architecture|Verify your payments provider serves your home jurisdiction before building an entity architecture on it]] · observed · 2026-07-28
 - [[lessons/verify-provider-market-coverage-before-entity-architecture|Verify your payments provider serves your home jurisdiction before building an entity architecture on it]] · observed · 2026-07-28
 - [[lessons/multi-entity-expense-sync-one-organisation-per-entity|Multi-entity expense sync needs one organisation per entity on both sides]] · observed · 2026-07-10
-- [[lessons/bank-ledger-is-canonical-for-reconciliation-09b180|Reconcile against the bank ledger, not the accounting system]] · observed · 2026-06-09
+- [[lessons/bank-ledger-is-canonical-for-reconciliation|Reconcile against the bank ledger, not the accounting system]] · observed · 2026-06-09
 - [[lessons/bank-ledger-is-canonical-for-reconciliation|Reconcile against the bank ledger, not the accounting system]] · observed · 2026-06-09
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips-22c2b4|Re-open the vendor choice when a promised integration slips]] · observed · 2026-05-19
-- [[lessons/reopen-vendor-choice-when-promised-integration-slips-e055f3|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
+- [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
 - [[lessons/reopen-vendor-choice-when-promised-integration-slips|Re-open a vendor choice when the promised integration slips]] · observed · 2026-05-19
 - [[lessons/ai-api-spend-needs-per-key-attribution|AI API spend needs per-key attribution before keys are issued, not after the charges appear]] · observed · 2026-04-27

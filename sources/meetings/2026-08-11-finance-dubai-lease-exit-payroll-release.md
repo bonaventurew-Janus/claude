@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:16Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: the company committed before the market turned, has paid the deposit and the first two months' rent, has never moved into the space, and is now being pressed for the full amount"
 topics: [dubai-office-lease, lease-exit-negotiation, payroll, airwallex-kyc, vat-portal-access, headcount-planning, market-expansion, operating-model]
 decisions: [dubai-office-lease-exit-posture, executive-chairman-per-market-operating-model]
@@ -27,7 +27,7 @@ original_title: "Finance: Dubai office lease exit, payroll release and headcount
 people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 813c823f35c8ba02
-digest_body_sha: d4f147b4a94006d4
+digest_body_sha: 54461b6af638f7f7
 ---
 
 # Finance Sync: Dubai Lease Exit and Payroll Release — 11 Aug 2026
@@ -43,35 +43,63 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
 - **Seek an exit from the unoccupied Dubai office lease without defaulting.** The company will negotiate its way out of the Dubai office lease it has never occupied - offering the landlord the option to relet or sell the space to offset their short-term loss rather than formally defaulting - and will escalate above the account contact, ultimately to the owners in Hong Kong, if the counterparty insists on the full amount. See [[dubai-office-lease-exit-posture]].
 - **Executive chairman per market with a local CEO owning the P&L.** Bonaventure will take the executive chairman role in every market the company enters, with a local CEO responsible for delivering the P&L and reporting. See [[executive-chairman-per-market-operating-model]].
 
-## By Wed 12 Aug
+## Action items
 
-- [ ] **Submit passport document to complete Airwallex KYC.** Ann named Airwallex as her main outstanding item; KYC is the only thing holding the account open. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 11 Aug.
-- [ ] **Investigate lost access to the Amara Tax VAT portal and Clara.** VAT filing depends on portal access, and support has already closed Ann's ticket once with incorrect information. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Wed 12 Aug.
+### By Wed 12 Aug
 
-## This week
+- [ ] **Submit passport document to complete Airwallex KYC.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Tue 11 Aug. Raised by [[ann-greed|Ann Greed]].
+  - Why: Airwallex will not clear KYC without the passport document; this is Ann's top outstanding finance item.
+  - Definition of done: Airwallex confirms the KYC document requirement is satisfied.
+  - Depends / related: Depends on Ann Greed's reminder message. Airwallex reassigned the case to a new contact after the previous handler stalled.
+  - Owner reasoning: First-person commitment - Bonaventure acknowledged he had forgotten the passport and said he would get it done once reminded.
+  - Parent task: Airwallex KYC onboarding
+  - Related existing tasks: Airwallex account onboarding
+  - Search terms: airwallex, kyc, passport, bonaventure-wong
+  - Evidence: Bonaventure Wong: Because they need a full lighting from kyc.
+- [ ] **Investigate lost access to the Amara Tax VAT portal and Clara.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Wed 12 Aug. Raised by [[ann-greed|Ann Greed]].
+  - Why: Loss of VAT portal access blocks filing work; the support ticket was closed with wrong information and had to be reopened.
+  - Definition of done: Portal login restored for Ann Greed, or a documented root cause and fix date.
+  - Depends / related: Depends on Ann Greed sending the ticket details. Related: Bonaventure reports the same symptom on Clara, so this may be a shared credential or entity issue.
+  - Owner reasoning: First-person commitment - Bonaventure volunteered to chase the cause after Ann reported being locked out, and said he would do it later that day or the next.
+  - Parent task: UAE VAT compliance
+  - Related existing tasks: VAT filing
+  - Search terms: amara tax, VAT portal, clara, access lockout
+  - Evidence: Ann Greed: They've closed my ticket, gave me the wrong information.
 
-- [ ] **Release remaining capital tranche for August payroll.** Ann cannot run salaries until the full amount lands, and Bonaventure named not failing to deliver to team members as his first priority. Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 13 Aug.
+### This week
+
+- [ ] **Release remaining capital tranche for August payroll.** Owner: [[bonaventure-wong|Bonaventure Wong]]. Due Thu 13 Aug. Raised by [[ann-greed|Ann Greed]].
+  - Why: Payroll for the month cannot be processed until the remaining funding tranche is transferred; the CEO named paying the team as his first priority.
+  - Definition of done: Full salary amount received in the payroll account and confirmed by Ann Greed ahead of Thursday processing.
+  - Depends / related: Depends on Bonaventure Wong initiating the transfer; blocks Ann Greed's Thursday payroll run. Amounts were spoken loosely in the meeting (71 / final 50, no currency stated) - confirm exact figures before acting.
+  - Owner reasoning: First-person commitment: Ann flagged that she had not received the full amount and Bonaventure immediately committed to sending the remainder.
+  - Parent task: August 2026 payroll run
+  - Search terms: payroll, salary capital, August payroll funding, ann-greed
+  - Evidence: Bonaventure Wong: Okay, I'll send that across to the final 50.
 - **Process the salary run on Thursday once the remaining capital has been released.** Owner: [[ann-greed|Ann Greed]].
 - **Travel to Singapore the following week to finish the funds closing there.** Owner: [[bonaventure-wong|Bonaventure Wong]].
 - Be ready to escalate the lease conversation past the account contact to the landlord's management, and to the owners in Hong Kong if he keeps pushing for the full amount. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Longer horizon
+### Longer horizon
 
 - **Sequence market entry to reach cash.** Close the Singapore funds, then Malaysia, where an ask of roughly 4 million is already in play plus one further family ticket, aiming to close the current market around end of September before building out the tech team. The figures were spoken loosely and the target stated as '1220' is ambiguous in both unit and currency. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Bring the C-suite on board in September and build the tech team once the funding target is secured, so the company can roll out quickly to incoming clients rather than being caught unready. Owner: [[bonaventure-wong|Bonaventure Wong]]. Horizon: quarter.
 - Pursue a global rollout of the company's model through an introduction from a European property-services group whose chairman also chairs a major global agency; the partner names were garbled in transcription and need verification before anything is built on them. Owner: [[bonaventure-wong|Bonaventure Wong]].
 
-## Context
+## Blockers
+
+- **The Airwallex KYC case cannot progress until Bonaventure supplies his passport document.** Blocks [[airwallex]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **Ann is locked out of the Amara Tax VAT portal.** Support closed her ticket with incorrect information and she has had to reopen it. Owner: [[ann-greed|Ann Greed]].
+- **Salary processing cannot start until the remaining capital reaches the payroll account.** Ann has not received the full amount. Owner: [[bonaventure-wong|Bonaventure Wong]].
+- **The headcount model is stalled because the updated headcount from Michael has not been produced.**
+
+## Findings
 
 - The company has paid a deposit and the first two months' rent on the Dubai office and has never moved in, because the market did not develop as expected and is not expected to be ready within six months. (Bonaventure Wong)
 - **The company is not cash positive and is deliberately deploying capital in a controlled way.** Bonaventure described his current financing approach as piecemeal - enough to reach markets and cash, but not his preferred blueprint. (Bonaventure Wong)
 - The company moved its office footprint to WeWork after the other landlord's conduct through lawyers, and rates WeWork as better serviced with a better product. (Bonaventure Wong)
 - **Bonaventure named not failing to deliver to team members.** Specifically salaries - as his first priority, ahead of other cash uses. (Bonaventure Wong)
 - Airwallex reassigned the KYC case to a different handler after the previous contact's handling frustrated Ann, so the open item now sits with a newly briefed contact. (Ann Greed, not certain)
-- **Blocked: The Airwallex KYC case cannot progress until Bonaventure supplies his passport document.** Blocks [[airwallex]]. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked: Ann is locked out of the Amara Tax VAT portal.** Support closed her ticket with incorrect information and she has had to reopen it. Owner: [[ann-greed|Ann Greed]].
-- **Blocked: Salary processing cannot start until the remaining capital reaches the payroll account.** Ann has not received the full amount. Owner: [[bonaventure-wong|Bonaventure Wong]].
-- **Blocked: The headcount model is stalled because the updated headcount from Michael has not been produced.**
 
 ## Open questions
 
@@ -79,13 +107,48 @@ Bonaventure Wong and Ann Greed worked through the stalled Dubai office lease: th
 
 ## External / other-department follow-ups
 
-- [ ] **Resend Airwallex KYC passport request to Bonaventure.** Bonaventure forgot the passport document once already, and the Airwallex account cannot progress without it. Owner: [[ann-greed|Ann Greed]]. Due Tue 11 Aug.
-- [ ] **Get C-suite headcount prioritised in the headcount model.** The September C-suite intake is the part of the headcount that drives near-term cost and cash planning, so it is needed before the full model. Owner: [[ann-greed|Ann Greed]] (not certain).
-- [ ] **Put the cooperative lease-exit position to the landlord contact and report back.** The account contact has been pushing for the full amount by email; the company's position needs to be stated clearly and framed so he can carry it to his management. Owner: [[ann-greed|Ann Greed]]. Due Wed 12 Aug.
+- [ ] **Resend Airwallex KYC passport request to Bonaventure.** Owner: [[ann-greed|Ann Greed]]. Due Tue 11 Aug. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The Airwallex KYC case stalls without the passport document; a timed reminder is the mechanism agreed in the call.
+  - Definition of done: Reminder sent to Bonaventure Wong approximately two hours after the 11 August call.
+  - Depends / related: Parent: Airwallex KYC onboarding. Pairs with Bonaventure's task to submit the passport document.
+  - Owner reasoning: Direct delegation: Bonaventure explicitly asked Ann to message him again and to time it about two hours out.
+  - Parent task: Airwallex KYC onboarding
+  - Related existing tasks: Airwallex account onboarding
+  - Search terms: airwallex, kyc, passport, reminder
+  - Evidence: Bonaventure Wong: Remember that time it time it in two hours time.
+- [ ] **Get C-suite headcount prioritised in the headcount model.** Owner: [[ann-greed|Ann Greed]] (not certain). Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: September C-suite hires drive near-term payroll cost; the wider headcount update has not landed and should not block the executive numbers.
+  - Definition of done: C-suite headcount figures received and incorporated into the finance model.
+  - Depends / related: Depends on Michael (name transcribed as 'Michael Long' - confirm this is Michael Bruck before assigning). Related to September C-suite onboarding.
+  - Owner reasoning: Direct delegation - Ann had said she asked Michael for the headcount and had not received it; Bonaventure told her to redirect him to the C-suite first. The person is transcribed as 'Michael Long', which does not match the roster and is likely a garbled rendering of Michael Bruck.
+  - Parent task: Headcount and cost planning
+  - Related existing tasks: Company headcount model
+  - Search terms: headcount, C-suite, September hires, cost model
+  - Evidence: Ann Greed: And yeah, I've asked Michael Long for the head count, but he hasn't got that updated for all.
+- [ ] **Put the cooperative lease-exit position to the landlord contact and report back.** Owner: [[ann-greed|Ann Greed]]. Due Wed 12 Aug. Raised by [[bonaventure-wong|Bonaventure Wong]].
+  - Why: The counterparty is demanding the full amount by email; the company wants a negotiated exit rather than a default, and the contact must carry the position to his management.
+  - Definition of done: Position delivered, response captured, and Bonaventure briefed on whether escalation is needed.
+  - Depends / related: Depends on the decision 'Seek an exit from the unoccupied Dubai office lease without defaulting'. Escalation path runs through Bonaventure to the landlord's owners in Hong Kong.
+  - Owner reasoning: Ann handles the email correspondence with the counterparty and closed the call by committing to report back after tomorrow's exchange.
+  - Parent task: Dubai office lease exit
+  - Related existing tasks: Dubai office lease
+  - Search terms: dubai lease, landlord, lease exit, relet
+  - Evidence: Bonaventure Wong: So you scratch my back, I'll scratch your back, so to speak.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KZR0SRJJG4RPAF8TM51DVMCZ).
+
+## Topics
+
+- dubai-office-lease
+- lease-exit-negotiation
+- payroll
+- airwallex-kyc
+- vat-portal-access
+- headcount-planning
+- market-expansion
+- operating-model
 
 ## Related
 

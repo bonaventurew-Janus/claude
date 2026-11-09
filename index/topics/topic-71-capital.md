@@ -44,5 +44,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/public-footprint-must-support-third-party-diligence-6e7fb2|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05
+- [[lessons/public-footprint-must-support-third-party-diligence|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05
 - [[lessons/public-footprint-must-support-third-party-diligence|A company that sells through third parties must be diligenceable without the founder in the room]] · observed · 2026-03-05

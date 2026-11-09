@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-07T08:19:21Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Janus Digital pitched its AI building-operations platform to PAG for a proof of concept at 60 Anson Road in Singapore, and PAG's Jonathan Yau closed the call by committing to send a simple RFP next week covering how the system works, what PAG has to supply, and the commercial arrangement"
 topics: [PAG, 60 Anson, BMS AI, proof of concept, RFP, shared savings, Singapore, digital twin]
 decisions: [prove-one-building-before-any-pag-portfolio-rollout]
@@ -35,7 +35,7 @@ meeting_qa_blocked_count: 2
 meeting_qa_score: 0.83
 meeting_qa_status: awaiting-curator
 reparse_requested: people-labels
-digest_body_sha: 27ff256e90edccd1
+digest_body_sha: 18a7c7489c887b13
 ---
 
 # PAG 60 Anson BMS AI Pitch — 6 Nov 2026
@@ -53,31 +53,47 @@ The hour was adversarial. Jonathan rejected the digital-twin and facilities-mana
 - **Prove one Singapore building, 60 Anson, before any PAG portfolio conversation.** Janus and PAG agreed to scope the engagement to a single Singapore asset, 60 Anson Road, and to leave portfolio rollout out of the conversation until that building is proven. See [[prove-one-building-before-any-pag-portfolio-rollout]].
 - **Route the PAG engagement through a formal RFP before any POC starts.** PAG will issue a basic RFP next week covering how the platform works, what PAG has to provide, and the commercial arrangement, and Janus will wait for it rather than move straight into discovery. Not fully settled: the RFP's contents and scope are unseen, the timing is only 'probably next week', and the speaker is one of two Fireflies voices sharing the name Jonathan Yau, so the binding is on the external attendee rather than a confirmed roster person.
 
-## By Mon 9 Nov
+## Action items
 
-- [ ] **Send PAG the POC one-pager and supported-systems list.** Jonathan said what he heard on the call differs from the Janus website and that he does not have enough information, and PAG's RFP is being drafted next week off whatever Janus supplies now. Owner: Janus Digital Singapore team (Joyce Woo / Rosa Wu — speaker unverified) (not certain). Due Fri 6 Nov.
+### By Mon 9 Nov
 
-## This week
+- [ ] **Send PAG the POC one-pager and supported-systems list.** Owner: Janus Digital Singapore team (Joyce Woo / Rosa Wu — speaker unverified) (not certain). Due Fri 6 Nov.
+  - Why: PAG is drafting an RFP next week and Jonathan Yau said the pitch differs from the Janus website and that he lacks enough information to scope it.
+  - Definition of done: Jonathan Yau has the POC one-pager and the list of already-supported BMS, sensor and IoT systems by email, and the send is logged against the PAG opportunity.
+  - Depends / related: Rosa Wu holds the POC one-pager; Joyce Woo owns the Singapore relationship; the RFP from PAG is the downstream dependency.
+  - Owner reasoning: A first-person commitment from the Janus side, offered twice and confirmed in the wrap-up, but Fireflies collapsed several Janus voices into one speaker label, so the individual owner cannot be confirmed. Joyce Woo organised the meeting and Rosa Wu was holding the POC one-pager on screen, so one of them is the practical owner.
+  - Parent task: PAG 60 Anson BMS AI POC
+  - Search terms: PAG, 60 Anson, POC one-pager, supported systems list, Jonathan Yau
+  - Evidence: Bonaventure: we also have a one pager that shows the systems that we that we already can connect to.
 
-- [ ] **Share the Beijing mall delivery case with PAG.** The whole PAG relationship came through PAG's China office off the back of that delivery, so it is the strongest proof point Janus has with this counterparty and Jonathan asked for it explicitly. Owner: Janus Digital Singapore team (speaker unverified) (not certain).
+### This week
+
+- [ ] **Share the Beijing mall delivery case with PAG.** Owner: Janus Digital Singapore team (speaker unverified) (not certain).
+  - Why: Jonathan Yau asked directly what Janus delivered at the Beijing mall; the PAG relationship originated from PAG's China office on the back of that work.
+  - Definition of done: A written summary of the Beijing mall delivery and its results is with Jonathan Yau and is cited in the RFP response.
+  - Depends / related: Rosa Wu; the Greater China sister company holds the delivery; feeds the PAG 60 Anson RFP response.
+  - Owner reasoning: Offered from the Janus side in the first person in response to Jonathan asking directly what Janus has done at the Beijing mall, but the Fireflies label collapses several Janus voices so the individual owner is not confirmed.
+  - Parent task: PAG 60 Anson BMS AI POC
+  - Related existing tasks: Wanda Poc, Wanda Portfolio
+  - Search terms: PAG, Beijing mall, China reference case, Jonathan Yau, digital twin delivery
+  - Evidence: Bonaventure: there's a lot of aspects that we've created there that we can actually share with you a little bit more.
 - **PAG's RFP arrives next week.** A basic document covering how the platform works, what PAG must provide, and the commercial arrangement. Owner: Jonathan Yau (PAG).
 - **Close the explanation gaps Janus admitted.** The operating model and the minimum data requirement were not landed on the call. Owner: [[bonaventure-wong|Bonaventure]].
 
-## Longer horizon
+### Longer horizon
 
 - **PAG portfolio rollout after a proven single asset.** The commercial prize is a contract across PAG's portfolio, not one building. Owner: [[bonaventure-wong|Bonaventure]]. Horizon: quarter.
 - **Certify client and third-party engineers to deliver the last mile.** Janus hands over connection, provenance and verification rather than owning it.
 - **Replicate the China delivery in Singapore on different commercial terms.** Everything outside Greater China sits with Janus Digital, inside with the sister company. Owner: [[bonaventure-wong|Bonaventure]].
 - **Turn asset telemetry into a live financial dashboard.** Provenance and verified outcomes rendered as NOI rather than engineering data.
 
-## Context
+## Blockers
 
-- **Next step is PAG's RFP.** Jonathan Yau will send a basic RFP next week on how the system works, what PAG must provide, and commercials.
-- **POC scope narrowed to one building.** 60 Anson Road in Singapore, with no portfolio conversation until that building is proven.
-- **Operating model left unresolved.** Janus ended on 'you don't' need to step in, while PAG still sees a gap at site level.
-- **Commercial model stated plainly.** PAG keeps 70% of verified savings, Janus 30%, no CAPEX, POC at Janus's cost.
-- **Materials go out after the call.** The POC one-pager and the list of already-supported BMS and IoT systems.
-- **Credibility gap flagged by the buyer.** The pitch differs from the Janus website and Jonathan has not seen the system.
+- Janus cannot progress the 60 Anson POC until PAG issues its RFP, which Jonathan said would probably go out next week.
+- **Jonathan will not evaluate the offer on description alone.** He has not seen the system and says he lacks enough information, and wants a real building to work on.
+
+## Findings
+
 - **PAG wants a BMS efficiency layer, not a platform.** Jonathan said the digital twin, predictive maintenance and fault-detection story was a different subject from the energy-efficiency tool PAG is shopping for.
 - **PAG has no in-house engineers.** The BMS is left to a maintenance contractor, nobody sits in front of it daily, and site staff change jobs every one to two years.
 - **Free reads as expensive.** Jonathan quoted the Chinese saying that free is the most expensive and said PAG will triple-check for hidden cost and long-term consequences.
@@ -87,6 +103,21 @@ The hour was adversarial. Jonathan rejected the digital-twin and facilities-mana
 - **Data-point scarcity is the market's standing objection.** Rival systems need hundreds or thousands of BMS points and PAG says it does not have them.
 - **The China relationship opened the Singapore door.** PAG's China office engaged Janus after the Beijing mall delivery, with ADIA and Mubadala as LPs. (Bonaventure, not certain)
 - **One building guarantees nothing.** Jonathan made PAG's non-commitment explicit before the POC is even scoped.
+
+## Open questions
+
+- Who at PAG will own day-to-day operation of the Janus platform, given PAG has no in-house engineers and its site staff are not energy experts?
+- If the POC does not meet the agreed KPIs after a year, is PAG free to move to another vendor, and what happens to the capital Janus spent connecting the building?
+- What is the minimum set of BMS data points the Janus model needs to perform, and does a BIM have to be built for every component in the building?
+
+## Context
+
+- **Next step is PAG's RFP.** Jonathan Yau will send a basic RFP next week on how the system works, what PAG must provide, and commercials.
+- **POC scope narrowed to one building.** 60 Anson Road in Singapore, with no portfolio conversation until that building is proven.
+- **Operating model left unresolved.** Janus ended on 'you don't' need to step in, while PAG still sees a gap at site level.
+- **Commercial model stated plainly.** PAG keeps 70% of verified savings, Janus 30%, no CAPEX, POC at Janus's cost.
+- **Materials go out after the call.** The POC one-pager and the list of already-supported BMS and IoT systems.
+- **Credibility gap flagged by the buyer.** The pitch differs from the Janus website and Jonathan has not seen the system.
 - **Does PAG need the full BIM-based digital twin platform, or only a layer that makes its existing BMS more efficient?**
   - Jonathan Yau [voice 1 of 2, shared name, unverified] (speaker unconfirmed): PAG is shopping for a tool that improves energy efficiency by working with the BMS it already has. The digital twin, predictive maintenance and fault detection story is a different subject, and building a BIM model for every component in a building is expensive. (13:36, 14:29, 30:12)
   - Bonaventure: The BIM is the digital twin the model speaks through, so even a pure BMS-efficiency engagement runs on it. Janus can reuse a client's existing BIM, or convert a blueprint, in weeks and at its own cost, rather than at the months-long price the market is used to. (15:05, 30:32, 30:52)
@@ -104,18 +135,21 @@ The hour was adversarial. Jonathan rejected the digital-twin and facilities-mana
   - Jonathan Yau [voice 1 of 2, shared name, unverified] (speaker unconfirmed): He wanted it transparent that even if one building works it guarantees nothing elsewhere, because PAG's buildings are in different countries with different considerations. Understand one building before talking about several. (56:05, 58:46, 59:13)
   - Bonaventure: He accepted the point, agreed the markets and mandates differ, and said Janus only wants to demonstrate the first building because that is what opens the wider discussion. (59:23, 59:48, 57:16)
   - Agreed: No. Both sides settled on proving one building first, with PAG explicitly making no portfolio commitment because its buildings sit in different countries with different considerations.
-- **Blocked.** Janus cannot progress the 60 Anson POC until PAG issues its RFP, which Jonathan said would probably go out next week.
-- **Blocked: Jonathan will not evaluate the offer on description alone.** He has not seen the system and says he lacks enough information, and wants a real building to work on.
-
-## Open questions
-
-- Who at PAG will own day-to-day operation of the Janus platform, given PAG has no in-house engineers and its site staff are not energy experts?
-- If the POC does not meet the agreed KPIs after a year, is PAG free to move to another vendor, and what happens to the capital Janus spent connecting the building?
-- What is the minimum set of BMS data points the Janus model needs to perform, and does a BIM have to be built for every component in the building?
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01M6NG5VN1CZKHN6YQ01MGEWGF).
+
+## Topics
+
+- PAG
+- 60 Anson
+- BMS AI
+- proof of concept
+- RFP
+- shared savings
+- Singapore
+- digital twin
 
 ## Related
 
@@ -149,30 +183,3 @@ Some speaker identities in this meeting are not confirmed. Statements by an unco
 - A speaker: not identified. Email jyau@pag.com is on no person page.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.
-
-## Meeting QA Enrichment
-- Status: revise
-- Quality score: 0.83
-- Rationale: Spot-checked the raw transcript against the digest and the rendered page (00:00-37:38 line by line, plus targeted checks at 56:22-56:29). The parser's three flagged claims all verify: at 00:59 the voice labelled 'Jonathan Yau [voice 2 of 2]' says 'So just for the record, I'm Joyce'; that same voice responds immediately after Bonaventure calls out 'Rosa?' at 22:51 and again gives the technical BACnet/OPC answer at 28:33, so voice 2 genuinely conflates Joyce Woo and Rosa Wu; and the 'Bonaventure' label does carry Joyce's third-person introduction at 01:43 ('Rosa and Euclid, and then Bonaventure is on as well'). No decision, finding, checkable claim or position in the digest or rendered page binds a statement from voice 1 or voice 2 to a roster slug (said_by_slug/speaker_slug are null throughout); the Bonaventure attribution is held at medium confidence with an explicit People Review disclosure, which is appropriate since he is the only Bonaventure on the roster and the attributed lines (strategic/commercial substance, the CEO self-identification at 56:29) are consistent with his role. Both lessons the digest proposed (sales-narrative-must-match-the-public-website, answer-the-operating-model-question-first) and the one durable decision (prove-one-building-before-any-pag-portfolio-rollout) are already created in the vault from this meeting and are well evidenced; correctly withholding a page for the second, thinner 'RFP next week' item was the right call under the quality bar. Two problems remain: an exact-duplicate hash-suffixed copy of each of those two lesson pages already exists in the vault (same single source, identical body), which is vault noise to clean up; and the one clearly identifiable person in this meeting, the external PAG executive Jonathan Yau (jyau@pag.com, voice 1 consistently and only), has no person stub yet despite needs_stub:true at high confidence in the resolver output.
-- Transcript coverage: full
-- Applied:
-  - linked vendors/pag.md to sources/meetings/2026-11-06-bms-ai-for-60-anson.md
-- Recommended knowledge updates:
-  - create_candidate: people/jyau-pag-com (0.85)
-  - enrich_existing: vendors/pag (0.85)
-  - link_only: vendors/keppel (0.7)
-  - link_only: projects/keppel-south-central-poc (0.7)
-  - link_only: projects/wanda-poc (0.65)
-  - link_only: vendors/adia (0.6)
-  - link_only: vendors/mubadala (0.6)
-  - link_only: vendors/jll (0.55)
-  - link_only: projects/bim-digital-twin (0.6)
-  - link_only: projects/janus-digital-website (0.6)
-  - link_only: projects/singapore-market-entry (0.55)
-  - archive_noise: lessons/sales-narrative-must-match-the-public-website-50634c (0.9)
-- Rejected noise:
-  - action: Pre-meeting, fragmentary, board-sensitive aside with no durable owner or object; correctly kept inside the meeting note only.
-  - decision: This is the standing commercial model disclosed on the call, not a decision made in this meeting; correctly kept in the summary rather than manufactured as a first-class decision.
-- Review required:
-  - ambiguous_source: sources/meetings/2026-11-06-bms-ai-for-60-anson.md (Fireflies label 'Jonathan Yau [voice 2 of 2]') - Confirmed against the transcript: this label covers at least two internal Janus speakers. At 00:59 the voice says 'So just for the record, I'm Joyce,' but at 22:55/28:33, immediately after Bonaventure addresses 'Rosa?', the same label gives the technical BACnet/OPC/API answer expected of Rosa Wu (who was asked to explain the BMS connection). No statement under this label should ever be bound to joyce-woo or rosa-wu individually until Fireflies speaker labels are corrected or a curator hand-reconciles the recording.
-  - ambiguous_source: sources/meetings/2026-11-06-bms-ai-for-60-anson.md (Fireflies label 'Bonaventure') - Confirmed contamination: the label carries Joyce's third-person introduction at 01:43 ('Rosa and Euclid, and then Bonaventure is on as well') and plausibly some of Jonathan Yau's short interjections, per the parser's own note. The existing medium-confidence bind to bonaventure-wong is acceptable only because he is the sole Bonaventure on the roster and the substantive lines match his role (e.g. CEO self-identification at 56:29); any future automated pass should not raise this to high confidence without a corrected transcript.

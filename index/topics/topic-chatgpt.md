@@ -49,7 +49,7 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/ai-drafting-moves-the-bottleneck-to-review-cd5c85|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
 - [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
-- [[lessons/model-parity-continuous-learning-is-the-moat-79574d|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
+- [[lessons/ai-drafting-moves-the-bottleneck-to-review|AI drafting moves the bottleneck from production to review]] · observed · 2026-10-27
+- [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27
 - [[lessons/model-parity-continuous-learning-is-the-moat|Model choice is not the moat; the continuous learning system is]] · observed · 2026-07-27

@@ -17,7 +17,7 @@ sensitivity: dept
 task_tracker: none
 parsed_at: "2026-11-04T13:18:10Z"
 parser_version: 6
-page_layout: 2
+page_layout: 4
 summary: "Weekly Persagy-to-Janus transition review between the Dubai office and the CEO side, covering infrastructure, delivery org design, and the Keppel commercial model"
 topics: [aws-migration, tencent-cloud-exit, cloud-security, keppel-partnership, poc-commercials, bim-ai-modeling, delivery-org-structure, morgan-stanley]
 decisions: [aws-developer-backdoor-treated-as-housekeeping, tencent-cloud-assets-consolidate-into-aws, single-communication-channel-through-pj, third-party-construction-and-hardware-out-of-janus-scope, no-outsourcing-of-modeling-work, defer-replacing-sister-company-rd-support, no-free-pocs, keppel-white-label-partnership-70-30, da-handled-without-joint-legal-meeting]
@@ -28,7 +28,7 @@ people_review: clear
 speaker_resolution: labelled
 people_binding_sha: 3b812a654f4e248d
 related: [p-to-j-transition, persagy, keppel]
-digest_body_sha: 3965a8720c669ef1
+digest_body_sha: 641e54b0818cd763
 ---
 
 # P to J Transition CEO Weekly — 27 Jul 2026
@@ -51,22 +51,80 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 - **Pursue a white-label 70/30 partnership with Keppel rather than a vendor contract.** The target structure with Keppel is an unofficial joint venture in which Keppel fronts the platform as its own, keeps 70% of net profit and Janus takes 30% while absorbing feature build-out and support, with an outcome-based component still to be defined. Not fully settled. See [[keppel-white-label-partnership-70-30]].
 - **No two-legal-team meeting on the DA.** The proposed meeting between the two legal teams on the DA circulated by Joyce Woo will not be held; the document is treated as a simple agree-or-not-agree decision by the counterparty. Not fully settled. See [[da-handled-without-joint-legal-meeting]].
 
-## This week
+## Action items
 
-- [ ] **Brief John on the China developer back-door access and propose a closure solution.** John's security review flagged the open access as potentially unacceptable, and the agreed framing is housekeeping with a permanent fix to follow. Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain).
-- [ ] **Verify end-of-day closure of temporary developer access to AWS.** The whole housekeeping framing of the back-door finding rests on someone proving the access is closed each day; without verification the security answer to John is not credible. Owner: Henry (not certain).
-- [ ] **Share the team structure paper with the CTO on Wednesday.** The team structure for the delivery organisation is still open and the CTO's input is being sought rather than a Janus-authored answer. Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain). Due Wed 29 Jul.
-- [ ] **Confirm with Matthew who schedules interviews for the two shortlisted candidates.** Only two candidates are in the pipeline and interview scheduling has stalled with no named owner, so the hire slips while the delivery team structure is being designed around new roles. Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain).
-- [ ] **Draft the Keppel combined-partnership proposal after the in-person meeting.** Keppel phase one is closed and paid and phase two is pending; the commercial shape has to be on paper before the second phase is scoped, and the profit definition is still unresolved. Owner: CEO-side speaker (Fireflies label: Euclid Wong) (not certain).
+### This week
+
+- [ ] **Brief John on the China developer back-door access and propose a closure solution.** Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain).
+  - Why: John's AWS security review flagged that a back door was opened so China-based developers could reach the environment. Janus agreed to treat it as housekeeping and to build a permanent solution.
+  - Definition of done: John briefed on how and why the access exists, with a written Janus closure plan in his hands.
+  - Depends / related: Depends on John (external reviewer), the AWS environment owners, and PJ as the single communication bridge.
+  - Owner reasoning: First-person commitment from the Dubai-side speaker, but that speaker is a shared conference-room account so the individual cannot be named with confidence.
+  - Parent task: AWS security review remediation
+  - Related existing tasks: AWS security review remediation
+  - Search terms: back door, AWS security review, John, China developers, access closure
+  - Evidence: jdg-cr02 DXB Office: That is something I need to tell John to about. We need to build a solution for that.
+- [ ] **Verify end-of-day closure of temporary developer access to AWS.** Owner: Henry (not certain).
+  - Why: Janus agreed to treat the open developer back door as housekeeping. That only holds if closure is verified daily.
+  - Definition of done: A recorded daily verification that developer access into AWS is closed at end of day.
+  - Depends / related: Depends on AWS access administration and the China-based development team; feeds John's security review response.
+  - Owner reasoning: Named tentatively by the CEO-side speaker with 'maybe Henry has to make sure'; Henry is not on the roster and did not accept the task in the meeting.
+  - Parent task: AWS security review remediation
+  - Related existing tasks: AWS security review remediation
+  - Search terms: Henry, access closure, AWS, end of day check, back door
+  - Evidence: Euclid Wong: Maybe Henry has to make sure. At the end of the day, is it closed?
+- [ ] **Share the team structure paper with the CTO on Wednesday.** Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain). Due Wed 29 Jul.
+  - Why: The delivery team structure is unresolved and Janus wants the CTO to propose the structure rather than review a finished answer.
+  - Definition of done: Paper delivered to the CTO on Wednesday and his suggestions received.
+  - Depends / related: Depends on CTO availability; feeds the delivery team structure design.
+  - Owner reasoning: First-person commitment from the Dubai-side speaker, who is recorded only as a shared room account.
+  - Parent task: Delivery team structure design
+  - Related existing tasks: Delivery team structure design
+  - Search terms: CTO, structure paper, delivery team structure, Wednesday review
+  - Evidence: jdg-cr02 DXB Office: But like you said we just like him to give us the structure or the suggestions.
+- [ ] **Confirm with Matthew who schedules interviews for the two shortlisted candidates.** Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office) (not certain).
+  - Why: Two candidates are waiting, a reply to Matthew went unanswered last week, and nobody has confirmed who arranges the interviews; Matthew is out of the country obtaining a visa.
+  - Definition of done: Named owner for interview scheduling and interviews booked for both candidates.
+  - Depends / related: Depends on Matthew in recruiting and on his return from the visa run.
+  - Owner reasoning: Raised by the Dubai-side speaker, who said he still needs to check with Matthew and then that he needs to tell him about the visa situation; the individual behind the room account is unresolved.
+  - Parent task: Dubai delivery hiring
+  - Related existing tasks: Dubai delivery hiring
+  - Search terms: Matthew, candidate interviews, hiring pipeline, interview scheduling
+  - Evidence: jdg-cr02 DXB Office: I haven't checked with Matthew about hiring because now we only have two candidates and waiting for more.
+- [ ] **Draft the Keppel combined-partnership proposal after the in-person meeting.** Owner: CEO-side speaker (Fireflies label: Euclid Wong) (not certain).
+  - Why: Phase one of the Keppel POC is signed and paid and phase two is pending. The target structure is an unofficial joint venture where Keppel fronts the platform at 70% of net and Janus takes 30% while funding feature build-out.
+  - Definition of done: Written proposal covering target clients, split, outcome-based mechanics and Janus-funded support.
+  - Depends / related: Depends on an informal meeting with the Keppel counterpart first, on Sandy's phase-two extension email, and on agreeing how profit and origination are defined.
+  - Owner reasoning: Clear first-person commitment from the CEO-side speaker, but the Fireflies label for that voice is contested, so no roster slug is asserted.
+  - Parent task: Keppel partnership
+  - Related existing tasks: Keppel partnership, Keppel POC phase two
+  - Search terms: Keppel, partnership proposal, 70/30 split, outcome based, joint venture
+  - Evidence: Euclid Wong: I think first I need to meet him and then we have chitchat proposal is to official without having that dinner and everything.
 - **Meet the Morgan Stanley contact in London on 3 August.** The near-term value is introductions to Asian family clients rather than a direct deal. Owner: CEO-side speaker (Fireflies label: Euclid Wong).
 - Meet the Keppel counterpart informally, over dinner and conversation, before anything is put in writing as an official proposal. Owner: CEO-side speaker (Fireflies label: Euclid Wong).
 - Respond to Keppel's phase-two POC extension email once Sandy sends it, setting out how the second phase would be built jointly. Owner: DXB delivery team.
 - Hold the status document back from John until he has returned his suggestions, while answering the specific worries he raised. Owner: DXB office speaker (Fireflies label: jdg-cr02 DXB Office).
 
-## Longer horizon
+### Longer horizon
 
-- [ ] **Rebuild and migrate remaining Tencent Cloud assets into AWS.** The AWS environment is running but the modeling library, test environment, source control and image storage are still on Tencent Cloud, so the transition is incomplete and Janus remains dependent on the old platform. Owner: PJ (not certain). Due Tue 27 Oct.
-- [ ] **Launch the mid-August Genesis 3 major version update.** Janus has taken over the Genesis 3 production environment, so the sister company only touches it for major updates and this release falls to the Dubai team, in a month when much of the team is on holiday. Owner: DXB delivery team (not certain). Due Sat 15 Aug.
+- [ ] **Rebuild and migrate remaining Tencent Cloud assets into AWS.** Owner: PJ (not certain). Due Tue 27 Oct.
+  - Why: AWS is live but the BIM family library, test environment, source repository and image storage remain on Tencent Cloud, leaving the transition unfinished and Janus dependent on the old cloud. The CEO side accepted the resulting AWS cost increase.
+  - Definition of done: All four asset classes running in AWS; Tencent Cloud no longer needed for modeling, test, source control or images.
+  - Depends / related: Depends on PJ's three-month plan, sister-company access to Tencent Cloud, and approved AWS spend increase.
+  - Owner reasoning: The CEO-side speaker pointed to PJ's own three-month plan and told the Janus teams to support him with whatever he needs; PJ is external to the roster so no slug is assigned. The due date is the end of the three-month window stated in the meeting.
+  - Parent task: Tencent Cloud to AWS migration
+  - Related existing tasks: Tencent Cloud to AWS migration
+  - Search terms: Tencent Cloud, AWS migration, BIM family library, source code repository, image storage
+  - Evidence: jdg-cr02 DXB Office: This may cause the rise of the cost in aws.
+- [ ] **Launch the mid-August Genesis 3 major version update.** Owner: DXB delivery team (not certain). Due Sat 15 Aug.
+  - Why: The Dubai team has taken over the Genesis 3 production environment; the sister company only intervenes for major updates, and a large new version lands in mid-August during holiday season.
+  - Definition of done: New Genesis 3 version launched in production with confirmation from the Dubai team.
+  - Depends / related: Depends on the sister company's release package and on holiday coverage in August.
+  - Owner reasoning: Reported as a team obligation by the Dubai-side speaker with no individual named; the Dubai office now owns the Genesis 3 production environment. Due date is the stated mid-August window.
+  - Parent task: Genesis 3 production handover
+  - Related existing tasks: Genesis 3 production handover
+  - Search terms: Genesis 3, production environment, version launch, mid August release
+  - Evidence: jdg-cr02 DXB Office: Taking over the Genesis 3 production environment.
 - Consolidate every remaining workload off Tencent Cloud into AWS so Janus runs a single, auditable environment it fully controls. Horizon: quarter.
 - Stand up an in-house AI model-building server that ingests a standard client pack and produces a building model within hours, aiming to disrupt conventional BIM modeling work. Horizon: quarter.
 - Standardise client onboarding into one precise, repeatable intake package of documents, photographs and drawings so every engagement starts identically. Horizon: quarter.
@@ -75,7 +133,12 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 - Keep one stable core team in the Dubai office as the deployment gate, with documented logs proving what was deployed and in what state. Horizon: quarter.
 - Get into the market first and raise capital afterwards to build the larger team, rather than hiring ahead of market entry. Horizon: year.
 
-## Context
+## Blockers
+
+- **Interview scheduling for the two shortlisted candidates has stalled.** Nobody has confirmed who arranges the interviews, last week's reply to Matthew went unanswered, and Matthew is out of the country on a visa run rather than in the office.
+- **Speaker attribution for this meeting cannot be trusted.** Fireflies produced only two labels, the shared Dubai room account and 'Euclid Wong', for four participants, and the voice labelled Euclid Wong is the one making CEO-level commercial and partnership calls while addressing Rosa in the Dubai room, so decision and task ownership needs human confirmation before anything is assigned.
+
+## Findings
 
 - **The AWS cutover is incomplete.** The BIM family library used for modeling, the test environment, the source code repository and image storage all still sit on Tencent Cloud, so a second AWS environment must be built and the assets brought over, raising AWS cost.
 - Developer access from China was solved by opening a back door into the environment, which the security review treats as a potentially unacceptable exposure that still needs a proper solution.
@@ -84,8 +147,6 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 - Regional delivery teams are composed of a project manager, digital delivery and solution delivery consultants, while R&D, hardware procurement from China and the modeling team are currently supplied by the sister company rather than by Janus.
 - The Dubai team has taken over the Genesis 3 production environment, so the sister company only intervenes for major updates; the next large version lands in mid-August, during the holiday period.
 - Board-level relationships at Keppel can win a contract but will not drive a joint-venture-style partnership; the partnership has to be built with the operating team whose own numbers it improves, because the board layer is financial and will not push an idea that is not theirs.
-- **Blocked: Interview scheduling for the two shortlisted candidates has stalled.** Nobody has confirmed who arranges the interviews, last week's reply to Matthew went unanswered, and Matthew is out of the country on a visa run rather than in the office.
-- **Blocked: Speaker attribution for this meeting cannot be trusted.** Fireflies produced only two labels, the shared Dubai room account and 'Euclid Wong', for four participants, and the voice labelled Euclid Wong is the one making CEO-level commercial and partnership calls while addressing Rosa in the Dubai room, so decision and task ownership needs human confirmation before anything is assigned.
 
 ## Open questions
 
@@ -95,11 +156,30 @@ Weekly Persagy-to-Janus transition review between the Dubai office and the CEO s
 
 ## External / other-department follow-ups
 
-- [ ] **Finalise the training program document list and detail pages.** The training structure was finalised across several meetings and the document list is the deliverable that makes the delivery roles usable by regional teams. Owner: [[emma-mccall|Emma McCall]].
+- [ ] **Finalise the training program document list and detail pages.** Owner: [[emma-mccall|Emma McCall]].
+  - Why: The training structure was settled over several meetings; the document list is the artefact regional delivery teams will actually use, and it is roughly 80% complete.
+  - Definition of done: Training document list and site finalised and reviewed with no outstanding detail items.
+  - Depends / related: Depends on the delivery role definitions and on the ruling that third-party construction and hardware suppliers sit outside Janus scope.
+  - Owner reasoning: Emma is named explicitly as the person working on the details and reviewing the material; she is the training lead on the roster.
+  - Parent task: Training program build-out
+  - Related existing tasks: Training program build-out
+  - Search terms: training document list, Emma McCall, training program, delivery roles
+  - Evidence: jdg-cr02 DXB Office: Yeah, Maybe 80% finished.
 
 ## Transcript
 
 Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/view/01KYHR4M24RJY7HD47V59DD1Z2).
+
+## Topics
+
+- aws-migration
+- tencent-cloud-exit
+- cloud-security
+- keppel-partnership
+- poc-commercials
+- bim-ai-modeling
+- delivery-org-structure
+- morgan-stanley
 
 ## Related
 

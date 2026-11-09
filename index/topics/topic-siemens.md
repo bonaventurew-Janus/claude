@@ -45,5 +45,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/replacement-framed-poc-measures-against-the-incumbent-dfc744|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
+- [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28
 - [[lessons/replacement-framed-poc-measures-against-the-incumbent|A replacement-framed POC measures you against the incumbent, never against your upside]] · observed · 2026-10-28

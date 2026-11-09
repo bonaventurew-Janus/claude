@@ -3,7 +3,7 @@ type: person
 title: Chen Hao
 slug: chen-hao
 created: 2026-09-18
-updated: 2026-11-07
+updated: 2026-11-09
 departments: [office-of-ceo]
 status: active
 confidence: low
@@ -13,7 +13,7 @@ sources: [2026-09-18-singapore-funding-poc-strategy, 2026-11-02-ceo-roundtable, 
 related: []
 audience: department
 captured_by: bonaventure-wong
-stub_filled_at: 2026-11-07
+stub_filled_at: 2026-11-09
 stub_fill_body_sha: e3d50d230bfb3ead
 ---
 

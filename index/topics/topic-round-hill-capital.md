@@ -53,5 +53,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 - [[lessons/occupancy-gates-efficiency-poc-value|Occupancy Gates the Value of an Efficiency POC]] · observed · 2026-06-11
 - [[lessons/scope-energy-savings-to-the-landlord-metered-boundary|Scope energy savings claims to the landlord-metered boundary]] · observed · 2026-06-10
-- [[lessons/pitch-claims-that-depend-on-client-platforms-are-conditions-7455e1|Pitch claims that depend on client-side platforms are conditions, not commitments]] · observed · 2026-06-02
+- [[lessons/pitch-claims-that-depend-on-client-platforms-are-conditions|Pitch claims that depend on client-side platforms are conditions, not commitments]] · observed · 2026-06-02
 - [[lessons/pitch-claims-that-depend-on-client-platforms-are-conditions|Pitch claims that depend on client-side platforms are conditions, not commitments]] · observed · 2026-06-02

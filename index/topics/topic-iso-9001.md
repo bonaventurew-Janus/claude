@@ -29,5 +29,5 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/combine-iso-standards-at-the-shared-clause-layer-dbf1c0|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15
+- [[lessons/combine-iso-standards-at-the-shared-clause-layer|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15
 - [[lessons/combine-iso-standards-at-the-shared-clause-layer|Combine ISO 9001 and ISO 27001 at the shared clause layer before splitting into standard-specific documents]] · observed · 2026-07-15

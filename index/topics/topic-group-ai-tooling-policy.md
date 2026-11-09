@@ -30,12 +30,12 @@ _Oldest to newest. The last line is the newest decision linked to this subject; 
 
 ## Lessons
 
-- [[lessons/model-availability-is-market-specific-92824f|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
 - [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
-- [[lessons/volume-hiring-needs-one-benchmarked-screen-2f77d8|Volume hiring needs one benchmarked screen, not trusted gut feel]] · observed · 2026-08-03
+- [[lessons/model-availability-is-market-specific|Model availability is market-specific, so the product has to be model-agnostic]] · observed · 2026-10-27
 - [[lessons/volume-hiring-needs-one-benchmarked-screen|Volume hiring needs one benchmarked screen, not trusted gut feel]] · observed · 2026-08-03
-- [[lessons/audit-existing-licence-entitlements-before-buying-tools-4d21cb|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
+- [[lessons/volume-hiring-needs-one-benchmarked-screen|Volume hiring needs one benchmarked screen, not trusted gut feel]] · observed · 2026-08-03
 - [[lessons/audit-existing-licence-entitlements-before-buying-tools|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
-- [[lessons/gate-model-access-by-user-population-2f88ab|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
+- [[lessons/audit-existing-licence-entitlements-before-buying-tools|Audit what the existing enterprise licence already covers before buying a new tool]] · observed · 2026-07-20
+- [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
 - [[lessons/gate-model-access-by-user-population|Regulated enterprises gate model access by user population, not by blocking the model]] · observed · 2026-06-11
 - [[lessons/answer-the-narrower-question-first|When someone says you are on different pages, answer the narrower question first]] · observed · 2026-01-05
