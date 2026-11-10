@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.inFolder("outcomes")
+properties:
+  file.name:
+    displayName: Report
+  period:
+    displayName: Period
+  department:
+    displayName: Department
+  outcomes_report:
+    displayName: Kind
+  achievements_count:
+    displayName: Highlights
+  decisions_count:
+    displayName: Decisions
+  meetings_count:
+    displayName: Meetings
+  meeting_hours:
+    displayName: Meeting hours
+  outputs_count:
+    displayName: Outputs
+views:
+  - type: table
+    name: All reports
+    order:
+      - file.name
+      - outcomes_report
+      - period
+      - department
+      - achievements_count
+      - decisions_count
+      - meetings_count
+      - meeting_hours
+      - outputs_count
