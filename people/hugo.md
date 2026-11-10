@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, adia-call-briefing-for-persagy]
+sources: [2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,5 +46,3 @@ As of 2025-11-25, the meeting with Hugo was held pending Wanda's internal year-e
 
 - [[2026-01-01-wanda-saas-deal-white-label-strategy]] — `sources/meetings/2026-01-01-wanda-saas-deal-white-label-strategy.md`
 - [[2025-11-25-janus-digital-group-meeting]] — `sources/meetings/2025-11-25-janus-digital-group-meeting.md`
-- [[adia-call-briefing-for-persagy]] — `people/bonaventure-wong/sources/laptop/pdfs/adia-call-briefing-for-persagy.md`
-  - Evidence: ised asset-management technology at Wanda board level since the investment. � Lei Hao and Hugo sit on the same ADIA China team and are both on the Wanda board; they have frequent c

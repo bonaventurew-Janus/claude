@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-05-11-p-to-j-transition-ceo-weekly-meeting, 2026-05-25-p-to-j-transition-ceo-weekly-meeting]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -34,7 +34,5 @@ External contact — an executive at [[keppel]] (Keppel Urban Solutions), not a 
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
 - [[2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[2026-05-11-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-11-p-to-j-transition-ceo-weekly-meeting.md`
-- [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
-- [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
 - [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
   - Evidence: over an intensive 60 days. On Keppel, the POC ends 30 June under the half-year contract; Wong Liang Kit's sponsorship is now uncertain because the Singapore-entity investment premi

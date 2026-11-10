@@ -7,7 +7,7 @@ updated: 2026-09-25
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 20260613-external-draft-research-book-timeshapesmoney, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall]
+sources: [2026-08-10-ceo-marketing-white-paper-and-hiring, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -33,7 +33,5 @@ Co-author, with rob-evans, of a business non-fiction manuscript titled "Time Sha
 ## Sources
 
 - [[2026-08-10-ceo-marketing-white-paper-and-hiring]] — `sources/meetings/2026-08-10-ceo-marketing-white-paper-and-hiring.md`
-- [[20260613-external-draft-research-book-timeshapesmoney]] — `people/bonaventure-wong/sources/laptop/pdfs/20260613-external-draft-research-book-timeshapesmoney.md`
-  - Evidence: SHAPES MONEY Why Capital Spends More Time Waiting Than Working Business Non - Fiction Steve Monaghan and Rob Evans Human AI Pte Ltd | Singapore https://www.hai.capital Resilient Li
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`

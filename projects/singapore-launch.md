@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, janus-thread-handoff, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md, 2026-05-18-townhall-beijing-term-sheet-data-rating]
+sources: [2026-06-05-round-hill-fairfax-revised-deck, 2026-05-18-ai-native-ceo, 2026-05-11-townhall, 2026-05-18-marketing-ceo, sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md, 2026-05-18-townhall-beijing-term-sheet-data-rating]
 related: [2026-05-25-townhall-singapore-launch-ai-tooling]
 audience: department
 captured_by: bonaventure-wong
@@ -52,5 +52,4 @@ As of 2026-06-05, active. At the 2026-05-11 townhall, Bonaventure Wong named Sin
 - [[sources/meetings/2026-05-18-ai-native-ceo|2026-05-18-ai-native-ceo]] — `sources/meetings/2026-05-18-ai-native-ceo.md`
 - [[sources/meetings/2026-05-11-townhall|2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[sources/meetings/2026-05-18-marketing-ceo|2026-05-18-marketing-ceo]] — `sources/meetings/2026-05-18-marketing-ceo.md`
-- [[people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff|janus-thread-handoff]] — `people/bonaventure-wong/sources/laptop/notes/janus-thread-handoff.md`
 - [[sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating|2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`

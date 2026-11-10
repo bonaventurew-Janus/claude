@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [mikel@janusd.com, mike l, mike-l]
-sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-19-townhall, 2026-10-20-jd-build-process, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-16-sit-nus-university-partnership-strategy]
+sources: [2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-08-11-finance-dubai-lease-exit-payroll-release, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-14-recruitment-commercial-ceo-marketing-hires-xe7qy5d0, 2026-08-14-recruitment-commercial-ceo-marketing-hires, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-09-15-uk-recruitment-senior-marketing-hire, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-09-02-hr-recruitment-collateral-hiring-bar-review, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-27-commercial-and-ceo-role-jd-update, 2026-10-19-townhall, 2026-10-20-jd-build-process, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-16-sit-nus-university-partnership-strategy, 2026-10-19-townhall-prime-radiant-showcase, 2026-10-15-interview-head-of-marketing-janus-digital]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -67,7 +67,6 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
 - [[2026-07-28-cto-update-tech-in-housing-keppel-rollout]] — `sources/meetings/2026-07-28-cto-update-tech-in-housing-keppel-rollout.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-15-uk-recruitment-senior-marketing-hire]] — `sources/meetings/2026-09-15-uk-recruitment-senior-marketing-hire.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-09-02-hr-recruitment-collateral-hiring-bar-review]] — `sources/meetings/2026-09-02-hr-recruitment-collateral-hiring-bar-review.md`
@@ -81,6 +80,8 @@ As of 2026-08-17, Michael Long is a distinct person from [[michael-bruck]] in ev
   - Evidence: usd.com, bonaventurew@janusd.com, joycew@janusd.com, andreyt@janusd.com, jona@janusd.com, mikel@janusd.com **Duration:** 25.100000381469727 min **Fireflies:** [original meeting](ht
 - [[2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
 - [[2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
+- [[2026-10-15-interview-head-of-marketing-janus-digital]] — `sources/meetings/2026-10-15-interview-head-of-marketing-janus-digital.md`
 
 ## Merged Identity Notes
 

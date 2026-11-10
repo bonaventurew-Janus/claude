@@ -3,19 +3,18 @@ type: decision
 title: Stop the weekly Keppel calls and PoC-extension discussions until the NDA is resolved
 slug: pause-keppel-weekly-calls-until-nda-resolved
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
-related: []
+related: [keppel, janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out, ideas-from-discussions-stay-confidential-in-keppel-nda]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 attribution: not-recorded
 ---
-
 # Stop the weekly Keppel calls and PoC-extension discussions until the NDA is resolved
 
 ## Decision

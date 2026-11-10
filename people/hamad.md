@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, janus-project-handover, janus-knowledge-handover, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, hamad-al-badi-aldhaheri-bio-260310-104356, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
+sources: [2025-12-08-janus-digital-transition-singapore-sync, 2026-08-12-executive-centre-lease-exit-landlord-counsel, 2026-08-12-morgan-stanley-janus-valuation-ipo-discussion, hamad-al-badi-aldhaheri-bio-260310-104356, 2026-09-22-ceo-finance-runway-poc-fundraising-review, 2026-03-05-singapore-office-search-entity-setup-investor-deck]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -46,14 +46,8 @@ Hamad is named at the top of Janus's internal leadership roster as co-founder, a
 
 - [[2025-12-08-janus-digital-transition-singapore-sync]] — `sources/meetings/2025-12-08-janus-digital-transition-singapore-sync.md`
 - [[2026-08-12-executive-centre-lease-exit-landlord-counsel]] — `sources/meetings/2026-08-12-executive-centre-lease-exit-landlord-counsel.md`
-- [[janus-project-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-project-handover.md`
-  - Evidence: keholders **Leadership / internal** - **Bonaventure Wong** — Co-Founder & Global CEO - **Hamad Saeed Al Badi** — Co-Founder - **Joyce Woo** — Singapore CEO (40 yrs institutional ca
-- [[janus-knowledge-handover]] — `people/bonaventure-wong/sources/laptop/notes/janus-knowledge-handover.md`
-  - Evidence: onal capital; started May 2026) | | Andrew | CMO | | Ann Greed | Financial Controller | | Hamad Saeed Al Badi | Co-Founder | | Ting Wen Wong | Company Manager | | Will | BD | | Ned
 - [[2026-08-12-morgan-stanley-janus-valuation-ipo-discussion]] — `sources/meetings/2026-08-12-morgan-stanley-janus-valuation-ipo-discussion.md`
   - Evidence: tels meeting is still pending because the contact is away this week; Maybourne sits under Hamad bin Jassim's family office and his son works at QIA. - @bonaventure-wong Janus meets
-- [[jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]] — `people/bonaventure-wong/sources/laptop/docs/jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md`
-  - Evidence: 01-26-04-04-53.docx` on 2026-06-08._ **\ 00:04**\ Speaker 1\ Just background of Janus Hamad and I, Bonaventure had invested in our sister company many years ago early stage and as
 - [[hamad-al-badi-aldhaheri-bio-260310-104356]] — `people/bonaventure-wong/sources/laptop/pdfs/hamad-al-badi-aldhaheri-bio-260310-104356.md`
   - Evidence: > **Related:** abu-dhabi-investment-authority # Hamad Al Badi AlDhaheri Bio_260310_104356 _Extracted from `Downloads/Hamad Docs/Hamad Al Badi
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

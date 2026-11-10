@@ -3,19 +3,18 @@ type: decision
 title: "The Oman side contributes licence, power and ground support, and puts in no capital"
 slug: oman-side-contributes-licence-and-power-no-capital
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: []
 sources: [2026-10-17-bitdeer-oman-bitcoin-mining-introduction]
-related: []
+related: [trade-oman-mining-structuring-for-the-ai-data-centre-mandate]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # The Oman side contributes licence, power and ground support, and puts in no capital
 
 ## Decision

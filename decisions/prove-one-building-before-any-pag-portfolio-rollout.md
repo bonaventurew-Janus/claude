@@ -3,18 +3,17 @@ type: decision
 title: "Prove one Singapore building, 60 Anson, before any PAG portfolio conversation"
 slug: prove-one-building-before-any-pag-portfolio-rollout
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-11-06-bms-ai-for-60-anson]
-related: []
+related: [pag]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Prove one Singapore building, 60 Anson, before any PAG portfolio conversation
 
 ## Decision

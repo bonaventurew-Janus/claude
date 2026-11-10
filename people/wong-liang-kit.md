@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, janus-keppel-agenda-june-25, janus-keppel-agenda, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-26-singapore-update]
+sources: [2026-06-29-townhall-keppel-win-global-rollout, 2026-06-22-keppel-transition-deck-review, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, sources/meetings/2026-06-16-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-26-singapore-update, 2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
 related: [2026-06-16-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -57,9 +57,6 @@ As of 2026-10-26, he remains the single blocking approval on Janus's one live Si
   - Evidence: tation only and hold no direct strategic contact. Bonaventure refused to be positioned as Wong Liang Kit's peer or as an internal Keppel champion; his role is a short opening on wh
 - [[2026-06-25-keppel-partnership-introduction-outcome-model]] — `sources/meetings/2026-06-25-keppel-partnership-introduction-outcome-model.md`
   - Evidence: Wu, Euclid Wong) and the senior Keppel Real Estate and Keppel Urban Solutions team led by Wong Liang Kit, with Bryan Ong (digital), Sean Pang (operational excellence), Shaw Xiao (C
-- [[janus-keppel-agenda-june-25]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda-june-25.md`
-  - Evidence: idential **Janus Digital:** Bonaventure Wong, Co-Founder and Global CEO **Keppel:** Wong Liang Kit, President, China and CEO, Keppel Urban Solutions *Purpose: a first introduction
-- [[janus-keppel-agenda]] — `people/bonaventure-wong/sources/laptop/docs/janus-keppel-agenda.md`
-  - Evidence: idential **Janus Digital:** Bonaventure Wong, Co-Founder and Global CEO **Keppel:** Wong Liang Kit, President, China and CEO, Keppel Urban Solutions *Purpose: a first introduction
 - [[2026-05-25-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-05-25-p-to-j-transition-ceo-weekly-meeting.md`
 - [[2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
+- [[2026-10-08-keppel-mutual-nda-confidentiality-carve-out]] — `sources/meetings/2026-10-08-keppel-mutual-nda-confidentiality-carve-out.md`

@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, oue-reit-singapore-real-estate-analysis, druul-creative-presentation-7fa4679f-efc5, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, skill-3, druul-creative-topics, janus-competitor-charts, druul-creative-presentation-ce8ea09f-9bbf, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
+sources: [2026-09-28-singapore-market-entry-capital-update, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-25-steve-gray-cpo-role-and-data-platform-strategy, 2026-04-09-ceo-marketing-onboarding-jll-positioning, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-09-11-bonaventure-andrew-competitor-comparison, agentic-ai-valuation-multiples-research, 2026-09-11-marketing-competitive-analysis-criteria-format, data-integrity-auditing-2, data-integrity-auditing, bca-greenmark-2021-nrb-scoring-breakdown-2, janus-competitor-charts, 2026-06-17-druul-creative-work, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -61,12 +61,6 @@ Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's pl
   - Evidence: as a one-to-three-word assertive claim rather than an open question, scored with a filled mark for Janus and empty marks across competitors, and led by a Gartner-magic-quadrant-sty
 - [[agentic-ai-valuation-multiples-research]] — `people/bonaventure-wong/sources/laptop/pdfs/agentic-ai-valuation-multiples-research.md`
   - Evidence: creator of the autonomous software engineer Devin, established the definitive high-water mark for agentic valuation.43 In September 2025, the company raised over $400 million at a
-- [[oue-reit-singapore-real-estate-analysis]] — `people/bonaventure-wong/sources/laptop/docs/oue-reit-singapore-real-estate-analysis.md`
-  - Evidence: n).<sup>8</sup> The buyer's own valuer, Savills, landed exactly at the S\$500.0 million mark.<sup>8</sup> However, the sale price crystallizes a nominal net accounting deficit of
-- [[druul-creative-presentation-7fa4679f-efc5]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-7fa4679f-efc5.md`
-  - Evidence: **\ 01:22:37**\ Stuart Anthony\ Yeah, but please, if there's any. You can, you can mark labels on there as well, on the mirror as well. So if there's anything that's like, oh,
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
-  - Evidence: ’t come, I’ll just walk out and just go to Spain and so on. So we’re not like stuck with mark market. I want to make sure we get ten percent because that is what we are giving the
 - [[2026-09-11-marketing-competitive-analysis-criteria-format]] — `sources/meetings/2026-09-11-marketing-competitive-analysis-criteria-format.md`
   - Evidence: be stated as a one-to-three-word claim rather than an open question, scored with a filled mark for Janus and empty marks across the competitors, and ideally rendered as a Gartner-m
 - [[data-integrity-auditing-2]] — `people/bonaventure-wong/sources/laptop/slides/data-integrity-auditing-2.md`
@@ -75,14 +69,8 @@ Mark declined to bring Janus onto the SBF platform, which stalled Joyce Woo's pl
   - Evidence: first — and how the system answers them ? Couldn't someone with system access just mark everything down 5%? ▪ Manual tampering shows — altering reports is a human problem
 - [[bca-greenmark-2021-nrb-scoring-breakdown-2]] — `people/bonaventure-wong/sources/laptop/sheets/bca-greenmark-2021-nrb-scoring-breakdown-2.md`
   - Evidence: nMark_2021_NRB_Scoring_Breakdown_2.xlsx` on 2026-07-03._ ### Sheet: Summary | BCA GREEN MARK 2021 (2nd Edition) — Non-Residential Buildings Scoring Summary | Unnamed: 1 | Unnamed:
-- [[skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
-  - Evidence: Four lockup roles (from the rebuild): 1. **Standard** - content slides. The inline SVG mark, top-right. 2. **No-strapline** - navy section / divider / closing slides. Same mark; na
-- [[druul-creative-topics]] — `people/bonaventure-wong/sources/laptop/notes/druul-creative-topics.md`
-  - Evidence: tion expected early the following week.** Druul to share the Miro board link for Janus to mark up directly.
 - [[janus-competitor-charts]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-charts.md`
   - Evidence: ame">Janus Digital HGTFT <span>Building Generative Operation Simulator</span></td> <td><mark class="m-full">●</mark></td> <td><mark class="m-full">●</mark></td> <td><mark class="m-
-- [[druul-creative-presentation-ce8ea09f-9bbf]] — `people/bonaventure-wong/sources/laptop/docs/druul-creative-presentation-ce8ea09f-9bbf.md`
-  - Evidence: ew it. **\ 01:21:55**\ Stuart Anthony\ But please, if there's any. You can, you can mark labels on there as well, on the mirror as well. So if there's anything that's like, oh,
 - [[2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
   - Evidence: o lockup, including the gold 'Making Real Asset Intelligence' strapline and the trademark mark, subject to a colour check: Bonaventure wants the brand yellow pulled closer to Chine
 - [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`

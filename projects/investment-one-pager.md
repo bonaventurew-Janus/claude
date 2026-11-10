@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-02-18-hiring-for-ai-native-office, skill, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
+sources: [2026-02-18-hiring-for-ai-native-office, 2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]
 related: [capital-raising, global-expansion-2026, prime-radiant, singapore-white-paper]
 audience: department
 captured_by: bonaventure-wong
@@ -46,5 +46,4 @@ A per-country **Regional Investment One-Pager** for Janus Digital's fundraising:
 ## Sources
 
 - [[sources/meetings/2026-02-18-hiring-for-ai-native-office|2026-02-18-hiring-for-ai-native-office]] — `sources/meetings/2026-02-18-hiring-for-ai-native-office.md`
-- [[people/bonaventure-wong/sources/laptop/notes/skill|skill]] — `people/bonaventure-wong/sources/laptop/notes/skill.md`
 - [[sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic|2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic]] — `sources/meetings/2026-08-26-ceo-marketing-client-one-pagers-roundtable-topic.md`

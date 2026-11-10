@@ -7,7 +7,7 @@ updated: 2026-09-06
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-31-ai-native-ceo, sgreit-starhill-global-reit-real-time-financial-data-flow-de, 2026-06-16-ai-native-ceo, oue-reit-introduction-july-26, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
+sources: [2026-06-11-fairfax-round-hill-keppel-poc-strategy, 2026-07-02-singapore-reit-pipeline-starhill-haier-keppel, 2026-08-31-ai-native-ceo, 2026-06-16-ai-native-ceo, oue-reit-introduction-july-26, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]
 related: [janus-platform-reit, china-reits-benchmarking, keppel-reit, oue, star-hill-global-capital, singapore-white-paper, prime-radiant, janus-real-asset-intelligence]
 audience: department
 captured_by: bonaventure-wong
@@ -44,7 +44,6 @@ Commercialise Janus's operating-layer platform with listed REITs and real-estate
 - [[sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy|2026-06-11-fairfax-round-hill-keppel-poc-strategy]] — `sources/meetings/2026-06-11-fairfax-round-hill-keppel-poc-strategy.md`
 - [[sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel|2026-07-02-singapore-reit-pipeline-starhill-haier-keppel]] — `sources/meetings/2026-07-02-singapore-reit-pipeline-starhill-haier-keppel.md`
 - [[sources/meetings/2026-08-31-ai-native-ceo|2026-08-31-ai-native-ceo]] — `sources/meetings/2026-08-31-ai-native-ceo.md`
-- [[people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de|sgreit-starhill-global-reit-real-time-financial-data-flow-de]] — `people/bonaventure-wong/sources/laptop/docs/sgreit-starhill-global-reit-real-time-financial-data-flow-de.md`
 - [[sources/meetings/2026-06-16-ai-native-ceo|2026-06-16-ai-native-ceo]] — `sources/meetings/2026-06-16-ai-native-ceo.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26|oue-reit-introduction-july-26]] — `people/bonaventure-wong/sources/laptop/pdfs/oue-reit-introduction-july-26.md`
 - [[sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline|2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline]] — `sources/meetings/2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline.md`

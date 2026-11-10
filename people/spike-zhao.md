@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: []
-sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall]
+sources: [2026-07-22-delivery-team-ecosystem-role-map, 2026-06-29-client-certification-programme-design-kickoff, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -55,6 +55,7 @@ Spike shows up as an internal delivery/modelling specialist that [[lysander-liu]
 - [[2026-06-29-client-certification-programme-design-kickoff]] — `sources/meetings/2026-06-29-client-certification-programme-design-kickoff.md`
 - [[2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
 
 ---
 

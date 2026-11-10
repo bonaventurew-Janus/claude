@@ -3,19 +3,18 @@ type: decision
 title: Run marketing centrally from Dubai with no marketing headcount in the overseas offices
 slug: no-marketing-headcount-outside-dubai
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-15-interview-head-of-marketing-janus-digital]
-related: []
+related: [keep-the-janus-digital-name, country-level-janus-digital-brands]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Run marketing centrally from Dubai with no marketing headcount in the overseas offices
 
 ## Decision

@@ -7,11 +7,11 @@ author: Janus Digital
 date: 2026-09-24
 format: Text companion to the 5-slide deck "How Janus build Digital Twin.pptx"
 created: 2026-09-24
-related: []
+related: [digital-twin, prime-radiant]
 captured_by: bonaventure-wong
 audience: department
 status: active
-updated: 2026-09-26
+updated: 2026-11-10
 ---
 # How Janus build Digital Twin
 

@@ -3,18 +3,17 @@ type: decision
 title: Move the proptech and energy-management exposure requirement to the country CEO role
 slug: proptech-exposure-belongs-to-country-ceo-role
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: michael-long
 decided_by: michael-long
 sources: [2026-10-20-jd-build-process]
-related: []
+related: [parameter-setting-session-before-a-search-starts, no-capital-raise-target-in-ir-job-description]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Move the proptech and energy-management exposure requirement to the country CEO role
 
 ## Decision

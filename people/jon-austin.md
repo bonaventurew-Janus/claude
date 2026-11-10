@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: low
 aliases: [Jona, jona]
-sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-18-cto-update, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-19-townhall]
+sources: [2026-07-14-cto-checkin-keppel-poc-market-priorities, 2026-07-21-cto-update-aws-security-and-cost-review, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-07-10-infrastructure-market-forks-edge-data-sovereignty, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-08-04-cto-update-data-sovereignty-engineering-insourcing, 2026-07-28-cto-update-tech-in-housing-keppel-rollout, 2026-08-18-cto-update, 2026-09-08-cto-sync-keppel-poc-commercial-strategy, 2026-09-01-cto-update-singapore-poc-bim-strategy, 2026-05-26-90-day-plan-presentation-jon-austin, 2026-05-22-discussionmeeting-with-jon-austin-11am-sg-time, 2026-05-11-meetingdiscussion-with-jon-austin-online, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-10-05-ceo-roundtable-prime-radiant-poc-sequencing, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-10-28-cto-update-prime-radiant-cloud-it-spend, 2026-10-22-offboarding, 2026-10-20-cto-update, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -71,7 +71,6 @@ Entered the company through a recruiting process in May 2026 (intro calls on 202
 - [[2026-07-21-cto-update-aws-security-and-cost-review]] — `sources/meetings/2026-07-21-cto-update-aws-security-and-cost-review.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-07-10-infrastructure-market-forks-edge-data-sovereignty]] — `sources/meetings/2026-07-10-infrastructure-market-forks-edge-data-sovereignty.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
@@ -95,3 +94,4 @@ Entered the company through a recruiting process in May 2026 (intro calls on 202
 - [[2026-10-22-offboarding]] — `sources/meetings/2026-10-22-offboarding.md`
 - [[2026-10-20-cto-update]] — `sources/meetings/2026-10-20-cto-update.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`

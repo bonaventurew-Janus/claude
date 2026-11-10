@@ -3,7 +3,7 @@ type: project
 title: It Support Specialist Technical Assessment
 slug: it-support-specialist-technical-assessment
 created: 2026-04-08
-updated: 2026-04-08
+updated: 2026-11-10
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
@@ -11,32 +11,34 @@ sources: [2026-04-08-it-ops-approval-request-candidate-assessment]
 related: []
 audience: department
 captured_by: bonaventure-wong
+stub_filled_at: 2026-11-10
+stub_fill_body_sha: dc66f28d02c8b267
 ---
 
 # It Support Specialist Technical Assessment
 
-Project stub. Replace this notice with real content as the project develops.
-
 ## Goal
 
-(What outcome does this project drive? One paragraph.)
+As of 2026-04-08, the only grounded detail available is that development of a standardised in-house technical assessment for IT support specialist candidates was underway, described as work between "the AI" (most plausibly the AI office) and a department the source never names. No statement of the broader outcome, scope, or business rationale survives in the available source material.
 
 ## Key decisions
 
-(Wikilinks to `decisions/<slug>.md` pages that shaped this project.)
+No decisions are recorded against this project. The single source meeting raised an unresolved approval request (subject, amount, approver and outcome never spoken) that cannot be tied to this project with confidence.
 
 ## Status
 
-- (planning | active | on-hold | shipped | archived) — current snapshot
-- (Recent milestones, blockers)
+- active (per frontmatter) — as of 2026-04-08, described only as in-progress development of a standardised in-house technical assessment for IT support specialist candidates.
+- No owner, milestone, or target date is recoverable from the available source: the only meeting on record lost almost all of its audio. Fireflies captured ten short utterances out of a 19.8-minute in-room session at the Janus Dubai office, and every one was stamped with the shared conference-room device account rather than a named speaker, so no sentence can be attributed to a person.
 
 ## Open questions
 
-- (Things the owner needs to resolve.)
+- Who owns this project, and which department is the counterpart to "the AI" in developing the assessment?
+- What is the intended scope, format, and timeline for the standardised assessment?
+- What was the unresolved approval request raised in the same meeting, and is it related to this project or a separate matter?
 
 ## Related projects
 
-- (Wikilinks to other `projects/<slug>` pages this depends on / blocks.)
+No related projects are documented in the available source material.
 
 ## Sources
 

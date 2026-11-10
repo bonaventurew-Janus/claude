@@ -3,19 +3,18 @@ type: decision
 title: Keep the Janus Digital name rather than rebrand
 slug: keep-the-janus-digital-name
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-15-interview-head-of-marketing-janus-digital]
-related: []
+related: [country-level-janus-digital-brands, no-marketing-headcount-outside-dubai]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Keep the Janus Digital name rather than rebrand
 
 ## Decision

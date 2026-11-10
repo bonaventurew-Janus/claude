@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-cco-interview-brian-mort-first-round, 2026-03-05-patrimium-family-office-partner-pitch, jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-10-19-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-19-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-03-05-uk-market-entry-executive-search-briefing, 2026-01-01-wanda-saas-deal-white-label-strategy, 2025-11-25-janus-digital-group-meeting, 2026-02-19-sweden-market-expansion-bjorn-niclas, 2026-07-17-singapore-weekly-meeting, 2026-05-22-stanley, 2026-04-08-cco-interview-brian-mort-first-round, 2026-03-05-patrimium-family-office-partner-pitch, 2026-04-03-janus-pitch-m-meyer-real-estate-introductions, 2026-02-09-greece-market-entry-christos-vlachos, hgtft-neurips2025, feb-24-08-03-am-f1c962c6-87c5-4522-8209-1fd178e74605-2026-02-24-04-03-25, 2026-02-06-wanda-pilot-acceptance-adia-positioning, 2026-04-01-uk-second-market-plan-singapore-funding-close, sources/meetings/2026-10-19-p-to-j-transition-ceo-weekly-meeting.md, 2026-10-19-p-to-j-transition-ceo-weekly-meeting]
 related: [2026-10-19-p-to-j-transition-ceo-weekly-meeting]
 audience: department
 captured_by: bonaventure-wong
@@ -42,8 +42,6 @@ Hamid and Bonaventure originally seed-invested together in a China-based firm fo
 - [[2026-05-22-stanley]] — `sources/meetings/2026-05-22-stanley.md`
 - [[2026-04-08-cco-interview-brian-mort-first-round]] — `sources/meetings/2026-04-08-cco-interview-brian-mort-first-round.md`
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
-- [[jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53]] — `people/bonaventure-wong/sources/laptop/docs/jan-26-08-04-am-ec838578-5580-4300-a7d7-1fb5ed242191-2026-01-26-04-04-53.md`
-  - Evidence: :38**\ Speaker 1\ Currently Janus Digital global holding company has four shareholders Hamid's family my family and. Our personal investment as well myself and Hamid as well that w
 - [[2026-04-03-janus-pitch-m-meyer-real-estate-introductions]] — `sources/meetings/2026-04-03-janus-pitch-m-meyer-real-estate-introductions.md`
 - [[2026-02-09-greece-market-entry-christos-vlachos]] — `sources/meetings/2026-02-09-greece-market-entry-christos-vlachos.md`
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`

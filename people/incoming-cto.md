@@ -7,7 +7,7 @@ updated: 2026-09-27
 departments: [office-of-ceo]
 status: stub
 confidence: low
-sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-09-it-meeting, 2026-06-15-catchup-grey-b, 2026-06-17-it-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting]
+sources: [2026-08-10-it-ops-onboarding-payments-device-security, 2026-08-24-ceo-knowledge-platform-commercialization, 2026-06-10-janus-obsidian-ai-architecture, 2026-07-30-ai-office-budget-token-cost-forecast, 2026-06-17-dubai-it-infrastructure-procurement-review, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-09-29-cto-update-remote-policy-pe-partnership, 2026-05-25-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-06-09-it-meeting, 2026-06-15-catchup-grey-b, 2026-06-17-it-meeting, 2026-02-17-p-to-j-transition-ceo-weekly-meeting, 2026-01-08-ceo-market-expansion-briefing-bjorn-niclas, 2026-01-06-p-to-j-transition-technical-team-and-code-handover]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -66,3 +66,7 @@ As of 2026-08-10, the IT/Operations team was expected to start reporting to him 
   - Evidence: ar DWTC commitment) and a cheaper 12-month Thailand or Malaysia bridge site - because the incoming CTO needs a target architecture to rebuild the platform UI by year end at roughly
 - [[2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`
   - Evidence: y hired Janus-employed, English-fluent liaison seconded to the team to interface with the incoming CTO or DevOps lead. - Remote DevOps access: unresolved. Shipping a preloaded lapt
+- [[2026-01-08-ceo-market-expansion-briefing-bjorn-niclas]] — `sources/meetings/2026-01-08-ceo-market-expansion-briefing-bjorn-niclas.md`
+  - Evidence: : Janus Digital Hiring Plan - Search terms: cto hire, apple ai ml, c-suite recruitment, incoming cto - Evidence: Bonaventure Wong: I'm trying to get this Apple guy on board. We're
+- [[2026-01-06-p-to-j-transition-technical-team-and-code-handover]] — `sources/meetings/2026-01-06-p-to-j-transition-technical-team-and-code-handover.md`
+  - Evidence: - Depends / related: Depends on the Tencent Cloud download, the AWS and Git upload, the incoming CTO and the maintenance engineer. - Owner reasoning: Rosa raised and scoped the wor

@@ -3,18 +3,17 @@ type: decision
 title: Run a parameter-setting session with the hiring manager before a search starts
 slug: parameter-setting-session-before-a-search-starts
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: michael-long
 decided_by: michael-long
 sources: [2026-10-20-jd-build-process]
-related: []
+related: [proptech-exposure-belongs-to-country-ceo-role, no-capital-raise-target-in-ir-job-description]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Run a parameter-setting session with the hiring manager before a search starts
 
 ## Decision

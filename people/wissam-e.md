@@ -7,7 +7,7 @@ updated: 2026-11-06
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-05-04-townhall, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-05-04-townhall, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-03-02-office-admin-support-procurement-sync, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-06-08-townhall, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -47,15 +47,11 @@ An exact job title is not established by the available sources. He is tracked un
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-05-04-townhall]] — `sources/meetings/2026-05-04-townhall.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
-- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
-  - Evidence: installation teams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
@@ -66,3 +62,5 @@ An exact job title is not established by the available sources. He is tracked un
   - Evidence: hta]], [[bonaventure-wong|Bonaventure Wong]], [[michael-bruck|Michael Bruck]], [[wissam-e|Wissam Essadki]], [[lysander-liu|Lysander Liu]], [[henry-m|henrym@janusd.com]] and [[matth
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
   - Evidence: wong|Bonaventure Wong]], [[rosa-wu|Rosa Wu]], [[sunshine-v|Sunshine Vundisa]], [[wissam-e|Wissam Essadki]], [[andrey-timokhov|Andrey Timokhov]], [[lysander-liu|Lysander Liu]], [[sp
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
+  - Evidence: esa-wong|Theresa Wong, Rosa Wu, Sunshine Vundisa, Wissam Essadki, Andrey Timokhov, Lysander Liu, spike-zhao|Spike

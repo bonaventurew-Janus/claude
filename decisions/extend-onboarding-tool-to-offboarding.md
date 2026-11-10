@@ -3,19 +3,18 @@ type: decision
 title: Extend the internal onboarding tool to cover offboarding
 slug: extend-onboarding-tool-to-offboarding
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-22-offboarding]
-related: []
+related: [hr-leads-offboarding]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Extend the internal onboarding tool to cover offboarding
 
 ## Decision

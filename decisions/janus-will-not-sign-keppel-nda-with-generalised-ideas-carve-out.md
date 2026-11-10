@@ -3,19 +3,18 @@ type: decision
 title: Do not sign the Keppel mutual NDA while it excludes generalised ideas and concepts
 slug: janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: joyce-woo
 decided_by: []
 sources: [2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
-related: []
+related: [keppel, ideas-from-discussions-stay-confidential-in-keppel-nda, pause-keppel-weekly-calls-until-nda-resolved]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Do not sign the Keppel mutual NDA while it excludes generalised ideas and concepts
 
 ## Decision

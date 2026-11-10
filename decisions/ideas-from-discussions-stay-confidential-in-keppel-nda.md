@@ -3,19 +3,18 @@ type: decision
 title: Do not sign an NDA that excludes ideas arising from general discussions from confidential information
 slug: ideas-from-discussions-stay-confidential-in-keppel-nda
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-08-keppel-nda-ip-clause-deadlock-debrief]
-related: []
+related: [keppel, janus-will-not-sign-keppel-nda-with-generalised-ideas-carve-out, pause-keppel-weekly-calls-until-nda-resolved]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Do not sign an NDA that excludes ideas arising from general discussions from confidential information
 
 ## Decision

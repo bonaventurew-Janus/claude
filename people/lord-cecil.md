@@ -45,5 +45,4 @@ External connector in Janus's UK pipeline. Appears in the 2026-08-31 APAC/UK pip
 - [[2026-09-21-singapore-pipeline-hiring-bridge-loan]] — `sources/meetings/2026-09-21-singapore-pipeline-hiring-bridge-loan.md`
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: er company. In the UK there are five POCs in discussion (Park Tower, Pinnacle, Grosvenor, Lord Cecil, the Astor family) plus introductions from the JLL global CEO and CBRE. Decisio
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-09-22-ceo-finance-runway-poc-fundraising-review]] — `sources/meetings/2026-09-22-ceo-finance-runway-poc-fundraising-review.md`

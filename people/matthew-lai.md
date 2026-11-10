@@ -9,7 +9,7 @@ status: active
 confidence: low
 identity_confidence: low
 aliases: [matthewl, matthew l, Matthew L, matthew-l]
-sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-08-townhall, 2026-10-19-townhall]
+sources: [2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-06-29-townhall-keppel-win-global-rollout, 2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-06-08-townhall, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -60,7 +60,6 @@ Central to the Keppel Urban Solutions relationship (NDA, commercial-model positi
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring]] — `sources/meetings/2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
   - Evidence: nng@janusd.com]], jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, [[matthews@janusd.com]
@@ -68,7 +67,8 @@ Central to the Keppel Urban Solutions relationship (NDA, commercial-model positi
 - [[2026-08-17-townhall-uk-investor-trip-hiring-update]] — `sources/meetings/2026-08-17-townhall-uk-investor-trip-hiring-update.md`
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-06-08-townhall]] — `sources/meetings/2026-06-08-townhall.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
   - Evidence: mm@janusd.com, anng@janusd.com, jehada@janusd.com, andrews@janusd.com, dhyeym@janusd.com, matthewl@janusd.com, emmam@janusd.com, henrym@janusd.com, matthews@janusd.com, jona@janusd
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
+  - Evidence: -greed|Ann Greed, Andrew Soane, Dhyey Mehta, matthewl@janusd.com, matthews@janusd.com, henrym@janusd.com, michael-long|Micha

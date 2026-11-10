@@ -3,18 +3,17 @@ type: decision
 title: Take the 100 million capital-raise target out of the investor relations job description
 slug: no-capital-raise-target-in-ir-job-description
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-20-jd-build-process]
-related: []
+related: [capital-raising, parameter-setting-session-before-a-search-starts]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 ---
-
 # Take the 100 million capital-raise target out of the investor relations job description
 
 ## Decision

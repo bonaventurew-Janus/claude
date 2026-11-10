@@ -7,7 +7,7 @@ updated: 2026-11-06
 departments: [office-of-ceo]
 status: active
 confidence: medium
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-04-townhall, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-04-30-interview-for-the-role-of-cco-alastair, based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea, 2026-03-02-office-admin-support-procurement-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-11-meeting-discussion-with-jon, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-29-country-head-commercial-sg-second-interview, 2026-04-08-cco-interview-brian-mort-first-round, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-05-12-finance, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-10-19-townhall]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-24-townhall-keppel-buy-in-uk-pipeline-hiring, 2026-08-17-townhall-uk-investor-trip-hiring-update, 2026-05-01-interview-for-the-role-of-associate-investment-manager-a, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms, 2026-07-27-townhall-knowledge-base-bim-engine-market-expansion, 2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners, 2026-08-17-townhall-uk-investor-tour-singapore-keppel, 2026-08-24-townhall-keppel-uk-pipeline-recruitment, 2026-08-11-cto-update-assurance-narrative-keppel-priority, 2026-05-04-townhall, 2026-04-21-associate-investment-banker-interview-wayne-ang, 2026-08-06-hr-recruitment-alignment-ir-comp-equity, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-05-11-townhall, 2026-03-27-iso-standards-role-candidate-assessment, 2026-04-30-interview-for-the-role-of-cco-alastair, 2026-03-02-office-admin-support-procurement-sync, 2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners, 2026-07-10-ceo-sg-weekly-roundtable-format-and-guang-terms-exxh4z, 2026-06-11-meeting-discussion-with-jon, 2026-07-20-townhall-data-as-capital-ai-native-definition, 2026-07-29-country-head-commercial-sg-second-interview, 2026-04-08-cco-interview-brian-mort-first-round, 2026-06-08-townhall, 2026-06-11-ai-native-stack-intro-jono-austin, 2026-05-12-finance, 2026-06-01-townhall, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-05-18-townhall-beijing-term-sheet-data-rating, 2026-10-19-townhall, 2026-10-19-townhall-prime-radiant-showcase]
 related: [sunshine-v]
 audience: department
 captured_by: bonaventure-wong
@@ -53,9 +53,7 @@ Her office location is not explicitly confirmed in the available sources; she ap
   - Evidence: ject plan, that the deck has gone to Straits Trading with a follow-up next week, and that Sunshine Vundisa is pressing for an answer on whether the board has granted Joyce signing
 - [[2026-07-27-townhall-knowledge-base-bim-engine-market-expansion]] — `sources/meetings/2026-07-27-townhall-knowledge-base-bim-engine-market-expansion.md`
 - [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
-- [[2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners]] — `sources/meetings/2026-07-13-townhall-china-pe-mandate-keppel-renewal-new-joiners.md`
 - [[2026-08-17-townhall-uk-investor-tour-singapore-keppel]] — `sources/meetings/2026-08-17-townhall-uk-investor-tour-singapore-keppel.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
 - [[2026-08-24-townhall-keppel-uk-pipeline-recruitment]] — `sources/meetings/2026-08-24-townhall-keppel-uk-pipeline-recruitment.md`
 - [[2026-08-11-cto-update-assurance-narrative-keppel-priority]] — `sources/meetings/2026-08-11-cto-update-assurance-narrative-keppel-priority.md`
   - Evidence: Jon's hands before he books Singapore travel. - Depends / related: Depends on Wisam and Sunshine Vundisa in HR, reachable on Slack. - Owner reasoning: Jon raised the need himself a
@@ -66,8 +64,6 @@ Her office location is not explicitly confirmed in the available sources; she ap
 - [[2026-05-11-townhall]] — `sources/meetings/2026-05-11-townhall.md`
 - [[2026-03-27-iso-standards-role-candidate-assessment]] — `sources/meetings/2026-03-27-iso-standards-role-candidate-assessment.md`
 - [[2026-04-30-interview-for-the-role-of-cco-alastair]] — `sources/meetings/2026-04-30-interview-for-the-role-of-cco-alastair.md`
-- [[based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea]] — `people/bonaventure-wong/sources/laptop/pdfs/based-on-the-meeting-minutes-you-uploaded-i-can-structure-this-directly-no-resea.md`
-  - Evidence: ams (for piloting at Rixos and Keppel South Central) Training & Culture (Wissam Essadki, Sunshine Vundisa) Wissam & Sunshine: Develop a plan to consistently enforce recording acros
 - [[2026-03-02-office-admin-support-procurement-sync]] — `sources/meetings/2026-03-02-office-admin-support-procurement-sync.md`
 - [[2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
 - [[2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners]] — `sources/meetings/2026-07-13-townhall-morgan-stanley-pe-partnership-new-joiners.md`
@@ -85,6 +81,8 @@ Her office location is not explicitly confirmed in the available sources; she ap
 - [[2026-05-18-townhall-beijing-term-sheet-data-rating]] — `sources/meetings/2026-05-18-townhall-beijing-term-sheet-data-rating.md`
 - [[2026-10-19-townhall]] — `sources/meetings/2026-10-19-townhall.md`
   - Evidence: com, theresaw@janusd.com, michaelb@janusd.com, bonaventurew@janusd.com, rosaw@janusd.com, sunshinev@janusd.com, wissame@janusd.com, andreyt@janusd.com, lysanderl@janusd.com, spikez
+- [[2026-10-19-townhall-prime-radiant-showcase]] — `sources/meetings/2026-10-19-townhall-prime-radiant-showcase.md`
+  - Evidence: clid-wong|Euclid Wong, Theresa Wong, Rosa Wu, Sunshine Vundisa, Wissam Essadki, Andrey Timokhov, lysander-liu|Lysan
 
 ## Merged Identity Notes
 

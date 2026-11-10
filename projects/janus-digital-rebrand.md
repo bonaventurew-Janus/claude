@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, skill-3, skill-2, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-17-druul-creative-work.md, 2026-10-15-interview-head-of-marketing-janus-digital]
+sources: [2026-06-17-druul-creative-work, janus-digital-internal-messaging-guide-v1-0-19-6-26, template, template-2, 2026-03-12-cmo-candidate-marketing-strategy-presentation, sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md, 2026-06-12-druul-brand-concepts-and-singapore-reit-pipeline, 2026-06-10-druul-creative-presentation, sources/meetings/2026-06-17-druul-creative-work.md, 2026-10-15-interview-head-of-marketing-janus-digital]
 related: [2026-03-12-cmo-candidate-marketing-strategy-presentation, 2026-06-17-druul-creative-work]
 audience: department
 captured_by: bonaventure-wong
@@ -46,8 +46,6 @@ As of 2026-06-19, active. On 2026-06-17 Bonaventure Wong and Andrew Soane review
 
 - [[sources/meetings/2026-06-17-druul-creative-work|2026-06-17-druul-creative-work]] — `sources/meetings/2026-06-17-druul-creative-work.md`
 - [[people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26|janus-digital-internal-messaging-guide-v1-0-19-6-26]] — `people/bonaventure-wong/sources/laptop/pdfs/janus-digital-internal-messaging-guide-v1-0-19-6-26.md`
-- [[people/bonaventure-wong/sources/laptop/notes/skill-3|skill-3]] — `people/bonaventure-wong/sources/laptop/notes/skill-3.md`
-- [[people/bonaventure-wong/sources/laptop/notes/skill-2|skill-2]] — `people/bonaventure-wong/sources/laptop/notes/skill-2.md`
 - [[people/bonaventure-wong/sources/laptop/html/template|template]] — `people/bonaventure-wong/sources/laptop/html/template.md`
 - [[people/bonaventure-wong/sources/laptop/html/template-2|template-2]] — `people/bonaventure-wong/sources/laptop/html/template-2.md`
 - [[sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation|2026-03-12-cmo-candidate-marketing-strategy-presentation]] — `sources/meetings/2026-03-12-cmo-candidate-marketing-strategy-presentation.md`

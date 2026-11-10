@@ -3,19 +3,18 @@ type: decision
 title: Give university students the Janus certification free rather than charging
 slug: give-university-students-the-certification-free
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: emma-mccall
 decided_by: []
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: []
+related: [certification-programme, nus]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Give university students the Janus certification free rather than charging
 
 ## Decision

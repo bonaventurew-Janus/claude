@@ -3,19 +3,18 @@ type: decision
 title: Hold the China source-code handover until the restructuring is done
 slug: hold-china-source-code-connection-until-restructuring
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-19-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [china-rd-team]
 audience: department
 captured_by: bonaventure-wong
 confidence: high
 attribution: not-recorded
 ---
-
 # Hold the China source-code handover until the restructuring is done
 
 ## Decision

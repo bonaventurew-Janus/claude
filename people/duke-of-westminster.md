@@ -7,7 +7,7 @@ updated: 2026-09-20
 departments: [office-of-ceo]
 status: active
 confidence: low
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-03-05-uk-market-entry-executive-search-briefing, 03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch, 2026-10-22-meet-great-janus-digital-uk]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-07-22-uk-expansion-endura-ai-partnership, 2026-07-30-uk-property-pipeline-london-trip, 2026-03-05-uk-market-entry-executive-search-briefing, 2026-08-10-townhall-uk-pipeline-singapore-entry-hiring, 2026-03-05-patrimium-family-office-partner-pitch, 2026-10-22-meet-great-janus-digital-uk]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -39,14 +39,11 @@ As of 2026-08-31, the [[grosvenor]] estate — associated with the Duke of Westm
 
 - [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
   - Evidence: on building, and has repeatedly raised geopolitical sensitivity - Vendor: grosvenor — Duke of Westminster estate has asked Janus back to discuss a POC - Vendor: jll — global CEO of
+  - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: grosvenor — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: jll — global CEO offe
 - [[2026-07-22-uk-expansion-endura-ai-partnership]] — `sources/meetings/2026-07-22-uk-expansion-endura-ai-partnership.md`
   - Evidence: pital. - Definition of done: At least one of the Rubin brothers, Livingston brothers or Duke of Westminster has a confirmed meeting inside 3-7 August, and William has confirmed thi
 - [[2026-07-30-uk-property-pipeline-london-trip]] — `sources/meetings/2026-07-30-uk-property-pipeline-london-trip.md`
-- [[2026-08-31-townhall-singapore-pipeline-global-hiring]] — `sources/meetings/2026-08-31-townhall-singapore-pipeline-global-hiring.md`
-  - Evidence: hly 700,000 properties asking Janus to assess a London building - Vendor: grosvenor — Duke of Westminster's estate asked Janus back to discuss a POC - Vendor: jll — global CEO offe
 - [[2026-03-05-uk-market-entry-executive-search-briefing]] — `sources/meetings/2026-03-05-uk-market-entry-executive-search-briefing.md`
-- [[03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo]] — `people/bonaventure-wong/sources/laptop/docs/03-11-ai-driven-business-optimisation-a-deep-dive-into-janus-s-strategy-technolo.md`
-  - Evidence: private family in the real estate space. I’ve also seen Richard Livingstone and also the Duke of Westminster personally because they want to take us into that market with all the r
 - [[2026-08-10-townhall-uk-pipeline-singapore-entry-hiring]] — `sources/meetings/2026-08-10-townhall-uk-pipeline-singapore-entry-hiring.md`
 - [[2026-03-05-patrimium-family-office-partner-pitch]] — `sources/meetings/2026-03-05-patrimium-family-office-partner-pitch.md`
   - Evidence: June operational readiness) is courted by the Reuben brothers, Richard Livingston and the Duke of Westminster. No raise is planned at the UAE HoldCo level. Zaid agreed to review ma

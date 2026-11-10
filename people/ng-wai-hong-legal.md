@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: ["NG Wai Hong [Legal]"]
-sources: []
+sources: [2026-10-08-keppel-mutual-nda-confidentiality-carve-out]
 related: [keppel]
 audience: department
 captured_by: bonaventure-wong
@@ -47,6 +47,7 @@ External contact; first seen in [[2026-10-08-keppel-mutual-nda-confidentiality-c
 ## Sources
 
 (Auto-populated by `backlink-sources-to-entities.py`.)
+- [[2026-10-08-keppel-mutual-nda-confidentiality-carve-out]] — `sources/meetings/2026-10-08-keppel-mutual-nda-confidentiality-carve-out.md`
 
 ---
 

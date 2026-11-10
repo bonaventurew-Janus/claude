@@ -3,19 +3,18 @@ type: decision
 title: Lead the university offer with a living lab on one campus building
 slug: lead-the-university-offer-with-a-living-lab
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: []
+related: [nus, certification-programme, approach-sit-alongside-nus-as-the-first-universities]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Lead the university offer with a living lab on one campus building
 
 ## Decision

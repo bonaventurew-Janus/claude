@@ -5,7 +5,7 @@ slug: multiphysics-time-series-forecasting
 created: 2026-06-20
 updated: 2026-06-20
 confidence: high
-sources: [competitor-analysis-non-traditional-ai, 2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, janus-competitor-landscape-hgtft]
+sources: [2026-09-14-praxis-janus-uk-cre-ai-platform-pitch, janus-competitor-landscape-hgtft]
 related: [building-generative-operation-simulator]
 audience: department
 captured_by: bonaventure-wong
@@ -36,6 +36,5 @@ Building energy systems, nuclear reactors, aerospace vehicles, biomedical device
 
 ## Sources
 
-- [[people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai|competitor-analysis-non-traditional-ai]] — `people/bonaventure-wong/sources/laptop/docs/competitor-analysis-non-traditional-ai.md`
 - [[sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch|2026-09-14-praxis-janus-uk-cre-ai-platform-pitch]] — `sources/meetings/2026-09-14-praxis-janus-uk-cre-ai-platform-pitch.md`
 - [[people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft|janus-competitor-landscape-hgtft]] — `people/bonaventure-wong/sources/laptop/html/janus-competitor-landscape-hgtft.md`

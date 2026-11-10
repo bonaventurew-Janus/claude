@@ -3,19 +3,18 @@ type: decision
 title: Approach SIT alongside NUS as the first two university partners
 slug: approach-sit-alongside-nus-as-the-first-universities
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-16-sit-nus-university-partnership-strategy]
-related: []
+related: [nus, certification-programme]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # Approach SIT alongside NUS as the first two university partners
 
 ## Decision

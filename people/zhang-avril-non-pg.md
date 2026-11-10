@@ -9,7 +9,7 @@ status: stub
 confidence: low
 identity_confidence: medium
 aliases: ["Zhang, Avril [Non-PG]"]
-sources: [2026-11-02-jll-janus-digital, 2026-07-22-delivery-team-ecosystem-role-map, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-07-17-singapore-weekly-meeting, 2025-12-02-janus-digital-global-singapore-strategy, hgtft-neurips2025, uk-energy-usage-breakdown-research]
+sources: [2026-11-02-jll-janus-digital, 2026-07-22-delivery-team-ecosystem-role-map, 2026-06-25-keppel-partnership-introduction-outcome-model, 2026-06-16-p-to-j-transition-ceo-weekly-meeting, 2026-07-17-singapore-weekly-meeting, 2025-12-02-janus-digital-global-singapore-strategy, hgtft-neurips2025]
 related: [jll]
 audience: department
 captured_by: bonaventure-wong
@@ -60,8 +60,6 @@ External contact; first seen in [[2026-11-02-jll-janus-digital]] on 2026-11-02, 
   - Evidence: ]] — named for the policy and compliance side of delivery; transcript also renders a 'Dr. Zhang' on the Wanda ARR point - Person: [[li-dung]] — named alongside Ahmed as part of the
 - [[hgtft-neurips2025]] — `people/bonaventure-wong/sources/laptop/pdfs/hgtft-neurips2025.md`
   - Evidence: .10134, 341 2024. 342 [7] Jiaxiang Dong, Haixu Wu, Yuxuan Wang, Yunzhong Qiu, Li Zhang, Jianmin Wang, and 343 Mingsheng Long. Timesiam: A pre-training framework for siame
-- [[uk-energy-usage-breakdown-research]] — `people/bonaventure-wong/sources/laptop/docs/uk-energy-usage-breakdown-research.md`
-  - Evidence: g.service.gov.uk/media/5a75964540f0b67f59fce0d4/BEES_overarching_report_FINAL.pdf) 16. Zhang, Meng (2024) An assessment of the impacts of space heating electrification and futur
 
 ---
 

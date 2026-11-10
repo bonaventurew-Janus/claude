@@ -3,18 +3,17 @@ type: decision
 title: Hold UK cloud spend until the January POC migration
 slug: hold-uk-environment-until-january-poc-migration
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-20-cto-update]
-related: []
+related: [uk-market-entry]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Hold UK cloud spend until the January POC migration
 
 ## Decision

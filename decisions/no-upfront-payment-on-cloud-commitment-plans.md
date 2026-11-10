@@ -3,13 +3,13 @@ type: decision
 title: No upfront payment on any cloud commitment plan
 slug: no-upfront-payment-on-cloud-commitment-plans
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-08-03-p-to-j-transition-ceo-weekly-meeting, 2026-08-03-p-to-j-transition-ceo-weekly-meeting]
-related: []
+related: [aws]
 audience: department
 captured_by: bonaventure-wong
 confidence: high

@@ -3,18 +3,17 @@ type: decision
 title: Stop running on one market and get Andrew opening doors across Asia
 slug: open-other-asian-markets-through-andrew
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-11-10
 departments: [ai-office, marketing, hr, it-ops, finance, office-of-ceo, iso, pm, engineering, training]
 status: resolved
 owner: bonaventure-wong
 decided_by: bonaventure-wong
 sources: [2026-10-12-singapore-update-oman-deal-investor-pipeline]
-related: []
+related: [singapore-market]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 ---
-
 # Stop running on one market and get Andrew opening doors across Asia
 
 ## Decision

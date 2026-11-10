@@ -3,19 +3,18 @@ type: decision
 title: HR leads offboarding and warns finance and facilities before the exit date
 slug: hr-leads-offboarding
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-10
 departments: [office-of-ceo]
 status: resolved
 owner: []
 decided_by: []
 sources: [2026-10-22-offboarding]
-related: []
+related: [extend-onboarding-tool-to-offboarding]
 audience: department
 captured_by: bonaventure-wong
 confidence: medium
 attribution: not-recorded
 ---
-
 # HR leads offboarding and warns finance and facilities before the exit date
 
 ## Decision
