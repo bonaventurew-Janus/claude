@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-06T08:25:53Z"
+parsed_at: "2026-11-10T05:42:50Z"
 parser_version: 6
 page_layout: 4
 summary: "Bonaventure Wong briefed Bjorn Niclas on Janus Digital's market-by-market expansion model and agreed to bring him on through the global entity in late February or early March, after two to four weeks of training in Dubai"
@@ -26,13 +26,13 @@ confidence_overall: high
 original_title: Bjorn-Ceo
 people_review: clear
 speaker_resolution: labelled
-people_binding_sha: 04e4a902b7952431
-digest_body_sha: 9ff243a5f7036139
+people_binding_sha: f0a72855fd182d74
+digest_body_sha: 96b5f9dbe05ef041
 ---
 
 # CEO Market Expansion Briefing with Bjorn Niclas — 8 Jan 2026
 
-**Source:** Fireflies recording, 112 minutes, with [[bonaventure-wong|Bonaventure Wong]] and [[bjorn-niclas|Bjorn Niclas]]. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
+**Source:** Fireflies recording, 112 minutes, with [[bonaventure-wong|Bonaventure Wong]] and Bjorn Niclas. Speakers as labelled in Fireflies. Written by janus-brain from the transcript.
 
 ## Summary
 
@@ -42,18 +42,18 @@ The model Bonaventure described treats every country as its own startup: a $5 mi
 
 ## Decisions and directions
 
-- **Rotation hires contract to the global entity until they settle into a market.** Bjorn Niclas will be contracted to the UAE-based global office rather than to a local market entity, because he is not yet settled in a country, while Alpen goes to the UAE subsidiary and Joyce Woo to the Singapore office. See [[rotation-hires-contract-to-global-entity]].
+- **Rotation hires contract to the global entity until they settle into a market.** Bjorn Niclas will be contracted to the UAE-based global office rather than to a local market entity, because he is not yet settled in a country, while Alpen goes to the UAE subsidiary and Joyce Woo to the Singapore office. See rotation-hires-contract-to-global-entity.
 - **Price on cost recovery plus a share of the savings delta, not on features.** Janus charges a per-building per-month cost-recovery fee that unlocks the full product, then takes 20-30% of the measured delta in savings or revenue the customer gains, leaving the customer the lion's share. Not fully settled: bonaventure called it storytelling that is still being iterated and said the real decision on the model is roughly four years out. See [[outcome-based-delta-pricing]].
-- **Fund each market with a $5 million local round for 10-20% of the local entity.** Every market is spun up as its own startup funded by a local investor putting in $5 million for roughly 10-20% of the local entity, with the global holding company retaining equity and rolling all markets up at IPO. Not fully settled: the Singapore percentage is still open - Bonaventure said 10% then 'maybe 20%' and that it depends on negotiation. See [[local-market-equity-funding-model]].
-- **Run each market on its own domain, data and models, switchable from the centre.** Sweden, France, the UK, Singapore and the UAE each get a separate domain and URL with localised models and data, and markets trade with each other only when the centre enables that connection. See [[localised-domains-and-data-per-market]].
-- **Use WeWork as the default office in every new market.** New market offices go into WeWork globally rather than into standalone leases, with WeWork handling setup and facilities so Janus ships the company-in-a-box to them. Not fully settled: bonaventure framed it as current thinking and said Janus will probably move out of WeWork into permanent facilities later. See [[wework-as-default-office-footprint]].
-- **Enter North America last, after every other region.** The US and North America are explicitly the last markets Janus will enter; South America comes before them, and Janus will only arrive once it is large enough to face no real competitor. See [[north-america-entered-last]].
-- **Partner with BMS incumbents instead of competing with them.** Janus positions as vendor-agnostic and runs on top of Siemens, Johnson Controls and similar systems, approaching those vendors as partners who sell more of their own BMS when Janus adds the AI layer. Not fully settled: bonaventure said the joint economics and the marketing programme are 'something to work on', so the partner model has no commercial terms yet. See [[partner-with-bms-incumbents]].
-- **Give every market a 15% ESOP pool with a one-year cliff and three-year monthly vesting.** Each market entity carries a standardised 15% ESOP pool, grants start at a one-year cliff and then vest monthly over three years, with acceleration if Janus IPOs or exits early, plus cash and ESOP bonuses tied to revenue milestones. Not fully settled: vesting mechanics were qualified as depending on each market's tax treatment, and allocation still needs board and committee sign-off. See [[per-market-esop-structure]].
+- **Fund each market with a $5 million local round for 10-20% of the local entity.** Every market is spun up as its own startup funded by a local investor putting in $5 million for roughly 10-20% of the local entity, with the global holding company retaining equity and rolling all markets up at IPO. Not fully settled: the Singapore percentage is still open - Bonaventure said 10% then 'maybe 20%' and that it depends on negotiation. See local-market-equity-funding-model.
+- **Run each market on its own domain, data and models, switchable from the centre.** Sweden, France, the UK, Singapore and the UAE each get a separate domain and URL with localised models and data, and markets trade with each other only when the centre enables that connection. See localised-domains-and-data-per-market.
+- **Use WeWork as the default office in every new market.** New market offices go into WeWork globally rather than into standalone leases, with WeWork handling setup and facilities so Janus ships the company-in-a-box to them. Not fully settled: bonaventure framed it as current thinking and said Janus will probably move out of WeWork into permanent facilities later. See wework-as-default-office-footprint.
+- **Enter North America last, after every other region.** The US and North America are explicitly the last markets Janus will enter; South America comes before them, and Janus will only arrive once it is large enough to face no real competitor. See north-america-entered-last.
+- **Partner with BMS incumbents instead of competing with them.** Janus positions as vendor-agnostic and runs on top of Siemens, Johnson Controls and similar systems, approaching those vendors as partners who sell more of their own BMS when Janus adds the AI layer. Not fully settled: bonaventure said the joint economics and the marketing programme are 'something to work on', so the partner model has no commercial terms yet. See partner-with-bms-incumbents.
+- **Give every market a 15% ESOP pool with a one-year cliff and three-year monthly vesting.** Each market entity carries a standardised 15% ESOP pool, grants start at a one-year cliff and then vest monthly over three years, with acceleration if Janus IPOs or exits early, plus cash and ESOP bonuses tied to revenue milestones. Not fully settled: vesting mechanics were qualified as depending on each market's tax treatment, and allocation still needs board and committee sign-off. See per-market-esop-structure.
 - **All internal communication goes out as decks, not write-ups.** Internal communication at Janus must be formatted as a deck with bullet points, key topics, an agenda and actions at the end, rather than written documents, and meetings are to be auto-generated into presentations. See [[decks-as-internal-communication-standard]].
 - **Assess every employee on how much AI they use.** Openness to AI is a condition of joining and AI usage becomes an assessed performance dimension, benchmarked against a revenue-per-head target of $5-10 million per person. Not fully settled: no assessment mechanism, owner or cadence was named - only the principle and the revenue-per-head benchmark. See [[assess-staff-on-ai-usage]].
 - **Re-platform the acquired technology onto AWS over eighteen months.** The technology bought from the Chinese sister company is being re-platformed onto AWS as the first step of an eighteen-month transition programme, after which Janus forks and becomes independent. Not fully settled: bonaventure said he hopes to finish before the eighteen-month mark, so the schedule is an intention rather than a plan with checkpoints. See [[aws-replatform-of-acquired-technology]].
-- **Certify partner engineers for free for now.** Partners such as Keppel are certified on Janus processes, digital twin and integration at no cost for the time being, even though the certification programme is intended to be a P&L-backed business. Not fully settled: explicitly framed as 'for now' against a stated intention to make certification P&L-backed, with no date for the switch. See [[free-partner-certification-for-now]].
+- **Certify partner engineers for free for now.** Partners such as Keppel are certified on Janus processes, digital twin and integration at no cost for the time being, even though the certification programme is intended to be a P&L-backed business. Not fully settled: explicitly framed as 'for now' against a stated intention to make certification P&L-backed, with no date for the switch. See free-partner-certification-for-now.
 
 ## Action items
 

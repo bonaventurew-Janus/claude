@@ -15,7 +15,7 @@ departments: [office-of-ceo]
 dept_scope: [office-of-ceo]
 sensitivity: dept
 task_tracker: none
-parsed_at: "2026-11-04T13:18:18Z"
+parsed_at: "2026-11-10T05:43:39Z"
 parser_version: 6
 page_layout: 4
 summary: "A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, inferred as Bonaventure Wong) walked an external adviser through the Janus platform demo and case studies while the Singapore chief executive (Speaker 3, inferred as Joyce Woo) handled the commercial ask"
@@ -27,8 +27,8 @@ original_title: "Aug 27, 10:15 AM"
 people_review: pending
 speaker_resolution: unresolved
 unresolved_speakers: [unidentified-alex]
-people_binding_sha: 228e8f88b132898f
-digest_body_sha: 487286f159330672
+people_binding_sha: a401e71d7a67ca62
+digest_body_sha: 47efb59173703500
 ---
 
 # Singapore Investor Pitch and Referral Intro — 27 Aug 2026
@@ -41,7 +41,7 @@ A Singapore investor-and-referral meeting in which the global CEO (Speaker 1, in
 
 ## Decisions and directions
 
-- **Lead investor referrals with a service engagement, then invite equity.** For the adviser's Singapore referrals, Janus will lead with a service/POC engagement and only then invite the client to consider an equity stake, rather than opening with an equity ask. Not fully settled. See [[lead-referrals-with-service-engagement-then-equity]].
+- **Lead investor referrals with a service engagement, then invite equity.** For the adviser's Singapore referrals, Janus will lead with a service/POC engagement and only then invite the client to consider an equity stake, rather than opening with an equity ask. Not fully settled. See lead-referrals-with-service-engagement-then-equity.
 
 ## Action items
 
@@ -144,8 +144,8 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 - Vendor: [[mas]] — deputy-director conversation on carbon-credit verification and a possible Singapore exchange
 - Vendor: [[lhn-group]] — referral target through the adviser's Coliwoo management contact
 - Vendor: [[phoenix-asset-management]] — proposed investor introduction next door
-- Decision: [[keppel-urban-solutions-single-contract-rollout]] — restated: benchmark then 30/70 value share, becoming a service inside Keppel globally
-- Decision: [[keppel-full-decoupling-frank-disclosure]] — decoupling from the civil-law sister company and re-establishing a Singapore signing entity was explained
+- Decision: keppel-urban-solutions-single-contract-rollout — restated: benchmark then 30/70 value share, becoming a service inside Keppel globally
+- Decision: keppel-full-decoupling-frank-disclosure — decoupling from the civil-law sister company and re-establishing a Singapore signing entity was explained
 - Concept: [[keppel-partnership]] — the partner-led market-entry model was the central strategic argument
 
 ## Tool mentions
@@ -162,6 +162,6 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 Some speaker identities in this meeting are not confirmed. Statements by an unconfirmed speaker are left unattributed on this page.
 
 - Speaker 1 (Bonaventure Wong): inferred from context; currently `bonaventure-wong`. Inferred name verified in transcript.
-- Alex: could be more than one person; candidates: `alex-financial-advisor`, `alex-finexis`, `alex-laurent`. Inferred from context; 3 people are called Alex.
+- Alex: not identified. First name only (Alex); no page, and a first name is not enough to create one.
 
 To fix: rename the speakers in Fireflies (the speaker-reconcile pass queues this meeting to be fetched and parsed again), or edit this page directly. Hand edits are never overwritten.

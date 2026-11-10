@@ -7,7 +7,7 @@ updated: 2026-09-21
 status: active
 confidence: low
 sources: [2026-09-21-russia-market-pitch-ceo-ai-office-sync, 2026-09-28-ceo-roundtable-platform-unbundling-singapore-pipeline, sources/meetings/2026-10-02-janus-digital-long-harbour-teams-meeting.md, 2026-10-02-janus-digital-long-harbour-teams-meeting, 2026-11-02-ceo-roundtable, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-10-20-cto-update, 2026-10-15-interview-head-of-marketing-janus-digital]
-related: [2026-10-02-janus-digital-long-harbour-teams-meeting]
+related: [2026-10-02-janus-digital-long-harbour-teams-meeting, christian-garcia]
 audience: department
 captured_by: bonaventure-wong
 departments: [office-of-ceo]
