@@ -35,6 +35,7 @@ meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.93
 meeting_qa_blocked_on: other
 meeting_qa_blocked_count: 2
+reparse_requested: people-labels
 digest_body_sha: f873079830f7e8a5
 ---
 

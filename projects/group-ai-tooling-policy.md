@@ -7,7 +7,7 @@ updated: 2026-09-26
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-01-05-group-ai-tooling-policy-keppel-transition, sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md]
+sources: [2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout, 2025-12-11-singapore-offsite-entity-investors-ai-policy, 2026-01-05-group-ai-tooling-policy-keppel-transition, sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md, 2026-05-25-townhall-singapore-launch-ai-tooling, 2026-11-09-ai-native-ceo-decision-layer-value-metrics]
 related: [2026-01-05-group-ai-tooling-policy-keppel-transition]
 audience: department
 captured_by: bonaventure-wong
@@ -50,3 +50,5 @@ As of 2026-06-17, active. The framework was set at the 2025-12-11 Singapore offs
 - [[sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout|2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout]] — `sources/meetings/2026-06-17-townhall-singapore-pipeline-prime-radiant-rollout.md`
 - [[sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy|2025-12-11-singapore-offsite-entity-investors-ai-policy]] — `sources/meetings/2025-12-11-singapore-offsite-entity-investors-ai-policy.md`
 - [[sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition|2026-01-05-group-ai-tooling-policy-keppel-transition]] — `sources/meetings/2026-01-05-group-ai-tooling-policy-keppel-transition.md`
+- [[sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling|2026-05-25-townhall-singapore-launch-ai-tooling]] — `sources/meetings/2026-05-25-townhall-singapore-launch-ai-tooling.md`
+- [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|2026-11-09-ai-native-ceo-decision-layer-value-metrics]] — `sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics.md`

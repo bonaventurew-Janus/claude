@@ -36,3 +36,7 @@ Bonaventure explicitly does not want Rosa absorbed into daily documentation and 
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting|2026-02-17-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-02-17-p-to-j-transition-ceo-weekly-meeting.md`

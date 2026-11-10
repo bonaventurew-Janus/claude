@@ -34,6 +34,7 @@ meeting_qa_at: 2026-11-07T13:15:22Z
 meeting_qa_status: awaiting-curator
 meeting_qa_score: 0.9
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
+reparse_requested: people-labels
 digest_body_sha: 90523fde76575b55
 ---
 

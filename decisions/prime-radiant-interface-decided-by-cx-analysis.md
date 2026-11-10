@@ -36,3 +36,7 @@ Jehad wanted voice, Bonaventure wanted text only, and Michael refused to resolve
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|2026-11-09-ai-native-ceo-decision-layer-value-metrics]] — `sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics.md`

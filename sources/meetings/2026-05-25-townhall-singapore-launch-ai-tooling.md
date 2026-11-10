@@ -36,7 +36,8 @@ meeting_qa_score: 0.6
 meeting_qa_status: awaiting-curator
 meeting_qa_blocked_on: ambiguous_source
 meeting_qa_version: 1
-digest_body_sha: 66a35c1306c04416
+reparse_requested: people-labels
+digest_body_sha: 20fbe4ed576d5da6
 ---
 
 # Townhall : Singapore Launch and AI Tooling — 25 May 2026
@@ -51,13 +52,13 @@ The second block was tooling cost. Claude spend was called out as running into t
 
 ## Decisions and directions
 
-- **Lead with Singapore and the UK, not Dubai.** Janus presents Singapore as its first deployment market and the UK as the second, and stops leading with Dubai or the UAE in recruitment, talent-pool and go-to-market conversations. See [[sell-singapore-and-uk-not-dubai]].
-- **Do internal AI work in Gemini and keep Claude for anything leaving the office.** Day-to-day internal AI work moves to Gemini, and Claude is used only for final material that goes to someone outside the office. See [[gemini-default-claude-for-external-output]].
-- **A new tool is evaluated and approved before anyone uses it.** Whisper Flow is not approved for use; a new tool is evaluated, approved and put onto the infrastructure before the team decides whether to use it, and dictation stays on Fireflies in the meantime. Not fully settled: the approval sequence is stated once, there is no written policy behind it, and nobody was named to run the evaluation. See [[tool-evaluation-gate-before-adoption]].
-- **Keep Asana only for the Singapore setup-in-a-box board.** The Asana board stays in place only for the Singapore 'setup in a box' project as a legacy artefact, everything else moves to Monday, and the Asana content converts to Monday for the UK rollout. See [[asana-only-for-singapore-setup-monday-going-forward]].
-- **Joyce Woo owns the receiving side of the Singapore deployment.** Joyce Woo is the receiving counterpart for the Singapore 'setup in a box' deployment and drives deliverables with each department until the office is running. See [[joyce-woo-owns-singapore-setup-in-a-box-receiving]].
-- **The site operator buys, hosts and guarantees the edge hardware.** Janus specifies the edge server and connectivity requirements and the contract places purchase, hosting and SLA responsibility on the site operator, who connects to Janus rather than Janus connecting to them. Not fully settled: the contract language does not exist yet and no legal owner was named; the legal hire only starts on 1 July. See [[edge-infrastructure-responsibility-sits-with-operator]].
-- **Internal presentations are judged on content, not polish.** Internal decks are not to be polished for appearance, layout or spelling, and more than about two hours of formatting effort is treated as overspend. See [[internal-decks-content-over-polish]].
+- **Lead with Singapore and the UK, not Dubai.** Janus presents Singapore as its first deployment market and the UK as the second, and stops leading with Dubai or the UAE in recruitment, talent-pool and go-to-market conversations. See sell-singapore-and-uk-not-dubai.
+- **Do internal AI work in Gemini and keep Claude for anything leaving the office.** Day-to-day internal AI work moves to Gemini, and Claude is used only for final material that goes to someone outside the office. See gemini-default-claude-for-external-output.
+- **A new tool is evaluated and approved before anyone uses it.** Whisper Flow is not approved for use; a new tool is evaluated, approved and put onto the infrastructure before the team decides whether to use it, and dictation stays on Fireflies in the meantime. Not fully settled: the approval sequence is stated once, there is no written policy behind it, and nobody was named to run the evaluation. See tool-evaluation-gate-before-adoption.
+- **Keep Asana only for the Singapore setup-in-a-box board.** The Asana board stays in place only for the Singapore 'setup in a box' project as a legacy artefact, everything else moves to Monday, and the Asana content converts to Monday for the UK rollout. See asana-only-for-singapore-setup-monday-going-forward.
+- **Joyce Woo owns the receiving side of the Singapore deployment.** Joyce Woo is the receiving counterpart for the Singapore 'setup in a box' deployment and drives deliverables with each department until the office is running. See joyce-woo-owns-singapore-setup-in-a-box-receiving.
+- **The site operator buys, hosts and guarantees the edge hardware.** Janus specifies the edge server and connectivity requirements and the contract places purchase, hosting and SLA responsibility on the site operator, who connects to Janus rather than Janus connecting to them. Not fully settled: the contract language does not exist yet and no legal owner was named; the legal hire only starts on 1 July. See edge-infrastructure-responsibility-sits-with-operator.
+- **Internal presentations are judged on content, not polish.** Internal decks are not to be polished for appearance, layout or spelling, and more than about two hours of formatting effort is treated as overspend. See internal-decks-content-over-polish.
 - **Generate branded decks with the HTML skill, not by driving PowerPoint through Claude.** Presentations are produced with the refined branded HTML skill and printed to PDF, instead of being driven through Claude into PowerPoint. Not fully settled: the skill was called janky to share, nobody was named to document or distribute it, and it was not actually demonstrated in the meeting. See [[branded-html-deck-skill-replaces-claude-powerpoint]].
 
 ## Action items
@@ -197,14 +198,14 @@ Raw transcript stays in Fireflies: [original meeting](https://app.fireflies.ai/v
 
 ## Related meetings
 
-- follow-up: [[2026-05-25-pj-meeting]] — a PJ meeting at 4pm the same day was confirmed during the townhall, with Rosa Wu joining by phone
+- follow-up: 2026-05-25-pj-meeting — a PJ meeting at 4pm the same day was confirmed during the townhall, with Rosa Wu joining by phone
 
 ## Tool mentions
 
 - [[gemini]] — made the default for all internal AI work after the 3.5 upgrade
 - [[claude]] — token spend called out; restricted to externally bound and final output
 - [[fireflies]] — kept as the interim capture and dictation path over an unevaluated alternative
-- [[whisper-flow]] — voice-to-text prompting front end, blocked pending evaluation
+- whisper-flow — voice-to-text prompting front end, blocked pending evaluation
 - [[asana]] — retained only for the legacy Singapore setup-in-a-box board
 - [[monday-com]] — forward system of record for everything outside the Singapore setup board
 - [[slack]] — front end for the knowledge-base agent instead of a separate interface

@@ -6,7 +6,7 @@ created: 2026-11-03
 updated: 2026-11-04
 status: active
 confidence: low
-sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
+sources: [2026-11-03-oue-discussion, 2026-11-05-acrs-regional-capital-raise-europe-pipeline, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -38,6 +38,7 @@ The operator side has already stated that autonomous control of building systems
 - [[sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline|2026-11-05-acrs-regional-capital-raise-europe-pipeline]] — `sources/meetings/2026-11-05-acrs-regional-capital-raise-europe-pipeline.md`
 - [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
 - [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
+- [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`
 
 ---
 

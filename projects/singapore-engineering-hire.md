@@ -7,7 +7,7 @@ updated: 2026-11-04
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-11-04-cto-update-persagy-source-handover-engineering-budget]
+sources: [2026-04-27-p-to-j-transition-ceo-weekly-meeting, 2026-06-01-townhall, 2026-11-04-cto-update-persagy-source-handover-engineering-budget, 2026-01-05-singapore-country-head-onboarding-launch-plan]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,6 +51,7 @@ No source material newer than 2026-06-01 is in scope here; this should not be re
 - [[sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting|2026-04-27-p-to-j-transition-ceo-weekly-meeting]] — `sources/meetings/2026-04-27-p-to-j-transition-ceo-weekly-meeting.md`
 - [[sources/meetings/2026-06-01-townhall|2026-06-01-townhall]] — `sources/meetings/2026-06-01-townhall.md`
 - [[sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget|2026-11-04-cto-update-persagy-source-handover-engineering-budget]] — `sources/meetings/2026-11-04-cto-update-persagy-source-handover-engineering-budget.md`
+- [[sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan|2026-01-05-singapore-country-head-onboarding-launch-plan]] — `sources/meetings/2026-01-05-singapore-country-head-onboarding-launch-plan.md`
 
 ---
 

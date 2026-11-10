@@ -34,6 +34,7 @@ meeting_qa_version: 1
 meeting_qa_blocked_on: "ambiguous_source, person_merge, topic_merge"
 meeting_qa_blocked_count: 3
 meeting_qa_at: 2026-11-07T08:32:10Z
+reparse_requested: people-labels
 digest_body_sha: e0dbd221c92d6292
 ---
 

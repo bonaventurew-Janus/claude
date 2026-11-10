@@ -36,3 +36,7 @@ Long Harbour probed whether the fee would attach to disposal proceeds as well as
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up|2026-10-07-long-harbour-uk-poc-follow-up]] — `sources/meetings/2026-10-07-long-harbour-uk-poc-follow-up.md`

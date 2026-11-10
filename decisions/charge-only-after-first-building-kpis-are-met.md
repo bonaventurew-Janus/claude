@@ -36,3 +36,7 @@ One building will not make real money, so the value is conversion of the wider p
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`

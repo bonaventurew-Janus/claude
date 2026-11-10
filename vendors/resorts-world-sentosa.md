@@ -6,7 +6,7 @@ created: 2026-10-01
 updated: 2026-10-02
 status: active
 confidence: low
-sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy]
+sources: [2026-10-01-singapore-market-entry-advisory-meeting, 2026-11-02-ceo-roundtable, 2026-10-29-janus-digital-korea-bonaventure-wong-michael-chung-william-aitken-whatsapp, 2026-10-27-ceo-roundtable, 2026-10-26-singapore-update, 2026-10-19-singapore-pipeline-country-role-review, 2026-10-16-sit-nus-university-partnership-strategy, 2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,6 +51,7 @@ The lead depends entirely on the advisor making the introduction — the same me
 - [[sources/meetings/2026-10-26-singapore-update|2026-10-26-singapore-update]] — `sources/meetings/2026-10-26-singapore-update.md`
 - [[sources/meetings/2026-10-19-singapore-pipeline-country-role-review|2026-10-19-singapore-pipeline-country-role-review]] — `sources/meetings/2026-10-19-singapore-pipeline-country-role-review.md`
 - [[sources/meetings/2026-10-16-sit-nus-university-partnership-strategy|2026-10-16-sit-nus-university-partnership-strategy]] — `sources/meetings/2026-10-16-sit-nus-university-partnership-strategy.md`
+- [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`
 
 ---
 

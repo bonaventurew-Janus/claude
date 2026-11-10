@@ -29,6 +29,7 @@ speaker_resolution: unresolved
 unresolved_speakers: [unidentified-rgc, unidentified-william8ken]
 merged_speaker_ids: [Joe Middleton]
 people_binding_sha: 5de9ecc62ed41b5d
+reparse_requested: people-labels
 digest_body_sha: fbd4ecf294168cd8
 ---
 

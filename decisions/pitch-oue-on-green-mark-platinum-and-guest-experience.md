@@ -36,3 +36,7 @@ Janus has already delivered Green Mark Platinum with Keppel, so it is demonstrab
 ## Implications
 
 - (to be populated by the owner)
+
+## Sources
+
+- [[sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff|2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff]] — `sources/meetings/2026-11-09-ceo-weekly-phg-poc-terms-oue-hotel-kickoff.md`

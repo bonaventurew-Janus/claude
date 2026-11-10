@@ -6,7 +6,7 @@ created: 2026-07-15
 updated: 2026-09-26
 status: active
 confidence: low
-sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]
+sources: [2026-07-15-head-of-iso-compliance-interview-fawad-mahmood, 2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2, 2026-11-09-ai-native-ceo-decision-layer-value-metrics]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -40,6 +40,7 @@ As of 2026-07-15 (interview date), there is no commercial or operational relatio
 (Auto-populated by `backlink-sources-to-entities.py` — leave the list and frontmatter `sources:` to that script.)
 - [[sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood|2026-07-15-head-of-iso-compliance-interview-fawad-mahmood]] — `sources/meetings/2026-07-15-head-of-iso-compliance-interview-fawad-mahmood.md`
 - [[sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2|2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2]] — `sources/meetings/2026-07-15-iso-compliance-head-first-interview-fawad-mahmood-part-2.md`
+- [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|2026-11-09-ai-native-ceo-decision-layer-value-metrics]] — `sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics.md`
 
 ---
 

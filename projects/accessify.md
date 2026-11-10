@@ -7,7 +7,7 @@ updated: 2026-09-24
 status: active
 owner: bonaventure-wong
 departments: [office-of-ceo]
-sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-11-05-company-town-hall-payroll-pipeline-roadmap]
+sources: [2026-08-31-townhall-singapore-pipeline-global-hiring, 2026-08-03-marketing-recruitment-rubric-screening-sync, 2026-08-31-ai-native-ceo-accessify-and-poc-priorities, 2026-11-05-company-town-hall-payroll-pipeline-roadmap, 2026-11-09-ai-native-ceo-decision-layer-value-metrics]
 related: []
 audience: department
 captured_by: bonaventure-wong
@@ -51,3 +51,4 @@ Build an in-house HR, recruiting and finance/payroll platform — covering count
 - [[sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync|2026-08-03-marketing-recruitment-rubric-screening-sync]] — `sources/meetings/2026-08-03-marketing-recruitment-rubric-screening-sync.md`
 - [[sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities|2026-08-31-ai-native-ceo-accessify-and-poc-priorities]] — `sources/meetings/2026-08-31-ai-native-ceo-accessify-and-poc-priorities.md`
 - [[sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap|2026-11-05-company-town-hall-payroll-pipeline-roadmap]] — `sources/meetings/2026-11-05-company-town-hall-payroll-pipeline-roadmap.md`
+- [[sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics|2026-11-09-ai-native-ceo-decision-layer-value-metrics]] — `sources/meetings/2026-11-09-ai-native-ceo-decision-layer-value-metrics.md`
